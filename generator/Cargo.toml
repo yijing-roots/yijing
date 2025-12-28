@@ -1,0 +1,18 @@
+[package]
+name = "iching"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Markdown and Metadata
+pulldown-cmark = "0.13.0"
+gray_matter = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+
+# HTML Templating
+maud = "0.27.0"
+
+# File Watching
+notify = "6.1"
+anyhow = "1.0" # For easy error handling
+walkdir = "2.4"
