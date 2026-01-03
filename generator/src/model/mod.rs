@@ -3,21 +3,34 @@ pub mod iching;
 use serde::Deserialize;
 use std::collections::HashMap;
 
-#[derive(Debug, Deserialize, PartialEq, Eq, Hash, Clone, Copy)]
+#[derive(Default, Debug, Deserialize, PartialEq, Eq, Hash, Clone, Copy)]
 #[serde(rename_all = "kebab-case")] // This maps "pt-br" in YAML to PtBr in Rust
-pub enum Language {
-    En,
-    PtBr,
+pub enum Language 
+{
+  #[default]
+  En,
+  PtBr,
 }
 
-impl Language {
-    // Helper to get a string representation if needed for URLs or folder names
-    pub fn as_str(&self) -> &'static str {
-        match self {
-            Self::En => "en",
-            Self::PtBr => "pt-br",
-        }
+impl Language 
+{
+  pub const ALL: &[Language] = &[Language::En, Language::PtBr];
+
+  // Helper to get a string representation if needed for URLs or folder names
+  pub fn as_str(&self) -> &'static str {
+    match self {
+      Self::En => "en",
+      Self::PtBr => "pt-br",
     }
+  }
+
+  pub fn from_str(str: &str) -> Option<Language> {
+    match str {
+      "en" => Some(Self::En),
+      "pt-br" | "pt" => Some(Self::PtBr),
+      _ => None
+    }
+  }
 }
 
 #[derive(Deserialize, Debug)]
@@ -28,15 +41,121 @@ pub enum MultiLang {
 }
 
 impl MultiLang {
-    pub fn get(&self, lang: Language) -> &str {
-        match self {
-            MultiLang::Single(s) => s,
-            MultiLang::Map(map) => map.get(&lang).map(|s| s.as_str()).unwrap_or("Untitled"),
-        }
+
+  pub fn add(&mut self, lang: Language, str: String)
+  {
+    match self 
+    {
+      MultiLang::Single(s) => {
+        let mut map = HashMap::new();
+        assert_ne!(Language::default(), lang);
+        map.insert(Language::default(), std::mem::take(s));
+        map.insert(lang, str);
+        *self = MultiLang::Map(map);
+      }
+      MultiLang::Map(map) => {
+        map.insert(lang, str);
+      }
     }
+  }
+
+  pub fn replace_lang(&mut self, lang: Language)
+  {
+    match self 
+    {
+      MultiLang::Single(s) => {
+        let mut map = HashMap::new();
+        assert_ne!(Language::default(), lang);
+        map.insert(lang, std::mem::take(s));
+        *self = MultiLang::Map(map);
+      }
+      MultiLang::Map(map) => {
+        assert!(map.contains_key(&lang));
+      }
+    }
+  }
+
+  pub fn integrate(&mut self, mut other: Self)
+  {
+    if self.is_single() 
+    {
+      if other.is_single()
+      {
+        *self = other;
+        return;
+      } else {
+        std::mem::swap(self, &mut other);
+      }
+    }
+
+    match (self, other) {
+      (MultiLang::Map(self_map), MultiLang::Single(other_single)) => {
+        self_map.insert(Language::default(), other_single);
+      }
+      (MultiLang::Map(self_map), MultiLang::Map(other_map)) => {
+        for (k, v) in other_map
+        {
+          self_map.insert(k, v);
+        }
+      }
+      _ => unreachable!()
+    }
+  }
+
+  pub fn is_single(&self) -> bool
+  {
+    match self 
+    {
+      MultiLang::Single(_) => true,
+      _ => false
+    }
+  }
+
+  pub fn get(&self, lang: Language) -> Option<&str> 
+  {
+    match self 
+    {
+      MultiLang::Single(s) => Some(s),
+      MultiLang::Map(map) => map.get(&lang).map(|s| s.as_str())
+    }
+  }
 }
 
 #[derive(Deserialize, Debug)]
 pub struct BasePage {
+  #[serde(skip_deserializing)]
+  pub path: Vec<String>,
+
   pub title: MultiLang,
+  pub romanization: Option<String>,
+}
+
+impl BasePage
+{
+  pub fn integrate(&mut self, added: BasePage, lang: Option<Language>)
+  {
+    if let Some(v) = added.romanization 
+    {
+      if let Some(old) = &self.romanization
+      {
+        assert_eq!(old, &v);
+      }
+
+      self.romanization = Some(v);
+    }
+
+    if let Some(lang) = lang
+    {
+      self.title.add(lang, added.title.get(lang).unwrap().to_owned());
+    } else {
+    }
+  }
+}
+
+impl Default for BasePage
+{
+  fn default() -> Self 
+  {
+    Self { path: Default::default(), title: MultiLang::Single(String::new()), romanization: Default::default() }
+  }
 }

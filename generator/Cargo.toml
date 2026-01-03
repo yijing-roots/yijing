@@ -16,3 +16,6 @@ maud = "0.27.0"
 notify = "6.1"
 anyhow = "1.0" # For easy error handling
 walkdir = "2.4"
+
+# misc
+itertools = "0.14.0"

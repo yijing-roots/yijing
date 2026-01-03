@@ -2,7 +2,7 @@ use crate::model::Language;
 
 
 pub struct Ctx {
-  pub lang: Language,
+  pub lang: Language
 }
 
 impl Ctx {
