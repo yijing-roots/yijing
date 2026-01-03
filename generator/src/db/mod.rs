@@ -1,4 +1,4 @@
-use crate::model::{BasePage, Language};
+use crate::model::{BasePage, Language, MultiLang};
 use std::{collections::HashMap, path::{Path, PathBuf}};
 
 #[derive(Debug, PartialEq, Eq, PartialOrd, Ord)]
@@ -37,7 +37,7 @@ impl DB
     self.stage = DBStage::PopulatingReferences;
   }
 
-  pub fn query_path(&self, path: &Path) -> Option<&BasePage>
+  pub fn query_path(&self, path: &Path, lang: Language) -> Option<&BasePage>
   {
     assert!(self.stage >= DBStage::PopulatingReferences);
     let mut buf = path.to_path_buf();
@@ -50,9 +50,13 @@ impl DB
     if let Some(ext) = path.extension()
     {
       let lang_path = Language::from_str(ext.to_str().unwrap());
-      if lang_path.is_some()
+      if let Some(lang_path) = lang_path
       {
         buf.set_extension("");
+        if lang != lang_path
+        {
+          return None;
+        }
       }
     }
 
@@ -135,9 +139,17 @@ impl DB
       {
         path.set_extension("");
         lang = Some(lang_path);
+        if let MultiLang::Single(_) = &page.title
+        {
+          page.title.replace_lang(lang_path);
+        }
       }
     }
 
+    if let MultiLang::Single(_) = &page.title
+    {
+      page.title.replace_lang(Language::default());
+    }
     page.path = path.iter().map(|v| v.to_str().unwrap().to_owned()).collect();
     self.add_to_pages(page, lang);
   }

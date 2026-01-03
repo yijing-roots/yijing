@@ -2,13 +2,13 @@
 * [x] initial structure
 * [ ] choose renderer per directory (hex, chinese etc)
 * [ ] ref db
-* [ ] 2 passes - first parse all
-* [ ] wikilinks
-* [ ] chinese autolink
+* [x] 2 passes - first parse all
+* [x] wikilinks
+* [x] chinese autolink
 * [ ] chinese font https://github.com/lxgw/LxgwWenkaiTC
 * [ ] chinese characters used - woff https://github.com/KonghaYao/cn-font-split/blob/e6d6e189eaf305f2e994e8bdf9625cf3dad8009c/src/run_subset.rs#L17*
 * [ ] delete when delete
-* [ ] multilingual support
+* [x] multilingual support
 
 ## chinese pages
 * [ ] visual character evolution

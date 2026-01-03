@@ -27,7 +27,7 @@ impl Language
   pub fn from_str(str: &str) -> Option<Language> {
     match str {
       "en" => Some(Self::En),
-      "pt-br" | "pt" => Some(Self::PtBr),
+      "pt-br" => Some(Self::PtBr),
       _ => None
     }
   }
@@ -65,7 +65,6 @@ impl MultiLang {
     {
       MultiLang::Single(s) => {
         let mut map = HashMap::new();
-        assert_ne!(Language::default(), lang);
         map.insert(lang, std::mem::take(s));
         *self = MultiLang::Map(map);
       }

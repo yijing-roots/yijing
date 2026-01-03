@@ -1,9 +1,9 @@
 use itertools::Either;
 use pulldown_cmark::{CowStr, Event, LinkType, Options, Parser, Tag};
-use std::{collections::HashSet, iter::Peekable, ops::Range, path::Path, str::CharIndices};
+use std::{collections::HashSet, iter::Peekable, ops::Range, str::CharIndices};
 use maud::{PreEscaped, html};
 
-use crate::{db::{DB, PageOrRef}, error, model::Language, output::{FilePositionData, Pos}, utils::absolute_adress_of_page, warn};
+use crate::{db::{DB, PageOrRef}, error, model::Language, output::{FilePositionData, Pos}, utils::absolute_adress_of_page};
 
 fn is_chinese(c: char) -> bool 
 {
@@ -31,6 +31,7 @@ pub struct Transformer<'a>
   lang: Language,
   fpos: FilePositionData,
   path: String,
+  offset: usize,
 }
 
 struct MarkdownExtIter<'a> 
@@ -82,13 +83,14 @@ impl<'a> Iterator for MarkdownExtIter<'a>
 
 impl<'a> Transformer<'a>
 {
-  pub fn new(db: &'a DB, lang: Language, file_contents: &str, path: String) -> Self
+  pub fn new(db: &'a DB, lang: Language, file_contents: &str, path: String, offset: usize) -> Self
   {
     Self {
       db,
       lang,
       fpos: FilePositionData::from_contents(file_contents),
-      path
+      path,
+      offset
     }
   }
 
@@ -97,6 +99,7 @@ impl<'a> Transformer<'a>
     let parser = Parser::new_ext(raw_md, Options::all()).into_offset_iter();
     let transformed = parser.flat_map(|(event, range)| match event {
         Event::Text(_) => {
+          println!("heres the text {}", &raw_md[range.clone()]);
           // transform_text(text.as_ref'>())
           match self.text(chinese_chars, &raw_md[range]) {
             None => 
@@ -112,16 +115,12 @@ impl<'a> Transformer<'a>
           title,
           id
         }) => {
-          if let Some(link) = self.wikilink(range, &dest_url, &title, &id, has_pothole)
+          if let Some(link) = self.wikilink(range.clone(), &dest_url, &title, &id, has_pothole)
           {
             Either::Left(std::iter::once(link))
           } else {
-            Either::Left(std::iter::once(Event::Start(Tag::Link {
-              link_type: LinkType::WikiLink { has_pothole },
-              dest_url,
-              title,
-              id
-            })))
+            println!("text {}", &raw_md[range.clone()]);
+            Either::Left(std::iter::once(Event::Text((&raw_md[range]).into())))
           }
         }
         _ => Either::Left(std::iter::once(event)),
@@ -196,9 +195,9 @@ impl<'a> Transformer<'a>
     return Some(ret_vec);
   }
 
-  fn mk_pos(&self, range: Range<usize>) -> Pos
+  fn mk_pos(&self, range: Range<usize>) -> Pos<'_>
   {
-    Pos::from_range(&self.path, range, &self.fpos)
+    Pos::from_range(&self.path, (range.start + self.offset)..(range.end + self.offset), &self.fpos)
   }
 
   fn wikilink<'b>(&self, range: Range<usize>, dest_url: &CowStr<'b>, title: &CowStr<'b>, id: &CowStr<'b>, has_pothole: bool) -> Option<Event<'b>>

@@ -45,17 +45,26 @@ fn build_site(db: &DB) -> anyhow::Result<()> {
         let ctx = Ctx::new(lang);
 
         for entry in walkdir::WalkDir::new("../content").into_iter().filter_map(|e| e.ok()) {
-            if entry.path().extension().map_or(false, |ext| ext == "md") {
-                if let Some(page) = db.query_path(entry.path()) 
+            if entry.path().extension().map_or(false, |ext| ext.to_str().unwrap().ends_with("md")) {
+                if let Some(page) = db.query_path(entry.path(), lang) 
                 {
                 if let Some(title) = page.title.get(lang)
                 {
-                    let raw = fs::read_to_string(entry.path())?;
+                    let mut path = entry.path().to_path_buf();
+                    println!("path {:?} title {}", path, title);
+                    path.set_extension(format!("{}.md", lang.as_str()));
+                    if !fs::exists(&path)?
+                    {
+                        println!("does not exist {:?}", path);
+                        path = entry.path().to_path_buf();
+                    }
+
+                    let raw = fs::read_to_string(path)?;
                     let parsed = matter.parse(&raw);
                     
                     // Type-safe metadata
                     let meta: BasePage = parsed.data.unwrap().deserialize()?;
-                    let transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned());
+                    let transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
                     let html_body = transformer.transform_markdown(&mut all_chars, &parsed.content);
                     
                     // Render template
