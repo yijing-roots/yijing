@@ -23,7 +23,7 @@ macro_rules! info {
     ($($arg:tt)*) => ({
         // In test mode, we write to a thread-local buffer
         crate::output::TEST_BUFFER.with(|buf| {
-            import std::io::Write;
+            use std::io::Write;
             writeln!(buf.borrow_mut(), $($arg)*).unwrap();
         });
     });
@@ -33,7 +33,7 @@ macro_rules! info {
 macro_rules! warn {
   ($fmt:expr $(, $arg:tt)*) => {
         // We concatenate "warning: " to the front of the format string literal
-        $crate::error!(concat!("warning: ", $fmt) $(, $arg)*);
+        crate::error!(concat!("warning: ", $fmt) $(, $arg)*);
     };
 }
 
@@ -49,7 +49,7 @@ macro_rules! error {
     ($($arg:tt)*) => ({
         // In test mode, we write to a thread-local buffer
         crate::output::TEST_ERROR_BUFFER.with(|buf| {
-            import std::io::Write;
+            use std::io::Write;
             writeln!(buf.borrow_mut(), $($arg)*).unwrap();
         });
     });
@@ -83,6 +83,21 @@ impl FilePositionData {
     }
 
     Ok(Self { lines })
+  }
+
+  pub fn from_contents(contents: &str) -> FilePositionData
+  {
+    // We store the offsets in a Vec
+    let mut lines = Vec::new();
+
+    // Iterate through bytes with their index
+    for (index, byte) in contents.bytes().enumerate() {
+        if byte == b'\n' {
+            lines.push(index);
+        }
+    }
+
+    Self { lines }
   }
 
   pub fn query(&self, pos: usize) -> (usize, usize) {

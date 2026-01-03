@@ -2,23 +2,27 @@ use crate::model::{BasePage, Language};
 use std::{collections::HashMap, path::{Path, PathBuf}};
 
 #[derive(Debug, PartialEq, Eq, PartialOrd, Ord)]
-pub enum DBStage {
+pub enum DBStage
+{
   PopulatingPages,
   PopulatingReferences,
   Complete,
 }
 
-pub enum PageOrRef {
+pub enum PageOrRef
+{
   Page(BasePage),
   Index(Vec<String>), // different types
 }
 
-pub struct DB {
+pub struct DB
+{
   stage: DBStage,
   pages: HashMap<String, PageOrRef>,
 }
 
-impl DB {
+impl DB
+{
   pub fn new() -> Self
   {
     Self {
@@ -33,7 +37,8 @@ impl DB {
     self.stage = DBStage::PopulatingReferences;
   }
 
-  pub fn query_path(&self, path: &Path) -> Option<&BasePage> {
+  pub fn query_path(&self, path: &Path) -> Option<&BasePage>
+  {
     assert!(self.stage >= DBStage::PopulatingReferences);
     let mut buf = path.to_path_buf();
     if !buf.extension().map_or(false, |ext| ext == "md")
@@ -45,7 +50,7 @@ impl DB {
     if let Some(ext) = path.extension()
     {
       let lang_path = Language::from_str(ext.to_str().unwrap());
-      if let Some(lang_path) = lang_path
+      if lang_path.is_some()
       {
         buf.set_extension("");
       }
@@ -73,7 +78,8 @@ impl DB {
     None
   }
 
-  pub fn query_page(&self, name: &str) -> Option<&PageOrRef> {
+  pub fn query_page(&self, name: &str) -> Option<&PageOrRef>
+  {
     assert!(self.stage >= DBStage::PopulatingReferences);
     self.pages.get(name)
   }

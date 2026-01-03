@@ -2,8 +2,9 @@ use gray_matter::Matter;
 use gray_matter::engine::YAML;
 use iching::ctx::Ctx;
 use iching::db::DB;
-use iching::input::markdown::transform_markdown;
+use iching::input::markdown::Transformer;
 use iching::model::{BasePage, Language};
+use iching::utils::relative_adress_of_page;
 use iching::view::main::layout;
 use notify::RecursiveMode;
 use std::collections::HashSet;
@@ -22,7 +23,7 @@ fn build_db() -> anyhow::Result<DB>
             
             // Type-safe metadata
             let meta: BasePage = parsed.data.unwrap().deserialize()?;
-            let mut path = entry.into_path();
+            let mut path = entry.into_path().strip_prefix("../content").unwrap().to_path_buf();
             path.set_extension("");
             db.add_page(&mut path, meta);
         }
@@ -54,14 +55,16 @@ fn build_site(db: &DB) -> anyhow::Result<()> {
                     
                     // Type-safe metadata
                     let meta: BasePage = parsed.data.unwrap().deserialize()?;
-                    let html_body = transform_markdown(db, lang, &mut all_chars, &parsed.content);
+                    let transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned());
+                    let html_body = transformer.transform_markdown(&mut all_chars, &parsed.content);
                     
                     // Render template
                     let final_html = layout(title, html_body, &ctx);
                     
                     // Save to dist/
-                    let file_name = entry.path().file_stem().unwrap().to_str().unwrap();
-                    let dest_path = dist.join(format!("{}.html", file_name));
+                    let file_name = relative_adress_of_page(page, lang);
+                    let dest_path = dist.join(file_name);
+                    fs::create_dir_all(dest_path.with_file_name(""))?;
                     fs::write(dest_path, final_html.into_string())?;
                 }
                 }
