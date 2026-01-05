@@ -1,7 +1,7 @@
 ---
 title:
-  en: Hex01L6
-  pt-br: Hex01L6
+  en: Hexagram 01 Line 6
+  pt-br: Hexagrama 01 Linha 6
 
 zhouyi: # judgement
   sources:

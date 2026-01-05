@@ -1,7 +1,7 @@
 ---
 title:
-  en: Hex02L4
-  pt-br: Hex02L4
+  en: Hexagram 02 Line 4
+  pt-br: Hexagrama 02 Linha 4
 
 zhouyi: # judgement
   sources:

@@ -1,7 +1,7 @@
 ---
 title:
-  en: Hex02L5
-  pt-br: Hex02L5
+  en: Hexagram 02 Line 5
+  pt-br: Hexagrama 02 Linha 5
 
 zhouyi: # judgement
   sources:
