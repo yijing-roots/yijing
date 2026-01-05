@@ -33,6 +33,14 @@ impl Language
   }
 }
 
+impl std::fmt::Display for Language
+{
+  fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result 
+  {
+    write!(f, "{}", self.as_str())
+  }
+}
+
 #[derive(Deserialize, Debug)]
 #[serde(untagged)]
 pub enum MultiLang {
@@ -126,6 +134,7 @@ pub struct BasePage {
   pub path: Vec<String>,
 
   pub title: MultiLang,
+  pub description: Option<MultiLang>,
   pub romanization: Option<String>,
 }
 
@@ -146,7 +155,11 @@ impl BasePage
     if let Some(lang) = lang
     {
       self.title.add(lang, added.title.get(lang).unwrap().to_owned());
-    } else {
+      if let Some(description) = &added.description
+      {
+        self.description.get_or_insert(MultiLang::Map(HashMap::new()))
+          .add(lang, description.get(lang).unwrap().to_owned());
+      }
     }
   }
 }
@@ -155,6 +168,6 @@ impl Default for BasePage
 {
   fn default() -> Self 
   {
-    Self { path: Default::default(), title: MultiLang::Single(String::new()), romanization: Default::default() }
+    Self { path: Default::default(), title: MultiLang::Single(String::new()), romanization: Default::default(), description: Default::default() }
   }
 }

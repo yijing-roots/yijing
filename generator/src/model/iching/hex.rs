@@ -1,10 +1,44 @@
 
+use std::collections::HashMap;
+
 use serde::Deserialize;
 
-use crate::model::BasePage;
+use crate::model::{BasePage, Language, MultiLang, iching::sources::MultiSourceLang};
 
 #[derive(Deserialize, Debug)]
-pub struct HexPage {
+pub struct HexPage 
+{
   #[serde(flatten)]
   pub base: BasePage,
+
+  /** if this is a main hexagram, the sequence number */
+  pub seq: Option<SeqNumber>,
+  /** if this is a main hexagram, the name associated with it */
+  pub name: Option<MultiSourceLang>,
+
+  /** the judgement (易經) */
+  pub zhouyi: MultiSourceLang,
+  /** the commentary (彖傳) */
+  pub tuanzhuan: MultiSourceLang,
+  /** the image (象傳) */
+  pub xiangzhuan: Option<MultiSourceLang>,
+  /** Shuo Gua - Trigram Discussion (說卦) (only main hexagram) */
+  pub shuogua: Option<MultiSourceLang>,
+  /** Xu Gua - commentary on the sequence of the hexagrams (序卦) (only main hexagram) */
+  pub xugua: Option<MultiSourceLang>,
+  /** Za Gua - commentary on the paired hexagrams (雜卦) (only main hexagram) */
+  pub zagua: Option<MultiSourceLang>,
+  /** Wenyan Zhuan - commentary on the words - only available for hex1 and hex2 */
+  pub wenyan: Option<MultiSourceLang>,
+
+  /** interpretations of the meaning */
+  pub interpretations: HashMap<String, MultiLang>,
+}
+
+#[derive(Deserialize, Debug)]
+pub struct SeqNumber
+{
+  pub kingwen: u8,
+  pub fuxi: u8,
+  pub utf: String,
 }

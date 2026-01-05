@@ -1,15 +1,29 @@
 ---
-title: test
----
+title:
+  pt-br: Hex01
+  en: Hex01
+seq:
+  kingwen: 1
+  fuxi: 63
+  utf: ䷀
+name:
+  re: 乾
 
-wth
-十  fdsfsd
-
-fdsfds 十  fdsfsd
-
-ueba
-ds dsa 龠 fdfdsfds
-test
-## wow
-
-fds 十
+zhouyi: # judgement
+  sources:
+    re: 乾：元亨，利貞。
+tuanzhuan: # commentary
+  sources:
+    re: 
+      大哉乾元，萬物資始，乃統天。雲行雨施，品物流形。
+      大明始終，六位時成，時乘六龍以御天。
+      乾道變化，各正性命，保合大和，乃利貞。首出庶物，萬國咸寧。
+xiangzhuan: # image
+  sources:
+    re: 天行健，君子以自強不息。
+wenyan:
+  sources:
+    re: 
+      《文言》曰：「元」者，善之長也；「亨」者，嘉之會也；「利」者，義之和也；「貞」者，事之幹也。
+      君子體仁足以長人，嘉會足以合禮，利物足以和義，貞固足以幹事。
+      君子行此四德者，故曰「乾、元、亨、利、貞」。

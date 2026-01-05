@@ -3,11 +3,16 @@ use gray_matter::engine::YAML;
 use iching::ctx::Ctx;
 use iching::db::DB;
 use iching::input::markdown::Transformer;
+use iching::model::iching::hex::HexPage;
 use iching::model::{BasePage, Language};
 use iching::utils::relative_adress_of_page;
 use iching::view::main::layout;
+use itertools::Itertools;
+use maud::PreEscaped;
 use notify::RecursiveMode;
+use pulldown_cmark::html;
 use std::collections::HashSet;
+use std::ffi::OsStr;
 use std::path::Path;
 use std::*;
 use notify::Watcher;
@@ -55,20 +60,25 @@ fn build_site(db: &DB) -> anyhow::Result<()> {
                     path.set_extension(format!("{}.md", lang.as_str()));
                     if !fs::exists(&path)?
                     {
-                        println!("does not exist {:?}", path);
                         path = entry.path().to_path_buf();
                     }
 
                     let raw = fs::read_to_string(path)?;
                     let parsed = matter.parse(&raw);
                     
-                    // Type-safe metadata
-                    let meta: BasePage = parsed.data.unwrap().deserialize()?;
-                    let transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
-                    let html_body = transformer.transform_markdown(&mut all_chars, &parsed.content);
-                    
+                    let body = if entry.path().iter().contains(&OsStr::new(&"hex"))
+                    {
+                        let meta: HexPage = parsed.data.unwrap().deserialize()?;
+                        todo!()
+                    } else {
+                        // Type-safe metadata
+                        let transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
+                        let html_body = transformer.transform_markdown(&mut all_chars, &parsed.content);
+                        PreEscaped(html_body)
+                    };
+
                     // Render template
-                    let final_html = layout(title, html_body, &ctx);
+                    let final_html = layout(title, body, &ctx);
                     
                     // Save to dist/
                     let file_name = relative_adress_of_page(page, lang);

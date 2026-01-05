@@ -1,0 +1,12 @@
+---
+title:
+  en: Hex02L3
+  pt-br: Hex02L3
+
+zhouyi: # judgement
+  sources:
+    re: 六三：含章可貞。或從王事，无成有終。
+tuanzhuan: # commentary
+  sources:
+    re: 含章可貞；以時發也。或從王事，知光大也。
+---

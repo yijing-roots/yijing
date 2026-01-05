@@ -99,8 +99,6 @@ impl<'a> Transformer<'a>
     let parser = Parser::new_ext(raw_md, Options::all()).into_offset_iter();
     let transformed = parser.flat_map(|(event, range)| match event {
         Event::Text(_) => {
-          println!("heres the text {}", &raw_md[range.clone()]);
-          // transform_text(text.as_ref'>())
           match self.text(chinese_chars, &raw_md[range]) {
             None => 
               Either::Left(std::iter::once(event)),
@@ -119,8 +117,7 @@ impl<'a> Transformer<'a>
           {
             Either::Left(std::iter::once(link))
           } else {
-            println!("text {}", &raw_md[range.clone()]);
-            Either::Left(std::iter::once(Event::Text((&raw_md[range]).into())))
+            Either::Left(std::iter::once(Event::InlineHtml(("<a class=\"broken\">").into())))
           }
         }
         _ => Either::Left(std::iter::once(event)),
@@ -214,11 +211,10 @@ impl<'a> Transformer<'a>
           let title = if has_pothole && title.len() > 0 { 
             title.clone() 
           } else { 
-            if let Some(title) = page.title.get(self.lang)
-            {
+            if let Some(title) = page.title.get(self.lang) {
               title.to_owned().into()
             } else {
-              error!("{}: Page {} is not available in language {:?}", self.mk_pos(range), dest_url, self.lang);
+              error!("{}: Page {} is not available in language {}", self.mk_pos(range), dest_url, self.lang);
               return None;
             }
           };

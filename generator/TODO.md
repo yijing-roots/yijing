@@ -13,7 +13,7 @@
 ## chinese pages
 * [ ] visual character evolution
 * [ ] import from dictionaries automatically
-* [ ] .en / .pt-br for md
+* [x] .en / .pt-br for md
 
 ## hex pages
 * [ ] judgement, images, etc -> real name

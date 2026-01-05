@@ -1,0 +1,19 @@
+---
+title:
+  en: Hex01L5
+  pt-br: Hex01L5
+
+zhouyi: # judgement
+  sources:
+    re: 九五：飛龍在天，利見大人。
+tuanzhuan: # commentary
+  sources:
+    re: 飛龍在天，大人造也。
+wenyan:
+  sources:
+    re: 
+      九五曰：「飛龍在天，利見大人」。
+      何謂也？子曰：「同聲相應，同氣相求。
+      水流濕，火就燥，雲從龍，風從虎，聖人作而萬物覩。
+      本乎天者親上，本乎地者親下，則各從其類也。」
+---

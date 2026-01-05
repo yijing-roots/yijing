@@ -1,0 +1,27 @@
+---
+title:
+  pt-br: Hex02
+  en: Hex02
+seq:
+  kingwen: 2
+  fuxi: 0
+  utf: ䷁
+name:
+  re: 坤
+
+zhouyi: # judgement
+  sources:
+    re:
+      坤：元亨，利牝馬之貞。
+      君子有攸往，先迷後得主，利西南得朋，東北喪朋。
+      安貞，吉。
+tuanzhuan: # commentary
+  sources:
+    re: 
+      至哉坤元，萬物資生，乃順承天。
+      坤厚載物，德合无疆。含弘光大，品物咸亨。
+      牝馬地類，行地无疆，柔順利貞。君子攸行，先迷失道，後順得常。
+      西南得朋，乃與類行；東北喪朋，乃終有慶。安貞之吉，應地无疆。
+xiangzhuan: # image
+  sources:
+    re: 地勢坤，君子以厚德載物。

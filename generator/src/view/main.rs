@@ -1,8 +1,8 @@
-use maud::{DOCTYPE, PreEscaped, html};
+use maud::{DOCTYPE, Markup, PreEscaped, html};
 
 use crate::ctx::Ctx;
 
-pub fn layout(title: &str, body: String, ctx: &Ctx) -> maud::Markup {
+pub fn layout(title: &str, body: Markup, ctx: &Ctx) -> maud::Markup {
     html! {
         (DOCTYPE)
         html lang= { (ctx.lang.as_str()) } {
@@ -18,7 +18,7 @@ pub fn layout(title: &str, body: String, ctx: &Ctx) -> maud::Markup {
                         ul { li { strong { "My Wiki" } } }
                         ul { li { a href="/" { "Home" } } }
                     }
-                    article { (PreEscaped(body)) }
+                    article { (body) }
                 }
             }
         }
