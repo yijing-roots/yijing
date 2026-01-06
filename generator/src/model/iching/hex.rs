@@ -3,7 +3,7 @@ use std::collections::HashMap;
 
 use serde::Deserialize;
 
-use crate::model::{BasePage, Language, MultiLang, iching::sources::MultiSourceLang};
+use crate::model::{BasePage, MultiLang, iching::sources::MultiSourceLang};
 
 #[derive(Deserialize, Debug)]
 pub struct HexPage 
@@ -32,6 +32,7 @@ pub struct HexPage
   pub wenyan: Option<MultiSourceLang>,
 
   /** interpretations of the meaning */
+  #[serde(default)]
   pub interpretations: HashMap<String, MultiLang>,
 }
 

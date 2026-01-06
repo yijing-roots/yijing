@@ -7,17 +7,17 @@ use crate::{db::{DB, PageOrRef}, error, model::Language, output::{FilePositionDa
 
 fn is_chinese(c: char) -> bool 
 {
-    match c {
-        // CJK Unified Ideographs (The main block)
-        '\u{4E00}'..='\u{9FFF}' => true,
-        // CJK Unified Ideographs Extension A
-        '\u{3400}'..='\u{4DBF}' => true,
-        // CJK Unified Ideographs Extension B-I (Astral planes)
-        '\u{20000}'..='\u{323AF}' => true,
-        // CJK Compatibility Ideographs
-        '\u{F900}'..='\u{FAFF}' => true,
-        _ => false,
-    }
+  match c {
+    // CJK Unified Ideographs (The main block)
+    '\u{4E00}'..='\u{9FFF}' => true,
+    // CJK Unified Ideographs Extension A
+    '\u{3400}'..='\u{4DBF}' => true,
+    // CJK Unified Ideographs Extension B-I (Astral planes)
+    '\u{20000}'..='\u{323AF}' => true,
+    // CJK Compatibility Ideographs
+    '\u{F900}'..='\u{FAFF}' => true,
+    _ => false,
+  }
 }
 
 enum MarkdownExt 
@@ -149,8 +149,10 @@ impl<'a> Transformer<'a>
 
     for (ext, range) in MarkdownExtIter::new(text)
     {
-      match ext {
-        MarkdownExt::ChineseChar(chr) => {
+      match ext 
+      {
+        MarkdownExt::ChineseChar(chr) => 
+        {
           chinese_chars.insert(chr);
 
           let mut tmp = [0u8; 4];

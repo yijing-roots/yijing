@@ -1,4 +1,4 @@
-use maud::{DOCTYPE, Markup, PreEscaped, html};
+use maud::{DOCTYPE, Markup, html};
 
 use crate::ctx::Ctx;
 
@@ -9,8 +9,8 @@ pub fn layout(title: &str, body: Markup, ctx: &Ctx) -> maud::Markup {
             head {
                 meta charset="utf-8";
                 title { (title) }
-                // Using Pico CSS for simplicity as discussed
-                link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css";
+                // link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css";
+                link rel="stylesheet" href="/assets/main.css";
             }
             body {
                 main.container {

@@ -1,0 +1,171 @@
+/* fonts */
+@font-face {
+  font-family: 'JetBrainsMono';
+  font-weight: 400;
+  font-style: normal;
+  src: url("./JetBrainsMono-Regular.woff2") format('woff2');
+}
+
+@font-face {
+  font-family: 'Crimson Pro';
+  font-style: normal;
+  font-weight: 800;
+  src: url('./crimson-pro-v28-latin-800.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'LXGW WenKai TC';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./LXGWWenKaiMonoTC-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'LXGW WenKai TC';
+  font-style: normal;
+  font-weight: 500;
+  src: url('./LXGWWenKaiMonoTC-Medium.woff2') format('woff2');
+}
+
+:root {
+  --bg-color: #000;
+  --color: #c2c7d0;
+
+  /* clamp(minimum, fluid-target, maximum) */
+  /* --text-h1: clamp(2.50rem, 5vw + 1.5rem, 4.50rem); */
+  /* --text-h1: 5.50rem;
+  --text-h2: 4.25rem;
+  --text-h3: 3.50rem;
+  --text-h4: 3.00rem;
+  --text-h5: 2.50rem; */
+  --text-size: 2.25rem;
+  --min-margin: 3rem;
+}
+
+/* 2. Adjustment for Desktop (Scale it back slightly) */
+@media (min-width: 1024px) {
+  :root {
+    /* --text-h1: 3.00rem;
+    --text-h2: 2.75rem;
+    --text-h3: 2.50rem;
+    --text-h4: 1.75rem;
+    --text-h5: 1.50rem; */
+    --text-size: 1.50rem;
+    --min-margin: 3rem;
+  }
+}
+
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+*:not(dialog) {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+body {
+  width: 100%;
+  margin: 0;
+  background-color: var(--bg-color);
+  color: var(--color);
+  line-height: 2;
+  /* font-family: 'JuliaMono'; */
+  font-family: 'JetBrainsMono', 'LXGW WenKai TC';
+  /* font-family: 'Crimson Pro'; */
+  font-size: var(--text-size);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: var(--min-margin);
+  /* font-family: 'Plus Jakarta Sans'; */
+  font-family: 'Crimson Pro', 'LXGW WenKai TC';
+  font-weight: 800;
+}
+
+h1 {
+  margin-bottom: 1em;
+  text-align: center;
+  text-transform: uppercase;
+  /* font-variant: small-caps; */
+}
+
+h2 {
+  margin-bottom: 1em;
+  text-align: center;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: bold;
+  line-height: 130%;
+  margin-top: var(--min-margin);
+}
+
+nav, main, footer {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+nav {
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
+
+p, h1, h2, h3, h4 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+* + h1, * + h2, * + h3, * + h4 {
+  margin-top: 1rem;
+}
+
+sup + sup {
+  margin-left: 0.5rem;
+}

@@ -1,6 +1,6 @@
 use serde::Deserialize;
 use std::collections::HashMap;
-use crate::model::MultiLang;
+use crate::model::Language;
 
 #[derive(Debug, Deserialize, PartialEq, Eq, Hash, Clone, Copy)]
 #[serde(rename_all = "lowercase")] // Makes "Received" become "received"
@@ -32,8 +32,10 @@ impl HexSource {
 pub struct MultiSourceLang
 {
     pub sources: MultiSource,
-    pub by_word: Option<MultiLang>,
-    pub translations: Option<MultiLang>,
+    #[serde(default)] // allow it not to exist
+    pub by_word: HashMap<Language, Vec<String>>,
+    #[serde(default)]
+    pub translations: HashMap<Language, Vec<String>>,
 }
 
 #[derive(Deserialize, Debug)]

@@ -43,13 +43,14 @@ impl std::fmt::Display for Language
 
 #[derive(Deserialize, Debug)]
 #[serde(untagged)]
-pub enum MultiLang {
-    Single(String),
-    Map(HashMap<Language, String>),
+pub enum MultiLang 
+{
+  Single(String),
+  Map(HashMap<Language, String>),
 }
 
-impl MultiLang {
-
+impl MultiLang 
+{
   pub fn add(&mut self, lang: Language, str: String)
   {
     match self 
@@ -129,7 +130,8 @@ impl MultiLang {
 }
 
 #[derive(Deserialize, Debug)]
-pub struct BasePage {
+pub struct BasePage 
+{
   #[serde(skip_deserializing)]
   pub path: Vec<String>,
 

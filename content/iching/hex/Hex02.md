@@ -7,7 +7,8 @@ seq:
   fuxi: 0
   utf: ䷁
 name:
-  re: 坤
+  sources:
+    re: 坤
 
 zhouyi: # judgement
   sources:
@@ -25,3 +26,4 @@ tuanzhuan: # commentary
 xiangzhuan: # image
   sources:
     re: 地勢坤，君子以厚德載物。
+---
