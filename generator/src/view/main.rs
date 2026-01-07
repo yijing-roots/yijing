@@ -19,6 +19,7 @@ pub fn layout(title: &str, body: Markup, ctx: &Ctx) -> maud::Markup {
                         ul { li { a href="/" { "Home" } } }
                     }
                     article { (body) }
+                    script src="/assets/script.js" {}
                 }
             }
         }

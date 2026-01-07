@@ -46,16 +46,6 @@ fn build_font(source: PathBuf, chars: &HashSet<char>) -> anyhow::Result<()>
 {
   println!("building font {:?}", &source);
   let font_data = fs::read(&source)?;
-  // let face = Face::from_file(&source, 0).unwrap();
-  // let subset = Subset::new();
-  // subset.add_chars(&chars.iter().map(|chr| *chr as u32).collect::<Vec<_>>());
-  // subset.clear_drop_table();
-  // subset.adjust_layout();
-  // let new_font = subset.run_subset(&face).face_data();
-  // let ttf_binary = new_font.get_data();
-  // let woff2_binary = compress(ttf_binary, String::from(""), 1, true)
-  //   .expect("Failed to compress subset");
-
   let woff2_binary = subset_font_to_woff2(&font_data, &chars)?;
   let path = source.strip_prefix("../content")?;
   let mut dest_path = Path::new("../dist").join(path);
@@ -149,7 +139,6 @@ fn build_site(db: &DB) -> anyhow::Result<()>
 }
 
 // --- 5. Background Watcher ---
-
 fn main() -> anyhow::Result<()>
 {
   // Setup Watcher
@@ -170,11 +159,19 @@ fn main() -> anyhow::Result<()>
   println!("Watching for changes in /content...");
   for _ in rx
   {
-    // Debounce simple: just trigger build on any event
-    if let Err(e) = build_site(&db)
+    let db_build = build_db();
+    if let Ok(db) = db_build
     {
-      println!("Build failed: {}", e);
+      if let Err(e) = build_site(&db)
+      {
+        println!("Build failed: {}", e);
+      }
     }
+    else
+    {
+      println!("db build failed: {}", db_build.err().unwrap());
+    }
+    // Debounce simple: just trigger build on any event
   }
 
   Ok(())
