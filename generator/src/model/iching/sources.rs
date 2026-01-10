@@ -8,18 +8,24 @@ pub enum HexSource {
   /** The commonly received text */
   #[serde(alias = "re")]
   Received,
-  /** Mawangdui Manuscripts (马王堆帛书 - 168 BCE) */
+  /** Mǎwángduī Manuscripts (马王堆帛书 - 168 BCE) */
   #[serde(alias = "mw")]
-  Mawangdui, 
+  Mawangdui,
   /** Shanghai Museum Manuscript (上博楚簡 - c. 300 BCE) */
   #[serde(alias = "sh")]
-  Shanghai, 
-  // /** Wangjiatai Gui Cang (third century BCE, ~228 BCE) */
-  // #[serde(alias = "wj")]
-  // Wangjiatai, 
+  Shanghai,
+  /** Tsinghua Bie Gua (c. 300 BCE)*/
+  #[serde(alias = "tsi")]
+  Tsinghua,
+  /** Wangjiatai Gui Cang (third century BCE, ~228 BCE) */
+  #[serde(alias = "wj")]
+  Wangjiatai,
   /** Fuyang Zhou Yi Manuscript (Han Dynasty 阜阳汉简 - c. 165 BCE) */
-  #[serde(alias = "fy")]
-  Fuyang, 
+  #[serde(alias = "fu")]
+  Fuyang,
+  /** Ma Guohan Gui Cang (馬國翰 - 1794-1857) - see page 310 The Origin and Early Development of the Zhou Changes */
+  #[serde(alias = "ma")]
+  MaGuohan,
   /** The suggested version, from the sources */
   Suggested
 }

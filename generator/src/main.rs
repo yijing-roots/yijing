@@ -13,7 +13,7 @@ use maud::PreEscaped;
 use notify::RecursiveMode;
 use std::collections::HashSet;
 use std::ffi::OsStr;
-use std::path::{Path, PathBuf};
+use std::path::Path;
 use std::*;
 use notify::Watcher;
 
@@ -42,10 +42,10 @@ fn build_db() -> anyhow::Result<DB>
   Ok(db)
 }
 
-fn build_font(source: PathBuf, chars: &HashSet<char>) -> anyhow::Result<()>
+fn build_font(source: &Path, chars: &HashSet<char>) -> anyhow::Result<()>
 {
-  println!("building font {:?}", &source);
-  let font_data = fs::read(&source)?;
+  println!("building font {:?}", source);
+  let font_data = fs::read(source)?;
   let woff2_binary = subset_font_to_woff2(&font_data, &chars)?;
   let path = source.strip_prefix("../content")?;
   let mut dest_path = Path::new("../dist").join(path);
@@ -133,7 +133,7 @@ fn build_site(db: &DB) -> anyhow::Result<()>
 
   for font in all_ttfs
   {
-    build_font(font, &all_chars)?;
+    build_font(&font, &all_chars)?;
   }
   Ok(())
 }

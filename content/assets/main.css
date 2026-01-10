@@ -69,7 +69,7 @@
 }
 
 ::selection {
-  background-color: rgba(47, 190, 234, 0.25);
+  background-color: rgba(111, 142, 173, 0.25);
 }
 
 /* 1. Use a more-intuitive box-sizing model */
@@ -287,6 +287,23 @@ sup {
   font-variant-position: super;
 }
 
+sup.footnote-definition-label {
+  font-variant-position: normal;
+  float: left;
+  margin-left: 1rem;
+  margin-right: 2rem;
+}
+
+sup.footnote-reference a::before,
+sup.footnote-definition-label::before {
+  content: "[";
+}
+
+sup.footnote-reference a::after,
+sup.footnote-definition-label::after {
+  content: "]";
+}
+
 sup.footnote-reference a {
   text-decoration: none;
 }
@@ -343,6 +360,11 @@ a[data-tooltip] {
   visibility: hidden;
   transition: opacity 0.3s ease;
   pointer-events: none; /* tooltip shouldn't influence mouse events */
+
+  /* do not allow selection */
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
 }
 
 [data-zone="center"]::after {

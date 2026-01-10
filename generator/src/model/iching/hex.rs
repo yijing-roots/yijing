@@ -6,7 +6,7 @@ use serde::Deserialize;
 use crate::model::{BasePage, MultiLang, iching::sources::MultiSourceLang};
 
 #[derive(Deserialize, Debug)]
-pub struct HexPage 
+pub struct HexPage
 {
   #[serde(flatten)]
   pub base: BasePage,
@@ -42,4 +42,6 @@ pub struct SeqNumber
   pub kingwen: u8,
   pub fuxi: u8,
   pub utf: String,
+  /** taken from http://www.ciolek.com/spec/sivin-hexagrams.html */
+  pub mawangdui: u8,
 }
