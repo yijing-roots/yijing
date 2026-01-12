@@ -5,7 +5,7 @@ use crate::ctx::Ctx;
 pub fn layout(title: &str, body: Markup, ctx: &Ctx) -> maud::Markup {
     html! {
         (DOCTYPE)
-        html lang= { (ctx.lang.as_str()) } {
+        html lang= { (ctx.t.lang.as_str()) } {
             head {
                 meta charset="utf-8";
                 title { (title) }

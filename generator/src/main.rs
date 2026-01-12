@@ -7,6 +7,7 @@ use iching::input::markdown::Transformer;
 use iching::model::iching::hex::HexPage;
 use iching::model::{BasePage, Language};
 use iching::utils::relative_adress_of_page;
+use iching::view::iching::hex;
 use iching::view::main::layout;
 use itertools::Itertools;
 use maud::PreEscaped;
@@ -25,9 +26,18 @@ fn build_db() -> anyhow::Result<DB>
   {
     if entry.path().extension().map_or(false, |ext| ext == "md")
     {
-      println!("building db for path {:?}", entry.path());
+      println!("building db for path {:?}: {:?}", entry.path(), entry.path().file_name());
       let raw = fs::read_to_string(entry.path())?;
       let parsed = matter.parse(&raw);
+      if parsed.data.is_none()
+      {
+        if Language::ALL.iter().any(|lang| entry.path().ends_with(&format!("{}.md", lang.as_str())))
+        {
+          // lang mds aren't required to have frontmatter
+          continue;
+        }
+          continue;
+      }
       let json: serde_json::Value = parsed.data.unwrap().into();
 
       // Type-safe metadata
@@ -63,14 +73,14 @@ fn build_site(db: &DB) -> anyhow::Result<()>
   if !dist.exists() { fs::create_dir(dist)?; }
 
   let matter = Matter::<YAML>::new();
-  let mut all_chars = HashSet::new();
+  let mut ctx = Ctx::new(Language::PtBr);
   let mut first_next = true;
   let mut all_ttfs = HashSet::new();
   for &lang in Language::ALL
   {
+    ctx = ctx.with_lang(lang);
     let is_first = first_next;
     first_next = false;
-    let ctx = Ctx::new(lang);
 
     for entry in walkdir::WalkDir::new("../content").into_iter().filter_map(|e| e.ok())
     {
@@ -90,17 +100,16 @@ fn build_site(db: &DB) -> anyhow::Result<()>
 
           let raw = fs::read_to_string(path)?;
           let parsed = matter.parse(&raw);
-          let json: serde_json::Value = parsed.data.unwrap().into();
 
           let body = if entry.path().iter().contains(&OsStr::new(&"hex"))
           {
+            let json: serde_json::Value = parsed.data.unwrap().into();
             let meta: HexPage = serde_path_to_error::deserialize(json)?;
-
-            continue;
+            hex::body(&mut ctx, db, &meta)
           } else {
             // Type-safe metadata
             let transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
-            let html_body = transformer.transform_markdown(&mut all_chars, &parsed.content);
+            let html_body = transformer.transform_markdown(&mut ctx.all_chars, &parsed.content);
             PreEscaped(html_body)
           };
 
@@ -133,7 +142,7 @@ fn build_site(db: &DB) -> anyhow::Result<()>
 
   for font in all_ttfs
   {
-    build_font(&font, &all_chars)?;
+    build_font(&font, &ctx.all_chars)?;
   }
   Ok(())
 }

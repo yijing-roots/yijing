@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex04
+  pt-br: Hex04 - Encobrimento
   en: Hex04
 seq:
   kingwen: 4
@@ -12,9 +12,14 @@ name:
     re: 蒙
     mw: 蒙
     sh: 尨
-    tsi: 𢛯( 忄 + 庞)
+    tsi: 𢛯 (忄 + 庞)
     fu: 蒙
     ma: 蒙
+  translations:
+    pt-br:
+      -
+        - o: 蒙
+          t: Encobrimento
 
 zhouyi: # judgement
   sources:
@@ -29,6 +34,22 @@ zhouyi: # judgement
       蒙亨匪我求童蒙童蒙求我 初噬告再三瀆瀆則不告利貞
     fu:
       …我求童… …蒙求我…
+  translations:
+    pt-br:
+      - - o: 蒙：亨
+          t: "Encoberto: bênçãos"
+        - o: 匪我求童蒙
+          t: O ego não é quem busca `[desvendar a]` cegueira encoberta,
+        - o: 童蒙求我。
+          t: A cegueira encoberta `[é o que]` busca o ego
+        - o: 初筮告
+          t: Na primeira vez, a divinação é solene
+        - o: 再三瀆
+          t: Na segunda, terceira - profanação `[tornar o sagrado mundano]`.
+        - o: 瀆則不告。
+          t: Nesse caso, não é solene
+        - o: 利貞。
+          t: É benéfico `[manter a]` firmeza aos preceitos da natureza.
 tuanzhuan: # commentary
   sources:
     re:

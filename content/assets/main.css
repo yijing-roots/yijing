@@ -395,3 +395,30 @@ a[data-tooltip] {
     visibility: visible;
   }
 }
+
+h1.hexagram {
+  font-size: 400px;
+  height: 95vh;
+}
+
+h1.chinese {
+  font-size: 200px;
+}
+
+.translation figure {
+  /* width: fit-content; */
+}
+
+.translation blockquote {
+  /* text-align: center; */
+  margin-left: 5rem;
+  color: var(--half-color);
+}
+
+.translation figcaption {
+  /* text-align: center; */
+}
+
+.translation blockquote a:has(> ruby:only-child) {
+  color: var(--half-color);
+}

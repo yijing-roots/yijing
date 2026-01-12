@@ -43,5 +43,6 @@ pub struct SeqNumber
   pub fuxi: u8,
   pub utf: String,
   /** taken from http://www.ciolek.com/spec/sivin-hexagrams.html */
+  #[serde(alias = "mw")]
   pub mawangdui: u8,
 }
