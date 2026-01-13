@@ -15,7 +15,7 @@ pub fn layout(title: &str, body: Markup, ctx: &Ctx) -> maud::Markup {
             body {
                 main.container {
                     nav {
-                        ul { li { strong { "My Wiki" } } }
+                        ul { li { strong { "Yi Jing Study Group" } } }
                         ul { li { a href="/" { "Home" } } }
                     }
                     article { (body) }

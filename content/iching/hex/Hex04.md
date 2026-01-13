@@ -23,7 +23,7 @@ name:
 
 zhouyi: # judgement
   sources:
-    re:
+    re: |
       蒙：亨。
       匪我求童蒙，童蒙求我。
       初筮告，再三瀆，瀆則不告。

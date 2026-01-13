@@ -5,7 +5,7 @@ use maud::{PreEscaped, html};
 
 use crate::{db::{DB, PageOrRef}, error, model::Language, output::{FilePositionData, Pos}, utils::absolute_adress_of_page};
 
-fn is_chinese(c: char) -> bool 
+fn is_chinese(c: char) -> bool
 {
   match c {
     // CJK Unified Ideographs (The main block)
@@ -20,7 +20,7 @@ fn is_chinese(c: char) -> bool
   }
 }
 
-enum MarkdownExt 
+enum MarkdownExt
 {
   ChineseChar(char)
 }
@@ -34,7 +34,7 @@ pub struct Transformer<'a>
   offset: usize,
 }
 
-struct MarkdownExtIter<'a> 
+struct MarkdownExtIter<'a>
 {
   text: Peekable<CharIndices<'a>>,
   escaping: bool,
@@ -52,9 +52,9 @@ impl<'a> Iterator for MarkdownExtIter<'a>
 {
   type Item = (MarkdownExt, Range<usize>);
 
-  fn next(&mut self) -> Option<Self::Item> 
+  fn next(&mut self) -> Option<Self::Item>
   {
-    while let Some((i, c)) = self.text.next() 
+    while let Some((i, c)) = self.text.next()
     {
       if self.escaping
       {
@@ -62,7 +62,7 @@ impl<'a> Iterator for MarkdownExtIter<'a>
         continue;
       }
 
-      match c 
+      match c
       {
         '\\' => {
           self.escaping = true;
@@ -94,13 +94,13 @@ impl<'a> Transformer<'a>
     }
   }
 
-  pub fn transform_markdown(&self, chinese_chars: &mut HashSet<char>, raw_md: &str) -> String 
+  pub fn transform_markdown(&self, chinese_chars: &mut HashSet<char>, raw_md: &str) -> String
   {
     let parser = Parser::new_ext(raw_md, Options::all()).into_offset_iter();
     let transformed = parser.flat_map(|(event, range)| match event {
         Event::Text(_) => {
           match self.text(chinese_chars, &raw_md[range]) {
-            None => 
+            None =>
               Either::Left(std::iter::once(event)),
             Some(vec) =>
               Either::Right(vec.into_iter())
@@ -128,7 +128,7 @@ impl<'a> Transformer<'a>
     html_output
   }
 
-  fn text(&self, chinese_chars: &mut HashSet<char>, text: &str) -> Option<Vec<Event<'static>>> 
+  fn text(&self, chinese_chars: &mut HashSet<char>, text: &str) -> Option<Vec<Event<'static>>>
   {
     let mut ret_vec = Vec::new();
     let mut start = 0;
@@ -149,35 +149,39 @@ impl<'a> Transformer<'a>
 
     for (ext, range) in MarkdownExtIter::new(text)
     {
-      match ext 
+      match ext
       {
-        MarkdownExt::ChineseChar(chr) => 
+        MarkdownExt::ChineseChar(chr) =>
         {
           chinese_chars.insert(chr);
 
           let mut tmp = [0u8; 4];
           let char_string = chr.encode_utf8(&mut tmp);
+          let cls = format!("u{}", chr as u32);
           match self.db.query_page(&char_string)
           {
             Some(PageOrRef::Page(page)) => {
               advance!(range);
 
               let name =
-                if let Some(romanization) = &page.romanization 
-                  { format!("<ruby>{}<rp>{}</rp></ruby>", chr, romanization) }
+                if let Some(romanization) = &page.romanization
+                  { format!("<ruby lang=\"zh-Hant\">{}<rp>{}</rp></ruby>", chr, romanization) }
                 else
                   { char_string.to_owned() };
 
               let content = match page.title.get(self.lang) {
                   Some(v) => {
                     let location = absolute_adress_of_page(page, self.lang);
-                    (html! { a href={(location)} data-tooltip={(v)} { (PreEscaped(name)) } }).into_string()
+                    (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) } }).into_string()
                   }
                   _ => name
                 };
               ret_vec.push(Event::InlineHtml(CowStr::Boxed(content.into_boxed_str())))
             }
-            _ => {}
+            _ => {
+              advance!(range);
+              ret_vec.push(Event::InlineHtml(CowStr::Boxed(format!("<span lang=\"zh-Hant\" class=\"zh-elt {}\">{}</span>", cls, char_string).into_boxed_str())))
+            }
           }
         }
       }
@@ -210,9 +214,9 @@ impl<'a> Transformer<'a>
           return None;
         }
         PageOrRef::Page(page) => {
-          let title = if has_pothole && title.len() > 0 { 
-            title.clone() 
-          } else { 
+          let title = if has_pothole && title.len() > 0 {
+            title.clone()
+          } else {
             if let Some(title) = page.title.get(self.lang) {
               title.to_owned().into()
             } else {
@@ -225,14 +229,14 @@ impl<'a> Transformer<'a>
             link_type: LinkType::Inline,
             dest_url: absolute_adress_of_page(page, self.lang).into(),
             title,
-            id: id.clone() 
+            id: id.clone()
           }));
         }
       }
     } else {
       error!("{}: Could not find reference to {}", self.mk_pos(range), dest_url);
     }
-    
+
     None
   }
 }

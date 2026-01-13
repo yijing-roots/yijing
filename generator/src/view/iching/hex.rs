@@ -27,8 +27,8 @@ fn msl(ctx: &mut Ctx, db: &DB, msl: &MultiSourceLang, path: &str) -> Markup
       dl {
         @for (source, text) in msl.sources.to_vec()
         {
-          dt { cite title=(source.description(ctx)) { (mkdwn(ctx, db, source.alias(), &format!("{}.sources.source", path))) } }
-          dd lang="zh-Hant" translate="no" { pre { (mkdwn(ctx, db, text, &format!("{}.sources.text", path))) } }
+          dt { cite data-tooltip=(source.description(ctx)) { (source.alias()) } }
+          dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
         }
       }
     }
@@ -60,6 +60,14 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
     @if let Some(seq) = &page.seq
     {
       h1.hexagram { (seq.utf) }
+      dl.seq {
+        dt { cite data-tooltip="King Wen" { "wen" } }
+        dd { (seq.kingwen) }
+        dt { cite data-tooltip="Fu Xi" { "fu xi" } }
+        dd { (seq.fuxi) }
+        dt { cite data-tooltip="Mawangdui" { "mw" } }
+        dd { (seq.mawangdui) }
+      }
     }
     @if let Some(name) = &page.name
     {

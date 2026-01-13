@@ -54,6 +54,7 @@
   /* --text-h1: clamp(2.50rem, 5vw + 1.5rem, 4.50rem); */
   --text-size: 2.25rem;
   --text-small: 1.75rem;
+  --text-vsmall: 1.00rem;
   --heading-size: 2.75rem;
   --min-margin: 3rem;
 }
@@ -63,8 +64,16 @@
   :root {
     --text-size: 1.50rem;
     --text-small: 1.15rem;
+    --text-vsmall: 0.75rem;
     --heading-size: 2.00rem;
     --min-margin: 3rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .zh-elt {
+    font-size: 135% !important;
+    line-height: 1;
   }
 }
 
@@ -310,8 +319,15 @@ sup.footnote-reference a {
 
 rp {
   display: ruby-text;
-  font-size: 45%;
+  font-size: 35%;
   margin-top: 0.5rem;
+
+  top: -1.3em;
+  overflow: visible;
+  position: absolute;
+  left: 0;
+  right: 0;
+  text-align: center;
 
   /* do not allow selection to make it easy to copy&paste the chinese characters */
   -webkit-user-select: none;
@@ -323,14 +339,6 @@ rp {
 a:has(> ruby:only-child) {
   color: var(--color);
   text-decoration: dotted underline;
-}
-
-rp::before {
-  content: "(";
-}
-
-rp::after {
-  content: ")";
 }
 
 /** tooltip */
@@ -346,7 +354,9 @@ a[data-tooltip] {
   position: absolute;
   bottom: 50%;
 
-  max-width: 60vw;
+  max-width: 80vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
 
   background-color: #333;
   color: #fff;
@@ -354,6 +364,8 @@ a[data-tooltip] {
   border-radius: 4px;
   white-space: nowrap;
   font-size: var(--text-small);
+
+  z-index: 1000;
 
   /* hidden */
   opacity: 0;
@@ -398,7 +410,28 @@ a[data-tooltip] {
 
 h1.hexagram {
   font-size: 400px;
-  height: 95vh;
+  line-height: 1;
+}
+
+dl.seq {
+  height: 75vh;
+  text-align: center;
+}
+
+dl.seq dt {
+  font-size: var(--text-vsmall);
+  display: inline;
+}
+
+dl.seq dd {
+  display: inline;
+  margin-left: 0.5rem;
+  margin-right: 2rem;
+}
+
+h1.hexagram {
+  font-size: 400px;
+  margin: 0;
 }
 
 h1.chinese {
@@ -413,6 +446,11 @@ h1.chinese {
   /* text-align: center; */
   margin-left: 5rem;
   color: var(--half-color);
+  margin-bottom: 0.5rem;
+}
+
+.translation blockquote p {
+  margin-bottom: 0.5rem;
 }
 
 .translation figcaption {
@@ -421,4 +459,40 @@ h1.chinese {
 
 .translation blockquote a:has(> ruby:only-child) {
   color: var(--half-color);
+}
+
+.sources dt {
+  position: absolute;
+  color: var(--half-color);
+  font-size: var(--text-small);
+}
+
+.sources dd:has(p + p) {
+  margin-bottom: 4rem;
+}
+
+.sources dd {
+  margin-left: 5rem;
+}
+
+.sources dt p {
+  margin: 0;
+  margin-top: auto;
+}
+
+.translation {
+  margin-top: 4em;
+}
+
+.zh-elt {
+  transition: all 0.3s ease;
+  font-size: 115%;
+}
+
+.has-zh-selected .zh-elt {
+  color: var(--half-color);
+}
+
+.has-zh-selected .zh-elt.zh-selected {
+  color: var(--color);
 }
