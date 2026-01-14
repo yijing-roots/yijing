@@ -37,12 +37,44 @@ if (isTouchDevice)
   elt.classList.add('link-data');
   caption = document.body.insertAdjacentElement('beforeend', elt);
 
-  const textNode = document.createTextNode("");
+  const textNode = document.createElement("p");
   captionText = caption.appendChild(textNode);
 
   const a = document.createElement('a');
   a.textContent = '>>';
   captionLink = caption.appendChild(a);
+}
+
+function handleTooltip(ev)
+{
+  const a = ev.target.closest('a');
+  const tooltip = ev.target.closest('[data-tooltip]');
+  if (isTouchDevice && ev.type === 'touchend' && ((a && a.href) || tooltip))
+  {
+    // prevent the a click on the first time
+    ev.preventDefault();
+
+    if (caption)
+    {
+      caption.classList.add('active');
+      if (tooltip)
+      {
+        captionText.textContent = tooltip.dataset.tooltip;
+      } else {
+        captionText.textContent = ev.target.textContent;
+      }
+
+      if (a)
+      {
+        captionLink.href = a.href;
+        captionLink.style.display = 'block';
+      } else {
+        captionLink.style.display = 'none';
+      }
+    }
+  } else if (caption && !ev.target.closest('caption.link-data')) {
+    caption.classList.remove('active');
+  }
 }
 
 function handleZhHover(ev)
@@ -55,10 +87,7 @@ function handleZhHover(ev)
       item.classList.remove("zh-selected");
     });
 
-    if (caption && !ev.target.closest('caption.link-data'))
-    {
-      caption.classList.remove('active');
-    }
+    handleTooltip(ev);
     return;
   };
 
@@ -71,21 +100,7 @@ function handleZhHover(ev)
   {
     if (isTouchDevice && ev.type === 'touchend' && el.href)
     {
-      // prevent the a click on the first time
-      ev.preventDefault();
-
-      if (caption)
-      {
-        caption.classList.add('active');
-        if (el.dataset.tooltip)
-        {
-          captionText.nodeValue = el.dataset.tooltip;
-        } else {
-          captionText.nodeValue = el.textContent;
-        }
-
-        captionLink.href = el.href;
-      }
+      handleTooltip(ev);
     } else if (caption && !ev.target.closest('caption.link-data')) {
       caption.classList.remove('active');
     }

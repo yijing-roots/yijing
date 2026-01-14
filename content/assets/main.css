@@ -42,10 +42,10 @@
 }
 
 @font-face {
-  font-family: 'Noto Sans Hexagrams';
+  font-family: 'Deja Vu Hexagrams';
   font-style: normal;
   font-weight: 500;
-  src: url('./NotoSansSymbols2_hexagrams.woff2') format('woff2');
+  src: url('./DejaVuSans_hexagrams.woff2') format('woff2');
 }
 
 :root {
@@ -140,7 +140,7 @@ body {
   background-color: var(--bg-color);
   color: var(--color);
   line-height: 1.65;
-  font-family: 'JetBrainsMono', 'LXGW WenKai TC', 'Noto Sans Hexagrams';
+  font-family: 'JetBrainsMono', 'LXGW WenKai TC', 'Deja Vu Hexagrams';
   font-size: var(--text-size);
 }
 
@@ -151,7 +151,7 @@ h4,
 h5,
 h6 {
   margin-top: var(--min-margin);
-  font-family: 'Crimson Pro', 'LXGW WenKai TC', 'Noto Sans Hexagrams';
+  font-family: 'Crimson Pro', 'LXGW WenKai TC', 'Deja Vu Hexagrams';
   font-weight: 800;
 }
 
@@ -398,8 +398,7 @@ a:has(> ruby:only-child) {
   transform: translateX(0);
 }
 
-[data-tooltip]:hover::after,
-[data-tooltip]:focus::after {
+[data-tooltip]:hover::after {
   opacity: 1;
   visibility: visible;
 }
@@ -429,9 +428,9 @@ dl.seq dd {
 
 h1.hexagram {
   font-size: 400px;
-  line-height: 0.75;
+  line-height: 1.05;
   margin: 0;
-  margin-top: 25vh;
+  margin-top: 15vh;
 }
 
 h1.chinese {
@@ -482,10 +481,12 @@ h1.chinese {
 
 .has-zh-selected .zh-elt {
   color: var(--half-color);
+  /* filter: blur(1px); */
 }
 
 .has-zh-selected .zh-elt.zh-selected {
   color: var(--color);
+  /* filter: none; */
 }
 
 caption.link-data {
@@ -500,13 +501,23 @@ caption.link-data {
   background-color: #333;
   color: #fff;
   padding: 2rem;
+  padding-right: 4.5rem;
   border-radius: 4px;
   white-space: nowrap;
   font-size: var(--text-small);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 10vh;
 }
 
 caption.link-data.active {
   visibility: visible !important;
+}
+
+caption.link-data p {
+  margin: 0;
 }
 
 caption.link-data a {
