@@ -26,6 +26,12 @@ pub struct Translations
   pub ma_desc: &'static str,
   pub suggested_desc: &'static str,
 
+  // sequences
+  pub seq_title: &'static str,
+  pub seq_kingwen: &'static str,
+  pub seq_fuxi: &'static str,
+  pub seq_mw: &'static str,
+
   // translations
   pub transl_or: &'static str,
 }
@@ -42,13 +48,18 @@ impl Translations
       received: "Clássico",
       suggested: "Sugestão",
       received_desc: "Versão clássica do texto",
-      mw_desc: "Manuscritos de Mǎwángduī (马王堆帛书 - 168 AEC)",
-      sh_desc: "Manuscrito do Museu de Shanghai Museum (上博楚簡 - c. 300 AEC)",
+      mw_desc: "Manuscritos de Mǎwángduī (168 AEC - 马王堆帛书 )",
+      sh_desc: "Manuscrito do Museu de Shanghai (c. 300 AEC - 上博楚簡)",
       tsi_desc: "Tsinghua Bie Gua (c. 300 AEC)",
       wj_desc: "Wangjiatai Gui Cang (c. 228 AEC)",
-      fu_desc: "Manuscrito de Fuyang Zhou Yi (Dinastia Han 阜阳汉简 - c. 165 AEC)",
-      ma_desc: "Ma Guohan Gui Cang (馬國翰 - 1794-1857)",
+      fu_desc: "Manuscrito de Fuyang Zhou Yi (c. 165 AEC - Dinastia Han 阜阳汉简)",
+      ma_desc: "Ma Guohan Gui Cang (1794-1857 - 馬國翰)",
       suggested_desc: "Sugestão",
+
+      seq_title: "Sequência",
+      seq_kingwen: "Sequência do Rei Wen (clássica)",
+      seq_fuxi: "Sequência do Fu Xi (binária)",
+      seq_mw: "Sequência de Mǎwángduī",
 
       transl_or: "ou",
     }
@@ -64,13 +75,18 @@ impl Translations
       received: "Received",
       suggested: "Suggested",
       received_desc: "Clássico",
-      mw_desc: "Mǎwángduī Manuscripts (马王堆帛书 - 168 BCE)",
-      sh_desc: "Shanghai Museum Manuscript (上博楚簡 - c. 300 BCE)",
+      mw_desc: "Mǎwángduī Manuscripts (168 BCE - 马王堆帛书 )",
+      sh_desc: "Shanghai Museum Manuscript (c. 300 BCE - 上博楚簡 )",
       tsi_desc: "Tsinghua Bie Gua (c. 300 BCE)",
       wj_desc: "Wangjiatai Gui Cang (c. 228 BCE)",
-      fu_desc: "Fuyang Zhou Yi Manuscript (Han Dynasty 阜阳汉简 - c. 165 BCE)",
-      ma_desc: "Ma Guohan Gui Cang (馬國翰 - 1794-1857)",
+      fu_desc: "Fuyang Zhou Yi Manuscript (c. 165 BCE - Han Dynasty 阜阳汉简)",
+      ma_desc: "Ma Guohan Gui Cang (1794-1857 - 馬國翰)",
       suggested_desc: "Suggestion",
+
+      seq_title: "Sequence",
+      seq_kingwen: "King Wen Sequence (classic)",
+      seq_fuxi: "Fu Xi Sequence (binary)",
+      seq_mw: "Mǎwángduī Sequence",
 
       transl_or: "or",
     }

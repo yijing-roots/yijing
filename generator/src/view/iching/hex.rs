@@ -61,12 +61,12 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
     {
       h1.hexagram { (seq.utf) }
       dl.seq {
-        dt { cite data-tooltip="King Wen" { "wen" } }
-        dd { (seq.kingwen) }
-        dt { cite data-tooltip="Fu Xi" { "fu xi" } }
-        dd { (seq.fuxi) }
-        dt { cite data-tooltip="Mawangdui" { "mw" } }
-        dd { (seq.mawangdui) }
+        dt { cite data-tooltip=(ctx.t.seq_kingwen) { "wen" } }
+        dd { (format!("#{}",seq.kingwen)) }
+        dt { cite data-tooltip=(ctx.t.seq_fuxi) { "fu xi" } }
+        dd { (format!("#{}",seq.fuxi)) }
+        dt { cite data-tooltip=(ctx.t.seq_mw) { "mw" } }
+        dd { (format!("#{}",seq.mawangdui)) }
       }
     }
     @if let Some(name) = &page.name

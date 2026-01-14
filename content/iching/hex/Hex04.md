@@ -39,7 +39,7 @@ zhouyi: # judgement
       - - o: 蒙：亨
           t: "Encoberto: bênçãos"
         - o: 匪我求童蒙
-          t: O ego não é quem busca `[desvendar a]` cegueira encoberta,
+          t: O ego não é quem busca a cegueira encoberta,
         - o: 童蒙求我。
           t: A cegueira encoberta `[é o que]` busca o ego
         - o: 初筮告

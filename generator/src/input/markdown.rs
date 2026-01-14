@@ -157,7 +157,7 @@ impl<'a> Transformer<'a>
 
           let mut tmp = [0u8; 4];
           let char_string = chr.encode_utf8(&mut tmp);
-          let cls = format!("u{}", chr as u32);
+          let cls = format!("utf{}", chr as u32);
           match self.db.query_page(&char_string)
           {
             Some(PageOrRef::Page(page)) => {
@@ -205,7 +205,6 @@ impl<'a> Transformer<'a>
 
   fn wikilink<'b>(&self, range: Range<usize>, dest_url: &CowStr<'b>, title: &CowStr<'b>, id: &CowStr<'b>, has_pothole: bool) -> Option<Event<'b>>
   {
-    println!("dest_url {} title {} id {}", dest_url, title, id);
     if let Some(v) = self.db.query_page(dest_url.as_ref())
     {
       match v {
