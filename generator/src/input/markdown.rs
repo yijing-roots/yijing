@@ -1,9 +1,11 @@
 use itertools::Either;
-use pulldown_cmark::{CowStr, Event, LinkType, Options, Parser, Tag};
-use std::{collections::HashSet, iter::Peekable, ops::Range, str::CharIndices};
+use pulldown_cmark::{CowStr, Event, LinkType, Options, Parser, Tag, TagEnd};
+use std::{collections::HashSet, iter::{Once, Peekable}, mem::replace, ops::{AddAssign, Range}, str::CharIndices, vec};
 use maud::{PreEscaped, html};
 
 use crate::{db::{DB, PageOrRef}, error, model::Language, output::{FilePositionData, Pos}, utils::absolute_adress_of_page};
+
+type EitherOnceOrMulti<T> = Either<Once<T>, vec::IntoIter<T>>;
 
 fn is_chinese(c: char) -> bool
 {
@@ -22,7 +24,7 @@ fn is_chinese(c: char) -> bool
 
 enum MarkdownExt
 {
-  ChineseChar(char)
+  ChineseChar(char),
 }
 
 pub struct Transformer<'a>
@@ -97,7 +99,24 @@ impl<'a> Transformer<'a>
   pub fn transform_markdown(&self, chinese_chars: &mut HashSet<char>, raw_md: &str) -> String
   {
     let parser = Parser::new_ext(raw_md, Options::all()).into_offset_iter();
-    let transformed = parser.flat_map(|(event, range)| match event {
+    let mut ignore_until = None;
+    let transformed = parser.flat_map(|(event, range)| {
+      if let Some(to_ignore) = ignore_until
+      {
+        match event
+        {
+          Event::End(tag_end) =>
+            if tag_end == to_ignore
+            {
+              ignore_until = None;
+            }
+          _ => {
+            return Either::Right(Vec::new().into_iter());
+          }
+        }
+      }
+
+      match &event {
         Event::Text(_) => {
           match self.text(chinese_chars, &raw_md[range]) {
             None =>
@@ -113,14 +132,22 @@ impl<'a> Transformer<'a>
           title,
           id
         }) => {
-          if let Some(link) = self.wikilink(range.clone(), &dest_url, &title, &id, has_pothole)
+          if let Some((link, ignore)) = self.wikilink(range.clone(), &dest_url, &title, &id, *has_pothole)
           {
-            Either::Left(std::iter::once(link))
+            if ignore
+            {
+              ignore_until = Some(TagEnd::Link);
+            }
+
+            link
           } else {
+            error!("{}: invalid wikilink reference {}", self.mk_pos(range), dest_url);
             Either::Left(std::iter::once(Event::InlineHtml(("<a class=\"broken\">").into())))
           }
         }
+
         _ => Either::Left(std::iter::once(event)),
+      }
     });
 
     let mut html_output = String::new();
@@ -203,7 +230,7 @@ impl<'a> Transformer<'a>
     Pos::from_range(&self.path, (range.start + self.offset)..(range.end + self.offset), &self.fpos)
   }
 
-  fn wikilink<'b>(&self, range: Range<usize>, dest_url: &CowStr<'b>, title: &CowStr<'b>, id: &CowStr<'b>, has_pothole: bool) -> Option<Event<'b>>
+  fn wikilink<'b>(&self, range: Range<usize>, dest_url: &CowStr<'b>, title: &CowStr<'b>, id: &CowStr<'b>, has_pothole: bool) -> Option<(EitherOnceOrMulti<Event<'b>>, bool)>
   {
     if let Some(v) = self.db.query_page(dest_url.as_ref())
     {
@@ -213,23 +240,31 @@ impl<'a> Transformer<'a>
           return None;
         }
         PageOrRef::Page(page) => {
-          let title = if has_pothole && title.len() > 0 {
-            title.clone()
+          let (title, should_include_title) = if has_pothole && title.len() > 0 {
+            (title.clone(), false)
           } else {
             if let Some(title) = page.title.get(self.lang) {
-              title.to_owned().into()
+              (title.to_owned().into(), true)
             } else {
               error!("{}: Page {} is not available in language {}", self.mk_pos(range), dest_url, self.lang);
               return None;
             }
           };
-
-          return Some(Event::Start(Tag::Link {
+          let ev = Event::Start(Tag::Link {
             link_type: LinkType::Inline,
             dest_url: absolute_adress_of_page(page, self.lang).into(),
-            title,
+            title: title.clone(),
             id: id.clone()
-          }));
+          });
+
+          if let Some(img) = &page.inline_img
+          {
+            return Some((Either::Right(vec![ev, Event::InlineHtml(format!("<img class=\"inline-img\" src=\"{}\" />", img).into())].into_iter()), true));
+          } else if should_include_title {
+            return Some((Either::Right(vec![ev, Event::Text(title)].into_iter()), true))
+          } else {
+            return Some((Either::Left(std::iter::once(ev)), false));
+          }
         }
       }
     } else {
@@ -239,4 +274,3 @@ impl<'a> Transformer<'a>
     None
   }
 }
-

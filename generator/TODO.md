@@ -1,32 +1,38 @@
 ## initial structure
 * [x] initial structure
-* [-] choose renderer per directory (hex, chinese etc)
+* [x] choose renderer per directory (hex, chinese etc)
 * [ ] ref db
 * [x] 2 passes - first parse all
 * [x] wikilinks
 * [x] chinese autolink
 * [x] chinese font
 * [x] chinese characters used
+  * [ ] only build fonts if they have changed
 * [ ] delete when delete
 * [x] multilingual support
 
+## wikilinks
+* [x] implementation
+  * [x] replace reference with title
+
+## image chars
+* [x] image text
+  * [x] auto background + text invert
+  * [x] add inline
+
 ## chinese pages
+* [ ] initial layout
 * [ ] visual character evolution
 * [ ] import from dictionaries automatically
 * [x] .en / .pt-br for md
 
 ## hex pages
 * [ ] judgement, images, etc -> real name
-* [ ] multiple sources (compare)
-* [ ] chinese characters with tooltip -> multilingual-aware
-* [ ] text-only hexagram - trigrams
+* [x] multiple sources (compare)
+* [x] chinese characters with tooltip -> multilingual-aware
+* [x] text-only hexagram
+  * [ ] trigrams
+* [ ] separate notes/footnotes
 
 ## wiki pages
 * [ ] layout
-
-## bibtex support
-* [ ] should we?
-* [ ] add support
-
-## footnotes
-* [ ]

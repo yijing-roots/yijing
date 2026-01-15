@@ -31,13 +31,9 @@ fn build_db() -> anyhow::Result<DB>
       let parsed = matter.parse(&raw);
       if parsed.data.is_none()
       {
-        if Language::ALL.iter().any(|lang| entry.path().ends_with(&format!("{}.md", lang.as_str())))
-        {
-          // lang mds aren't required to have frontmatter
-          continue;
-        }
-          continue;
+        continue;
       }
+
       let json: serde_json::Value = parsed.data.unwrap().into();
 
       // Type-safe metadata
@@ -45,6 +41,7 @@ fn build_db() -> anyhow::Result<DB>
       let mut path = entry.into_path().strip_prefix("../content").unwrap().to_path_buf();
       path.set_extension("");
       db.add_page(&mut path, meta);
+    } else {
     }
   }
 

@@ -12,7 +12,8 @@ name:
     re: 蒙
     mw: 蒙
     sh: 尨
-    tsi: 𢛯 (忄 + 庞)
+    tsi: |
+      [[unk-char-mang]]
     fu: 蒙
     ma: 蒙
   translations:
@@ -39,7 +40,7 @@ zhouyi: # judgement
       - - o: 蒙：亨
           t: "Encoberto: bênçãos"
         - o: 匪我求童蒙
-          t: O ego não é quem busca a cegueira encoberta,
+          t: O ego não busca a cegueira encoberta,
         - o: 童蒙求我。
           t: A cegueira encoberta `[é o que]` busca o ego
         - o: 初筮告

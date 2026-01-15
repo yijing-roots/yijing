@@ -5,14 +5,14 @@ use std::collections::HashMap;
 
 #[derive(Default, Debug, Deserialize, PartialEq, Eq, Hash, Clone, Copy)]
 #[serde(rename_all = "kebab-case")] // This maps "pt-br" in YAML to PtBr in Rust
-pub enum Language 
+pub enum Language
 {
   #[default]
   En,
   PtBr,
 }
 
-impl Language 
+impl Language
 {
   pub const ALL: &[Language] = &[Language::En, Language::PtBr];
 
@@ -35,7 +35,7 @@ impl Language
 
 impl std::fmt::Display for Language
 {
-  fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result 
+  fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result
   {
     write!(f, "{}", self.as_str())
   }
@@ -43,17 +43,17 @@ impl std::fmt::Display for Language
 
 #[derive(Deserialize, Debug)]
 #[serde(untagged)]
-pub enum MultiLang 
+pub enum MultiLang
 {
   Single(String),
   Map(HashMap<Language, String>),
 }
 
-impl MultiLang 
+impl MultiLang
 {
   pub fn add(&mut self, lang: Language, str: String)
   {
-    match self 
+    match self
     {
       MultiLang::Single(s) => {
         let mut map = HashMap::new();
@@ -70,7 +70,7 @@ impl MultiLang
 
   pub fn replace_lang(&mut self, lang: Language)
   {
-    match self 
+    match self
     {
       MultiLang::Single(s) => {
         let mut map = HashMap::new();
@@ -85,7 +85,7 @@ impl MultiLang
 
   pub fn integrate(&mut self, mut other: Self)
   {
-    if self.is_single() 
+    if self.is_single()
     {
       if other.is_single()
       {
@@ -112,16 +112,16 @@ impl MultiLang
 
   pub fn is_single(&self) -> bool
   {
-    match self 
+    match self
     {
       MultiLang::Single(_) => true,
       _ => false
     }
   }
 
-  pub fn get(&self, lang: Language) -> Option<&str> 
+  pub fn get(&self, lang: Language) -> Option<&str>
   {
-    match self 
+    match self
     {
       MultiLang::Single(s) => Some(s),
       MultiLang::Map(map) => map.get(&lang).map(|s| s.as_str())
@@ -130,7 +130,7 @@ impl MultiLang
 }
 
 #[derive(Deserialize, Debug)]
-pub struct BasePage 
+pub struct BasePage
 {
   #[serde(skip_deserializing)]
   pub path: Vec<String>,
@@ -138,13 +138,15 @@ pub struct BasePage
   pub title: MultiLang,
   pub description: Option<MultiLang>,
   pub romanization: Option<String>,
+
+  pub inline_img: Option<String>,
 }
 
 impl BasePage
 {
   pub fn integrate(&mut self, added: BasePage, lang: Option<Language>)
   {
-    if let Some(v) = added.romanization 
+    if let Some(v) = added.romanization
     {
       if let Some(old) = &self.romanization
       {
@@ -163,13 +165,19 @@ impl BasePage
           .add(lang, description.get(lang).unwrap().to_owned());
       }
     }
+
+    if let Some(inline_img) = added.inline_img
+    {
+      assert!(self.inline_img.is_none());
+      self.inline_img = Some(inline_img);
+    }
   }
 }
 
 impl Default for BasePage
 {
-  fn default() -> Self 
+  fn default() -> Self
   {
-    Self { path: Default::default(), title: MultiLang::Single(String::new()), romanization: Default::default(), description: Default::default() }
+    Self { path: Default::default(), inline_img: None, title: MultiLang::Single(String::new()), romanization: Default::default(), description: Default::default() }
   }
 }

@@ -47,7 +47,7 @@ impl DB
     }
 
     buf.set_extension("");
-    if let Some(ext) = path.extension()
+    if let Some(ext) = buf.extension()
     {
       let lang_path = Language::from_str(ext.to_str().unwrap());
       if let Some(lang_path) = lang_path
