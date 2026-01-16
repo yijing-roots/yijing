@@ -14,6 +14,7 @@
 ## wikilinks
 * [x] implementation
   * [x] replace reference with title
+  * [ ] #internal-links support (see 無)
 
 ## image chars
 * [x] image text
@@ -25,6 +26,7 @@
 * [-] visual character evolution (not gonna do)
 * [-] import from dictionaries automatically (not gonna do)
 * [x] .en / .pt-br for md
+* [x] empty pages = just inline content
 
 ## hex pages
 * [ ] judgement, images, etc -> real name

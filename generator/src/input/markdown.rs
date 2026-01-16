@@ -163,7 +163,8 @@ impl<'a> Transformer<'a>
       Options::ENABLE_SMART_PUNCTUATION | Options::ENABLE_HEADING_ATTRIBUTES | Options::ENABLE_GFM | Options::ENABLE_SUPERSCRIPT |
       Options::ENABLE_SUBSCRIPT | Options::ENABLE_WIKILINKS).into_offset_iter();
     let mut ignore_until = None;
-    let transformed = parser.flat_map(|(event, range)| {
+    let mut is_cite = false;
+    let transformed = parser.flat_map(|(event, mut range)| {
       if let Some(to_ignore) = ignore_until
       {
         match event
@@ -180,10 +181,20 @@ impl<'a> Transformer<'a>
       }
 
       match &event {
-        Event::Text(_) => {
+        Event::Text(tx) => {
+          if is_cite
+          {
+            range.start += 1;
+          }
+
           match self.text(chinese_chars, &raw_md[range])  {
             None =>
-              Either::Left(std::iter::once(event)),
+              if is_cite {
+                Either::Left(std::iter::once(Event::Text(tx.trim_start_matches('^').to_owned().into())))
+              } else {
+                Either::Left(std::iter::once(event))
+              }
+
             Some(vec) => {
               Either::Right(vec.into_iter())
             }
@@ -208,6 +219,17 @@ impl<'a> Transformer<'a>
             error!("{}: invalid wikilink reference {}", self.mk_pos(range), dest_url);
             Either::Left(std::iter::once(Event::InlineHtml(("<a class=\"broken\">").into())))
           }
+        }
+
+        Event::Start(Tag::Link { title, ..}) if raw_md[range.start..range.end].contains("[^") => {
+          is_cite = true;
+          println!("is_cite");
+          Either::Right(vec![Event::InlineHtml("<cite>".into()), event].into_iter())
+        }
+
+        Event::End(TagEnd::Link) if is_cite => {
+          is_cite = false;
+          Either::Right(vec![event, Event::InlineHtml("</cite>".into())].into_iter())
         }
 
         _ => {
@@ -261,16 +283,26 @@ impl<'a> Transformer<'a>
             Some(PageOrRef::Page(page)) => {
               advance!(range);
 
-              let name =
-                if let Some(romanization) = &page.romanization
-                  { format!("<ruby lang=\"zh-Hant\">{}<rp>{}</rp></ruby>", chr, romanization) }
-                else
-                  { char_string.to_owned() };
+              let mut name =
+                if let Some(inline_img) = &page.inline_img {
+                  format!("<img class=\"inline-img\" src=\"{}\" />", inline_img)
+                } else {
+                  char_string.to_owned()
+                };
 
-              let content = match page.title.get(self.lang) {
-                  Some(v) => {
+              if let Some(pinyin) = &page.pinyin
+              {
+                name = format!("<ruby lang=\"zh-Hant\">{}<rp>{}</rp></ruby>", name, pinyin);
+              }
+
+              let content = match (page.is_empty, page.title.get(self.lang)) {
+                  (false, Some(v)) => {
                     let location = absolute_adress_of_page(page, self.lang);
                     (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) } }).into_string()
+                  }
+                  (true, Some(v)) => {
+                    let location = absolute_adress_of_page(page, self.lang);
+                    (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) } }).into_string()
                   }
                   _ => name
                 };

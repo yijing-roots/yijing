@@ -137,23 +137,26 @@ pub struct BasePage
 
   pub title: MultiLang,
   pub description: Option<MultiLang>,
-  pub romanization: Option<String>,
+  pub pinyin: Option<String>,
 
   pub inline_img: Option<String>,
+
+  #[serde(default)]
+  pub is_empty: bool,
 }
 
 impl BasePage
 {
   pub fn integrate(&mut self, added: BasePage, lang: Option<Language>)
   {
-    if let Some(v) = added.romanization
+    if let Some(v) = added.pinyin
     {
-      if let Some(old) = &self.romanization
+      if let Some(old) = &self.pinyin
       {
         assert_eq!(old, &v);
       }
 
-      self.romanization = Some(v);
+      self.pinyin = Some(v);
     }
 
     if let Some(lang) = lang
@@ -178,7 +181,7 @@ impl Default for BasePage
 {
   fn default() -> Self
   {
-    Self { path: Default::default(), inline_img: None, title: MultiLang::Single(String::new()), romanization: Default::default(), description: Default::default() }
+    Self { path: Default::default(), inline_img: None, title: MultiLang::Single(String::new()), pinyin: Default::default(), description: Default::default(), is_empty: false }
   }
 }
 

@@ -239,8 +239,10 @@ sup + sup {
 
 blockquote {
   display: block;
-  margin: 1.5em 0 1.5em 1em;
+  margin: 1.5em 0 1.5em 0;
   font-size: 90%;
+  border-left:aliceblue solid 1px;
+  padding-left: 1em;
 }
 
 blockquote cite {
@@ -526,7 +528,7 @@ caption.link-data a {
 }
 
 img.inline-img {
-  height: 1.5em;
+  height: 1.2em;
   width: auto;
   vertical-align: middle;
 }
@@ -559,4 +561,8 @@ a[href*=":"]::after {
 .dict figcaption {
   text-align: center;
   font-size: var(--text-small);
+}
+
+.dict h2 {
+  text-transform: lowercase;
 }

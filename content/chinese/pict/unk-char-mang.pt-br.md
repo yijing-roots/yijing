@@ -1,6 +1,6 @@
 ---
 title: Caractere desconhecido (mang)
-romanization: mang
+pinyin: mang
 inline_img: "/chinese/pict/unk-char-mang-wbg.png"
 ---
 
