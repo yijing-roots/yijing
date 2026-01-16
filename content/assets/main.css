@@ -567,3 +567,11 @@ a[href*=":"]::after {
 .dict h2 {
   text-transform: lowercase;
 }
+
+.footnote-definition {
+  font-size: var(--text-small);
+}
+
+.dict h1 {
+  text-transform: none;
+}

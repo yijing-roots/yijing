@@ -27,6 +27,8 @@ enum MarkdownExt
   ChineseChar(char),
   NormalChar(char),
   Div(String),
+  CiteStart,
+  CiteEnd,
 }
 
 pub struct Transformer<'a>
@@ -45,13 +47,15 @@ struct MarkdownExtIter<'a>
   text: Peekable<CharIndices<'a>>,
   escaping: bool,
   last_pos: usize,
+  in_cite: bool,
+  first_char_in_line: bool,
 }
 
 impl<'a> MarkdownExtIter<'a>
 {
   pub fn new(text: &'a str ) -> Self
   {
-    MarkdownExtIter { text: text.char_indices().peekable(), escaping: false, last_pos: 0 }
+    MarkdownExtIter { text: text.char_indices().peekable(), escaping: false, last_pos: 0, in_cite: false, first_char_in_line: true }
   }
 }
 
@@ -90,6 +94,13 @@ impl<'a> MarkdownExtIter<'a>
   {
     self.text.next().map(|(pos, chr)| {
       self.last_pos = pos + chr.len_utf8();
+      if chr == '\n' || chr == '\r'
+      {
+        self.first_char_in_line = true;
+      } else if self.first_char_in_line && !chr.is_whitespace() {
+        self.first_char_in_line = false;
+      }
+
       (pos, chr)
     })
   }
@@ -101,21 +112,39 @@ impl<'a> Iterator for MarkdownExtIter<'a>
 
   fn next(&mut self) -> Option<Self::Item>
   {
+    let was_first_char = self.first_char_in_line;
     while let Some((i, c)) = self.text_next()
     {
       if self.escaping
       {
         self.escaping = false;
-        continue;
+        return Some((MarkdownExt::NormalChar(c), i-1..i+c.len_utf8()));
+      }
+
+      if self.in_cite && self.first_char_in_line
+      {
+        self.in_cite = false;
+        return Some((MarkdownExt::CiteEnd, i..i));
       }
 
       match c
       {
-        '\\' => {
+        '\\' =>
+        {
           self.escaping = true;
         }
 
-        ':' if self.text.peek().map(|v| v.1 == ':') == Some(true) => {
+        '^' =>
+        {
+          if was_first_char && !self.in_cite
+          {
+            self.in_cite = true;
+            return Some((MarkdownExt::CiteStart, i..(i+1)));
+          }
+        }
+
+        ':' if self.text.peek().map(|v| v.1 == ':') == Some(true) =>
+        {
           self.text_next(); // consume second :
           if self.text.peek().map(|v| v.1 == ':') == Some(true)
           {
@@ -129,7 +158,8 @@ impl<'a> Iterator for MarkdownExtIter<'a>
           }
         }
 
-        _ => {
+        _ =>
+        {
           if is_chinese(c)
           {
             return Some((MarkdownExt::ChineseChar(c), i..i+c.len_utf8()))
@@ -162,6 +192,8 @@ impl<'a> Transformer<'a>
       Options::ENABLE_TABLES | Options::ENABLE_FOOTNOTES | Options::ENABLE_STRIKETHROUGH | Options::ENABLE_TASKLISTS |
       Options::ENABLE_SMART_PUNCTUATION | Options::ENABLE_HEADING_ATTRIBUTES | Options::ENABLE_GFM | Options::ENABLE_SUPERSCRIPT |
       Options::ENABLE_SUBSCRIPT | Options::ENABLE_WIKILINKS).into_offset_iter();
+
+    let mut next_heading = None;
     let mut ignore_until = None;
     let mut is_cite = false;
     let transformed = parser.flat_map(|(event, mut range)| {
@@ -181,24 +213,46 @@ impl<'a> Transformer<'a>
       }
 
       match &event {
+        Event::Start(Tag::Heading { id, .. }) => {
+          if id.is_none() {
+            next_heading = Some(event);
+            Either::Right(Vec::new().into_iter())
+          } else {
+            Either::Left(std::iter::once(event))
+          }
+        }
+
         Event::Text(tx) => {
           if is_cite
           {
             range.start += 1;
           }
 
-          match self.text(chinese_chars, &raw_md[range])  {
-            None =>
-              if is_cite {
-                Either::Left(std::iter::once(Event::Text(tx.trim_start_matches('^').to_owned().into())))
-              } else {
-                Either::Left(std::iter::once(event))
-              }
+          let mut events = Vec::new();
+          if let Some(Event::Start(Tag::Heading { level, classes, attrs , id: _id})) = std::mem::replace(&mut next_heading, None)
+          {
+            events.push(Event::Start(Tag::Heading { level, id: Some(CowStr::from(&raw_md[range.clone()])), classes, attrs }))
+          }
 
-            Some(vec) => {
-              Either::Right(vec.into_iter())
+          match self.text(chinese_chars, &raw_md[range])
+          {
+            None =>
+            {
+              if is_cite
+              {
+                events.push(Event::Text(tx.trim_start_matches('^').to_owned().into()));
+              } else {
+                events.push(event);
+              }
+            }
+
+            Some(mut vec) =>
+            {
+              events.append(&mut vec);
             }
           }
+
+          Either::Right(events.into_iter())
         }
 
         Event::Start(Tag::Link {
@@ -223,7 +277,6 @@ impl<'a> Transformer<'a>
 
         Event::Start(Tag::Link { title, ..}) if raw_md[range.start..range.end].contains("[^") => {
           is_cite = true;
-          println!("is_cite");
           Either::Right(vec![Event::InlineHtml("<cite>".into()), event].into_iter())
         }
 
@@ -341,6 +394,18 @@ impl<'a> Transformer<'a>
             self.div_stack.push((name, range.start));
           }
         }
+
+        MarkdownExt::CiteStart =>
+        {
+          advance!(range);
+          ret_vec.push(Event::InlineHtml(CowStr::from("<cite>")));
+        }
+
+        MarkdownExt::CiteEnd =>
+        {
+          advance!(range);
+          ret_vec.push(Event::InlineHtml(CowStr::from("</cite>")));
+        }
       }
     }
 
@@ -362,6 +427,22 @@ impl<'a> Transformer<'a>
 
   fn wikilink<'b>(&self, range: Range<usize>, dest_url: &CowStr<'b>, title: &CowStr<'b>, id: &CowStr<'b>, has_pothole: bool) -> Option<(EitherOnceOrMulti<Event<'b>>, bool)>
   {
+    if dest_url.starts_with('#')
+    {
+      let ev = Event::Start(Tag::Link {
+        link_type: LinkType::Inline,
+        dest_url: dest_url.clone(),
+        title: title.clone(),
+        id: id.clone()
+      });
+
+      return if has_pothole {
+        Some((Either::Left(std::iter::once(ev).into_iter()), false))
+      } else {
+        Some((Either::Right(vec![ev, Event::Text(dest_url[1..].to_owned().into())].into_iter()), true))
+      }
+    }
+
     if let Some(v) = self.db.query_page(dest_url.as_ref())
     {
       match v
