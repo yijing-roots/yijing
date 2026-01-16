@@ -12,7 +12,7 @@ pub struct Ctx
 pub struct Translations
 {
   pub lang: Language,
-  pub title: &'static str,
+  pub name: &'static str,
 
   // sources
   pub received: &'static str,
@@ -43,7 +43,7 @@ impl Translations
     Self {
       lang: Language::PtBr,
 
-      title: "Título",
+      name: "Nome",
 
       received: "Clássico",
       suggested: "Sugestão",
@@ -70,7 +70,7 @@ impl Translations
     Self {
       lang: Language::En,
 
-      title: "Title",
+      name: "Nome",
 
       received: "Received",
       suggested: "Suggested",

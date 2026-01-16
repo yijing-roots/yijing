@@ -181,3 +181,10 @@ impl Default for BasePage
     Self { path: Default::default(), inline_img: None, title: MultiLang::Single(String::new()), romanization: Default::default(), description: Default::default() }
   }
 }
+
+#[derive(Deserialize, Debug)]
+pub struct ChinesePage
+{
+  #[serde(flatten)]
+  pub base: BasePage,
+}

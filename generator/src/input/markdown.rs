@@ -1,6 +1,6 @@
 use itertools::Either;
 use pulldown_cmark::{CowStr, Event, LinkType, Options, Parser, Tag, TagEnd};
-use std::{collections::HashSet, iter::{Once, Peekable}, mem::replace, ops::{AddAssign, Range}, str::CharIndices, vec};
+use std::{collections::HashSet, iter::{Once, Peekable}, ops::Range, str::CharIndices, vec};
 use maud::{PreEscaped, html};
 
 use crate::{db::{DB, PageOrRef}, error, model::Language, output::{FilePositionData, Pos}, utils::absolute_adress_of_page};
@@ -25,6 +25,8 @@ fn is_chinese(c: char) -> bool
 enum MarkdownExt
 {
   ChineseChar(char),
+  NormalChar(char),
+  Div(String),
 }
 
 pub struct Transformer<'a>
@@ -34,19 +36,62 @@ pub struct Transformer<'a>
   fpos: FilePositionData,
   path: String,
   offset: usize,
+
+  div_stack: Vec<(&'static str, usize)>,
 }
 
 struct MarkdownExtIter<'a>
 {
   text: Peekable<CharIndices<'a>>,
   escaping: bool,
+  last_pos: usize,
 }
 
 impl<'a> MarkdownExtIter<'a>
 {
   pub fn new(text: &'a str ) -> Self
   {
-    MarkdownExtIter { text: text.char_indices().peekable(), escaping: false }
+    MarkdownExtIter { text: text.char_indices().peekable(), escaping: false, last_pos: 0 }
+  }
+}
+
+impl<'a> MarkdownExtIter<'a>
+{
+  fn next_name_or_linebreak(&mut self) -> Option<String>
+  {
+    let mut start = false;
+    let mut name = String::new();
+    while let Some((_, c)) = self.text_next()
+    {
+      if !start
+      {
+        if c == '\n'
+        {
+          return None;
+        }
+
+        if c.is_whitespace()
+        {
+          continue;
+        }
+
+        start = true;
+      } else if c.is_whitespace() {
+        break;
+      }
+
+      name.insert(name.len(), c);
+    }
+
+    Some(name)
+  }
+
+  fn text_next(&mut self) -> Option<(usize, char)>
+  {
+    self.text.next().map(|(pos, chr)| {
+      self.last_pos = pos + chr.len_utf8();
+      (pos, chr)
+    })
   }
 }
 
@@ -56,7 +101,7 @@ impl<'a> Iterator for MarkdownExtIter<'a>
 
   fn next(&mut self) -> Option<Self::Item>
   {
-    while let Some((i, c)) = self.text.next()
+    while let Some((i, c)) = self.text_next()
     {
       if self.escaping
       {
@@ -68,6 +113,20 @@ impl<'a> Iterator for MarkdownExtIter<'a>
       {
         '\\' => {
           self.escaping = true;
+        }
+
+        ':' if self.text.peek().map(|v| v.1 == ':') == Some(true) => {
+          self.text_next(); // consume second :
+          if self.text.peek().map(|v| v.1 == ':') == Some(true)
+          {
+            self.text_next();
+            // start parsing div
+            let name = self.next_name_or_linebreak();
+            return Some((MarkdownExt::Div(name.unwrap_or(String::new())), i..self.last_pos))
+          } else {
+            // consider it an escaped ::
+            return Some((MarkdownExt::NormalChar(':'), i..self.last_pos));
+          }
         }
 
         _ => {
@@ -92,13 +151,17 @@ impl<'a> Transformer<'a>
       lang,
       fpos: FilePositionData::from_contents(file_contents),
       path,
-      offset
+      offset,
+      div_stack: Vec::new(),
     }
   }
 
-  pub fn transform_markdown(&self, chinese_chars: &mut HashSet<char>, raw_md: &str) -> String
+  pub fn transform_markdown(&mut self, chinese_chars: &mut HashSet<char>, raw_md: &str) -> String
   {
-    let parser = Parser::new_ext(raw_md, Options::all()).into_offset_iter();
+    let parser = Parser::new_ext(raw_md,
+      Options::ENABLE_TABLES | Options::ENABLE_FOOTNOTES | Options::ENABLE_STRIKETHROUGH | Options::ENABLE_TASKLISTS |
+      Options::ENABLE_SMART_PUNCTUATION | Options::ENABLE_HEADING_ATTRIBUTES | Options::ENABLE_GFM | Options::ENABLE_SUPERSCRIPT |
+      Options::ENABLE_SUBSCRIPT | Options::ENABLE_WIKILINKS).into_offset_iter();
     let mut ignore_until = None;
     let transformed = parser.flat_map(|(event, range)| {
       if let Some(to_ignore) = ignore_until
@@ -118,11 +181,12 @@ impl<'a> Transformer<'a>
 
       match &event {
         Event::Text(_) => {
-          match self.text(chinese_chars, &raw_md[range]) {
+          match self.text(chinese_chars, &raw_md[range])  {
             None =>
               Either::Left(std::iter::once(event)),
-            Some(vec) =>
+            Some(vec) => {
               Either::Right(vec.into_iter())
+            }
           }
         }
 
@@ -146,16 +210,24 @@ impl<'a> Transformer<'a>
           }
         }
 
-        _ => Either::Left(std::iter::once(event)),
+        _ => {
+          Either::Left(std::iter::once(event))
+        }
       }
     });
 
     let mut html_output = String::new();
     pulldown_cmark::html::push_html(&mut html_output, transformed);
+
+    while let Some((name, pos)) = self.div_stack.pop()
+    {
+      error!("{}: unterminated {}", self.mk_pos(pos..raw_md.len()), name);
+    }
+
     html_output
   }
 
-  fn text(&self, chinese_chars: &mut HashSet<char>, text: &str) -> Option<Vec<Event<'static>>>
+  fn text(&mut self, chinese_chars: &mut HashSet<char>, text: &str) -> Option<Vec<Event<'static>>>
   {
     let mut ret_vec = Vec::new();
     let mut start = 0;
@@ -164,8 +236,7 @@ impl<'a> Transformer<'a>
       ($range:expr) => {
         if start != $range.start
         {
-          ret_vec.push(Event::Text(CowStr::Boxed(text[start..$range.start].to_string().into_boxed_str())));
-        }
+          ret_vec.push(Event::Text(CowStr::Boxed(text[start..$range.start].to_string().into_boxed_str()))); }
 
         #[allow(unused_assignments)]
         {
@@ -211,6 +282,33 @@ impl<'a> Transformer<'a>
             }
           }
         }
+
+        MarkdownExt::NormalChar(chr) =>
+        {
+          advance!(range);
+          ret_vec.push(Event::Text(CowStr::Boxed(chr.to_string().into_boxed_str())))
+        }
+
+        MarkdownExt::Div(name) =>
+        {
+          advance!(range);
+          if name.is_empty()
+          {
+            if let Some((divname, _)) = self.div_stack.pop()
+            {
+              ret_vec.push(Event::InlineHtml(CowStr::Boxed(format!("</{}>", divname).into_boxed_str())))
+            }
+          } else {
+            let name = match name.as_str() {
+              "caption" => "caption",
+              "figcaption" => "figcaption",
+              _ => "div"
+            };
+            ret_vec.push(Event::InlineHtml(CowStr::Boxed(format!("<{}>", name).into_boxed_str())));
+
+            self.div_stack.push((name, range.start));
+          }
+        }
       }
     }
 
@@ -234,7 +332,8 @@ impl<'a> Transformer<'a>
   {
     if let Some(v) = self.db.query_page(dest_url.as_ref())
     {
-      match v {
+      match v
+      {
         PageOrRef::Index(index) => {
           error!("{}: Ambiguous reference to {}: It can reference the following pages: {}", self.mk_pos(range), dest_url, index.join(", "));
           return None;

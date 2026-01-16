@@ -2,7 +2,7 @@ use maud::{DOCTYPE, Markup, html};
 
 use crate::ctx::Ctx;
 
-pub fn layout(title: &str, body: Markup, ctx: &Ctx) -> maud::Markup {
+pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx) -> maud::Markup {
     html! {
         (DOCTYPE)
         html lang= { (ctx.t.lang.as_str()) } {
@@ -18,7 +18,7 @@ pub fn layout(title: &str, body: Markup, ctx: &Ctx) -> maud::Markup {
                         ul { li { strong { "Yi Jing Study Group" } } }
                         ul { li { a href="/" { "Home" } } }
                     }
-                    article { (body) }
+                    article.(cls) { (body) }
                     script src="/assets/script.js" {}
                 }
             }

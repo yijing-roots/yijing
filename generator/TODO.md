@@ -21,9 +21,9 @@
   * [x] add inline
 
 ## chinese pages
-* [ ] initial layout
-* [ ] visual character evolution
-* [ ] import from dictionaries automatically
+* [x] initial layout
+* [-] visual character evolution (not gonna do)
+* [-] import from dictionaries automatically (not gonna do)
 * [x] .en / .pt-br for md
 
 ## hex pages
@@ -33,6 +33,8 @@
 * [x] text-only hexagram
   * [ ] trigrams
 * [ ] separate notes/footnotes
+* [ ] initial received text input
+* [ ] four virtues
 
 ## wiki pages
-* [ ] layout
+* [x] layout

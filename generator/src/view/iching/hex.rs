@@ -14,7 +14,7 @@ fn add_or(first: &mut bool, ctx: &Ctx) -> &'static str
 
 fn mkdwn(ctx: &mut Ctx, db: &DB, s: &str, path: &str) -> Markup
 {
-  let transformer = Transformer::new(db, ctx.t.lang, s, path.to_owned(), 0);
+  let mut transformer = Transformer::new(db, ctx.t.lang, s, path.to_owned(), 0);
   maud::PreEscaped(transformer.transform_markdown(&mut ctx.all_chars, s))
 }
 
@@ -68,11 +68,13 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
         dt { cite data-tooltip=(ctx.t.seq_mw) { "mw" } }
         dd { (format!("#{}",seq.mawangdui)) }
       }
+    } @else {
+      h1.line { (page.base.title.get(ctx.t.lang).unwrap()) }
     }
     @if let Some(name) = &page.name
     {
       h1.chinese { (name.sources.get_main()) }
-      h2 { (ctx.t.title) }
+      h2 { (ctx.t.name) }
 
       (msl(ctx, db, name, "name"))
     }

@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 25 Line 3
+  pt-br: Hexagrama 25 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re:
+      六三：无妄之災，或繫之牛，行人之得，邑人之災。
+tuanzhuan: # commentary
+  sources:
+    re:
+      行人得牛，邑人災也。
+---
+

@@ -5,8 +5,9 @@ use iching::ctx::Ctx;
 use iching::db::DB;
 use iching::input::markdown::Transformer;
 use iching::model::iching::hex::HexPage;
-use iching::model::{BasePage, Language};
+use iching::model::{BasePage, ChinesePage, Language};
 use iching::utils::relative_adress_of_page;
+use iching::view::chinese;
 use iching::view::iching::hex;
 use iching::view::main::layout;
 use itertools::Itertools;
@@ -98,20 +99,32 @@ fn build_site(db: &DB) -> anyhow::Result<()>
           let raw = fs::read_to_string(path)?;
           let parsed = matter.parse(&raw);
 
-          let body = if entry.path().iter().contains(&OsStr::new(&"hex"))
-          {
+          let (body, cls) = if entry.path().iter().contains(&OsStr::new(&"hex")) {
             let json: serde_json::Value = parsed.data.unwrap().into();
             let meta: HexPage = serde_path_to_error::deserialize(json)?;
-            hex::body(&mut ctx, db, &meta)
+            (hex::body(&mut ctx, db, &meta), "hex")
+          } else if entry.path().parent().map(|v| v.iter().last() == Some(&OsStr::new(&"chinese"))) == Some(true) {
+            let json: serde_json::Value = parsed.data.unwrap().into();
+            let meta: ChinesePage = serde_path_to_error::deserialize(json)?;
+
+            let mut transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
+            let html_body = transformer.transform_markdown(&mut ctx.all_chars, &parsed.content);
+            let mut name = entry.path().to_path_buf();
+            while name.extension().is_some()
+            {
+              name.set_extension("");
+            }
+
+            (chinese::body(&ctx, db, &meta, name.file_name().unwrap().to_str().unwrap(), html_body), "dict")
           } else {
             // Type-safe metadata
-            let transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
+            let mut transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
             let html_body = transformer.transform_markdown(&mut ctx.all_chars, &parsed.content);
-            PreEscaped(html_body)
+            (PreEscaped(html_body), "wiki")
           };
 
           // Render template
-          let final_html = layout(title, body, &ctx);
+          let final_html = layout(title, cls, body, &ctx);
 
           // Save to dist/
           let file_name = relative_adress_of_page(page, lang);
