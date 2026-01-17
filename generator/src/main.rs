@@ -3,14 +3,13 @@ use gray_matter::Matter;
 use gray_matter::engine::YAML;
 use iching::ctx::Ctx;
 use iching::db::DB;
-use iching::input::markdown::Transformer;
+use iching::input::markdown::{Document, Transformer};
 use iching::model::iching::hex::HexPage;
 use iching::model::{BasePage, ChinesePage, Language};
 use iching::utils::relative_adress_of_page;
 use iching::view::chinese;
 use iching::view::iching::hex;
 use iching::view::main::layout;
-use itertools::Itertools;
 use maud::PreEscaped;
 use notify::RecursiveMode;
 use std::collections::HashSet;
@@ -99,7 +98,7 @@ fn build_site(db: &DB) -> anyhow::Result<()>
           let raw = fs::read_to_string(path)?;
           let parsed = matter.parse(&raw);
 
-          let (body, cls) = if entry.path().iter().contains(&OsStr::new(&"hex")) {
+          let (body, cls) = if entry.path().iter().find(|v| v == &OsStr::new(&"hex")).is_some() {
             let json: serde_json::Value = parsed.data.unwrap().into();
             let meta: HexPage = serde_path_to_error::deserialize(json)?;
             (hex::body(&mut ctx, db, &meta), "hex")
@@ -108,7 +107,7 @@ fn build_site(db: &DB) -> anyhow::Result<()>
             let meta: ChinesePage = serde_path_to_error::deserialize(json)?;
 
             let mut transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
-            let html_body = transformer.transform_markdown(&mut ctx.all_chars, &parsed.content);
+            let html_body = transformer.transform_markdown(&mut Document::new(), &mut ctx.all_chars, &parsed.content);
             let mut name = entry.path().to_path_buf();
             while name.extension().is_some()
             {
@@ -119,7 +118,7 @@ fn build_site(db: &DB) -> anyhow::Result<()>
           } else {
             // Type-safe metadata
             let mut transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
-            let html_body = transformer.transform_markdown(&mut ctx.all_chars, &parsed.content);
+            let html_body = transformer.transform_markdown(&mut Document::new(), &mut ctx.all_chars, &parsed.content);
             (PreEscaped(html_body), "wiki")
           };
 

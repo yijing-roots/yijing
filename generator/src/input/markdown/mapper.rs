@@ -1,0 +1,564 @@
+use std::{collections::{HashSet, VecDeque}, ops::Range};
+use maud::{PreEscaped, html};
+use pulldown_cmark::{CowStr, Event, LinkType, OffsetIter, Tag, TagEnd};
+
+use crate::{db::PageOrRef, error, input::markdown::{Transformer, document::Document, ext::{MarkdownExt, MarkdownExtIter}}, utils::absolute_adress_of_page};
+
+pub struct MarkdownMapper<'a>
+{
+  deque: VecDeque<Event<'a>>,
+  div_stack: Vec<(&'static str, usize)>,
+
+  docs: &'a mut Document,
+  transformer: &'a Transformer<'a>,
+  offset_iter: OffsetIter<'a>,
+  chinese_chars: &'a mut HashSet<char>,
+  last_range: Range<usize>,
+
+  file_contents: &'a str,
+
+  is_cite: bool,
+}
+
+impl<'a> MarkdownMapper<'a>
+{
+  pub fn new(chinese_chars: &'a mut HashSet<char>, docs: &'a mut Document, transformer: &'a Transformer<'a>, offset_iter: OffsetIter<'a>, file_contents: &'a str) -> Self
+  {
+    Self {
+      deque: VecDeque::new(),
+      div_stack: Vec::new(),
+
+      docs,
+      transformer,
+      offset_iter,
+      chinese_chars,
+      last_range: 0..0,
+
+      file_contents,
+
+      is_cite: false
+    }
+  }
+
+  fn advance(&mut self)
+  {
+    if let Some((event, mut range)) = self.offset_iter.next() {
+      self.last_range = range.clone();
+
+      match &event {
+        Event::Start(Tag::Heading { id, level, classes, attrs }) => {
+          let deque_pos = self.deque.len();
+          if id.is_none() {
+            let mut cur_pos = self.deque.len();
+
+            // we are jumping the heading tag, so we need to insert them at deque_pos afterwards
+            self.advance();
+            while cur_pos < self.deque.len()
+            {
+              if let Event::End(TagEnd::Heading(heading_level)) = &self.deque[cur_pos]
+              {
+                if heading_level == level
+                {
+                  break;
+                }
+              }
+
+              cur_pos += 1;
+              if cur_pos >= self.deque.len()
+              {
+                self.advance();
+              }
+            }
+
+            self.deque.insert(deque_pos, Event::Start(Tag::Heading {
+              level: *level, id: Some(CowStr::from(&self.file_contents[range.start..self.last_range.end])), classes: classes.clone(), attrs: attrs.clone()
+            }));
+          } else {
+            self.deque.push_back(event);
+          }
+        }
+
+        Event::Text(tx) => {
+          if self.is_cite && tx.chars().next() == Some('^')
+          {
+            range.start += 1;
+          }
+
+          self.text(&self.file_contents[range]);
+          if self.deque.is_empty()
+          {
+            self.advance();
+          }
+        }
+
+        Event::Start(Tag::Link {
+          link_type: LinkType::WikiLink { has_pothole },
+          dest_url,
+          title,
+          id
+        }) => {
+          if !self.wikilink(range.clone(), &dest_url, &title, &id, *has_pothole)
+          {
+            error!("{}: invalid wikilink reference {}", self.transformer.mk_pos(range), dest_url);
+            self.deque.push_back(Event::InlineHtml("<a class=\"broken\">".into()));
+          }
+        }
+
+        Event::Start(Tag::Link { title, ..}) if !self.is_cite && self.file_contents[range.start..range.end].contains("[^") => {
+          self.is_cite = true;
+          self.deque.push_back(Event::InlineHtml("<cite>".into()));
+          self.deque.push_back(event);
+        }
+
+        Event::End(TagEnd::Link) if self.is_cite => {
+          self.is_cite = false;
+          self.deque.push_back(event);
+          self.deque.push_back(Event::InlineHtml("</cite>".into()));
+        }
+
+        _ => {
+          self.deque.push_back(event);
+        }
+      }
+    }
+  }
+
+  fn finalize(&mut self)
+  {
+    while let Some((name, pos)) = self.div_stack.pop()
+    {
+      error!("{}: unterminated {}", self.transformer.mk_pos_from(pos..), name);
+    }
+  }
+
+  fn consume_until_tag(&mut self, tag_end: TagEnd, keep_the_tag: bool)
+  {
+    let mut start = None;
+    while let Some((ev, range)) = self.offset_iter.next()
+    {
+      if start.is_none()
+      {
+        start = Some(range.start);
+      }
+
+      if let Event::End(cur_end) = &ev
+      {
+        if tag_end == *cur_end
+        {
+          // keep the tag
+          if keep_the_tag
+          {
+            self.deque.push_back(ev);
+          }
+
+          return;
+        }
+      }
+    }
+
+    error!("{}: could not find tag end {:?}", self.transformer.mk_pos_from(start.unwrap_or_default()..), tag_end);
+  }
+
+  fn text(&mut self, text: &'a str)
+  {
+    let mut start = 0;
+    macro_rules! advance
+    {
+      ($range:expr) => {
+        if start != $range.start
+        {
+          self.deque.push_back(Event::Text(CowStr::Boxed(text[start..$range.start].to_string().into_boxed_str())));
+        }
+
+        #[allow(unused_assignments)]
+        {
+          start = $range.end;
+        }
+      }
+    }
+
+    for (ext, range) in MarkdownExtIter::new(text)
+    {
+      advance!(range.clone());
+
+      match ext
+      {
+        MarkdownExt::ChineseChar(chr) =>
+        {
+          self.chinese_chars.insert(chr);
+
+          let mut tmp = [0u8; 4];
+          let char_string = chr.encode_utf8(&mut tmp);
+          let cls = format!("utf{}", chr as u32);
+          match self.transformer.db.query_page(&char_string)
+          {
+            Some(PageOrRef::Page(page)) => {
+
+              let mut name =
+                if let Some(inline_img) = &page.inline_img {
+                  format!("<img class=\"inline-img\" src=\"{}\" />", inline_img)
+                } else {
+                  char_string.to_owned()
+                };
+
+              if let Some(pinyin) = &page.pinyin
+              {
+                name = format!("<ruby lang=\"zh-Hant\">{}<rp>{}</rp></ruby>", name, pinyin);
+              }
+
+              let content = match (page.is_empty, page.title.get(self.transformer.lang)) {
+                  (false, Some(v)) => {
+                    let location = absolute_adress_of_page(page, self.transformer.lang);
+                    (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) } }).into_string()
+                  }
+                  (true, Some(v)) => {
+                    let location = absolute_adress_of_page(page, self.transformer.lang);
+                    (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) } }).into_string()
+                  }
+                  _ => name
+                };
+              self.deque.push_back(Event::InlineHtml(CowStr::Boxed(content.into_boxed_str())))
+            }
+            _ => {
+              self.deque.push_back(Event::InlineHtml(CowStr::Boxed(format!("<span lang=\"zh-Hant\" class=\"zh-elt {}\">{}</span>", cls, char_string).into_boxed_str())))
+            }
+          }
+        }
+
+        MarkdownExt::NormalChar(chr) =>
+        {
+          self.deque.push_back(Event::Text(CowStr::Boxed(chr.to_string().into_boxed_str())))
+        }
+
+        MarkdownExt::Div(cls) =>
+        {
+          if cls.is_empty()
+          {
+            if let Some((divname, _)) = self.div_stack.pop()
+            {
+              self.deque.push_back(Event::InlineHtml(CowStr::Boxed(format!("</{}>", divname).into_boxed_str())))
+            }
+          } else {
+            let mut use_cls = false;
+            let name = match cls.as_str() {
+              "caption" => "caption",
+              "figcaption" => "figcaption",
+              _ => {
+                use_cls = true;
+                "div"
+              }
+            };
+
+            if use_cls
+            {
+              self.deque.push_back(Event::InlineHtml(CowStr::Boxed(format!("<{} class=\"{}\">", name, cls).into_boxed_str())));
+            } else {
+              self.deque.push_back(Event::InlineHtml(CowStr::Boxed(format!("<{}>", name).into_boxed_str())));
+            }
+
+            self.div_stack.push((name, range.start));
+          }
+        }
+
+        MarkdownExt::CiteStart =>
+        {
+          self.deque.push_back(Event::InlineHtml(CowStr::from("<cite>")));
+        }
+
+        MarkdownExt::CiteEnd =>
+        {
+          self.deque.push_back(Event::InlineHtml(CowStr::from("</cite>")));
+        }
+      }
+    }
+
+    let last_range = text.len()..text.len()+1;
+    advance!(last_range);
+  }
+
+  #[must_use]
+  fn wikilink(&mut self, range: Range<usize>, dest_url: &CowStr<'a>, title: &CowStr<'a>, id: &CowStr<'a>, has_pothole: bool) -> bool
+  {
+    if dest_url.starts_with('#')
+    {
+      let ev = Event::Start(Tag::Link {
+        link_type: LinkType::Inline,
+        dest_url: dest_url.clone(),
+        title: title.clone(),
+        id: id.clone()
+      });
+
+      self.deque.push_back(ev);
+      if !has_pothole {
+        self.deque.push_back(Event::Text(dest_url[1..].to_owned().into()));
+        self.consume_until_tag(TagEnd::Link, true);
+      }
+
+      return true; // handled
+    }
+
+    if let Some(v) = self.transformer.db.query_page(dest_url.as_ref())
+    {
+      match v
+      {
+        PageOrRef::Index(index) => {
+          error!("{}: Ambiguous reference to {}: It can reference the following pages: {}", self.transformer.mk_pos(range), dest_url, index.join(", "));
+          return false; // did not handle
+        }
+        PageOrRef::Page(page) => {
+          let (title, should_include_title) = if has_pothole && title.len() > 0 {
+            (title.clone(), false)
+          } else {
+            if let Some(title) = page.title.get(self.transformer.lang) {
+              (title.to_owned().into(), true)
+            } else {
+              error!("{}: Page {} is not available in language {}", self.transformer.mk_pos(range), dest_url, self.transformer.lang);
+              return false;
+            }
+          };
+
+          if page.is_empty
+          {
+            self.consume_until_tag(TagEnd::Link, false);
+            self.deque.push_back(Event::Text(title));
+            return true;
+          }
+
+          let ev = Event::Start(Tag::Link {
+            link_type: LinkType::Inline,
+            dest_url: absolute_adress_of_page(page, self.transformer.lang).into(),
+            title: title.clone(),
+            id: id.clone()
+          });
+
+          self.deque.push_back(ev);
+          if let Some(img) = &page.inline_img
+          {
+            self.deque.push_back(Event::InlineHtml(format!("<img class=\"inline-img\" src=\"{}\" />", img).into()));
+            self.consume_until_tag(TagEnd::Link, true);
+          } else if should_include_title {
+            self.deque.push_back(Event::Text(title));
+            self.consume_until_tag(TagEnd::Link, true);
+          }
+
+          return true;
+        }
+      }
+    } else {
+      error!("{}: Could not find reference to {}", self.transformer.mk_pos(range), dest_url);
+
+      return false;
+    }
+  }
+}
+
+impl<'a> Iterator for MarkdownMapper<'a>
+{
+  type Item = Event<'a>;
+
+  fn next(&mut self) -> Option<Self::Item>
+  {
+    let popped = self.deque.pop_front();
+    if popped.is_some()
+    {
+      return popped
+    }
+
+    self.advance();
+    let popped = self.deque.pop_front();
+    if popped.is_some()
+    {
+      return popped;
+    }
+
+    self.finalize();
+    None
+  }
+}
+
+#[cfg(test)]
+mod tests
+{
+  use std::path::PathBuf;
+
+use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
+
+  use crate::{db::DB, input::markdown::{Document, Transformer, mapper::MarkdownMapper}, model::BasePage, output::assert_no_error};
+
+  macro_rules! do_with_mapper
+  {
+    ($text:expr, $name: ident, $inner:block) => {
+      let mut chinese_chars = std::collections::HashSet::new();
+      let mut docs = Document::new();
+      let db = DB::new();
+      let transformer = Transformer::new(&db, crate::model::Language::En, $text, "test".to_owned(), 0);
+      let mut $name = MarkdownMapper::new(
+        &mut chinese_chars,
+        &mut docs,
+        &transformer,
+        Parser::new_ext($text,
+          Options::ENABLE_TABLES | Options::ENABLE_FOOTNOTES | Options::ENABLE_STRIKETHROUGH | Options::ENABLE_TASKLISTS |
+          Options::ENABLE_SMART_PUNCTUATION | Options::ENABLE_HEADING_ATTRIBUTES | Options::ENABLE_GFM | Options::ENABLE_SUPERSCRIPT |
+          Options::ENABLE_SUBSCRIPT | Options::ENABLE_WIKILINKS).into_offset_iter(),
+        $text
+      );
+
+      $inner
+    }
+  }
+
+  macro_rules! do_with_mapper_nodb
+  {
+    ($text:expr, $name: ident, $db: ident, $inner:block) => {
+      let mut chinese_chars = std::collections::HashSet::new();
+      let mut docs = Document::new();
+      let transformer = Transformer::new(&$db, crate::model::Language::En, $text, "test".to_owned(), 0);
+      let mut $name = MarkdownMapper::new(
+        &mut chinese_chars,
+        &mut docs,
+        &transformer,
+        Parser::new_ext($text,
+          Options::ENABLE_TABLES | Options::ENABLE_FOOTNOTES | Options::ENABLE_STRIKETHROUGH | Options::ENABLE_TASKLISTS |
+          Options::ENABLE_SMART_PUNCTUATION | Options::ENABLE_HEADING_ATTRIBUTES | Options::ENABLE_GFM | Options::ENABLE_SUPERSCRIPT |
+          Options::ENABLE_SUBSCRIPT | Options::ENABLE_WIKILINKS).into_offset_iter(),
+        $text
+      );
+
+      $inner
+    }
+  }
+
+  #[test]
+  fn simple_text()
+  {
+    do_with_mapper!("hello", mapper, {
+      assert_eq!(mapper.next(), Some(Event::Start(Tag::Paragraph)));
+      assert_eq!(mapper.next(), Some(Event::Text("hello".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Paragraph)));
+      assert_eq!(mapper.next(), None);
+      assert_no_error();
+    });
+  }
+
+  #[test]
+  fn div()
+  {
+    do_with_mapper!("::: hello\nyay\n:::", mapper, {
+      assert_eq!(mapper.next(), Some(Event::Start(Tag::Paragraph)));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("<div class=\"hello\">".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::Text("yay".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("</div>".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Paragraph)));
+      assert_eq!(mapper.next(), None);
+      assert_no_error();
+    });
+
+    do_with_mapper!("before\n::: hello\nyay\n:::\nafter", mapper, {
+      assert_eq!(mapper.next(), Some(Event::Start(Tag::Paragraph)));
+      assert_eq!(mapper.next(), Some(Event::Text("before".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("<div class=\"hello\">".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::Text("yay".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("</div>".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::Text("after".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Paragraph)));
+      assert_eq!(mapper.next(), None);
+      assert_no_error();
+    });
+  }
+
+  #[test]
+  fn div_bug()
+  {
+    do_with_mapper!("before\n::: figcaption\ntesting [^cite inside](https://example.com)\n:::\nafter", mapper, {
+      assert_eq!(mapper.next(), Some(Event::Start(Tag::Paragraph)));
+      assert_eq!(mapper.next(), Some(Event::Text("before".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("<figcaption>".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::Text("testing ".into())));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("<cite>".into())));
+      assert_eq!(mapper.next(), Some(Event::Start(Tag::Link {
+        link_type: pulldown_cmark::LinkType::Inline,
+        dest_url: "https://example.com".into(),
+        title: "".into(),
+        id: "".into()
+      })));
+      assert_eq!(mapper.next(), Some(Event::Text("cite inside".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Link)));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("</cite>".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("</figcaption>".into())));
+      assert_eq!(mapper.next(), Some(Event::SoftBreak));
+      assert_eq!(mapper.next(), Some(Event::Text("after".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Paragraph)));
+      assert_eq!(mapper.next(), None);
+      assert_no_error();
+    });
+  }
+
+  #[test]
+  fn wikilink()
+  {
+    let mut db = DB::new();
+    let mut page = BasePage::default();
+    page.title = crate::model::MultiLang::Single("some title".to_owned());
+    db.add_page(&mut PathBuf::from("page"), page);
+    db.on_populated_pages();
+
+    do_with_mapper_nodb!("a [[page]] b", mapper, db, {
+      assert_eq!(mapper.next(), Some(Event::Start(Tag::Paragraph)));
+      assert_eq!(mapper.next(), Some(Event::Text("a ".into())));
+      assert_eq!(mapper.next(), Some(Event::Start(Tag::Link {
+        link_type: pulldown_cmark::LinkType::Inline,
+        dest_url: "/en/page.html".into(),
+        title: "some title".into(),
+        id: "".into()
+      })));
+      assert_eq!(mapper.next(), Some(Event::Text("some title".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Link)));
+      assert_eq!(mapper.next(), Some(Event::Text(" b".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Paragraph)));
+      assert_eq!(mapper.next(), None);
+      assert_no_error();
+    });
+
+    do_with_mapper_nodb!("a [[unknown]] b", mapper, db, {
+      assert_eq!(mapper.next(), Some(Event::Start(Tag::Paragraph)));
+      assert_eq!(mapper.next(), Some(Event::Text("a ".into())));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("<a class=\"broken\">".into())));
+      assert_eq!(mapper.next(), Some(Event::Text("unknown".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Link)));
+      assert_eq!(mapper.next(), Some(Event::Text(" b".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Paragraph)));
+      assert_eq!(mapper.next(), None);
+      assert_no_error();
+    });
+  }
+
+  #[test]
+  fn wikilink_empty()
+  {
+    let mut db = DB::new();
+    let mut page = BasePage::default();
+    page.title = crate::model::MultiLang::Single("some title".to_owned());
+    page.is_empty = true;
+    db.add_page(&mut PathBuf::from("page"), page);
+    db.on_populated_pages();
+
+    do_with_mapper_nodb!("a [[page]] b", mapper, db, {
+      assert_eq!(mapper.next(), Some(Event::Start(Tag::Paragraph)));
+      assert_eq!(mapper.next(), Some(Event::Text("a ".into())));
+      assert_eq!(mapper.next(), Some(Event::Text("some title".into())));
+      assert_eq!(mapper.next(), Some(Event::Text(" b".into())));
+      assert_eq!(mapper.next(), Some(Event::End(TagEnd::Paragraph)));
+      assert_eq!(mapper.next(), None);
+      assert_no_error();
+    });
+  }
+}

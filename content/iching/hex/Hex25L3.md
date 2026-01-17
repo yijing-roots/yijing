@@ -12,4 +12,3 @@ tuanzhuan: # commentary
     re:
       行人得牛，邑人災也。
 ---
-

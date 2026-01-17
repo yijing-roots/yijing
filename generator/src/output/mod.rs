@@ -11,6 +11,23 @@ thread_local! {
     pub static TEST_ERROR_BUFFER: RefCell<Vec<u8>> = RefCell::new(Vec::new());
 }
 
+#[cfg(test)]
+pub fn assert_no_error()
+{
+  TEST_BUFFER.with(|buf| {
+    assert!(buf.borrow().is_empty());
+  })
+}
+
+#[cfg(test)]
+pub fn assert_errors()
+{
+  TEST_BUFFER.with(|buf| {
+    assert!(!buf.borrow().is_empty());
+    buf.borrow_mut().clear();
+  })
+}
+
 #[macro_export]
 #[cfg(not(test))]
 macro_rules! info {
@@ -48,9 +65,11 @@ macro_rules! error {
 macro_rules! error {
     ($($arg:tt)*) => ({
         // In test mode, we write to a thread-local buffer
+        let str = format!($($arg)*);
+        eprintln!("{}", str);
         crate::output::TEST_ERROR_BUFFER.with(|buf| {
             use std::io::Write;
-            writeln!(buf.borrow_mut(), $($arg)*).unwrap();
+            writeln!(buf.borrow_mut(), "{}", str).unwrap();
         });
     });
 }

@@ -1,5 +1,5 @@
 use maud::{html, Markup};
-use crate::{ctx::Ctx, db::DB, input::markdown::Transformer, model::iching::{MultiSourceLang, hex::HexPage}};
+use crate::{ctx::Ctx, db::DB, input::markdown::{Document, Transformer}, model::iching::{MultiSourceLang, hex::HexPage}};
 
 fn add_or(first: &mut bool, ctx: &Ctx) -> &'static str
 {
@@ -12,13 +12,13 @@ fn add_or(first: &mut bool, ctx: &Ctx) -> &'static str
   }
 }
 
-fn mkdwn(ctx: &mut Ctx, db: &DB, s: &str, path: &str) -> Markup
+fn mkdwn(ctx: &mut Ctx, db: &DB, docs: &mut Document, s: &str, path: &str) -> Markup
 {
   let mut transformer = Transformer::new(db, ctx.t.lang, s, path.to_owned(), 0);
-  maud::PreEscaped(transformer.transform_markdown(&mut ctx.all_chars, s))
+  maud::PreEscaped(transformer.transform_markdown(docs, &mut ctx.all_chars, s))
 }
 
-fn msl(ctx: &mut Ctx, db: &DB, msl: &MultiSourceLang, path: &str) -> Markup
+fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str) -> Markup
 {
   html!
   {
@@ -28,7 +28,7 @@ fn msl(ctx: &mut Ctx, db: &DB, msl: &MultiSourceLang, path: &str) -> Markup
         @for (source, text) in msl.sources.to_vec()
         {
           dt { cite data-tooltip=(source.description(ctx)) { (source.alias()) } }
-          dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
+          dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
         }
       }
     }
@@ -43,8 +43,8 @@ fn msl(ctx: &mut Ctx, db: &DB, msl: &MultiSourceLang, path: &str) -> Markup
           @for part in meaning
           {
             figure {
-              blockquote lang="zh-Hant" translate="no" { (mkdwn(ctx, db, &part.original, &format!("{}.translations.{}.{}.original", path, ctx.t.lang.as_str(), &part.original))) }
-              figcaption { (mkdwn(ctx, db, &format!("\n{}\n", part.translation), &format!("{}.translations.{}.{}.translation", path, ctx.t.lang.as_str(), &part.original))) }
+              blockquote lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &part.original, &format!("{}.translations.{}.{}.original", path, ctx.t.lang.as_str(), &part.original))) }
+              figcaption { (mkdwn(ctx, db, docs, &format!("\n{}\n", part.translation), &format!("{}.translations.{}.{}.translation", path, ctx.t.lang.as_str(), &part.original))) }
             }
           }
         }
@@ -55,6 +55,7 @@ fn msl(ctx: &mut Ctx, db: &DB, msl: &MultiSourceLang, path: &str) -> Markup
 
 pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
 {
+  let mut docs = Document::new();
   html!
   {
     @if let Some(seq) = &page.seq
@@ -76,10 +77,10 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
       h1.chinese { (name.sources.get_main()) }
       h2 { (ctx.t.name) }
 
-      (msl(ctx, db, name, "name"))
+      (msl(ctx, db, &mut docs, name, "name"))
     }
 
     h2 { ("Zhou Yi") }
-    (msl(ctx, db, &page.zhouyi, "zhouyi"))
+    (msl(ctx, db, &mut docs, &page.zhouyi, "zhouyi"))
   }
 }
