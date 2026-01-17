@@ -104,7 +104,8 @@ fn build_site(db: &DB) -> anyhow::Result<()>
             (hex::body(&mut ctx, db, &meta), "hex")
           } else if entry.path().parent().map(|v| v.iter().last() == Some(&OsStr::new(&"chinese"))) == Some(true) {
             let json: serde_json::Value = parsed.data.unwrap().into();
-            let meta: ChinesePage = serde_path_to_error::deserialize(json)?;
+            let mut meta: ChinesePage = serde_path_to_error::deserialize(json)?;
+            meta.base = page.clone();
 
             let mut transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
             let html_body = transformer.transform_markdown(&mut Document::new(), &mut ctx.all_chars, &parsed.content);

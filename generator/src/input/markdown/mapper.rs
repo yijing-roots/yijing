@@ -71,7 +71,7 @@ impl<'a> MarkdownMapper<'a>
             }
 
             self.deque.insert(deque_pos, Event::Start(Tag::Heading {
-              level: *level, id: Some(CowStr::from(&self.file_contents[range.start..self.last_range.end])), classes: classes.clone(), attrs: attrs.clone()
+              level: *level, id: Some(CowStr::from(self.file_contents[range.end..self.last_range.end].trim())), classes: classes.clone(), attrs: attrs.clone()
             }));
           } else {
             self.deque.push_back(event);

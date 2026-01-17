@@ -41,7 +41,7 @@ impl std::fmt::Display for Language
   }
 }
 
-#[derive(Deserialize, Debug)]
+#[derive(Deserialize, Debug, Clone)]
 #[serde(untagged)]
 pub enum MultiLang
 {
@@ -129,7 +129,7 @@ impl MultiLang
   }
 }
 
-#[derive(Deserialize, Debug)]
+#[derive(Deserialize, Debug, Clone)]
 pub struct BasePage
 {
   #[serde(skip_deserializing)]

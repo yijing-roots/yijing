@@ -321,21 +321,22 @@ sup.footnote-reference a {
 }
 
 rp {
-  display: ruby-text;
-  font-size: 35%;
+  display: none; /* TODO: fix this */
+  /* display: ruby-text;
+  font-size: 45%;
   margin-top: 0.5rem;
 
-  top: -1.3em;
+  top: -1.2em;
   overflow: visible;
   position: absolute;
-  left: 0;
-  right: 0;
-  text-align: center;
+  left: -1em;
+  right: -1em;
+  text-align: center; */
 
   /* do not allow selection to make it easy to copy&paste the chinese characters */
-  -webkit-user-select: none;
+  /* -webkit-user-select: none;
   -ms-user-select: none;
-  user-select: none;
+  user-select: none; */
 }
 
 /* Selects <a> where ruby is the ONLY child */
