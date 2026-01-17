@@ -6,10 +6,11 @@ pub struct Document
   footnotes: HashMap<String, FootNote>,
 }
 
-struct FootNote
+#[derive(Clone, Copy)]
+pub struct FootNote
 {
-  index: usize,
-  backrefs: usize,
+  pub index: usize,
+  pub backrefs: usize,
 }
 
 impl Document
@@ -21,7 +22,7 @@ impl Document
     }
   }
 
-  pub fn footnote_idx(&mut self, id: &str, increment: bool) -> usize
+  pub fn footnote(&mut self, id: &str, increment: bool) -> FootNote
   {
     let len = self.footnotes.len();
     let ret = self.footnotes.entry(id.to_owned())
@@ -31,6 +32,6 @@ impl Document
       ret.backrefs += 1;
     }
 
-    ret.index
+    *ret
   }
 }

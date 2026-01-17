@@ -116,6 +116,30 @@ impl<'a> MarkdownMapper<'a>
           self.deque.push_back(Event::InlineHtml("</cite>".into()));
         }
 
+        Event::FootnoteReference(name) => {
+          let footnote = self.docs.footnote(name, true);
+          if footnote.backrefs == 1
+          {
+            self.deque.push_back(Event::InlineHtml(format!("<a id=\"caller-{}\"></a>", name).into()));
+            self.deque.push_back(event);
+          } else {
+            self.deque.push_back(event);
+          }
+        }
+
+        Event::Start(Tag::FootnoteDefinition(name)) => {
+          let footnote = self.docs.footnote(name, false);
+          if footnote.backrefs == 1
+          {
+            let name = name.clone();
+            self.deque.push_back(Event::InlineHtml(format!("<a href=\"#caller-{}\">", name).into()));
+            self.deque.push_back(event);
+            self.deque.push_back(Event::InlineHtml("</a>".into()));
+          } else {
+            self.deque.push_back(event);
+          }
+        }
+
         _ => {
           self.deque.push_back(event);
         }
