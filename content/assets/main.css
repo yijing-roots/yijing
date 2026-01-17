@@ -342,7 +342,7 @@ rp {
 /* Selects <a> where ruby is the ONLY child */
 a:has(> ruby:only-child) {
   color: var(--color);
-  text-decoration: solid underline yellowgreen;
+  text-decoration: solid underline #9fd0e3;
 }
 
 /** tooltip */

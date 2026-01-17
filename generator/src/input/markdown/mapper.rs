@@ -53,6 +53,7 @@ impl<'a> MarkdownMapper<'a>
 
             // we are jumping the heading tag, so we need to insert them at deque_pos afterwards
             self.advance();
+            let start = self.last_range.start;
             while cur_pos < self.deque.len()
             {
               if let Event::End(TagEnd::Heading(heading_level)) = &self.deque[cur_pos]
@@ -71,7 +72,7 @@ impl<'a> MarkdownMapper<'a>
             }
 
             self.deque.insert(deque_pos, Event::Start(Tag::Heading {
-              level: *level, id: Some(CowStr::from(self.file_contents[range.end..self.last_range.end].trim())), classes: classes.clone(), attrs: attrs.clone()
+              level: *level, id: Some(CowStr::from(self.file_contents[start..self.last_range.end].trim())), classes: classes.clone(), attrs: attrs.clone()
             }));
           } else {
             self.deque.push_back(event);
