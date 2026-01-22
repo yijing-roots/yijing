@@ -7,7 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：需于血，出自穴。
-    sh: 六四需于血出自穴
+    sh: 六四孠于血出
+    fu: …自穴卜以…
 tuanzhuan: # commentary
   sources:
     re: |

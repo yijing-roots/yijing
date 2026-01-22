@@ -7,8 +7,6 @@ zhouyi: # judgement
   sources:
     re: |
       上六：入于穴，有不速之客三人來，敬之終吉。
-    sh:
-      上六入于穴有不速之客三人來敬之終吉
 tuanzhuan: # commentary
   sources:
     re: |

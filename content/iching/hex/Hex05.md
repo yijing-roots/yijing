@@ -22,7 +22,7 @@ name:
 zhouyi: # judgement
   sources:
     re: 需：有孚，光亨，貞吉。利涉大川。
-    sh: 需有孚光亨貞吉利涉大川
+    sh: ䷄ 孠 又孚光鄉貞吉 𥝢 涉大川
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九三：需于泥，致寇至。
-    sh: 九三需于泥致寇至
+    sh: 九晶孠于至 []至
 tuanzhuan: # commentary
   sources:
     re: |
