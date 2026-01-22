@@ -1,0 +1,26 @@
+---
+title:
+  pt-br: Hex14
+  en: Hex14
+seq:
+  kingwen: 14
+  utf: ䷍
+  fuxi: 61
+  mw: 50
+name:
+  sources:
+    re: 大有
+
+zhouyi: # judgement
+  sources:
+    re: |
+      大有：元亨。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      大有，柔得尊位，大中而上下應之，曰大有。
+      其德剛健而文明，應乎天而時行，是以元亨。
+xiangzhuan: # image
+  sources:
+    re: 火在天上，大有；君子以遏惡揚善，順天休命。
+---

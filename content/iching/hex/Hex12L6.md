@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 12 Line 6
+  pt-br: Hexagrama 12 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上九：傾否，先否後喜。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      否終則傾，何可長也。
+---

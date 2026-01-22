@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 04 Line 4
+  pt-br: Hexagrama 04 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六四：困蒙，吝。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      困蒙之吝，獨遠實也。
+---

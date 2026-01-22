@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex13
+  en: Hex13
+seq:
+  kingwen: 13
+  utf: ䷌
+  fuxi: 47
+  mw: 6
+name:
+  sources:
+    re: 同人
+
+zhouyi: # judgement
+  sources:
+    re: |
+      同人于野，亨。利涉大川，利君子貞。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      同人，柔得位得中，而應乎乾，曰同人。
+      同人曰，同人于野，亨。
+      利涉大川，乾行也。
+      文明以健，中正而應，君子正也。
+      唯君子為能通天下之志。
+xiangzhuan: # image
+  sources:
+    re: 天與火，同人；君子以類族辨物。
+---

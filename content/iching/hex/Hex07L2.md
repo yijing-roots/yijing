@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 07 Line 2
+  pt-br: Hexagrama 07 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九二：在師中吉，无咎，王三錫命。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      在師中吉，承天寵也。王三錫命，懷萬邦也。
+---

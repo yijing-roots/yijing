@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 09 Line 2
+  pt-br: Hexagrama 09 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九二：牽復，吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      牽復在中，亦不自失也。
+---

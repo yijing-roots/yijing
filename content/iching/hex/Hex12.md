@@ -1,0 +1,28 @@
+---
+title:
+  pt-br: Hex12
+  en: Hex12
+seq:
+  kingwen: 12
+  utf: ䷋
+  fuxi: 7
+  mw: 41
+name:
+  sources:
+    re: 否
+
+zhouyi: # judgement
+  sources:
+    re: |
+      否之匪人，不利君子貞，大往小來。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      否之匪人，不利君子貞。
+      大往小來，則是天地不交，而萬物不通也；上下不交，而天下无邦也。
+      內陰而外陽，內柔而外剛，內小人而外君子。
+      小人道長，君子道消也。
+xiangzhuan: # image
+  sources:
+    re: 天地不交，否；君子以儉德辟難，不可榮以祿。
+---

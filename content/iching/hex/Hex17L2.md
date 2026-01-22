@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 17 Line 2
+  pt-br: Hexagrama 17 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六二：系小子，失丈夫。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      係小子，弗兼與也。
+---

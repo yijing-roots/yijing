@@ -1,0 +1,36 @@
+---
+title:
+  pt-br: Hex05
+  en: Hex05
+seq:
+  kingwen: 5
+  fuxi: 58
+  utf: ䷄
+  mw: 18
+name:
+  sources:
+    re: 需
+    mw: 襦
+    sh: 孠
+    ma: 溽
+  translations:
+    pt-br:
+      -
+        - o: 需
+          t: Anseio
+
+zhouyi: # judgement
+  sources:
+    re: 需：有孚，光亨，貞吉。利涉大川。
+    sh: 需有孚光亨貞吉利涉大川
+tuanzhuan: # commentary
+  sources:
+    re: |
+      需，須也；險在前也。剛健而不陷，其義不困窮矣。
+      需有孚，光亨，貞吉。
+      位乎天位，以正中也。利涉大川，往有功也。
+xiangzhuan: # image
+  sources:
+    re: 雲上於天，需；君子以飲食宴樂。
+---
+

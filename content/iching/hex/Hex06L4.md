@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 06 Line 4
+  pt-br: Hexagrama 06 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九四：不克訟，復即命渝，安貞吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      復即命，渝安貞；不失也。
+---

@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 03 Line 5
+  pt-br: Hexagrama 03 Linha 5
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九五：屯其膏，小貞吉，大貞凶。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      屯其膏，施未光也。
+---

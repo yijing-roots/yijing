@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex08
+  en: Hex08
+seq:
+  kingwen: 8
+  utf: ䷇
+  fuxi: 2
+  mw: 19
+name:
+  sources:
+    re: 比
+
+zhouyi: # judgement
+  sources:
+    re: |
+      比：吉。
+      原筮元永貞，无咎。
+      不寧方來，後夫凶。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      比，吉也，比，輔也，下順從也。
+      原筮元永貞，无咎，以剛中也。不寧方來，上下應也。
+      後夫凶，其道窮也。
+xiangzhuan: # image
+  sources:
+    re: 地上有水，比；先王以建萬國，親諸侯。
+---

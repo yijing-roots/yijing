@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 04 Line 3
+  pt-br: Hexagrama 04 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六三：勿用取女；見金夫，不有躬，无攸利。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      勿用取女，行不順也。
+---
+

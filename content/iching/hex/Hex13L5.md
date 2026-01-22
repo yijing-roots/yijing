@@ -1,0 +1,16 @@
+---
+title:
+  en: Hexagram 13 Line 5
+  pt-br: Hexagrama 13 Linha 5
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九五：同人，先號咷而後笑。
+      大師克相遇。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      同人之先，以中直也。
+      大師相遇，言相克也。
+---

@@ -1,0 +1,32 @@
+---
+title:
+  pt-br: Hex06
+  en: Hex06
+seq:
+  kingwen: 6
+  utf: ䷅
+  fuxi: 23
+  mw: 5
+name:
+  sources:
+    re: 訟
+
+zhouyi: # judgement
+  sources:
+    re: |
+      訟：有孚，窒。
+      惕中吉。
+      終凶。
+      利見大人，不利涉大川。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      訟，上剛下險，險而健訟。
+      訟有孚窒，惕中吉，剛來而得中也。
+      終凶；訟不可成也。
+      利見大人；尚中正也。
+      不利涉大川；入于淵也。
+xiangzhuan: # image
+  sources:
+    re: 天與水違行，訟；君子以作事謀始。
+---

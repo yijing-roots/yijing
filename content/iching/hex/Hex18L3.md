@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 18 Line 3
+  pt-br: Hexagrama 18 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九三：幹父之蠱，小有悔，无大咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      幹父之蠱，終无咎也。
+---

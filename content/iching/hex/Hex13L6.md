@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 13 Line 6
+  pt-br: Hexagrama 13 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上九：同人于郊，无悔。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      同人于郊，志未得也。
+---

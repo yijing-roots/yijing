@@ -1,0 +1,16 @@
+---
+title:
+  en: Hexagram 10 Line 3
+  pt-br: Hexagrama 10 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六三：眇能視，跛能履，履虎尾，咥人，凶。
+      武人為于大君。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      眇能視；不足以有明也。跛能履；不足以與行也，咥人之凶；位不當也。
+      武人為于大君；志剛也。
+---

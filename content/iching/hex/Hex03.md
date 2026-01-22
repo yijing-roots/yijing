@@ -1,0 +1,25 @@
+---
+title:
+  pt-br: Hex03
+  en: Hex03
+seq:
+  kingwen: 3
+  fuxi: 34
+  utf: ䷂
+  mw: 23
+name:
+  sources:
+    re: 屯
+
+zhouyi: # judgement
+  sources:
+    re: 屯：元亨，利貞，勿用有攸往，利建侯。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      屯，剛柔始交而難生，動乎險中，大亨貞。
+      雷雨之動滿盈，天造草昧，宜建侯而不寧。
+xiangzhuan: # image
+  sources:
+    re: 雲，雷，屯；君子以經綸。
+---

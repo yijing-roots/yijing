@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 13 Line 4
+  pt-br: Hexagrama 13 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九四：乘其墉，弗克攻，吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      乘其墉，義弗克也，其吉，則困而反則也。
+---

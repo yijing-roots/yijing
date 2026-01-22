@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 08 Line 6
+  pt-br: Hexagrama 08 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上六：比之无首，凶。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      比之无首，无所終也。
+---

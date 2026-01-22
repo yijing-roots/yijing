@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 03 Line 3
+  pt-br: Hexagrama 03 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六三：即鹿无虞，惟入于林中，君子幾不如舍，往吝。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      即鹿无虞，以縱禽也。
+      君子舍之，往吝窮也。
+---

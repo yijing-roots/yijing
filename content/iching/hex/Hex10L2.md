@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 10 Line 2
+  pt-br: Hexagrama 10 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九二：履道坦坦，幽人貞吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      幽人貞吉，中不自亂也。
+---

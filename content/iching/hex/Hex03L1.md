@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 03 Line 1
+  pt-br: Hexagrama 03 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: 初九：磐桓；利居貞，利建侯。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      雖磐桓，志行正也。
+      以貴下賤，大得民也。
+---

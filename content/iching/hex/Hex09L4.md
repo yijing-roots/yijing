@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 09 Line 4
+  pt-br: Hexagrama 09 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六四：有孚，血去惕出，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      有孚惕出，上合志也。
+---

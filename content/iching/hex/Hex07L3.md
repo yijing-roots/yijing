@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 07 Line 3
+  pt-br: Hexagrama 07 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六三：師或輿尸，凶。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      師或輿尸，大无功也。
+---

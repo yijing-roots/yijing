@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 18 Line 1
+  pt-br: Hexagrama 18 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初六：幹父之蠱，有子，考无咎，厲終吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      幹父之蠱，意承考也。
+---

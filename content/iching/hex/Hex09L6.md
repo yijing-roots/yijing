@@ -1,0 +1,16 @@
+---
+title:
+  en: Hexagram 09 Line 6
+  pt-br: Hexagrama 09 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上九：既雨既處，尚德載，婦貞厲。
+      月幾望，君子征凶。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      既雨既處，德積載也。
+      君子征凶，有所疑也。
+---

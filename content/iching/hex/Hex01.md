@@ -16,7 +16,7 @@ zhouyi: # judgement
     re: 乾：元亨，利貞。
 tuanzhuan: # commentary
   sources:
-    re:
+    re: |
       大哉乾元，萬物資始，乃統天。雲行雨施，品物流形。
       大明始終，六位時成，時乘六龍以御天。
       乾道變化，各正性命，保合大和，乃利貞。首出庶物，萬國咸寧。

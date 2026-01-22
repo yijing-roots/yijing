@@ -341,8 +341,8 @@ rp {
 
 /* Selects <a> where ruby is the ONLY child */
 a:has(> ruby:only-child) {
+  /* it's weird if it gets to be of a slightly different color as what happens with links */
   color: var(--color);
-  text-decoration: solid underline #9fd0e3;
 }
 
 /** tooltip */

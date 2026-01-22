@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 16 Line 1
+  pt-br: Hexagrama 16 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初六：鳴豫，凶。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      初六鳴豫，志窮凶也。
+---
