@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex34
+  en: Hex34
+seq:
+  kingwen: 34
+  utf: ䷡
+  fuxi: 60
+  mw: 26
+name:
+  sources:
+    re: 大壯
+
+zhouyi: # judgement
+  sources:
+    re: |
+      大壯：利貞。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      大壯，大者壯也。
+      剛以動，故壯。
+      大壯利貞；大者正也。
+      正大而天地之情可見矣！
+xiangzhuan: # image
+  sources:
+    re: |
+      雷在天上，大壯；君子以非禮勿履。
+---

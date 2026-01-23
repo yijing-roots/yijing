@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 29 Line 1
+  pt-br: Hexagrama 29 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初六：習坎，入于坎窞，凶。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      習坎入坎，失道凶也。
+---

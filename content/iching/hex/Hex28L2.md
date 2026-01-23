@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 28 Line 2
+  pt-br: Hexagrama 28 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九二：枯楊生稊，老夫得其女妻，无不利。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      老夫女妻，過以相與也。
+---

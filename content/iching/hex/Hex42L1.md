@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 42 Line 1
+  pt-br: Hexagrama 42 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初九：利用為大作，元吉，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      元吉无咎，下不厚事也。
+---

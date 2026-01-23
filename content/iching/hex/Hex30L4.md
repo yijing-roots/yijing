@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 30 Line 4
+  pt-br: Hexagrama 30 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九四：突如其來如，焚如，死如，棄如。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      突如其來如，无所容也。
+---

@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 23 Line 1
+  pt-br: Hexagrama 23 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初六：剝床以足，蔑貞凶。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      剝床以足，以滅下也。
+---

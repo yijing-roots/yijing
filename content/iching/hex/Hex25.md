@@ -1,0 +1,30 @@
+---
+title:
+  pt-br: Hex25
+  en: Hex25
+seq:
+  kingwen: 25
+  utf: ䷘
+  fuxi: 39
+  mw: 7
+name:
+  sources:
+    re: 无妄
+
+zhouyi: # judgement
+  sources:
+    re: |
+      无妄：元亨，利貞。
+      其匪正有眚，不利有攸往。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      无妄，剛自外來，而為主於內。
+      動而健，剛中而應，大亨以正，天之命也。
+      其匪正有眚，不利有攸往。无妄之往，何之矣？
+      天命不佑，行矣哉？
+xiangzhuan: # image
+  sources:
+    re: |
+      天下雷行，物與无妄；先王以茂對時，育萬物。
+---

@@ -1,0 +1,16 @@
+---
+title:
+  en: Hexagram 42 Line 5
+  pt-br: Hexagrama 42 Linha 5
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九五：有孚惠心，勿問元吉。
+      有孚惠我德。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      有孚惠心，勿問之矣。
+      惠我德，大得志也。
+---

@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 20 Line 6
+  pt-br: Hexagrama 20 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上九：觀其生，君子无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      觀其生，志未平也。
+---

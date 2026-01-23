@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 26 Line 4
+  pt-br: Hexagrama 26 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六四：童牛之牿，元吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      六四元吉，有喜也。
+---

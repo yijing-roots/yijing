@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 24 Line 2
+  pt-br: Hexagrama 24 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六二：休復，吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      休復之吉，以下仁也。
+---

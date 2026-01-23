@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 41 Line 3
+  pt-br: Hexagrama 41 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六三：三人行，則損一人；
+      一人行，則得其友。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      一人行，三則疑也。
+---

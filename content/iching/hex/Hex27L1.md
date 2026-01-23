@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 27 Line 1
+  pt-br: Hexagrama 27 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初九：舍爾靈龜，觀我朵頤，凶。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      觀我朵頤，亦不足貴也。
+---

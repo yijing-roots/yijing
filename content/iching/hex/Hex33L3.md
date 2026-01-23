@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 33 Line 3
+  pt-br: Hexagrama 33 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九三：係遯，有疾厲，畜臣妾吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      係遯之厲，有疾憊也。
+      畜臣妾吉，不可大事也。
+---

@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 40 Line 2
+  pt-br: Hexagrama 40 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九二：田獲三狐，得黃矢，貞吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      九二貞吉，得中道也。
+---

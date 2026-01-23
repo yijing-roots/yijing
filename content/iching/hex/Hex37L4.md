@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 37 Line 4
+  pt-br: Hexagrama 37 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六四：富家，大吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      富家大吉，順在位也。
+---

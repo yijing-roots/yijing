@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 22 Line 3
+  pt-br: Hexagrama 22 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九三：賁如濡如，永貞吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      永貞之吉，終莫之陵也。
+---

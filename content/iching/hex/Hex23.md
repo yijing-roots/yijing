@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex23
+  en: Hex23
+seq:
+  kingwen: 23
+  utf: ䷖
+  fuxi: 1
+  mw: 11
+name:
+  sources:
+    re: 剝
+
+zhouyi: # judgement
+  sources:
+    re: |
+      剝：不利有攸往。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      剝，剝也，柔變剛也。
+      不利有攸往，小人長也。
+      順而止之，觀象也。
+      君子尚消息盈虛，天行也。
+xiangzhuan: # image
+  sources:
+    re: |
+      山附地上，剝；上以厚下，安宅。
+---

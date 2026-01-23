@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex24
+  en: Hex24
+seq:
+  kingwen: 24
+  utf: ䷗
+  fuxi: 32
+  mw: 39
+name:
+  sources:
+    re: 復
+
+zhouyi: # judgement
+  sources:
+    re: |
+      復：亨。出入无疾，朋來无咎。
+      反復其道，七日來復，利有攸往。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      復亨；剛反，動而以順行，是以出入无疾，朋來无咎。
+      反復其道，七日來復，天行也。利有攸往，剛長也。
+      復其見天地之心乎？
+xiangzhuan: # image
+  sources:
+    re: |
+      雷在地中，復；先王以至日閉關，商旅不行，后不省方。
+---

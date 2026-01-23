@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 25 Line 2
+  pt-br: Hexagrama 25 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六二：不耕獲，不菑畬，則利有攸往。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      不耕獲，未富也。
+---

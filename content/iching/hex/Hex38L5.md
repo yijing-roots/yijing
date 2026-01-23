@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 38 Line 5
+  pt-br: Hexagrama 38 Linha 5
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六五：悔亡，厥宗噬膚，往何咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      厥宗噬膚，往有慶也。
+---

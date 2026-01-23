@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 39 Line 6
+  pt-br: Hexagrama 39 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上六：往蹇來碩，吉；利見大人。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      往蹇來碩，志在內也。利見大人，以從貴也。
+---

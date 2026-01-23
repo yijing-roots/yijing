@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 39 Line 2
+  pt-br: Hexagrama 39 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六二：王臣蹇蹇，匪躬之故。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      王臣蹇蹇，終无尤也。
+---

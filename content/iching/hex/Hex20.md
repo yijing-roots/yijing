@@ -1,0 +1,28 @@
+---
+title:
+  pt-br: Hex20
+  en: Hex20
+seq:
+  kingwen: 20
+  utf: ䷓
+  fuxi: 3
+  mw: 59
+name:
+  sources:
+    re: 觀
+
+zhouyi: # judgement
+  sources:
+    re: |
+      觀：盥而不薦，有孚顒若。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      大觀在上，順而巽，中正以觀天下。
+      觀，盥而不薦，有孚顒若，下觀而化也。
+      觀天之神道，而四時不忒，聖人以神道設教，而天下服矣。
+xiangzhuan: # image
+  sources:
+    re: |
+      風行地上，觀；先王以省方，觀民設教。
+---

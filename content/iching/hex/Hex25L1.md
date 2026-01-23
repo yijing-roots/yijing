@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 25 Line 1
+  pt-br: Hexagrama 25 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初九：无妄，往吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      无妄之往，得志也。
+---

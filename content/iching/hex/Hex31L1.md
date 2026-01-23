@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 31 Line 1
+  pt-br: Hexagrama 31 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初六，咸其拇。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      咸其拇，志在外也。
+---

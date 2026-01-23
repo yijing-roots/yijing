@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 28 Line 5
+  pt-br: Hexagrama 28 Linha 5
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九五：枯楊生華，老婦得士夫，无咎无譽。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      枯楊生華，何可久也。
+      老婦士夫，亦可醜也。
+---

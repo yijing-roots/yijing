@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex33
+  en: Hex33
+seq:
+  kingwen: 33
+  utf: ䷠
+  fuxi: 15
+  mw: 3
+name:
+  sources:
+    re: 遯
+
+zhouyi: # judgement
+  sources:
+    re: |
+      遯：亨，小利貞。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      遯亨，遯而亨也。
+      剛當位而應，與時行也。
+      小利貞，浸而長也。
+      遯之時義大矣哉！
+xiangzhuan: # image
+  sources:
+    re: |
+      天下有山，遯；君子以遠小人，不惡而嚴。
+---

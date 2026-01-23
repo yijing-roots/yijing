@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 21 Line 5
+  pt-br: Hexagrama 21 Linha 5
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六五：噬乾肉，得黃金，貞厲，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      貞厲无咎，得當也。
+---

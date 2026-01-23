@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 27 Line 6
+  pt-br: Hexagrama 27 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上九：由頤，厲吉，利涉大川。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      由頤厲吉，大有慶也。
+---

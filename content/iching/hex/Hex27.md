@@ -1,0 +1,28 @@
+---
+title:
+  pt-br: Hex27
+  en: Hex27
+seq:
+  kingwen: 27
+  utf: ䷚
+  fuxi: 33
+  mw: 15
+name:
+  sources:
+    re: 頤
+
+zhouyi: # judgement
+  sources:
+    re: |
+      頤：貞吉。觀頤，自求口實。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      頤貞吉，養正則吉也。
+      觀頤，觀其所養也；自求口實，觀其自養也。
+      天地養萬物，聖人養賢，以及萬民；頤之時大矣哉！
+xiangzhuan: # image
+  sources:
+    re: |
+      山下有雷，頤；君子以慎言語，節飲食。
+---

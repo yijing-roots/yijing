@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex22
+  en: Hex22
+seq:
+  kingwen: 22
+  utf: ䷕
+  fuxi: 41
+  mw: 14
+name:
+  sources:
+    re: 賁
+
+zhouyi: # judgement
+  sources:
+    re: |
+      賁：亨。小利有攸往。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      賁，亨；柔來而文剛，故亨。
+      分剛上而文柔，故小利有攸往。
+      天文也；文明以止，人文也。
+      觀乎天文，以察時變；觀乎人文，以化成天下。
+xiangzhuan: # image
+  sources:
+    re: |
+      山下有火，賁；君子以明庶政，无敢折獄。
+---

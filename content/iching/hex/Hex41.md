@@ -1,0 +1,33 @@
+---
+title:
+  pt-br: Hex41
+  en: Hex41
+seq:
+  kingwen: 41
+  utf: ䷨
+  fuxi: 49
+  mw: 12
+name:
+  sources:
+    re: 損
+
+zhouyi: # judgement
+  sources:
+    re: |
+      損：有孚，元吉，无咎，可貞，利有攸往。
+      曷之用，二簋可用享。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      損，損下益上，其道上行。
+      損而有孚，元吉，无咎，可貞，利有攸往。
+      曷之用？
+      二簋可用享；
+      二簋應有時。
+      損剛益柔有時，損益盈虛，與時偕行。
+xiangzhuan: # image
+  sources:
+    re: |
+      山下有澤，損；
+      君子以懲忿窒欲。
+---

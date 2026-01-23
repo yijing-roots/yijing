@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 24 Line 6
+  pt-br: Hexagrama 24 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上六：迷復，凶，有災眚。
+      用行師，終有大敗，以其國君，凶；至于十年，不克征。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      迷復之凶，反君道也。
+---

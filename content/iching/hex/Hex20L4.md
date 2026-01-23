@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 20 Line 4
+  pt-br: Hexagrama 20 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六四：觀國之光，利用賓于王。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      觀國之光，尚賓也。
+---

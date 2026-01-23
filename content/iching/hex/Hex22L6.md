@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 22 Line 6
+  pt-br: Hexagrama 22 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上九：白賁，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      白賁无咎，上得志也。
+---

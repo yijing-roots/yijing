@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 24 Line 4
+  pt-br: Hexagrama 24 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六四：中行獨復。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      中行獨復，以從道也。
+---

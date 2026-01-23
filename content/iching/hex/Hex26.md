@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex26
+  en: Hex26
+seq:
+  kingwen: 26
+  utf: ䷙
+  fuxi: 57
+  mw: 10
+name:
+  sources:
+    re: 大畜
+
+zhouyi: # judgement
+  sources:
+    re: |
+      大畜：利貞，不家食吉，利涉大川。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      大畜，剛健篤實輝光，日新其德，剛上而尚賢。
+      能止健，大正也。
+      不家食吉，養賢也。
+      利涉大川，應乎天也。
+xiangzhuan: # image
+  sources:
+    re: |
+      天在山中，大畜；君子以多識前言往行，以畜其德。
+---

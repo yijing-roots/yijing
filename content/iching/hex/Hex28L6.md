@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 28 Line 6
+  pt-br: Hexagrama 28 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上六：過涉滅頂，凶，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      過涉之凶，不可咎也。
+---

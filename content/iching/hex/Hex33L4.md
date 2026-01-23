@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 33 Line 4
+  pt-br: Hexagrama 33 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九四：好遯，君子吉，小人否。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      君子好遯，小人否也。
+---
