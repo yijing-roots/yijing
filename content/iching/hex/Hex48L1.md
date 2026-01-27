@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 48 Line 1
+  pt-br: Hexagrama 48 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初六：井泥不食，舊井无禽。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      井泥不食，下也。
+      舊井无禽，時舍也。
+---

@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 48 Line 3
+  pt-br: Hexagrama 48 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九三：井渫不食，為我心惻，可用汲，王明，並受其福。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      井渫不食，行惻也。
+      求王明，受福也。
+---

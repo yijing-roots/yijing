@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 43 Line 3
+  pt-br: Hexagrama 43 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九三：壯于頄，有凶。
+      君子夬夬，獨行，遇雨，若濡，有慍，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      君子夬夬，終无咎也。
+---

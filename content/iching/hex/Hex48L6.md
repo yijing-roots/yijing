@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 48 Line 6
+  pt-br: Hexagrama 48 Linha 6
+
+zhouyi: # judgement
+  sources:
+    re: |
+      上六：井收勿幕，有孚元吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      元吉在上，大成也。
+---

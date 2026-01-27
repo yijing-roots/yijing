@@ -1,0 +1,28 @@
+---
+title:
+  pt-br: Hex46
+  en: Hex46
+seq:
+  kingwen: 46
+  utf: ䷭
+  fuxi: 24
+  mw: 40
+name:
+  sources:
+    re: 升
+
+zhouyi: # judgement
+  sources:
+    re: |
+      升：元亨，用見大人，勿恤，南征吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      柔以時升，巽而順，剛中而應，是以大亨。
+      用見大人，勿恤；有慶也。
+      南征吉，志行也。
+xiangzhuan: # image
+  sources:
+    re: |
+      地中生木，升；君子以順德，積小以高大。
+---

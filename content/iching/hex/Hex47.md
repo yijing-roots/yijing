@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex47
+  en: Hex47
+seq:
+  kingwen: 47
+  utf: ䷮
+  fuxi: 22
+  mw: 45
+name:
+  sources:
+    re: 困
+
+zhouyi: # judgement
+  sources:
+    re: |
+      困：亨，貞，大人吉，无咎，有言不信。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      困，剛掩也。
+      險以說，困而不失其所，亨；其唯君子乎？
+      貞大人吉，以剛中也。
+      有言不信，尚口乃窮也。
+xiangzhuan: # image
+  sources:
+    re: |
+      澤无水，困；君子以致命遂志。
+---

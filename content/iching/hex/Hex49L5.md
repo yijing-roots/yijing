@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 49 Line 5
+  pt-br: Hexagrama 49 Linha 5
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九五：大人虎變，未占有孚。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      大人虎變，其文炳也。
+---

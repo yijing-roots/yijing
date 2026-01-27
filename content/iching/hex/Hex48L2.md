@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 48 Line 2
+  pt-br: Hexagrama 48 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九二：井谷射鮒，瓮敝漏。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      井谷射鮒，无與也。
+---

@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 47 Line 2
+  pt-br: Hexagrama 47 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九二：困于酒食，朱紱方來，利用享祀，征凶，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      困于酒食，中有慶也。
+---

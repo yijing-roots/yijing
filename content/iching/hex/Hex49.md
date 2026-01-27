@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex49
+  en: Hex49
+seq:
+  kingwen: 49
+  utf: ䷰
+  fuxi: 46
+  mw: 46
+name:
+  sources:
+    re: 革
+
+zhouyi: # judgement
+  sources:
+    re: |
+      革：巳日乃孚，元亨利貞，悔亡。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      革，水火相息，二女同居，其志不相得，曰革。
+      巳日乃孚；革而信也。
+      文明以說，大亨以正，革而當，其悔乃亡。
+      天地革而四時成，湯武革命，順乎天而應乎人，革之時大矣哉！
+xiangzhuan: # image
+  sources:
+    re: |
+      澤中有火，革；君子以治歷明時。
+---

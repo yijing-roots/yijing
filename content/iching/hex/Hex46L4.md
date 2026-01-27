@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 46 Line 4
+  pt-br: Hexagrama 46 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六四：王用亨于岐山，吉无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      王用亨于岐山，順事也。
+---
