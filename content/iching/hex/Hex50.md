@@ -1,0 +1,29 @@
+---
+title:
+  pt-br: Hex50
+  en: Hex50
+seq:
+  kingwen: 50
+  utf: ䷱
+  fuxi: 29
+  mw: 56
+name:
+  sources:
+    re: 鼎
+
+zhouyi: # judgement
+  sources:
+    re: |
+      鼎：元吉，亨。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      鼎，象也。
+      以木巽火，亨飪也。
+      聖人亨以享上帝，而大亨以養聖賢。
+      巽而耳目聰明，柔進而上行，得中而應乎剛，是以元亨。
+xiangzhuan: # image
+  sources:
+    re: |
+      木上有火，鼎；君子以正位凝命。
+---

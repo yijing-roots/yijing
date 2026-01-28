@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 52 Line 5
+  pt-br: Hexagrama 52 Linha 5
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六五：艮其輔，言有序，悔亡。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      艮其輔，以中正也。
+---

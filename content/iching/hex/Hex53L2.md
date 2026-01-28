@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 53 Line 2
+  pt-br: Hexagrama 53 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六二：鴻漸于磐，飲食衎衎，吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      飲食衎衎，吉，不素飽也。
+---

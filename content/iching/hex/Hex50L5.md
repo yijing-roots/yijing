@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 50 Line 5
+  pt-br: Hexagrama 50 Linha 5
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六五：鼎黃耳，金鉉，利貞。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      鼎黃耳，中以為實也。
+---

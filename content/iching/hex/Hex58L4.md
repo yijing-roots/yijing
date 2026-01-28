@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 58 Line 4
+  pt-br: Hexagrama 58 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九四：商兌，未寧，介疾有喜。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      九四之喜，有慶也。
+---

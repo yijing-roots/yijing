@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 56 Line 2
+  pt-br: Hexagrama 56 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六二：旅即次，懷其資，得童僕貞。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      得童僕貞，終无尤也。
+---

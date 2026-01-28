@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 52 Line 3
+  pt-br: Hexagrama 52 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九三：艮其限，列其夤，厲薰心。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      艮其限，危薰心也。
+---

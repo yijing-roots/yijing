@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 50 Line 2
+  pt-br: Hexagrama 50 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九二：鼎有實，我仇有疾，不我能即，吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      鼎有實，慎所之也。
+      我仇有疾，終无尤也。
+---

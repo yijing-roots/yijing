@@ -1,0 +1,15 @@
+---
+title:
+  en: Hexagram 54 Line 1
+  pt-br: Hexagrama 54 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初九：歸妹以娣，跛能履，征吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      歸妹以娣，以恆也。
+      跛能履吉，相承也。
+---

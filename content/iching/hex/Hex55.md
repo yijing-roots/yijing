@@ -1,0 +1,30 @@
+---
+title:
+  pt-br: Hex55
+  en: Hex55
+seq:
+  kingwen: 55
+  utf: ䷶
+  fuxi: 44
+  mw: 31
+name:
+  sources:
+    re: 豐
+
+zhouyi: # judgement
+  sources:
+    re: |
+      豐：亨，王假之，勿憂，宜日中。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      豐，大也。明以動，故丰。
+      王假之，尚大也。
+      勿憂宜日中，宜照天下也。
+      日中則昃，月盈則食，天地盈虛，與時消息，而況人於人乎？
+      況於鬼神乎？
+xiangzhuan: # image
+  sources:
+    re: |
+      雷電皆至，豐；君子以折獄致刑。
+---

@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 55 Line 1
+  pt-br: Hexagrama 55 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初九：遇其配主，雖旬无咎，往有尚。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      雖旬无咎，過旬災也。
+---

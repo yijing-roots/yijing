@@ -1,0 +1,27 @@
+---
+title:
+  pt-br: Hex57
+  en: Hex57
+seq:
+  kingwen: 57
+  utf: ䷸
+  fuxi: 27
+  mw: 57
+name:
+  sources:
+    re: 巽
+
+zhouyi: # judgement
+  sources:
+    re: |
+      巽：小亨，利攸往，利見大人。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      重巽以申命，剛巽乎中正而志行。
+      柔皆順乎剛，是以小亨，利有攸往，利見大人。
+xiangzhuan: # image
+  sources:
+    re: |
+      隨風，巽；君子以申命行事。
+---

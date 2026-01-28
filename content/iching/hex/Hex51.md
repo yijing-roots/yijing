@@ -1,0 +1,32 @@
+---
+title:
+  pt-br: Hex51
+  en: Hex51
+seq:
+  kingwen: 51
+  utf: ䷲
+  fuxi: 36
+  mw: 25
+name:
+  sources:
+    re: 震
+
+zhouyi: # judgement
+  sources:
+    re: |
+      震：亨。
+      震來虩虩，笑言啞啞。
+      震驚百里，不喪匕鬯。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      震，亨。
+      震來虩虩，恐致福也。
+      笑言啞啞，後有則也。
+      震驚百里，驚遠而懼邇也。
+      出可以守宗廟社稷，以為祭主也。
+xiangzhuan: # image
+  sources:
+    re: |
+      洊雷，震；君子以恐懼脩省。
+---

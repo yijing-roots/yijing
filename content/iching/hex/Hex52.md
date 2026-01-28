@@ -1,0 +1,30 @@
+---
+title:
+  pt-br: Hex52
+  en: Hex52
+seq:
+  kingwen: 52
+  utf: ䷳
+  fuxi: 9
+  mw: 9
+name:
+  sources:
+    re: 艮
+
+zhouyi: # judgement
+  sources:
+    re: |
+      艮：艮其背，不獲其身，行其庭，不見其人，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      艮，止也。
+      時止則止，時行則行，動靜不失其時，其道光明。
+      艮其止，止其所也。
+      上下敵應，不相與也。
+      是以不獲其身，行其庭不見其人，无咎也。
+xiangzhuan: # image
+  sources:
+    re: |
+      兼山，艮；君子以思不出其位。
+---

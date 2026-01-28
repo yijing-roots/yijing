@@ -1,0 +1,30 @@
+---
+title:
+  pt-br: Hex59
+  en: Hex59
+seq:
+  kingwen: 59
+  utf: ䷺
+  fuxi: 19
+  mw: 62
+name:
+  sources:
+    re: 渙
+
+zhouyi: # judgement
+  sources:
+    re: |
+      渙：亨。
+      王假有廟，利涉大川，利貞。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      渙，亨。
+      剛來而不窮，柔得位乎外而上同。
+      王假有廟，王乃在中也。
+      利涉大川，乘木有功也。
+xiangzhuan: # image
+  sources:
+    re: |
+      風行水上，渙；先王以享于帝立廟。
+---

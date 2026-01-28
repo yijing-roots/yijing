@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 51 Line 4
+  pt-br: Hexagrama 51 Linha 4
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九四：震遂泥。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      震遂泥，未光也。
+---
