@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 61 Line 3
+  pt-br: Hexagrama 61 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六三：得敵，或鼓或罷，或泣或歌。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      可鼓或罷，位不當也。
+---

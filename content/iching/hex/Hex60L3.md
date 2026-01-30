@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 60 Line 3
+  pt-br: Hexagrama 60 Linha 3
+
+zhouyi: # judgement
+  sources:
+    re: |
+      六三：不節若，則嗟若，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      不節之嗟，又誰咎也。
+---

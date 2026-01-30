@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 63 Line 1
+  pt-br: Hexagrama 63 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初九：曳其輪，濡其尾，无咎。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      曳其輪，義无咎也。
+---

@@ -1,0 +1,28 @@
+---
+title:
+  pt-br: Hex60
+  en: Hex60
+seq:
+  kingwen: 60
+  utf: ䷻
+  fuxi: 50
+  mw: 21
+name:
+  sources:
+    re: 節
+
+zhouyi: # judgement
+  sources:
+    re: |
+      節：亨。苦節，不可貞。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      節，亨，剛柔分，而剛得中。
+      苦節不可貞，其道窮也。
+      說以行險，當位以節，中正以通。天地節而四時成，節以制度，不傷財，不害民。
+xiangzhuan: # image
+  sources:
+    re: |
+      澤上有水，節；君子以制數度，議德行。
+---

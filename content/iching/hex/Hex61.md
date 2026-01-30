@@ -1,0 +1,30 @@
+---
+title:
+  pt-br: Hex61
+  en: Hex61
+seq:
+  kingwen: 61
+  utf: ䷼
+  fuxi: 51
+  mw: 61
+name:
+  sources:
+    re: 中孚
+
+zhouyi: # judgement
+  sources:
+    re: |
+      中孚：豚魚吉，利涉大川，利貞。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      中孚，柔在內而剛得中。
+      說而巽，孚，乃化邦也。
+      豚魚吉，信及豚魚也。
+      利涉大川，乘木舟虛也。
+      中孚以利貞，乃應乎天也。
+xiangzhuan: # image
+  sources:
+    re: |
+      澤上有風，中孚；君子以議獄緩死。
+---

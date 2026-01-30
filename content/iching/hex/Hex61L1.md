@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 61 Line 1
+  pt-br: Hexagrama 61 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初九：虞吉，有它不燕。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      初九虞吉，志未變也。
+---

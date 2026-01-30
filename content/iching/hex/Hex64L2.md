@@ -1,0 +1,14 @@
+---
+title:
+  en: Hexagram 64 Line 2
+  pt-br: Hexagrama 64 Linha 2
+
+zhouyi: # judgement
+  sources:
+    re: |
+      九二：曳其輪，貞吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      九二貞吉，中以行正也。
+---

@@ -1,0 +1,31 @@
+---
+title:
+  pt-br: Hex62
+  en: Hex62
+seq:
+  kingwen: 62
+  utf: ䷽
+  fuxi: 12
+  mw: 28
+name:
+  sources:
+    re: 小過
+
+zhouyi: # judgement
+  sources:
+    re: |
+      小過：亨，利貞，可小事，不可大事。
+      飛鳥遺之音，不宜上，宜下，大吉。
+tuanzhuan: # commentary
+  sources:
+    re: |
+      小過，小者過而亨也。
+      過以利貞，與時行也。
+      柔得中，是以小事吉也。
+      剛失位而不中，是以不可大事也。
+      有飛鳥之象焉，有飛鳥遺之音，不宜上宜下，大吉；上逆而下順也。
+xiangzhuan: # image
+  sources:
+    re: |
+      山上有雷，小過；君子以行過乎恭，喪過乎哀，用過乎儉。
+---
