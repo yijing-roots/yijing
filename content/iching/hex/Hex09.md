@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 小畜
+    tsi: 少䈞
+    mw: |
+      少[[unk-char-shu]]
+    wj: 少督
+    ma: 小毒畜
 
 zhouyi: # judgement
   sources:

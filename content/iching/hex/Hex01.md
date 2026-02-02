@@ -10,6 +10,9 @@ seq:
 name:
   sources:
     re: 乾
+    mw: 键
+    wj: 天
+    ma: 乾
 
 zhouyi: # judgement
   sources:

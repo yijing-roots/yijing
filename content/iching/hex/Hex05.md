@@ -10,8 +10,8 @@ seq:
 name:
   sources:
     re: 需
-    mw: 襦
     sh: 孠
+    mw: 襦
     ma: 溽
   translations:
     pt-br:

@@ -10,10 +10,10 @@ seq:
 name:
   sources:
     re: 蒙
-    mw: 蒙
     sh: 尨
     tsi: |
       [[unk-char-mang]]
+    mw: 蒙
     fu: 蒙
     ma: 蒙
   translations:

@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 比
+    sh: 比
+    mw: 比
+    fu: 比
+    wj: 比
+    ma: 比
 
 zhouyi: # judgement
   sources:

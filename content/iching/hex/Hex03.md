@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 屯
+    mw: 屯
+    fu: 肫
+    wj: 肫
+    ma: 屯
 
 zhouyi: # judgement
   sources:

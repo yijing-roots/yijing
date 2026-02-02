@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 无妄
+    sh: 亡忘
+    tsi: 亡孟
+    mw: 无孟
+    fu: 无亡
+    wj: 毋亡
+    ma: 毋亡
 
 zhouyi: # judgement
   sources:

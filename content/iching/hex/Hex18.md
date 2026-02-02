@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 蠱
+    sh: 蛊
+    tsi: |
+      [[unk-char-gu]]
+    mw: 箇
+    wj: 夜
+    ma: 夜
 
 zhouyi: # judgement
   sources:

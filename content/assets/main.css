@@ -527,6 +527,7 @@ img.inline-img {
   height: 1.2em;
   width: auto;
   vertical-align: middle;
+  display: inline-block;
 }
 
 img[src*="-wbg"] {

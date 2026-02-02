@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 坤
+    mw: 川
+    wj: 寡
+    ma: |
+      [[unk-char-kun]]
 
 zhouyi: # judgement
   sources:

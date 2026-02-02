@@ -10,6 +10,13 @@ seq:
 name:
   sources:
     re: 隨
+    sh: |
+      [[unk-char-sui]]
+    tsi: |
+      [[unk-char-sui]]
+    mw: 隋
+    fu: 隋
+    ma: 規
 
 zhouyi: # judgement
   sources:

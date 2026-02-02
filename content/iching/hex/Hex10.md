@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 履
+    tsi: |
+      [[unk-char-lü]]
+    mw: 禮
+    fu: 履
+    wj: 履
+    ma: 履
 
 zhouyi: # judgement
   sources:

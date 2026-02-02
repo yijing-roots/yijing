@@ -10,6 +10,16 @@ seq:
 name:
   sources:
     re: 師
+    sh: |
+      [[unk-char-shi]]
+    tsi: |
+      [[unk-char-shi]]
+    mw: 師
+    fu: |
+      [[unk-char-shi]]
+    wj: |
+      [[unk-char-shi]]
+    ma: 師
 
 zhouyi: # judgement
   sources:

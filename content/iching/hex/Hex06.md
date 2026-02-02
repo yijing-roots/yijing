@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 訟
+    sh: 訟
+    tsi: 訟
+    mw: 訟
+    wj: 訟
+    ma: 訟
 
 zhouyi: # judgement
   sources:
