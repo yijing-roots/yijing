@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 豫
+    sh: 余
+    tsi: 介
+    mw: 余
+    fu: 豫
+    wj: 介
+    ma: 分
 
 zhouyi: # judgement
   sources:

@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 離
+    mw: 羅
+    fu: 離
+    wj: 丽
+    ma: 離
 
 zhouyi: # judgement
   sources:

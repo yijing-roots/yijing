@@ -10,6 +10,13 @@ seq:
 name:
   sources:
     re: 渙
+    sh: |
+      [[unk-char-huan]]
+    tsi: |
+      [[unk-char-5]]
+    mw: 渙
+    wj: 渙
+    ma: 奐
 
 zhouyi: # judgement
   sources:

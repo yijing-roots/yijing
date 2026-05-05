@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 大畜
+    sh: 大 [[unk-char-zhu]]
+    tsi: 大䈞
+    mw: 泰畜
+    ma: 大毒畜
 
 zhouyi: # judgement
   sources:

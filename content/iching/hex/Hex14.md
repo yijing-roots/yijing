@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 大有
+    tsi: 少又
+    mw: 大有
+    fu: 大有
+    wj: 右
+    ma: 大有
 
 zhouyi: # judgement
   sources:

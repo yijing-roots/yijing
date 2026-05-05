@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 節
+    mw: 節
+    fu: 節
+    wj: 節
+    ma: 節
 
 zhouyi: # judgement
   sources:

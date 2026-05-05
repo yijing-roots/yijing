@@ -10,6 +10,9 @@ seq:
 name:
   sources:
     re: 大壯
+    tsi: 大[[unk-char-cang]]
+    mw: 泰壯
+    wj: 大壯
 
 zhouyi: # judgement
   sources:

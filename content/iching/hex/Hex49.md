@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 革
+    sh: 革
+    tsi: 悈
+    mw: 勒
+    ma: 革
 
 zhouyi: # judgement
   sources:

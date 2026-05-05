@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 同人
+    tsi: 同人
+    mw: 同人
+    fu: 同人
+    wj: 同人
+    ma: 同人
 
 zhouyi: # judgement
   sources:

@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 未濟
+    sh: 未淒
+    tsi: |
+      [[unk-char-qie?]]
+    mw: 未濟
+    ma: 未濟
 
 zhouyi: # judgement
   sources:

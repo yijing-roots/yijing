@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 晉
+    tsi: |
+      [[unk-char-jin]]
+    mw: 溍
+    wj: |
+      [[unk-char-jin-2]]
+    ma: 晉
 
 zhouyi: # judgement
   sources:

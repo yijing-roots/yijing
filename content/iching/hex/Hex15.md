@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 謙
+    sh: |
+      [[unk-char-qian-wbg]]
+    tsi: 謙
+    mw: 嗛
+    wj: 陵
+    ma: 兼
 
 zhouyi: # judgement
   sources:

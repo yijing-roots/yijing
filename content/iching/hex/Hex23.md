@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 剝
+    tsi: 僕
+    mw: 剝
+    fu: 僕
+    ma: 僕
 
 zhouyi: # judgement
   sources:

@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 歸妹
+    tsi: |
+      [[unk-char-gui]]妹
+    mw: 歸妹
+    wj: 歸妹
+    ma: 歸妹
 
 zhouyi: # judgement
   sources:

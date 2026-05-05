@@ -10,6 +10,9 @@ seq:
 name:
   sources:
     re: 坎
+    mw: 贛
+    wj: 劳
+    ma: 犖
 
 zhouyi: # judgement
   sources:

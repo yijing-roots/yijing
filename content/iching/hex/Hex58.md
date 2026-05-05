@@ -10,6 +10,9 @@ seq:
 name:
   sources:
     re: 兌
+    mw: 奪
+    wj: 兌
+    ma: 兌
 
 zhouyi: # judgement
   sources:

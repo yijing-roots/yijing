@@ -10,6 +10,14 @@ seq:
 name:
   sources:
     re: 旅
+    sh: |
+      [[unk-char-lü-2]]
+    tsi: |
+      [[unk-char-lü-2]]
+    mw: 旅
+    fu: 旅
+    wj: 旅
+    ma: 旅
 
 zhouyi: # judgement
   sources:

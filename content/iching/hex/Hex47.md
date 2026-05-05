@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 困
+    sh: 困
+    tsi: 困
+    mw: 困
+    wj: 囷
+    ma: 困
 
 zhouyi: # judgement
   sources:

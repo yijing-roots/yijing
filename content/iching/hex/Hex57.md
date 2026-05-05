@@ -10,6 +10,8 @@ seq:
 name:
   sources:
     re: 巽
+    mw: 算
+    ma: 巽
 
 zhouyi: # judgement
   sources:

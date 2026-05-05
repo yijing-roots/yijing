@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 漸
+    sh: 漸
+    tsi: |
+      [[unk-char-4]]
+    mw: 漸
+    wj: 漸
+    ma: 漸
 
 zhouyi: # judgement
   sources:

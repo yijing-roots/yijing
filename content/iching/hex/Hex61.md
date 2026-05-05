@@ -10,6 +10,9 @@ seq:
 name:
   sources:
     re: 中孚
+    tsi: 中
+    mw: 中復
+    wj: 中[[unk-char-bao]]
 
 zhouyi: # judgement
   sources:

@@ -10,6 +10,13 @@ seq:
 name:
   sources:
     re: 頤
+    sh: 頤
+    tsi: |
+      [[unk-char-yi]]
+    mw: 頤
+    fu: 頤
+    wj: 亦
+    ma: 頤
 
 zhouyi: # judgement
   sources:

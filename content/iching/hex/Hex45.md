@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 萃
+    sh: |
+      [[unk-char-cui]]
+    tsi: 𰠄
+    mw: 卒
+    wj: 卒
+    ma: 萃
 
 zhouyi: # judgement
   sources:

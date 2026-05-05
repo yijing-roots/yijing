@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 家人
+    tsi: |
+      [[unk-char-san]]
+    mw: 家人
+    wj: 散
+    ma: 散家人
 
 zhouyi: # judgement
   sources:

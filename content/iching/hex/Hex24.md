@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 復
+    sh: 𰻇
+    tsi: 𰻇
+    mw: 復
+    fu: 復
+    wj: 復
+    ma: 復
 
 zhouyi: # judgement
   sources:

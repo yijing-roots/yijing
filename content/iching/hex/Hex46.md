@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 升
+    tsi: |
+      [[unk-char-3]]
+    mw: 登
+    fu: 登
+    wj: 升
+    ma: 稱
 
 zhouyi: # judgement
   sources:

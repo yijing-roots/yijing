@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 夬
+    sh: 夬
+    tsi: |
+      [[unk-char-jie]]
+    mw: 訣
+    wj: 罽
 
 zhouyi: # judgement
   sources:

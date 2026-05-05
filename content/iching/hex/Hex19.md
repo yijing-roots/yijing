@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 臨
+    tsi: |
+      [[unk-char-lin]]
+    mw: 林
+    fu: 林
+    wj: 臨
+    ma: 林禍
 
 zhouyi: # judgement
   sources:

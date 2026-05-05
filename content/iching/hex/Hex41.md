@@ -10,6 +10,12 @@ seq:
 name:
   sources:
     re: 損
+    tsi: |
+      [[unk-char-2]]
+    mw: 損
+    fu: 損
+    wj: 損
+    ma: 員
 
 zhouyi: # judgement
   sources:

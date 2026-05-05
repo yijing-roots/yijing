@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 觀
+    mw: 觀
+    fu: 觀
+    wj: 灌
+    ma: 觀
 
 zhouyi: # judgement
   sources:

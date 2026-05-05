@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 井
+    sh: 汬
+    mw: 井
+    fu: 井
+    wj: 井
+    ma: 井
 
 zhouyi: # judgement
   sources:

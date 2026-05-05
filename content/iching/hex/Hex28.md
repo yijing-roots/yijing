@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 大過
+    tsi: 大[[unk-char-guo]]
+    mw: 泰過
+    fu: 大過
+    wj: 大過
+    ma: 大過
 
 zhouyi: # judgement
   sources:

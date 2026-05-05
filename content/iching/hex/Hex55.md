@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 豐
+    sh: 豐
+    tsi: 酆
+    mw: 豐
+    wj: 豐
+    ma: 豐
 
 zhouyi: # judgement
   sources:

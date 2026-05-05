@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 姤
+    sh: 敂
+    tsi: |
+      [[unk-char-xi]]
+    mw: 狗
 
 zhouyi: # judgement
   sources:

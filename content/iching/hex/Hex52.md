@@ -10,6 +10,10 @@ seq:
 name:
   sources:
     re: 艮
+    sh: 艮
+    mw: 根
+    fu: 艮
+    ma: 狠
 
 zhouyi: # judgement
   sources:

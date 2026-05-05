@@ -10,6 +10,9 @@ seq:
 name:
   sources:
     re: 明夷
+    tsi: 亡[[unk-char-yi-2]]
+    mw: 明夷
+    ma: 明𡰥
 
 zhouyi: # judgement
   sources:

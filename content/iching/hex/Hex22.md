@@ -10,6 +10,11 @@ seq:
 name:
   sources:
     re: 賁
+    tsi: |
+      [[unk-char-fan]]
+    mw: 繁
+    fu: 賁
+    ma: 岑𩃟
 
 zhouyi: # judgement
   sources:

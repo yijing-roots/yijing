@@ -10,6 +10,8 @@ seq:
 name:
   sources:
     re: 震
+    mw: 辰
+    ma: 釐
 
 zhouyi: # judgement
   sources:
