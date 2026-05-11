@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：童牛之牿，元吉。
+    sh: |
+      六四僮牛之橭元吉
 tuanzhuan: # commentary
   sources:
     re: |

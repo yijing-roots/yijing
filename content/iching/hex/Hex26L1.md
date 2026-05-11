@@ -7,6 +7,9 @@ zhouyi: # judgement
   sources:
     re: |
       初九：有厲利已。
+    sh: |
+      初九又𥝢已
+
 tuanzhuan: # commentary
   sources:
     re: |

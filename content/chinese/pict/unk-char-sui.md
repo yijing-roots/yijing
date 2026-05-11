@@ -5,3 +5,5 @@ title:
 pinyin: sui
 inline_img: "/chinese/pict/unk-char-sui-wbg.png"
 ---
+
+Also represented as [[unk-char-sui-2]] on [[Unearthing the Changes]]

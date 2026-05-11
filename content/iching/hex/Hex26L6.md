@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：何天之衢，亨。
+    sh: |
+      上九天之鄉
 tuanzhuan: # commentary
   sources:
     re: |

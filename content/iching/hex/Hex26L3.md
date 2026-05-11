@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       九三：良馬逐，利艱貞。
       曰閑輿衛，利有攸往。
+    sh: |
+      九晶良馬由𥝢 堇貞曰班車𥝢又卣
 tuanzhuan: # commentary
   sources:
     re: |

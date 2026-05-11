@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：豶豕之牙，吉。
+    sh: |
+      六五芬豕之牙吉
 tuanzhuan: # commentary
   sources:
     re: |

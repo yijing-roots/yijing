@@ -19,6 +19,8 @@ zhouyi: # judgement
   sources:
     re: |
       大畜：利貞，不家食吉，利涉大川。
+    sh: |
+      大𥝢貞不而飤吉 𥝢 涉大川
 tuanzhuan: # commentary
   sources:
     re: |
