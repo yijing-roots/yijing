@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：敦復，无悔。
+    sh: |
+      …亡 𢘓
 tuanzhuan: # commentary
   sources:
     re: |

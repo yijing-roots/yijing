@@ -22,6 +22,8 @@ zhouyi: # judgement
     re: |
       无妄：元亨，利貞。
       其匪正有眚，不利有攸往。
+    sh: |
+      亡忘 元鄉𥝢貞其非又不𥝢又卣
 tuanzhuan: # commentary
   sources:
     re: |

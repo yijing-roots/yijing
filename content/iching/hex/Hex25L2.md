@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：不耕獲，不菑畬，則利有攸往。
+    sh: |
+      六二不而穫不畜 之…
 tuanzhuan: # commentary
   sources:
     re: |

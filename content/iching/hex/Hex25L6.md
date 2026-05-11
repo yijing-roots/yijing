@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：无妄，行有眚，无攸利。
+    sh: |
+      上九亡忘行有亡卣𥝢
 tuanzhuan: # commentary
   sources:
     re: |

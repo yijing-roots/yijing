@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       上六：迷復，凶，有災眚。
       用行師，終有大敗，以其國君，凶；至于十年，不克征。
+    sh: |
+      上六迷…
 tuanzhuan: # commentary
   sources:
     re: |

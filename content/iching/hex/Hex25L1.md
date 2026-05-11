@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：无妄，往吉。
+    sh: |
+      初九亡忘吉
 tuanzhuan: # commentary
   sources:
     re: |
