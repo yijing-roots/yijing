@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：孚于嘉，吉。
+    sh: |
+      九五孚于嘉吉
 tuanzhuan: # commentary
   sources:
     re: |

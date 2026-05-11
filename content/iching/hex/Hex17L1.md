@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       初九：官有渝，貞吉。
       出門交有功。
+    sh: |
+      初九官又愈貞吉 出門交有工
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,7 +11,7 @@ name:
   sources:
     re: 隨
     sh: |
-      [[unk-char-sui]]
+      [[unk-char-sui-2]]
     tsi: |
       [[unk-char-sui]]
     mw: 隋
@@ -22,6 +22,8 @@ zhouyi: # judgement
   sources:
     re: |
       隨：元亨利貞，无咎。
+    sh: |
+      [[unk-char-sui-2]] 元鄉𥝢貞亡咎
 tuanzhuan: # commentary
   sources:
     re: |

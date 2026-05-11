@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       六三：系丈夫，失小子。
       隨有求得，利居貞。
+    sh: |
+      六晶係丈夫少子[[unk-char-sui-2]]求有 𠭁𥝢 凥貞
 tuanzhuan: # commentary
   sources:
     re: |
