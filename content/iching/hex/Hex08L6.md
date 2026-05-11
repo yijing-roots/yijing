@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上六：比之无首，凶。
+    sh: |
+      上六比之亡首凶
 tuanzhuan: # commentary
   sources:
     re: |

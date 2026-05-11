@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       初六：有孚，比之，无咎。
       有孚盈缶，終來有它吉。
+    sh: |
+      初六又孚比之亡咎又孚缶冬逨又它吉
 tuanzhuan: # commentary
   sources:
     re: |

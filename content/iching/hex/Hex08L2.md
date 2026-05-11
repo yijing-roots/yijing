@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：比之自內，貞吉。
+    sh: |
+      六二比之自內吉
 tuanzhuan: # commentary
   sources:
     re: |

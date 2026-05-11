@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：比之匪人。
+    sh: |
+      六晶比之非人
 tuanzhuan: # commentary
   sources:
     re: |

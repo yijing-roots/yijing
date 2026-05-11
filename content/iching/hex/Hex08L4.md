@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：外比之，貞吉。
+    sh: |
+      六四外𢻹之亡不𥝢
 tuanzhuan: # commentary
   sources:
     re: |

@@ -22,6 +22,8 @@ zhouyi: # judgement
       比：吉。
       原筮元永貞，无咎。
       不寧方來，後夫凶。
+    sh: |
+      比 备筮元 𣴎 貞吉亡咎不方逨夫凶
 tuanzhuan: # commentary
   sources:
     re: |

@@ -524,9 +524,9 @@ caption.link-data a {
 }
 
 img.inline-img {
-  height: 1.2em;
+  height: 1em;
   width: auto;
-  vertical-align: middle;
+  vertical-align: -0.08em;
   display: inline-block;
 }
 
