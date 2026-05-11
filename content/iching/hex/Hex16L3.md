@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       六三：盱豫，悔。
       遲有悔。
+    sh: |
+      六晶可余𢘓𨒈又𢘓
 tuanzhuan: # commentary
   sources:
     re: |

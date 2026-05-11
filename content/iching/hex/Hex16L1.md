@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：鳴豫，凶。
+    sh: |
+      初六鳴余凶
 tuanzhuan: # commentary
   sources:
     re: |

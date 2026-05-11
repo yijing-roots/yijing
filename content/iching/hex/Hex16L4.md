@@ -9,6 +9,8 @@ zhouyi: # judgement
       九四：由豫，大有得。
       勿疑。
       朋盍簪。
+    sh: |
+      九四猷余大又𠭁毋𩓎㰦
 tuanzhuan: # commentary
   sources:
     re: |

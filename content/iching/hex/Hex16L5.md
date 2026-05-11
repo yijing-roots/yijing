@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：貞疾，恆不死。
+    sh: |
+      六五貞疾不死
 tuanzhuan: # commentary
   sources:
     re: |

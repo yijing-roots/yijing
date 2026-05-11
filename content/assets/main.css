@@ -530,6 +530,10 @@ img.inline-img {
   display: inline-block;
 }
 
+a:has(> img.inline-img) + a:has(> img.inline-img) {
+  margin-inline-start: 0.1em;
+}
+
 img[src*="-wbg"] {
   filter: invert(96%)
 }

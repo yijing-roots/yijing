@@ -21,6 +21,8 @@ zhouyi: # judgement
   sources:
     re: |
       豫：利建侯，行師。
+    sh: |
+      余𥝢建侯行帀
 tuanzhuan: # commentary
   sources:
     re: |

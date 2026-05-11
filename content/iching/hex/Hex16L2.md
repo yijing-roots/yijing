@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：介于石，不終日，貞吉。
+    sh: |
+      六二于石不冬日貞吉
 tuanzhuan: # commentary
   sources:
     re: |
