@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：厥孚交如，威如；吉。
+    sh: |
+      六五厥孚洨如愇如吉
 tuanzhuan: # commentary
   sources:
     re: |

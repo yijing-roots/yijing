@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：无不利，撝謙。
+    sh: |
+      …四亡不 𥝢 [[unk-char-qian]]
 tuanzhuan: # commentary
   sources:
     re: |

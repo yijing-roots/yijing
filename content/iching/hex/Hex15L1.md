@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：謙謙君子，用涉大川，吉。
+    sh: |
+      初六[[unk-char-qian]]君子用涉大川吉
 tuanzhuan: # commentary
   sources:
     re: |

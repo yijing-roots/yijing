@@ -11,7 +11,7 @@ name:
   sources:
     re: 謙
     sh: |
-      [[unk-char-qian-wbg]]
+      [[unk-char-qian]]
     tsi: 謙
     mw: 嗛
     wj: 陵
@@ -21,6 +21,8 @@ zhouyi: # judgement
   sources:
     re: |
       謙：亨，君子有終。
+    sh: |
+      [[unk-char-qian]] 鄉君子又
 tuanzhuan: # commentary
   sources:
     re: |

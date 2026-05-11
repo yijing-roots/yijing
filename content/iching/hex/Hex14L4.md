@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：匪其彭，无咎。
+    sh: |
+      …亡咎
 tuanzhuan: # commentary
   sources:
     re: |
