@@ -3,14 +3,41 @@ use std::{iter::Peekable, ops::Range, str::CharIndices};
 fn is_chinese(c: char) -> bool
 {
   match c {
-    // CJK Unified Ideographs (The main block)
+    // --- Basic Multilingual Plane (BMP) ---
+    // CJK Unified Ideographs (The "Main" Block)
     '\u{4E00}'..='\u{9FFF}' => true,
+
     // CJK Unified Ideographs Extension A
     '\u{3400}'..='\u{4DBF}' => true,
-    // CJK Unified Ideographs Extension B-I (Astral planes)
-    '\u{20000}'..='\u{323AF}' => true,
+
     // CJK Compatibility Ideographs
     '\u{F900}'..='\u{FAFF}' => true,
+
+    // Radicals & Strokes
+    '\u{2E80}'..='\u{2EFF}' | // Radicals Supplement
+    '\u{2F00}'..='\u{2FDF}' | // Kangxi Radicals
+    '\u{31C0}'..='\u{31EF}' | // CJK Strokes
+    '\u{2FF0}'..='\u{2FFF}' => true, // Ideographic Description Characters
+
+    // --- Supplementary Ideographic Plane (Plane 2 & 3) ---
+
+    // Extension B through I (The range you had, but specifically mapped)
+    '\u{20000}'..='\u{2A6DF}' | // Ext B (U+2996D is here!)
+    '\u{2A700}'..='\u{2B73F}' | // Ext C
+    '\u{2B740}'..='\u{2B81F}' | // Ext D
+    '\u{2B820}'..='\u{2CEAF}' | // Ext E
+    '\u{2CEB0}'..='\u{2EBEF}' | // Ext F
+    '\u{30000}'..='\u{3134F}' | // Ext G
+    '\u{31350}'..='\u{323AF}' | // Ext H
+    '\u{2EBF0}'..='\u{2EE5F}' => true, // Ext I
+
+    // CJK Compatibility Ideographs Supplement
+    '\u{2F800}'..='\u{2FA1F}' => true,
+
+    // Extension J (Plane 3 - Unicode 16.0+)
+    '\u{33400}'..='\u{342FF}' => true,
+    // Extra (from PDF)
+    '\u{E000}'..='\u{F8FF}' => true,
     _ => false,
   }
 }

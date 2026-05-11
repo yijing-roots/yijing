@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：食舊德，貞厲，終吉，或從王事，无成。
+    sh: |
+      六晶飤舊 㥁 貞礪冬吉或從王事亡成
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：不克訟，復即命渝，安貞吉。
+    sh: |
+      九四不克訟即令愈安貞吉
 tuanzhuan: # commentary
   sources:
     re: |

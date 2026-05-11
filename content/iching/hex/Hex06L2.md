@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：不克訟，歸而逋，其邑人三百戶，无眚。
+    sh: |
+      九二不克訟䢜肤其邑人晶四戶亡
 tuanzhuan: # commentary
   sources:
     re: |

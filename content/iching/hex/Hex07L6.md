@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上六：大君有命，開國承家，小人勿用。
+    sh: |
+      上六大君子又命啟邦丞勿用
 tuanzhuan: # commentary
   sources:
     re: |

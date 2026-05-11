@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：師或輿尸，凶。
+    sh: |
+      六晶帀或凶
 tuanzhuan: # commentary
   sources:
     re: |

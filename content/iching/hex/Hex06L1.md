@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：不永所事，小有言，終吉。
+    sh: |
+      初六 / 不出御事少又言 冬吉
 tuanzhuan: # commentary
   sources:
     re: |
