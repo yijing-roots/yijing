@@ -22,6 +22,8 @@ zhouyi: # judgement
   sources:
     re: |
       頤：貞吉。觀頤，自求口實。
+    sh: |
+      頤 [[sh-outer-red]] 貞吉觀頤自求口實
 tuanzhuan: # commentary
   sources:
     re: |

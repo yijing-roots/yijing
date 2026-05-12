@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：由頤，厲吉，利涉大川。
+    sh: |
+      上九䌛頤礪吉𥝢涉大川 [[sh-solid-black]]
 tuanzhuan: # commentary
   sources:
     re: |

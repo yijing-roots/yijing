@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：顛頤，吉，虎視眈眈，其欲逐逐，无咎。
+    sh: |
+      六四頤吉虎視融其猷攸亡咎
 tuanzhuan: # commentary
   sources:
     re: |

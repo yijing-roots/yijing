@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：拂經，居貞吉，不可涉大川。
+    sh: |
+      六五經處貞吉不可涉大川
 tuanzhuan: # commentary
   sources:
     re: |

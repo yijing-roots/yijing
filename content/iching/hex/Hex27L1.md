@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：舍爾靈龜，觀我朵頤，凶。
+    sh: |
+      初九尔霝龜觀我𢼸頤凶
 tuanzhuan: # commentary
   sources:
     re: |
