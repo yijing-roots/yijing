@@ -70,11 +70,11 @@ impl Translations
     Self {
       lang: Language::En,
 
-      name: "Nome",
+      name: "Name",
 
       received: "Received",
       suggested: "Suggested",
-      received_desc: "Clássico",
+      received_desc: "Classic version of the text",
       mw_desc: "Mǎwángduī Manuscripts (168 BCE - 马王堆帛书 )",
       sh_desc: "Shanghai Museum Manuscript (c. 300 BCE - 上博楚簡 )",
       tsi_desc: "Tsinghua Bie Gua (c. 300 BCE)",

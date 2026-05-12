@@ -9,7 +9,7 @@ zhouyi: # judgement
       上六：拘系之，乃從維之。
       王用亨于西山。
     sh: |
-      上六係而敂之從乃㽯之王用亯于西山
+      上六係而敂之從乃㽯之王用亯于西山 [[sh-solid-black]]
 tuanzhuan: # commentary
   sources:
     re: |

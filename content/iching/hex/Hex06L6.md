@@ -9,7 +9,7 @@ zhouyi: # judgement
       上九：或錫之鞶帶，終朝三褫之。
     sh: |
       上九或賜 𦄂 冬
-      朝晶 𪊬 之
+      朝晶 𪊬 之 [[sh-solid-red]]
 tuanzhuan: # commentary
   sources:
     re: |

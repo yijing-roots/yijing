@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="5.0632935"
+   height="9.4117126"
+   viewBox="0 0 5.0632935 9.4117126"
+   version="1.1"
+   id="svg3398"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs155">
+    <clipPath
+       id="clip-2">
+      <path
+         clip-rule="nonzero"
+         d="m 268,218 h 6.23047 v 10 H 268 Z m 0,0"
+         id="path153" />
+    </clipPath>
+  </defs>
+  <path
+     fill-rule="nonzero"
+     fill="#231f20"
+     fill-opacity="1"
+     d="m 4.9304845,7.2195246 h -2.98047 v -4.03125 h 2.98047 z m 0,0"
+     id="path1032" />
+  <g
+     clip-path="url(#clip-2)"
+     id="g1033"
+     transform="translate(-268.54999,-218.41328)">
+    <path
+       fill="none"
+       stroke-width="0.9"
+       stroke-linecap="butt"
+       stroke-linejoin="miter"
+       stroke="rgb(65.492249%, 64.863586%, 65.019226%)"
+       stroke-opacity="1"
+       stroke-miterlimit="4"
+       d="M 9.7655e-4,-7.7815e-4 H -4.612305 V -8.512497 H 9.7655e-4"
+       id="path1033"
+       transform="matrix(1,0,0,-1,273.6123,218.8625)"
+       style="stroke:#ff5555;stroke-opacity:1" />
+  </g>
+</svg>

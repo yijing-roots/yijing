@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：比之无首，凶。
     sh: |
-      上六比之亡首凶
+      上六比之亡首凶 [[sh-solid-red]]
 tuanzhuan: # commentary
   sources:
     re: |

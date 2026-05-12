@@ -23,7 +23,7 @@ zhouyi: # judgement
     re: |
       隨：元亨利貞，无咎。
     sh: |
-      [[unk-char-sui-2]] 元鄉𥝢貞亡咎
+      [[unk-char-sui-2]] [[sh-solid-black]] 元鄉𥝢貞亡咎
 tuanzhuan: # commentary
   sources:
     re: |

@@ -26,7 +26,7 @@ zhouyi: # judgement
     re: |
       師：貞，丈人，吉无咎。
     sh: |
-      ䷆ 帀 貞丈人吉亡咎
+      帀 [[sh-solid-red]] 貞丈人吉亡咎
 tuanzhuan: # commentary
   sources:
     re: |

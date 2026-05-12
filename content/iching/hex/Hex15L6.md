@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：鳴謙，利用行師，征邑國。
     sh: |
-      上六鳴[[unk-char-qian]]可用行帀征邦
+      上六鳴[[unk-char-qian]]可用行帀征邦 [[sh-solid-black]]
 tuanzhuan: # commentary
   sources:
     re: |

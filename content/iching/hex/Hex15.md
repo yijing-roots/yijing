@@ -22,7 +22,7 @@ zhouyi: # judgement
     re: |
       謙：亨，君子有終。
     sh: |
-      [[unk-char-qian]] 鄉君子又
+      [[unk-char-qian]] [[sh-solid-black]] 鄉君子又
 tuanzhuan: # commentary
   sources:
     re: |

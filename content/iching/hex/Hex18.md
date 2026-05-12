@@ -22,7 +22,7 @@ zhouyi: # judgement
     re: |
       蠱：元亨，利涉大川。先甲三日，後甲三日。
     sh: |
-      蛊 元鄉 𥝢 涉大川选甲晶日甲晶日
+      蛊 [[sh-solid-black]] 元鄉 𥝢 涉大川选甲晶日甲晶日
 tuanzhuan: # commentary
   sources:
     re: |

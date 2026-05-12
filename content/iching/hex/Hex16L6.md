@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：冥豫，成有渝，无咎。
     sh: |
-      上六榠余成又愈亡咎
+      上六榠余成又愈亡咎 [[sh-solid-black]]
 tuanzhuan: # commentary
   sources:
     re: |
