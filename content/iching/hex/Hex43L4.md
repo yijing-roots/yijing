@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       九四：臀无膚，其行次且。
       牽羊悔亡，聞言不信。
+    sh: |
+      九四誫亡肤其行緀疋羊𢘓亡𦖞言不冬
 tuanzhuan: # commentary
   sources:
     re: |
