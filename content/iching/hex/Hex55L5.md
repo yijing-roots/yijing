@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：來章，有慶譽，吉。
+    sh: |
+      六五章又慶懙吉
 tuanzhuan: # commentary
   sources:
     re: |

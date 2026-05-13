@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上六：豐其屋，蔀其家，闚其戶，闃其无人，三歲不覿，凶。
+    sh: |
+      上六豐其芾坿其閨其㦿其亡人晶歲不覿凶 [[sh-outer-black]]
 tuanzhuan: # commentary
   sources:
     re: |
