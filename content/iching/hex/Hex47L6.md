@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       上六：困于葛藟，于臲卼，曰動悔。
       有悔，征吉。
+    sh: |
+      上六困于䔞蘲于㓷□曰迖𢘓又𢘓征吉 [[sh-outer-red]]
 tuanzhuan: # commentary
   sources:
     re: |

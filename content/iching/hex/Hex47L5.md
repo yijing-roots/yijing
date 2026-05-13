@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：劓刖，困于赤紱，乃徐有說，利用祭祀。
+    sh: |
+      …𥝢用祭祀
 tuanzhuan: # commentary
   sources:
     re: |
