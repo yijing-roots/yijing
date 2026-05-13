@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：繫于金柅，貞吉，有攸往，見凶，羸豕孚蹢躅。
+    sh: |
+      初六繫于金柅貞吉又卣見凶豕孚是蜀
 tuanzhuan: # commentary
   sources:
     re: |

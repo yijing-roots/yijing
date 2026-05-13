@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：姤其角，吝，无咎。
+    sh: |
+      上九敂其角吝亡咎 [[sh-outer-red]]
 tuanzhuan: # commentary
   sources:
     re: |

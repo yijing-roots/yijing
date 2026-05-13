@@ -19,6 +19,8 @@ zhouyi: # judgement
   sources:
     re: |
       姤：女壯，勿用取女。
+    sh: |
+      敂 [[sh-outer-red]] 女藏勿用取女
 tuanzhuan: # commentary
   sources:
     re: |
