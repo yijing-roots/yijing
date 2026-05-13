@@ -19,6 +19,8 @@ zhouyi: # judgement
   sources:
     re: |
       蹇：利西南，不利東北；利見大人，貞吉。
+    sh: |
+      訐 [[sh-outer-red]] 𥝢西南不𥝢東北𥝢見大人
 tuanzhuan: # commentary
   sources:
     re: |

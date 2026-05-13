@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：大蹇朋來。
+    sh: |
+      九五大訐不
 tuanzhuan: # commentary
   sources:
     re: |

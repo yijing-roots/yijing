@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：往蹇來反。
+    sh: |
+      九晶訐反
 tuanzhuan: # commentary
   sources:
     re: |

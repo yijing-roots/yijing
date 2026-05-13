@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：往蹇，來譽。
+    sh: |
+      初六訐譽
 tuanzhuan: # commentary
   sources:
     re: |

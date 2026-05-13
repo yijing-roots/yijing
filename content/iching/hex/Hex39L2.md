@@ -7,6 +7,9 @@ zhouyi: # judgement
   sources:
     re: |
       六二：王臣蹇蹇，匪躬之故。
+    sh: |
+      六二王臣訐非今之古
+
 tuanzhuan: # commentary
   sources:
     re: |
