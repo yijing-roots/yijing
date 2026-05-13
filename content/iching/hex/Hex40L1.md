@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：无咎。
+    sh: |
+      初六亡咎
 tuanzhuan: # commentary
   sources:
     re: |

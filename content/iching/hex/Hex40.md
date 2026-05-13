@@ -21,6 +21,8 @@ zhouyi: # judgement
     re: |
       解：利西南，无所往，其來復吉。
       有攸往，夙吉。
+    sh: |
+      繲 [[sh-outer-red]] 𥝢西南亡所其吉又卣𠈇吉
 tuanzhuan: # commentary
   sources:
     re: |

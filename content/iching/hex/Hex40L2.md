@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：田獲三狐，得黃矢，貞吉。
+    sh: |
+      九二畋蒦晶𠭁黃矢貞吉
 tuanzhuan: # commentary
   sources:
     re: |

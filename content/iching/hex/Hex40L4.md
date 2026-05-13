@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：解而拇，朋至斯孚。
+    sh: |
+      九四繲其拇
 tuanzhuan: # commentary
   sources:
     re: |
