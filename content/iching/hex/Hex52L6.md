@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：敦艮，吉。
+    sh: |
+      上九艮吉 [[sh-outer-black]]
 tuanzhuan: # commentary
   sources:
     re: |

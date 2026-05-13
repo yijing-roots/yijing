@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：艮其身，无咎。
+    sh: |
+      六四艮其躳
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：艮其腓，不拯其隨，其心不快。
+    sh: |
+      六二艮其足不陞其其心不悸
 tuanzhuan: # commentary
   sources:
     re: |

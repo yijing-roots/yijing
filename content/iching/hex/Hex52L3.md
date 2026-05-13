@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：艮其限，列其夤，厲薰心。
+    sh: |
+      九晶艮其其礪同心
 tuanzhuan: # commentary
   sources:
     re: |

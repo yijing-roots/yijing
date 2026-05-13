@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：艮其趾，无咎，利永貞。
+    sh: |
+      …其止亡咎𥝢羕貞
 tuanzhuan: # commentary
   sources:
     re: |
