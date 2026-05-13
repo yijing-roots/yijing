@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：旅于處，得其資斧，我心不快。
+    sh: |
+      九四…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：旅瑣瑣，斯其所取災。
+    sh: |
+      初六此其所取懙
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：旅即次，懷其資，得童僕貞。
+    sh: |
+      六二即褢其㳄𠭁僮僕之貞
 tuanzhuan: # commentary
   sources:
     re: |

@@ -23,6 +23,8 @@ zhouyi: # judgement
   sources:
     re: |
       旅：小亨，旅貞吉。
+    sh: |
+       [[sh-outer-black]] 少鄉貞吉
 tuanzhuan: # commentary
   sources:
     re: |

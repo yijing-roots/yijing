@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：旅焚其次，喪其童僕，貞厲。
+    sh: |
+      九晶焚其其僮僕貞礪
 tuanzhuan: # commentary
   sources:
     re: |
