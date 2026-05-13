@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：征凶，貞厲，革言三就，有孚。
+    sh: |
+      九晶征凶革言晶就又孚
 tuanzhuan: # commentary
   sources:
     re: |

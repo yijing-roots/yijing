@@ -19,6 +19,8 @@ zhouyi: # judgement
   sources:
     re: |
       革：巳日乃孚，元亨利貞，悔亡。
+    sh: |
+      革 [[sh-outer-black]] 攺日廼孚元羕貞𥝢貞𠳨亡
 tuanzhuan: # commentary
   sources:
     re: |

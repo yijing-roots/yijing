@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：巳日乃革之，征吉，无咎。
+    sh: |
+      六二攺日乃革之征吉亡咎
 tuanzhuan: # commentary
   sources:
     re: |

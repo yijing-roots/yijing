@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：鞏用黃牛之革。
+    sh: |
+      初九用黃牛之革
 tuanzhuan: # commentary
   sources:
     re: |
