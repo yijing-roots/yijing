@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：密雲不雨，自我西郊，公弋取彼在穴。
+    sh: |
+      取皮才坹
 tuanzhuan: # commentary
   sources:
     re: |

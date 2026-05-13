@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上六：弗遇過之，飛鳥離之，凶，是謂災眚。
+    sh: |
+      上六弗遇之飛鳥羅之凶是胃亦[[sh-outer-black]]
 tuanzhuan: # commentary
   sources:
     re: |
