@@ -21,6 +21,8 @@ zhouyi: # judgement
   sources:
     re: |
       漸：女歸吉，利貞。
+    sh: |
+      漸 [[sh-outer-black]] 女䢜吉𥝢貞
 tuanzhuan: # commentary
   sources:
     re: |

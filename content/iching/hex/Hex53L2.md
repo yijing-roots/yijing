@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：鴻漸于磐，飲食衎衎，吉。
+    sh: |
+      六二䲨漸于酓飤吉
 tuanzhuan: # commentary
   sources:
     re: |

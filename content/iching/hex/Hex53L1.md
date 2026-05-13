@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：鴻漸于干，小子厲，有言，无咎。
+    sh: |
+      初六䲨漸于少子礪有言不冬
 tuanzhuan: # commentary
   sources:
     re: |
