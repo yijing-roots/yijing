@@ -21,6 +21,8 @@ zhouyi: # judgement
     re: |
       井：改邑不改井，无喪无得，往來井井。
       汔至，亦未繘井，羸其瓶，凶。
+    sh: |
+      汬 [[sh-outer-red]] 改邑不改汬亡亡𠭁汬气至亦毋汬其缾凶
 tuanzhuan: # commentary
   sources:
     re: |

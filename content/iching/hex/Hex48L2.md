@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：井谷射鮒，瓮敝漏。
+    sh: |
+      九二汬浴矤隹襒縷
 tuanzhuan: # commentary
   sources:
     re: |

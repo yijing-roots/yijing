@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：井泥不食，舊井无禽。
+    sh: |
+      初六汬暜不飤舊汬亡
 tuanzhuan: # commentary
   sources:
     re: |

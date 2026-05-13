@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：井渫不食，為我心惻，可用汲，王明，並受其福。
+    sh: |
+      九晶汬朻不飤為我心可以汲王明並受其福
 tuanzhuan: # commentary
   sources:
     re: |
