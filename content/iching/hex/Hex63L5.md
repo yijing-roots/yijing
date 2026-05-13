@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：東鄰殺牛，不如西鄰之禴祭，實受其福。
+    sh: |
+      九五東殺牛不如西之酌祭是受福吉
 tuanzhuan: # commentary
   sources:
     re: |

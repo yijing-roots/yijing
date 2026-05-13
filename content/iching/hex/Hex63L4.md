@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：繻有衣袽，終日戒。
+    sh: |
+      六四需又衣冬日戒
 tuanzhuan: # commentary
   sources:
     re: |

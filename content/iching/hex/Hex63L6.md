@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上六：濡其首，厲。
+    sh: |
+      上六需其首礪 [[sh-solid-red-inner-black]]
 tuanzhuan: # commentary
   sources:
     re: |
