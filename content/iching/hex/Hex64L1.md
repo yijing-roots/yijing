@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：濡其尾，吝。
+    sh: |
+      …閵
 tuanzhuan: # commentary
   sources:
     re: |

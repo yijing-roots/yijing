@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：未濟，征凶，利涉大川。
+    sh: |
+      六晶未淒征凶𥝢涉大川
 tuanzhuan: # commentary
   sources:
     re: |
