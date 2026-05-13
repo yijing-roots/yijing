@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：渙其血，去逖出，无咎。
+    sh: |
+      上九其血㰦易出 [[sh-solid-red-inner-black]]
 tuanzhuan: # commentary
   sources:
     re: |

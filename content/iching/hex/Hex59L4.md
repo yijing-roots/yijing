@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       六四：渙其群，元吉。
       渙有丘，匪夷所思。
+    sh: |
+      六四其群元吉其丘非台所思
 tuanzhuan: # commentary
   sources:
     re: |

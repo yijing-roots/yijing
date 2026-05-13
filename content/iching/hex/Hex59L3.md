@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：渙其躬，无悔。
+    sh: |
+      六晶其躳亡咎
 tuanzhuan: # commentary
   sources:
     re: |

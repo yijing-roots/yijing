@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：渙汗其大號，渙王居，无咎。
+    sh: |
+      九五其大其凥亡咎
 tuanzhuan: # commentary
   sources:
     re: |

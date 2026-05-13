@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：用拯馬壯，吉。
+    sh: |
+      初六馬藏吉𢘓亡
 tuanzhuan: # commentary
   sources:
     re: |

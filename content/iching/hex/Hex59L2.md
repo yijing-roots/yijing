@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：渙奔其机，悔亡。
+    sh: |
+      九二走其凥𢘓亡
 tuanzhuan: # commentary
   sources:
     re: |

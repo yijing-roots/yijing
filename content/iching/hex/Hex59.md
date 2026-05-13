@@ -23,6 +23,8 @@ zhouyi: # judgement
     re: |
       渙：亨。
       王假有廟，利涉大川，利貞。
+    sh: |
+       [[sh-solid-red-inner-black]] 鄉王叚于𥝢見大人𥝢涉大川
 tuanzhuan: # commentary
   sources:
     re: |
