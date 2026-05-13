@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三，咸其股，執其隨，往吝。
+    sh: |
+      九晶欽其執其隓吝
 tuanzhuan: # commentary
   sources:
     re: |

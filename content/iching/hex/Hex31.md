@@ -21,6 +21,8 @@ zhouyi: # judgement
   sources:
     re: |
       咸，亨，利貞，取女吉。
+    sh: |
+      欽 [[sh-hollow-black]] 鄉𥝢貞取女吉
 tuanzhuan: # commentary
   sources:
     re: |

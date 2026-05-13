@@ -21,6 +21,8 @@ zhouyi: # judgement
   sources:
     re: |
       睽：小事吉。
+    sh: |
+      楑 [[sh-outer-black]] 少事吉
 tuanzhuan: # commentary
   sources:
     re: |

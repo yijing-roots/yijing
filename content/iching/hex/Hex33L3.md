@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：係遯，有疾厲，畜臣妾吉。
+    sh: |
+      九晶係又疾礪畜臣妾吉
 tuanzhuan: # commentary
   sources:
     re: |

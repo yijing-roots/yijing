@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：悔亡，厥宗噬膚，往何咎。
+    sh: |
+      六五𢘓亡陞宗肤可咎
 tuanzhuan: # commentary
   sources:
     re: |

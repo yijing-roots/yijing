@@ -7,6 +7,9 @@ zhouyi: # judgement
   sources:
     re: |
       九四，貞吉，悔亡，憧憧往來，朋從爾思。
+    sh: |
+      九四貞吉亡𢘓憧…
+      …志
 tuanzhuan: # commentary
   sources:
     re: |

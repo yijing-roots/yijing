@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：嘉遯，貞吉。
+    sh: |
+      九五嘉吉
 tuanzhuan: # commentary
   sources:
     re: |

@@ -20,6 +20,8 @@ zhouyi: # judgement
   sources:
     re: |
       恆：亨，无咎，利貞，利有攸往。
+    sh: |
+       [[sh-outer-black]] 鄉 𥝢貞亡咎
 tuanzhuan: # commentary
   sources:
     re: |

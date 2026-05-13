@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六，咸其拇。
+    sh: |
+      初六欽其拇
 tuanzhuan: # commentary
   sources:
     re: |

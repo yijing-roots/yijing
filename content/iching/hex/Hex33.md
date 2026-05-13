@@ -22,6 +22,8 @@ zhouyi: # judgement
   sources:
     re: |
       遯：亨，小利貞。
+    sh: |
+       [[sh-outer-black]] 鄉少𥝢貞
 tuanzhuan: # commentary
   sources:
     re: |

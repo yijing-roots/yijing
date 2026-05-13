@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：睽孤，遇元夫，交孚，厲无咎。
+    sh: |
+      九四楑𠇗遇元夫交孚礪亡咎
 tuanzhuan: # commentary
   sources:
     re: |

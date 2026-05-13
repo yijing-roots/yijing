@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五，咸其脢，无悔。
+    sh: |
+      九五欽其拇亡𢘓
 tuanzhuan: # commentary
   sources:
     re: |

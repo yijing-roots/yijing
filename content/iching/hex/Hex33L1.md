@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：遯尾，厲，勿用有攸往。
+    sh: |
+      初六其尾礪勿用又卣
 tuanzhuan: # commentary
   sources:
     re: |

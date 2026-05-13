@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：肥遯，无不利。
+    sh: |
+      上九肥亡不𥝢 [[sh-outer-black]]
 tuanzhuan: # commentary
   sources:
     re: |

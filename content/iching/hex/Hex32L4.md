@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：田无禽。
+    sh: |
+      九四畋亡
 tuanzhuan: # commentary
   sources:
     re: |
