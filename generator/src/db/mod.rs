@@ -107,6 +107,7 @@ impl DB
             PageOrRef::Page(old_page) => {
               if old_page.path == page.path
               {
+                println!("integrating {:?} for lang {:?}", page.path, lang);
                 old_page.integrate(page, lang);
                 break;
               } else {

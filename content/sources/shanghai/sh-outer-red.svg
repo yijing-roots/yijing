@@ -5,8 +5,30 @@
    viewBox="0 0 5.0632935 9.4117126"
    version="1.1"
    id="svg3398"
+   sodipodi:docname="sh-outer-red.svg"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="85.00047"
+     inkscape:cx="2.5293978"
+     inkscape:cy="4.7058563"
+     inkscape:window-width="1290"
+     inkscape:window-height="1011"
+     inkscape:window-x="50"
+     inkscape:window-y="32"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg3398" />
   <defs
      id="defs155">
     <clipPath
@@ -22,7 +44,8 @@
      fill="#231f20"
      fill-opacity="1"
      d="m 4.9304845,7.2195246 h -2.98047 v -4.03125 h 2.98047 z m 0,0"
-     id="path1032" />
+     id="path1032"
+     style="stroke:#555555;stroke-opacity:1;vector-effect:non-scaling-stroke;-inkscape-stroke:hairline;stroke-width:1;stroke-dasharray:none" />
   <g
      clip-path="url(#clip-2)"
      id="g1033"

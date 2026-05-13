@@ -524,14 +524,11 @@ caption.link-data a {
 }
 
 img.inline-img {
-  height: 1em;
+  height: 0.9em;
   width: auto;
   vertical-align: -0.08em;
   display: inline-block;
-}
-
-a:has(> img.inline-img) + a:has(> img.inline-img) {
-  margin-inline-start: 0.1em;
+  margin-inline: 0.1em;
 }
 
 img[src*="-wbg"] {

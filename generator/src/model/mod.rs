@@ -83,33 +83,6 @@ impl MultiLang
     }
   }
 
-  pub fn integrate(&mut self, mut other: Self)
-  {
-    if self.is_single()
-    {
-      if other.is_single()
-      {
-        *self = other;
-        return;
-      } else {
-        std::mem::swap(self, &mut other);
-      }
-    }
-
-    match (self, other) {
-      (MultiLang::Map(self_map), MultiLang::Single(other_single)) => {
-        self_map.insert(Language::default(), other_single);
-      }
-      (MultiLang::Map(self_map), MultiLang::Map(other_map)) => {
-        for (k, v) in other_map
-        {
-          self_map.insert(k, v);
-        }
-      }
-      _ => unreachable!()
-    }
-  }
-
   pub fn is_single(&self) -> bool
   {
     match self
@@ -147,7 +120,7 @@ pub struct BasePage
 
 impl BasePage
 {
-  pub fn integrate(&mut self, added: BasePage, lang: Option<Language>)
+  pub fn integrate(&mut self, added: BasePage, mut lang: Option<Language>)
   {
     if let Some(v) = added.pinyin
     {
@@ -157,6 +130,11 @@ impl BasePage
       }
 
       self.pinyin = Some(v);
+    }
+
+    if lang.is_none() && self.title.get(Language::default()).is_none()
+    {
+      lang = Some(Language::default());
     }
 
     if let Some(lang) = lang

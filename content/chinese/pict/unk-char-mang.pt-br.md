@@ -1,7 +1,5 @@
 ---
 title: Caractere desconhecido (mang)
-pinyin: mang
-inline_img: "/chinese/pict/unk-char-mang-wbg.png"
 ---
 
 # ![caractere desconhecido](/chinese/pict/unk-char-mang-wbg.png)

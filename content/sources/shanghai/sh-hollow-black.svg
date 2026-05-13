@@ -5,8 +5,30 @@
    viewBox="0 0 5.0632782 7.1617432"
    version="1.1"
    id="svg3383"
+   sodipodi:docname="sh-hollow-black.svg"
+   inkscape:version="1.4 (e7c3feb100, 2024-10-09)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
    xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="111.70465"
+     inkscape:cx="2.5334666"
+     inkscape:cy="3.5808716"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1253" />
   <defs
      id="defs130">
     <clipPath
@@ -22,15 +44,9 @@
      id="g1253"
      transform="translate(-155.01094,-265.66327)">
     <path
-       fill="none"
-       stroke-width="0.9"
-       stroke-linecap="butt"
-       stroke-linejoin="miter"
-       stroke="#231f20"
-       stroke-opacity="1"
-       stroke-miterlimit="4"
-       d="M 0.00131225,-7.7815e-4 H -4.611969 V -6.262497 h 4.61328125"
-       transform="matrix(1,0,0,-1,160.07291,266.1125)"
-       id="path1252" />
+       style="fill:#231f20;stroke:#7c7c7c;stroke-opacity:1;vector-effect:non-scaling-stroke;-inkscape-stroke:hairline;stroke-width:1;stroke-dasharray:none"
+       d="M -5.0625,-6.7128906 V 0.44921875 H 0.00195313 V -0.45117188 H -4.1621094 V -5.8125 h 4.16406253 v -0.9003906 z"
+       id="path1252"
+       transform="matrix(1,0,0,-1,160.07291,266.1125)" />
   </g>
 </svg>
