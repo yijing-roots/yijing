@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：屯其膏，小貞吉，大貞凶。
+    fu: |
+      九五肫其膏小…貞吉大…貞凶
 tuanzhuan: # commentary
   sources:
     re: |

@@ -6,6 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: 初九：磐桓；利居貞，利建侯。
+    fu: 初九般…貞不字…十年廼字…
 tuanzhuan: # commentary
   sources:
     re: |

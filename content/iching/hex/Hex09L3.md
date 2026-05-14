@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：輿說輻，夫妻反目。
+    fu: |
+      …妻反目
 tuanzhuan: # commentary
   sources:
     re: |

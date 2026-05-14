@@ -11,6 +11,7 @@ zhouyi: # judgement
     sh: |
       九 / 二孠于少又
       言冬吉
+    fu: …小有…
 tuanzhuan: # commentary
   sources:
     re: |

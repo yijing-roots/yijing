@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       六二：包承。
       小人吉，大人否，亨。
+    fu: |
+      …亨以卜大人不吉小…人吉
 tuanzhuan: # commentary
   sources:
     re: |

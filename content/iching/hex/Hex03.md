@@ -18,6 +18,7 @@ name:
 zhouyi: # judgement
   sources:
     re: 屯：元亨，利貞，勿用有攸往，利建侯。
+    fu: …家
 tuanzhuan: # commentary
   sources:
     re: |

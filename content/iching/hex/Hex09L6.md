@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       上九：既雨既處，尚德載，婦貞厲。
       月幾望，君子征凶。
+    fu: |
+      …得戴婦貞…厲月幾望君子正…
 tuanzhuan: # commentary
   sources:
     re: |

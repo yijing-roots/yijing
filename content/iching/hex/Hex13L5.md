@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       九五：同人，先號咷而後笑。
       大師克相遇。
+    fu: |
+      九五同…人先號…後笑大師…相卜𣪠囚…
 tuanzhuan: # commentary
   sources:
     re: |

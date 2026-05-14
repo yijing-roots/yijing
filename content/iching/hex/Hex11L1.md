@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：拔茅茹，以其彙，征吉。
+    fu: |
+      …拔茅茹…
 tuanzhuan: # commentary
   sources:
     re: |

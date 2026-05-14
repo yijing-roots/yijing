@@ -34,7 +34,7 @@ zhouyi: # judgement
     sh:
       蒙亨匪我求童蒙童蒙求我 初噬告再三瀆瀆則不告利貞
     fu:
-      …我求童… …蒙求我…
+      …我求童蒙求我…三瀆則不…
   translations:
     pt-br:
       - - o: 蒙：亨

@@ -21,6 +21,8 @@ zhouyi: # judgement
     re: |
       小畜：亨。
       密雲不雨，自我西郊。
+    fu: |
+      …雨自我西鄗卜…得也
 tuanzhuan: # commentary
   sources:
     re: |

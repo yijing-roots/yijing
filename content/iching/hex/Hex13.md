@@ -20,6 +20,8 @@ zhouyi: # judgement
   sources:
     re: |
       同人于野，亨。利涉大川，利君子貞。
+    fu: |
+      同人于壄亨…君子之貞
 tuanzhuan: # commentary
   sources:
     re: |

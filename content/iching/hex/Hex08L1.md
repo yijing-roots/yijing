@@ -10,6 +10,8 @@ zhouyi: # judgement
       有孚盈缶，終來有它吉。
     sh: |
       初六又孚比之亡咎又孚缶冬逨又它吉
+    fu: |
+      …比之毋…
 tuanzhuan: # commentary
   sources:
     re: |

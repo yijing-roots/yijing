@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：履道坦坦，幽人貞吉。
+    fu: |
+      九二履道坦幽人…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：包羞。
+    fu: |
+      六三枹羞卜雨…
 tuanzhuan: # commentary
   sources:
     re: |

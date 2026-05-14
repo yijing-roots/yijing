@@ -6,6 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: 六五：黃裳，元吉。
+    fu: …事
 tuanzhuan: # commentary
   sources:
     re: 黃裳元吉，文在中也。

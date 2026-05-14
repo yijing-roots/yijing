@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：帝乙歸妹，以祉元吉。
+    fu: |
+      六五帝乙…
 tuanzhuan: # commentary
   sources:
     re: |

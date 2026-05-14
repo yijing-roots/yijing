@@ -19,6 +19,8 @@ zhouyi: # judgement
   sources:
     re: |
       否之匪人，不利君子貞，大往小來。
+    fu: |
+      …貞大往小來[卜]…
 tuanzhuan: # commentary
   sources:
     re: |

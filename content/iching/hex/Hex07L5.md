@@ -10,6 +10,8 @@ zhouyi: # judgement
       長子帥師，弟子輿尸，貞凶。
     sh: |
       六五畋有 𥝢𡠗 言亡咎長子帀弟子貞凶
+    fu: |
+      …田有禽…尸貞凶…不吉
 tuanzhuan: # commentary
   sources:
     re: |

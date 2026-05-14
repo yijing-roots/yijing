@@ -7,6 +7,9 @@ zhouyi: # judgement
   sources:
     re: |
       六三：即鹿无虞，惟入于林中，君子幾不如舍，往吝。
+    fu: |
+      六三畟鹿毋吳惟入于…子幾不如舍往吝卜有求不…
+      …吉无不利
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：傾否，先否後喜。
+    fu: |
+      …先伓後喜卜…
 tuanzhuan: # commentary
   sources:
     re: |

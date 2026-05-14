@@ -7,6 +7,9 @@ zhouyi: # judgement
   sources:
     re: |
       九三：伏戎于莽，升其高陵，三歲不興。
+    fu: |
+      …三伏戎于…興卜有罪者兇…
+      …戰斲遆強不得志卜病者不死乃𤵸
 tuanzhuan: # commentary
   sources:
     re: |

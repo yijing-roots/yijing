@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：同人于宗，吝。
+    fu: |
+      六二同人于宗吝卜子產不孝吏…
 tuanzhuan: # commentary
   sources:
     re: |

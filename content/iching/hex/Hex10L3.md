@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       六三：眇能視，跛能履，履虎尾，咥人，凶。
       武人為于大君。
+    fu: |
+      …能視跛能…尾實人凶武人為…
 tuanzhuan: # commentary
   sources:
     re: |

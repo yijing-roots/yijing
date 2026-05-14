@@ -21,6 +21,9 @@ zhouyi: # judgement
       坤：元亨，利牝馬之貞。
       君子有攸往，先迷後得主，利西南得朋，東北喪朋。
       安貞，吉。
+    fu: |
+      …朋東…
+      …貞吉卜…
 tuanzhuan: # commentary
   sources:
     re:

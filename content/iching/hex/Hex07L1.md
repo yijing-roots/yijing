@@ -9,6 +9,8 @@ zhouyi: # judgement
       初六：師出以律，否臧凶。
     sh: |
       初六帀出以聿不𪺞凶
+    fu: |
+      …師出…
 tuanzhuan: # commentary
   sources:
     re: |

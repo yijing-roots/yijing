@@ -25,6 +25,8 @@ zhouyi: # judgement
       利見大人，不利涉大川。
     sh: |
       ䷅ 訟 又孚中吉冬凶 𥝢 用見大人不 𥝢 涉大川
+    fu: |
+      …不利涉大…
 tuanzhuan: # commentary
   sources:
     re: |
