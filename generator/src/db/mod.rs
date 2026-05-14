@@ -88,7 +88,7 @@ impl DB
     self.pages.get(name)
   }
 
-  fn add_to_pages(&mut self, page: BasePage, lang: Option<Language>)
+  fn add_to_pages(&mut self, page: BasePage, lang: Option<Language>, is_empty: bool)
   {
     let mut all_parts = String::new();
     for part in page.path.iter().rev()
@@ -113,7 +113,7 @@ impl DB
               } else {
                 let old_page = std::mem::take(old_page);
                 *occupied_entry.get_mut() = PageOrRef::Index(vec![old_page.path.join("/"), page.path.join("/")]);
-                self.add_to_pages(old_page, lang);
+                self.add_to_pages(old_page, lang, is_empty);
               }
             }
 
@@ -130,8 +130,9 @@ impl DB
     }
   }
 
-  pub fn add_page(&mut self, path: &mut PathBuf, mut page: BasePage)
+  pub fn add_page(&mut self, path: &mut PathBuf, mut page: BasePage, is_empty: bool)
   {
+    page.is_empty = is_empty;
     let mut lang = None;
     if let Some(ext) = path.extension()
     {
@@ -152,6 +153,6 @@ impl DB
       page.title.replace_lang(Language::default());
     }
     page.path = path.iter().map(|v| v.to_str().unwrap().to_owned()).collect();
-    self.add_to_pages(page, lang);
+    self.add_to_pages(page, lang, is_empty);
   }
 }

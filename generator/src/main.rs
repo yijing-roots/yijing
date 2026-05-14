@@ -40,7 +40,8 @@ fn build_db() -> anyhow::Result<DB>
       let meta: BasePage = serde_path_to_error::deserialize(json)?;
       let mut path = entry.into_path().strip_prefix("../content").unwrap().to_path_buf();
       path.set_extension("");
-      db.add_page(&mut path, meta);
+      let is_empty = parsed.content.trim().is_empty();
+      db.add_page(&mut path, meta, is_empty);
     } else {
     }
   }

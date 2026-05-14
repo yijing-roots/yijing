@@ -122,6 +122,11 @@ impl BasePage
 {
   pub fn integrate(&mut self, added: BasePage, mut lang: Option<Language>)
   {
+    if self.is_empty && !added.is_empty
+    {
+      self.is_empty = false;
+    }
+
     if let Some(v) = added.pinyin
     {
       if let Some(old) = &self.pinyin
