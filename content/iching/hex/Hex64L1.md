@@ -1,7 +1,7 @@
 ---
 title:
-  en: hexagram 64 line 1
-  pt-br: hexagrama 64 linha 1
+  en: Hexagram 64 Line 1
+  pt-br: Hexagrama 64 Linha 1
 
 zhouyi: # judgement
   sources:
