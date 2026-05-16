@@ -344,8 +344,14 @@ impl<'a> MarkdownMapper<'a>
 
           if page.is_empty
           {
+            if let Some(img) = &page.inline_img
+            {
+              self.deque.push_back(Event::InlineHtml(format!("<img class=\"inline-img\" src=\"{}\" />", img).into()));
+            } else if should_include_title {
+              self.deque.push_back(Event::Text(title));
+            }
+
             self.consume_until_tag(TagEnd::Link, false);
-            self.deque.push_back(Event::Text(title));
             return true;
           }
 
