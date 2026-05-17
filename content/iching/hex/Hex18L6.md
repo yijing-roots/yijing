@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：不事王侯，高尚其事。
+    fu: |
+      …侯高上其事卜事…
 tuanzhuan: # commentary
   sources:
     re: |

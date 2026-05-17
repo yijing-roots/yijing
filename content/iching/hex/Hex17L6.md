@@ -10,6 +10,8 @@ zhouyi: # judgement
       王用亨于西山。
     sh: |
       上六係而敂之從乃㽯之王用亯于西山 [[sh-solid-black]]
+    fu: |
+      …上六拘…亨於支山卜有求…
 tuanzhuan: # commentary
   sources:
     re: |

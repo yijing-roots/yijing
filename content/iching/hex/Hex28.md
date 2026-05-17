@@ -20,6 +20,8 @@ zhouyi: # judgement
   sources:
     re: |
       大過：棟橈，利有攸往，亨。
+    fu: |
+      大過橦橈利用攸往亨卜病者不死妻夫不相去…不死…
 tuanzhuan: # commentary
   sources:
     re: |

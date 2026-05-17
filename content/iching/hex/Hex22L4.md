@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：賁如皤如，白馬翰如，匪寇婚媾。
+    fu: |
+      …皤如白馬翰如匪寇…
 tuanzhuan: # commentary
   sources:
     re: |

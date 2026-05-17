@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：月幾望，馬匹亡，无咎。
+    fu: |
+      六四月幾望…
 tuanzhuan: # commentary
   sources:
     re: |

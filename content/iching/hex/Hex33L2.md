@@ -9,6 +9,8 @@ zhouyi: # judgement
       六二：執之用黃牛之革，莫之勝說。
     sh: |
       六二用黃牛之革莫之
+    fu: |
+      …莫之勝說…
 tuanzhuan: # commentary
   sources:
     re: |

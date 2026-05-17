@@ -7,6 +7,10 @@ zhouyi: # judgement
   sources:
     re: |
       九二：枯楊生稊，老夫得其女妻，无不利。
+    fu: |
+      九二枯楊…生𦯔老夫得…
+      …女妻无不利卜病者不死戰鬭…
+      …適強而有勝有罪而𠨧徙…
 tuanzhuan: # commentary
   sources:
     re: |

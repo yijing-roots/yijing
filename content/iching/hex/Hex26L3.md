@@ -10,6 +10,8 @@ zhouyi: # judgement
       曰閑輿衛，利有攸往。
     sh: |
       九晶良馬由𥝢 堇貞曰班車𥝢又卣
+    fu: |
+      九三良馬遂利…
 tuanzhuan: # commentary
   sources:
     re: |

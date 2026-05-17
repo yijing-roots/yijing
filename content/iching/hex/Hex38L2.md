@@ -9,6 +9,8 @@ zhouyi: # judgement
       九二：遇主于巷，无咎。
     sh: |
       九二遇宔于亡咎
+    fu: |
+      …厲不得
 tuanzhuan: # commentary
   sources:
     re: |

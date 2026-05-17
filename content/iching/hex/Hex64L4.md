@@ -9,6 +9,8 @@ zhouyi: # judgement
       九四：貞吉，悔亡，震用伐鬼方，三年有賞于大國。
     sh: |
       九四貞吉…
+    fu: |
+      …大國…
 tuanzhuan: # commentary
   sources:
     re: |

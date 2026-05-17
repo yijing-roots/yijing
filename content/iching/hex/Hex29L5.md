@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：坎不盈，祗既平，无咎。
+    fu: |
+      …咎卜百吏盡吉
 tuanzhuan: # commentary
   sources:
     re: |

@@ -23,6 +23,8 @@ zhouyi: # judgement
       汔至，亦未繘井，羸其瓶，凶。
     sh: |
       汬 [[sh-outer-red]] 改邑不改汬亡亡𠭁汬气至亦毋汬其缾凶
+    fu: |
+      …邑不…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：臀困于株木，入于幽谷，三歲不覿。
+    fu: |
+      …三歲不□…
 tuanzhuan: # commentary
   sources:
     re: |

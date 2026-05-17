@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：虞吉，有它不燕。
+    fu: |
+      初九吳…
 tuanzhuan: # commentary
   sources:
     re: |

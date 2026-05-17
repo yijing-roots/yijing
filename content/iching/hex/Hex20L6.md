@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：觀其生，君子无咎。
+    fu: |
+      …觀其…
 tuanzhuan: # commentary
   sources:
     re: |

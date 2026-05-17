@@ -24,6 +24,8 @@ zhouyi: # judgement
       遯：亨，小利貞。
     sh: |
        [[sh-outer-black]] 鄉少𥝢貞
+    fu: |
+      …之以吉居事不吉
 tuanzhuan: # commentary
   sources:
     re: |

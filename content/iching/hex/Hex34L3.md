@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       九三：小人用壯，君子用罔，貞厲。
       羝羊觸藩，羸其角。
+    fu: |
+      …羊觸藩羸其…
 tuanzhuan: # commentary
   sources:
     re: |

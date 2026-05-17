@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：樽酒簋貳，用缶，納約自牖，終无咎。
+    fu: |
+      …自牖終无咎卜病…
 tuanzhuan: # commentary
   sources:
     re: |

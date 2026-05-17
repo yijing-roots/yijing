@@ -18,6 +18,8 @@ zhouyi: # judgement
   sources:
     re: |
       中孚：豚魚吉，利涉大川，利貞。
+    fu: |
+      …大谷
 tuanzhuan: # commentary
   sources:
     re: |

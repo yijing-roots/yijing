@@ -24,6 +24,8 @@ zhouyi: # judgement
       用大牲吉，利有攸往。
     sh: |
        [[sh-outer-red]] 王于𥝢見大人鄉𥝢貞用大牲𥝢又卣
+    fu: |
+      …吉
 tuanzhuan: # commentary
   sources:
     re: |

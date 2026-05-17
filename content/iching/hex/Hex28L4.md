@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：棟隆，吉；有它吝。
+    fu: |
+      …□吉有它吝卜邑及…
 tuanzhuan: # commentary
   sources:
     re: |

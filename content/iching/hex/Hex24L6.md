@@ -10,6 +10,8 @@ zhouyi: # judgement
       用行師，終有大敗，以其國君，凶；至于十年，不克征。
     sh: |
       上六迷…
+    fu: |
+      上六迷復凶有囗…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -22,6 +22,8 @@ zhouyi: # judgement
     re: |
       復：亨。出入无疾，朋來无咎。
       反復其道，七日來復，利有攸往。
+    fu: |
+      …馮來无咎…
 tuanzhuan: # commentary
   sources:
     re: |

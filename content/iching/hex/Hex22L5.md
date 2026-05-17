@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：賁于丘園，束帛戔戔，吝，終吉。
+    fu: |
+      …後吉
 tuanzhuan: # commentary
   sources:
     re: |

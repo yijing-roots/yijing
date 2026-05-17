@@ -19,6 +19,8 @@ zhouyi: # judgement
   sources:
     re: |
       剝：不利有攸往。
+    fu: |
+      …終得不喜罪人不吉
 tuanzhuan: # commentary
   sources:
     re: |

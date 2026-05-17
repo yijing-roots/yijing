@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：翰音登于天，貞凶。
+    fu: |
+      上九翰音…
 tuanzhuan: # commentary
   sources:
     re: |

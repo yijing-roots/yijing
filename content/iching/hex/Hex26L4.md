@@ -9,6 +9,8 @@ zhouyi: # judgement
       六四：童牛之牿，元吉。
     sh: |
       六四僮牛之橭元吉
+    fu: |
+      …四童…
 tuanzhuan: # commentary
   sources:
     re: |

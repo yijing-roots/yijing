@@ -9,6 +9,8 @@ zhouyi: # judgement
       九五：孚于嘉，吉。
     sh: |
       九五孚于嘉吉
+    fu: |
+      九五復嘉吉卜…有患難者解
 tuanzhuan: # commentary
   sources:
     re: |

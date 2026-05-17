@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       九四：无咎，弗過遇之。
       往厲必戒，勿用永貞。
+    fu: |
+      …之往厲…
 tuanzhuan: # commentary
   sources:
     re: |

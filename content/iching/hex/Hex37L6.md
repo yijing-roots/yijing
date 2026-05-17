@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：有孚威如，終吉。
+    fu: |
+      …如終吉卜…
 tuanzhuan: # commentary
   sources:
     re: |

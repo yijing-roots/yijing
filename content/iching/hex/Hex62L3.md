@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：弗過防之，從或戕之，凶。
+    fu: |
+      …弗過…
 tuanzhuan: # commentary
   sources:
     re: |

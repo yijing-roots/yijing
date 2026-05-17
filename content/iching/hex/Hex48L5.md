@@ -9,6 +9,8 @@ zhouyi: # judgement
       九五：井冽，寒泉食。
     sh: |
       九五汬寒泉飤
+    fu: |
+      九五井厲□…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：童觀，小人无咎，君子吝。
+    fu: |
+      …六童觀…小人无咎…君子吝卜次…
 tuanzhuan: # commentary
   sources:
     re: |

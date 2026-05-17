@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：噬膚滅鼻，无咎。
+    fu: |
+      六二筮膚威…
 tuanzhuan: # commentary
   sources:
     re: |

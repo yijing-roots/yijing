@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：頻復，厲无咎。
+    fu: |
+      六三頻…
 tuanzhuan: # commentary
   sources:
     re: |

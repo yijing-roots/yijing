@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：鼎玉鉉，大吉，无不利。
+    fu: |
+      上九鼎…大吉无不…
 tuanzhuan: # commentary
   sources:
     re: |

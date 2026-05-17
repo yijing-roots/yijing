@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：屨校滅趾，无咎。
+    fu: |
+      初九屢校威…囚者桎梏吉不兇
 tuanzhuan: # commentary
   sources:
     re: |

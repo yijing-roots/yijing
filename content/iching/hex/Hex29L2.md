@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：坎有險，求小得。
+    fu: |
+      …有險…
 tuanzhuan: # commentary
   sources:
     re: |

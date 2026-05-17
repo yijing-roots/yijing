@@ -10,6 +10,8 @@ zhouyi: # judgement
       遲有悔。
     sh: |
       六晶可余𢘓𨒈又𢘓
+    fu: |
+      六三歌豫悔夷…有悔卜…
 tuanzhuan: # commentary
   sources:
     re: |

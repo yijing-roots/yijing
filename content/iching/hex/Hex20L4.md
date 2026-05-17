@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：觀國之光，利用賓于王。
+    fu: |
+      …之光利用…
 tuanzhuan: # commentary
   sources:
     re: |

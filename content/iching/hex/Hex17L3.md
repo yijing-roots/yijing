@@ -10,6 +10,8 @@ zhouyi: # judgement
       隨有求得，利居貞。
     sh: |
       六晶係丈夫少子[[unk-char-sui-2]]求有 𠭁𥝢 凥貞
+    fu: |
+      六三係小…丈夫失…小子隨有求…得利虛貞卜家…
 tuanzhuan: # commentary
   sources:
     re: |

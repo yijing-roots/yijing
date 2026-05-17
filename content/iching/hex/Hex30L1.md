@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：履錯然，敬之无咎。
+    fu: |
+      初九履然…敬之无咎卜臨官立眾…敬其下乃吉…
 tuanzhuan: # commentary
   sources:
     re: |

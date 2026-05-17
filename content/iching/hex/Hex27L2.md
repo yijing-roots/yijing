@@ -9,6 +9,8 @@ zhouyi: # judgement
       六二：顛頤，拂經，于丘頤，征凶。
     sh: |
       六二曰頤經于北洍征凶
+    fu: |
+      六二奠頤弗經于丘頤政凶求不得…
 tuanzhuan: # commentary
   sources:
     re: |

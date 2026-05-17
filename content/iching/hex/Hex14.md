@@ -20,6 +20,8 @@ zhouyi: # judgement
   sources:
     re: |
       大有：元亨。
+    fu: |
+      大有元亨卜雨不雨…无交害非咎艱則…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,8 @@ zhouyi: # judgement
       初九：舍爾靈龜，觀我朵頤，凶。
     sh: |
       初九尔霝龜觀我𢼸頤凶
+    fu: |
+      初九舍而靈龜觀我…端頤凶濟…吏
 tuanzhuan: # commentary
   sources:
     re: |

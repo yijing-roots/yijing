@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：眇能視，利幽人之貞。
+    fu: |
+      …幽人之貞…
 tuanzhuan: # commentary
   sources:
     re: |

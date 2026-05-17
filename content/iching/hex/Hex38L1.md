@@ -9,6 +9,8 @@ zhouyi: # judgement
       初九：悔亡，喪馬勿逐，自復；見惡人无咎。
     sh: |
       初九𢘓馬勿由自見人亡咎
+    fu: |
+      初九悔亡喪馬…
 tuanzhuan: # commentary
   sources:
     re: |

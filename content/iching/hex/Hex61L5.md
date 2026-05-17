@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：有孚攣如，无咎。
+    fu: |
+      …取婦嫁女不吉田不得
 tuanzhuan: # commentary
   sources:
     re: |

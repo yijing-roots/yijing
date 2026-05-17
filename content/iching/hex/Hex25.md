@@ -24,6 +24,9 @@ zhouyi: # judgement
       其匪正有眚，不利有攸往。
     sh: |
       亡忘 [[sh-solid-black]] 元鄉𥝢貞其非又不𥝢又卣
+    fu: |
+      …无亡元亨利貞其匪𨒌有眚不利有攸往卜雨不雨不□…
+      …齊不吏君不吉田魚不得
 tuanzhuan: # commentary
   sources:
     re: |

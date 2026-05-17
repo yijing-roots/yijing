@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：剝床以足，蔑貞凶。
+    fu: |
+      初六僕…足蔑貞凶卜…
 tuanzhuan: # commentary
   sources:
     re: |

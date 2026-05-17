@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：黃離，元吉。
+    fu: |
+      …之上吉非則凶
 tuanzhuan: # commentary
   sources:
     re: |

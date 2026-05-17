@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：過其祖，遇其妣；不及其君，遇其臣；无咎。
+    fu: |
+      六二過…其君遇…
 tuanzhuan: # commentary
   sources:
     re: |

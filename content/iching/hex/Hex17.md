@@ -24,6 +24,8 @@ zhouyi: # judgement
       隨：元亨利貞，无咎。
     sh: |
       [[unk-char-sui-2]] [[sh-solid-black]] 元鄉𥝢貞亡咎
+    fu: |
+      …貞无咎卜病者…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,8 @@ zhouyi: # judgement
       九二：井谷射鮒，瓮敝漏。
     sh: |
       九二汬浴矤隹襒縷
+    fu: |
+      …敝屢卜半及家彼半…
 tuanzhuan: # commentary
   sources:
     re: |

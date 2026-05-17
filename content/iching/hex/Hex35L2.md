@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：晉如，愁如，貞吉。受茲介福，于其王母。
+    fu: |
+      …福于其王母…
 tuanzhuan: # commentary
   sources:
     re: |

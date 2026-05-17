@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：壯于趾，征凶，有孚。
+    fu: |
+      初九壯…有復卜…
 tuanzhuan: # commentary
   sources:
     re: |

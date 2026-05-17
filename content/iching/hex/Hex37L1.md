@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：閑有家，悔亡。
+    fu: |
+      …閒有家悔亡…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,8 @@ zhouyi: # judgement
       九四：好遯，君子吉，小人否。
     sh: |
       九四好君子吉否
+    fu: |
+      …吉小…吉
 tuanzhuan: # commentary
   sources:
     re: |

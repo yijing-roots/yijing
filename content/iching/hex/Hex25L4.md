@@ -9,6 +9,8 @@ zhouyi: # judgement
       九四：可貞，无咎。
     sh: |
       九四可貞亡咎
+    fu: |
+      九四可貞无咎…
 tuanzhuan: # commentary
   sources:
     re: |

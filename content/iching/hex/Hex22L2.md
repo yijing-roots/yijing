@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：賁其須。
+    fu: |
+      六二賁…
 tuanzhuan: # commentary
   sources:
     re: |

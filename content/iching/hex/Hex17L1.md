@@ -10,6 +10,8 @@ zhouyi: # judgement
       出門交有功。
     sh: |
       初九官又愈貞吉 出門交有工
+    fu: |
+      …九官有…貞吉出門交有…
 tuanzhuan: # commentary
   sources:
     re: |

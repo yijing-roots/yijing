@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：升虛邑。
+    fu: |
+      九三登虛邑卜病…
 tuanzhuan: # commentary
   sources:
     re: |

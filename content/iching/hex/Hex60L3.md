@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：不節若，則嗟若，无咎。
+    fu: |
+      …不節若則…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：藉用白茅，无咎。
+    fu: |
+      初六□用白…不死
 tuanzhuan: # commentary
   sources:
     re: |

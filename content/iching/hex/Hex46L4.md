@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：王用亨于岐山，吉无咎。
+    fu: |
+      …亨于枝山吉…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：飛鳥以凶。
+    fu: |
+      …六非鳥…
 tuanzhuan: # commentary
   sources:
     re: |

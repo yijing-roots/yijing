@@ -9,6 +9,8 @@ zhouyi: # judgement
       九三：往蹇來反。
     sh: |
       九晶訐反
+    fu: |
+      …往來反卜病不死…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：突如其來如，焚如，死如，棄如。
+    fu: |
+      九四其出如其來如紛如棄…
 tuanzhuan: # commentary
   sources:
     re: |

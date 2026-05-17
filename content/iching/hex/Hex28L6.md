@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上六：過涉滅頂，凶，无咎。
+    fu: |
+      上六過涉…
 tuanzhuan: # commentary
   sources:
     re: |

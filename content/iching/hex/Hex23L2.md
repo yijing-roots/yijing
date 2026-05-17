@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：剝床以辨，蔑貞凶。
+    fu: |
+      …僕牀以辨蔑貞…
 tuanzhuan: # commentary
   sources:
     re: |

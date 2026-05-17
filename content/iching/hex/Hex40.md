@@ -23,6 +23,8 @@ zhouyi: # judgement
       有攸往，夙吉。
     sh: |
       繲 [[sh-outer-red]] 𥝢西南亡所其吉又卣𠈇吉
+    fu: |
+      …吉有攸往…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -20,6 +20,8 @@ zhouyi: # judgement
   sources:
     re: |
       困：亨，貞，大人吉，无咎，有言不信。
+    fu: |
+      …言不…
 tuanzhuan: # commentary
   sources:
     re: |

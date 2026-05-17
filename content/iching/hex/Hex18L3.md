@@ -9,6 +9,8 @@ zhouyi: # judgement
       九三：幹父之蠱，小有悔，无大咎。
     sh: |
       九晶父之蛊少又…
+    fu: |
+      …小有悔…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：知臨，大君之宜，吉。
+    fu: |
+      …大君之義吉…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,6 +10,8 @@ zhouyi: # judgement
       有孚在道，以明，何咎。
     sh: |
       九四[[unk-char-sui-2]]又巂貞工又孚才道已明可咎
+    fu: |
+      …罪
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,8 @@ zhouyi: # judgement
       初六：遯尾，厲，勿用有攸往。
     sh: |
       初六其尾礪勿用又卣
+    fu: |
+      初六椽…厲勿用有攸初六遯尾厲勿用有攸往…
 tuanzhuan: # commentary
   sources:
     re: |

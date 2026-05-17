@@ -9,6 +9,8 @@ zhouyi: # judgement
       九五，咸其脢，无悔。
     sh: |
       九五欽其拇亡𢘓
+    fu: |
+      …其父…
 tuanzhuan: # commentary
   sources:
     re: |

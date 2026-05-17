@@ -9,6 +9,8 @@ zhouyi: # judgement
       六五：敦復，无悔。
     sh: |
       …亡 𢘓
+    fu: |
+      …五敦復无悔…得
 tuanzhuan: # commentary
   sources:
     re: |

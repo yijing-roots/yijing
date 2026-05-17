@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：鼎黃耳，金鉉，利貞。
+    fu: |
+      …大事凶
 tuanzhuan: # commentary
   sources:
     re: |

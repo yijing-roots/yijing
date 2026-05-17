@@ -9,6 +9,8 @@ zhouyi: # judgement
       九二：幹母之蠱，不可貞。
     sh: |
       九二母之蛊不可貞
+    fu: |
+      …幹母之…
 tuanzhuan: # commentary
   sources:
     re: |

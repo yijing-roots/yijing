@@ -9,6 +9,8 @@ zhouyi: # judgement
       六二：系小子，失丈夫。
     sh: |
       六二係少子丈夫
+    fu: |
+      …失丈夫卜…吉
 tuanzhuan: # commentary
   sources:
     re: |

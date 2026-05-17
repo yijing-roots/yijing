@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：无攸遂，在中饋，貞吉。
+    fu: |
+      六二无…中貴貞…
 tuanzhuan: # commentary
   sources:
     re: |

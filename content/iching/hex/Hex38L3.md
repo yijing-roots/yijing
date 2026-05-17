@@ -9,6 +9,8 @@ zhouyi: # judgement
       六三：見輿曳，其牛掣，其人天且劓，无初有終。
     sh: |
       六晶見車遏其牛其人天劓亡初又冬
+    fu: |
+      六三見…車𣷞其牛絜其人天且劓…无初有…
 tuanzhuan: # commentary
   sources:
     re: |

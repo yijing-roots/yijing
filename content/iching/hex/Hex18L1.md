@@ -9,6 +9,8 @@ zhouyi: # judgement
       初六：幹父之蠱，有子，考无咎，厲終吉。
     sh: |
       初六父之蛊又子考亡咎礪冬吉
+    fu: |
+      …六幹…咎厲冬吉卜有…
 tuanzhuan: # commentary
   sources:
     re: |
