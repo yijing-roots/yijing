@@ -581,4 +581,10 @@ a[href*=":"]::after {
 .hidden-text {
   position: absolute;
   color: transparent;
+  width: 1em;
+  height: 1em;
+  display: block;
+  left: 0;
+  top: 0;
+  letter-spacing: 0.5em;
 }

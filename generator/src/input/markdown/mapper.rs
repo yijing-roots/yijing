@@ -219,11 +219,11 @@ impl<'a> MarkdownMapper<'a>
           {
             Some(PageOrRef::Page(page)) => {
 
-              let mut name =
+              let (mut name, after) =
                 if let Some(inline_img) = &page.inline_img {
-                  format!("<img class=\"inline-img\" src=\"{}\" />", inline_img)
+                  (format!("<img class=\"inline-img\" src=\"{}\" />", inline_img), html! { span.hidden-text { (char_string.to_owned()) }})
                 } else {
-                  char_string.to_owned()
+                  (char_string.to_owned(), PreEscaped(String::new()))
                 };
 
               if let Some(pinyin) = &page.pinyin
@@ -234,11 +234,11 @@ impl<'a> MarkdownMapper<'a>
               let content = match (page.is_empty, page.title.get(self.transformer.lang)) {
                   (false, Some(v)) => {
                     let location = absolute_adress_of_page(page, self.transformer.lang);
-                    (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { span.hidden-text { (char_string.to_owned()) }} } }).into_string()
+                    (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
                   }
                   (true, Some(v)) => {
                     let location = absolute_adress_of_page(page, self.transformer.lang);
-                    (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { span.hidden-text { (char_string.to_owned()) }} } }).into_string()
+                    (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
                   }
                   _ => name
                 };
