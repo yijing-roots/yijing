@@ -5,11 +5,14 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      六二：包承，小人吉，大人否，亨。
     re: |
-      六二：包承。
-      小人吉，大人否，亨。
+      六二，包承，小人吉，大人否，亨。
     fu: |
       …亨以卜大人不吉小…人吉
+    mw: |
+      六二，枹承，小人吉。大人不 亨。
 tuanzhuan: # commentary
   sources:
     re: |

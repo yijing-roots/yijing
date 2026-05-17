@@ -6,7 +6,7 @@ seq:
   kingwen: 12
   utf: ䷋
   fuxi: 7
-  mw: 41
+  mw: 2
 name:
   sources:
     re: 否
@@ -17,10 +17,14 @@ name:
 
 zhouyi: # judgement
   sources:
+    si: |
+      《否》：否之匪人，不利 君子贞。大往小来。
     re: |
-      否之匪人，不利君子貞，大往小來。
+      否之匪人，不利 君子貞，大往小來。
     fu: |
       …貞大往小來[卜]…
+    mw: |
+      婦之非人，不利，君子貞。大往小來。
 tuanzhuan: # commentary
   sources:
     re: |

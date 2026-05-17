@@ -5,10 +5,12 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: 六三：包羞。
     re: |
-      六三：包羞。
+      六三，包羞。
     fu: |
       六三枹羞卜雨…
+    mw: 六三，枹憂。
 tuanzhuan: # commentary
   sources:
     re: |
