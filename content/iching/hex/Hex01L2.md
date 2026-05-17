@@ -5,8 +5,10 @@ title:
 
 zhouyi: # judgement
   sources:
-    re: 九二：見龍在田，利見大人。
+    si: 九二：见龙在田，利见大人。
+    re: 九二，見龍在田，利見大人。
     fu: …九二見…
+    mw: 九二，見龍在田，利見大人。
 tuanzhuan: # commentary
   sources:
     re: 見龍在田，德施普也。

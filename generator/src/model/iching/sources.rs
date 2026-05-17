@@ -7,6 +7,9 @@ use crate::{ctx::Ctx, model::Language};
 pub enum HexSource
 {
   /** The commonly received text */
+  #[serde(alias = "si")]
+  Simplified,
+  /** The commonly received text */
   #[serde(alias = "re")]
   Received,
   /** Mǎwángduī Manuscripts (马王堆帛书 - 168 BCE) */
@@ -37,6 +40,7 @@ impl HexSource
   pub const ALL: &[HexSource] = &[
     HexSource::Suggested,
     HexSource::Received,
+    HexSource::Simplified,
     HexSource::Shanghai,
     HexSource::Tsinghua,
     HexSource::Wangjiatai,
@@ -49,6 +53,7 @@ impl HexSource
   {
     match self {
       Self::Received => "re",
+      Self::Simplified => "si",
       Self::Mawangdui => "mw",
       Self::Shanghai => "sh",
       Self::Tsinghua => "tsi",
@@ -63,6 +68,7 @@ impl HexSource
   {
     match self {
       Self::Received => ctx.t.received,
+      Self::Simplified => ctx.t.simplified,
       Self::Mawangdui => "Mawangdui",
       Self::Shanghai => "Shanghai",
       Self::Tsinghua => "Tsinghua",
@@ -77,6 +83,7 @@ impl HexSource
   {
     match self {
       Self::Received => ctx.t.received_desc,
+      Self::Simplified => ctx.t.simplified_desc,
       Self::Mawangdui => ctx.t.mw_desc,
       Self::Shanghai => ctx.t.sh_desc,
       Self::Tsinghua => ctx.t.tsi_desc,

@@ -15,8 +15,10 @@ pub struct Translations
   pub name: &'static str,
 
   // sources
+  pub simplified: &'static str,
   pub received: &'static str,
   pub suggested: &'static str,
+  pub simplified_desc: &'static str,
   pub received_desc: &'static str,
   pub mw_desc: &'static str,
   pub sh_desc: &'static str,
@@ -45,9 +47,11 @@ impl Translations
 
       name: "Nome",
 
-      received: "Clássico",
+      simplified: "Simplificada",
+      received: "Recebida (Clássica)",
       suggested: "Sugestão",
-      received_desc: "Versão clássica do texto",
+      simplified_desc: "Versão simplificada do texto recebido (《十三经注疏（标点本）·周易正义》，北京大学出版社1999年出版)",
+      received_desc: "Versão clássica do texto (《十三经注疏》，上海古籍出版社1997年出版)",
       mw_desc: "Manuscritos de Mǎwángduī (168 AEC - 马王堆帛书 )",
       sh_desc: "Manuscrito do Museu de Shanghai (c. 300 AEC - 上博楚簡)",
       tsi_desc: "Tsinghua Bie Gua (c. 300 AEC)",
@@ -72,9 +76,11 @@ impl Translations
 
       name: "Name",
 
-      received: "Received",
+      simplified: "Received Simplified",
+      received: "Received (traditional)",
       suggested: "Suggested",
-      received_desc: "Classic version of the text",
+      received_desc: "Classic version of the text (《十三经注疏》，上海古籍出版社1997年出版)",
+      simplified_desc: "Simplified version of the received text (《十三经注疏（标点本）·周易正义》，北京大学出版社1999年出版)",
       mw_desc: "Mǎwángduī Manuscripts (168 BCE - 马王堆帛书 )",
       sh_desc: "Shanghai Museum Manuscript (c. 300 BCE - 上博楚簡 )",
       tsi_desc: "Tsinghua Bie Gua (c. 300 BCE)",

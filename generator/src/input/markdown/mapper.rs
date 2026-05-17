@@ -539,7 +539,7 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     let mut db = DB::new();
     let mut page = BasePage::default();
     page.title = crate::model::MultiLang::Single("some title".to_owned());
-    db.add_page(&mut PathBuf::from("page"), page);
+    db.add_page(&mut PathBuf::from("page"), page, false);
     db.on_populated_pages();
 
     do_with_mapper_nodb!("a [[page]] b", mapper, db, {
@@ -579,7 +579,7 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     let mut page = BasePage::default();
     page.title = crate::model::MultiLang::Single("some title".to_owned());
     page.is_empty = true;
-    db.add_page(&mut PathBuf::from("page"), page);
+    db.add_page(&mut PathBuf::from("page"), page, false);
     db.on_populated_pages();
 
     do_with_mapper_nodb!("a [[page]] b", mapper, db, {
