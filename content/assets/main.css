@@ -577,3 +577,8 @@ a[href*=":"]::after {
 .translation blockquote {
   border: none;
 }
+
+.hidden-text {
+  position: absolute;
+  color: transparent;
+}
