@@ -5,12 +5,16 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      九五：嘉遯，贞吉。
     re: |
       九五：嘉遯，貞吉。
     sh: |
       九五嘉吉
     fu: |
       九五嘉椽貞吉卜病不死行作之…
+    mw: |
+      九五，嘉椽，貞吉。
 tuanzhuan: # commentary
   sources:
     re: |

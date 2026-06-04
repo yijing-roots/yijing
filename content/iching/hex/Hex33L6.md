@@ -5,10 +5,14 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      上九：肥遯，无不利。
     re: |
       上九：肥遯，无不利。
     sh: |
       上九肥亡不𥝢 [[sh-outer-black]]
+    mw: |
+      尚九，肥椽，先不利。
 tuanzhuan: # commentary
   sources:
     re: |

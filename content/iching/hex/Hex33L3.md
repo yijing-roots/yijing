@@ -5,10 +5,14 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      九三：系遯，有疾 厉，畜臣妾 吉。
     re: |
       九三：係遯，有疾厲，畜臣妾吉。
     sh: |
       九晶係又疾礪畜臣妾吉
+    mw: |
+      九三, 爲椽, 有疾,厲；畜僕妾，吉。
 tuanzhuan: # commentary
   sources:
     re: |

@@ -1,5 +1,5 @@
 use maud::{html, Markup};
-use crate::{ctx::Ctx, db::DB, input::markdown::{Document, Transformer}, model::iching::{MultiSourceLang, hex::HexPage}};
+use crate::{ctx::Ctx, db::DB, input::markdown::{Document, Transformer}, model::iching::{HexSource, MultiSourceLang, hex::HexPage}};
 
 fn add_or(first: &mut bool, ctx: &Ctx) -> &'static str
 {
@@ -27,8 +27,11 @@ fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path:
       dl {
         @for (source, text) in msl.sources.to_vec()
         {
-          dt { cite data-tooltip=(source.description(ctx)) { (source.alias()) } }
-          dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
+          @if source != HexSource::Simplified // simplified is not very useful for our work here
+          {
+            dt { cite data-tooltip=(source.description(ctx)) { (source.alias()) } }
+            dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
+          }
         }
       }
     }
