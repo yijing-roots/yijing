@@ -347,6 +347,10 @@ impl<'a> MarkdownMapper<'a>
             if let Some(img) = &page.inline_img
             {
               self.deque.push_back(Event::InlineHtml(format!("<img class=\"inline-img\" src=\"{}\" />", img).into()));
+            } else if let Some(text) = &page.inline_text {
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt\" data-tooltip=\"{}\">", title.to_string()).into()));
+              self.deque.push_back(Event::Text(text.as_str().into()));
+              self.deque.push_back(Event::InlineHtml("</span>".into()));
             } else if should_include_title {
               self.deque.push_back(Event::Text(title));
             }
@@ -355,21 +359,29 @@ impl<'a> MarkdownMapper<'a>
             return true;
           }
 
+          let dest_url = absolute_adress_of_page(page, self.transformer.lang);
           let ev = Event::Start(Tag::Link {
             link_type: LinkType::Inline,
-            dest_url: absolute_adress_of_page(page, self.transformer.lang).into(),
+            dest_url: dest_url.clone().into(),
             title: title.clone(),
             id: id.clone()
           });
 
-          self.deque.push_back(ev);
           if let Some(img) = &page.inline_img
           {
+            self.deque.push_back(ev);
             self.deque.push_back(Event::InlineHtml(format!("<img class=\"inline-img\" src=\"{}\" />", img).into()));
             self.consume_until_tag(TagEnd::Link, true);
+          } else if let Some(text) = &page.inline_text {
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt\" data-tooltip=\"{}\" href=\"{}\">", title.to_string(), dest_url).into()));
+            self.deque.push_back(Event::Text(text.as_str().into()));
+            self.consume_until_tag(TagEnd::Link, true);
           } else if should_include_title {
+            self.deque.push_back(ev);
             self.deque.push_back(Event::Text(title));
             self.consume_until_tag(TagEnd::Link, true);
+          } else {
+            self.deque.push_back(ev);
           }
 
           return true;

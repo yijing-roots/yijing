@@ -114,6 +114,8 @@ pub struct BasePage
 
   pub inline_img: Option<String>,
 
+  pub inline_text: Option<String>,
+
   #[serde(default)]
   pub is_empty: bool,
 }
@@ -157,6 +159,12 @@ impl BasePage
       assert!(self.inline_img.is_none());
       self.inline_img = Some(inline_img);
     }
+
+    if let Some(inline_text) = added.inline_text
+    {
+      assert!(self.inline_text.is_none());
+      self.inline_text = Some(inline_text);
+    }
   }
 }
 
@@ -164,7 +172,7 @@ impl Default for BasePage
 {
   fn default() -> Self
   {
-    Self { path: Default::default(), inline_img: None, title: MultiLang::Single(String::new()), pinyin: Default::default(), description: Default::default(), is_empty: false }
+    Self { path: Default::default(), inline_img: None, inline_text: None, title: MultiLang::Single(String::new()), pinyin: Default::default(), description: Default::default(), is_empty: false }
   }
 }
 
