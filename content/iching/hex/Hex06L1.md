@@ -5,10 +5,14 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      初六：不永所事，小有言，终吉。
     re: |
       初六：不永所事，小有言，終吉。
     sh: |
       初六 / 不出御事少又言 冬吉
+    mw: |
+      初六，不永所事，小有言，冬吉。
 tuanzhuan: # commentary
   sources:
     re: |

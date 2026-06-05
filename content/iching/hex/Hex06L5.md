@@ -5,10 +5,14 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      九五：讼 元吉。
     re: |
       九五：訟元吉。
     sh: |
       九五訟元吉
+    mw: |
+      九五，訟，元吉。
 tuanzhuan: # commentary
   sources:
     re: |
