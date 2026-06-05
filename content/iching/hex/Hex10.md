@@ -19,8 +19,12 @@ name:
 
 zhouyi: # judgement
   sources:
+    si: |
+      《履》：履虎尾，不咥人，亨。
     re: |
       履虎尾，不咥人，亨。
+    mw: |
+      禮虎尾，不真人，亨。
 tuanzhuan: # commentary
   sources:
     re: |

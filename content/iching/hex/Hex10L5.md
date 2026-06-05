@@ -5,8 +5,12 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      九五：夬履，贞厉。
     re: |
       九五：夬履，貞厲。
+    mw: |
+      九五，夬禮，貞厲。
 tuanzhuan: # commentary
   sources:
     re: |
