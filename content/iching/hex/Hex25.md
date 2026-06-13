@@ -9,6 +9,7 @@ seq:
   mw: 7
 name:
   sources:
+    si: 无妄
     re: 无妄
     sh: 亡忘
     tsi: 亡孟
@@ -19,6 +20,8 @@ name:
 
 zhouyi: # judgement
   sources:
+    si: |
+      《无妄》：元、亨、利、贞。其匪正有眚，不利有攸往。
     re: |
       无妄：元亨，利貞。
       其匪正有眚，不利有攸往。
@@ -27,6 +30,8 @@ zhouyi: # judgement
     fu: |
       …无亡元亨利貞其匪𨒌有眚不利有攸往卜雨不雨不□…
       …齊不吏君不吉田魚不得
+    mw: |
+      《无孟》：元 亨，利 貞； 非正有省, 不利有攸往。
 tuanzhuan: # commentary
   sources:
     re: |

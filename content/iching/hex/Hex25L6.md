@@ -5,10 +5,14 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      上九：无妄 行，有眚，无攸利。
     re: |
       上九：无妄，行有眚，无攸利。
     sh: |
       上九亡忘行有亡卣𥝢 [[sh-solid-black]]
+    mw: |
+      尚九，无孟之行，有省，无攸利。
 tuanzhuan: # commentary
   sources:
     re: |
