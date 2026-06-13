@@ -5,10 +5,14 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      九三： 臀无肤，其行次且，厉，无大 咎。
     re: |
       九三：臀无膚，其行次且，厲，无大咎。
     sh: |
       九晶誫亡肤其行緀疋礪亡大咎
+    mw: |
+      九三，…咎。
 tuanzhuan: # commentary
   sources:
     re: |
