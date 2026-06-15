@@ -12,6 +12,8 @@ zhouyi: # judgement
       九晶良馬由𥝢 堇貞曰班車𥝢又卣
     fu: |
       九三良馬遂利…
+    mw: |
+      九三，良馬遂，利根貞，曰 闌車衛，利有攸往。
 tuanzhuan: # commentary
   sources:
     re: |

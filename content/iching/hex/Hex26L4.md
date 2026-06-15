@@ -11,6 +11,8 @@ zhouyi: # judgement
       六四僮牛之橭元吉
     fu: |
       …四童…
+    mw: |
+      六四，童牛之鞫，元吉。
 tuanzhuan: # commentary
   sources:
     re: |

@@ -21,6 +21,8 @@ zhouyi: # judgement
       大畜：利貞，不家食吉，利涉大川。
     sh: |
       大 [[sh-solid-black]] 𥝢貞不而飤吉 𥝢 涉大川
+    mw: |
+      《泰蓄》：利貞；不家 食，吉；利涉大川。
 tuanzhuan: # commentary
   sources:
     re: |

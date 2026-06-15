@@ -11,6 +11,8 @@ zhouyi: # judgement
       九二車敓复
     fu: |
       …也
+    mw: |
+      九二，車説緮。
 tuanzhuan: # commentary
   sources:
     re: |
