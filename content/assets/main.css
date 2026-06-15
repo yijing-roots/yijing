@@ -588,3 +588,23 @@ a[href*=":"]::after {
   top: 0;
   letter-spacing: 0.5em;
 }
+
+p:has(> img:only-child) {
+  text-align: center;
+}
+
+p > img:only-child {
+  display: block;
+  margin: 2rem auto;
+  max-width: 100%;
+}
+
+p img:not(:only-child) {
+  display: inline-block;
+  vertical-align: middle;
+  max-height: 1.2em;
+}
+
+figcaption {
+  text-align: center;
+}

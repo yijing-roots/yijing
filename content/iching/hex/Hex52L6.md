@@ -5,10 +5,14 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      上九：敦艮，吉。
     re: |
       上九：敦艮，吉。
     sh: |
       上九艮吉 [[sh-outer-black]]
+    mw: |
+      尚九，敦根，吉。
 tuanzhuan: # commentary
   sources:
     re: |

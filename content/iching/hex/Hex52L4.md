@@ -5,10 +5,14 @@ title:
 
 zhouyi: # judgement
   sources:
+    si: |
+      六四：艮其身，无咎。
     re: |
       六四：艮其身，无咎。
     sh: |
       六四艮其躳
+    mw: |
+      六四，根亓[[⿰身宮-mw]]。
 tuanzhuan: # commentary
   sources:
     re: |
