@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      上九：同人于郊，无悔。
     re: |
       上九：同人于郊，无悔。
     fu: |

@@ -18,8 +18,6 @@ name:
 
 zhouyi: # judgement
   sources:
-    si: |
-      《讼》：有孚，窒惕，中吉，终凶。利 见大人，不利涉大川。
     re: |
       訟：有孚，窒。
       惕中吉。

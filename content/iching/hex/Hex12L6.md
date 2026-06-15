@@ -5,7 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: 上九：倾否，先否后喜。
     re: 上九，傾否，先否後喜。
     fu: |
       …先伓後喜卜…

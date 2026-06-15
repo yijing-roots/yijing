@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九五：讼 元吉。
     re: |
       九五：訟元吉。
     sh: |

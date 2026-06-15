@@ -5,9 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九五：休否，大人吉。
-      其亡 其亡，系于苞桑。
     re: |
       九五，休否，大人吉。
       其亡 其亡，繫于苞桑。

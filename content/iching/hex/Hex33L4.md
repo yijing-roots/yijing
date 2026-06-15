@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九四：好遯，君子吉，小人否。
     re: |
       九四：好遯，君子吉，小人否。
     sh: |

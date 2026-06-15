@@ -5,7 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: 初六：遯 尾，厉，勿用有攸往。
     re: |
       初六，遯 尾，厲，勿用有攸往。
     sh: |

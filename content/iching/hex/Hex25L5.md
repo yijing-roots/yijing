@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九五：无妄之疾，勿药有喜。
     re: |
       九五：无妄之疾，勿藥有喜。
     sh: |

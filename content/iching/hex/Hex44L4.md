@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九四：包无鱼，起凶。
     re: |
       九四：包无魚，起凶。
     sh: |

@@ -5,7 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: 九四：或跃在渊，无咎。
     re: 九四，或躍在淵，无咎。
     mw: 九四，或鯩在潚，无咎。
 tuanzhuan: # commentary

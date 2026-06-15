@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      上九：无妄 行，有眚，无攸利。
     re: |
       上九：无妄，行有眚，无攸利。
     sh: |

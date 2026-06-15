@@ -21,7 +21,6 @@ name:
 
 zhouyi: # judgement
   sources:
-    si: 《遯》：亨，小利贞。
     re: 遯：亨，小利貞。
     sh: |
        [[sh-outer-black]] 鄉少𥝢貞

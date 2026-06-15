@@ -5,7 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: 九五：飞龙在天，利见大人。
     re: 九五，飛龍在天，利見大人。
     mw: 九五，翡蠪在天，利見大人。
 tuanzhuan: # commentary

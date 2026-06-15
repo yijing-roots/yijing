@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九五： 以杞包瓜，含章，有陨自天。
     re: |
       九五：以杞包瓜，含章，有隕自天。
     sh: |

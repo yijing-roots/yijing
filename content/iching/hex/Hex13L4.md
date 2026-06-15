@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九四：乘其 墉，弗克攻，吉。
     re: |
       九四：乘其墉，弗克攻，吉。
     fu: |

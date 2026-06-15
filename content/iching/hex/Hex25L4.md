@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九四：可贞，无咎。
     re: |
       九四：可貞，无咎。
     sh: |

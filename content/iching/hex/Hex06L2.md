@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九二：不克讼，归而逋 其邑。人三百户，无眚。
     re: |
       九二：不克訟，歸而逋，其邑人三百戶，无眚。
     sh: |

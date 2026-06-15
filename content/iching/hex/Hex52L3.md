@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九 三：艮其限， 列其夤，厉熏心。
     re: |
       九三：艮其限，列其夤，厲薰心。
     sh: |

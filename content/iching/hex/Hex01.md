@@ -16,7 +16,6 @@ name:
 
 zhouyi: # judgement
   sources:
-    si: 《乾》：元、亨、利、贞。
     re: 乾：元亨，利貞。
     mw: 鍵：元 享，利 貞。
 tuanzhuan: # commentary

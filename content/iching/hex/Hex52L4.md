@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      六四：艮其身，无咎。
     re: |
       六四：艮其身，无咎。
     sh: |

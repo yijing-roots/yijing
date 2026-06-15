@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      初六：繫于金柅，贞吉。有攸往，见凶。羸豕孚蹢躅。
     re: |
       初六：繫于金柅，貞吉，有攸往，見凶，羸豕孚蹢躅。
     sh: |

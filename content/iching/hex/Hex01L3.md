@@ -5,7 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: 九三：君子终日乾乾，夕惕若 厉，无咎。
     re: 九三，君子終日乾乾，夕惕若 厲，无咎。
     mw: 九三，君子終日乾乾，夕沂若，厲，无咎。
 tuanzhuan: # commentary

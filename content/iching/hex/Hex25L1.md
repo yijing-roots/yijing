@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      初九：无妄 往，吉。
     re: |
       初九：无妄，往吉。
     sh: |

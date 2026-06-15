@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九四：不克讼。复即命 渝。安 贞 吉。
     re: |
       九四：不克訟，復即命渝，安貞吉。
     sh: |

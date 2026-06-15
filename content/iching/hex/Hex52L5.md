@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      六五：艮其辅，言有序，悔亡。
     re: |
       六五：艮其輔，言有序，悔亡。
     sh: |

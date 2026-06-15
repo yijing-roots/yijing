@@ -17,8 +17,6 @@ name:
 
 zhouyi: # judgement
   sources:
-    si: |
-      《否》：否之匪人，不利 君子贞。大往小来。
     re: |
       否之匪人，不利 君子貞，大往小來。
     fu: |

@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      初六：拔茅茹，以其汇，贞，吉 亨。
     re: |
       初六，拔茅茹，以其彙，貞 吉 亨。
     fu: |

@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      六二：不耕 获，不菑 畬，则利有 攸 往。
     re: |
       六二：不耕獲，不菑畬，則利有攸往。
     sh: |

@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      六三：无 妄之灾， 或系 之牛。行人 之得，邑人之灾。
     re:
       六三：无妄之災，或繫之牛，行人之得，邑人之災。
     sh: |

@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      上九：肥遯，无不利。
     re: |
       上九：肥遯，无不利。
     sh: |

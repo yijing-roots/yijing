@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      六二：艮其腓，不拯其随，其心不快。
     re: |
       六二：艮其腓，不拯其隨，其心不快。
     sh: |

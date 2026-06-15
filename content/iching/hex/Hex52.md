@@ -9,7 +9,6 @@ seq:
   mw: 9
 name:
   sources:
-    si: 艮
     re: 艮
     sh: 艮
     mw: 根
@@ -18,8 +17,6 @@ name:
 
 zhouyi: # judgement
   sources:
-    si: |
-      《艮》：艮其背，不获其身，行其庭，不见其人，无咎。
     re: |
       艮：艮其背，不獲其身，行其庭，不見其人，无咎。
     sh: |

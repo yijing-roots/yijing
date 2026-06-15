@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      初六：艮其趾，无咎, 利永贞。
     re: |
       初六：艮其趾，无咎，利永貞。
     sh: |

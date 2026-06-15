@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九三：伏戎 于 莽，升其高 陵， 三岁不兴。
     re: |
       九三：伏戎于莽，升其高陵，三歲不興。
     fu: |

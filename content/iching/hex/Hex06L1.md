@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      初六：不永所事，小有言，终吉。
     re: |
       初六：不永所事，小有言，終吉。
     sh: |

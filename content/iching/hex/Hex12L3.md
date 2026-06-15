@@ -5,7 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: 六三：包羞。
     re: |
       六三，包羞。
     fu: |

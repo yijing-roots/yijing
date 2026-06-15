@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      六二：同人于宗，吝。
     re: |
       六二：同人于宗，吝。
     fu: |

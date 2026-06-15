@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      六二：包承，小人吉，大人否，亨。
     re: |
       六二，包承，小人吉，大人否，亨。
     fu: |

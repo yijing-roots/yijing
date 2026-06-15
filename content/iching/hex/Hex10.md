@@ -19,8 +19,6 @@ name:
 
 zhouyi: # judgement
   sources:
-    si: |
-      《履》：履虎尾，不咥人，亨。
     re: |
       履虎尾，不咥人，亨。
     mw: |

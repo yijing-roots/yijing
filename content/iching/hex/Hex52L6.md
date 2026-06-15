@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      上九：敦艮，吉。
     re: |
       上九：敦艮，吉。
     sh: |

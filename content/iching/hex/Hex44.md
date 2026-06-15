@@ -9,7 +9,6 @@ seq:
   mw: 8
 name:
   sources:
-    si: 姤
     re: 姤
     sh: 敂
     tsi: |

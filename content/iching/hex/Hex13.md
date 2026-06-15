@@ -18,8 +18,6 @@ name:
 
 zhouyi: # judgement
   sources:
-    si: |
-      《同人》：同人于野，亨，利涉大川，利君子贞。
     re: |
       同人于野，亨。利涉大川，利君子貞。
     fu: |

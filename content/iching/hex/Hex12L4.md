@@ -5,7 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: 九四：有命 无咎。畴离祉。
     re: |
       九四，有命 无咎，疇離祉。
     mw: 九四，有命，无咎，檮羅齒。

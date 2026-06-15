@@ -5,7 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: 六二：执之用黄牛之革，莫之胜说。
     re: |
       六二，執之用黃牛之革，莫之勝說。
     sh: |

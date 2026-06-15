@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九五：嘉遯，贞吉。
     re: |
       九五：嘉遯，貞吉。
     sh: |

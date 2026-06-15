@@ -5,8 +5,6 @@ title:
 
 zhouyi: # judgement
   sources:
-    si: |
-      九五：同人先号咷，而后笑，大师克相遇。
     re: |
       九五：同人，先號咷而後笑。
       大師克相遇。
