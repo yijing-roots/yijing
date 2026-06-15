@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：剝之，无咎。
+    mw: |
+      六三：剝， 无咎。
 tuanzhuan: # commentary
   sources:
     re: |

@@ -21,6 +21,8 @@ zhouyi: # judgement
       剝：不利有攸往。
     fu: |
       …終得不喜罪人不吉
+    mw: |
+      《剝》：不利有攸往。
 tuanzhuan: # commentary
   sources:
     re: |

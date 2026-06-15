@@ -9,6 +9,8 @@ zhouyi: # judgement
       上九：碩果不食，君子得輿，小人剝廬。
     fu: |
       …九碩果不食君子…
+    mw: |
+      尚九，石果不食，君子得車，小人剝蘆。
 tuanzhuan: # commentary
   sources:
     re: |
