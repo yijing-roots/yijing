@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：利貞，征凶，弗損，益之。
+    mw: |
+      九二，利貞，正兇；弗損 益之。
 tuanzhuan: # commentary
   sources:
     re: |

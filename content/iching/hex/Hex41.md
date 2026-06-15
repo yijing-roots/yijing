@@ -22,6 +22,9 @@ zhouyi: # judgement
     re: |
       損：有孚，元吉，无咎，可貞，利有攸往。
       曷之用，二簋可用享。
+    mw: |
+      《損》：有復，元吉，橆咎，可貞，利…攸往；
+      [[禽-mw]]之用,二巧可用芳。
 tuanzhuan: # commentary
   sources:
     re: |
