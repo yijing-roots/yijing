@@ -9,6 +9,8 @@ zhouyi: # judgement
       初九：賁其趾，舍車而徒。
     fu: |
       初九賁…其趾舍…
+    mw: |
+      …舍車而徒。
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,8 @@ zhouyi: # judgement
       六四：賁如皤如，白馬翰如，匪寇婚媾。
     fu: |
       …皤如白馬翰如匪寇…
+    mw: |
+      六四，蘩茹，蕃茹，白馬榦如；非寇，閩詬。
 tuanzhuan: # commentary
   sources:
     re: |

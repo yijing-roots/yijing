@@ -9,6 +9,8 @@ zhouyi: # judgement
       上九：白賁，无咎。
     fu: |
       上九白賁无…
+    mw: |
+      …无咎。
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：賁如濡如，永貞吉。
+    mw: |
+      九三，蘩茹，濡茹，永貞吉。
 tuanzhuan: # commentary
   sources:
     re: |
