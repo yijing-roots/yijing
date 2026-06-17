@@ -11,6 +11,8 @@ zhouyi: # judgement
       六二曰頤經于北洍征凶
     fu: |
       六二奠頤弗經于丘頤政凶求不得…
+    mw: |
+      六二 曰:顛頤, 柫經，于北 頤，正兇。
 tuanzhuan: # commentary
   sources:
     re: |

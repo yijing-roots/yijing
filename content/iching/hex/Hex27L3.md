@@ -12,6 +12,8 @@ zhouyi: # judgement
     fu: |
       …弗頤貞凶[十]…
       …□□□□十年之後乃復
+    mw: |
+      六三，柫頤，貞兇，十年勿用，无攸利。
 tuanzhuan: # commentary
   sources:
     re: |
