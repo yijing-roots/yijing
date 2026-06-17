@@ -1,5 +1,7 @@
 ---
-title: "Qiu (2014), Jicheng III"
+title:
+  en: "Qiu (2014), Jicheng III"
+  pt-br: "Qiu (2014), Jicheng III"
 ---
 裘錫圭 主編 (2014). 《長沙馬王堆漢墓簡帛集成》(全七冊). 北京：中華書局. ISBN 978-7-101-09424-7.
 

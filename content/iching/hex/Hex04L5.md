@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：童蒙，吉。
+    mw: |
+      六五，童蒙…
 tuanzhuan: # commentary
   sources:
     re: |

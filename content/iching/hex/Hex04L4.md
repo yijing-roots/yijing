@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：困蒙，吝。
+    mw: |
+      …蒙，閵。
 tuanzhuan: # commentary
   sources:
     re: |

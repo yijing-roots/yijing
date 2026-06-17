@@ -9,6 +9,8 @@ zhouyi: # judgement
       六三：勿用取女；見金夫，不有躬，无攸利。
     fu: |
       六三勿用取女見金…有无攸利
+    mw: |
+      六三，勿用取…夫，不有[[⿰身宮-mw]]…
 tuanzhuan: # commentary
   sources:
     re: |
