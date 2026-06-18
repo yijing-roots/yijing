@@ -11,6 +11,8 @@ zhouyi: # judgement
       初六父之蛊又子考亡咎礪冬吉
     fu: |
       …六幹…咎厲冬吉卜有…
+    mw: |
+      初六，榦父之箇，有子 巧，无咎, 厲，終吉。
 tuanzhuan: # commentary
   sources:
     re: |
