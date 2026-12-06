@@ -9,6 +9,8 @@ zhouyi: # judgement
       初九：需于郊。
       利用恆，无咎。
     sh: 初九孠于蒿 𥝢 用亡咎
+    mw: 初九襦于茭利用恆无咎乚
+    sh2: 初九[[⿰子而-sh]]于蒿𥝢用𠄨亡咎
 tuanzhuan: # commentary
   sources:
     re: |

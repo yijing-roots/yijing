@@ -1,0 +1,29 @@
+---
+title: esperar (manuscrito de Xangai)
+---
+Nome do [[Hex05]] e primeiro caractere de cada uma de suas linhas no Manuscrito de Xangai (tira 2):
+
+![Manuscrito](/chinese/pict/⿰子而-sh-original-wbg.png)
+
+onde o texto recebido tem 需 e o Manuscrito de Mawangdui tem 襦.
+
+## Fatos
+* Os editores do manuscrito (《上海博物館藏戰國楚竹書（三）》, p.138 impressa) transcrevem como
+
+  ![Transcrito](/chinese/pict/⿰子而-sh-transcr-wbg.png)
+
+  isto é, ⿰子而 (子 criança + 而), e comentam: 「疑从子、从而省，即『孺』字，讀爲『需』」 — "parece ser 子 com 而 abreviado, ou seja, o caractere 孺 (criança pequena), lido como 需". Comparam com outros pares em que 而 alterna com 需/耎: 輀/輭/轜, 陑/陾/隭, 胹/腝/臑.
+* Os mesmos editores registram uma segunda leitura: 包, com 子 + 包 abreviado, como o 「包」 do 《汗簡》, que é escrito com 子.
+* O caractere não existe no Unicode (⿰子而). [[Unearthing the Changes]] usa 孠; biroco usa uma imagem do mesmo ⿰子而:
+
+  ![biroco](/chinese/pict/⿰子而-sh-biroco-wbg.png)
+
+* [[Unearthing the Changes]] (nota 1 à tira 2) diz que a transcrição mais literal seria 孠, entendido como forma arcaica de 乳 (rǔ, amamentar), seguindo 何琳仪 (《滬簡周易選釋》, 2004); cita 陳劍 (《竹書周易需卦卦名之字解》) para mostrar que, nos manuscritos dos Reinos Combatentes, uma variante de 乳 era escrita de forma praticamente idêntica. Como 乳 era cognato de 孺 (criança de peito) e quase homófono de 需, Shaughnessy lê o nome do hexagrama como 乳, "Amamentar".
+* Outras versões: Mawangdui 襦 (衤 roupa + 需), 《易之義》 (texto de Mawangdui) 嬬 (女 mulher + 需), 歸藏 de 馬國翰 溽 (氵 água + 辱).
+* Logo após o nome há um símbolo ■ (ver [[sh-solid-red]]).
+
+## Interpretações
+* (Editores) 孺 lido como 需 pelo som.
+* (Editores, alternativa) 包.
+* (何琳仪, Shaughnessy) 乳, amamentar — a criança (子) junto ao que a nutre.
+* *(Interpretação nossa, a verificar)* 而 desenha pelos — a barba que pende do queixo (é a origem do sentido antigo de 而, "barba"). 需 (o caractere recebido) é 雨 (chuva) sobre 而; as várias grafias trocam o elemento de cima ou do lado: chuva (需), roupa (襦), mulher (嬬), água (溽), criança (⿰子而). Lido pelo desenho, ⿰子而 junta a criança e o barbado — o pequeno e o velho, o que ainda vai crescer e o que já esperou o tempo inteiro. Todas as variantes podem estar apontando para a ideia de algo que amolece, que se umedece, que amadurece com o tempo — o tema da espera do hexagrama.

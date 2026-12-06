@@ -8,7 +8,8 @@ zhouyi: # judgement
     re: |
       九三：需于泥，致寇至。
     sh: 九晶孠于至 []至
-    fu: …自穴卜以…
+    mw: �三襦于沂致寇至乚
+    sh2: 九晶[[⿰子而-sh]]于圠至至
 tuanzhuan: # commentary
   sources:
     re: |
