@@ -6,7 +6,7 @@ seq:
   kingwen: 28
   utf: ䷛
   fuxi: 30
-  mw: 62
+  mw: 48
 name:
   sources:
     re: 大過

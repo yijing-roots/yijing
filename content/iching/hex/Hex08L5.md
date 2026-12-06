@@ -9,7 +9,7 @@ zhouyi: # judgement
       九五：顯比，王用三驅，失前禽。
       邑人不誡，吉。
     sh: |
-      九五顯比王晶驅前邑人不戒吉
+      九五顯比王晶驅前邑人不戒吉
     fu: |
       九五顯比王用三驅失前禽邑人不…
 tuanzhuan: # commentary

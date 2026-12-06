@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：擊蒙；不利為寇，利禦寇。
+    sh: |
+      上九𣪠尨不𥝢為𥝢御
     mw: |
       …九，撃…利所寇。
 tuanzhuan: # commentary
