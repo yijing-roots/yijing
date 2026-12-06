@@ -22,6 +22,9 @@ zhouyi: # judgement
       飛鳥遺之音，不宜上，宜下，大吉。
     fu: |
       …不可大吏飛鳥遺音不宜上宜下…大吉…
+    mw: |
+      《少…》：亨，利貞；可小事，不可大事；
+      翡鳥遺之音，不宜上， 宜下，泰吉。
 tuanzhuan: # commentary
   sources:
     re: |

@@ -23,6 +23,8 @@ zhouyi: # judgement
     fu: |
       離利貞亨畜牝牛吉居官及家不吉罪人…
       …不解
+    mw: |
+      《羅》：利貞，亨；畜牝牛，吉。
 tuanzhuan: # commentary
   sources:
     re: |

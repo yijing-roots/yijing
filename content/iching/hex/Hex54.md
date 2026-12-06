@@ -20,6 +20,8 @@ zhouyi: # judgement
   sources:
     re: |
       歸妹：征凶，无攸利。
+    mw: |
+      《歸妹》：正凶，无攸利。
 tuanzhuan: # commentary
   sources:
     re: |

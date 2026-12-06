@@ -20,6 +20,8 @@ zhouyi: # judgement
       坎：習坎，有孚，維心亨，行有尚。
     fu: |
       …復雟心亨…
+    mw: |
+      《習贛》：有復, [[舊-mw]]心，亨；行有尚。
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,8 @@ zhouyi: # judgement
       九三，咸其股，執其隨，往吝。
     sh: |
       九晶欽其執其隓吝
+    mw: |
+      九三，欽亓[[⿱肥足-mw]]，執亓隨， 閵。
 tuanzhuan: # commentary
   sources:
     re: |

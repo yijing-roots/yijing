@@ -9,6 +9,8 @@ zhouyi: # judgement
       初九：虞吉，有它不燕。
     fu: |
       初九吳…
+    mw: |
+      初九，杅吉，有它不寧。
 tuanzhuan: # commentary
   sources:
     re: |
