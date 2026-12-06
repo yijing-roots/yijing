@@ -10,6 +10,7 @@ zhouyi: # judgement
     sh: |
       六五僮尨吉
     mw: 六五童蒙…
+    sh2: 六五僮尨吉
 tuanzhuan: # commentary
   sources:
     re: |

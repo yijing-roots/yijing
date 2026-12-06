@@ -1,0 +1,25 @@
+---
+title: ir ao encontro / repelir (manuscrito de Xangai)
+---
+No [[Hex04L6]], no Manuscrito de Xangai (tira 1), vê-se:
+
+![Manuscrito](/chinese/pict/迎-sh-original-wbg.png)
+
+onde o texto recebido tem 禦 (repelir, defender-se), em 不利為寇，利禦寇.
+
+## Fatos
+* Os editores do manuscrito (《上海博物館藏戰國楚竹書（三）》, p.137 impressa) transcrevem como
+
+  ![Transcrito](/chinese/pict/迎-sh-transcr-wbg.png)
+
+  isto é, 迎 (辶 caminhar + 卬), e comentam: 「迎」，同「御」，通「禦」 — "迎 é o mesmo que 御, e se usa por 禦". Citam ainda o 《象》: 「『利用禦寇』，上下順也。」
+* [[Unearthing the Changes]] transcreve diretamente como 御:
+
+  ![Shaughnessy](/chinese/pict/迎-sh-edward-wbg.png)
+
+* O Manuscrito de Mawangdui tem aqui uma frase diferente: 利所寇 (ver [[Hex04L6]]).
+* Na mesma linha, 寇 é escrito com 戈 (lança, alabarda) no lugar de 攴 (mão com bastão), e 利 é escrito na forma antiga 𥝢 (registrada como 古文 no 《說文》) — os editores comentam que nos caracteres antigos 戈 e 攴 se alternam com frequência.
+
+## Interpretações
+* (Editores, Shaughnessy) Empréstimo fonético: 迎/御 pelo som de 禦, "repelir os saqueadores" — a leitura tradicional.
+* *(Interpretação nossa, a verificar)* Lido pelo desenho, 迎 é "caminhar ao encontro de" alguém — o que muda o sentido de passivo (defender-se do saqueador) para ativo (sair ao encontro dele). 御 também tem os sentidos de "conduzir (uma carruagem)" e "dominar", e 禦 o de "deter"; as três grafias partilham a ideia de sair ao encontro de algo e controlá-lo, diferindo em quem toma a iniciativa.

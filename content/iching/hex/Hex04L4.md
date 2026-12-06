@@ -10,6 +10,7 @@ zhouyi: # judgement
     sh: |
       六四困尨吝
     mw: …蒙閵
+    sh2: 六四困尨吝
 tuanzhuan: # commentary
   sources:
     re: |
