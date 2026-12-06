@@ -18,7 +18,7 @@ pub enum HexSource
   /** Shanghai Museum Manuscript (上博楚簡 - c. 300 BCE) */
   #[serde(alias = "sh")]
   Shanghai,
-  /** Shanghai Museum Manuscript, (transcribed by 《马王堆帛书周易经传释文》，见《易学集成》，四川大学出版社1998) */
+  /** Shanghai Museum Manuscript, (our own transcription) */
   #[serde(alias = "sh2")]
   Shanghai2,
   /** Tsinghua Bie Gua (c. 300 BCE)*/
