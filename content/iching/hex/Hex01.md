@@ -10,14 +10,14 @@ seq:
 name:
   sources:
     re: 乾
-    mw: 键
+    mw: 鍵
     wj: 天
     ma: 乾
 
 zhouyi: # judgement
   sources:
     re: 乾：元亨，利貞。
-    mw: 鍵：元 享，利 貞。
+    mw: 鍵元享利貞乚
 tuanzhuan: # commentary
   sources:
     re: |

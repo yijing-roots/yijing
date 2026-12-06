@@ -6,7 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: 初九，潛龍勿用。
-    mw: 初九，濡龍勿用。
+    mw: 初九濅龍勿用乚
 tuanzhuan: # commentary
   sources:
     re: 潛龍勿用，陽在下也。

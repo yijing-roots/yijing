@@ -7,6 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       上六：乘馬班如，泣血漣如。
+    mw: 尚六乘馬煩如汲血連如
 tuanzhuan: # commentary
   sources:
     re: |

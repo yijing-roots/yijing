@@ -6,7 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: 上九，亢龍有悔。
-    mw: 尚九，抗龍有[[悔-mw]]。
+    mw: 尚九抗龍有[[悔-mw]]乚
 tuanzhuan: # commentary
   sources:
     re: 亢龍有悔，盈不可久也。

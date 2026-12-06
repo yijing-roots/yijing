@@ -11,8 +11,7 @@ zhouyi: # judgement
       六晶勿用取女見金夫不又躳亡卣𥝢
     fu: |
       六三勿用取女見金…有无攸利
-    mw: |
-      六三，勿用取…夫，不有[[⿰身宮-mw]]…
+    mw: 六三勿用取…夫不有[[⿰身宮-mw]]…
 tuanzhuan: # commentary
   sources:
     re: |

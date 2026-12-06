@@ -6,6 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: 初六：履霜，堅冰至。
+    mw: 初六禮霜堅冰至乚
 tuanzhuan: # commentary
   sources:
     re: 履霜堅冰，陰始凝也。馴致其道，至堅冰也。

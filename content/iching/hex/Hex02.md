@@ -24,6 +24,7 @@ zhouyi: # judgement
     fu: |
       …朋東…
       …貞吉卜…
+    mw: 川元亨利牝馬之貞君子有攸往先迷後得主利西南得朋東北亡朋安貞吉乚
 tuanzhuan: # commentary
   sources:
     re:

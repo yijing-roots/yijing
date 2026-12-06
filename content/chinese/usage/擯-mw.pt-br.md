@@ -13,6 +13,8 @@ Transcrito como
 
 Ele substitui o 瀆 do recebido.
 
+Na seda, o caractere é escrito uma única vez, seguido de um sinal de repetição (＝, chamado 重文號 — indica que o caractere anterior deve ser lido duas vezes). O [[Jicheng III]] lê 擯＝ como 擯擯, correspondendo a 瀆，瀆 do texto recebido (再三瀆，瀆則不告). O mesmo sinal aparece em 童＝蒙＝ (童蒙，童蒙) na mesma frase.
+
 [[Jicheng III]]\[p.21], o identifica como 擯, e apesar de difícil identificação por conta da tinta um pouco borrada, realmente me parece que 擯 é a melhor opção.
 
 A questão é que vejo no componente direito 宀 seguido imediatamente por 目. Não vejo em nenhum lugar na evolução de 擯/賓 algo parecido com isso:
