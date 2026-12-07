@@ -13,11 +13,14 @@ name:
     tsi: 大[[unk-char-cang]]
     mw: 泰壯
     wj: 大壯
+    sh2: …
 
 zhouyi: # judgement
   sources:
     re: |
       大壯：利貞。
+    mw: 泰壯利貞乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
