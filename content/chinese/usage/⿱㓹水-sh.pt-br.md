@@ -20,6 +20,18 @@ No [[Hex48L5]] (井洌寒泉食, "o poço é límpido, a fonte é fria, e se beb
 * O Manuscrito de Mawangdui tem 戾 (lido 洌).
 * O nome ⿱㓹水 só descreve a forma impressa; não existe no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱㓹水 e 㓹: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não os tem.
+* 列:
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC): ![bronze](/chinese/pict/hist/列-494_5_0-wbg.png) — [[Zi Tools]] 494_5_0.
+* 洌:
+    * Clássicos em pedra de 熹平 (熹平石經, 175-183 EC), no [[Hex48L5]] (井洌): ![clássicos em pedra](/chinese/pict/hist/洌-36_9-wbg.png) — [[Zi Tools]] 36_9. **O texto das pedras de Han tem 洌, como o texto recebido.**
+* Segundo o [[CUHK Lexis]]:
+    * 列 é 刀 (a faca) com 歺 (o osso descarnado), que também dá o som: "cortar, separar" (mais tarde escrito 裂); daí "a fila, a fileira".
+    * 銳 é 金 com 兌 dando o som: a ponta fina do capim, "afiado".
+
 ## Interpretações
 * (Editores) Lido 洌, "límpido".
 * *(Interpretação nossa, a verificar)* 㓹 tem 刂 (faca) e 炎: algo cortante e brilhante. Sobre a água, o desenho lembra a água tão fria e clara que "corta", como se diz em português de um frio cortante.
