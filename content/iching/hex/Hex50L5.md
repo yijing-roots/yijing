@@ -9,6 +9,8 @@ zhouyi: # judgement
       六五：鼎黃耳，金鉉，利貞。
     fu: |
       …大事凶
+    mw: 六五鼎黃耳金…
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

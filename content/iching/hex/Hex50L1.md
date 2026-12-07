@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：鼎顛趾，利出否，得妾以其子，无咎。
+    mw: 初六鼎填止利�不得妾以亓子无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
