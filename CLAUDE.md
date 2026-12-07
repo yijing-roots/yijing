@@ -192,7 +192,7 @@ Here are some guidelines for these texts:
 Transcription conventions for `mw` and `sh2` (agreed while transcribing; see `content/chinese/usage` for many examples):
 * Write exactly what is on the manuscript: no editorial punctuation, and the character as written, not the reading. Jicheng prints `X(Y)` for "X read as Y" and `X〈Y〉` for "X, a mistake for Y": we keep X in both cases (e.g. Hex05L5 is written 六五 on the silk, though Jicheng corrects it to 九五).
 * Jicheng's `【X】` means X is lost on the silk and restored by the editors: we write � (exactly one character clearly lost) or … (more, or an unknown count). Never copy the received text (or biroco's `[ ]`) into a gap.
-* Keep the silk's marks: the hook-shaped 句讀 mark on the silk (Jicheng prints it as 乚) is written 乚; the ditto mark 重文號 is written ＝ (e.g. 童＝蒙＝ = 童蒙童蒙).
+* Keep the silk's marks: the hook-shaped 句讀 mark on the silk (Jicheng prints it as 乚) is written 乚; the ditto mark 重文號 is written ＝ (e.g. 童＝蒙＝ = 童蒙童蒙). A small round dot between the lines (Hex41L1; Jicheng: there it is a 句讀 mark like 乚) is written ・.
 * A wholly lost line is written `mw: …` / `sh2: …` (so we know it was checked).
 * The Shanghai strips have coloured marks after the hexagram name and after the last line; we write them as `[[sh-solid-red]]` etc. (see `content/sources/shanghai`).
 * When the photo and Jicheng (for Mawangdui) or the 上博（三） editors (for Shanghai) disagree, follow the editors and note the disagreement on a usage page.
