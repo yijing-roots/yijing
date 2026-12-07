@@ -6,7 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: 九五，飛龍在天，利見大人。
-    mw: 九五𫅪蠪在天利見大人乚
+    mw: 九五[[𫅪-mw]]蠪在天利見大人乚
 tuanzhuan: # commentary
   sources:
     re: 飛龍在天，大人造也。
