@@ -19,6 +19,17 @@ No [[Hex64L2]] (曳其輪, "puxa as suas rodas"), onde o texto recebido tem 曳 
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB16 ([[]]).
 * Na foto, a parte de baixo tem traços curtos que lembram 氺 ou 糸; a parte de cima está gasta.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* O [[Zi Tools]] e o [[CUHK Lexis]] não têm esta forma.
+* 原:
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), 厂 (o barranco) com 泉 (a fonte): ![bronze](/chinese/pict/hist/原-1529_3_0-wbg.png) — [[Zi Tools]] 1529_3_0. A forma impressa pelos editores (厂 com 日 sobre 氺) é parecida com esta.
+* Segundo o [[CUHK Lexis]]:
+    * 原 é 厂 (o rochedo) com 泉 (a fonte): a água que sai da rocha; a forma original de 源 ("a nascente").
+    * 曳 é 申 com 𠂆 dando o som: "puxar, arrastar". O [[CUHK Lexis]] cita o 既濟: "曳其輪，濡其尾" ([[Hex63L1]]).
+
 ## Interpretações
 * (Editores) Lido como 抴 / 曳, "puxar, arrastar".
+* *(Interpretação nossa, a verificar)* A forma impressa é muito parecida com 原 (厂 com 泉, "a fonte que sai do barranco", veja acima). Não sabemos se 原 tem som próximo o bastante de 曳 para ser usado por ele; os editores não o mencionam.
 * *(Interpretação nossa, a verificar)* Se o 厂 for um abrigo ou um barranco e a parte de baixo for água (氺), o desenho poderia mostrar o carro preso junto à margem, com as rodas na água — a mesma cena do [[Hex63L1]] e deste hexagrama (未濟, "ainda não atravessou"). É só uma leitura do desenho impresso, que pode não corresponder à forma real do bambu.
