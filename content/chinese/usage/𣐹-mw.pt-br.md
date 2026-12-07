@@ -18,6 +18,15 @@ No [[Hex48L4]] (井甃, "revestir o poço de tijolos"), onde o texto recebido te
 * O Manuscrito de Xangai tem [[⿰鼠膚-sh]] neste lugar, que os editores leem 扶.
 * 𣐹 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𣐹:
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/𣐹-173_4_0-wbg.png) — [[Zi Tools]] 173_4_0. É a única forma antiga do [[Zi Tools]]; o [[CUHK Lexis]] não tem 𣐹.
+* 尗 (a parte que dá o som):
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/尗-458_0_0-wbg.png) — [[Zi Tools]] 458_0_0. O [[CUHK Lexis]] não tem 尗.
+* O [[Shuowen Jiezi]] explica 尗 como "豆也。象尗豆生之形也" ("feijão; o desenho do feijão brotando"), e 椒 (que escreve 茮) como "de 艸, com o som de 尗". 椒 também não tem formas antigas no [[Zi Tools]].
+
 ## Interpretações
 * (Jicheng) Forma de 椒, usada por 甃 pelo som.
 * *(Interpretação nossa, a verificar)* Com 木, o desenho fala de madeira: um poço pode ser escorado com madeira antes de ser revestido de tijolos. Mas o mais provável é que seja só um empréstimo pelo som.
