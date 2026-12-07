@@ -27,7 +27,7 @@ zhouyi: # judgement
     sh: 孠 [[sh-solid-red]] 又孚光鄉貞吉 𥝢 涉大川
     mw: 襦有復光亨貞吉利涉大川乚
     sh2: |
-      [[⿰子而-sh]][[sh-solid-red]]又孚光卿貞吉𥝢涉大川
+      [[⿰子而-sh]][[sh-solid-red]]又孚光卿貞吉利涉大川
 tuanzhuan: # commentary
   sources:
     re: |
