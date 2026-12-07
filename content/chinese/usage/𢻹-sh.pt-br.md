@@ -18,6 +18,18 @@ No [[Hex08L4]] (外比之, "unir-se a ele de fora"), onde o texto recebido tem �
 * O Manuscrito de Mawangdui e o texto recebido têm 比.
 * 𢻹 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𢻹:
+    * Bronze (fim das Primaveras e Outonos, c. 570-476 AEC), 比 com 攴: ![bronze](/chinese/pict/hist/𢻹-397_2_0-wbg.png) — [[Zi Tools]] 397_2_0. É a única forma antiga do [[Zi Tools]]; o [[CUHK Lexis]] não tem 𢻹.
+* 比:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), duas pessoas lado a lado: ![ossos oraculares](/chinese/pict/hist/比-508_3_2-wbg.png) — [[Zi Tools]] 508_3_2.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/比-1125_2_0-wbg.png) — [[Zi Tools]] 1125_2_0.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e nos bronzes, 比 são duas pessoas (人) lado a lado: "estar junto, alinhado". É parecido com 从 ("seguir"); a diferença é que em 比 as pessoas olham quase sempre para a direita, e em 从 para a esquerda (segue 屈萬里).
+    * Nos ossos, 比 é usado por 妣 ("a mãe ancestral") e como "ajudar, apoiar" ("王比望乘", "o rei apoia 望乘", segundo 李宗焜).
+
 ## Interpretações
 * (Editores) 比, "unir-se".
 * *(Interpretação nossa, a verificar)* Só nesta linha o verbo ganha a mão que age: unir-se "de fora" exige um gesto, ir até o outro.
