@@ -18,6 +18,20 @@ No julgamento do [[Hex35]] (康侯用錫馬蕃庶, "o marquês de Kang é presen
 * Os três caracteres (𨲎, 鬄, 錫) têm 易 como componente fonético.
 * O Manuscrito de Xangai não tem esse trecho.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𨲎 e 鬄: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 易 (o componente comum aos três):
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/易-578_2_1-wbg.png) — [[Zi Tools]] 578_2_1.
+    * Bronze (dinastia Shang), um vaso inclinado, derramando: ![bronze](/chinese/pict/hist/易-1370_4_0-wbg.png) — [[Zi Tools]] 1370_4_0.
+* Segundo o [[CUHK Lexis]]:
+    * 易 é uma simplificação de 益, que desenha um vaso com água; 易 guarda só parte do vaso (com a alça) e das gotas. Dar um presente "aumenta" (益) os bens de quem o recebe; por isso 易 é a forma original de 賜, "dar, conceder" (segue 郭沫若).
+    * Nos ossos: "易貝二朋", "deu dois fios de conchas" (合集 40073); nos bronzes: "王易兮甲馬四匹", "o rei deu a 兮甲 quatro cavalos" (兮甲盤).
+    * O dar passa as coisas de uma mão para outra; daí "trocar, mudar" e, mais abstrato, a "mudança" de que trata o 周易. Num bronze de 中山, 易 é escrito com dois 易 de cabeça para baixo um em relação ao outro, mostrando a troca (segue 董蓮池).
+    * O [[Shuowen Jiezi]] diz que 易 é o lagarto (蜥易), e cita o 《祕書》: "日月爲易，象陰陽也" ("o sol e a lua formam 易, que representa o yin e o yang").
+
 ## Interpretações
 * (Jicheng) Usado por 錫, pelo som (易).
+* ([[CUHK Lexis]], segundo 郭沫若) 易 é a forma original de 賜, "dar"; nos bronzes, "o rei deu cavalos" se escreve com 易. Nos três caracteres, o 易 já carrega o sentido de 錫 nesta linha ("os cavalos dados ao marquês").
 * *(Interpretação nossa, a verificar)* 鬄 é "cortar o cabelo" ou "cabelo postiço". Os cavalos que o marquês recebe seriam, no desenho do manuscrito, ligados à crina, ao cabelo longo (镸): talvez cavalos de crina, de raça; mas o mais provável é que o copista tenha usado só o som, como acontece muitas vezes na seda.
