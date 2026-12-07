@@ -27,7 +27,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 列:
     * Bronze (Zhou do Oeste, período final, c. 877-771 AEC): ![bronze](/chinese/pict/hist/列-494_5_0-wbg.png) — [[Zi Tools]] 494_5_0.
 * 洌:
-    * Clássicos em pedra de 熹平 (熹平石經, 175-183 EC), no [[Hex48L5]] (井洌): ![clássicos em pedra](/chinese/pict/hist/洌-36_9-wbg.png) — [[Zi Tools]] 36_9. **O texto das pedras de Han tem 洌, como o texto recebido.**
+    * Clássicos em pedra de 熹平 (熹平石經, 175-183 EC): ![clássicos em pedra](/chinese/pict/hist/洌-36_9-wbg.png) — [[Zi Tools]] 36_9. Não sabemos de que clássico é esta forma (as pedras têm também o 《詩經》, onde 洌 aparece). O texto recebido do [[Hex48L5]] tem 冽 (com 冫, o gelo), não 洌.
 * Segundo o [[CUHK Lexis]]:
     * 列 é 刀 (a faca) com 歺 (o osso descarnado), que também dá o som: "cortar, separar" (mais tarde escrito 裂); daí "a fila, a fileira".
     * 銳 é 金 com 兌 dando o som: a ponta fina do capim, "afiado".
