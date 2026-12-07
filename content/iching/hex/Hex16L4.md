@@ -12,7 +12,7 @@ zhouyi: # judgement
     sh: |
       九四猷余大又𠭁毋𩓎㰦
     mw: 九四[[允-mw]]餘大有得勿[[⿰𠤕子]]傰甲讒乚
-    sh2: 九四猷[[⿸余彡-sh]]大又𠭁毋𩓎欲
+    sh2: 九四猷[[⿸余彡-sh]]大又[[⿱目又-sh]]毋𩓎欲
 tuanzhuan: # commentary
   sources:
     re: |
