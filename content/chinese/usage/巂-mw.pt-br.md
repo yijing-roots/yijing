@@ -28,5 +28,5 @@ No julgamento do [[Hex29]] (有孚，維心亨, "há confiança; só o coração
 
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) 巂 usado por 維, pelo som.
-* 巂, no 《說文》, é o nome de um pássaro (o cuco, 子巂).
-* *(Interpretação nossa, a verificar)* 維 é a corda que amarra, e também "só, somente". Os dois manuscritos de Mawangdui escrevem a palavra com um pássaro: no [[Hex17L6]], quem é amarrado (拘係之) e depois "seguido/preso" (從巂之); aqui, o coração que "só" atravessa o abismo. A imagem do pássaro preso, que não voa, combina com as duas linhas.
+* O 《說文》 define 巂 como um pássaro (周燕), e o liga ao 子巂, o cuco.
+* *(Interpretação nossa, a verificar)* 維 é a corda que amarra, e também "só, somente". O Manuscrito de Mawangdui escreve a palavra com um pássaro nos dois lugares: no [[Hex17L6]], quem é amarrado (拘係之) e depois "seguido/preso" (從巂之); aqui, o coração que "só" atravessa o abismo. A imagem do pássaro preso, que não voa, combina com as duas linhas.
