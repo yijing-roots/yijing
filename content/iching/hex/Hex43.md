@@ -20,7 +20,7 @@ zhouyi: # judgement
   sources:
     re: |
       夬：揚于王庭，孚號，有厲，告自邑，不利即戎，利有攸往。
-    mw: 夬陽于王廷復號有厲告自邑乚不利節戎利有攸往乚
+    mw: 夬陽于王廷復號有[[𭙿-mw]]告自邑乚不利節戎利有攸往乚
     sh2: …
 tuanzhuan: # commentary
   sources:

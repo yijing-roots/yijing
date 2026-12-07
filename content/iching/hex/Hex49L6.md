@@ -9,6 +9,8 @@ zhouyi: # judgement
       上六：君子豹變，小人革面，征凶，居貞吉。
     fu: |
       …豹便小人革…面征凶…
+    mw: 尚六君子豹使小人勒�正凶居貞吉
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
