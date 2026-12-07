@@ -17,6 +17,19 @@ No [[Hex27L1]] (舍爾靈龜, "deixas a tua tartaruga sagrada"), onde o texto re
 * 𫏡 existe no Unicode (U+2B3E1, ⿰𧾷象), mas nenhuma das fontes que usamos o desenha.
 * Mawangdui e o texto recebido têm 舍.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𫏡: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 象:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), o elefante de lado, com a tromba: ![ossos oraculares](/chinese/pict/hist/象-579_3_0-wbg.png) — [[Zi Tools]] 579_3_0.
+* 舍:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), 余 (a cabana) sobre 口: ![bronze](/chinese/pict/hist/舍-658_0_0-wbg.png) — [[Zi Tools]] 658_0_0.
+* Segundo o [[CUHK Lexis]]:
+    * 象 desenha o elefante de lado, destacando a tromba. Nos ossos: "隻象", "caçou um elefante" (合集 10222): havia elefantes no norte da China no tempo de Shang. O 韓非子 conta que, como o elefante vivo era raro, as pessoas imaginavam a sua forma a partir dos ossos, e daí 象 passou a querer dizer "imagem, imaginar".
+    * Nas tiras dos Reinos Combatentes, 象 e 兔 (a lebre) se confundem: a lebre tem o rabo curto e levantado, o elefante o rabo partido e caído (segue 商承祚).
+    * 舍 é 余 (uma cabana simples: o telhado, a viga e o poste) com 口, que seria a base da casa; o sentido original é "casa, pousada". Nos bronzes, 舍 é usado por 予 ("dar": "余其舍女臣十家", "eu te darei dez famílias de servos", 令鼎) e por "emitir (uma ordem)".
+
 ## Interpretações
 * (Editores) Usado por 舍, pelo som.
 * *(Interpretação nossa, a verificar)* O desenho é um pé ao lado de um elefante, ou o passo do elefante: algo grande que vai embora. Na linha, a tartaruga sagrada (o oráculo) é deixada para trás, e a pessoa olha para "o meu queixo caído" (觀我朵頤), isto é, para a própria fome.
