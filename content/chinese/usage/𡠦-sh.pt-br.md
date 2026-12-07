@@ -19,7 +19,19 @@ No [[Hex31L3]] (執其隨, "segura o que segue"), onde o texto recebido tem 執 
 * Mawangdui e o texto recebido têm 執 ("segurar"), que tem forma parecida com 埶.
 * Também no [[Hex07L5]] (利執言, "é favorável capturar"), escrito 利𡠦言 ([[Shangbo III]], p.24 do PDF, tira 8).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𡠦: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas; o [[Zi Tools]] também não tem formas de 埶.
+* 執:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma pessoa ajoelhada com as mãos presas num instrumento: ![ossos oraculares](/chinese/pict/hist/執-625_3_2-wbg.png) — [[Zi Tools]] 625_3_2.
+* Segundo o [[CUHK Lexis]]:
+    * 埶: nos ossos, 丮 (a pessoa com as mãos estendidas) com 木 ou 屮 (a planta): a pessoa que planta (segue 羅振玉 e 裘錫圭). É a forma original de 蓺 e 藝 ("plantar, cultivar"). Nos ossos: "埶木", "plantar árvores" (合集 5749). Também era usado por 設 ("instalar"), por exemplo "instalar a rede de caça" (屯南 2170).
+    * 執: nos ossos, 丮 com 㚔 (uma algema): a pessoa com as mãos presas; o sentido original é "prender (um prisioneiro)". O [[Shuowen Jiezi]]: "捕罪人也" ("prender o criminoso").
+    * **Nos bronzes, os dois caracteres às vezes recebem um pé (止) embaixo da pessoa, e esse 止 depois se deformou em 女** (para 埶; para 執, no 多友鼎, do fim de Zhou do Oeste). O 女 de 𡠦 pode então ser esse pé deformado, e não uma mulher.
+
 ## Interpretações
 * (Editores) Lido 勢.
 * (Mawangdui, texto recebido) 執, "segurar, agarrar".
+* ([[CUHK Lexis]]) O 女 embaixo de 埶 e de 執 é, nos bronzes, um pé (止) deformado: 𡠦 pode ser só uma forma de 埶 com esse pé. Isso enfraquece a leitura abaixo.
 * *(Interpretação nossa, a verificar)* Com 女 embaixo, o desenho pode ser lido como alguém que cuida, que cultiva (埶) junto a uma mulher. O [[Hex31]] é o hexagrama do namoro e do casamento (取女吉, "tomar uma esposa é auspicioso"): "segurar o que segue" ganharia aqui o sentido de cultivar a relação, e não só de agarrar.
