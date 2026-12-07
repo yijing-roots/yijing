@@ -203,6 +203,7 @@ Transcription conventions for `mw` and `sh2` (agreed while transcribing; see `co
 * Images: `X-mw-original-wbg.png` (silk photo, grayscale), `X-sh-original.png` (bamboo photo, colour, no `-wbg` because the background is not white), `X-mw-transcr-wbg.png` / `X-sh-transcr-wbg.png` (the editors' printed character), `-edward-wbg.png` (Shaughnessy), `-biroco-wbg.png`. One character per image, tightly cropped.
 * Check every crop: find an iconic character nearby (九, 六, 四, the line labels) and count characters from it, so the crop is exactly the intended one.
 * Under each image, cite where it was found with the PDF page number (and the silk column / strip), e.g. `[[Zhang Zhenglang]] \[p.15 do PDF, coluna 1下]`.
+* Every uncommon character (not in Unicode, missing from fonts, or a non-standard form printed by the editors) gets a usage page, not only a bare image page: it is where we think about its meaning. An IDS-style name (e.g. ⿸虍⿱目夂) is only a description of the printed glyph, not a confirmed identification: compare with the photo, and say on the page when it is uncertain (or use `unk-<received char>-mw/-sh`).
 * Do not create image pages for characters that some common OS font renders (the browser falls back to it); only for characters that are not in Unicode or that no installed font has.
 
 #### content/sources
@@ -238,6 +239,7 @@ Please note that I don't read Chinese, so please let me know if you find anythin
 * [ ] Source transcriptions
     * [x] Transcriptions of sh, tsi, fu, ma, wj from edward-manuscripts.pdf
     * [-] Transcriptions of sh2 and mw (in progress: Hex01-39 done and checked against Jicheng / 上博（三）)
+* [ ] Usage pages for the image-only pages: since Hex17 many uncommon characters got only an image page (`content/chinese/X.md` with `inline_img`, no usage page). For each: crop the photo, check the printed form against it (rename if the IDS name is wrong; e.g. ⿰犭萑 was really 獾), and write the usage page (Fatos / Interpretações). List them with `grep -l inline_img content/chinese/*.md`.
 * [ ] Literature pass on difficult characters: for every `unk-*` and other usage page, search for philological papers and discussions (e.g. 簡帛網 / bsm.org.cn, 復旦古文字網, 何琳仪, 陳劍, 季旭昇, 廖名春, 濮茅左...) and add their views, with references, to the page. To be done after the sh2/mw transcriptions; may also be done along the way when a character is hard.
 
 
