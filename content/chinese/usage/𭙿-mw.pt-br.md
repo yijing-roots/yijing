@@ -28,7 +28,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um escorpião, com as pinças e a cauda: ![ossos oraculares](/chinese/pict/hist/萬-822_3_2-wbg.png) — [[Zi Tools]] 822_3_2.
     * Bronze (dinastia Shang, c. 1300-1046 AEC): ![bronze](/chinese/pict/hist/萬-1850_3_0-wbg.png) — [[Zi Tools]] 1850_3_0 (classificado sob 蠆).
 * Segundo o [[CUHK Lexis]]:
-    * 厲 é 厂 com 萬 dando o som; 厂 é uma abreviação de 石 (a pedra), e alguns bronzes e tiras escrevem o 石 inteiro, como **a tira 22 do próprio Zhouyi de Xangai** ("又厲，利巳", "há perigo; é favorável parar", segundo 陳鼓應) (veja [[𥖣-sh]]). 厲 é a forma original de 礪: a pedra de amolar, áspera e dura. Daí "amolar, treinar", "severo", "violento" e "perigo".
+    * 厲 é 厂 com 萬 dando o som; 厂 é uma abreviação de 石 (a pedra), e alguns bronzes e tiras escrevem o 石 inteiro, como **a tira 22 do próprio Zhouyi de Xangai** ("又厲，利巳", "há perigo; é favorável parar", [[Hex26L1]], segundo 陳鼓應), onde o manuscrito escreve [[⿰石⿱萬土-sh]]; nas outras linhas, ele escreve [[𥖣-sh]]. 厲 é a forma original de 礪: a pedra de amolar, áspera e dura. Daí "amolar, treinar", "severo", "violento" e "perigo".
     * 萬 desenha um escorpião; foi emprestado para o número "dez mil", e para o escorpião se criou 蠆 (萬 com 虫). No período Qin, as pinças do escorpião viraram 艹.
 * Aparece em: [[Hex01L3]], [[Hex06L3]], [[Hex09L6]], [[Hex10L5]], [[Hex18L1]], [[Hex21L5]], [[Hex24L3]], [[Hex26L1]], [[Hex33L1]], [[Hex33L3]], [[Hex34L3]], [[Hex35L4]], [[Hex35L6]], [[Hex37L3]], [[Hex38L4]], [[Hex43]], [[Hex49L3]], [[Hex51L2]], [[Hex51L5]], [[Hex52L3]], [[Hex62L4]] e [[Hex63L6]].
 
