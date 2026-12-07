@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：不出戶庭，无咎。
+    mw: 初九不出戶牖无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

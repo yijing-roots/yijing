@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：不出門庭，凶。
+    mw: 九二不出門廷凶乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

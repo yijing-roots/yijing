@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上六：苦節，貞凶，悔亡。
+    mw: 尚六枯節貞凶[[悔-mw]]亡
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

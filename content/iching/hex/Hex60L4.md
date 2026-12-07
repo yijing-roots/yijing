@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：安節，亨。
+    mw: 六四…
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

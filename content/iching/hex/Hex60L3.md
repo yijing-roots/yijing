@@ -9,6 +9,8 @@ zhouyi: # judgement
       六三：不節若，則嗟若，无咎。
     fu: |
       …不節若則…
+    mw: 六三不節若乚則…无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
