@@ -22,8 +22,24 @@ No [[Hex07L5]], no [[Hex08L5]], no [[Hex32L4]] (田无禽, "na caçada, não há
 * Também no [[Hex48L1]] (舊井无禽, "no poço velho não há bichos"), escrito 舊汬亡⿱今凶; os editores remetem à nota da tira 7 e leem 禽, "pegar (animais)" ([[Shangbo III]], p.200 do PDF).
 * Também no [[Hex08L5]] (失前禽, "deixa escapar a caça da frente"), escrito 前⿱今凶 ([[Shangbo III]], p.26 do PDF, tira 10).
 * Também no [[Hex07L5]] (田有禽, "na caçada há presa"), escrito 畋又⿱今凶; é ali (tira 8) que fica a primeira nota dos editores sobre este caractere.
+* O [[CUHK Lexis]] traz o 禽 deste manuscrito, das tiras 8 ([[Hex07L5]]) e 10 ([[Hex08L5]]), entre as formas antigas de 禽.
+
+### Formas antigas
+Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CUHK Lexis]].
+
+* 禽:
+    * Ossos oraculares (dinastia Shang), a rede com cabo, sem 今: ![ossos oraculares](/chinese/pict/hist/禽-cuhk-hj79.png) — [[CUHK Lexis]], 甲骨文合集 79 (decalque: branco sobre preto). O [[CUHK Lexis]] traz outras sete formas dos ossos (合集 9225, 10783, 10788, 28395, 33404...).
+    * Ossos oraculares (Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), já com 今 em cima: ![ossos oraculares](/chinese/pict/hist/禽-821_4_3-wbg.png) — [[Zi Tools]] 821_4_3. O [[CUHK Lexis]] cita, segundo 黃天樹, o 合集 10273 como um 禽 dos ossos que já tem 今.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/禽-2042_4_1-wbg.png) — [[Zi Tools]] 2042_4_1; no [[CUHK Lexis]], o 大祝禽方鼎 (CHANT 1937) e o 禽簋 (CHANT 4041), da mesma época.
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC): ![bronze](/chinese/pict/hist/禽-2043_0_1-wbg.png) — [[Zi Tools]] 2043_0_1; no [[CUHK Lexis]], o 不其簋 (CHANT 4328).
+    * Tiras de bambu de Han (張家山, túmulo de c. 186 AEC), já com 禸 embaixo: ![tiras de Han](/chinese/pict/hist/禽-383_0_0-wbg.png) — [[Zi Tools]] 383_0_0. O [[CUHK Lexis]] mostra a mesma forma em oito exemplos de outros textos de Mawangdui (老子甲本卷後古佚書 330, 春秋事語 79, 戰國縱橫家書 148...), e o 禽 deste manuscrito (veja acima).
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos oraculares, 禽 desenha uma rede de caça com cabo, e é usado para "capturar" ("禽鹿五十又六", "capturou 56 cervos", 合集 10308): é a forma original de 擒. Depois se acrescentou 今 em cima, para dar o som; nos bronzes, 禽 sempre tem 今.
+    * Para 林沄, o mesmo desenho é também a forma original de 畢, que o [[Shuowen Jiezi]] explica como "rede de caça": um desenho, mais de um uso.
+    * Nos bronzes, 禽 é "capturar" e também "o prisioneiro capturado" (不其簋: "余來歸獻禽", "voltei e ofereci os capturados").
 
 ## Interpretações
 * (Editores) É uma forma de 禽, com 今 dando o som.
-* Nas formas antigas, 禽 é o desenho de uma rede de caça com cabo; 擒 ("capturar") vem dele.
+* ([[CUHK Lexis]]) Nas formas antigas, 禽 é o desenho de uma rede de caça com cabo, e 今 foi acrescentado para o som; 擒 ("capturar") vem dele. Para 林沄, é também a forma original de 畢 ("rede de caça").
+* *(Interpretação nossa, a verificar)* O ⿱今凶 de Xangai guarda o 今 e a rede (凶: a caixa com o X da malha), mas não o cabo, que nos bronzes fica embaixo e depois virou o 禸 do 禽 moderno.
 * *(Interpretação nossa, a verificar)* O desenho do manuscrito é a rede sem o cabo: a presa é "o que cai na rede". No [[Hex32L4]], a rede está vazia.
