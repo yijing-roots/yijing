@@ -17,6 +17,17 @@ No [[Hex56L6]] (旅人先笑後號咷, "o viajante primeiro ri, depois grita e c
 * 號 tem 虎 à direita (號 = 号 + 虎); 𢮎 troca o 号 (a boca que grita) por 扌 (a mão).
 * O caractere seguinte, 桃, é lido como 咷 ("chorar alto"); também ali o manuscrito usa outro componente (木) no lugar do 口 (boca).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𢮎: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 虎:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), o tigre em pé, com a boca aberta e as listras: ![ossos oraculares](/chinese/pict/hist/虎-322_6_1-wbg.png) — [[Zi Tools]] 322_6_1.
+* 號: o [[Zi Tools]] só tem formas de Qin em diante (睡虎地).
+* Segundo o [[CUHK Lexis]]:
+    * 號 é 虎 (o tigre), com 号 dando também o som. O sentido original é o rugido do tigre: antigamente as matas cobriam tudo e os tigres eram um perigo, e o rugido era o som mais assustador; por isso o grito se escreve com o tigre. Depois, o grito de qualquer bicho, e de qualquer coisa.
+
 ## Interpretações
 * (Jicheng) Erro de escrita por 號.
+* ([[CUHK Lexis]]) Em 號, o tigre (虎) dá o sentido (o rugido) e 号 dá o som. 𢮎 guarda o tigre e troca o 号 pela mão.
 * *(Interpretação nossa, a verificar)* Mão e tigre: agarrar o tigre, ou ser agarrado por ele. O viajante que ria antes agora se debate, como quem luta com uma fera; o 號 do texto recebido é o grito que sai dessa luta.
