@@ -19,6 +19,17 @@ No [[Hex59L3]] e no [[Hex52L4]] (渙其躬, "dispersa o seu próprio corpo"), on
 * O Manuscrito de Xangai tem 躳 neste lugar.
 * O nome ⿱穴⿰身巳 só descreve a forma impressa; não o encontramos no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱穴⿰身巳: o [[Zi Tools]] não tem esta forma. O [[Zi Tools]] só tem 躬 e 窮 a partir de Han.
+* 躳:
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC), 身 com 呂: ![tiras de Chu](/chinese/pict/hist/躳-702_4_0-wbg.png) — [[Zi Tools]] 702_4_0. Aqui o 呂 já é uma curva só, de forma parecida com 己/巳.
+* Segundo o [[CUHK Lexis]]:
+    * 躬 era escrito 躳: 身 (o corpo) com 呂 (as vértebras). 躬, com 弓 (o arco, que desenha o corpo curvado e dá o som), é uma variante. Nas escritas de Chu, sempre 呂.
+    * 窮 era 竆: 穴 com 躳 dando o som; "o limite, o fim". **Nas tiras também aparece 穴 (ou 宀) só com 身, lido 窮**, uma forma abreviada (segue 何琳儀): "其用不⿱宀身" ("o seu uso não se esgota", 郭店 《老子》 乙).
+
 ## Interpretações
 * (Jicheng) 竆 / 窮, lido como 躬.
+* *(Interpretação nossa, a verificar)* O 巳 pode ser o 呂 de 躳 escrito com um só traço curvo, como no 躳 de 包山 acima.
 * *(Interpretação nossa, a verificar)* Um corpo (身) dentro de uma caverna (穴): o corpo encolhido, abrigado, ou encurralado (窮, "sem saída"). 巳 desenha um feto ou uma serpente enrolada: o corpo dobrado sobre si mesmo.
