@@ -9,8 +9,8 @@ zhouyi: # judgement
       六二：剝床以辨，蔑貞凶。
     fu: |
       …僕牀以辨蔑貞…
-    mw: |
-      六二：剝臧以辯， [[蔑-mw]]貞，兇。
+    mw: 六二[[剶-mw]]臧以辯[[蔑-mw]]貞兇乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
