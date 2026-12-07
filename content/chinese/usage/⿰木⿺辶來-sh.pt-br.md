@@ -17,6 +17,16 @@ No [[Hex39L5]] (大蹇朋來, "grande dificuldade; os amigos vêm"), o Manuscrit
 * Nas outras linhas do [[Hex39]], 來 é escrito [[⿱來土-sh]]. Aqui, o manuscrito tem 不 onde o texto recebido tem 朋 ("amigos"): 大訐不來.
 * O caractere não existe no Unicode. Mawangdui tem 來 (com [[⿰亻匈-mw]] no lugar de 朋), e o texto recebido 朋來.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰木⿺辶來: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 來:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um pé de trigo: ![ossos oraculares](/chinese/pict/hist/來-366_4_1-wbg.png) — [[Zi Tools]] 366_4_1.
+    * Tiras de bambu de Chu (上博, c. 300 AEC), 來 com 辵 (o caminho com o pé), forma que o [[Zi Tools]] classifica como 逨: ![tiras de Chu](/chinese/pict/hist/逨-525_5_0-wbg.png) — [[Zi Tools]] 525_5_0. Mais formas em [[⿱來土-sh]].
+* Segundo o [[CUHK Lexis]]:
+    * 來 desenha o trigo (a espiga reta, as folhas caídas, o caule e a raiz): é a forma original de 麥. Foi emprestado para "vir" e nunca devolvido; o trigo passou a ser escrito 麥, com o pé (夊) embaixo. Uma opinião diz o contrário: 麥 (com o pé) era o "vir", e as duas palavras trocaram de caractere (segue 洪家義).
+
 ## Interpretações
 * (Editores) É 來, "vir".
 * 來 desenha uma planta de trigo; com 辶, ganha o movimento ("vir pelo caminho"); com 木, reforça a planta.
