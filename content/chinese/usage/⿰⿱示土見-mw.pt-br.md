@@ -1,0 +1,26 @@
+---
+title: ⿰⿱示土見 por 寘 (manuscrito de Mawangdui)
+---
+No [[Hex29L6]] (寘于叢棘, "colocado no meio dos espinheiros"), onde o texto recebido tem 寘 ("colocar, pôr"), o Manuscrito de Mawangdui escreve 視 (示 + 見) com 土 (terra) embaixo do 示:
+
+![Manuscrito](/chinese/pict/⿰⿱示土見-mw-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.17 do PDF, coluna 21下, após 尚六系用諱纆]
+:::
+
+## Fatos
+* [[Jicheng III]] imprime o caractere assim e o lê como 寘:
+
+  ![Transcrito](/chinese/pict/⿰⿱示土見-mw-transcr-wbg.png) — [[Jicheng III]]
+
+* Na nota, o Jicheng explica ([[Jicheng III]], p.22 do PDF, nota 8):
+    * o caractere foi lido antes como 親, mas a metade da esquerda não combina com 親;
+    * deve ser analisado como 土 com o som de 視 (o 土 fica no canto de baixo à esquerda, como no 塗 da seda), e 視 tem o som de 示; os dois são muito próximos de 寘 no som antigo;
+    * nos livros antigos, 示 e 寘 se usam um pelo outro: o 《釋文》 diz que 劉 escrevia este 寘 como 示, e comentários de 鄭司農 (no 《周禮·秋官·朝士》) e de 范寧 (no 《穀梁傳》) também citam 示;
+    * 視 por 寘 aparece no manuscrito Chu 《容成氏》 (Xangai, vol. 2), tira 44: 「視(寘)盂炭其下」.
+* O caractere não existe no Unicode. O Manuscrito de Xangai não tem esse trecho.
+
+## Interpretações
+* (Jicheng) De 土, com o som de 視; usado por 寘, "colocar".
+* *(Interpretação nossa, a verificar)* O desenho tem o altar (示), a terra (土) e o olho (見): pôr algo no chão, à vista. A linha fala de alguém amarrado com cordas e posto entre os espinheiros, à vista de todos, por três anos.
