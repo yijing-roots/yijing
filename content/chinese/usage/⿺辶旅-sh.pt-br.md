@@ -20,6 +20,17 @@ No [[Hex56]] (旅, "o viajante, a viagem"), o Manuscrito de Xangai escreve o nom
 * O Manuscrito de Mawangdui e o texto recebido têm 旅.
 * O nome ⿺辶旅 só descreve a forma impressa; não o encontramos no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿺辶旅: o [[Zi Tools]] não tem esta forma (nem as de 包山 e 曾侯乙 que os editores citam), e o [[CUHK Lexis]] não a tem.
+* 旅:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), pessoas sob uma bandeira: ![ossos oraculares](/chinese/pict/hist/旅-425_0_1-wbg.png) — [[Zi Tools]] 425_0_1.
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/旅-869_2_0-wbg.png) — [[Zi Tools]] 869_2_0.
+* Segundo o [[CUHK Lexis]]:
+    * 旅 é 㫃 (a bandeira) com duas pessoas (às vezes uma ou três): gente que sai em campanha sob o estandarte; "a tropa", depois "a viagem". Nos bronzes, às vezes ganha 車 (o carro de guerra), que reforça a marcha e dá o som. Nos Reinos Combatentes, a parte de cima da bandeira vira 止. Nos ossos: "振旅", "reorganizar a tropa".
+    * Nos bronzes, 旅 é também "de viagem" ("旅盨", o vaso que se leva junto); nas tiras de Chu, 旅 é usado por 魯.
+
 ## Interpretações
 * (Editores) O mesmo que 旅.
 * *(Interpretação nossa, a verificar)* 旅 desenha pessoas reunidas sob uma bandeira (㫃): um grupo em marcha, uma tropa ou uma caravana. O 辶 acrescenta o caminho, os pés na estrada: a viagem, o estar fora de casa.
