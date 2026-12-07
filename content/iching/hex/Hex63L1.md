@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：曳其輪，濡其尾，无咎。
+    mw: 初六抴亓綸濡亓尾无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

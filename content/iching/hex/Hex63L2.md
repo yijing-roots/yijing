@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：婦喪其茀，勿逐，七日得。
+    mw: 六二婦亡亓發勿遂七日得
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
