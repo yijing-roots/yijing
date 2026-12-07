@@ -18,7 +18,22 @@ No [[Hex39L5]] (大蹇朋來, "grande dificuldade; os amigos vêm"), onde o text
 * 倗 (亻 + 朋) é uma forma antiga de 朋, "companheiro".
 * O caractere não existe no Unicode. O Manuscrito de Xangai tem 不 nesse lugar (ver [[⿰木⿺辶來-sh]]).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰亻匈: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 朋:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), dois fios de conchas amarrados: ![ossos oraculares](/chinese/pict/hist/朋-269_3_3-wbg.png) — [[Zi Tools]] 269_3_3.
+* 倗:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), uma pessoa curvada (勹) com os fios de conchas: ![bronze](/chinese/pict/hist/倗-1092_3_0-wbg.png) — [[Zi Tools]] 1092_3_0.
+* 匈:
+    * Tiras de bambu de Chu (新蔡, túmulo de c. 400-380 AEC): ![tiras de Chu](/chinese/pict/hist/匈-813_7_0-wbg.png) — [[Zi Tools]] 813_7_0.
+* Segundo o [[CUHK Lexis]]:
+    * 朋 são dois fios de conchas amarrados: em Shang, o jade e as conchas eram dinheiro, enfiados em fios; dois fios de conchas eram um 朋 (segue 王國維). "易貝卅朋", "deu trinta 朋 de conchas" (何尊). 郭沫若 acha que as conchas eram antes colares.
+    * Os ossos e os bronzes têm também 朋 com uma pessoa ao lado, que se transcreve 倗; **nos bronzes, essa pessoa às vezes é escrita 勹 (alguém curvado)**, e esse 倗 é que quer dizer "amigo"; o 朋 de hoje vem dele (segue 黃文傑).
+
 ## Interpretações
 * (Zhang Zhenglang) Usado por 朋, pelo som.
 * (Jicheng, 何琳儀) Erro de escrita por 倗 = 朋.
+* ([[CUHK Lexis]]) Nos bronzes, o 倗 "amigo" é às vezes escrito com 勹 (uma pessoa curvada) envolvendo os fios de conchas: o 勹 de 匈 pode vir daí, e o 凶 de dentro seria o 朋 deformado. Isso apoia a leitura de 何琳儀 e do Jicheng.
 * *(Interpretação nossa, a verificar)* 匈 é o peito (胸). Se o copista escreveu mesmo "a pessoa e o peito", o desenho seria o companheiro de peito, o amigo próximo; mas o mais provável, pelo que mostram 何琳儀 e o Jicheng, é um 朋 mal desenhado, com os dois "colares de conchas" de 朋 virando o 凶 dentro de 勹.
