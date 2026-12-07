@@ -1,5 +1,5 @@
 ---
-title: areia (manuscrito de Xangai)
+title: ⿰土⿸尸少 por 沙 (manuscrito de Xangai)
 ---
 No [[Hex05L2]], no Manuscrito de Xangai (tira 2), vê-se:
 
@@ -24,5 +24,19 @@ onde o texto recebido e o Manuscrito de Mawangdui têm 沙 (areia).
 * 沙 hoje é 氵 (água) + 少. Aqui, no lugar da água, aparece 土 (terra). O componente 少 (pouco, pequeno) é o mesmo, e é ele que dá o som (shǎo ~ shā).
 * O 《周易正義》 de 孔穎達 explica o 沙 da linha: 「沙是水傍之地，去水漸近」 — "a areia é o terreno ao lado da água, já próximo dela".
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰土⿸尸少: o [[Zi Tools]] não tem esta forma.
+* 沙:
+    * Ossos oraculares (dinastia Shang, grupo 無名組, c. 1150-1100 AEC), a água com grãos: ![ossos oraculares](/chinese/pict/hist/沙-645_4_0-wbg.png) — [[Zi Tools]] 645_4_0.
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/沙-1515_0_0-wbg.png) — [[Zi Tools]] 1515_0_0.
+* 少:
+    * Ossos oraculares (dinastia Shang, grupo 歷組; a data desse grupo é discutida, c. 1200-1100 AEC), quatro pontinhos: ![ossos oraculares](/chinese/pict/hist/少-57_1_2-wbg.png) — [[Zi Tools]] 57_1_2.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e nos primeiros bronzes, 沙 é a água com alguns pontos (pequenos 小): os grãos de areia à beira d'água. A partir do fim de Zhou do Oeste, os pontos viram 少. Um bronze (害簋) escreve 厂 (a pedra) com 小 no lugar da água.
+    * Nos bronzes, "彤沙" é a borla vermelha das alabardas; havia um caractere próprio para ela, **尾 (o rabo, de iaque) com 少 embaixo**: as borlas eram feitas de rabo de iaque (segue 郭沫若). **Esse caractere de 尾 e 少 aparece também nas tiras de Chu, às vezes com 辵, lido 沙, como em "長沙"**: é o caso de 包山 citado pelos editores. Então o "尸" da forma impressa pode ser esse 尾.
+
 ## Interpretações
+* ([[CUHK Lexis]], segundo 郭沫若) O componente de cima seria 尾 (o rabo de iaque das borlas), e 少 o que pende dele; em Chu, esse caractere era lido 沙 pelo som.
 * *(Interpretação nossa, a verificar)* A troca de 氵 por 土 desloca o foco: 沙 com água evoca a areia levada pela água; ⿰土⿸尸少 com terra evoca o chão arenoso, a margem seca — o "terreno ao lado da água" de que fala 孔穎達. O 少 (pouco, fino) pode ser lido também pelo desenho: terra em grãos miúdos.
