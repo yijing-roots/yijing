@@ -277,13 +277,30 @@ Things learned while working that are not obvious from the files:
     * Run `cd generator && CARGO_TARGET_DIR=<a writable dir> cargo run`. It keeps watching for changes after `Done!`, so stop it (`pkill -f <target dir>`) once `Done!` appears.
     * Then grep the log for `invalid wikilink` and `Error:` (case-sensitive). The line `building path "../content/chinese/眚.md" for lang en title error (misfortune, ...)` is not an error: that page's English title starts with the word "error".
 * Linking sh2/mw values: a bare uncommon character in sh2/mw should be linked to its usage page (`[[X-sh]]` / `[[X-mw]]`). Don't do this for common characters that have a page about one specific use (四-sh, 欽-sh, 陵-sh, 陸-sh): a script that linked every character with a `-sh` page linked those too, and had to be reverted.
-* 62 image pages in `content/chinese` have a `pinyi:` key (a typo for `pinyin:`, often with the value `\?`). The generator ignores it, so their reading is not shown. Fix them when giving those pages real readings.
 * Usage page layout: the photo crops come first, each followed by a `::: figcaption` block with the source, PDF page and column/strip. A figcaption must not sit inside a list, or it breaks out of it. Under Fatos, the editors' printed form (`-transcr-wbg.png`) goes in a list item followed by `— [[Shangbo III]]`. The page title follows `X por Y (manuscrito de Xangai|Mawangdui)`. The `.md` stub has `title.en`, `pinyin` and `inline_img` pointing to the `-transcr-wbg.png`.
 * The image-only pages that are still used only in Shaughnessy's `sh` or in the tsi/wj/ma/fu sources are listed under the "Usage pages" milestone above. The sh2 page of the same character usually already names Shaughnessy's form.
 * The user doesn't read Chinese. Explain Chinese terms in plain words in the reports, and say what was checked and what wasn't. They review later, so flag anything uncertain or any decision you made for them.
-* Open question for the user: the historical-form images come from zi.tools, whose forms are traced from published tables. Ask whether they are happy to keep small copies in the repository (with the source cited), or would rather link only.
+* The historical-form images are kept in the repository (decided by the user, 2026-12-07), so they survive if zi.tools goes offline. Always cite their source.
 
 
-Currently, please finish the transcriptions, by following the work that has already been done (pay extra attention to `content/chinese/usage` and `content/chinese/pict` to see examples on how the unknown characters were transcribed). When there are questions about what the drawing/pictograms actually reference, please include all possible interpretations. Feel free to add new ones based on your own view and understanding. But please make sure that you find arguments that justify your claims. Also, despite this document having been written in english, this is a pt-br first project, so please add usage pages in pt-br, which we will at a later time translate.
+## Pending review by the user
+Decisions and uncertain points that the user has not reviewed yet (newest first). Remove an item once the user has reviewed it.
+* Historical forms: the format of the `### Formas antigas` subsection (example: 𢪻-mw).
+* 𦎫-sh: one of the two photos (Hex24L5, strip 19) comes from the damaged top of the strip, so the character is only partly visible.
+* Every usage page written since the user's review of Hex01-05 has not been reviewed, and neither have the mw/sh2 values of Hex06-64. Commits are one per hexagram, to make this easier.
+* The usage pages for the nine image-only Shanghai characters (commit 7588dc2: 𢘓 𨒈 𩓎 𥎦 𪺞 𥍋 𭞈 𢻹 𪊬) and for 𢼸 and 𦎫. In each one, the paraphrase of the editors' note is ours.
+* Conventions chosen without the user:
+    * The small round dot on the silk is written ・, distinct from the 乚 hook (only in Hex41L1).
+    * A name or line lost on the Shanghai strips is written `sh2: …`.
+    * In sh2, the editors' printed forms replace Shaughnessy's where they differ. Examples: 利 for 𥝢; 丌 for 其; ⿰礻青 for 𧚫 in Hex06L2; ⿱目又 for 𠭁 in Hex16L4 and Hex25L3; 陵/陸 for his unk-char-sui-2 in Hex17; ⿰亻⿱不貝 (負) in Hex38L6 and Hex40L3. Shaughnessy's own forms stay in `sh`.
+    * Characters that Jicheng prints as X(Y) with two look-alike glyphs were zoomed in, and the silk form was kept: 𭙿 for 厲 in Hex21L5, Hex33L1 and Hex33L3; 𢷺 instead of the old page name 擯 (Hex04, Hex47); 獾 instead of ⿰犭萑 (Hex30L6).
+* The four unidentified characters still named `unk-*` (unk-吝-mw, unk-失-sh, unk-曳-sh, unk-衢-sh) are waiting for the literature pass and the user's eye.
+* The Xiping stones and Dunhuang: the plan is to wait for 《漢石經集存》 and 《周易卦爻辭校釋》 (the user agreed). New `HexSource` keys need to be chosen (`xp` and `dh` are proposed).
+* The image-only pages used only by Shaughnessy's `sh` and by the tsi/wj/ma/fu sources have no usage page yet. This is low priority, since there are no photos of them in srcmat.
 
-I imagine that one of the tasks that might help is to analyze the project structure and source material, and maybe provide an easy machine-readable index of these files, and how to navigate efficiently through them. Thank you.
+## Current work
+The sh2 and mw transcriptions are finished (Hex01-64), and every uncommon character in them has a usage page. The current task is the historical-forms pass (see Milestones), then the literature pass. The Xiping stone and Dunhuang sources wait for two books (see srcmat).
+
+When a drawing could show different things, include every interpretation found, and add new ones of your own when you can argue for them, marked as ours. This is a pt-br first project: usage pages are written in pt-br and translated later.
+
+The user doesn't read Chinese and reviews the work later: keep the list under "Pending review by the user" current, and say in each report what was checked and what was not. The user cares only about what is true: correct anything in this file or in the content that turns out to be wrong, including the user's own text.
