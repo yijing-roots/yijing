@@ -9,6 +9,8 @@ zhouyi: # judgement
       九二：困于酒食，朱紱方來，利用享祀，征凶，无咎。
     fu: |
       …于酒食…
+    mw: 九二困于酒食絑發方來利用芳祀正凶无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -15,6 +15,7 @@ name:
     mw: 困
     wj: 囷
     ma: 困
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -22,6 +23,8 @@ zhouyi: # judgement
       困：亨，貞，大人吉，无咎，有言不信。
     fu: |
       …言不…
+    mw: 困亨貞大人吉无咎有言不信乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
