@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       九晶欽其執其隓吝
     mw: 九三欽亓[[⿱肥足-mw]]執亓遀閵乚
-    sh2: 九晶欽丌[[⿱癶月]][[𡠦]]丌隓吝
+    sh2: 九晶欽丌[[⿱癶月-sh]][[𡠦-sh]]丌隓吝
 tuanzhuan: # commentary
   sources:
     re: |

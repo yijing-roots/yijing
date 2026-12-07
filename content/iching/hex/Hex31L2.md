@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       六二欽其凶處吉
     mw: 六二欽亓[[⿱肥足-mw]]凶居吉乚
-    sh2: 六二欽丌[[⿱癶月]]凶凥吉
+    sh2: 六二欽丌[[⿱癶月-sh]]凶凥吉
 tuanzhuan: # commentary
   sources:
     re: |
