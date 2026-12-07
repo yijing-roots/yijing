@@ -16,13 +16,14 @@ name:
     fu: 履
     wj: 履
     ma: 履
+    sh2: …
 
 zhouyi: # judgement
   sources:
     re: |
       履虎尾，不咥人，亨。
-    mw: |
-      禮虎尾，不真人，亨。
+    mw: 禮虎尾不真人亨乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,8 +9,8 @@ zhouyi: # judgement
       上九：視履考祥，其旋元吉。
     fu: |
       …視履…
-    mw: |
-      尚九，視禮，巧翔 。亓睘元吉。
+    mw: 尚九視禮巧[[⿱羽羊]]亓睘元吉
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

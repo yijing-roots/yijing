@@ -9,8 +9,8 @@ zhouyi: # judgement
       九二：履道坦坦，幽人貞吉。
     fu: |
       九二履道坦幽人…
-    mw: |
-      九二，禮道亶亶，幽人貞吉。
+    mw: 九二禮道亶＝幽人貞吉乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

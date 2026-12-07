@@ -10,10 +10,8 @@ zhouyi: # judgement
       武人為于大君。
     fu: |
       …能視跛能…尾實人凶武人為…
-    mw: |
-      六三，眇[^eye-char]能視，跛能利。禮虎尾，真人，兇；武人迵于大君。
-
-      [^eye-char]: 目 is written in vertical clerical form, which makes it similar to 月
+    mw: 六三[[⿰目小-mw]]能視跛能利乚禮虎尾真人兇武人迵于大君乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
