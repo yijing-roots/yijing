@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初九：无交害，匪咎，艱則无咎。
-    mw: 初九无交[[⿱夂禸]]非咎根則无咎乚
+    mw: 初九无交[[⿱夂禸-mw]]非咎根則无咎乚
     sh2: …
 tuanzhuan: # commentary
   sources:
