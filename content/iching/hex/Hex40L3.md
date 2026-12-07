@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       六晶𨍱至至
     mw: …且乘致寇至貞閵乚
-    sh2: 六晶偵[[⿸虍⿱目夂]]輮至[[⿱宀⿺元戈]]至
+    sh2: 六晶偵[[⿸虍⿱目夂-sh]]輮至[[⿱宀⿺元戈-sh]]至
 tuanzhuan: # commentary
   sources:
     re: |

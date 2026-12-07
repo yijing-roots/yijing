@@ -15,7 +15,7 @@ No [[Hex40L2]], onde o texto recebido tem 田獲三狐 ("na caçada, pegar três
   ![Transcrito](/chinese/pict/𧲲-mw-transcr-wbg.png) — [[Jicheng III]] \[p.27 do PDF]
 
 * 𧲲 existe no Unicode (U+27CB2, ⿰豸瓜), mas nenhuma das fontes que usamos o desenha.
-* O Manuscrito de Xangai tem nesse lugar outro caractere com 瓜 à direita (ver [[⿰鬲瓜-sh]]).
+* O Manuscrito de Xangai tem nesse lugar outro caractere com 瓜 à direita (ver [[⿰鼠瓜-sh]]: 鼠 + 瓜).
 * 豸 e 犭 são dois componentes ligados a animais; vários nomes de animais aparecem escritos com um ou com outro (por exemplo 貓 e 猫, "gato").
 
 ## Interpretações

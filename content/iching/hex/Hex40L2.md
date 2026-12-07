@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       九二畋蒦晶𠭁黃矢貞吉
     mw: 九二田獲三[[𧲲-mw]]得…
-    sh2: 九二畋蒦晶[[⿰鬲瓜-sh]][[⿱目又-sh]]黃矢貞吉
+    sh2: 九二畋蒦晶[[⿰鼠瓜-sh]][[⿱目又-sh]]黃矢貞吉
 tuanzhuan: # commentary
   sources:
     re: |

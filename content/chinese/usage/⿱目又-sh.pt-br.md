@@ -14,6 +14,7 @@ No [[Hex40L2]], onde o texto recebido tem 得黃矢 ("obter a flecha amarela"), 
 
   ![Transcrito](/chinese/pict/⿱目又-sh-transcr-wbg.png) — [[Shangbo III]] \[p.190 do PDF]
 
+* Na nota da linha, os editores não comentam o caractere; na transcrição o leem 得 ([[Shangbo III]], p.190 do PDF).
 * [[Unearthing the Changes]] transcreve 𠭁 (⿱貝又), com 貝 (concha) em vez de 目 (olho).
 * 得 é escrito também sem 彳 nos textos antigos: 㝵 é uma forma registrada desse caractere.
 
