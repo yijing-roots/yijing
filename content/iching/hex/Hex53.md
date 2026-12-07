@@ -16,6 +16,7 @@ name:
     mw: 漸
     wj: 漸
     ma: 漸
+    sh2: 漸
 
 zhouyi: # judgement
   sources:
@@ -23,6 +24,8 @@ zhouyi: # judgement
       漸：女歸吉，利貞。
     sh: |
       漸 [[sh-outer-black]] 女䢜吉𥝢貞
+    mw: 漸女歸吉利貞乚
+    sh2: 漸[[sh-outer-black]]女䢜吉利貞
 tuanzhuan: # commentary
   sources:
     re: |

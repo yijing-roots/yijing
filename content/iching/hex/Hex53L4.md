@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：鴻漸于木，或得其桷，无咎。
+    mw: 六四鳿漸于木或直亓寇㱿无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
