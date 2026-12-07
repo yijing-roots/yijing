@@ -19,6 +19,22 @@ No [[Hex31L6]] (咸其輔頰舌, "a influência chega às mandíbulas, às boche
 * O Manuscrito de Xangai escreve o mesmo lugar com [[⿰父頁-sh]], 父 ao lado de 頁 (cabeça): os dois manuscritos usam 父 para o som, e mudam só a parte que indica o sentido.
 * O caractere não existe no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰月父: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. Veja também [[⿰父頁-sh]].
+* 父:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma mão que segura um objeto: ![ossos oraculares](/chinese/pict/hist/父-184_3_2-wbg.png) — [[Zi Tools]] 184_3_2.
+* 甫:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/甫-403_0_1-wbg.png) — [[Zi Tools]] 403_0_1.
+* 輔:
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), 車 com 甫: ![bronze](/chinese/pict/hist/輔-1998_2_0-wbg.png) — [[Zi Tools]] 1998_2_0.
+* Segundo o [[CUHK Lexis]]:
+    * 父 é a mão (又) que segura algo, talvez um machado de pedra: o homem adulto que trabalha, o pai. O que a mão segura é discutido: um bastão de ensinar (o [[Shuowen Jiezi]]), uma tocha (羅振玉), um machado, sendo 父 a forma original de 斧 (郭沫若).
+    * 甫 é 田 (o campo) com 屮 (o broto): a horta (a forma original de 圃, segue 羅振玉). **Nos bronzes mais tardios, 甫 passa a ser escrito com 用 e 父, que dá o som.**
+    * **輔 é 車 (o carro) com 甫 dando o som: as duas varas presas por fora das rodas para aguentar a carga** (segue o 漢語大字典); daí "ajudar, sustentar". 《詩經》: "其車既載，乃棄爾輔" ("o carro já está carregado, e você joga fora os seus 輔").
+
 ## Interpretações
 * (Jicheng) Usado por 輔, pelo som.
+* ([[CUHK Lexis]]) O 輔 do texto recebido era originalmente uma peça do carro (as varas que reforçam as rodas); o sentido "maxilar" vem da imagem do que sustenta.
 * *(Interpretação nossa, a verificar)* Os dois manuscritos escolhem um classificador do corpo: 月 (carne) em Mawangdui, 頁 (cabeça) em Xangai, enquanto o texto recebido usa 輔, com 車 (carro). Nos manuscritos, a palavra fica escrita com o corpo, o que combina com a linha, que fala das partes da boca depois de subir pelo corpo nas linhas anteriores (dedão do pé, panturrilha, coxa, costas).
