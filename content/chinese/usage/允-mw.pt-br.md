@@ -1,5 +1,5 @@
 ---
-title: consentir, sincero (manuscrito de Mawangdui)
+title: 允 por 由 (manuscrito de Mawangdui)
 ---
 No [[Hex16L4]], onde o texto recebido tem 由豫 ("a alegria/hesitação de onde [tudo] vem"), o Manuscrito de Mawangdui tem 允餘:
 
@@ -19,6 +19,15 @@ No [[Hex16L4]], onde o texto recebido tem 由豫 ("a alegria/hesitação de onde
   * 張政烺: o texto de 王弼 tem 由豫; o 《經典釋文》 diz que 馬融 escreve 猶 ("由, 馬 escreve 猶, e diz: 猶豫, dúvida"). 宂餘 seria 宂豫; o 《廣韻》 registra "宂豫不定" (hesitar sem se decidir). Por isso 允 seria um erro por 宂.
   * Jicheng: "a maioria dos pesquisadores não o considera erro, e explica que 允 e 由 tinham som próximo e se usavam um pelo outro (palavras das rimas 文 e 幽 que se trocam)", citando 黃人二 (2005) e 李家浩, 〈楚簡所記楚人祖先「𡜈(鬻)熊」與「穴熊」爲一人說〉, 《文史》 2010, nº 3, p.30.
 * O Manuscrito de Xangai tem 猷 nesse ponto (九四猷余), que se lê 由/猶.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 允:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma pessoa com a cabeça destacada: ![ossos oraculares](/chinese/pict/hist/允-528_4_3-wbg.png) — [[Zi Tools]] 528_4_3.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos, 允 é uma pessoa com a cabeça em destaque: quem acena com a cabeça, "consentir". Nos bronzes tardios, a cabeça virou 㠯 (以), que dá o som; embaixo, alguns bronzes acrescentam um pé (止, depois deformado em 女), forma da qual veio 夋.
+    * Nos ossos, 允 é "de fato, como previsto", nas anotações do resultado: "今夕雨。允雨", "vai chover esta noite. De fato, choveu" (合集 29955). Nos bronzes, "sincero, verdadeiro" ("允哉若言", "verdadeiras são essas palavras", 中山王方壺), e às vezes por 以.
 
 ## Interpretações
 * (Jicheng e a maioria) 允 = 由 pelo som: "a alegria vinda de [si]", ou 猶豫 "hesitação".
