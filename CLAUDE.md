@@ -259,9 +259,9 @@ Please note that I don't read Chinese, so please let me know if you find anythin
         * Add the 說文 where it is relevant.
         * When the two disagree, give both.
     * Where it goes on the page: a `### Formas antigas` subsection at the end of Fatos. One bullet per character (the manuscript's form and the received one, or their components). Sub-bullets give the period/script with its approximate dates (the user asked for them; e.g. "grupo 賓組, reinado de 武丁, c. 1250-1190 AEC", "睡虎地, túmulo de c. 217 AEC"), the image, the zi.tools id, and the CUHK reference for the same or a similar form. After those, a bullet that summarises the CUHK explanation, with the scholars it cites. New visual readings go under Interpretações, marked as ours. Remove any "a verificar" note that the forms now settle.
-    * Images: `content/chinese/pict/hist/<char>-<zi.tools id>-wbg.png`. They are black on white (`-wbg`), height 64, saved with `zt.py --save`. A rubbing that is white on black is saved as it is, without `-wbg` (the user: no need to invert it; without the suffix the dark theme leaves it alone). Pick a few forms that show how the drawing changed: oracle bones, bronze, Chu slips, Qin/Han. Don't copy every form.
+    * Images: `content/chinese/pict/hist/<char>-<zi.tools id>-wbg.png`. They are black on white (`-wbg`), height 64, saved with `zt.py --save`. When zi.tools has no good form, a CUHK image can be used (`cuhk.py --save CHAR N OUT`), named `<char>-cuhk-<ref>.png` (e.g. `禽-cuhk-hj79.png` for 合集 79). A rubbing that is white on black is saved as it is, without `-wbg` (the user: no need to invert it; without the suffix the dark theme leaves it alone). Pick a few forms that show how the drawing changed: oracle bones, bronze, Chu slips, Qin/Han. Don't copy every form.
     * Image alt text must not contain Chinese characters: the generator wraps them in `<span>` inside the `alt` attribute. Write `![ossos oraculares](...)`.
-    * Done: 𢪻-mw, 𢍜-mw, 𢷺-mw, 𫅪-mw. Next: the other usage pages, starting with the ones that make claims about old forms (`grep -l '甲骨\|ossos oraculares\|formas antigas' content/chinese/usage/*.pt-br.md`), then the -sh pages from the last commits (𦎫, 𥎦, 𢼸, 𢘓...).
+    * Done: 𢪻-mw, 𢍜-mw, 𢷺-mw, 𫅪-mw, 𦎫-sh, 𩑋-sh, 㝑-sh, ⿱丗止-mw, ⿱今⿶凵⿴口乂-mw, ⿱今凶-sh. Next: the other usage pages, starting with the ones that make claims about old forms (`grep -l '甲骨\|ossos oraculares\|formas antigas' content/chinese/usage/*.pt-br.md`), then the -sh pages from the last commits (𦎫, 𥎦, 𢼸, 𢘓...).
 * [ ] Han stone classics (熹平石經) and Dunhuang transcriptions: wait for 《漢石經集存》 and 《周易卦爻辭校釋》 (see srcmat above). Then:
     * Transcribe each stone fragment into a new source per line, using the stone photos where they exist (集存; the douban photo for the Shanghai Museum stone, which 集存 does not have) and Luo's 集錄 as the reference.
     * Do the same for the Dunhuang scrolls (P.2532 and others the 校釋 lists).
@@ -282,9 +282,14 @@ Things learned while working that are not obvious from the files:
 * The user doesn't read Chinese. Explain Chinese terms in plain words in the reports, and say what was checked and what wasn't. They review later, so flag anything uncertain or any decision you made for them.
 * The historical-form images are kept in the repository (decided by the user, 2026-12-07), so they survive if zi.tools goes offline. Always cite their source.
 
+* Generator bug, for later (the user noticed, 2026-12-07): the characters 𢷺 and 𫅪 are not shown as their `inline_img` in the html, although their pages (`𢷺-mw.md`, `𫅪-mw.md`) define it.
 
 ## Pending review by the user
 Decisions and uncertain points that the user has not reviewed yet (newest first). Remove an item once the user has reviewed it.
+* Photo observations made during the historical-forms pass (the editors' transcription was kept in each case):
+    * 𩑋-sh (Hex43L3): on strip 38 the lower part has the same shape as this scribe's 九, so the character may be 頄 itself (頁 over 九), not the editors' 𩑋 (頁 over 儿). The page shows the comparison.
+    * ⿱今⿶凵⿴口乂-mw (Hex32L4): the 今 that Jicheng prints on top is not visible on the silk photo. The scribe writes the plain 禽 in the other three places.
+* ⿱丗止-mw: the page said that bronzes sometimes write 世 with 止 below; the sources show 立 there, and this was corrected.
 * 𦎫-sh: one of the two photos (Hex24L5, strip 19) comes from the damaged top of the strip, so the character is only partly visible.
 * Every usage page written since the user's review of Hex01-05 has not been reviewed, and neither have the mw/sh2 values of Hex06-64. Commits are one per hexagram, to make this easier.
 * The usage pages for the nine image-only Shanghai characters (commit 7588dc2: 𢘓 𨒈 𩓎 𥎦 𪺞 𥍋 𭞈 𢻹 𪊬) and for 𢼸 and 𦎫. In each one, the paraphrase of the editors' note is ours.
