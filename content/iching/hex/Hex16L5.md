@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       六五貞疾不死
     mw: 六五貞疾恆不死乚
-    sh2: 六五貞疾𠄨不死
+    sh2: 六五貞疾[[𠄨-sh]]不死
 tuanzhuan: # commentary
   sources:
     re: |

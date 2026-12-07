@@ -19,6 +19,7 @@ O nome do [[Hex32]] (恆, "constância") é escrito no Manuscrito de Xangai sem 
 * No mesmo hexagrama, quando 恆 é verbo ("manter constante", [[Hex32L3]], [[Hex32L5]]), o manuscrito escreve [[⿰糸𠄨-sh]], com 糸 (fio) ao lado.
 * O Manuscrito de Mawangdui escreve 恆 com o coração, como o texto recebido.
 * Aparece em: [[Hex32]] (nome e julgamento), [[Hex32L1]] e [[Hex32L6]].
+* Também no [[Hex05L1]] (利用恆, "é favorável usar a constância"), escrito 利用𠄨 ([[Shangbo III]], p.18 do PDF, tira 2), e no [[Hex16L5]] (恆不死, "sempre, sem morrer"), escrito 𠄨不死 ([[Shangbo III]], p.31 do PDF, tira 15); o mesmo caractere com que os editores escrevem o nome do [[Hex32]] (恆).
 
 ## Interpretações
 * (《說文》) A lua entre os dois traços (céu em cima, terra embaixo) é o que sempre volta: a constância.
