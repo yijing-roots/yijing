@@ -30,8 +30,8 @@ O Manuscrito de Mawangdui escreve o mesmo caractere, com 夂 sobre 禸, em dois 
 
 * Nota do [[Hex41]] ([[Jicheng III]], p.20 do PDF, nota 2), citando Zhang Zhenglang:
     * o texto de 王弼 tem 曷;
-    * o 《說文》 diz: "䡇 é o pino da ponta do eixo do carro, com dois furos que se opõem; de 舛, com o som de 禼 abreviado; 禼 é a forma antiga de 偰";
-    * o caractere da seda é uma escrita abreviada de 䡇: o 萬 do meio virou ⿴口乂, e a parte de baixo foi omitida;
+    * o 《說文》 diz: "䡇 é o pino da ponta do eixo do carro, com dois furos que se opõem; de 舛 (dois pés virados), com o som de um componente abreviado, que é uma forma antiga";
+    * o caractere da seda é uma escrita abreviada de 䡇: o componente do meio foi simplificado, e a parte de baixo foi omitida;
     * 䡇 é uma variante de 轄 (o pino do eixo), e tem som próximo a 曷, por isso pode substituí-lo.
     * O Jicheng acrescenta: sobre este caractere, ver 裘錫圭, 《釋「蚩」》, em 《裘錫圭學術文集·甲骨文卷》, pp. 206-211, 復旦大學出版社, 2012.
 * Nota do [[Hex14L1]] ([[Jicheng III]], p.35 do PDF, nota 1), citando Zhang: "o texto de 王弼 tem 害. No hexagrama 損, em 'X之用', este caractere é lido como 䡇, isto é, 鎋, usado por 曷. Aqui, é usado por 害".
