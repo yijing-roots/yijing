@@ -26,6 +26,23 @@ Onde o texto recebido tem 敦 ("espesso, generoso, firme"), o Manuscrito de Xang
 * O Manuscrito de Mawangdui e o texto recebido têm 敦. No 《說文》, 敦 é 攴 com 𦎫 dando o som.
 * 𦎫 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𦎫:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/𦎫-359_6_0-wbg.png) — [[Zi Tools]] 359_6_0. Em cima, 亯 (o templo); embaixo, 羊 (o carneiro).
+    * Ossos oraculares (fim de Shang, grupo 黃組, c. 1100-1046 AEC): ![ossos oraculares](/chinese/pict/hist/𦎫-360_2_3-wbg.png) — [[Zi Tools]] 360_2_3. O [[CUHK Lexis]] traz três formas dos ossos oraculares, sob 敦.
+* 敦 (ainda sem 攴, ou já com ele):
+    * Bronze (Primaveras e Outonos, 770-476 AEC), ainda 亯 sobre 羊, como no Manuscrito de Xangai: ![bronze](/chinese/pict/hist/敦-388_4_0-wbg.png) — [[Zi Tools]] 388_4_0; no [[CUHK Lexis]], os bronzes 敦 de 齊 dessa época (por exemplo CHANT 4645, 春秋晚期), e também formas sem 攴 nos bronzes de Shang (CHANT 10511) e de Zhou do Oeste (寡子卣, CHANT 5392).
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC), já com 攴 (a mão com um bastão) à direita: ![tiras de Qin](/chinese/pict/hist/敦-92_3_0-wbg.png) — [[Zi Tools]] 92_3_0; no [[CUHK Lexis]], 睡虎地秦簡 (語書 9 e outras). O [[CUHK Lexis]] mostra a mesma forma com 攴 em bronzes de Zhou do Oeste do período final (不其簋, CHANT 4328).
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e nos bronzes, 敦 é escrito 𦎫, 亯 com 羊: o desenho de oferecer um carneiro no templo dos antepassados, talvez a carne cozida do sacrifício (馬如森). Para 馬敍倫 e 楊樹達, o sentido original é "cozinhar", o 燉 / 炖 moderno ("ensopar").
+    * Nos ossos e nos bronzes, 𦎫 quase sempre significa "atacar" (敦伐: no 禹鼎, "敦伐噩", "atacou 噩"); por isso se acrescentou depois 攴, a mão que segura um bastão. Nos ossos é também nome de lugar.
+    * Nos bronzes, é ainda o nome de um vaso para cereais (lido duì), e por isso às vezes leva 金 ou 皿.
+    * O [[Shuowen Jiezi]] dá a 敦 o sentido de "irar-se, repreender" (怒也。詆也).
+
 ## Interpretações
 * (Editores) 敦, "espesso, generoso, firme".
+* ([[CUHK Lexis]], segundo 馬如森, 馬敍倫 e 楊樹達) O desenho é um carneiro oferecido no templo, ou cozido para o sacrifício.
+* *(Interpretação nossa, a verificar)* Nos ossos e nos bronzes, o sentido mais comum de 𦎫 é "atacar" (敦伐). Lido assim, 敦艮 ([[Hex52L6]]) seria "parar com força, firmemente", e 敦復 ([[Hex24L5]]) "voltar com determinação". Isso fica perto do "firme" dos editores, mas por outro caminho.
 * *(Interpretação nossa, a verificar)* O carneiro no vaso do templo: a carne bem cozida da oferenda. Daí "espesso, farto, generoso" — a generosidade de quem oferece o melhor. 敦艮 ([[Hex52L6]]) seria uma parada farta, plena; 敦復 ([[Hex24L5]]), uma volta generosa.
