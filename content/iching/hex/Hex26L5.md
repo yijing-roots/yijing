@@ -9,8 +9,8 @@ zhouyi: # judgement
       六五：豶豕之牙，吉。
     sh: |
       六五芬豕之牙吉
-    mw: |
-      六五，哭豨之牙，吉。
+    mw: 六五[[哭-mw]]豨之牙吉乚
+    sh2: 六五芬豕之[[𤘈]]吉
 tuanzhuan: # commentary
   sources:
     re: |

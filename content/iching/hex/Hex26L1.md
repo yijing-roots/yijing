@@ -9,8 +9,8 @@ zhouyi: # judgement
       初九：有厲利已。
     sh: |
       初九又𥝢已
-    mw: |
-      初九，有厲，利已。
+    mw: 初九有𭙿利巳乚
+    sh2: 初九又[[⿰石⿱萬土]]𥝢巳
 
 tuanzhuan: # commentary
   sources:

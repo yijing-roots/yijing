@@ -12,8 +12,9 @@ name:
     re: 大畜
     sh: 大 [[unk-char-zhu]]
     tsi: 大䈞
-    mw: 泰畜
+    mw: 泰蓄
     ma: 大毒畜
+    sh2: 大[[⿰土竺-sh]]
 
 zhouyi: # judgement
   sources:
@@ -21,8 +22,8 @@ zhouyi: # judgement
       大畜：利貞，不家食吉，利涉大川。
     sh: |
       大 [[sh-solid-black]] 𥝢貞不而飤吉 𥝢 涉大川
-    mw: |
-      《泰蓄》：利貞；不家 食，吉；利涉大川。
+    mw: 泰蓄利貞不家食吉利涉大川乚
+    sh2: 大[[⿰土竺-sh]][[sh-solid-black]]𥝢貞不豙而飤吉𥝢涉大川
 tuanzhuan: # commentary
   sources:
     re: |
