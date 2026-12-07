@@ -28,13 +28,34 @@ O Manuscrito de Mawangdui escreve 𢷺 (扌, a mão, ao lado de 賣) em dois lug
   ![Shaughnessy](/chinese/pict/𢷺-mw-edward-wbg.png)
 
 * 瀆 (氵 com 賣), 覿 (見 com 賣) e 讀, 犢, 櫝 têm todos 賣 como componente de som. Esse 賣 (lido yù, 𧶠 na forma antiga) não é o mesmo que 賣 ("vender"), embora se escreva igual na forma moderna.
+* 𢷺 também existe como palavra própria: o [[集韻]] (citado pelo dicionário 康熙字典) lê 𢷺 dú (徒谷切) e o define como "puxar, extrair" (抽也).
+* O [[Shuowen Jiezi]] explica 𧶠 (o 賣 de som yù): "衒也。从貝𡍬聲。𡍬，古文睦。讀若育" ("vender anunciando a mercadoria; de 貝 (concha, dinheiro), com 𡍬 como som; 𡍬 é a forma antiga de 睦; lê-se como 育").
+* Para 睦, o [[Shuowen Jiezi]] dá "目順也" ("olhos em harmonia", isto é, concórdia). O [[Duanzhu Shuowen]] diz que, no 𡍬, a parte de baixo é a forma antiga de 目 (olho), com 圥 como som.
+* O [[Duanzhu Shuowen]] também observa que 𧸇 (o mesmo 𧶠) virou 賣 na escrita posterior e se confunde facilmente com 賣 ("vender").
+* Nas pedras de Han (熹平石經, 175-183 EC), o [[Hex47L1]] tem 覿, como o texto recebido: 羅振玉 escreve a linha como 入于幽谷三歲不覿 (《漢熹平石經殘字集錄》, p.17 do arquivo, primeira coluna).
 * 𢷺 existe no Unicode (U+22DFA), mas nenhuma das fontes que usamos o desenha.
 * (Correção) Esta página chamava-se antes 擯-mw: a forma impressa pelo Jicheng é 𢷺, e não 擯.
 
+### Formas antigas
+Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; para esses, a segunda referência é o [[Shuowen Jiezi]] e o [[Duanzhu Shuowen]] (veja acima).
+
+* 𧶠 (o 賣 de som yù):
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/𧶠-814_3_0-wbg.png) — [[Zi Tools]] 814_3_0. Embaixo, 貝 (a concha); em cima, a forma antiga de 睦.
+* 睦 na forma antiga 𡍬 (a parte de cima de 𧶠):
+    * Selo do [[Shuowen Jiezi]] (c. 100 EC): ![selo](/chinese/pict/hist/睦-325_6_0-wbg.png) — [[Zi Tools]] 325_6_0.
+    * Escrita antiga (古文) das pedras de três escritas de Wei (三體石經, 241 EC): ![pedra de Wei](/chinese/pict/hist/睦-325_6_1.png) — [[Zi Tools]] 325_6_1 (decalque: branco sobre preto). Embaixo, um olho desenhado de lado.
+    * O [[CUHK Lexis]] tem 睦 (sem formas antigas): 目 (olho) com 坴 como som, "harmonia, concórdia".
+* 𢷺:
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/𢷺-347_0_0-wbg.png) — [[Zi Tools]] 347_0_0. O mesmo caractere, com a mão (扌) ao lado, já era escrito em Qin, algumas décadas antes da seda de Mawangdui (túmulo fechado em 168 AEC).
+* 覿:
+    * Pedras de Han (熹平石經, 175-183 EC): ![pedra de Han](/chinese/pict/hist/覿-35_23-wbg.png) — [[Zi Tools]] 35_23. O [[Zi Tools]] não diz de que trecho vem; no Yijing, 覿 só aparece em 三歲不覿 ([[Hex47L1]] e [[Hex55L6]]), e 羅振玉 registra o do [[Hex47L1]] (veja acima). 覿 também aparece em outros clássicos das pedras, então não sabemos se a imagem é deste trecho.
+
 ## Interpretações
 * (Jicheng) Usado por 瀆 no [[Hex04]] e por 覿 no [[Hex47L1]], pelo som.
-* Observação anterior desta página: "vejo no componente direito 宀 seguido imediatamente por 目. Não vejo em nenhum lugar na evolução de 擯/賓 algo parecido com isso": (veja a imagem abaixo). De fato, o desenho não é 賓: o que parece um 宀 sobre 目 é a parte de cima de 賣 (𧶠), que nas formas antigas tem um 目 (olho) embaixo de uma cobertura. *(a verificar nas fontes de formas históricas)*
+* Observação anterior desta página: "vejo no componente direito 宀 seguido imediatamente por 目. Não vejo em nenhum lugar na evolução de 擯/賓 algo parecido com isso": (veja a imagem abaixo). De fato, o desenho não é 賓: o que parece um 宀 sobre 目 é a parte de cima de 賣 (𧶠), isto é, 𡍬, a forma antiga de 睦; e, segundo o [[Duanzhu Shuowen]], a parte de baixo de 𡍬 é mesmo um olho (目) antigo (veja as formas antigas acima).
 * *(Interpretação nossa, a verificar)* 𧶠 tem o olho (目), e 覿 é "ver, encontrar-se com alguém"; 瀆 é "profanar, tratar o sagrado sem respeito". 𢷺 põe a mão (扌) ao lado: tocar ou mexer no que só se deveria olhar. No [[Hex04]], perguntar de novo à divinação é como pôr a mão no que é sagrado.
+* *(Interpretação nossa, a verificar)* O olho de 𡍬 é o de 睦, "olhos em harmonia". O 六書故 (dicionário do séc. XIII, citado pelo 康熙字典 em 睦) explica: "凡人喜慍，必形于面目，故和爲睦，乖爲睽" ("a alegria e a raiva aparecem no rosto e nos olhos: a harmonia é 睦, a discórdia é 睽"). 睽 é o nome do [[Hex38]]. No [[Hex47L1]], "três anos sem 覿" seria também três anos sem esse encontro de olhares.
+* *(Interpretação nossa, a verificar)* O [[集韻]] lê 𢷺 como "puxar, extrair". No [[Hex04]], 再三𢷺 poderia ser "na segunda e na terceira vez, é puxar (arrancar) a resposta": forçar a divinação.
 
 ![evolução do caractere 賓](/chinese/pict/賓-evolution-source-dong-chinese-wbg.png)
 
