@@ -18,6 +18,18 @@ No [[Hex55L6]] (闃其無人, "silêncio, ninguém lá dentro"), onde o texto re
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB10 ([[]]).
 * O Manuscrito de Mawangdui tem aqui [[⿱眀犬-mw]].
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𡥹: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 享: o [[Zi Tools]] só tem formas de Qin em diante (睡虎地).
+* 夬:
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/夬-277_6_0-wbg.png) — [[Zi Tools]] 277_6_0. O [[Zi Tools]] não tem formas mais antigas. O [[Shuowen Jiezi]]: "分決也。从又，中象決形" ("separar, romper; de 又 (a mão); o meio desenha o rompimento").
+* Segundo o [[CUHK Lexis]]:
+    * 享 se escrevia 亯. Nos ossos e nos bronzes, é uma casinha de telhado inclinado sobre uma plataforma alta: o templo dos ancestrais (segue 吳大澂). Daí "oferecer (aos ancestrais), desfrutar". Outras opiniões: uma casa-caverna (徐中舒), ou um vaso de cozinhar (林義光); o [[CUHK Lexis]] prefere o edifício, porque a forma é parecida com 京 e 高.
+    * 郭沫若: aos vivos se diz 饗 ("banquete"), aos mortos 亯. De 亯 vieram depois 享, 亨 e 烹 ("cozinhar"), que os livros antigos trocam entre si.
+
 ## Interpretações
 * (Editores) Lido como "vazio"; corresponde ao 闃 do texto recebido.
+* ([[CUHK Lexis]], segundo 吳大澂) 享 é o templo dos ancestrais sobre uma plataforma alta.
 * *(Interpretação nossa, a verificar)* 享 desenha um templo ou um salão sobre uma base, o lugar das oferendas; 夬 é uma mão que segura um anel partido ("romper, separar"). Um salão de oferendas abandonado: a casa grande que ficou vazia.
