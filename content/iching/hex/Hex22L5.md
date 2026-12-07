@@ -9,8 +9,8 @@ zhouyi: # judgement
       六五：賁于丘園，束帛戔戔，吝，終吉。
     fu: |
       …後吉
-    mw: |
-      六五，蘩于…白戔戔；閵，終…
+    mw: 六五蘩于…白戔＝閵終…
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

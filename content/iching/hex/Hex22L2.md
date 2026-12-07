@@ -9,8 +9,8 @@ zhouyi: # judgement
       六二：賁其須。
     fu: |
       六二賁…
-    mw: |
-      六二，蘩亓…
+    mw: 六二蘩亓�
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

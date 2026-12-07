@@ -12,9 +12,10 @@ name:
     re: 賁
     tsi: |
       [[unk-char-fan]]
-    mw: 繁
+    mw: 蘩
     fu: 賁
     ma: 岑𩃟
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -22,8 +23,8 @@ zhouyi: # judgement
       賁：亨。小利有攸往。
     fu: |
       賁亨小利有攸往卜…
-    mw: |
-      …有攸往。
+    mw: …有攸往
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
