@@ -18,6 +18,19 @@ No [[Hex36L1]] (明夷于飛，垂其翼, "o faisão ferido voa, baixando as asa
 * Nenhuma das fontes que usamos desenha 𦈼.
 * O Manuscrito de Xangai não tem esse trecho.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𦈼: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 垂: o [[Zi Tools]] só tem formas de Han em diante (張家山).
+* 缶 (a parte de baixo):
+    * Ossos oraculares (dinastia Shang, grupo 𠂤組, reinado de 武丁, c. 1250-1190 AEC), um pote com tampa: ![ossos oraculares](/chinese/pict/hist/缶-350_4_0-wbg.png) — [[Zi Tools]] 350_4_0.
+* O [[Shuowen Jiezi]] explica 垂 como "遠邊也。从土𠂹聲" ("a borda distante; de 土 (a terra), com o som de 𠂹"), e 𠂹 como "艸木華葉𠂹。象形" ("as flores e folhas das plantas, pendendo; é um desenho").
+* Segundo o [[CUHK Lexis]]:
+    * O sentido original de 垂 é "borda, fronteira" (depois escrito 陲); "pender, deixar cair" vem depois.
+    * 缶 desenha um vaso, com a tampa em cima. O [[Shuowen Jiezi]]: "瓦器所以盛酒漿。秦人鼓之以節謌" ("vaso de barro para vinho e bebidas; o povo de Qin batia nele para marcar o ritmo do canto"). O mesmo gesto aparece no Yijing: "不鼓缶而歌" ("não bate no pote para cantar", [[Hex30L3]]). Outra opinião: 缶 seria uma forma abreviada de 匋 (fazer cerâmica). Era comum nas Primaveras e Outonos e nos Reinos Combatentes.
+
 ## Interpretações
 * (Jicheng) É 𦈼, usado por 垂.
-* *(Interpretação nossa, a verificar)* 垂 desenha uma planta com folhas pendendo; o pote (缶) embaixo pode ser o fonético, ou desenhar o peso que puxa para baixo. Na foto, a parte de baixo parece mesmo uma boca (口): a asa que pende sobre uma boca vazia. Na mesma linha, o nobre que viaja passa três dias sem comer (君子于行，三日不食).
+* ([[Shuowen Jiezi]], [[CUHK Lexis]]) Em 垂, quem desenha as folhas pendendo é o 𠂹, que dá o som; o sentido original de 垂 é "borda, fronteira".
+* *(Interpretação nossa, a verificar)* 垂 (pelo seu 𠂹) desenha uma planta com folhas pendendo; o pote (缶) embaixo pode ser o fonético, ou desenhar o peso que puxa para baixo. Na foto, a parte de baixo parece mesmo uma boca (口): a asa que pende sobre uma boca vazia. Na mesma linha, o nobre que viaja passa três dias sem comer (君子于行，三日不食).
