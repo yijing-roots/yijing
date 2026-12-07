@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       初六：晉如，摧如，貞吉。
       罔孚，裕无咎。
+    mw: 初九溍如浚如貞吉[[悔-mw]]亡復浴无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

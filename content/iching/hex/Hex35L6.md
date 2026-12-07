@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：晉其角，維用伐邑，厲吉无咎，貞吝。
+    mw: 尚九溍亓角唯用伐邑𭙿吉无咎貞閵
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：眾允，悔亡。
+    mw: 六三眾允[[悔-mw]]亡乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

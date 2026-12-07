@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：悔亡，失得勿恤，往吉，无不利。
+    mw: 六五[[悔-mw]]亡矢得勿血往吉无不利乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
