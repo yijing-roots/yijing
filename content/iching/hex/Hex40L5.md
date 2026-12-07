@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：君子維有解，吉；有孚于小人。
+    mw: 六五君子唯有解吉乚有復于小人乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

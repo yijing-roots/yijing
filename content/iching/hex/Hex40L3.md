@@ -9,6 +9,8 @@ zhouyi: # judgement
       六三：負且乘，致寇至，貞吝。
     sh: |
       六晶𨍱至至
+    mw: …且乘致寇至貞閵乚
+    sh2: 六晶偵[[⿸虍⿱目夂]]輮至[[⿱宀⿺元戈]]至
 tuanzhuan: # commentary
   sources:
     re: |

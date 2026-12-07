@@ -15,6 +15,7 @@ name:
       [[unk-char]]
     mw: 解
     ma: 茘
+    sh2: 繲
 
 zhouyi: # judgement
   sources:
@@ -25,6 +26,8 @@ zhouyi: # judgement
       繲 [[sh-outer-red]] 𥝢西南亡所其吉又卣𠈇吉
     fu: |
       …吉有攸往…
+    mw: 解利西南无所往亓來復吉乚有攸往宿吉乚
+    sh2: 繲[[sh-outer-black]]𥝢西南亡所[[⿺辶生]]丌[[⿱來土]][[⿺辶复]]吉又卣[[⿺辶生]][[𠈇-sh]]吉
 tuanzhuan: # commentary
   sources:
     re: |
