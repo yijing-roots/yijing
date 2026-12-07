@@ -1,7 +1,7 @@
 ---
 title: ⿱㓹水 por 洌 (manuscrito de Xangai)
 ---
-No [[Hex48L5]] (井洌寒泉食, "o poço é límpido, a fonte é fria, e se bebe"), onde o texto recebido tem 洌 ("límpido"), o Manuscrito de Xangai escreve um caractere com 水 (água) embaixo:
+No [[Hex48L5]] (井冽寒泉食, "o poço é límpido, a fonte é fria, e se bebe"), onde o texto recebido tem 冽 ("gelado"; os editores e o [[Jicheng III]] leem 洌, "límpido"), o Manuscrito de Xangai escreve um caractere com 水 (água) embaixo:
 
 ![Manuscrito](/chinese/pict/⿱㓹水-sh-original.png)
 
