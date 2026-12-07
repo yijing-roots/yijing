@@ -17,6 +17,22 @@ No [[Hex31L6]] (咸其輔頰舌, "sentir nas bochechas, nas maçãs do rosto e n
 * Na mesma linha, os editores leem 夾 como 頰 ("bochecha") e 䏦 como 舌 ("língua"). A nota da tira conta 14 caracteres.
 * O caractere não existe no Unicode. Mawangdui escreve [[⿰月父-mw]] (肉 + 父), e o texto recebido 輔.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰父頁: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. Veja também [[⿰月父-mw]].
+* 父:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma mão que segura um objeto: ![ossos oraculares](/chinese/pict/hist/父-184_3_2-wbg.png) — [[Zi Tools]] 184_3_2.
+* 頁:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma pessoa com a cabeça grande: ![ossos oraculares](/chinese/pict/hist/頁-540_3_0-wbg.png) — [[Zi Tools]] 540_3_0.
+* 輔:
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), 車 com 甫: ![bronze](/chinese/pict/hist/輔-1998_2_0-wbg.png) — [[Zi Tools]] 1998_2_0.
+* Segundo o [[CUHK Lexis]]:
+    * 父 é a mão (又) que segura algo, talvez um machado de pedra: o homem adulto que trabalha, o pai. O que a mão segura é discutido: um bastão de ensinar (o [[Shuowen Jiezi]]), uma tocha (羅振玉), um machado, sendo 父 a forma original de 斧 (郭沫若).
+    * 甫 é 田 (o campo) com 屮 (o broto): a horta (a forma original de 圃, segue 羅振玉). **Nos bronzes mais tardios, 甫 passa a ser escrito com 用 e 父, que dá o som.**
+    * **輔 é 車 (o carro) com 甫 dando o som: as duas varas presas por fora das rodas para aguentar a carga** (segue o 漢語大字典); daí "ajudar, sustentar". 《詩經》: "其車既載，乃棄爾輔" ("o carro já está carregado, e você joga fora os seus 輔").
+
 ## Interpretações
 * (Editores) É 輔, "o maxilar".
+* ([[CUHK Lexis]]) O 輔 do texto recebido era originalmente uma peça do carro (as varas que reforçam as rodas); o sentido "maxilar" vem da imagem do que sustenta.
 * *(Interpretação nossa, a verificar)* Os três textos têm 父 (ou 甫, que contém 父) como som, e mudam o que o acompanha: 頁 (a cabeça) em Xangai, 月 (a carne) em Mawangdui, 車 (o carro, o eixo que sustenta) no texto recebido. Cada um desenha o maxilar de um jeito: como parte da cabeça, como parte do corpo, ou como a peça que sustenta. A linha termina o [[Hex31]] na boca: o sentir que vira fala.
