@@ -9,6 +9,8 @@ zhouyi: # judgement
       九五：有孚攣如，无咎。
     fu: |
       …取婦嫁女不吉田不得
+    mw: 九五有復論如无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

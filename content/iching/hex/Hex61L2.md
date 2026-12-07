@@ -9,6 +9,8 @@ zhouyi: # judgement
       九二：鳴鶴在陰，其子和之，我有好爵，吾與爾靡之。
     fu: |
       …我有好爵吾與…
+    mw: 九二鳴鶴在陰亓子和之…好爵吾…羸�
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

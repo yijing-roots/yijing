@@ -9,6 +9,8 @@ zhouyi: # judgement
       六四：月幾望，馬匹亡，无咎。
     fu: |
       六四月幾望…
+    mw: 六四月既朢馬必亡无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -13,6 +13,7 @@ name:
     tsi: 中
     mw: 中復
     wj: 中[[unk-char-bao]]
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -20,6 +21,8 @@ zhouyi: # judgement
       中孚：豚魚吉，利涉大川，利貞。
     fu: |
       …大谷
+    mw: 中復[[⿱豕月-mw]]魚吉和涉大川利貞
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
