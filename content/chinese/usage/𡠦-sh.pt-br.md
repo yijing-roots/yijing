@@ -17,6 +17,7 @@ No [[Hex31L3]] (執其隨, "segura o que segue"), onde o texto recebido tem 執 
 * 𡠦 existe no Unicode (U+21826, ⿱埶女), mas nenhuma das fontes que usamos o desenha.
 * 埶 desenha uma pessoa ajoelhada plantando uma muda (é a forma antiga de 藝, "cultivar"); é também o componente de 勢 e de 熱.
 * Mawangdui e o texto recebido têm 執 ("segurar"), que tem forma parecida com 埶.
+* Também no [[Hex07L5]] (利執言, "é favorável capturar"), escrito 利𡠦言 ([[Shangbo III]], p.24 do PDF, tira 8).
 
 ## Interpretações
 * (Editores) Lido 勢.

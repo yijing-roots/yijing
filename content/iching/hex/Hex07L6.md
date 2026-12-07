@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       上六大君有命啟邦…
     mw: 尚六大人君有命啟國[[𢪻-mw]]家小人勿用
-    sh2: 上六大君子又命啓邦丞＝勿用
+    sh2: 上六大君子又命啓邦丞豙[[⿱小人-sh]]＝勿用
 tuanzhuan: # commentary
   sources:
     re: |

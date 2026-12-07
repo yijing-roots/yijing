@@ -18,6 +18,8 @@ No [[Hex33L4]] (君子吉，小人否, "para o nobre, auspicioso; para o homem p
 * A mesma marca ＝ é usada nos manuscritos para repetir um caractere (重文); aqui ela indica a leitura dupla do bloco.
 * Mawangdui escreve 小人不 e o texto recebido 小人否.
 
+* Também no fim do [[Hex07L6]] (小人勿用, "o homem pequeno não deve ser empregado"), escrito ⿱小人＝勿用 ([[Shangbo III]], p.24 do PDF, tira 8).
+
 ## Interpretações
 * (Editores) É o 合文 de 小人.
 * *(Interpretação nossa, a verificar)* Desenhado assim, "o homem pequeno" vira literalmente uma pessoa (人) com 小 ("pequeno") por cima: uma só figura, em contraste com 君子 ("o nobre"), escrito com dois caracteres separados na mesma linha.
