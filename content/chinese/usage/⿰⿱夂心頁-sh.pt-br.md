@@ -15,9 +15,21 @@ No [[Hex32L3]] (或承之羞, "talvez receba a vergonha"), o Manuscrito de Xanga
   ![Transcrito](/chinese/pict/⿰⿱夂心頁-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota, os editores analisam o caractere como 頁 (cabeça) + 心 (coração), com um componente fonético abreviado (省聲); dizem que ele não está no 《說文》 e que o som se aproxima de 憂 e de 羞. Lembram que uma versão do texto tem 或承之憂 em vez de 或承之羞, e que os textos de Mawangdui 《二三子》 e 《繆和》 citam a linha como 不恆亓德，或承之羞 ([[Shangbo III]], p.179 do PDF).
-* O nome ⿰⿱夂心頁 só descreve a forma impressa. Na foto, os componentes parecem estar empilhados (cabeça em cima, coração e pé embaixo), como em 憂; isso ainda precisa ser conferido.
+* O nome ⿰⿱夂心頁 só descreve a forma impressa. Na foto, os componentes parecem estar empilhados (cabeça em cima, coração e pé embaixo), como no 憂 (𢝊) antigo, 頁 sobre 心 (veja as formas antigas abaixo).
 * [[Unearthing the Changes]] transcreve 憂 ("preocupação, aflição").
 * O Manuscrito de Mawangdui e o texto recebido têm 羞 ("vergonha").
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰⿱夂心頁: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 憂:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), uma pessoa de cabeça grande (頁) com a mão no rosto: ![bronze](/chinese/pict/hist/憂-709_4_1-wbg.png) — [[Zi Tools]] 709_4_1.
+* 羞:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma mão com um carneiro: ![ossos oraculares](/chinese/pict/hist/羞-845_3_2-wbg.png) — [[Zi Tools]] 845_3_2.
+* Segundo o [[CUHK Lexis]]:
+    * 憂: nos primeiros bronzes, 頁 (a pessoa com a cabeça em destaque) com a mão cobrindo o rosto: a aflição. **Depois, 頁 com 心 (𢝊), a forma antiga do [[Shuowen Jiezi]]: a preocupação que aparece no rosto** (徐鍇). 憂, 𢝊 e 𢚧 eram um só caractere. **No Mawangdui, 憂 é escrito com 夏 e 心**, ou só com 夏.
+    * 羞: nos ossos, uma mão que segura um carneiro: "oferecer comida" (a forma original de 饈). Nos ossos: "祀其羞，王受又", "no sacrifício, ofereça-se (a comida): o rei terá a proteção" (合集 30768). "Vergonha" é um empréstimo posterior (睡虎地: "不羞辱").
 
 ## Interpretações
 * (Editores) Caractere de som próximo de 憂 e de 羞, lido como 羞 (com a variante 憂 já registrada em outra versão do texto).
