@@ -21,4 +21,4 @@ O Manuscrito de Xangai escreve 復 ("voltar") com 辶 (andar) em volta de 复, e
 ## Interpretações
 * (Editores) É uma forma de 復.
 * 复 é tradicionalmente lido como um pé (夂) indo e voltando de um lugar; com 彳 ou 辶 a ideia de caminho fica explícita: "voltar pelo caminho".
-* *(Interpretação nossa, a verificar)* Com 辶, o desenho insiste no percurso: no [[Hex24]] (復, "o retorno"), o manuscrito escreve o nome do próprio hexagrama com o caminho desenhado.
+* *(Interpretação nossa, a verificar)* Com 辶, o desenho insiste no percurso feito para voltar. No [[Hex24L5]] (敦復, "retorno sincero"), um dos poucos trechos do [[Hex24]] que sobreviveram em Xangai, o retorno aparece assim, com o caminho desenhado.
