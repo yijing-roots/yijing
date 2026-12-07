@@ -23,6 +23,19 @@ No [[Hex43L5]] (莧陸夬夬, "o 莧 e o 陸, arrancados com decisão"), onde o 
     * para a origem desse componente, indica 趙平安, 《新出簡帛與古文字古文獻研究》 (商務印書館).
 * O nome ⿱勒灬 só descreve a forma impressa; não existe no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱勒灬: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 勒:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), 革 (o couro) com 力: ![bronze](/chinese/pict/hist/勒-303_4_0-wbg.png) — [[Zi Tools]] 303_4_0.
+* 陸:
+    * Ossos oraculares (dinastia Shang, grupo 黃組, c. 1100-1046 AEC): ![ossos oraculares](/chinese/pict/hist/陸-808_1_0-wbg.png) — [[Zi Tools]] 808_1_0.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/陸-2009_5_1-wbg.png) — [[Zi Tools]] 2009_5_1.
+* Segundo o [[CUHK Lexis]]:
+    * 勒 é 革 (o couro), com 力 dando o som: o freio de couro na boca do cavalo. Um bronze (盠方尊) escreve 朿 no lugar de 力, também pelo som.
+    * 陸 é 阜 (o morro) com 圥, que dá o som: "o monte de terra grande", depois "terra firme". Desde as Primaveras e Outonos, alguns escrevem dois 六 no lugar de 圥, pelo som (como o [[𦬩-sh]] de Xangai, com 六). Nas tiras de Chu, 陸 aparece no próprio Zhouyi de Xangai (tira 50, "鴻漸于陸", "o ganso avança até o monte", [[Hex53L3]]).
+
 ## Interpretações
 * (Zhang Zhenglang) De 火, com o som de 勒; usado por 陸.
 * (Jicheng) A parte de cima seria o desenho das algemas (梏), que dá o som; usado por 陸.
