@@ -15,7 +15,7 @@ No [[Hex38L5]] (往何咎, "ir, que culpa haveria?"), o Manuscrito de Xangai esc
   ![Transcrito](/chinese/pict/𢽃-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * 𢽃 existe no Unicode (U+22F43), mas nenhuma das fontes que usamos o desenha.
-* Nas outras linhas, o manuscrito escreve 往 como [[𨓏-sh]] (com 辶). O componente comum é o de cima, que os editores imprimem como 生 (e que pode ser 㞷, o fonético de 往).
+* Nas outras linhas, o manuscrito escreve 往 como [[𨓏-sh]] (com 辶). O componente comum é 㞷 (屮 sobre 王, o fonético de 往): o próprio 𢽃 é, no Unicode, ⿰㞷攴. Isso apoia a identificação do outro 往 como 𨓏 (辶 + 㞷).
 * Mawangdui e o texto recebido têm 往.
 
 ## Interpretações
