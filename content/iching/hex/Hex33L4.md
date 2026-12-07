@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       …吉小…吉
     mw: 九四好掾君子吉小人不乚
-    sh2: 九四好豚君子吉[[⿱小人]]＝否
+    sh2: 九四好豚君子吉[[⿱小人-sh]]＝否
 tuanzhuan: # commentary
   sources:
     re: |

@@ -1,0 +1,23 @@
+---
+title: ⿱小人 por 小人 (manuscrito de Xangai, 合文)
+---
+No [[Hex33L4]] (君子吉，小人否, "para o nobre, auspicioso; para o homem pequeno, não"), o Manuscrito de Xangai escreve 小人 ("o homem pequeno, o comum") como um só caractere, 小 sobre 人, seguido da marca ＝:
+
+![Manuscrito](/chinese/pict/⿱小人-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.47 do PDF, tira 31, no começo da tira: 子吉, este caractere com a marca ＝, e 否]
+:::
+
+## Fatos
+* Os editores do [[Shangbo III]] imprimem o caractere com a marca e leem 小人:
+
+  ![Transcrito](/chinese/pict/⿱小人-sh-transcr-wbg.png) — [[Shangbo III]]
+
+* Na nota da tira, os editores contam "17 caracteres, entre eles um 合文" ([[Shangbo III]], p.182 do PDF). 合文 é a escrita de duas palavras num só bloco; a marca ＝ embaixo, à direita, avisa que o bloco deve ser lido como duas sílabas.
+* A mesma marca ＝ é usada nos manuscritos para repetir um caractere (重文); aqui ela indica a leitura dupla do bloco.
+* Mawangdui escreve 小人不 e o texto recebido 小人否.
+
+## Interpretações
+* (Editores) É o 合文 de 小人.
+* *(Interpretação nossa, a verificar)* Desenhado assim, "o homem pequeno" vira literalmente uma pessoa (人) com 小 ("pequeno") por cima: uma só figura, em contraste com 君子 ("o nobre"), escrito com dois caracteres separados na mesma linha.
