@@ -1,5 +1,5 @@
 ---
-title: plantar, cultivar (manuscrito de Mawangdui)
+title: 蓺 por 畜 (manuscrito de Mawangdui)
 ---
 No nome do [[Hex09]], onde o texto recebido tem 小畜, o Manuscrito de Mawangdui tem 少蓺: 蓺 (艹 "planta" + 埶 "pessoa segurando uma muda") no lugar de 畜 (criar animais, acumular).
 
@@ -19,6 +19,17 @@ No nome do [[Hex09]], onde o texto recebido tem 小畜, o Manuscrito de Mawangdu
 * 蓺 é a forma antiga de 藝 (arte, técnica — originalmente "plantar"); 埶 sozinho já é, nas inscrições em bronze, o desenho de uma pessoa ajoelhada segurando uma planta.
 * 畜, 蓄 e 蓺 eram próximos no som na época Han, o que explica a troca.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 蓺: o [[Zi Tools]] não tem formas antigas; 藝 só aparece nas pedras de Han.
+* 畜:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um fio (幺) sobre um campo: ![ossos oraculares](/chinese/pict/hist/畜-788_6_0-wbg.png) — [[Zi Tools]] 788_6_0.
+* Segundo o [[CUHK Lexis]]:
+    * **埶 é uma pessoa que estende as duas mãos para plantar uma árvore ou um broto (segue 羅振玉 e 裘錫圭): "plantar"; é a forma original de 蓺 e de 藝.** Nos bronzes, a pessoa às vezes ganha um pé (止), que depois virou 女; mais tarde se acrescentou 艸. Nos ossos: "埶木", "plantar árvores". 埶 também é usado por 設 ("instalar").
+    * 畜 é 幺 (o fio, a corda) com 田 ou 囿 (o parque onde se guardavam os animais): o animal caçado, amarrado e criado no cercado; "criar animais". Nos ossos: "王畜馬", "o rei cria cavalos". O [[CUHK Lexis]] cita o Zhouyi de Xangai, tira 30, "畜臣妾" ([[Hex33L3]]), onde o manuscrito escreve 畜 normalmente.
+
 ## Interpretações
 * (Tradicional) Lido como 畜: "o pequeno acúmulo / a pequena domesticação" — reter, conter, criar.
+* ([[CUHK Lexis]]) 埶/蓺 é plantar; 畜 é criar o animal amarrado no cercado. As duas palavras falam de cuidar de algo para que cresça.
 * *(Interpretação nossa, a verificar)* O desenho de 蓺 é o de plantar. Com 密雲不雨 ("nuvens densas, sem chuva") no julgamento e 既雨既處 ("já choveu, já se assentou") na última linha, a imagem de um "pequeno plantio" que espera a chuva combina com o texto tanto quanto a de "pequeno acúmulo".
