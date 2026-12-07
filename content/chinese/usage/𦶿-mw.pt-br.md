@@ -1,5 +1,5 @@
 ---
-title: amoreira (manuscrito de Mawangdui)
+title: 𦶿 por 桑 (manuscrito de Mawangdui)
 ---
 No [[Hex12L5]], onde o texto recebido tem 繫于苞桑 ("amarrado à amoreira frondosa"), o Manuscrito de Mawangdui escreve 桑 (amoreira) com 艹 (plantas) em cima: 𦶿 (⿱艹桑).
 
@@ -15,8 +15,20 @@ No [[Hex12L5]], onde o texto recebido tem 繫于苞桑 ("amarrado à amoreira fr
   ![Transcrito](/chinese/pict/𦶿-mw-transcr-wbg.png) — [[Jicheng III]] \[p.16 do PDF]
 
 * A nota 〔四〕 de [[Jicheng III]] diz: "A transcrição original escreveu diretamente 桑. 范常喜 (2006) mostrou que se trata do 桑 'com 艸' — correto. Retirando o 艸 de cima e o 木 de baixo, o que resta no meio tem como característica três 又 (mãos) empilhados, e não dispostos em forma de 品 (dois embaixo, um em cima) ou de 品 invertido, como costuma ser a parte de cima de 桑 nos textos Qin-Han."
-* Na forma antiga (oráculos e bronzes), 桑 é o desenho de uma árvore com muitos galhos/folhas; as "mãos" (又) são a estilização das folhas.
+* Na forma antiga (oráculos e bronzes), 桑 é o desenho de uma árvore com muitos galhos e folhas; as "mãos" (又) são a estilização das folhas (confirmado pelo [[CUHK Lexis]]: veja as formas antigas abaixo).
 * O mesmo verso usa 枹 (com 木) para 苞, e 擊 para 繫.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𦶿: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 桑:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma árvore com as folhas desenhadas nos galhos: ![ossos oraculares](/chinese/pict/hist/桑-393_1_0-wbg.png) — [[Zi Tools]] 393_1_0.
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC), com três 又 em cima: ![tiras de Qin](/chinese/pict/hist/桑-175_5_1-wbg.png) — [[Zi Tools]] 175_5_1.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos oraculares, 桑 é 木 com as folhas (◎) desenhadas: como as folhas da amoreira alimentam o bicho-da-seda, desenhar as folhas na árvore indicava a amoreira (segue 羅振玉). O 桑 dos ossos é também o componente de som de 喪 (veja [[⿺尢乚-sh]]).
+    * Nos Reinos Combatentes, os galhos e as folhas às vezes viraram 九, separados do tronco; no selo, as folhas viraram 叒 (três 又). O [[Shuowen Jiezi]]: "蠶所食葉木。从叒、木" ("a árvore cujas folhas o bicho-da-seda come; de 叒 e 木").
+    * Nos ossos, 桑 é nome de lugar ("田桑", "caçar em 桑", 合集 37494) e de um país ("乎雀𦎫桑", "mandar 雀 atacar 桑", 合集 6959 — com o mesmo 𦎫 de [[𦎫-sh]]).
 
 ## Interpretações
 * (Tradicional) 苞桑 = amoreira de raízes profundas, ou um tufo de amoreiras: algo firme a que se amarra; "talvez pereça, talvez pereça — amarrado à amoreira" é a imagem de quem se mantém seguro pensando no perigo.
