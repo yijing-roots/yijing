@@ -57,7 +57,7 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; par
 * *(Interpretação nossa, a verificar)* O olho de 𡍬 é o de 睦, "olhos em harmonia". O 六書故 (dicionário do séc. XIII, citado pelo 康熙字典 em 睦) explica: "凡人喜慍，必形于面目，故和爲睦，乖爲睽" ("a alegria e a raiva aparecem no rosto e nos olhos: a harmonia é 睦, a discórdia é 睽"). 睽 é o nome do [[Hex38]]. No [[Hex47L1]], "três anos sem 覿" seria também três anos sem esse encontro de olhares.
 * *(Interpretação nossa, a verificar)* O [[集韻]] lê 𢷺 como "puxar, extrair". No [[Hex04]], 再三𢷺 poderia ser "na segunda e na terceira vez, é puxar (arrancar) a resposta": forçar a divinação.
 
-![evolução do caractere 賓](/chinese/pict/賓-evolution-source-dong-chinese-wbg.png)
+![evolução do caractere](/chinese/pict/賓-evolution-source-dong-chinese-wbg.png)
 
 ::: figcaption
 evolução do caractere 賓, para comparação [^dong-chinese.com](https://www.dong-chinese.com/wiki/%E8%B3%93)

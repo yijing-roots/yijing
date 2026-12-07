@@ -20,19 +20,19 @@ Novamente, esse caractere substitui o 身 da versão recebida.
 ## Identificação
 Podemos notar claramente o 宀 envolvendo o caractere. Na parte de dentro, pode-se notar ou 躬, ou sua forma original 躳:
 
-![evolução do caractere 躬](/chinese/pict/躬-evolution-source-dong-chinese-wbg.png)
+![evolução do caractere](/chinese/pict/躬-evolution-source-dong-chinese-wbg.png)
 ::: figcaption
 evolução do caractere 躬 [^dong-chinese.com](https://www.dong-chinese.com/wiki/%E8%BA%AC)
 :::
 
 Este caractere é extremamente similar ao 窮 (穴 (caverna) + 躬 (corpo)):
 
-![evolução do caractere 窮](/chinese/pict/窮-evolution-source-dong-chinese-wbg.png)
+![evolução do caractere](/chinese/pict/窮-evolution-source-dong-chinese-wbg.png)
 ::: figcaption
 evolução do caractere 窮 [^dong-chinese.com](https://www.dong-chinese.com/wiki/%E7%AA%AE)
 :::
 
-No entanto, [[Edward - Classic of Changes]] identifica esse caractere como ⿰身宮: ![⿰身宮 segundo Shaughnessy](/chinese/pict/⿰身宮-mw-edward-wbg.png).
+No entanto, [[Edward - Classic of Changes]] identifica esse caractere como ⿰身宮: ![Shaughnessy](/chinese/pict/⿰身宮-mw-edward-wbg.png).
 
 Essa interpretação faz mais sentido, como veremos
 

@@ -20,7 +20,7 @@ No [[Hex43L3]] (壯于頄, "força nas maçãs do rosto"), onde o texto recebido
 * O [[Shuowen Jiezi]] escreve 頁 justamente assim, 𦣻 (a cabeça) sobre 儿: "頁，頭也。从𦣻从儿。古文䭫首如此" ("頁 é a cabeça; de 𦣻 e 儿; é assim que a escrita antiga escreve o 'abaixar a cabeça' de 䭫首"). 𩑋 é a forma do selo do [[Shuowen Jiezi]] para 頁.
 * (Observação nossa sobre a foto) Na tira, a parte de baixo do caractere tem a mesma forma do 九 escrito pelo mesmo escriba: o traço em gancho à esquerda e o traço longo que dobra para a direita. Compare com o 九 de 九晶, na mesma linha, e com o de 九四, no [[Hex43L4]], na mesma tira:
 
-![九](/chinese/pict/九-sh-original.png) ![Manuscrito](/chinese/pict/𩑋-sh-original.png) ![九](/chinese/pict/九-sh-original-2.png)
+![nove, do mesmo escriba](/chinese/pict/九-sh-original.png) ![Manuscrito](/chinese/pict/𩑋-sh-original.png) ![nove, do mesmo escriba](/chinese/pict/九-sh-original-2.png)
 
 ::: figcaption
 [[Shangbo III]] \[p.54 do PDF, tira 38, 2º pedaço: 九 no começo do [[Hex43L3]], o caractere discutido aqui, e 九 no começo do [[Hex43L4]] (4º pedaço)]

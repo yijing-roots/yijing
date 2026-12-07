@@ -30,7 +30,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 * 亂 com bocas:
     * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), com bocas (口) em volta dos fios: ![bronze](/chinese/pict/hist/亂-cuhk-zun1.png) — [[CUHK Lexis]], 琱生尊 一 (decalque: branco sobre preto). O [[Zi Tools]] não tem essa forma.
     * Escrita antiga (古文) das pedras de três escritas de Wei (三體石經, 241 EC): ![pedra de Wei](/chinese/pict/hist/亂-1465_2_0.png) — [[Zi Tools]] 1465_2_0 (decalque).
-    * Escrita antiga (古文) copiada no 汗簡 (séc. X): ![汗簡](/chinese/pict/hist/亂-1465_3_0-wbg.png) — [[Zi Tools]] 1465_3_0. Os fios ficam entre pequenas voltas (bocas), como na forma desta tira; é a forma que o 《集韻》 registra como 古文, citada pelos editores.
+    * Escrita antiga (古文) copiada no 汗簡 (séc. X): ![coleção de formas antigas](/chinese/pict/hist/亂-1465_3_0-wbg.png) — [[Zi Tools]] 1465_3_0. Os fios ficam entre pequenas voltas (bocas), como na forma desta tira; é a forma que o 《集韻》 registra como 古文, citada pelos editores.
 * Segundo o [[CUHK Lexis]]:
     * Nos bronzes, 亂 é escrito 𤔔: 爪 (mão) em cima, 又 (mão) embaixo, e no meio 幺 ou 𢆶 (fios de seda) num suporte: duas mãos que arrumam a seda. O sentido original é "arrumar a seda".
     * A seda antes de ser arrumada está embaraçada: daí 亂, "desordem". E arrumar a seda deu "governar, administrar": daí 𤔲 (司). 𤔔 é a forma original dos dois.
