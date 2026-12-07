@@ -12,7 +12,7 @@ zhouyi: # judgement
     sh2: 初六豚丌尾[[𥖣]]勿用又卣[[⿺辶生]]
     fu: |
       初六椽…厲勿用有攸初六遯尾厲勿用有攸往…
-    mw: 初六掾尾厲勿用有攸往乚
+    mw: 初六掾尾𭙿勿用有攸往乚
 tuanzhuan: # commentary
   sources:
     re: |

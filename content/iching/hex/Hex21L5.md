@@ -9,7 +9,7 @@ zhouyi: # judgement
       六五：噬乾肉，得黃金，貞厲，无咎。
     fu: |
       六五筮乾肉得…黃金貞厲…
-    mw: 六五筮乾肉愚毒貞厲无咎乚
+    mw: 六五筮乾肉愚毒貞𭙿无咎乚
     sh2: …
 tuanzhuan: # commentary
   sources:
