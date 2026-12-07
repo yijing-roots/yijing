@@ -13,7 +13,7 @@ zhouyi: # judgement
     fu: |
       六三係小…丈夫失…小子隨有求…得利虛貞卜家…
     mw: 六三係丈夫失小子隋有求得利居貞乚
-    sh2: 六晶係丈夫少子[[unk-char-sui-2]]求又𠭁𥝢凥貞
+    sh2: 六晶係丈夫[[unk-失-sh]]少子[[unk-char-sui-2]]求又[[⿱目又-sh]]𥝢凥貞
 tuanzhuan: # commentary
   sources:
     re: |

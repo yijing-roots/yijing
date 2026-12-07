@@ -1,0 +1,24 @@
+---
+title: Caractere não identificado por 失 (manuscrito de Xangai)
+---
+No [[Hex17L2]] (係小子，失丈夫, "prende-se ao menino, perde o homem feito") e no [[Hex17L3]] (係丈夫，失小子), onde o texto recebido tem 失 ("perder"), o Manuscrito de Xangai tem um caractere com 辶 (andar), ainda sem identificação segura:
+
+![Manuscrito](/chinese/pict/unk-失-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.32 do PDF, tira 16, 4º pedaço, no [[Hex17L2]], após 係少子]
+:::
+
+## Fatos
+* Os editores do [[Shangbo III]] imprimem o caractere assim (parecido com 遊, mas com outro elemento à direita) e o leem 失:
+
+  ![Transcrito](/chinese/pict/unk-失-sh-transcr-wbg.png) — [[Shangbo III]] \[p.32 do PDF]
+
+* Na nota do [[Hex17L2]], explicam o sentido: "seguir isto e perder aquilo" (意從此失彼) ([[Shangbo III]], p.163 do PDF).
+* A forma impressa não existe no Unicode. [[Unearthing the Changes]] e a edição de biroco usam uma imagem para ele, também parecida com 遊.
+* Antes desta página, o caractere faltava no nosso sh2 do [[Hex17L2]] e do [[Hex17L3]] (como no sh, onde o caractere da área privada se perdeu); a nota da tira, "46 caracteres", confirma que ele está lá.
+* Mawangdui e o texto recebido têm 失.
+
+## Interpretações
+* (Editores) Usado por 失, "perder, deixar escapar".
+* *(Interpretação nossa, a verificar)* Se o caractere for mesmo da família de 遊 ("passear, vagar", com 辶 e a bandeira 㫃), o desenho seria "afastar-se, ir embora vagando": o que se perde é o que se deixa ir. Nas duas linhas, prender-se a um (係) é deixar o outro ir embora.
