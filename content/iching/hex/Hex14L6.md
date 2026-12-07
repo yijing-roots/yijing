@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       上九自天右之吉亡不 𥝢
     mw: 尚九自天右之吉无不利
-    sh2: 上九自天右之吉亡不𥝢[[sh-solid-red]]
+    sh2: 上九自天右之吉亡不利[[sh-solid-red]]
 tuanzhuan: # commentary
   sources:
     re: |
