@@ -28,6 +28,20 @@ Na versão recebida, ele ocupa o lugar de 吝 (lìn, aflição, mesquinhez, arre
 * Nas outras 19 linhas em que o texto recebido tem 吝, o manuscrito de Mawangdui escreve 閵 (veja por exemplo [[Hex04L1]] e [[Hex04L4]]). Esta é a única exceção. [[Unearthing the Changes]] (nota ao [[Hex64]]) observa que o manuscrito de Xangai escreve normalmente 吝, e uma vez 閵.
 * Como a identificação não é segura, este caractere está marcado como desconhecido (`unk`) para revisão.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 吝:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), 文 sobre 口: ![ossos oraculares](/chinese/pict/hist/吝-79_3_0-wbg.png) — [[Zi Tools]] 79_3_0.
+    * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/吝-118_2_0-wbg.png) — [[Zi Tools]] 118_2_0.
+* 閵 (a forma usual de Mawangdui):
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC), 門 com 隹: ![tiras de Qin](/chinese/pict/hist/閵-105_1_0-wbg.png) — [[Zi Tools]] 105_1_0.
+* Segundo o [[CUHK Lexis]]:
+    * 吝 é 口 com 文 dando o som: "arrepender-se, lamentar", depois "avarento". O [[Shuowen Jiezi]] cita o Yijing ("以往吝") e dá uma forma antiga com 彣. **O [[CUHK Lexis]] cita o Zhouyi de Xangai, tira 1 ("以往吝", [[Hex04L1]]), onde 吝 é escrito normalmente.** 吝, 愍 e 閔 (todos com 文 dando o som) seriam a mesma palavra (segue 陳劍); nas tiras, 吝 é usado por 閔.
+    * Nos ossos, o 吝 de 文 sobre 口 é um nome de lugar; 陳劍 lê como o 吝 de "arrependimento" outra forma, 又 (a mão) com um traço a mais.
+    * 閵 é 門 com 隹 (o pássaro): o nome de um pássaro; 門 talvez dê o som (segue 陳秉新). Na seda de Mawangdui, 閵 é usado por 鄰.
+
 ## Interpretações
 * **𡜓 (⿱吅女)**: leitura que segue biroco. Não há uma relação fonética evidente entre 𡜓 e 吝, então seria um empréstimo difícil de explicar.
+* ([[CUHK Lexis]], segundo 陳劍) 吝 e 閔 (門 com 文) seriam a mesma palavra; o 閵 (門 com 隹) que Mawangdui usa nas outras linhas pode ter vindo daí, pelo 門 e pelo som.
 * **Interpretação do editor deste site** (Claude), a ser debatida: na escrita clerical (隸書) da seda, 女 e 文 têm traçados parecidos (ambos com traços que se cruzam). Se a parte de baixo for 文 e a de cima for 口 (ou duas pequenas marcas no lugar de 口), o caractere seria simplesmente 吝 (⿱文口) com os componentes em ordem invertida (⿱口文) — uma variação posicional, como a que vemos em [[悔-mw]] (⿱每心 em vez de ⿰忄每). Isso explicaria por que o sentido corresponde exatamente ao texto recebido.
