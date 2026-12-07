@@ -9,8 +9,8 @@ zhouyi: # judgement
       九四：不克訟，復即命渝，安貞吉。
     sh: |
       九四不克訟即令愈安貞吉
-    mw: |
-      九四，不克訟，復即命，俞 安,貞 吉。
+    mw: 九四不克訟復即命俞安貞吉乚
+    sh2: 九四不克訟即命愈安貞吉
 tuanzhuan: # commentary
   sources:
     re: |

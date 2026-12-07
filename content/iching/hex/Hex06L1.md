@@ -9,8 +9,8 @@ zhouyi: # judgement
       初六：不永所事，小有言，終吉。
     sh: |
       初六 / 不出御事少又言 冬吉
-    mw: |
-      初六，不永所事，小有言，冬吉。
+    mw: 初六不永所事少有言冬吉乚
+    sh2: 初六不出[[迎-sh]]事少又言冬吉
 tuanzhuan: # commentary
   sources:
     re: |

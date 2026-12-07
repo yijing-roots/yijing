@@ -12,6 +12,7 @@ No [[Hex04L6]], no Manuscrito de Xangai (tira 1), vê-se:
 onde o texto recebido tem 禦 (repelir, defender-se), em 不利為寇，利禦寇.
 
 ## Fatos
+* O mesmo 迎 aparece no [[Hex06L1]] (tira 4), onde o texto recebido tem 不永所事 e os editores leem 不出迎(御)事, 御事 = "cuidar dos assuntos, governar" (como em 《國語·周語上》 「百官御事」) ([[Shangbo III]], p.146 do PDF).
 * Os editores do manuscrito ([[Shangbo III]], p.141 do PDF) transcrevem como
 
   ![Transcrito](/chinese/pict/迎-sh-transcr-wbg.png) — [[Shangbo III]] \[p.17 do PDF, transcrição ao lado da tira]

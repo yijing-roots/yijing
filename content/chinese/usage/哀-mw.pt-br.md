@@ -1,0 +1,31 @@
+---
+title: meio (manuscrito Mawangdui)
+---
+No julgamento do [[Hex06]], no Manuscrito Mawangdui, vê-se:
+
+![Manuscrito](/chinese/pict/哀-mw-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.14 do PDF, coluna 5上, 6º caractere depois do desenho do hexagrama]
+:::
+
+onde o texto recebido tem 中 em 窒惕中吉 (e o Manuscrito de Xangai também tem 中).
+
+## Fatos
+* O [[Jicheng III]] transcreve como 哀〈充(中)〉: o caractere escrito parece 哀, seria um erro por 充, que por sua vez se lê 中.
+
+  ![Transcrito](/chinese/pict/哀-mw-transcr-wbg.png) — [[Jicheng III]] \[p.17 do PDF]
+
+* [[Edward - Classic of Changes]] e a transcrição de biroco leem 克:
+
+  ![Shaughnessy](/chinese/pict/哀-mw-edward-wbg.png) — [[Edward - Classic of Changes]] \[p.62 do PDF]
+
+* A nota 1 do [[Jicheng III]] \[p.17 do PDF] resume a discussão:
+  * 張政烺: o caractere é 克 (comparando com outros hexagramas), mas 克 e 中 estão muito longe no som e no sentido; suspeita que seja um erro por 衷 ou 充, que soam parecido com 中 e poderiam ser usados por ele. A equipe de edição original (整理小組) transcreveu 克〈中〉.
+  * O [[Jicheng III]] concorda com a hipótese 充: no manuscrito 《明君》 de Mawangdui, 充 aparece na forma normal na linha 417 e, na linha 415, numa forma corrompida igual a este caractere (as duas na expressão 實邦充軍). Nota ainda que essa forma de "哀" no Zhouyi de Mawangdui costuma ser uma forma corrompida de 克, e nos textos depois do 《老子》甲本, de 哀.
+  * Na mesma nota: 洫 (aqui por 窒) seria 溢, como em outros textos Han.
+
+## Interpretações
+* (張政烺, Jicheng) 充 escrito errado, lido como 中 pelo som.
+* (Shaughnessy, biroco) 克, "vencer, conseguir" — o que daria 克吉 no lugar de 中吉.
+* *(Interpretação nossa, a verificar)* As três leituras não são tão distantes no desenho: 衷 (o que está por dentro da roupa, o íntimo) é 衣 (roupa) com 中 (meio) dentro; 哀 é 衣 com 口 (boca) dentro. Um copista que via 衷 podia facilmente escrever 哀 — o "meio" que ficou "boca". Se a palavra pretendida é 衷, ela reforça o sentido de 中: o centro guardado por dentro, a sinceridade íntima.
