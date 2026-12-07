@@ -35,5 +35,5 @@ Onde o texto recebido tem 承 ("receber, sustentar, continuar"), o Manuscrito de
 
 ## Interpretações
 * (Jicheng) Forma de 拯, usada por 承.
-* 丞, 承 e 拯 têm a mesma origem: nas formas antigas, duas mãos que erguem uma pessoa caída num buraco. 承 acrescenta mais uma mão; 拯 coloca a mão (扌) ao lado.
+* Nas formas antigas (ossos oraculares), 丞 desenha duas mãos tirando uma pessoa de um buraco (凵), e por isso é visto como a forma original de 拯; 承 desenha mãos que erguem uma pessoa ajoelhada. *(a verificar nas fontes de formas históricas)*
 * *(Interpretação nossa, a verificar)* Os três manuscritos guardam a mesma imagem de levantar alguém com as mãos. No [[Hex07L6]], 承家 seria "erguer, sustentar a casa" (receber um feudo); no [[Hex12L2]], 包承 é "envolver e sustentar"; no [[Hex32L3]], 或承之羞 é "talvez receber (carregar) a vergonha".
