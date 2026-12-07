@@ -21,6 +21,15 @@ No [[Hex29L6]] (寘于叢棘, "colocado no meio dos espinheiros"), onde o texto 
     * 視 por 寘 aparece no manuscrito Chu 《容成氏》 (Xangai, vol. 2), tira 44: 「視(寘)盂炭其下」.
 * O caractere não existe no Unicode. O Manuscrito de Xangai não tem esse trecho.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰⿱示土見 e 寘: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não os tem.
+* 視:
+    * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/視-791_5_0-wbg.png) — [[Zi Tools]] 791_5_0.
+* Segundo o [[CUHK Lexis]]:
+    * 視, nos ossos, é 目 (o olho) sobre 人 (a pessoa): olhar, "inspecionar" (o inimigo antes da batalha, segue 裘錫圭). Nos bronzes há três formas: a dos ossos, 見 com 氏 dando o som, e 目 com 氏. O [[Shuowen Jiezi]] analisa 視 como 見 e 示.
+
 ## Interpretações
 * (Jicheng) De 土, com o som de 視; usado por 寘, "colocar".
 * *(Interpretação nossa, a verificar)* O desenho tem o altar (示), a terra (土) e o olho (見): pôr algo no chão, à vista. A linha fala de alguém amarrado com cordas e posto entre os espinheiros, à vista de todos, por três anos.
