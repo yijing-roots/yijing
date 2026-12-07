@@ -15,7 +15,7 @@ No [[Hex48L2]] (井谷射鮒, "no fundo do poço, atira-se nos peixinhos"), onde
   ![Transcrito](/chinese/pict/⿰豸丰-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota, dizem que o caractere "fica por examinar" (字待考); o texto recebido tem 鮒, que uns explicam como "sapo" e outros como "peixinho do fundo do poço" ([[Shangbo III]], p.201 do PDF).
-* [[Unearthing the Changes]] não transcreve este caractere (汬浴矤隹襒縷).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA61 ([[]]).
 * O Manuscrito de Mawangdui tem 付 (lido 鮒).
 * O nome ⿰豸丰 só descreve a forma impressa; não existe no Unicode.
 

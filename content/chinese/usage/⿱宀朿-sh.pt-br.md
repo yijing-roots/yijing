@@ -16,7 +16,7 @@ No [[Hex07L4]] (師左次, "o exército acampa à esquerda"), onde o texto receb
 
 * Na nota citam o 《六十四卦經解》 (朱駿聲): "uma noite parado se chama 宿; duas, 信; mais que isso, 次".
 * O Manuscrito de Mawangdui e o texto recebido têm 次.
-* [[Unearthing the Changes]] não transcreve este caractere (六四帀左亡咎).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA52 ([[]]).
 * O nome ⿱宀朿 só descreve a forma impressa; não o encontramos no Unicode.
 
 ## Interpretações

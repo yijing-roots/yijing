@@ -15,7 +15,7 @@ No [[Hex62L6]] (弗遇過之, "não o encontra, passa além dele"), onde o texto
   ![Transcrito](/chinese/pict/⿱化止-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.216 do PDF): "nos textos em bambu, este caractere é usado muitas vezes por 過".
-* [[Unearthing the Changes]] não transcreve este caractere (上六弗遇之飛鳥羅之凶…).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com outra forma (氵 e 昜, como 湯): U+EB14 ([[]]).
 * O Manuscrito de Mawangdui tem 過 (尚六弗愚過之).
 * 化 e 過 têm sons próximos (huà / guò).
 * O nome ⿱化止 só descreve a forma impressa; não o encontramos no Unicode.

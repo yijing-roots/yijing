@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       上九𣪠尨不𥝢為𥝢御
     mw: …九擊…利所寇
-    sh2: 上九毄尨不利為寇利[[迎-sh]]寇
+    sh2: 上九毄尨不利為利[[迎-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

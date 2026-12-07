@@ -15,7 +15,7 @@ No julgamento do [[Hex06]] (有孚窒惕，中吉, "há confiança; contida e ca
   ![Transcrito](/chinese/pict/⿱啇心-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.145 do PDF): o caractere não está no 《說文》; tem 心 e 啻 dando o som. Antigamente 商 e 啻 tinham a mesma forma, e o 《說文》 explica os caracteres com 商 como tendo 啻 por som (敵, 滴). Lê-se 惕 porque 啻 e 易 se trocam; o 《集韻》 dá uma forma de 惕 com 帝, e há quem o veja como variante de 惕.
-* [[Unearthing the Changes]] não transcreve este caractere nem o anterior (訟又孚中吉…); por isso nosso sh2 também tinha ficado sem ele.
+* [[Unearthing the Changes]] escreve este caractere e o anterior com caracteres próprios, da área de uso privado do Unicode, com a mesma forma: U+EA6D ([[]], 懥) e U+EA6E ([[]]).
 * O Manuscrito de Mawangdui tem 寧 aqui (有復洫寧); o texto recebido, 窒惕.
 * O nome ⿱啇心 só descreve a forma impressa; não o encontramos no Unicode (só ⿱商心, 𪬥).
 

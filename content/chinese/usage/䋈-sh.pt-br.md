@@ -17,7 +17,7 @@ No [[Hex63L4]] (繻有衣袽, "a seda fina tem trapos"), onde o texto recebido t
 * Na nota ([[Shangbo III]], p.217 do PDF), citam o 《說文》 (糸部): "䋈: fio de seda grossa (絜縕); ou: trapo velho (敝絮). Tem 糸, com 奴 dando o som. O 《易》 diz: 需有衣䋈". Ou seja, o 《說文》 cita esta mesma linha com o mesmo caractere do manuscrito.
 * Citam também o 《玉篇》: "䋈 é 縕 (enchimento de seda); serve para tapar, ou se escreve 袽"; e dizem que pode servir para tapar os furos de um barco.
 * O Manuscrito de Mawangdui tem 茹; o texto recebido, 袽.
-* [[Unearthing the Changes]] não transcreve este caractere (六四需又衣冬日戒).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com outra forma (糸 ao lado de um componente como 交): U+EB15 ([[]]).
 
 ## Interpretações
 * (Editores) 䋈 = 袽: trapo, estopa, usada para tapar furos no barco.

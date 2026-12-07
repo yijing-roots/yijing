@@ -14,8 +14,9 @@ No [[Hex55L6]] (蔀其家, "cobre a sua casa"), onde o texto recebido e o Manusc
 
   ![Transcrito](/chinese/pict/⿱⺈豕-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* [[Unearthing the Changes]] não transcreve este caractere (上六豐其芾坿其閨其㦿其亡人).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA55 ([[]]).
 * O nome ⿱⺈豕 só descreve a forma impressa; não a encontramos no Unicode.
+* Também no [[Hex07L6]] (開國承家, "abrir o reino e manter a casa"), por 家: 啓邦丞⿱⺈豕 ([[Shangbo III]], p.24 do PDF, tira 8); [[Unearthing the Changes]] usa ali o mesmo U+EA55.
 
 ## Interpretações
 * (Editores) 家, "casa".

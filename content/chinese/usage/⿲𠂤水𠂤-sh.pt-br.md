@@ -15,7 +15,7 @@ No [[Hex53L1]] (鴻漸于干, "o ganso selvagem avança até a margem"), onde o 
   ![Transcrito](/chinese/pict/⿲𠂤水𠂤-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.208 do PDF): "de dois 𠂤 e de 水. 𠂤 é a terra alta sem pedras; dois 𠂤 apertando a água: 會意 (o sentido vem da junção). É também o caractere 澗". O 《說文》 explica 澗 como "água entre montanhas". 澗 se usa por 干: no 《詩·衛風·考槃》, onde se lê 考槃在澗, o 《經典釋文》 diz que o texto de 韓 tem 干; e no 《詩·小雅·斯干》, o 毛傳 explica 干 como 澗. Assim, o caractere de Xangai confirma o 干 do texto recebido.
-* [[Unearthing the Changes]] não transcreve este caractere (初六䲨漸于少子礪).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, de forma parecida (水 entre dois 阝): U+EB0B ([[]]).
 * O nome ⿲𠂤水𠂤 só descreve a forma impressa; não existe no Unicode.
 
 ## Interpretações

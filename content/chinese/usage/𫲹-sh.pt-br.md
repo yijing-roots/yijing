@@ -14,7 +14,7 @@ No [[Hex07L2]] (在師中吉, "estar no meio do exército: favorável"), onde o 
 
   ![Transcrito](/chinese/pict/𫲹-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* [[Unearthing the Changes]] não transcreve este caractere (九二才帀吉…); por isso nosso sh2 também tinha ficado sem ele.
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA4F ([[]]).
 * O Manuscrito de Mawangdui e o texto recebido têm 中.
 * 𫲹 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 

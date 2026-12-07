@@ -22,7 +22,7 @@ No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸, "o exército talvez carregue cad�
 
 * Na nota ([[Shangbo III]], p.146 do PDF): "parece ser o caractere 屍 (cadáver); tem 歹, com 𫵖 dando o som; equivale a 尸". Citam o 《增修互注禮部韻略》: "o morto na cama se chama 屍, no caixão se chama 柩; também se escreve 尸".
 * O Manuscrito de Mawangdui escreve só 𫵖 (veja [[𫵖-mw]]), o mesmo componente da direita.
-* [[Unearthing the Changes]] não transcreve este caractere.
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA51 ([[]]).
 * O nome ⿰歹𫵖 só descreve a forma impressa; não o encontramos no Unicode.
 
 ## Interpretações

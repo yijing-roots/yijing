@@ -21,7 +21,7 @@ No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸, "o exército talvez carregue cad�
   ![Transcrito](/chinese/pict/𪴿-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.146 do PDF): o caractere aparece muito nos textos em bambu, não está no 《說文》; tem 止 e 與 dando o som; às vezes é transcrito 𨔵 ou 趣. Lê-se 輿; o 《說文》 explica 輿 como "caixa do carro", e o 《集韻》 também como "começar" e "multidão".
-* [[Unearthing the Changes]] não transcreve este caractere nem o seguinte, nas duas linhas.
+* [[Unearthing the Changes]] escreve este caractere e o seguinte com caracteres próprios, da área de uso privado do Unicode, com a mesma forma: U+EA50 ([[]]) e U+EA51 ([[]]), nas duas linhas.
 * O Manuscrito de Mawangdui tem 與 no [[Hex07L3]] e 輿 no [[Hex07L5]].
 * 𪴿 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 

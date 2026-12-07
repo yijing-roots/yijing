@@ -15,7 +15,7 @@ No julgamento do [[Hex48]] (汔至亦未繘井, "quase chegando, ainda não desc
   ![Transcrito](/chinese/pict/𪚔-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota, dizem que o caractere "fica por examinar" (字待考), e que talvez se leia 汲 ("tirar água") ou 繘 (a corda com que se tira a água, de baixo para cima) ([[Shangbo III]], p.200 do PDF).
-* [[Unearthing the Changes]] não transcreve este caractere (亦毋汬其缾).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA65 ([[]]).
 * O Manuscrito de Mawangdui tem 汲.
 * 𪚔 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 

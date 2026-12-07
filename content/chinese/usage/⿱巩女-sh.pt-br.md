@@ -15,7 +15,7 @@ No [[Hex49L1]] (鞏用黃牛之革, "amarra-se com o couro de um boi amarelo"), 
   ![Transcrito](/chinese/pict/⿱巩女-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota, explicam ([[Shangbo III]], p.204 do PDF): "de 女, com o som de 巩; se lê 鞏". Citam o 《說文》 (鞏 se escreve com 革, couro, e o som de 巩) e o 《集韻》 (鞏, 固也, "firme"): amarrar com tiras de couro de boi.
-* [[Unearthing the Changes]] não transcreve este caractere (初九用黃牛之革).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB05 ([[]]).
 * O Manuscrito de Mawangdui tem 共 (lido 鞏).
 * O nome ⿱巩女 só descreve a forma impressa; não existe no Unicode.
 

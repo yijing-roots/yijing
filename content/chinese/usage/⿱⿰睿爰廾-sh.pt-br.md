@@ -15,7 +15,7 @@ No nome do [[Hex59]] (渙, "dispersar, dissolver"), o Manuscrito de Xangai escre
   ![Transcrito](/chinese/pict/⿱⿰睿爰廾-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.213 do PDF): "com o som de 爰; mais adiante (nas linhas) também se escreve [[⿰睿爰-sh]]; pode-se ler 渙: dispersar, separar. O caractere fica por examinar (字待考)".
-* O Manuscrito de Mawangdui e o texto recebido têm 渙. [[Unearthing the Changes]] não transcreve o nome.
+* O Manuscrito de Mawangdui e o texto recebido têm 渙. [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA49 ([[]]).
 * 爰 e 渙 têm sons próximos (ambos com a rima -uan).
 * O nome ⿱⿰睿爰廾 só descreve a forma impressa (a parte da esquerda é parecida com 睿); não o encontramos no Unicode.
 

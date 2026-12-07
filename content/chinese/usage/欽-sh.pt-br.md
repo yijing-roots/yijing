@@ -15,7 +15,7 @@ No [[Hex44L5]] (含章, "guardar a beleza dentro"), onde o texto recebido tem �
   ![Transcrito](/chinese/pict/欽-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.196 do PDF), dizem que o caractere é "de 玉", e talvez o mesmo que 琀 (a pedra de jade posta na boca do morto), lido 含. Na foto e na forma impressa, o lado esquerdo parece 金 (metal), não 玉; não sabemos se a nota se refere a outra análise do desenho.
-* [[Unearthing the Changes]] não transcreve este caractere (以芑橐苽章又㥑自天); os editores e a foto o mostram.
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA9D ([[]]).
 * O Manuscrito de Mawangdui e o texto recebido têm 含.
 * 欽 aparece também como nome do [[Hex31]] em Xangai (欽 por 咸).
 

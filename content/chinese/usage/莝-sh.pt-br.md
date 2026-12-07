@@ -15,7 +15,7 @@ No [[Hex55L5]] (來章, "vem a beleza"), onde o texto recebido e o Manuscrito de
   ![Transcrito](/chinese/pict/莝-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.210 do PDF), dizem que é "também o caractere 萊", lido como 來.
-* [[Unearthing the Changes]] não transcreve este caractere (六五章又慶懙吉).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB0F ([[]]).
 
 ## Interpretações
 * (Editores) 萊 (uma erva), usado pelo som por 來 ("vir").

@@ -15,7 +15,7 @@ No [[Hex53L2]] (飲食衎衎, "come e bebe com alegria"), onde o texto recebido 
   ![Transcrito](/chinese/pict/鑾-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.208 do PDF), dizem que é um 重文 (caractere repetido) e que o caractere "fica por examinar" (字待考); o manuscrito de seda e o texto recebido têm 衎衎, entendido como "aparência de harmonia e alegria".
-* [[Unearthing the Changes]] não transcreve este caractere (六二䲨漸于酓飤吉).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com outra forma (parecida com 堅): U+EB0C ([[]]).
 * O Manuscrito de Mawangdui tem 衎＝.
 
 ## Interpretações
