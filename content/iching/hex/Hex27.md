@@ -17,6 +17,7 @@ name:
     fu: 頤
     wj: 亦
     ma: 頤
+    sh2: 頤
 
 zhouyi: # judgement
   sources:
@@ -26,8 +27,8 @@ zhouyi: # judgement
       頤 [[sh-outer-red]] 貞吉觀頤自求口實
     fu: |
       …□吉
-    mw: |
-      …口實。
+    mw: …口實乚
+    sh2: 頤[[sh-outer-red]]貞吉觀頤自求口實
 tuanzhuan: # commentary
   sources:
     re: |

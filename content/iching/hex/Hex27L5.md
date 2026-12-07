@@ -11,8 +11,8 @@ zhouyi: # judgement
       六五經處貞吉不可涉大川
     fu: |
       六五不經…
-    mw: |
-      六…，居貞，吉，…川。
+    mw: 六…居貞吉…川乚
+    sh2: 六五[[⿱弜⿱隹心]]經凥貞吉不可涉大川
 tuanzhuan: # commentary
   sources:
     re: |
