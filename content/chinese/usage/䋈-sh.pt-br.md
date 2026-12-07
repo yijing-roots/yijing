@@ -17,6 +17,16 @@ No [[Hex63L4]] (繻有衣袽, "a seda fina tem trapos"), onde o texto recebido t
 * Na nota ([[Shangbo III]], p.217 do PDF), citam o 《說文》 (糸部): "䋈: fio de seda grossa (絜縕); ou: trapo velho (敝絮). Tem 糸, com 奴 dando o som. O 《易》 diz: 需有衣䋈". Ou seja, o 《說文》 cita esta mesma linha com o mesmo caractere do manuscrito.
 * Citam também o 《玉篇》: "䋈 é 縕 (enchimento de seda); serve para tapar, ou se escreve 袽"; e dizem que pode servir para tapar os furos de um barco.
 * O Manuscrito de Mawangdui tem 茹; o texto recebido, 袽.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 䋈 e 袽: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 奴 (a parte que dá o som):
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/奴-1659_4_0-wbg.png) — [[Zi Tools]] 1659_4_0.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos, 奴 é uma pessoa com as mãos cruzadas nas costas, o escravo; depois se acrescentou 又, a mão que o comanda. Nos bronzes, a pessoa virou 女 (que também dá o som), porque muitos servos eram mulheres (segue 沈培). Diferença nos ossos: 女 tem as mãos cruzadas no peito, 奴 nas costas (segue 于省吾).
+    * **Nas tiras de Chu, 奴 é usado por 如** ("奴冬涉川", "como quem atravessa o rio no inverno", 老子 de 郭店, segundo 劉釗): o mesmo som que liga 䋈, 茹 e 袽.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com outra forma (糸 ao lado de um componente como 交): U+EB15 ([[]]).
 
 ## Interpretações
