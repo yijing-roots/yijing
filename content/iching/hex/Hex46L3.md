@@ -9,6 +9,8 @@ zhouyi: # judgement
       九三：升虛邑。
     fu: |
       九三登虛邑卜病…
+    mw: …登虛邑乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

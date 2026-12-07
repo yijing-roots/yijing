@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：允升，大吉。
+    mw: 初六允登大吉乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

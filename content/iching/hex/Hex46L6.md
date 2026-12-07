@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上六：冥升，利于不息之貞。
+    mw: 尚六冥登利于不息之貞
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

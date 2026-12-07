@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：孚乃利用禴，无咎。
+    mw: 九二復乃利用濯无咎
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
