@@ -16,6 +16,8 @@ name:
     mw: 嗛
     wj: 陵
     ma: 兼
+    sh2: |
+      [[unk-char-qian]]
 
 zhouyi: # judgement
   sources:
@@ -23,6 +25,9 @@ zhouyi: # judgement
       謙：亨，君子有終。
     sh: |
       [[unk-char-qian]] [[sh-solid-black]] 鄉君子又
+    mw: …子有終乚
+    sh2: |
+      [[unk-char-qian]][[sh-solid-black]]卿君子又
 tuanzhuan: # commentary
   sources:
     re: |

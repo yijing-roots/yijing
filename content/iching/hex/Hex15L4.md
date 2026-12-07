@@ -9,6 +9,8 @@ zhouyi: # judgement
       六四：无不利，撝謙。
     sh: |
       …四亡不 𥝢 [[unk-char-qian]]
+    mw: 六四无不利譌嗛乚
+    sh2: …四亡不𥝢[[unk-char-qian]]
 tuanzhuan: # commentary
   sources:
     re: |

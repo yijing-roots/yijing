@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：勞謙，君子有終，吉。
+    mw: 九三勞嗛君子有終吉乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
