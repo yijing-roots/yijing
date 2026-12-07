@@ -8,9 +8,8 @@ zhouyi: # judgement
     re: |
       九五，休否，大人吉。
       其亡 其亡，繫于苞桑。
-    mw: |
-      九五，休婦，大人吉。
-      亓亡! 亓亡！毄于枹桑。
+    mw: 九五休婦大人吉亓＝亡＝擊于枹[[𦶿-mw]]乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

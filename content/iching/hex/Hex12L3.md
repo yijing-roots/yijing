@@ -9,7 +9,8 @@ zhouyi: # judgement
       六三，包羞。
     fu: |
       六三枹羞卜雨…
-    mw: 六三，枹憂。
+    mw: 六三枹憂乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

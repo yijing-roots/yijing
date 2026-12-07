@@ -14,6 +14,7 @@ name:
     mw: 婦
     wj: 㫘
     ma: 否
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -21,8 +22,8 @@ zhouyi: # judgement
       否之匪人，不利 君子貞，大往小來。
     fu: |
       …貞大往小來[卜]…
-    mw: |
-      婦之非人，不利，君子貞。大往小來。
+    mw: 婦之非人不利君子貞乚大往小來乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

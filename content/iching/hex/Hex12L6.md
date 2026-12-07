@@ -8,7 +8,8 @@ zhouyi: # judgement
     re: 上九，傾否，先否後喜。
     fu: |
       …先伓後喜卜…
-    mw: 尚九，頃婦，先不後喜。
+    mw: 尚九頃婦先不後喜
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

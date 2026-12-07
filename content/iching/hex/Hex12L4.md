@@ -7,7 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四，有命 无咎，疇離祉。
-    mw: 九四，有命，无咎，檮羅齒。
+    mw: 九四有命无咎檮羅齒乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
