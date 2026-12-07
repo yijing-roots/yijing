@@ -10,7 +10,7 @@ zhouyi: # judgement
       月幾望，君子征凶。
     fu: |
       …得戴婦貞…厲月幾望君子正…
-    mw: 尚九既雨既處尚得載女貞𭙿月幾朢君子正兇
+    mw: 尚九既雨既處尚得載女貞[[𭙿-mw]]月幾朢君子正兇
     sh2: …
 tuanzhuan: # commentary
   sources:

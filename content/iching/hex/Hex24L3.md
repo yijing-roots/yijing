@@ -9,7 +9,7 @@ zhouyi: # judgement
       六三：頻復，厲无咎。
     fu: |
       六三頻…
-    mw: 六三編復𭙿无咎乚
+    mw: 六三編復[[𭙿-mw]]无咎乚
     sh2: …
 tuanzhuan: # commentary
   sources:
