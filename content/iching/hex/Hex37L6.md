@@ -9,6 +9,8 @@ zhouyi: # judgement
       上九：有孚威如，終吉。
     fu: |
       …如終吉卜…
+    mw: 尚九有復委如終吉
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

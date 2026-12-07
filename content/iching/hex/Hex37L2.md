@@ -9,6 +9,8 @@ zhouyi: # judgement
       六二：无攸遂，在中饋，貞吉。
     fu: |
       六二无…中貴貞…
+    mw: 六二无攸遂乚在中貴貞吉乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -15,11 +15,14 @@ name:
     mw: 家人
     wj: 散
     ma: 散家人
+    sh2: …
 
 zhouyi: # judgement
   sources:
     re: |
       家人：利女貞。
+    mw: 家人利女貞乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
