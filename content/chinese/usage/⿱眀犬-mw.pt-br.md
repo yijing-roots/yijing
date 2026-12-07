@@ -19,6 +19,16 @@ No [[Hex55L6]] (闃其無人, "silêncio, ninguém lá dentro"), onde o texto re
 * O Manuscrito de Xangai tem aqui [[𡥹-sh]].
 * O nome ⿱眀犬 só descreve a forma impressa; não existe no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱眀犬, 狊 e 闃: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não os tem.
+* 眀:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), 目 (o olho) com 月 (a lua): ![ossos oraculares](/chinese/pict/hist/眀-431_7_0-wbg.png) — [[Zi Tools]] 431_7_0.
+* Segundo o [[CUHK Lexis]]:
+    * 犬 desenha o cão de lado, com a barriga magra e o rabo enrolado (o porco, 豕, tem a barriga gorda e o rabo caído, segue 王國維). Nos ossos, "多犬" é o cargo dos encarregados da caça com cães ("乎多犬网鹿于辳", "mandar os 多犬 caçar veados com rede em 辳", 合集 10976).
+
 ## Interpretações
 * (張政烺, Jicheng) Variante de 狊 ("o cão que olha"), lida como 闃 ("silêncio").
+* *(Interpretação nossa, a verificar)* A parte de cima, 眀, já tem 目 (o olho), como 狊 (o olho sobre o cão): a forma da seda pode ser 狊 com o olho "aceso" pela lua.
 * *(Interpretação nossa, a verificar)* A imagem é a de um cão de guarda olhando fixo para a porta de uma casa grande e vazia: o olhar que espreita e não encontra ninguém. A linha fala de uma casa enorme (豐其屋), coberta (蔀其家), onde se espia pela porta (闚其戶) e não há ninguém.
