@@ -37,7 +37,25 @@ O Manuscrito de Mawangdui escreve o mesmo caractere, com 夂 sobre 禸, em dois 
 * Nota do [[Hex14L1]] ([[Jicheng III]], p.35 do PDF, nota 1), citando Zhang: "o texto de 王弼 tem 害. No hexagrama 損, em 'X之用', este caractere é lido como 䡇, isto é, 鎋, usado por 曷. Aqui, é usado por 害".
 * 害, 曷 e 轄/鎋 têm som próximo nos textos antigos.
 * O nome ⿱夂禸 só descreve a forma impressa; não existe no Unicode. O Manuscrito de Xangai não tem nenhum dos dois trechos.
+* O [[Shuowen Jiezi]], na entrada de 它 (a cobra), citada pelo [[CUHK Lexis]]: "上古艸居，患它，故相問無它乎" ("na antiguidade, morava-se no mato e se temiam as cobras; por isso as pessoas se perguntavam: 'nada de cobra?'"). Nos ossos oraculares, "亡它" ("sem cobra") é "sem dano".
+* Segundo o [[CUHK Lexis]], 蚩 é escrito nas tiras de Chu e no selo com 虫 (a cobra) e 之 (que nas formas antigas é um pé) em cima. Não lemos o artigo de 裘錫圭 citado pelo [[Jicheng III]] (《釋「蚩」》).
+
+### Formas antigas
+Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CUHK Lexis]].
+
+* 害:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/害-465_3_0-wbg.png) — [[Zi Tools]] 465_3_0. O [[CUHK Lexis]] não traz formas dos ossos.
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC): ![bronze](/chinese/pict/hist/害-1014_1_0-wbg.png) — [[Zi Tools]] 1014_1_0; no [[CUHK Lexis]], o 師害簋 (CHANT 4116) e o 毛公鼎 (CHANT 2841), da mesma época, e o 史牆盤 (CHANT 10175, período médio).
+    * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/害-693_10_0-wbg.png) — [[Zi Tools]] 693_10_0.
+    * O [[CUHK Lexis]] tem formas de 害, mas não tem explicação para ele.
+* 舝 (䡇, o pino do eixo):
+    * Tiras de bambu de Qin (關沮 / 周家台, túmulo de c. 209 AEC): ![tiras de Qin](/chinese/pict/hist/舝-158_4_0-wbg.png) — [[Zi Tools]] 158_4_0. É a única forma antiga do [[Zi Tools]]; o [[CUHK Lexis]] só tem o selo.
+* 蚩:
+    * Tiras de bambu de Chu (上博竹書五．鬼神之明 7, c. 300 AEC), 之 sobre 虫: ![tiras de Chu](/chinese/pict/hist/蚩-cuhk-shangbo5-wbg.png) — [[CUHK Lexis]]; ali, 蚩蚘 é 蚩尤, o guerreiro mítico.
+    * Seda de Mawangdui (天文氣象雜占 40, túmulo fechado em 168 AEC): ![seda de Mawangdui](/chinese/pict/hist/蚩-cuhk-mwd-wbg.png) — [[CUHK Lexis]].
+    * Segundo o [[CUHK Lexis]], 蚩 é, nos bronzes, 䖵 com o som de 寺, e em Chu e no selo, 虫 com o som de 之. É o nome de um bicho, e daí "tolo, ignorante".
 
 ## Interpretações
 * (Zhang Zhenglang) Forma abreviada de 䡇 (o pino do eixo), usada pelo som por 害 e por 曷.
 * *(Interpretação nossa, a verificar)* O pino do eixo é a peça pequena que segura a roda no lugar; sem ele, o carro se desfaz. No [[Hex14]], a linha seguinte fala de um grande carro carregado (大車以載, [[Hex14L2]]): se o desenho for mesmo o pino, a imagem do "dano" seria a de uma roda que se solta. No [[Hex41]] (損, "diminuir"), a pergunta 曷之用 ("de que serve?") é respondida com o mínimo: duas tigelas simples bastam; o pino também é uma peça mínima, mas essencial.
+* *(Interpretação nossa, a verificar)* O [[Jicheng III]] remete ao artigo de 裘錫圭 《釋「蚩」》. Em 蚩, um pé (之) fica sobre uma cobra (虫); na seda, um pé (夂) fica sobre 禸, que é parecido com 虫 (compare as formas acima, mas a semelhança é só aproximada). Se o desenho for o de um pé sobre uma cobra, ele mostra o próprio "dano" (害) do [[Hex14L1]]: pisar na cobra, o perigo que as pessoas se desejavam evitar ("無它乎", veja acima). Isso precisa ser conferido no artigo de 裘錫圭.
