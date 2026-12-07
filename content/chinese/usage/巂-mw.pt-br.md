@@ -1,0 +1,32 @@
+---
+title: 巂 por 維 (manuscrito de Mawangdui)
+---
+No julgamento do [[Hex29]] (有孚，維心亨, "há confiança; só o coração atravessa"), onde o texto recebido tem 維, o Manuscrito de Mawangdui escreve uma forma de 巂: uma cabeça de pássaro sobre 冏:
+
+![Manuscrito](/chinese/pict/巂-mw-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.16 do PDF, coluna 21上, após 習贛有復]
+:::
+
+## Fatos
+* [[Jicheng III]] imprime uma forma de 巂 e a lê como 巂, isto é, 維:
+
+  ![Transcrito](/chinese/pict/巂-mw-transcr-wbg.png) — [[Jicheng III]]
+
+* [[Edward - Classic of Changes]] transcreve:
+
+  ![Shaughnessy](/chinese/pict/巂-mw-edward-wbg.png) — [[Edward - Classic of Changes]]
+
+* Na nota, o Jicheng cita Zhang Zhenglang ([[Jicheng III]], p.22 do PDF, nota 2):
+    * o texto de 王弼 tem 維;
+    * na seda, o caractere é escrito com o 鳥 (pássaro) abreviado, só com a cabeça, e 冏; a cabeça de pássaro tem o mesmo papel do 隹 (pássaro) do 巂 no 《說文》;
+    * o 《說文》 diz: "繘 é a corda do meio da rede (維綱中繩), de 糸, com o som de 巂; às vezes se lê como 維"; então 巂 tem som próximo de 維 e pode ser usado por ele.
+* O Jicheng acrescenta: a equipe de edição escreveu direto 巂; o texto de Fuyang também tem 巂; e a ideia de que 冏 dá o som de 巂 "não parece confiável". Para a origem de 巂, indica 程少軒, 《試說「巂」字及相關問題》, em 《出土文獻與古文字研究》 vol. 2, 復旦大學出版社, 2008.
+* O mesmo 巂 aparece no [[Hex17L6]] (乃從巂之, no recebido 乃從維之), impresso como [[⿱萑冏-mw]], e ali o Jicheng remete a esta nota.
+* O Manuscrito de Xangai não tem o [[Hex29]].
+
+## Interpretações
+* (Zhang Zhenglang, Jicheng) 巂 usado por 維, pelo som.
+* 巂, no 《說文》, é o nome de um pássaro (o cuco, 子巂).
+* *(Interpretação nossa, a verificar)* 維 é a corda que amarra, e também "só, somente". Os dois manuscritos de Mawangdui escrevem a palavra com um pássaro: no [[Hex17L6]], quem é amarrado (拘係之) e depois "seguido/preso" (從巂之); aqui, o coração que "só" atravessa o abismo. A imagem do pássaro preso, que não voa, combina com as duas linhas.
