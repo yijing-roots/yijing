@@ -286,6 +286,7 @@ Things learned while working that are not obvious from the files:
 
 ## Pending review by the user
 Decisions and uncertain points that the user has not reviewed yet (newest first). Remove an item once the user has reviewed it.
+* 𢭃-mw (Hex27L1) had only a "TBD" stub: it was rewritten (title, column 18上, the 康熙字典 readings duǎn/dòu, and our note that Fuyang's 端 may be the same word). On the silk photo the right part does not clearly look like 豆; the transcriptions agree on 𢭃.
 * ⿱夂禸-mw: our hypothesis that the silk's 夂-over-禸 may be the "foot over snake" of 蚩 (Jicheng points to 裘錫圭《釋蚩》, which we have not read; a web search did not find it). To check in the literature pass.
 * ⿰𠤕子-mw: other Mawangdui texts write 疑 with 子 and 乙; Jicheng prints only 𠤕 and 子, and only the left half survives on the silk.
 * Photo observations made during the historical-forms pass (the editors' transcription was kept in each case):
