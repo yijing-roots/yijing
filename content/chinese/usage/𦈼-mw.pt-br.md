@@ -20,4 +20,4 @@ No [[Hex36L1]] (明夷于飛，垂其翼, "o faisão ferido voa, baixando as asa
 
 ## Interpretações
 * (Jicheng) É 𦈼, usado por 垂.
-* *(Interpretação nossa, a verificar)* 垂 desenha uma planta com folhas pendendo; o pote (缶) embaixo pode ser o fonético, ou desenhar o peso que puxa para baixo. Na foto, a parte de baixo parece mesmo uma boca (口): a asa que pende sobre uma boca aberta, a do pássaro ferido que não come (三日不食, na mesma linha).
+* *(Interpretação nossa, a verificar)* 垂 desenha uma planta com folhas pendendo; o pote (缶) embaixo pode ser o fonético, ou desenhar o peso que puxa para baixo. Na foto, a parte de baixo parece mesmo uma boca (口): a asa que pende sobre uma boca vazia. Na mesma linha, o nobre que viaja passa três dias sem comer (君子于行，三日不食).
