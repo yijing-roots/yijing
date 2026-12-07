@@ -15,6 +15,7 @@ No [[Hex01L5]] (飛龍在天, "o dragão voa no céu"), onde o texto recebido te
   ![Transcrito](/chinese/pict/𫅪-mw-transcr-wbg.png) — forma padrão de 𫅪
 
 * 翡 (非 sobre 羽) tem os mesmos componentes, em ordem trocada. Em todos, 非 dá o som.
+* No [[Hex62L1]] e no [[Hex62L6]] (飛鳥) a seda também escreve 𫅪; mas no julgamento do mesmo [[Hex62]] escreve 翡 (非 sobre 羽, a ordem inversa). [[Jicheng III]] imprime os dois e lê ambos como 飛.
 * No [[Hex36L1]] (明夷于飛), a seda escreve 飛 como 蜚 (非 sobre 虫, inseto).
 * 𫅪 existe no Unicode, mas nenhuma das fontes que usamos o desenha. O Manuscrito de Xangai não tem o [[Hex01]].
 

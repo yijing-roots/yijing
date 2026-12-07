@@ -9,6 +9,8 @@ zhouyi: # judgement
       初六：飛鳥以凶。
     fu: |
       …六非鳥…
+    mw: 初六[[𫅪-mw]]鳥以凶乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,8 @@ zhouyi: # judgement
       九三：弗過防之，從或戕之，凶。
     fu: |
       …弗過…
+    mw: 九三弗過仿之從或臧之凶乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,8 +9,8 @@ zhouyi: # judgement
       六二：過其祖，遇其妣；不及其君，遇其臣；无咎。
     fu: |
       六二過…其君遇…
-    mw: |
-      六二，•亓祖，愚亓比；不及亓君，愚亓僕，无咎。
+    mw: 六二過亓祖愚亓比不及亓君愚亓僕无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

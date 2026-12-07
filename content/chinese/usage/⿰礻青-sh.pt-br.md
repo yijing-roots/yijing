@@ -15,6 +15,7 @@ No [[Hex25]] (其匪正有眚, "se não for correto, haverá falta") e no [[Hex2
   ![Transcrito](/chinese/pict/⿰礻青-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na foto, os componentes parecem estar um sobre o outro (um elemento como 生 em cima e 示 embaixo), e não lado a lado; o nome ⿰礻青 só descreve a forma impressa pelos editores.
+* Também no [[Hex62L6]] (是謂災眚), escrito 亦[[⿱才火-sh]]⿰礻青; os editores remetem de novo à nota da tira 4 ([[Shangbo III]], p.216 do PDF).
 * O caractere não existe no Unicode. O 《廣韻》, citado pelos editores, explica 眚 como "erro; desastre" (過也，災也).
 * Mawangdui tem 省 ("examinar", 少 + 目) e o texto recebido 眚 (生 + 目): os dois com um olho embaixo.
 

@@ -10,6 +10,8 @@ zhouyi: # judgement
       往厲必戒，勿用永貞。
     fu: |
       …之往厲…
+    mw: 九四无咎弗過愚之往[[𭙿-mw]]必革勿用永貞乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
