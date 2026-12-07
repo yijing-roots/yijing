@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       上九：巽在床下，喪其資斧，貞凶。
+    mw: 尚九筭在牀下亡亓溍斧貞凶
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

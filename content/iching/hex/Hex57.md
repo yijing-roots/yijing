@@ -10,13 +10,16 @@ seq:
 name:
   sources:
     re: 巽
-    mw: 算
+    mw: �
     ma: 巽
+    sh2: …
 
 zhouyi: # judgement
   sources:
     re: |
       巽：小亨，利攸往，利見大人。
+    mw: …亨利有攸往利見大�
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
