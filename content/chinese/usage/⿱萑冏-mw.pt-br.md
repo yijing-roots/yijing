@@ -19,6 +19,14 @@ No [[Hex17L6]] (乃從維之, "e então o prende/segue"), onde o texto recebido 
 * O nome ⿱萑冏 só descreve a forma impressa; não existe no Unicode. O mesmo 巂 aparece no julgamento do [[Hex29]], com uma cabeça de pássaro em cima ([[巂-mw]]).
 * No mesmo lugar, o Manuscrito de Xangai escreve 𥍋 (從乃𥍋之) (⿰目巂, U+2534B), com o mesmo 巂; os editores de Xangai o leem como 繘 ("corda") ou 維, citando a mesma passagem do 《說文》 ([[Shangbo III]], p.165 do PDF).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱萑冏 e 冏: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não os tem.
+* 巂:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um pássaro com crista: ![ossos oraculares](/chinese/pict/hist/巂-255_3_0-wbg.png) — [[Zi Tools]] 255_3_0. Mais formas e a explicação em [[𥍋-sh]] e [[巂-mw]].
+* Segundo o [[CUHK Lexis]] (verbete 維): 維 é 糸 (o fio) com 隹 (o pássaro): a corda que amarra um passarinho (segue 馬敍倫). Veja [[巂-mw]].
+
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) 巂 usado por 維, "amarrar", pelo som.
 * *(Interpretação nossa, a verificar)* Ver [[巂-mw]]: o pássaro (隹) preso, que combina com a linha, em que alguém é amarrado (拘係之) e depois atado (維之) antes da oferenda do rei na Montanha do Oeste.
