@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       六五不以其 𥝢 用伐亡不 𥝢
     mw: 六五不富以亓鄰…不利乚
-    sh2: 六五不㠯丌𥝢用伐亡不𥝢
+    sh2: 六五不㠯丌[[⿱𥫗吝-sh]]利用伐亡不利
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       …四亡不 𥝢 [[unk-char-qian]]
     mw: 六四无不利譌嗛乚
-    sh2: …四亡不𥝢[[unk-char-qian]]
+    sh2: …四亡不利[[unk-char-qian]]
 tuanzhuan: # commentary
   sources:
     re: |
