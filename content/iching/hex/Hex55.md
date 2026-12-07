@@ -15,11 +15,14 @@ name:
     mw: 豐
     wj: 豐
     ma: 豐
+    sh2: …
 
 zhouyi: # judgement
   sources:
     re: |
       豐：亨，王假之，勿憂，宜日中。
+    mw: 豐亨王叚之勿憂宜日中乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
