@@ -1,5 +1,5 @@
 ---
-title: ⿲彳帀亍, erro por 衛 (manuscrito de Mawangdui)
+title: ⿲彳帀亍 por 衛 (manuscrito de Mawangdui)
 ---
 No [[Hex26L3]] (曰閑輿衛, "pratica diariamente a condução do carro e a defesa"), onde o texto recebido tem 衛 ("guardar, defender"), o Manuscrito de Mawangdui tem, segundo os editores, uma forma de 衛 sem o 韋 do meio, só com 帀 entre 彳 e 亍:
 
@@ -19,6 +19,20 @@ No [[Hex26L3]] (曰閑輿衛, "pratica diariamente a condução do carro e a def
 * O Manuscrito de Xangai tem, no mesmo lugar, 戏 (na nossa transcrição sh2); o texto recebido tem 輿 no lugar de 車.
 * O caractere não existe no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿲彳帀亍: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 衛:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), 行 (o cruzamento) com pés em volta de 方 ou 帀: ![bronze](/chinese/pict/hist/衛-222_1_2-wbg.png) — [[Zi Tools]] 222_1_2.
+* 帀:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/帀-395_7_0-wbg.png) — [[Zi Tools]] 395_7_0.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos, 衛 é 行 (o caminho), dois 止 (pés) e 囗 (a cidade): os pés em volta da cidade, "guardar" (segue 徐中舒). Às vezes 方 no lugar de 囗 (que 郭沫若 e 裘錫圭 leem como 防, "defender"). Os dois pés em volta do 囗 são 韋, que dá o som.
+    * **Nos bronzes, o 方 de 衛 às vezes é trocado por 帀.** O [[Shuowen Jiezi]] também analisa 衞 com 韋, 帀 e 行 ("宿衞也", "a guarda noturna").
+    * 帀 é "dar a volta, rodear" ("圍之數帀", "cercaram-no várias voltas", 莊子); nos bronzes e nas tiras, 帀 é usado por 師 ("exército, mestre").
+
 ## Interpretações
 * (Jicheng) Erro do copista por 衛.
+* ([[CUHK Lexis]]) Nos bronzes, 衛 às vezes já tem 帀 no lugar do 方; a forma da seda, com 帀 dentro de 行, guarda essa parte e perde os pés (韋).
 * *(Interpretação nossa, a verificar)* 帀 é "dar a volta, circundar". Se a forma impressa está certa, o copista trocou os pés que rodeiam (韋) pelo próprio "dar a volta" (帀): o sentido da ronda fica, só o desenho muda. Pode ser uma simplificação, não um erro.
