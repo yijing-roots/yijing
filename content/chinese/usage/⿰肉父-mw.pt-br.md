@@ -1,19 +1,21 @@
 ---
-title: TBD (manuscrito Mawangdui)
+title: ⿰肉父 por 輔 (manuscrito de Mawangdui)
 ---
-No [[Hex52L5]], no Manuscrito Mawangdui, vê-se:
+No [[Hex52L5]] (艮其輔 no texto recebido), no Manuscrito de Mawangdui, vê-se:
 
 ![Manuscrito](/chinese/pict/⿰肉父-mw-original-wbg.png)
+::: figcaption
+[[Zhang Zhenglang]] \[p.15 do PDF, coluna 10下, após 六五根亓]
+:::
 
-Transcrito como
+## Fatos
+* [[Jicheng III]] transcreve como ⿰月父 e lê 輔 (肞(輔) na impressão: a forma impressa é 月 com 父):
+    * ![Transcrito](/chinese/pict/⿰肉父-mw-transcr-wbg.png) — [[Jicheng III]]
+* [[Edward - Classic of Changes]] identifica esse caractere como ⿰月父: ![Shaughnessy](/chinese/pict/⿰肉父-mw-edward-wbg.png).
+* Esse caractere substitui o 輔 da versão recebida.
+* É a mesma forma do [[Hex31L6]] (咸其輔), onde o [[Jicheng III]] também imprime ⿰月父 e lê 輔: veja [[⿰月父-mw]]. Nosso mw do [[Hex52L5]] tinha 肞 (U+809E), que é outro caractere (月 com 叉/义, segundo o [[Zi Tools]]); foi trocado pelo link para esta página.
 
-![Transcrito](/chinese/pict/⿰肉父-mw-transcr-wbg.png)
-
-[[Edward - Classic of Changes]] identifica esse caractere como ⿰月父: ![Shaughnessy](/chinese/pict/⿰肉父-mw-edward-wbg.png).
-
-Esse caractere substitui o 輔 da versão recebida.
-
-## Identificação
+### Identificação
 Na seda, é possível facilmente identificar o componente direito como 父:
 
 ![evolução do caractere](/chinese/pict/父-evolution-source-dong-chinese-wbg.png)
@@ -44,8 +46,9 @@ evolução do caractere 肉 [^zi.tools](https://zi.tools/zi/%E8%82%89)
 
 Por se tratar do [[Hex52]], e todas as linhas mencionam o corpo, acredito que esse caractere seja portanto ⿰肉父.
 
-## Significado
-(WIP)
-[[Shuowen Jiezi]] identifica 父 como pais/mestes que lideram e ensinam. É composto por duas partes, uma delas contendo um bastão.
+### Formas antigas
+Veja [[⿰月父-mw]], com as formas antigas de 父, 甫 e 輔 e a explicação do [[CUHK Lexis]] (輔 eram originalmente as varas presas por fora das rodas do carro, para aguentar a carga).
 
-Essa visão é muito poética como uma substituição de 輔 (mandíbula) - representaria assim a parte do corpo que lidera e ensina.
+## Interpretações
+* (Jicheng) Usado por 輔, pelo som (父 dá o som de 甫 e de 輔).
+* *(Interpretação nossa)* O [[Shuowen Jiezi]] identifica 父 como pais/mestres que lideram e ensinam. É composto por duas partes, uma delas contendo um bastão. Essa visão é muito poética como uma substituição de 輔 (mandíbula) - representaria assim a parte do corpo que lidera e ensina.
