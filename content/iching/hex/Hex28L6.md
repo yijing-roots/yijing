@@ -9,6 +9,8 @@ zhouyi: # judgement
       上六：過涉滅頂，凶，无咎。
     fu: |
       上六過涉…
+    mw: 尚九過涉滅釘凶无咎
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

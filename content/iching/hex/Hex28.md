@@ -15,6 +15,7 @@ name:
     fu: 大過
     wj: 大過
     ma: 大過
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -22,6 +23,8 @@ zhouyi: # judgement
       大過：棟橈，利有攸往，亨。
     fu: |
       大過橦橈利用攸往亨卜病者不死妻夫不相去…不死…
+    mw: 泰過棟龔利有攸往亨乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

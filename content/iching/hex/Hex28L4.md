@@ -9,6 +9,8 @@ zhouyi: # judgement
       九四：棟隆，吉；有它吝。
     fu: |
       …□吉有它吝卜邑及…
+    mw: 九四棟龔吉有它閵乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
