@@ -286,6 +286,7 @@ Things learned while working that are not obvious from the files:
 
 ## Pending review by the user
 Decisions and uncertain points that the user has not reviewed yet (newest first). Remove an item once the user has reviewed it.
+* Hex52L5 mw corrected: 肞 (U+809E, 月 + 叉) → [[⿰肉父-mw]], the printed ⿰月父 (checked on Jicheng). There are now two pages for the same printed form: ⿰月父-mw (Hex31L6) and ⿰肉父-mw (Hex52L5, the user's older page arguing for 肉). The user may want to merge them.
 * Hex25L2 sh2 corrected: 掙 → [[⿰井爭-sh]] (the editors print 井 + 爭 and say so in the note, p.169; CUHK quotes the strip the same way). New usage page ⿰井爭-sh.
 * ⿰土⿸尸少-sh (Hex05L2): CUHK (entry 沙) says Chu slips write 長沙 with 尾 over 少; the editors' printed 尸 may be that 尾. Not checked against the photo in detail.
 * 𫏡-sh (Hex27L1, strip 24): the CUHK Lexis (entry 豫) quotes this strip as 豫 (象 + 予, read 舍), not the editors' 𫏡 (𧾷 + 象). On the photo the left part is 八 over two circles (呂), which CUHK says is a form of 予, as on the 蔡侯鐘 bronze. The sh2 value and the page name still follow the editors; the user should decide whether to rename to 豫-sh.
