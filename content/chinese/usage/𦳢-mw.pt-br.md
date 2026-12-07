@@ -18,6 +18,17 @@ No [[Hex12L1]] (拔茅茹以其彙, "ao arrancar o capim, as raízes vêm juntas
 * No [[Hex11L1]], a mesma frase aparece na seda com 胃 sem o 艹 (以亓胃).
 * 𦳢 existe no Unicode, mas nenhuma das fontes que usamos o desenha. O Manuscrito de Xangai não tem esse trecho.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𦳢:
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/𦳢-70_7_0-wbg.png) — [[Zi Tools]] 70_7_0; o [[Zi Tools]] tem também uma forma de 郭店. Então 𦳢 já era escrito em Chu, antes da seda. O [[CUHK Lexis]] não tem 𦳢.
+* 胃:
+    * Bronze (Primaveras e Outonos, 770-476 AEC): ![bronze](/chinese/pict/hist/胃-482_1_0-wbg.png) — [[Zi Tools]] 482_1_0. O [[Zi Tools]] não tem formas mais antigas.
+* Segundo o [[CUHK Lexis]]:
+    * Nos bronzes, 胃 é 肉 (a carne) com ◎, que desenha o estômago; os pontos dentro são os grãos de cereal (no selo, viraram 米). O [[Shuowen Jiezi]]: "穀府也" ("o depósito dos grãos").
+    * Antes de Qin e em Han, 胃 era muito usado por 謂 ("dizer, chamar"): nas tiras de 睡虎地 e no 老子 de Mawangdui ("異名同胃", "nomes diferentes, o mesmo dizer"), e nas tiras de Chu de 信陽 e 郭店 ("是胃" = 是謂).
+
 ## Interpretações
 * (Zhang Zhenglang) 𦳢 é a forma "antiga" (古文) do 《易》 para 彙, como registra o 《釋文》.
 * *(Interpretação nossa, a verificar)* 胃 é o estômago, um saco que junta; com o 艹 em cima, a imagem é a de um tufo de capim que se arranca com as raízes enredadas, tudo junto. O desenho combina com a linha, talvez mais que 彙 (cujo sentido original, no 《說文》, é um animal, o ouriço).
