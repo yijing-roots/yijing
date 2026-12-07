@@ -1,22 +1,41 @@
 ---
-title: arrependimento (manuscrito Mawangdui)
+title: ⿱每心 por 悔 (manuscrito de Mawangdui)
 ---
-No [[Hex01L6]], no Manuscrito Mawangdui, vê-se:
+No [[Hex01L6]], no Manuscrito de Mawangdui:
 
 ![Manuscrito](/chinese/pict/悔-mw-original-wbg.png)
+::: figcaption
+[[Zhang Zhenglang]] \[pp.14-15 do PDF, [[Hex01L6]]]
+:::
 
-Transcrito como
-
-![Transcrito](/chinese/pict/悔-mw-transcr-wbg.png)
-
-No [[Hex13L6]], vê-se:
+No [[Hex13L6]]:
 
 ![Manuscrito](/chinese/pict/悔-2-mw-original-wbg.png)
+::: figcaption
+[[Zhang Zhenglang]] \[pp.14-15 do PDF, [[Hex13L6]]]
+:::
 
-Transcrito como
+## Fatos
+* [[Jicheng III]] imprime a forma abaixo e a lê como 悔 ("arrependimento"):
+    * ![Transcrito](/chinese/pict/悔-mw-transcr-wbg.png) ![Transcrito](/chinese/pict/悔-2-mw-transcr-wbg.png) — [[Jicheng III]]
+* É a forma vertical, com 心 (o coração) embaixo, em vez da horizontal 忄 ao lado. A parte de cima é provavelmente 每 (měi) ou 母 (mǔ), que dão o som de 悔. O nome ⿱每心 só descreve a forma impressa.
+* O Manuscrito de Mawangdui usa esta forma em todos os lugares onde o texto recebido tem 悔 (33 linhas, de [[Hex01L6]] a [[Hex64L5]]).
 
-![Transcrito](/chinese/pict/悔-2-mw-transcr-wbg.png)
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
-Na versão recebida, nos dois casos, ele toma o lugar de 悔. É muito provável que ele seja o mesmo caractere - na forma vertical ⿱每心, invés da horizontal ⿰忄每. Ou seja, uma variação posicional do componente coração (心 / 忄)
+* 每:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma mulher com um grampo no cabelo: ![ossos oraculares](/chinese/pict/hist/每-44_3_1-wbg.png) — [[Zi Tools]] 44_3_1.
+* 母:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), a mulher com os dois seios: ![ossos oraculares](/chinese/pict/hist/母-709_2_3-wbg.png) — [[Zi Tools]] 709_2_3.
+* 悔:
+    * Juramentos de 晉 (侯馬盟書, séc. V AEC): ![juramentos de Houma](/chinese/pict/hist/悔-439_3_0-wbg.png) — [[Zi Tools]] 439_3_0. É a forma mais antiga de 悔 no [[Zi Tools]].
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/悔-312_7_0-wbg.png) — [[Zi Tools]] 312_7_0.
+* Segundo o [[CUHK Lexis]]:
+    * 悔 é 心 com 每 dando o som: "arrepender-se". O [[CUHK Lexis]] lembra que, no 《書．洪範》, 悔 também é o nome do trigrama de cima de um hexagrama (o de baixo é 貞).
+    * 每 é uma mulher (女) com um grampo no cabelo: a mulher casada; talvez uma variante de 母 (segue 孫雲鶴). **Nos ossos oraculares, 每 já é usado por 悔 ("arrependimento", nas fórmulas de adivinhação)**, e também por 母.
 
-Existe incerteza visual sobre qual caractere se liga ao 心. A parte superior é provavelmente 每 (měi) ou 母 (mǔ) — ambos do mesmo grupo fonético de 悔.
+## Interpretações
+* (Jicheng) É 悔, escrito com o coração embaixo.
+* ([[CUHK Lexis]]) Como nos ossos 每 sozinho já escrevia 悔, o 心 seria o acréscimo que marca o sentido: o arrependimento é do coração.
+* *(Interpretação nossa, a verificar)* Se a parte de cima é 母/每, a mulher com o grampo no cabelo, o desenho põe a mãe sobre o coração. Não temos outra base para essa leitura além do desenho.
