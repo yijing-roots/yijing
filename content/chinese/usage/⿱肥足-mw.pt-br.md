@@ -1,0 +1,24 @@
+---
+title: ⿱肥足 por 腓 e 股 (manuscrito de Mawangdui)
+---
+No [[Hex31]], o texto recebido tem 咸其腓 ("tocar a panturrilha", [[Hex31L2]]) e 咸其股 ("tocar a coxa", [[Hex31L3]]). O Manuscrito de Mawangdui escreve nas duas linhas o mesmo caractere: 肥 (gordo, carnudo) com 足 (pé, perna) embaixo, envolvendo-o pela esquerda.
+
+![Manuscrito](/chinese/pict/⿱肥足-mw-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.20 do PDF, coluna 60上, no [[Hex31L3]], após 九三欽亓]
+:::
+
+## Fatos
+* [[Jicheng III]] transcreve o caractere e lê 腓 no [[Hex31L2]]; no [[Hex31L3]] marca a mesma forma como erro por 股 (X〈股〉):
+
+  ![Transcrito](/chinese/pict/⿱肥足-mw-transcr-wbg.png) — [[Jicheng III]] \[p.32 do PDF]
+
+* O caractere não existe no Unicode.
+* Nota de Zhang Zhenglang, citada pelo [[Jicheng III]]: o texto de Wang Bi tem 股 no [[Hex31L3]], assim como o 《象傳》 e o 《釋文》; o manuscrito teria repetido por engano a palavra da linha anterior ("帛書涉六二爻辭而誤").
+* O Manuscrito de Xangai também escreve o mesmo caractere nas duas linhas: os editores transcrevem ![Xangai](/chinese/pict/⿱癶月-wbg.png) e leem 腓 nas duas \[[[Shangbo III]], p.175-176 do PDF].
+* No [[Hex31L5]], onde o texto recebido tem 咸其脢 ("as costas"), Mawangdui tem 股 e Xangai tem 拇 ("o dedão"). O 股 do [[Hex31L5]] também é considerado erro por Zhang.
+
+## Interpretações
+* (Zhang Zhenglang, Jicheng) No [[Hex31L2]], o caractere é uma forma de 腓 (panturrilha), com 足 indicando a parte do corpo e 肥 dando o som. No [[Hex31L3]], seria erro de cópia por 股.
+* *(Interpretação nossa, a verificar)* Como Mawangdui e Xangai têm a mesma palavra nas duas linhas, talvez não seja um erro, e o texto antigo dissesse mesmo "tocar a panturrilha" duas vezes. A sequência do hexagrama sobe pelo corpo (dedão, panturrilha, coxa, costas, rosto), e 股 no texto recebido pode ter sido uma correção posterior para manter essa ordem.

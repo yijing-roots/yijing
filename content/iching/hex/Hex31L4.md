@@ -10,6 +10,8 @@ zhouyi: # judgement
     sh: |
       九四貞吉亡𢘓憧…
       …志
+    mw: 九四貞吉[[悔-mw]]亡童＝往來傰從壐思乚
+    sh2: 九四貞吉亡𢘓僮…志
 tuanzhuan: # commentary
   sources:
     re: |

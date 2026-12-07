@@ -9,6 +9,8 @@ zhouyi: # judgement
       初六，咸其拇。
     sh: |
       初六欽其拇
+    mw: 初六欽亓栂乚
+    sh2: 初六欽丌拇
 tuanzhuan: # commentary
   sources:
     re: |
