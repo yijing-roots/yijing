@@ -16,7 +16,7 @@ No [[Hex25]] (其匪正有眚, "se não for correto, haverá falta") e no [[Hex2
 
 * Na foto, os componentes parecem estar um sobre o outro (um elemento como 生 em cima e 示 embaixo), e não lado a lado; o nome ⿰礻青 só descreve a forma impressa pelos editores.
 * O caractere não existe no Unicode. O 《廣韻》, citado pelos editores, explica 眚 como "erro; desastre" (過也，災也).
-* Mawangdui e o texto recebido têm 眚 (生 + 目).
+* Mawangdui tem 省 ("examinar", 少 + 目) e o texto recebido 眚 (生 + 目): os dois com um olho embaixo.
 
 ## Interpretações
 * (Editores) Lido 眚, pelo som (生/青).
