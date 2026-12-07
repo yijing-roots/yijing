@@ -286,6 +286,7 @@ Things learned while working that are not obvious from the files:
 
 ## Pending review by the user
 Decisions and uncertain points that the user has not reviewed yet (newest first). Remove an item once the user has reviewed it.
+* ⿰土⿸尸少-sh (Hex05L2): CUHK (entry 沙) says Chu slips write 長沙 with 尾 over 少; the editors' printed 尸 may be that 尾. Not checked against the photo in detail.
 * 𫏡-sh (Hex27L1, strip 24): the CUHK Lexis (entry 豫) quotes this strip as 豫 (象 + 予, read 舍), not the editors' 𫏡 (𧾷 + 象). On the photo the left part is 八 over two circles (呂), which CUHK says is a form of 予, as on the 蔡侯鐘 bronze. The sh2 value and the page name still follow the editors; the user should decide whether to rename to 豫-sh.
 * 𡠦-sh (Hex31L3, Hex07L5): CUHK says the 女 under 埶/執 is, on bronzes, a deformed foot (止); the page keeps our older "woman" interpretation but now says this weakens it. 𠈇-sh: CUHK says the 說文's 古文 夙 (𠈇) is really an old 宿 (person on a mat), which fits Mawangdui's 宿.
 * 𢭃-mw (Hex27L1) had only a "TBD" stub: it was rewritten (title, column 18上, the 康熙字典 readings duǎn/dòu, and our note that Fuyang's 端 may be the same word). On the silk photo the right part does not clearly look like 豆; the transcriptions agree on 𢭃.
