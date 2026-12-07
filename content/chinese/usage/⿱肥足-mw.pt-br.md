@@ -16,8 +16,20 @@ No [[Hex31]], o texto recebido tem 咸其腓 ("tocar a panturrilha", [[Hex31L2]]
 
 * O caractere não existe no Unicode.
 * Nota de Zhang Zhenglang, citada pelo [[Jicheng III]]: o texto de Wang Bi tem 股 no [[Hex31L3]], assim como o 《象傳》 e o 《釋文》; o manuscrito teria repetido por engano a palavra da linha anterior ("帛書涉六二爻辭而誤").
-* O Manuscrito de Xangai também escreve o mesmo caractere nas duas linhas: os editores transcrevem ![Xangai](/chinese/pict/⿱癶月-wbg.png) e leem 腓 nas duas \[[[Shangbo III]], p.175-176 do PDF].
+* O Manuscrito de Xangai também escreve o mesmo caractere nas duas linhas: os editores transcrevem [[⿱癶月-sh]] ![Xangai](/chinese/pict/⿱癶月-sh-transcr-wbg.png) e leem 腓 nas duas \[[[Shangbo III]], p.175-176 do PDF].
 * No [[Hex31L5]], onde o texto recebido tem 咸其脢 ("as costas"), Mawangdui tem 股 e Xangai tem 拇 ("o dedão"). O 股 do [[Hex31L5]] também é considerado erro por Zhang.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱肥足: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. O [[Zi Tools]] não tem formas antigas de 腓.
+* 肥:
+    * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/肥-415_2_0-wbg.png) — [[Zi Tools]] 415_2_0.
+* 足:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), a perna com o pé: ![bronze](/chinese/pict/hist/足-225_1_1-wbg.png) — [[Zi Tools]] 225_1_1.
+* Segundo o [[CUHK Lexis]]:
+    * 肥 é 肉 (a carne) com 卩 (a pessoa ajoelhada): "gordo".
+    * 股: veja [[⿱癶月-sh]] (a forma original é 夃, segue 趙平安).
 
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) No [[Hex31L2]], o caractere é uma forma de 腓 (panturrilha), com 足 indicando a parte do corpo e 肥 dando o som. No [[Hex31L3]], seria erro de cópia por 股.
