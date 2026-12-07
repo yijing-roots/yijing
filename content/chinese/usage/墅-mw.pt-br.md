@@ -1,9 +1,21 @@
 ---
 title: campo aberto (manuscrito Mawangdui)
 ---
-No [[Hex02L6]], no Manuscrito Mawangdui, o [[Jicheng III]] transcreve:
+No [[Hex02L6]], no Manuscrito Mawangdui, vê-se (o alto do caractere se perdeu num dano da seda; a parte de baixo, com 土, é visível):
+
+![Manuscrito](/chinese/pict/墅-mw-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.18 do PDF, coluna 45上]
+:::
+
+O [[Jicheng III]] transcreve:
 
 ![Transcrito](/chinese/pict/墅-mw-transcr-wbg.png)
+
+::: figcaption
+[[Jicheng III]] \[p.28 do PDF]
+:::
 
 lendo-o como 野 (yě, campo aberto, terras selvagens fora da cidade), que é o caractere do texto recebido: 龍戰于野 — "dragões lutam no campo aberto".
 

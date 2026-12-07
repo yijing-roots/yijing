@@ -5,11 +5,19 @@ No [[Hex03L3]], no Manuscrito Mawangdui (coluna 27, metade inferior, último car
 
 ![Manuscrito](/chinese/pict/unk-吝-mw-original-wbg.png)
 
+::: figcaption
+[[Zhang Zhenglang]] \[p.17 do PDF, último caractere da coluna 27下]
+:::
+
 Transcrito pelo [[Jicheng III]] como
 
 ![Transcrito](/chinese/pict/unk-吝-mw-transcr-wbg.png)
 
-e por biroco (transcrição em unicode) como ![biroco](/chinese/pict/unk-吝-mw-biroco-wbg.png)
+::: figcaption
+[[Jicheng III]] \[p.24 do PDF]
+:::
+
+e por biroco (transcrição em unicode) como ![biroco](/chinese/pict/unk-吝-mw-biroco-wbg.png) \[p.3 do PDF]
 
 Na versão recebida, ele ocupa o lugar de 吝 (lìn, aflição, mesquinhez, arrependimento): 往吝 — "ir adiante: aflição".
 

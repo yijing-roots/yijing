@@ -5,11 +5,19 @@ No [[Hex01L4]], no Manuscrito Mawangdui, vê-se (o caractere é o segundo de cim
 
 ![Manuscrito](/chinese/pict/⿰魚龠-mw-original-wbg.png)
 
+::: figcaption
+[[Zhang Zhenglang]] \[p.15 do PDF, coluna 1下, 2º caractere]
+:::
+
 Transcrito como
 
 ![Transcrito](/chinese/pict/⿰魚龠-mw-transcr-wbg.png)
 
-[[Edward - Classic of Changes]] o transcreve da mesma forma: ![Shaughnessy](/chinese/pict/⿰魚龠-mw-edward-wbg.png)
+::: figcaption
+[[Jicheng III]] \[p.15 do PDF]
+:::
+
+[[Edward - Classic of Changes]] o transcreve da mesma forma: ![Shaughnessy](/chinese/pict/⿰魚龠-mw-edward-wbg.png) \[p.54 do PDF]
 
 Na versão recebida, ele toma o lugar de 躍 (yuè, saltar).
 
