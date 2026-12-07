@@ -10,7 +10,7 @@ No [[Hex31L6]] (咸其輔頰舌, "sentir nas bochechas, nas maçãs do rosto e n
 :::
 
 ## Fatos
-* Os editores do [[Shangbo III]] imprimem o caractere assim e explicam: "com 父 e com 頁". O 《集韻》 dá as formas 頫 (車 + 頁) e 𨊼 (車 + 父) para a mesma palavra; os editores concluem que é provavelmente 輔. Citam o 《釋名》: o maxilar se chama 輔車, "porque seus ossos são fortes e sustentam a boca" ([[Shangbo III]], p.178 do PDF):
+* Os editores do [[Shangbo III]] imprimem o caractere assim e explicam: "com 父 e com 頁". O 《集韻》 registra a mesma palavra escrita com 車 + 頁, e também com 車 + 父; os editores concluem que é provavelmente 輔. Citam o 《釋名》: o maxilar se chama 輔車, "porque seus ossos são fortes e sustentam a boca" ([[Shangbo III]], p.178 do PDF):
 
   ![Transcrito](/chinese/pict/⿰父頁-sh-transcr-wbg.png) — [[Shangbo III]]
 
