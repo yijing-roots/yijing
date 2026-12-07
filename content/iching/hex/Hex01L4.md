@@ -7,6 +7,7 @@ zhouyi: # judgement
   sources:
     re: 九四，或躍在淵，无咎。
     mw: 九四或[[⿰魚龠-mw]]在淵无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: 或躍在淵，進无咎也。

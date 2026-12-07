@@ -14,6 +14,7 @@ name:
     wj: 寡
     ma: |
       [[unk-char-kun]]
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -25,6 +26,7 @@ zhouyi: # judgement
       …朋東…
       …貞吉卜…
     mw: 川元亨利牝馬之貞君子有攸往先迷後得主利西南得朋東北亡朋安貞吉乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re:

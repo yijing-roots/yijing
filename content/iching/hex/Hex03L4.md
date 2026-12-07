@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: |
       六四乘馬班如求婚媾往吉无不利
     mw: 六四乘馬�如求閩厚往吉无不利
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

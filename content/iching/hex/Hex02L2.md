@@ -8,6 +8,7 @@ zhouyi: # judgement
     re: 六二：直，方，大，不習无不利。
     fu: …大不習无…
     mw: 六二直方大不習无不利乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: 六二之動，直以方也。不習无不利，地道光也。

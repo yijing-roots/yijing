@@ -7,6 +7,7 @@ zhouyi: # judgement
   sources:
     re: 九三，君子終日乾乾，夕惕若 厲，无咎。
     mw: 九三君子終日鍵＝夕沂若[[𭙿-mw]]无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: 終日乾乾，反復道也。

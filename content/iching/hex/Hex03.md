@@ -14,12 +14,14 @@ name:
     fu: 肫
     wj: 肫
     ma: 屯
+    sh2: …
 
 zhouyi: # judgement
   sources:
     re: 屯：元亨，利貞，勿用有攸往，利建侯。
     fu: …家
     mw: 屯元亨利貞勿用有攸往利律矦
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
