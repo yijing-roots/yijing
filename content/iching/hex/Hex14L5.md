@@ -9,6 +9,8 @@ zhouyi: # judgement
       六五：厥孚交如，威如；吉。
     sh: |
       六五厥孚洨如愇如吉
+    mw: 六五闕復交如委如終吉乚
+    sh2: 六五氒孚洨女𭞈女吉
 tuanzhuan: # commentary
   sources:
     re: |

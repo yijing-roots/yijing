@@ -9,6 +9,8 @@ zhouyi: # judgement
       上九：自天祐之，吉无不利。
     sh: |
       上九自天右之吉亡不 𥝢
+    mw: 尚九自天右之吉无不利
+    sh2: 上九自天右之吉亡不𥝢[[sh-solid-red]]
 tuanzhuan: # commentary
   sources:
     re: |
