@@ -11,8 +11,8 @@ zhouyi: # judgement
       六二不而穫不畜 之…
     fu: |
       …不耕獲不…
-    mw: |
-      六二，不耕，穫，不菑，餘； 利有…往。
+    mw: 六二不耕穫不菑餘乚利有�往乚
+    sh2: 六二不掙而[[⿰禾隻]]不畜之…
 tuanzhuan: # commentary
   sources:
     re: |

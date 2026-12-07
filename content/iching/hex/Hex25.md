@@ -16,6 +16,7 @@ name:
     fu: 无亡
     wj: 毋亡
     ma: 毋亡
+    sh2: 亡忘
 
 zhouyi: # judgement
   sources:
@@ -27,8 +28,8 @@ zhouyi: # judgement
     fu: |
       …无亡元亨利貞其匪𨒌有眚不利有攸往卜雨不雨不□…
       …齊不吏君不吉田魚不得
-    mw: |
-      《无孟》：元 亨，利 貞； 非正有省, 不利有攸往。
+    mw: 无孟元亨利貞非正有省不利有攸往乚
+    sh2: 亡忘元卿𥝢貞亓非[[⿺辶复]]又[[⿰礻青]]不𥝢又卣[[⿺辶生]]
 tuanzhuan: # commentary
   sources:
     re: |

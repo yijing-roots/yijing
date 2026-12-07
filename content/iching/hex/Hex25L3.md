@@ -9,8 +9,8 @@ zhouyi: # judgement
       六三：无妄之災，或繫之牛，行人之得，邑人之災。
     sh: |
       …人之𠭁邑人之
-    mw: |
-      六三，无…，或毄…之得，邑人之兹。
+    mw: 六三无…或擊…之得邑人之茲乚
+    sh2: …人之𠭁邑人之[[⿱才火]]
 tuanzhuan: # commentary
   sources:
     re:

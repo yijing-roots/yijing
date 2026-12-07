@@ -11,8 +11,8 @@ zhouyi: # judgement
       初九亡忘吉
     fu: |
       初九无亡往吉卜田魚得而…
-    mw: |
-      初九，无孟，往 吉。
+    mw: 初九无孟往吉乚
+    sh2: 初九亡忘吉
 tuanzhuan: # commentary
   sources:
     re: |

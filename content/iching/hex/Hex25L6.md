@@ -9,8 +9,8 @@ zhouyi: # judgement
       上九：无妄，行有眚，无攸利。
     sh: |
       上九亡忘行有亡卣𥝢 [[sh-solid-black]]
-    mw: |
-      尚九，无孟之行，有省，无攸利。
+    mw: 尚九无孟之行有省无攸利
+    sh2: 上九亡忘行又[[⿰礻青]]亡卣𥝢[[sh-solid-black]]
 tuanzhuan: # commentary
   sources:
     re: |
