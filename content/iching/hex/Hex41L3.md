@@ -8,8 +8,8 @@ zhouyi: # judgement
     re: |
       六三：三人行，則損一人；
       一人行，則得其友。
-    mw: |
-      六三，三人行，則損一人；一人行，則得亓友。
+    mw: 六三＝人行則損一＝人＝行則得亓友乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

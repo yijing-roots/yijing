@@ -9,8 +9,8 @@ zhouyi: # judgement
       六四：損其疾，使遄有喜，无咎。
     fu: |
       …四損其…
-    mw: |
-      六四，損亓疾，事端有喜，无咎。
+    mw: 六四損亓疾事端有喜无咎
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
