@@ -9,8 +9,8 @@ zhouyi: # judgement
       上九：同人于郊，无悔。
     fu: |
       …九同人于鄗无𠧩卜居官法免…
-    mw: |
-      尚九，同人于茭，无[[悔-mw]]。
+    mw: 尚九同人于茭无[[悔-mw]]
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

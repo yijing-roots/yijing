@@ -10,8 +10,8 @@ zhouyi: # judgement
     fu: |
       …三伏戎于…興卜有罪者兇…
       …戰斲遆強不得志卜病者不死乃𤵸
-    mw: |
-      九三，服容…莽，登亓高…，三歲不興。
+    mw: 九三服容�莽登亓高�三歲不興
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,8 +10,8 @@ zhouyi: # judgement
       大師克相遇。
     fu: |
       九五同…人先號…後笑大師…相卜𣪠囚…
-    mw: |
-      九五，同人先號桃 後芺，大師克相遇。
+    mw: 九五同人先號桃後芺大師克相遇乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
