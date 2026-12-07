@@ -1,16 +1,41 @@
 ---
-title: TBD (manuscrito Mawangdui)
+title: 𢭃 por 朵 (manuscrito de Mawangdui)
 ---
-No [[Hex27L1]], no Manuscrito Mawangdui, vê-se:
+No [[Hex27L1]] (觀我朵頤, "olhar o meu queixo que mastiga"), onde o texto recebido tem 朵 ("pender, mexer-se"), o Manuscrito de Mawangdui escreve 𢭃: 扌 (a mão) ao lado de 豆 (um vaso de comida com pé):
 
 ![Manuscrito](/chinese/pict/𢭃-mw-original-wbg.png)
 
-Transcrito como
+::: figcaption
+[[Zhang Zhenglang]] \[p.16 do PDF, coluna 18上, [[Hex27L1]], após 初九舍而…我]
+:::
 
-![Transcrito](/chinese/pict/𢭃-mw-transcr-wbg.png)
+## Fatos
+* [[Jicheng III]] imprime 𢭃 (U+22B43, ⿰扌豆) e o lê como 朵 (𢭃(朵)), sem nota ([[Jicheng III]], p.21 do PDF):
 
-[[Edward - Classic of Changes]] identifica esse caractere como ![Shaughnessy](/chinese/pict/𢭃-mw-edward-wbg.png)
+  ![Transcrito](/chinese/pict/𢭃-mw-transcr-wbg.png) — [[Jicheng III]]
 
-No recebido, este caractere é escrito como 朵.
+* [[Edward - Classic of Changes]] identifica o caractere assim:
 
-É difícil de identificar o componente 豆 na seda. No entanto, parece ser consenso que este é o caractere à direita - [[Jicheng III]]\[p.21] reconhece esse caractere como 𢭃.
+  ![Shaughnessy](/chinese/pict/𢭃-mw-edward-wbg.png) — [[Edward - Classic of Changes]]
+
+* Na foto, a mão (扌) é clara, mas é difícil reconhecer o 豆 da direita. As transcrições concordam em 𢭃.
+* O 康熙字典 dá duas leituras para 𢭃: pelo 唐韻, duǎn, "o mesmo que 短" ("curto"); pelo 集韻, dòu, "quatro punhados (匊) são um 𢭃".
+* Outras versões desta linha: o Manuscrito de Xangai tem [[𢼸-sh]] (que os editores leem 微); o manuscrito de Fuyang tem 端 antes de 頤; o texto recebido, 朵.
+* 𢭃 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𢭃: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 豆 (a parte da direita):
+    * Ossos oraculares (dinastia Shang, grupo 歷組; a data desse grupo é discutida, c. 1200-1100 AEC), um vaso alto com pé: ![ossos oraculares](/chinese/pict/hist/豆-319_4_0-wbg.png) — [[Zi Tools]] 319_4_0.
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/豆-576_2_2-wbg.png) — [[Zi Tools]] 576_2_2.
+* 朵: o [[Zi Tools]] só tem formas de Qin em diante (嶽麓書院).
+* Segundo o [[CUHK Lexis]]:
+    * 豆 é um vaso de comida alto, com pé, para conservas e carne em pasta. O traço de cima é a tampa, o meio é o corpo do vaso, embaixo ficam o pé e a base. O [[Shuowen Jiezi]] diz "古食肉器也" ("antigo vaso para comer carne").
+    * Os vasos 豆 aparecem em Shang e são comuns nas Primaveras e Outonos e nos Reinos Combatentes; eram de barro, de madeira ou de bronze, e serviam também nos ritos. Só depois 豆 foi emprestado para "feijão".
+
+## Interpretações
+* (Jicheng) Usado por 朵, pelo som.
+* *(Interpretação nossa, a verificar)* A mão junto do vaso de comida (豆): pegar comida. A linha fala de quem deixa a sua tartaruga sagrada para olhar o outro comer (觀我朵頤): na seda, o desenho mostra a mão que leva o alimento à boca.
+* *(Interpretação nossa, a verificar)* O 康熙字典 dá a 𢭃 o som de 短, e o manuscrito de Fuyang tem 端, de som próximo: Mawangdui e Fuyang podem estar escrevendo a mesma palavra.
