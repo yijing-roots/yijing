@@ -15,13 +15,14 @@ name:
     mw: 歸妹
     wj: 歸妹
     ma: 歸妹
+    sh2: …
 
 zhouyi: # judgement
   sources:
     re: |
       歸妹：征凶，无攸利。
-    mw: |
-      《歸妹》：正凶，无攸利。
+    mw: 歸妹正凶无攸利乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

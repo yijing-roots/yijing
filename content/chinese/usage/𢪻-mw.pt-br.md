@@ -1,7 +1,7 @@
 ---
 title: 𢪻 (拯) por 承 (manuscrito de Mawangdui)
 ---
-Onde o texto recebido tem 承 ("receber, sustentar, continuar"), o Manuscrito de Mawangdui escreve sempre 𢪻: 氶 sobre 手 (mão). Aparece no [[Hex12L2]] (包承), no [[Hex32L3]] (或承之羞) e no [[Hex07L6]] (開國承家):
+Onde o texto recebido tem 承 ("receber, sustentar, continuar"), o Manuscrito de Mawangdui escreve sempre 𢪻: 氶 sobre 手 (mão). Aparece no [[Hex12L2]] (包承), no [[Hex32L3]] (或承之羞), no [[Hex07L6]] (開國承家) e no [[Hex54L6]] (女承筐):
 
 ![Manuscrito](/chinese/pict/𢪻-mw-original-wbg.png)
 
@@ -19,6 +19,12 @@ Onde o texto recebido tem 承 ("receber, sustentar, continuar"), o Manuscrito de
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.21 do PDF, coluna 50下, [[Hex07L6]], após 尚六大人君有命啟國]
+:::
+
+![Manuscrito](/chinese/pict/𢪻-mw-original-4-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.18 do PDF, coluna 38上, [[Hex54L6]], após 朢吉乚尚六女]
 :::
 
 ## Fatos
