@@ -19,6 +19,18 @@ No [[Hex48L4]] (井甃, "revestir o poço de tijolos"), onde o texto recebido te
 * O Manuscrito de Mawangdui tem [[𣐹-mw]] (lido 椒, 甃).
 * O nome ⿰鼠膚 só descreve a forma impressa; não existe no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰鼠膚: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. O [[Zi Tools]] não tem formas antigas de 甃, e de 扶 só a partir de Qin.
+* 鼠:
+    * Manuscrito de seda de Chu (楚帛書, de 子彈庫, c. 300 AEC), com os dentes em destaque: ![manuscrito de seda de Chu](/chinese/pict/hist/鼠-867_4_0-wbg.png) — [[Zi Tools]] 867_4_0. Mais formas em [[⿰鼠瓜-sh]].
+* 膚:
+    * Tiras de bambu de Chu (上博, c. 300 AEC), 虍 sobre 肉: ![tiras de Chu](/chinese/pict/hist/膚-406_9_0-wbg.png) — [[Zi Tools]] 406_9_0 (classificado sob 臚).
+* Segundo o [[CUHK Lexis]]:
+    * 膚 é 肉 (a carne) com 虍 (de 虎, o tigre) dando o som: "a pele". Nas tiras: "夫山，石以為膚，木以為民" ("a montanha tem as pedras por pele e as árvores por povo", 上博 《魯邦大旱》). É uma variante de 臚.
+    * 鼠: veja [[⿰鼠瓜-sh]]. Nas escritas de Chu, 鼠 também aparece como a parte do animal em outros caracteres (como no 狐 de 包山).
+
 ## Interpretações
 * (Editores) Lido 扶, "proteger, consertar".
 * *(Interpretação nossa, a verificar)* O rato (鼠) cava buracos nas paredes do poço, e a pele (膚) é o que cobre: o desenho pode juntar o estrago (o rato) e o conserto (cobrir as paredes), que é o que o revestimento de tijolos (甃) faz.
