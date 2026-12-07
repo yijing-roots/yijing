@@ -27,7 +27,7 @@ zhouyi: # judgement
     fu: |
       …吉有攸往…
     mw: 解利西南无所往亓來復吉乚有攸往宿吉乚
-    sh2: 繲[[sh-outer-black]]𥝢西南亡所[[𨓏-sh]]丌[[⿱來土-sh]][[⿺辶复]]吉又卣[[𨓏-sh]][[𠈇-sh]]吉
+    sh2: 繲[[sh-outer-black]]𥝢西南亡所[[𨓏-sh]]丌[[⿱來土-sh]][[⿺辶复-sh]]吉又卣[[𨓏-sh]][[𠈇-sh]]吉
 tuanzhuan: # commentary
   sources:
     re: |
