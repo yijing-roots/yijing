@@ -9,6 +9,8 @@ zhouyi: # judgement
       六二：噬膚滅鼻，无咎。
     fu: |
       六二筮膚威…
+    mw: 六二筮膚滅鼻无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

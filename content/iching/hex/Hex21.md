@@ -15,6 +15,7 @@ name:
     mw: 筮嗑
     fu: 筮閘
     wj: 筮
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -22,6 +23,8 @@ zhouyi: # judgement
       噬嗑：亨。利用獄。
     fu: |
       筮閘亨利用獄訟者…
+    mw: …利用獄乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

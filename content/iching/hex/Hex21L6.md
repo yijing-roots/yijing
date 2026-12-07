@@ -9,6 +9,8 @@ zhouyi: # judgement
       上九：何校滅耳，凶。
     fu: |
       …何校威耳…
+    mw: 尚九荷校滅耳兇
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
