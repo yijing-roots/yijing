@@ -19,6 +19,18 @@ No [[Hex26L6]], onde o texto recebido tem 何天之衢 ("carregar a encruzilhada
 * Nas outras fontes: Mawangdui tem 何天之瞿 ([[Hex26L6]]), e o texto recebido tem 何天之衢.
 * No mesmo verso, Xangai escreve 何 como ⿰力可 (力 + 可). Os editores dizem que é composto de 力 com o som de 可, que aparece também nas tiras de 包山, e que seria 抲, que o 《集韻》 liga a 荷 ("carregar").
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* O [[Zi Tools]] e o [[CUHK Lexis]] não têm esta forma. O [[Zi Tools]] não tem formas antigas de 衢.
+* 瞿 (o caractere de Mawangdui):
+    * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC), dois olhos sobre um pássaro: ![tiras de Chu](/chinese/pict/hist/瞿-372_3_0-wbg.png) — [[Zi Tools]] 372_3_0.
+* 斤:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), o machado de cabo curvo: ![bronze](/chinese/pict/hist/斤-1980_1_0-wbg.png) — [[Zi Tools]] 1980_1_0.
+* Segundo o [[CUHK Lexis]]:
+    * 瞿 é 䀠 (dois olhos arregalados, que também dão o som) com 隹 (o pássaro): o olhar atento do gavião; daí "assustar-se" (depois 懼). Nas tiras de Chu, 瞿 é usado por 懼 ("o medo"). O [[CUHK Lexis]] não menciona 瞿 como arma.
+    * 斤 é o machado de cabo curvo, com a lâmina atravessada ao cabo (como uma enxó); os caracteres com 斤 (析, 折, 斫) guardam o sentido de cortar.
+
 ## Interpretações
 * (Texto recebido, tradicional) 衢 = encruzilhada, uma rua aberta em todas as direções; 何天之衢 = "que (amplo) caminho do céu!", ou "carregar o caminho do céu", um caminho livre.
 * (Editores do [[Shangbo III]], com dúvida) Uma arma, como o 瞿 do 《書·顧命》. Lido junto com ⿰力可 (= 荷, "carregar no ombro"), o verso diria "carregar a arma *qú* do céu".
