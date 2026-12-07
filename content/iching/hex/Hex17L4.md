@@ -13,7 +13,7 @@ zhouyi: # judgement
     fu: |
       …罪
     mw: 九四隋有獲貞凶有復在道巳眀何咎乚
-    sh2: 九四[[unk-char-sui-2]]又[[⿱隹𠬪-sh]]貞工又孚才道已明可咎
+    sh2: 九四[[陸-sh]]又[[⿱隹𠬪-sh]]貞工又孚才道已明可咎
 tuanzhuan: # commentary
   sources:
     re: |
