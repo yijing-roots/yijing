@@ -17,6 +17,15 @@ No [[Hex31L2]] (咸其腓, "sentir na barriga da perna") e no [[Hex31L3]], onde 
 * O mesmo caractere aparece nas duas linhas, onde o texto recebido tem palavras diferentes: 腓 no [[Hex31L2]] e 股 no [[Hex31L3]]. Mawangdui escreve as duas com o mesmo caractere, [[⿱肥足-mw]].
 * O caractere não existe no Unicode; a foto confirma 癶 em cima e 月 embaixo.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱癶月: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. O [[Zi Tools]] não tem formas antigas de 癶 nem de 腓, e de 股 só a partir de Han.
+* 腓:
+    * Clássicos em pedra de 熹平 (熹平石經, 175-183 EC), 月 com 非: ![clássicos em pedra](/chinese/pict/hist/腓-37_25-wbg.png) — [[Zi Tools]] 37_25. Não sabemos se é deste trecho do Yi.
+* Segundo o [[CUHK Lexis]]:
+    * 股: a forma original é 夃; depois ela se confundiu com 殳 e ganhou 肉: "a coxa" (segue 趙平安).
+
 ## Interpretações
 * (Editores) Provavelmente 腓, "a panturrilha"; ou 臀, ou 股.
 * *(Interpretação nossa, a verificar)* 癶 são dois pés, o passo; 月 marca uma parte do corpo. O desenho seria "a parte do corpo que faz andar", a perna. O [[Hex31]] (咸, "o sentir") sobe pelo corpo, linha a linha: o dedão do pé (拇), a perna, a coxa, as costas, até as bochechas e a língua; nos dois manuscritos, as duas linhas do meio usam a mesma palavra para a perna.
