@@ -15,6 +15,8 @@ name:
     mw: 恆
     wj: 恒我
     ma: 恆
+    sh2: |
+      [[𠄨]]
 
 zhouyi: # judgement
   sources:
@@ -22,6 +24,9 @@ zhouyi: # judgement
       恆：亨，无咎，利貞，利有攸往。
     sh: |
        [[sh-outer-black]] 鄉 𥝢貞亡咎
+    mw: 恆亨无咎利貞利有攸往乚
+    sh2: |
+      [[𠄨]][[sh-outer-black]]卿𥝢貞亡咎
 tuanzhuan: # commentary
   sources:
     re: |
