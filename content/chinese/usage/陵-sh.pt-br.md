@@ -22,7 +22,7 @@ No [[Hex17L4]], a mesma palavra é escrita sem o 又: veja [[陸-sh]].
 
   ![Transcrito](/chinese/pict/陵-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.163 do PDF): "陵 — o texto em bambu às vezes omite o 又 e escreve 陸 (veja abaixo); o caractere também aparece nos bambus de Guodian (《唐虞之道》) e não está no 《說文》". Em seguida a nota cita quem o explique como forma abreviada de outro caractere (essa parte ainda deve ser conferida no original), e diz que se lê 隨; o bambu de Fuyang (阜陽漢簡) tem 隋, como o Manuscrito de Mawangdui.
+* Na nota ([[Shangbo III]], p.163 do PDF): "陵 — o texto em bambu às vezes omite o 又 e escreve 陸 (veja abaixo); o caractere também aparece nos bambus de Guodian (《唐虞之道》) e não está no 《說文》". Em seguida: "alguns o explicam como a forma abreviada de um caractere com 差 sobre 土 (或以爲从…省); suspeitamos que seja o mesmo caractere que 隓; ou se lê 隨" (conferido no original); o bambu de Fuyang (阜陽漢簡) tem 隋, como o Manuscrito de Mawangdui.
 * [[Unearthing the Changes]] desenha este caractere como [[unk-char-sui-2]], com a mesma forma.
 * A forma impressa, 陵, coincide com o caractere comum 陵 ("colina, túmulo"), mas aqui ela só descreve o desenho; a leitura é 隨.
 
