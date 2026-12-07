@@ -17,6 +17,7 @@ No [[Hex59L3]] e no [[Hex52L4]] (渙其躬, "dispersa o seu próprio corpo"), on
 * 竆 é 穴 sobre 躳 (身 + 呂), forma antiga de 窮 ("esgotar, o fim"); 躳 é forma antiga de 躬. Aqui o lugar de 呂 é ocupado por uma forma como 巳.
 * A mesma forma aparece no [[Hex52L4]] (大四根亓⿱穴⿰身巳), onde o texto recebido tem 身 (艮其身); ali também o [[Jicheng III]] a explica como 竆 / 窮, lido como 躬.
 * O Manuscrito de Xangai tem 躳 neste lugar.
+* A mesma forma também no [[Hex04L3]] (不有躬 no texto recebido; ali a seda está danificada). Para a leitura ⿰身宮 de [[Edward - Classic of Changes]], veja [[⿰身宮-mw]].
 * O nome ⿱穴⿰身巳 só descreve a forma impressa; não o encontramos no Unicode.
 
 ### Formas antigas
