@@ -18,6 +18,19 @@ No [[Hex38L4]] e no [[Hex38L6]] (睽孤, "separado e sozinho"), onde o texto rec
 * Mawangdui escreve 乖苽 no lugar de 睽孤: 乖 no nome do hexagrama, e 苽 (艹 + 瓜) por 孤.
 * 孤, 苽 e 𠇗 têm todos 瓜 como componente.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𠇗 e 孤: o [[Zi Tools]] não tem formas antigas de 𠇗, e o [[CUHK Lexis]] não o tem.
+* 瓜:
+    * Bronze (Reinos Combatentes, período médio, c. 400-300 AEC), a cabaça pendurada no pé: ![bronze](/chinese/pict/hist/瓜-979_3_0-wbg.png) — [[Zi Tools]] 979_3_0. É a forma mais antiga do [[Zi Tools]].
+* 乖: o [[Zi Tools]] só tem formas de Han (張家山).
+* Segundo o [[CUHK Lexis]]:
+    * 瓜 desenha um fruto (uma cabaça ou um melão) pendurado na rama: "fora, a rama; dentro, o fruto" (徐鍇).
+    * Nos bronzes, 瓜 já era usado por 孤: no 子犯編鐘 (c. 632 AEC), "滅厥瓜(孤)" é "matou o seu comandante" (segue 裘錫圭); e por 狐, no sobrenome 令狐 (veja [[𧲲-mw]]).
+* O [[Shuowen Jiezi]] explica 瓜 como "蓏也。象形" ("fruto de rama; é um desenho"), e 乖 como "戾也" ("contrário, torto").
+
 ## Interpretações
+* ([[CUHK Lexis]]) Nos bronzes, 瓜 sozinho já era usado por 孤: a leitura dos editores tem paralelo antigo.
 * (Editores) 𠇗 por 孤 (pelo som, com 瓜), ou no sentido de 乖, "afastado, em desacordo".
 * *(Interpretação nossa, a verificar)* O desenho é uma pessoa e uma cabaça: uma cabaça pendurada sozinha no pé, separada do resto. No [[Hex38]] (睽, "oposição, olhar de lados diferentes"), a pessoa 𠇗 é ao mesmo tempo a "sozinha" (孤) e a "em desacordo" (乖); o manuscrito permite as duas leituras.
