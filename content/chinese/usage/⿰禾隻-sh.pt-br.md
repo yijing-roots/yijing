@@ -6,7 +6,7 @@ No [[Hex25L2]] (不耕穫, "colher sem ter arado"), o Manuscrito de Xangai escre
 ![Manuscrito](/chinese/pict/⿰禾隻-sh-original.png)
 
 ::: figcaption
-[[Shangbo III]] \[p.36 do PDF, tira 20, 4º pedaço, no [[Hex25L2]], após 六二不掙而]
+[[Shangbo III]] \[p.36 do PDF, tira 20, 4º pedaço, no [[Hex25L2]], após 六二不⿰井爭而]
 :::
 
 ## Fatos
@@ -15,8 +15,20 @@ No [[Hex25L2]] (不耕穫, "colher sem ter arado"), o Manuscrito de Xangai escre
   ![Transcrito](/chinese/pict/⿰禾隻-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * O 穫 moderno tem 蒦 à direita; o manuscrito tem 隻, que os editores explicam (no [[Hex17L4]]) como a forma original de 獲, "capturar" (ver [[⿱隹𠬪-sh]]).
-* Na mesma linha, o manuscrito tem 不掙而穫 ("não ara e colhe"), onde o texto recebido tem 不耕穫; os editores leem 掙 como 耕 ("arar").
+* Na mesma linha, o manuscrito tem 不[[⿰井爭-sh]]而穫, onde o texto recebido tem 不耕穫; os editores leem ⿰井爭 como 耕 ("arar").
 * O caractere não existe no Unicode. Mawangdui e o texto recebido têm 穫 (Mawangdui escreve 不耕穫).
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰禾隻: o [[Zi Tools]] não tem esta forma.
+* 隻:
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), a mão que segura um pássaro: ![bronze](/chinese/pict/hist/隻-438_0_1-wbg.png) — [[Zi Tools]] 438_0_1. Mais formas em [[⿱隹𠬪-sh]].
+* 穫:
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC), 禾 com 蒦: ![tiras de Qin](/chinese/pict/hist/穫-211_5_0-wbg.png) — [[Zi Tools]] 211_5_0.
+* Segundo o [[CUHK Lexis]]:
+    * 隻 é a mão (又) que segura um pássaro (隹): "capturar", a forma original de 獲. O sentido "um (pássaro)" do [[Shuowen Jiezi]] é emprestado.
+    * 穫: nos bronzes dos Reinos Combatentes, 禾 com 戈 (a alabarda): cortar o cereal (segue 董珊 e 陳劍); no selo, 禾 com 蒦 dando o som. **O [[CUHK Lexis]] cita esta tira (tira 20, "不⿰井爭（耕）而穫")**.
 
 ## Interpretações
 * (Editores) É 穫, "colher".
