@@ -26,7 +26,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 何組, c. 1190-1100 AEC), o sol embaixo de uma pessoa: ![ossos oraculares](/chinese/pict/hist/昏-420_4_0-wbg.png) — [[Zi Tools]] 420_4_0.
     * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/昏-646_10_0-wbg.png) — [[Zi Tools]] 646_10_0.
 * 夢:
-    * Tiras de bambu de Chu (子彈庫, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/夢-663_0_0-wbg.png) — [[Zi Tools]] 663_0_0.
+    * Manuscrito de seda de Chu (楚帛書, de 子彈庫, c. 300 AEC): ![manuscrito de seda de Chu](/chinese/pict/hist/夢-663_0_0-wbg.png) — [[Zi Tools]] 663_0_0.
 * Segundo o [[CUHK Lexis]]:
     * 昏 é 日 (o sol) com 氏 (de 氐, "baixo"): o sol que se põe, a hora depois do pôr do sol (segue 郭沫若 e 姚孝遂). Nos ossos: "旦至于昏不雨", "da manhã ao 昏 não chove". **A partir do meio de Zhou do Oeste, 昏 e 婚 se trocam com 聞**: o casamento é escrito com 聞. Nas tiras de Chu, 昏 é usado por 聞 e por 問. Na seda de Han, 昏 é escrito com 民 (que dá o som).
     * 夢: nos ossos, 爿 (a cama) com uma figura de olhos e sobrancelhas em movimento: o sonhador (segue 謝明文). Nos bronzes, com 夕 (a noite). Nos Reinos Combatentes, a parte de cima de 夢 se confunde com a de 蔑.
