@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：震來虩虩，後笑言啞啞，吉。
+    mw: 初九辰來朔＝後芺言亞＝吉
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
