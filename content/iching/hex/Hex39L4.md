@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       六四訐連
     mw: …往䞿來連乚
-    sh2: 六四[[⿺辶生]]訐[[⿱來土]]連
+    sh2: 六四[[𨓏-sh]]訐[[⿱來土-sh]]連
 tuanzhuan: # commentary
   sources:
     re: |
