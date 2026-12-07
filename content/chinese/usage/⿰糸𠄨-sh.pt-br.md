@@ -19,6 +19,18 @@ No [[Hex32L3]] (不恆其德, "não manter constante a sua virtude") e no [[Hex3
 * No mesmo hexagrama, o nome e o 恆 das linhas 1 e 6 são escritos só [[𠄨-sh]], sem 糸.
 * Aparece em: [[Hex32L3]] e [[Hex32L5]].
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰糸𠄨 e 緪: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não os tem.
+* 𠄨 (a parte da direita):
+    * Tiras de bambu de Chu (上博, c. 300 AEC), 外 entre dois traços: ![tiras de Chu](/chinese/pict/hist/𠄨-1123_10_0-wbg.png) — [[Zi Tools]] 1123_10_0. Mais formas em [[𠄨-sh]].
+* 糸:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), uma meada de fio: ![bronze](/chinese/pict/hist/糸-1791_3_1-wbg.png) — [[Zi Tools]] 1791_3_1.
+* Segundo o [[CUHK Lexis]]:
+    * 恆 é 心 com 亙; 亙 desenha a lua incompleta: como a lua passa a maior parte do tempo incompleta, ela é o "constante" (segue 徐灝). **O [[Shuowen Jiezi]] dá 𠄨 como a forma antiga de 恆, "com 月", e cita o mesmo verso que os editores: "如月之恒"**. Nas tiras de 郭店, 亙 tem 外 no lugar de 月, igual à forma antiga do [[Shuowen Jiezi]].
+    * 糸 desenha uma meada de fio; nas formas mais antigas, 糸 e 絲 eram o mesmo caractere (segue 裘錫圭).
+
 ## Interpretações
 * (Editores) É 緪, usado por 恆.
 * *(Shaughnessy)* Lido como 緪, "corda esticada, tensa".
