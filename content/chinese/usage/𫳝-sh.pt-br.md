@@ -19,6 +19,18 @@ No julgamento do [[Hex45]] (王假有廟, "o rei vai ao templo dos ancestrais"),
 * O Manuscrito de Mawangdui e o texto recebido têm 廟.
 * 𫳝 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𫳝:
+    * Tiras de bambu de Chu (上博, c. 300 AEC), 宀 sobre 苗: ![tiras de Chu](/chinese/pict/hist/𫳝-821_3_2-wbg.png) — [[Zi Tools]] 821_3_2, classificado sob 廟. O [[Zi Tools]] tem também formas de 新蔡 e 郭店.
+* 廟:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), 广 com 朝: ![bronze](/chinese/pict/hist/廟-1349_3_0-wbg.png) — [[Zi Tools]] 1349_3_0.
+* Segundo o [[CUHK Lexis]]:
+    * 廟 é a casa onde se guardam as tabuletas dos ancestrais e se fazem os sacrifícios. O 《釋名》: "廟，貌也。先祖形貌所在也" ("廟 é 'aparência': onde está a aparência dos ancestrais").
+    * Nos bronzes de Zhou do Oeste, 廟 é 广 (ou 宀) com 朝; nos bronzes dos Reinos Combatentes, 广 com 苗 dando o som, como a forma antiga do [[Shuowen Jiezi]] (庿). **Nas tiras de 上博, 廟 é 宀 com 苗**, uma variante de 庿: é a forma desta tira.
+    * 朝 ("corte; manhã") e 廟 têm sentidos ligados: "antigamente os ritos e as decisões se faziam no templo" (《說文通訓定聲》), e 廟堂 é também "a corte".
+
 ## Interpretações
 * (Editores) Forma de 廟 (庿), com 苗 dando o som.
 * *(Interpretação nossa, a verificar)* O templo como a casa (宀) dos brotos (苗): os descendentes que nascem da linhagem dos ancestrais. O 徐鍇 citado pelos editores explica 廟 como o lugar onde se imagina a aparência (貌) dos ancestrais.
