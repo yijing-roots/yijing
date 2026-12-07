@@ -39,7 +39,24 @@ Onde o texto recebido tem 承 ("receber, sustentar, continuar"), o Manuscrito de
 * O Manuscrito de Xangai escreve 丞 nos mesmos lugares (no [[Hex07L6]] e no [[Hex32L3]]; o [[Hex12]] se perdeu).
 * 𢪻 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 丞:
+    * Ossos oraculares (dinastia Shang, grupo 賓組): ![ossos oraculares](/chinese/pict/hist/丞-162_3_0-wbg.png) — [[Zi Tools]] 162_3_0. O [[CUHK Lexis]] mostra a mesma forma no 甲骨文合集 2279正.
+    * Bronze (fim dos Reinos Combatentes): ![bronze](/chinese/pict/hist/丞-287_0_1-wbg.png) — [[Zi Tools]] 287_0_1. O [[CUHK Lexis]] traz 16 exemplos em bronzes de Qin dessa época (por exemplo o 商鞅量, CHANT 10372).
+    * Tiras de bambu de Qin (睡虎地): ![tiras de Qin](/chinese/pict/hist/丞-72_4_2-wbg.png) — [[Zi Tools]] 72_4_2; no [[CUHK Lexis]], 睡虎地秦簡 (語書 13 e outras).
+* 承:
+    * Ossos oraculares (Shang, grupo 賓組): ![ossos oraculares](/chinese/pict/hist/承-702_4_1-wbg.png) — [[Zi Tools]] 702_4_1; no [[CUHK Lexis]], 合集 9175.
+    * Bronze (fim dos Reinos Combatentes): ![bronze](/chinese/pict/hist/承-1603_5_1-wbg.png) — [[Zi Tools]] 1603_5_1; no [[CUHK Lexis]], o 中山王圓壺 (CHANT 9734), onde 承 é usado por 蒸 ("sacrifício de inverno").
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e bronzes, 丞 tem 廾 (duas mãos), 卩 (uma pessoa ajoelhada) e 凵 (um buraco): alguém que, de cima, tira com as duas mãos uma pessoa caída num buraco. 丞 é a forma original de 拯 e 抍 ("salvar").
+    * 承 não tem 凵: as mãos estão embaixo e erguem a pessoa ("carregar, sustentar"; cita 許慎, 孫海波, 李孝定 e 沈培).
+    * Nos textos dos Reinos Combatentes, as pernas de 卩 e o 凵 viraram 山; por isso o [[Shuowen Jiezi]] explica 丞 com 山 ("翊也。从𠬞从卪从山，山高奉承之義").
+    * Quando 丞 passou a ser usado no título 丞相 ("ministro"), acrescentou-se mais uma mão (扌) para escrever "salvar": 拯.
+
 ## Interpretações
 * (Jicheng) Forma de 拯, usada por 承.
-* Nas formas antigas (ossos oraculares), 丞 desenha duas mãos tirando uma pessoa de um buraco (凵), e por isso é visto como a forma original de 拯; 承 desenha mãos que erguem uma pessoa ajoelhada. *(a verificar nas fontes de formas históricas)*
+* ([[CUHK Lexis]]) 丞 desenha duas mãos tirando uma pessoa de um buraco (凵), e é a forma original de 拯; 承 desenha mãos que erguem uma pessoa ajoelhada (veja as formas antigas acima).
+* *(Interpretação nossa, a verificar)* 𢪻 de Mawangdui tem a mão (手) embaixo de 氶: o mesmo caminho de 拯, que juntou mais uma mão ao desenho de 丞. O escriba de Mawangdui escreve 承 com a imagem de "salvar", e o de Xangai com 丞, a forma mais antiga dessa imagem.
 * *(Interpretação nossa, a verificar)* Os três manuscritos guardam a mesma imagem de levantar alguém com as mãos. No [[Hex07L6]], 承家 seria "erguer, sustentar a casa" (receber um feudo); no [[Hex12L2]], 包承 é "envolver e sustentar"; no [[Hex32L3]], 或承之羞 é "talvez receber (carregar) a vergonha".
