@@ -21,6 +21,16 @@ No [[Hex45L6]] (齎咨涕洟, "suspiros e lamentos, lágrimas e ranho"), onde o 
 * O caractere anterior, 栥 (lido 齎), também é uma variante pelo som. O Manuscrito de Xangai perdeu esta linha.
 * O nome 𭭇 (U+2DB47, ⿰朿欠) só descreve a forma impressa; nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𭭇: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 欠:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma pessoa ajoelhada com a boca aberta: ![ossos oraculares](/chinese/pict/hist/欠-537_4_1-wbg.png) — [[Zi Tools]] 537_4_1.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos, 欠 desenha uma pessoa de boca aberta, soltando o ar. No selo, a boca aberta virou 彡, e por isso o [[Shuowen Jiezi]] explica: "張口气悟也。象气从人上出之形" ("abrir a boca e soltar o ar; desenha o ar saindo de cima da pessoa").
+    * Daí "bocejar" ("君子欠伸", "o nobre boceja e se espreguiça", no 《儀禮》) e, mais tarde, "faltar, dever".
+
 ## Interpretações
 * (Jicheng, 于豪亮) Usado por 咨, pelo som de 𠂔 (ou de 次).
 * *(Interpretação nossa, a verificar)* 欠 desenha a pessoa de boca aberta, como em 次 (com as gotas de saliva) e em 咨: o desenho é o do suspiro e do lamento, o que combina com as lágrimas (涕) da mesma linha.
