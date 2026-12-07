@@ -9,7 +9,7 @@ zhouyi: # judgement
       九五：大蹇朋來。
     sh: |
       九五大訐不
-    mw: 九五大䞿[[⿰亻匈]]來
+    mw: 九五大䞿[[⿰亻匈-mw]]來
     sh2: 九五大訐不[[⿰木⿺辶來-sh]]
 tuanzhuan: # commentary
   sources:

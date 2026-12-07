@@ -15,7 +15,7 @@ No [[Hex39L5]] (大蹇朋來, "grande dificuldade; os amigos vêm"), o Manuscrit
   ![Transcrito](/chinese/pict/⿰木⿺辶來-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Nas outras linhas do [[Hex39]], 來 é escrito [[⿱來土-sh]]. Aqui, o manuscrito tem 不 onde o texto recebido tem 朋 ("amigos"): 大訐不來.
-* O caractere não existe no Unicode. Mawangdui tem 來 (com [[⿰亻匈]] no lugar de 朋), e o texto recebido 朋來.
+* O caractere não existe no Unicode. Mawangdui tem 來 (com [[⿰亻匈-mw]] no lugar de 朋), e o texto recebido 朋來.
 
 ## Interpretações
 * (Editores) É 來, "vir".
