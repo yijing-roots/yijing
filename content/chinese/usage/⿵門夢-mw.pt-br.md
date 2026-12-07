@@ -14,11 +14,11 @@ No [[Hex38L6]] (匪寇婚媾, "não são ladrões, é um casamento"), onde o tex
 
   ![Transcrito](/chinese/pict/⿵門夢-mw-transcr-wbg.png) — [[Jicheng III]]
 
-* Em outros hexagramas, o Manuscrito de Mawangdui escreve o mesmo 婚媾 de outras formas; aqui, o segundo caractere é 厚 (por 媾).
+* Na mesma linha, o segundo caractere do par é 厚 (por 媾).
 * O Manuscrito de Xangai tem 昏 (sem 女) nesse lugar.
 * O caractere não existe no Unicode; ⿵門夢 descreve a forma impressa, que a foto confirma.
 
 ## Interpretações
-* (Jicheng) Usado por 婚, pelo som (夢 e 婚/昏 têm som próximo nos textos antigos; 聞 e 問 também têm 門 como som).
-* 昏 é o crepúsculo: o casamento antigo era feito ao entardecer (o 《儀禮·士昏禮》 diz que a hora do casamento era o crepúsculo).
+* (Jicheng) Usado por 婚. Qual parte dá o som não está claro: 門 é fonético em 聞 e 問 (som próximo de 昏/婚), e 夢 também pode ser.
+* 昏 é o crepúsculo: o casamento antigo era feito ao entardecer (o comentário de 鄭玄 ao 《儀禮·士昏禮》, citado pelos editores do [[Shangbo III]] na nota do mesmo verso, p.186 do PDF: "o casamento do oficial tem o crepúsculo como hora marcada", 士娶妻之禮，以昏為期).
 * *(Interpretação nossa, a verificar)* O desenho do manuscrito junta a porta e o sonho, a hora em que se fecha a porta e se vai dormir: o crepúsculo do casamento visto de dentro da casa. No [[Hex38L6]], quem chega à porta ao entardecer parece um ladrão, mas é o cortejo da noiva.
