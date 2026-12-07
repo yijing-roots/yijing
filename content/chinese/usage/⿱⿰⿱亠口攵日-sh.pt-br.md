@@ -1,0 +1,23 @@
+---
+title: ⿱⿰⿱亠口攵日 por 噬 (manuscrito de Xangai)
+---
+No [[Hex38L5]] (厥宗噬膚, "o seu clã morde a carne"), onde o texto recebido tem 噬 ("morder"), o Manuscrito de Xangai tem um caractere ainda não identificado com segurança:
+
+![Manuscrito](/chinese/pict/⿱⿰⿱亠口攵日-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.49 do PDF, tira 33, 3º pedaço, no [[Hex38L5]], após 陞宗]
+:::
+
+## Fatos
+* Os editores do [[Shangbo III]] imprimem o caractere assim:
+
+  ![Transcrito](/chinese/pict/⿱⿰⿱亠口攵日-sh-transcr-wbg.png) — [[Shangbo III]]
+
+* Na nota, dizem que o caractere aparece nas tiras de 包山 e que ainda precisa ser estudado (待考); pela comparação com Mawangdui e com o texto recebido, pode ser lido como 筮 (= 噬, "morder") ou como 齧 ("roer") ([[Shangbo III]], p.185 do PDF).
+* Mawangdui tem 筮 (o caractere da adivinhação com varetas) e o texto recebido 噬.
+* O caractere não existe no Unicode; ⿱⿰⿱亠口攵日 só descreve a forma impressa, que a foto confirma (o 日 embaixo é bem visível).
+
+## Interpretações
+* (Editores) Lido como 噬 ou 齧, "morder, roer": 噬膚, "morder a carne".
+* *(Interpretação nossa, a verificar)* Em cima, 亠 + 口 com 攵 (a mão com bastão) e, embaixo, 日 (sol, ou um recipiente): o desenho parece mais uma ação ritual do que uma mordida. Mawangdui escreve 筮 (adivinhação), e a linha fala do clã (宗, o templo dos ancestrais): é possível que a linha falasse de uma cerimônia no templo, com a carne do sacrifício, e não só de morder.

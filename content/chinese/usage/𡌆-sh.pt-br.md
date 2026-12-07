@@ -1,0 +1,22 @@
+---
+title: 𡌆 por 塗 (manuscrito de Xangai)
+---
+No [[Hex38L6]] (見豕負塗, "vê um porco coberto de lama"), onde o texto recebido tem 塗 ("lama"), o Manuscrito de Xangai escreve 𡌆, 余 sobre 土 (terra), sem a água (氵):
+
+![Manuscrito](/chinese/pict/𡌆-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.49 do PDF, tira 33, 4º pedaço, no [[Hex38L6]], após 見豕 e o caractere para 負]
+:::
+
+## Fatos
+* Os editores do [[Shangbo III]] transcrevem 𡌆 e leem 塗:
+
+  ![Transcrito](/chinese/pict/𡌆-wbg.svg) — forma padrão de 𡌆
+
+* Na nota, dizem que 𡌆 é o mesmo que 塗, e citam o 《集韻》: 塗 é "lama" e também "enfeitar"; e que o par 負塗 também pode ser lido como 伏途, "deitado no caminho" ([[Shangbo III]], p.185-186 do PDF).
+* Mawangdui e o texto recebido têm 塗 (氵 + 余 + 土).
+
+## Interpretações
+* (Editores) É 塗, "lama"; ou 途, "caminho".
+* *(Interpretação nossa, a verificar)* Sem a água, o desenho mostra só a terra (土) e 余, que dá o som. As duas leituras dos editores dão duas imagens do porco: coberto de lama, ou deitado no caminho. As duas cabem no [[Hex38L6]], uma linha de visões estranhas na estrada.

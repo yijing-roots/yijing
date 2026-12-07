@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       …□筮膚往何…
     mw: 六五[[悔-mw]]亡登宗筮膚往何咎乚
-    sh2: 六五𢘓亡陞宗[[⿱⿰⿱亠口攵日]]肤[[𢽃]]可咎
+    sh2: 六五𢘓亡陞宗[[⿱⿰⿱亠口攵日-sh]]肤[[𢽃-sh]]可咎
 tuanzhuan: # commentary
   sources:
     re: |
