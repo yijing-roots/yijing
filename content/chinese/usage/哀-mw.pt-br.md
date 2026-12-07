@@ -1,5 +1,5 @@
 ---
-title: meio (manuscrito Mawangdui)
+title: 哀 por 中 (manuscrito de Mawangdui)
 ---
 No julgamento do [[Hex06]], no Manuscrito Mawangdui, vê-se:
 
@@ -27,6 +27,19 @@ onde o texto recebido tem 中 em 窒惕中吉 (e o Manuscrito de Xangai também 
 
 * O mesmo 哀 aparece no [[Hex14L3]], 小人弗哀, onde o texto recebido tem 小人弗克 ("o homem pequeno não consegue"). Ali o [[Jicheng III]] \[p.35 do PDF] transcreve 哀〈克〉 — "哀, erro por 克" —, ou seja, nesse ponto o próprio Jicheng lê 克, como Shaughnessy e biroco leem no [[Hex06]].
 * E de novo no [[Hex24L6]], 至十年弗哀正, onde o texto recebido tem 至于十年不克征; [[Jicheng III]] \[p.30 do PDF] transcreve outra vez 哀〈克〉.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 哀:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), 衣 com 口 dentro: ![bronze](/chinese/pict/hist/哀-130_1_0-wbg.png) — [[Zi Tools]] 130_1_0.
+    * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/哀-120_3_2-wbg.png) — [[Zi Tools]] 120_3_2.
+* 克:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/克-445_4_1-wbg.png) — [[Zi Tools]] 445_4_1.
+* 充 e 衷: o [[Zi Tools]] não tem formas antigas de 充, e só tem 衷 de Qin em diante.
+* Segundo o [[CUHK Lexis]]:
+    * 哀 é 口 (a boca: o lamento) com 衣 dando o som; "tristeza", "ter pena". Nos bronzes e nas tiras, às vezes 心 no lugar de 口 (segue 朱德熙 e 裘錫圭).
+    * 克: uma pessoa que leva um peso nos ombros; o sentido original seria "carregar", e daí "dar conta, conseguir, vencer" (segue 林義光 e 李孝定). Nos ossos: "其克翦周", "conseguirá destruir Zhou?" (合集 20508); nos bronzes: "武王既克大邑商", "o rei Wu venceu a grande cidade de Shang" (何尊).
 
 ## Interpretações
 * (張政烺, Jicheng) 充 escrito errado, lido como 中 pelo som.
