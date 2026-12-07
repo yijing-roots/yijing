@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       …五敦復无悔…得
     mw: 六五敦復无[[悔-mw]]乚
-    sh2: …𦎫[[⿺辶复-sh]]亡𢘓
+    sh2: …𦎫[[⿺辶复-sh]]亡[[𢘓-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

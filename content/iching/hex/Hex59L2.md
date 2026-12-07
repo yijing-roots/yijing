@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       九二走其凥𢘓亡
     mw: 九二渙賁亓階[[悔-mw]]亡乚
-    sh2: 九二[[⿰睿爰-sh]]走丌尻𢘓亡
+    sh2: 九二[[⿰睿爰-sh]]走丌尻[[𢘓-sh]]亡
 tuanzhuan: # commentary
   sources:
     re: |

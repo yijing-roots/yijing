@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       …不獲
     mw: 六四外比之貞吉乚
-    sh2: 六四外𢻹之亡不利
+    sh2: 六四外[[𢻹-sh]]之亡不利
 tuanzhuan: # commentary
   sources:
     re: |

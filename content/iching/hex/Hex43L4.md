@@ -11,7 +11,7 @@ zhouyi: # judgement
     sh: |
       九四誫亡肤其行緀疋羊𢘓亡𦖞言不冬
     mw: 九四脤无膚亓行郪胥桒羊[[悔-mw]]亡聞言不信乚
-    sh2: 九四誫亡肤丌行緀疋[[⿺尢乚-sh]]羊𢘓亡[[𦖞-sh]]言不冬
+    sh2: 九四誫亡肤丌行緀疋[[⿺尢乚-sh]]羊[[𢘓-sh]]亡[[𦖞-sh]]言不冬
 tuanzhuan: # commentary
   sources:
     re: |

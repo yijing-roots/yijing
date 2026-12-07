@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       …艮其輔…
     mw: 六五根亓肞言有序[[悔-mw]]亡乚
-    sh2: 六五艮丌頰言又畬𢘓亡
+    sh2: 六五艮丌頰言又畬[[𢘓-sh]]亡
 tuanzhuan: # commentary
   sources:
     re: |

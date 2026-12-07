@@ -11,7 +11,7 @@ zhouyi: # judgement
       上九或賜 𦄂 冬
       朝晶 𪊬 之 [[sh-solid-red]]
     mw: 尚九或賜之般帶終朝三[[⿰扌虒]]之
-    sh2: 上九或賜繙𦄂冬朝晶𪊬之[[sh-solid-red]]
+    sh2: 上九或賜繙𦄂冬朝晶[[𪊬-sh]]之[[sh-solid-red]]
 tuanzhuan: # commentary
   sources:
     re: |

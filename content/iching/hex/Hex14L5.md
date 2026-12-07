@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       六五厥孚洨如愇如吉
     mw: 六五闕復交如委如終吉乚
-    sh2: 六五氒孚洨女𭞈女吉
+    sh2: 六五氒孚洨女[[𭞈-sh]]女吉
 tuanzhuan: # commentary
   sources:
     re: |

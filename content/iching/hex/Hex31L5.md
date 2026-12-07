@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       …其父…
     mw: 九五欽亓股无[[悔-mw]]乚
-    sh2: 九五欽丌拇亡𢘓
+    sh2: 九五欽丌拇亡[[𢘓-sh]]
 tuanzhuan: # commentary
   sources:
     re: |
