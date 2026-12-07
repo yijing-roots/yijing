@@ -17,6 +17,8 @@ name:
     mw: 隋
     fu: 隋
     ma: 規
+    sh2: |
+      [[unk-char-sui-2]]
 
 zhouyi: # judgement
   sources:
@@ -26,6 +28,9 @@ zhouyi: # judgement
       [[unk-char-sui-2]] [[sh-solid-black]] 元鄉𥝢貞亡咎
     fu: |
       …貞无咎卜病者…
+    mw: 隋元亨利貞无咎乚
+    sh2: |
+      [[unk-char-sui-2]][[sh-solid-black]]元卿𥝢貞亡咎
 tuanzhuan: # commentary
   sources:
     re: |
