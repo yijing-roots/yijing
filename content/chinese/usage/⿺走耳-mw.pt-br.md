@@ -20,6 +20,18 @@ No julgamento do [[Hex20]], onde o texto recebido tem 有孚顒若, o Manuscrito
 * Nas outras fontes: o texto recebido tem 顒 (cabeça grande, ar solene). Os Manuscritos de Xangai e de Fuyang não têm esse trecho.
 * No mesmo julgamento, Mawangdui tem 尊 onde o texto recebido tem 薦 (Zhang: "尊、薦音義俱近").
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿺走耳 e 顒: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não os tem.
+* 走:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), uma pessoa correndo com os braços balançando, e o pé embaixo: ![bronze](/chinese/pict/hist/走-137_5_0-wbg.png) — [[Zi Tools]] 137_5_0.
+* 耳:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), a orelha: ![ossos oraculares](/chinese/pict/hist/耳-695_6_1-wbg.png) — [[Zi Tools]] 695_6_1.
+* Segundo o [[CUHK Lexis]]:
+    * 走 era "correr" (não "andar"): a pessoa que corre balançando os braços; nos bronzes, ganha 止 (o pé). "Andar devagar é 步, depressa é 趨, correndo é 走" (《釋名》).
+    * 耳 desenha a orelha. Nos ossos, "疾耳" é uma doença do ouvido.
+
 ## Interpretações
 * (Jicheng) Leitura 顒: o caractere seria um empréstimo de som. 顒 descreve a postura solene, de cabeça erguida, de quem participa de um rito; a frase seria "há confiança, solene".
 * *(Interpretação nossa, a verificar)* Pelo desenho: 走 (pés em movimento) + 耳 (orelha) — alguém que acorre ao ouvir, ou que se põe atento. No contexto do hexagrama (觀, observar uma cerimônia de oferenda), seria a atenção ou a pressa reverente de quem assiste ao rito.
