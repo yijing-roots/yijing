@@ -14,7 +14,7 @@ No [[Hex32L3]] (或承之羞, "talvez receba a vergonha"), o Manuscrito de Xanga
 
   ![Transcrito](/chinese/pict/⿰⿱夂心頁-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota, os editores analisam o caractere como 頁 (cabeça) + 心 (coração), com um componente fonético abreviado (省聲); dizem que ele não está no 《說文》 e que o som se aproxima de 憂 e de 羞. Lembram que uma versão do texto tem 或承之憂 em vez de 或承之羞, e que os textos de Mawangdui 《二三子》 e 《繆和》 citam a linha como 不恆亓德，或承之羞 \[[[Shangbo III]], p.179 do PDF].
+* Na nota, os editores analisam o caractere como 頁 (cabeça) + 心 (coração), com um componente fonético abreviado (省聲); dizem que ele não está no 《說文》 e que o som se aproxima de 憂 e de 羞. Lembram que uma versão do texto tem 或承之憂 em vez de 或承之羞, e que os textos de Mawangdui 《二三子》 e 《繆和》 citam a linha como 不恆亓德，或承之羞 ([[Shangbo III]], p.179 do PDF).
 * O nome ⿰⿱夂心頁 só descreve a forma impressa. Na foto, os componentes parecem estar empilhados (cabeça em cima, coração e pé embaixo), como em 憂; isso ainda precisa ser conferido.
 * [[Unearthing the Changes]] transcreve 憂 ("preocupação, aflição").
 * O Manuscrito de Mawangdui e o texto recebido têm 羞 ("vergonha").
