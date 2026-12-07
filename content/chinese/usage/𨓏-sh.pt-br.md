@@ -15,9 +15,21 @@ O Manuscrito de Xangai escreve 往 ("ir") com 辶 (andar) em vez de 彳, em volt
   ![Transcrito](/chinese/pict/𨓏-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Os editores imprimem o componente de dentro como 生 (屮 sobre 土), por exemplo na transcrição da tira 34 (p.186 do PDF): 辶 + 生, lido 往.
-* *(Identificação nossa, a verificar)* Damos a esta página o nome 𨓏 (U+284CF, ⿺辶㞷), com 㞷 (屮 sobre 王), que é o componente fonético de 往. 㞷 e 生 são quase iguais no desenho (só muda a base, 王 ou 土), e com 㞷 o caractere fica explicado como 往. A outra forma de 往 no manuscrito, [[𢽃-sh]], é no Unicode ⿰㞷攴, com o mesmo 㞷. Antes desta página, ele estava registrado aqui como ⿺辶生, seguindo a forma impressa pelos editores. Nenhuma das fontes que usamos desenha 𨓏.
+* *(Identificação nossa; as formas antigas abaixo a apoiam)* Damos a esta página o nome 𨓏 (U+284CF, ⿺辶㞷), com 㞷 (屮 sobre 王), que é o componente fonético de 往. 㞷 e 生 são quase iguais no desenho (só muda a base, 王 ou 土), e com 㞷 o caractere fica explicado como 往. A outra forma de 往 no manuscrito, [[𢽃-sh]], é no Unicode ⿰㞷攴, com o mesmo 㞷. Antes desta página, ele estava registrado aqui como ⿺辶生, seguindo a forma impressa pelos editores. Nenhuma das fontes que usamos desenha 𨓏.
 * O 《說文》 explica 往 como "ir a" (之也), com 㞷 dando o som (从彳㞷聲). O manuscrito mantém o mesmo 㞷 e troca apenas 彳 (passo) por 辶 (andar).
 * Aparece em: [[Hex25]], [[Hex26L3]], [[Hex33L1]], [[Hex38L6]], [[Hex39L1]], [[Hex39L3]], [[Hex39L4]], [[Hex39L6]], [[Hex40]], [[Hex44L1]], [[Hex45]], [[Hex45L1]], [[Hex48]]. No [[Hex38L5]] o mesmo 往 é escrito de outro jeito, [[𢽃-sh]] (㞷 + 攴).
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𨓏: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm 𨓏.
+* 往:
+    * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC), com 辵, como na tira: ![tiras de Chu](/chinese/pict/hist/往-180_4_0-wbg.png) — [[Zi Tools]] 180_4_0.
+* 㞷:
+    * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/㞷-582_5_1-wbg.png) — [[Zi Tools]] 582_5_1. Nas formas de Chu, a base de 㞷 se parece com 土: é por isso que a forma impressa pelos editores parece 生.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), um pé (止) sobre 王: ![bronze](/chinese/pict/hist/㞷-770_3_0-wbg.png) — [[Zi Tools]] 770_3_0.
+* Segundo o [[CUHK Lexis]]:
+    * A forma original de 往 é 㞷; os bronzes acrescentam 彳. **Nas tiras de Chu, 往 às vezes tem 辵, como a forma antiga do [[Shuowen Jiezi]] ("古文从辵").** É a forma desta tira.
 
 ## Interpretações
 * (Editores, 《說文》) É a forma antiga de 往: 㞷 dá o som e 辶 o sentido de movimento.
