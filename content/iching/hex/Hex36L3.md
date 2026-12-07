@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：明夷于南狩，得其大首，不可疾貞。
+    mw: 九三眀夷＝于南守得其大首不可疾貞乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
