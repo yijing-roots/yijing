@@ -19,6 +19,16 @@ No [[Hex17L2]] (係小子，失丈夫, "prende-se ao menino, perde o homem feito
 * [[Unearthing the Changes]] usa para ele o caractere da área privada U+EA76 (com página própria em `content/chinese/custom`), que também aparece no [[Hex08L5]] (王三驅失前禽). Antes desta página, nosso sh2 do [[Hex17]] usava esse mesmo caractere da área privada.
 * Mawangdui e o texto recebido têm 失.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* O [[Zi Tools]] só tem 失 a partir de Qin, e não tem esta forma.
+* 遊/游:
+    * Tiras de bambu de Chu (上博, c. 300 AEC), 辵 com a bandeira (㫃) e uma criança (子): ![tiras de Chu](/chinese/pict/hist/游-652_10_0-wbg.png) — [[Zi Tools]] 652_10_0 (classificado sob 游). Na tira, a parte de dentro da bandeira não é 子.
+* Segundo o [[CUHK Lexis]]:
+    * 失 é 手 (a mão) com 乙 dando o som: "deixar escapar, perder" ("o que estava na mão e escapou", 段玉裁).
+    * 遊: nos ossos e nos primeiros bronzes, 斿, uma criança que leva uma bandeira; a partir das Primaveras e Outonos, ganha 彳 ou 辵: "passear, sair". Nas tiras de Chu, 遊 é usado por 由.
+
 ## Interpretações
 * (Editores) Usado por 失, "perder, deixar escapar".
 * *(Interpretação nossa, a verificar)* Se o caractere for mesmo da família de 遊 ("passear, vagar", com 辶 e a bandeira 㫃), o desenho seria "afastar-se, ir embora vagando": o que se perde é o que se deixa ir. Nas duas linhas, prender-se a um (係) é deixar o outro ir embora.
