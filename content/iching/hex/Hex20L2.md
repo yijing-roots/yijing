@@ -9,7 +9,8 @@ zhouyi: # judgement
       六二：闚觀，利女貞。
     fu: |
       …利女子…
-    mw: 六二𧠹觀利女貞乚
+    mw: |
+      六二[[𧠹-mw]]觀利女貞乚
     sh2: …
 tuanzhuan: # commentary
   sources:
