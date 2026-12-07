@@ -18,7 +18,18 @@ No [[Hex37L3]] (家人嗃嗃, "na família, gritos severos"), onde o texto receb
 * O nome ⿱⿲幺火幺大 só descreve a forma impressa; o caractere não existe no Unicode.
 * O Manuscrito de Xangai não tem esse trecho (as tiras do [[Hex37]] se perderam).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 樊/⿱⿲幺火幺大 e 爍: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não os tem. 爍 é 火 com 樂 dando o som, e a parte de cima da forma impressa (幺 火 幺) lembra a de 樂 (幺 白 幺), com 火 no lugar de 白:
+* 樂:
+    * Ossos oraculares (dinastia Shang, grupo 黃組, c. 1100-1046 AEC), dois fios sobre 木 (a madeira): ![ossos oraculares](/chinese/pict/hist/樂-383_0_0-wbg.png) — [[Zi Tools]] 383_0_0.
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), com 白 entre os fios: ![bronze](/chinese/pict/hist/樂-734_3_0-wbg.png) — [[Zi Tools]] 734_3_0.
+* Segundo o [[CUHK Lexis]]:
+    * 樂 é 糸 (fios) com 木: as cordas presas à madeira, um instrumento (segue 羅振玉); daí "música" e "alegria". No meio de Zhou do Oeste entra 白, o polegar que toca a corda (田倩君), ou um componente de som (劉釗). **Nas tiras de Chu, 木 às vezes vira 矢, e o 白 às vezes vira 幺 pela influência dos fios ao lado.**
+
 ## Interpretações
 * (Zhang Zhenglang) Uma forma de 爍 ("queimar"), usada por 嗃 pelo som.
 * (鄭玄, via 《釋文》) 嗃嗃: "sofrer com o calor".
+* *(Interpretação nossa, a verificar)* Se a forma impressa é um 爍 abreviado, o 火 de 爍 subiu para o lugar do 白 de 樂, entre os fios, e o 木 de baixo virou 大.
 * *(Interpretação nossa, a verificar)* O desenho tem o fogo no centro, entre fios (幺), sobre uma pessoa (大): alguém sob um calor que aperta. A linha do [[Hex37]] (家人, "a família") opõe dois climas da casa: o calor severo (嗃嗃), em que "há arrependimento, perigo, mas é auspicioso", e as risadas (嘻嘻) de mulheres e crianças, que terminam mal.
