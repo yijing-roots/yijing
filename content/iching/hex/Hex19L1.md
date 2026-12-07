@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：咸臨，貞吉。
+    mw: 初九禁林貞吉乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

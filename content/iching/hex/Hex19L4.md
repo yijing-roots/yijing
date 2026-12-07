@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六四：至臨，无咎。
+    mw: 六四至林无咎
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
