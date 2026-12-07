@@ -27,7 +27,25 @@ O mesmo desenho aparece sozinho, sem a marca ＝, no [[Hex43L4]] (牽羊悔亡, 
 * No julgamento do [[Hex48]] (无喪无得, "nada se perde, nada se ganha"), os editores imprimem o mesmo caractere, lido 喪: 亡⿺尢乚亡⿱目又 ([[Shangbo III]], p.200 do PDF).
 * O nome ⿺尢乚 só descreve a forma impressa; o caractere não existe no Unicode.
 * Mawangdui tem 亡＝馬 (a marca ＝ repete 亡: 悔亡，亡馬), e o texto recebido 悔亡，喪馬.
+* O [[Shuowen Jiezi]] explica 喪 como "亾也。从哭从亾。會意。亾亦聲" ("perder; de 哭 (chorar) e 亡 (sumir); 亡 também dá o som"), e 亡 como "逃也。从入从乚" ("fugir; de 入 (entrar) e 乚 (um canto escondido)").
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 喪:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma amoreira (桑) com bocas (口) nos galhos: ![ossos oraculares](/chinese/pict/hist/喪-92_4_1-wbg.png) — [[Zi Tools]] 92_4_1.
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), já com 亡 embaixo: ![bronze](/chinese/pict/hist/喪-137_1_1-wbg.png) — [[Zi Tools]] 137_1_1; no [[CUHK Lexis]], o 毛公鼎 ("迺唯是喪我國", "foi isso que fez perder o meu país") e o 禹鼎 ("天降大喪于下國", "o céu fez cair uma grande desgraça sobre o país").
+    * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC), com o traço de 亡 envolvendo o resto por baixo e pela esquerda: ![tiras de Chu](/chinese/pict/hist/喪-126_7_0-wbg.png) — [[Zi Tools]] 126_7_0.
+    * Tiras de bambu de Chu (新蔡葛陵, c. 400-380 AEC): ![tiras de Chu](/chinese/pict/hist/喪-126_7_2-wbg.png) — [[Zi Tools]] 126_7_2.
+* 亡:
+    * Ossos oraculares (Shang, grupo 賓組, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/亡-750_2_3-wbg.png) — [[Zi Tools]] 750_2_3.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos oraculares, 喪 é 桑 (a amoreira) com várias bocas (口); 桑 dá o som (喪 e 桑 soavam igual), e as bocas o distinguem de 桑. Sobre as bocas, há três opiniões: 于省吾 vê nelas os cestos de colher folhas de amoreira (o desenho seria "colher amora"); 李孝定, o barulho, o clamor; 尹黎雲, o choro de muitas bocas no luto (os objetos do luto eram de amoreira). O próprio [[CUHK Lexis]] diz que nenhuma explicação é satisfatória.
+    * Nos bronzes, como o desenho de 桑 já se deformara, acrescentou-se 亡 para dar o som; e 亡 ("perder") também deixa claro o sentido.
+    * 亡, nos ossos e bronzes, é 刀 (a faca) com um traço curto que marca o fio: é a forma original de 芒 (鋩, "o fio, a ponta") (segue 林潔明). "Fugir", "morrer" e "não ter" são empréstimos. Nos ossos é usado por 無 ("亡災", "sem desgraça").
 
 ## Interpretações
 * (Editores) Um só desenho vale por 亡 e por 喪: os dois têm som parecido, e 喪 é escrito com 亡 nas formas antigas.
+* ([[CUHK Lexis]]) O 亡 entrou em 喪 nos bronzes de Zhou do Oeste, para o som e o sentido (veja as formas antigas acima).
+* (Observação nossa, a verificar) O caractere da tira lembra o 喪 de Chu (郭店, acima) reduzido: fica o traço de 亡 que envolve por baixo, e, em cima, um resto do 桑 e das bocas. O Manuscrito de Mawangdui escreve 桒 (桑) no [[Hex43L4]], isto é, a outra metade do mesmo 喪: o desenho de Xangai guarda o 亡, e o de Mawangdui guarda a amoreira.
 * *(Interpretação nossa, a verificar)* Nas duas versões manuscritas, o "perder o cavalo" é escrito com o mesmo 亡 do "o arrependimento some" (Mawangdui até repete o mesmo caractere). O texto liga as duas coisas: o que some (o arrependimento) e o que se perde (o cavalo) são o mesmo gesto, e a linha diz para não correr atrás, porque o cavalo volta sozinho (自復).
