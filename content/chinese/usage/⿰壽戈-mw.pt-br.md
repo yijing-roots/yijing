@@ -19,6 +19,18 @@ No [[Hex30L6]] (獲匪其醜, "captura os que não são do seu grupo"), onde o t
 * No texto recebido, o caractere anterior é 匪 ("não é"); a seda tem 不.
 * O Manuscrito de Xangai não tem esse trecho.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰壽戈 e 𣀓: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não os tem.
+* 壽:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/壽-1153_2_0-wbg.png) — [[Zi Tools]] 1153_2_0.
+* 醜:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), 鬼 (a figura de máscara) com 酉 (o jarro): ![ossos oraculares](/chinese/pict/hist/醜-556_6_0-wbg.png) — [[Zi Tools]] 556_6_0.
+* Segundo o [[CUHK Lexis]]:
+    * 壽 é 老 (o velho) abreviado, com 𠃬 dando o som: "velhice, vida longa" ("萬年眉壽", "dez mil anos de vida longa", 頌鼎).
+    * 醜 é 鬼 com 酉 dando o som; o sentido original não é claro; talvez o feio venha da máscara de 鬼. Nos ossos, "有醜" seria "estar irado contra" (李孝定) ou "rejeitar" (姚孝遂). O [[Shuowen Jiezi]]: "可惡也" ("detestável").
+
 ## Interpretações
 * (Zhang Zhenglang) É 𣀓 escrito com 戈, usado por 醜 ("grupo, multidão; feio") pelo som.
 * (Jicheng) Pode ser lido como 討: "captura, e não ataca" (獲不討).
