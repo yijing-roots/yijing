@@ -12,6 +12,8 @@ zhouyi: # judgement
       六五畋有 𥝢𡠗 言亡咎長子帀弟子貞凶
     fu: |
       …田有禽…尸貞凶…不吉
+    mw: 六五田有禽利執言无咎長子𧗿師弟子輿[[𫵖-mw]]貞凶乚
+    sh2: 六五畋又𥝢𡠦言亡咎長子𧗿帀弟子貞凶
 tuanzhuan: # commentary
   sources:
     re: |

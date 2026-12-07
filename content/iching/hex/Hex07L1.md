@@ -11,6 +11,8 @@ zhouyi: # judgement
       初六帀出以聿不𪺞凶
     fu: |
       …師出…
+    mw: 初六師出以律不臧兇乚
+    sh2: 初六帀出以聿不𪺞凶
 tuanzhuan: # commentary
   sources:
     re: |

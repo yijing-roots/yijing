@@ -11,6 +11,8 @@ zhouyi: # judgement
       六晶帀或凶
     fu: |
       六三師或…
+    mw: 六三師或與[[𫵖-mw]]兇乚
+    sh2: 六晶帀或凶
 tuanzhuan: # commentary
   sources:
     re: |
