@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：牽復，吉。
+    mw: 九二堅復吉
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

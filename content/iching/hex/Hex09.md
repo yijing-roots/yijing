@@ -11,10 +11,10 @@ name:
   sources:
     re: 小畜
     tsi: 少䈞
-    mw: |
-      少[[unk-char-shu]]
+    mw: 少[[蓺-mw]]
     wj: 少督
     ma: 小毒畜
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -23,6 +23,8 @@ zhouyi: # judgement
       密雲不雨，自我西郊。
     fu: |
       …雨自我西鄗卜…得也
+    mw: 少[[蓺-mw]]亨密雲不雨自我西茭乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,8 @@ zhouyi: # judgement
       初九：復自道，何其咎，吉。
     fu:
       初九復自道何其咎吉有…
+    mw: 初九復自道何亓咎吉乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
