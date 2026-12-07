@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       六四顛頤吉虎視眈二其…遂无咎卜此大…
     mw: 六四顛頤吉虎視��亓容笛＝无咎
-    sh2: 六四[[⿺辶真]]頤吉虎見[[⿰𦎫⿱虫虫]]＝丌猷攸＝亡咎
+    sh2: 六四[[⿺辶真-sh]]頤吉虎見[[⿰𦎫⿱虫虫-sh]]＝丌猷攸＝亡咎
 tuanzhuan: # commentary
   sources:
     re: |

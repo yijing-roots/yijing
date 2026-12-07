@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       六二奠頤弗經于丘頤政凶求不得…
     mw: 六二曰顛頤柫經于北頤正凶乚
-    sh2: 六二曰[[⿺辶真]]頤[[⿱弜⿱隹心]]經于北洍征凶
+    sh2: 六二曰[[⿺辶真-sh]]頤[[⿱弜⿱隹心-sh]]經于北洍征凶
 tuanzhuan: # commentary
   sources:
     re: |

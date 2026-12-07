@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       初九舍而靈龜觀我…端頤凶濟…吏
     mw: 初九舍而靈龜�我[[𢭃-mw]]頤凶乚
-    sh2: 初九[[𫏡]]尒霝龜觀我𢼸頤凶
+    sh2: 初九[[𫏡-sh]]尒霝龜觀我𢼸頤凶
 tuanzhuan: # commentary
   sources:
     re: |
