@@ -17,7 +17,19 @@ No [[Hex27L2]] e no [[Hex27L5]] (拂經, "contrariar a norma") e no [[Hex27L3]] 
 * O caractere não existe no Unicode; ⿱弜⿱隹心 descreve a forma impressa, que a foto confirma.
 * No [[Hex27L3]], os editores explicam 弗頤 como "dar as costas ao caminho correto de nutrir" (違背頤養的正道).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱弜⿱隹心: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 弗:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/弗-735_1_2-wbg.png) — [[Zi Tools]] 735_1_2.
+* 弜:
+    * Ossos oraculares (dinastia Shang, grupo 歷組; a data desse grupo é discutida, c. 1200-1100 AEC), dois arcos: ![ossos oraculares](/chinese/pict/hist/弜-760_2_2-wbg.png) — [[Zi Tools]] 760_2_2. O [[CUHK Lexis]] não tem 弜.
+* Segundo o [[CUHK Lexis]]:
+    * 弗: nos ossos, duas árvores (ou estacas) e uma flecha amarrada com um fio, cuja outra ponta se prende às árvores: **a flecha de caça com corda (弋射), para recolher a presa e não deixá-la fugir com a flecha** (segue 郭沫若); é o 茀矢 do 《周禮》. Depois a forma se simplificou em duas hastes com um fio. Já nos ossos e nos bronzes, 弗 é a negação "não".
+    * O [[Shuowen Jiezi]] explica 弗 como "撟" ("endireitar"), que 段玉裁 liga à ferramenta de endireitar flechas.
+
 ## Interpretações
 * (Editores) Lido 弗, "contrariar".
-* 弗 desenha duas varas amarradas por uma corda que as endireita à força; 弜 (dois arcos) tem som e forma próximos.
+* 弗 desenha duas varas amarradas por uma corda que as endireita à força (leitura do [[Shuowen Jiezi]] e de 段玉裁); para o [[CUHK Lexis]] (segue 郭沫若), é a flecha amarrada por um fio a duas árvores; 弜 (dois arcos) tem som e forma próximos.
 * *(Interpretação nossa, a verificar)* O desenho junta dois arcos (a força que se opõe), um pássaro e o coração: o coração inquieto como um pássaro preso entre arcos. "Contrariar" seria aqui um estado interno, a vontade que vai contra si mesma, e não só um ato.
