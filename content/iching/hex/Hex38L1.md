@@ -11,6 +11,8 @@ zhouyi: # judgement
       初九𢘓馬勿由自見人亡咎
     fu: |
       初九悔亡喪馬…
+    mw: 初九[[悔-mw]]亡＝馬勿遂自復見亞人无咎乚
+    sh2: 初九𢘓亡[[⿺尢乚]]＝馬勿由自[[⿺辶复]]見[[⿱亞口]]人亡咎
 tuanzhuan: # commentary
   sources:
     re: |

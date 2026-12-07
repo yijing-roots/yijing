@@ -11,6 +11,8 @@ zhouyi: # judgement
       九二遇宔于亡咎
     fu: |
       …厲不得
+    mw: 九二无咎乚九二愚主于巷无咎乚
+    sh2: 九二遇宔于衖亡咎
 tuanzhuan: # commentary
   sources:
     re: |

@@ -16,6 +16,7 @@ name:
     mw: 乖
     wj: 䂂
     ma: 瞿
+    sh2: 楑
 
 zhouyi: # judgement
   sources:
@@ -25,6 +26,8 @@ zhouyi: # judgement
       楑 [[sh-outer-black]] 少事吉
     fu: |
       …吉大事敗
+    mw: 乖小事吉乚
+    sh2: 楑[[sh-outer-black]]少事吉
 tuanzhuan: # commentary
   sources:
     re: |

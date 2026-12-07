@@ -9,6 +9,8 @@ zhouyi: # judgement
       九四：睽孤，遇元夫，交孚，厲无咎。
     sh: |
       九四楑𠇗遇元夫交孚礪亡咎
+    mw: 九四乖苽愚元夫交復𭙿无咎
+    sh2: 九四楑[[𠇗]]遇元夫交孚[[𥖣]]亡咎
 tuanzhuan: # commentary
   sources:
     re: |
