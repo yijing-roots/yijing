@@ -237,7 +237,7 @@ Please note that I don't read Chinese, so please let me know if you find anythin
 * [x] Initial generator work + styling
 * [ ] Source transcriptions
     * [x] Transcriptions of sh, tsi, fu, ma, wj from edward-manuscripts.pdf
-    * [-] Transcriptions of sh2 and mw (in progress: Hex01-15 done and checked against Jicheng / 上博（三）)
+    * [-] Transcriptions of sh2 and mw (in progress: Hex01-27 done and checked against Jicheng / 上博（三）)
 * [ ] Literature pass on difficult characters: for every `unk-*` and other usage page, search for philological papers and discussions (e.g. 簡帛網 / bsm.org.cn, 復旦古文字網, 何琳仪, 陳劍, 季旭昇, 廖名春, 濮茅左...) and add their views, with references, to the page. To be done after the sh2/mw transcriptions; may also be done along the way when a character is hard.
 
 
