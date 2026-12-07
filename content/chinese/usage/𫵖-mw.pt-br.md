@@ -1,5 +1,5 @@
 ---
-title: cadáver (manuscrito de Mawangdui)
+title: 𫵖 por 尸 (manuscrito de Mawangdui)
 ---
 No [[Hex07L3]] e no [[Hex07L5]], onde o texto recebido tem 輿尸, o Manuscrito de Mawangdui escreve 尸 com 示 (altar, culto aos espíritos) embaixo: 𫵖 (⿸尸示).
 
@@ -20,7 +20,22 @@ No [[Hex07L3]] e no [[Hex07L5]], onde o texto recebido tem 輿尸, o Manuscrito 
 
   ![Shaughnessy](/chinese/pict/𫵖-mw-edward-wbg.png) — [[Edward - Classic of Changes]] \[p.126 do PDF]
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𫵖:
+    * Bronze (Reinos Combatentes, 475-221 AEC), 尸 com 示 embaixo: ![bronze](/chinese/pict/hist/𫵖-36_0_0-wbg.png) — [[Zi Tools]] 36_0_0.
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/𫵖-31_4_0-wbg.png) — [[Zi Tools]] 31_4_0. O [[Zi Tools]] tem ainda formas de 天星觀, 望山, 九店 e 新蔡 (todas de Chu, c. 400-300 AEC): 𫵖 era uma forma comum em Chu, como diz a nota de 張政烺. O [[CUHK Lexis]] não tem 𫵖.
+* 尸:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma pessoa sentada de joelhos dobrados: ![ossos oraculares](/chinese/pict/hist/尸-521_6_3-wbg.png) — [[Zi Tools]] 521_6_3.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/尸-1197_5_2-wbg.png) — [[Zi Tools]] 1197_5_2.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e nos bronzes, 尸 desenha uma pessoa sentada; o sentido original é "sentar" ("寢不尸", "ao dormir, não se senta assim", no 《論語》). Há três opiniões sobre a postura: sentado no alto, num banco (李孝定); sentado no chão de joelhos dobrados (沈培); de cócoras (徐中舒). O [[CUHK Lexis]] prefere as duas primeiras.
+    * Nos sacrifícios, um vivo, o 尸, tomava o lugar do morto e recebia as oferendas e a comida. Como só o 尸 se sentava assim durante o rito, a postura deu nome à função. Os textos falam em "坐尸" e "立尸" (o 尸 sentado ou de pé, conforme a dinastia).
+    * 尸 também designava a tabuleta do morto: "載尸以行", "levar o 尸 no carro e partir", no 《史記》.
+
 ## Interpretações
 * Leitura tradicional: 輿尸 = "carregar cadáveres em carroça" (a derrota do exército).
+* ([[CUHK Lexis]]) O 尸 sentado é o personificador do morto no sacrifício, e 尸 designa também a tabuleta do morto levada no carro ("載尸以行").
 * Outra leitura antiga: 尸 é o "personificador" que, nos sacrifícios aos ancestrais, ocupava o lugar do morto e recebia as oferendas; 輿尸 seria levar o 尸 (ou as tabuletas dos ancestrais) no carro, junto com o exército.
 * *(Interpretação nossa, a verificar)* O 示 acrescentado em Mawangdui, e o 歹 + 示 em Xangai, apontam ambos para o lado ritual do 尸: não um corpo qualquer, mas o morto (歹) que recebe culto (示) — o que favorece a segunda leitura, ou ao menos mostra que os copistas associavam esse 尸 ao culto dos mortos.
