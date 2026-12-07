@@ -11,10 +11,11 @@ name:
   sources:
     re: 井
     sh: 汬
-    mw: 井
+    mw: 丼
     fu: 井
     wj: 井
     ma: 井
+    sh2: 汬
 
 zhouyi: # judgement
   sources:
@@ -25,6 +26,8 @@ zhouyi: # judgement
       汬 [[sh-outer-red]] 改邑不改汬亡亡𠭁汬气至亦毋汬其缾凶
     fu: |
       …邑不…
+    mw: 丼茞邑不茞丼乚先亡无得往來丼＝歖至亦未汲丼纍其㓝垪凶乚
+    sh2: 汬[[sh-outer-red]]攺邑不攺汬亡[[⿺尢乚-sh]]亡[[⿱目又-sh]][[𨓏-sh]][[⿱來土-sh]]汬＝气至亦母[[𪚔-sh]]汬[[⿳亡口⿲月角凡-sh]]丌缾凶
 tuanzhuan: # commentary
   sources:
     re: |

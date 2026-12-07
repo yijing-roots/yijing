@@ -11,6 +11,8 @@ zhouyi: # judgement
       九五汬寒泉飤
     fu: |
       九五井厲□…
+    mw: 九五丼戾寒涼食乚
+    sh2: 九五汬[[⿱㓹水-sh]]寒湶飤
 tuanzhuan: # commentary
   sources:
     re: |

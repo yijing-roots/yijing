@@ -16,7 +16,7 @@ No [[Hex40L2]], onde o texto recebido tem 得黃矢 ("obter a flecha amarela"), 
 
 * Na nota da linha, os editores não comentam o caractere; na transcrição o leem 得 ([[Shangbo III]], p.190 do PDF).
 * [[Unearthing the Changes]] transcreve 𠭁 (⿱貝又), com 貝 (concha) em vez de 目 (olho).
-* Aparece em: [[Hex16L4]], [[Hex17L3]], [[Hex25L3]] e [[Hex40L2]]. Nos três primeiros, nosso sh2 tinha antes 𠭁 (a forma de Shaughnessy); os editores imprimem ⿱目又 em todos (p.30, p.32 e p.169 do PDF).
+* Aparece em: [[Hex16L4]], [[Hex17L3]], [[Hex25L3]], [[Hex40L2]] e [[Hex48]]. Nos três primeiros, nosso sh2 tinha antes 𠭁 (a forma de Shaughnessy); os editores imprimem ⿱目又 em todos (p.30, p.32 e p.169 do PDF).
 * 得 é escrito também sem 彳 nos textos antigos: 㝵 é uma forma registrada desse caractere.
 
 ## Interpretações

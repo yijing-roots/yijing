@@ -17,7 +17,7 @@ O Manuscrito de Xangai escreve 來 ("vir") com um elemento a mais embaixo, que o
 * Na nota do [[Hex39L1]], os editores dizem que o caractere "se usa por 來" (通「來」) ([[Shangbo III]], p.188 do PDF).
 * O caractere não existe no Unicode; o nome ⿱來土 é só uma descrição da forma impressa pelos editores. [[Unearthing the Changes]] usa um caractere da área privada com a mesma estrutura.
 * Na foto, a parte de baixo é curta e larga; pode ser 土 (terra), como imprimem os editores, ou 止 (pé). Isso ainda precisa ser comparado com outros manuscritos.
-* Aparece em: [[Hex39L1]], [[Hex39L3]], [[Hex39L4]], [[Hex39L6]] e [[Hex40]]. No [[Hex39L5]], o 朋來 do texto recebido aparece como 不[[⿰木⿺辶來-sh]], outra forma de 來.
+* Aparece em: [[Hex39L1]], [[Hex39L3]], [[Hex39L4]], [[Hex39L6]], [[Hex40]] e [[Hex48]]. No [[Hex39L5]], o 朋來 do texto recebido aparece como 不[[⿰木⿺辶來-sh]], outra forma de 來.
 
 ## Interpretações
 * (Editores) É uma forma de 來.

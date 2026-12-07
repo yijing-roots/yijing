@@ -19,6 +19,8 @@ No [[Hex44L1]] (羸豕孚蹢躅, "o porco magro/preso fica inquieto"), onde o te
 * [[Unearthing the Changes]] transcreve 羸. O Manuscrito de Mawangdui também tem 羸.
 * O nome ⿳亡口⿲月角凡 só descreve a forma impressa; não existe no Unicode.
 
+* Também no julgamento do [[Hex48]] (羸其瓶, "quebra o seu jarro"), escrito ⿳亡口⿲月角凡丌缾; ali os editores leem 羸 como "fraco, estragado" ([[Shangbo III]], p.200 do PDF). O Manuscrito de Mawangdui tem 纍 nesse lugar.
+
 ## Interpretações
 * (Editores) Variante de 羸, com 角 no lugar de 羊.
 * *(Interpretação nossa, a verificar)* 羸 tem um animal (羊) no meio; aqui o animal é trocado pelo chifre (角). Na mesma linha está o porco (豕), e no fim do hexagrama (L6) "os chifres" (丌角): talvez o copista tenha escolhido o chifre como a marca do animal, ou seja só uma forma regional de escrever 羸.
