@@ -1,0 +1,24 @@
+---
+title: ⿱萑冏 (巂) por 維 (manuscrito de Mawangdui)
+---
+No [[Hex17L6]] (乃從維之, "e então o prende/segue"), onde o texto recebido tem 維, o Manuscrito de Mawangdui escreve uma forma de 巂, impressa pelos editores com 艹 sobre 隹 e 冏:
+
+![Manuscrito](/chinese/pict/⿱萑冏-mw-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.22 do PDF, primeiro caractere da coluna 67上; a coluna 66下 termina em 乃從]
+:::
+
+## Fatos
+* [[Jicheng III]] imprime o caractere assim e o lê como 巂, isto é, 維:
+
+  ![Transcrito](/chinese/pict/⿱萑冏-mw-transcr-wbg.png) — [[Jicheng III]]
+
+* Na nota, o Jicheng cita Zhang Zhenglang: "巂: o texto da estela Han (漢石經) e o de 王弼 têm 維. 巂 é usado por 維; o 《說文》 diz que 繘 (com o som de 巂) às vezes se lê como 維". O Jicheng remete à nota do [[Hex29]] (ver [[巂-mw]]) e informa que os dois caracteres anteriores (之乃) estavam num pequeno pedaço da seda colado de cabeça para baixo na coluna 82下, e foram recolocados aqui ([[Jicheng III]], p.34 do PDF, nota 3).
+* Na foto, o caractere está apagado; vê-se a parte de cima, com traços horizontais, e o 冏 embaixo.
+* O nome ⿱萑冏 só descreve a forma impressa; não existe no Unicode. O mesmo 巂 aparece no julgamento do [[Hex29]], com uma cabeça de pássaro em cima ([[巂-mw]]).
+* No mesmo lugar, o Manuscrito de Xangai escreve 𥍋 (從乃𥍋之) (⿰目巂, U+2534B), com o mesmo 巂; os editores de Xangai o leem como 繘 ("corda") ou 維, citando a mesma passagem do 《說文》 ([[Shangbo III]], p.165 do PDF).
+
+## Interpretações
+* (Zhang Zhenglang, Jicheng) 巂 usado por 維, "amarrar", pelo som.
+* *(Interpretação nossa, a verificar)* Ver [[巂-mw]]: o pássaro (隹) preso, que combina com a linha, em que alguém é amarrado (拘係之) e depois atado (維之) antes da oferenda do rei na Montanha do Oeste.
