@@ -1,7 +1,7 @@
 ---
 title: ⿱今凶 por 禽 (manuscrito de Xangai)
 ---
-No [[Hex32L4]] (田无禽, "na caçada, não há presa"), o Manuscrito de Xangai escreve 禽 como 今 em cima de uma rede (凶, um recipiente com um X):
+No [[Hex07L5]], no [[Hex08L5]], no [[Hex32L4]] (田无禽, "na caçada, não há presa"), o Manuscrito de Xangai escreve 禽 como 今 em cima de uma rede (凶, um recipiente com um X):
 
 ![Manuscrito](/chinese/pict/⿱今凶-sh-original.png)
 
@@ -20,6 +20,7 @@ No [[Hex32L4]] (田无禽, "na caçada, não há presa"), o Manuscrito de Xangai
 * O Manuscrito de Mawangdui tem nesse lugar outra forma, que [[Jicheng III]] considera um erro por 禽 ([[⿱今⿶凵⿴口乂-mw]]).
 
 * Também no [[Hex48L1]] (舊井无禽, "no poço velho não há bichos"), escrito 舊汬亡⿱今凶; os editores remetem à nota da tira 7 e leem 禽, "pegar (animais)" ([[Shangbo III]], p.200 do PDF).
+* Também no [[Hex08L5]] (失前禽, "deixa escapar a caça da frente"), escrito 前⿱今凶 ([[Shangbo III]], p.26 do PDF, tira 10).
 * Também no [[Hex07L5]] (田有禽, "na caçada há presa"), escrito 畋又⿱今凶; é ali (tira 8) que fica a primeira nota dos editores sobre este caractere.
 
 ## Interpretações
