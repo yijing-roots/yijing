@@ -18,6 +18,13 @@ No [[Hex38L5]] (厥宗噬膚, "o seu clã morde a carne"), onde o texto recebido
 * Mawangdui tem 筮 (o caractere da adivinhação com varetas) e o texto recebido 噬.
 * O caractere não existe no Unicode; ⿱⿰⿱亠口攵日 só descreve a forma impressa, que a foto confirma (o 日 embaixo é bem visível).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱⿰⿱亠口攵日: não encontramos esta forma no [[Zi Tools]] nem no [[CUHK Lexis]].
+* 筮:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/筮-505_4_0-wbg.png) — [[Zi Tools]] 505_4_0. O [[Zi Tools]] não tem 筮 nas tiras de Chu, e só tem 噬 a partir do 熹平石經 (175-183 EC); o [[CUHK Lexis]] só tem a forma do selo (小篆) de 筮, sem explicação.
+
 ## Interpretações
 * (Editores) Lido como 噬 ou 齧, "morder, roer": 噬膚, "morder a carne".
 * *(Interpretação nossa, a verificar)* Em cima, 亠 + 口 com 攵 (a mão com bastão) e, embaixo, 日 (sol, ou um recipiente): o desenho parece mais uma ação ritual do que uma mordida. Mawangdui escreve 筮 (adivinhação), e a linha fala do clã (宗, o templo dos ancestrais): é possível que a linha falasse de uma cerimônia no templo, com a carne do sacrifício, e não só de morder.
