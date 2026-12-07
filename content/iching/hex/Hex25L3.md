@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       …人之𠭁邑人之
     mw: 六三无…或擊…之得邑人之茲乚
-    sh2: …人之[[⿱目又-sh]]邑人之[[⿱才火]]
+    sh2: …人之[[⿱目又-sh]]邑人之[[⿱才火-sh]]
 tuanzhuan: # commentary
   sources:
     re:
