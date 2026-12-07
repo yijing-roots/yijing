@@ -16,9 +16,24 @@ Onde o texto recebido tem 厲 ("perigo, aspereza"), o Manuscrito de Mawangdui es
 
 * 𭙿 existe no Unicode (U+2D67F, ⿸广萬), mas nenhuma das fontes que usamos o desenha.
 * O Manuscrito de Xangai escreve nesses lugares [[𥖣-sh]] (石 + 萬).
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𭙿:
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC), com 广: ![tiras de Qin](/chinese/pict/hist/𭙿-280_3_0-wbg.png) — [[Zi Tools]] 280_3_0. O [[Zi Tools]] tem também uma forma de 張家山 (Han, c. 186 AEC): era uma forma comum de 厲 nessa época. O [[CUHK Lexis]] não tem 𭙿.
+* 厲:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), 厂 com 萬: ![bronze](/chinese/pict/hist/厲-1355_0_0-wbg.png) — [[Zi Tools]] 1355_0_0.
+* 萬:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um escorpião, com as pinças e a cauda: ![ossos oraculares](/chinese/pict/hist/萬-822_3_2-wbg.png) — [[Zi Tools]] 822_3_2.
+    * Bronze (dinastia Shang, c. 1300-1046 AEC): ![bronze](/chinese/pict/hist/萬-1850_3_0-wbg.png) — [[Zi Tools]] 1850_3_0 (classificado sob 蠆).
+* Segundo o [[CUHK Lexis]]:
+    * 厲 é 厂 com 萬 dando o som; 厂 é uma abreviação de 石 (a pedra), e alguns bronzes e tiras escrevem o 石 inteiro, como **a tira 22 do próprio Zhouyi de Xangai** ("又厲，利巳", "há perigo; é favorável parar", segundo 陳鼓應) (veja [[𥖣-sh]]). 厲 é a forma original de 礪: a pedra de amolar, áspera e dura. Daí "amolar, treinar", "severo", "violento" e "perigo".
+    * 萬 desenha um escorpião; foi emprestado para o número "dez mil", e para o escorpião se criou 蠆 (萬 com 虫). No período Qin, as pinças do escorpião viraram 艹.
 * Aparece em: [[Hex01L3]], [[Hex06L3]], [[Hex09L6]], [[Hex10L5]], [[Hex18L1]], [[Hex21L5]], [[Hex24L3]], [[Hex26L1]], [[Hex33L1]], [[Hex33L3]], [[Hex34L3]], [[Hex35L4]], [[Hex35L6]], [[Hex37L3]], [[Hex38L4]], [[Hex43]], [[Hex49L3]], [[Hex51L2]], [[Hex51L5]], [[Hex52L3]], [[Hex62L4]] e [[Hex63L6]].
 
 ## Interpretações
 * (Jicheng) É uma forma de 厲; 广 e 厂 se trocam com facilidade na escrita.
 * 萬 é, na origem, o desenho de um escorpião.
+* ([[CUHK Lexis]]) 厲 é, na origem, a pedra de amolar (礪); o 厂 é a pedra abreviada.
 * *(Interpretação nossa, a verificar)* Com 厂 (penhasco), 厲 pode ser lido como a pedra áspera da encosta; com 广 (abrigo), o desenho seria o escorpião dentro de casa, debaixo do teto: o perigo que entra no lugar onde se vive. As duas formas guardam a ideia de algo que fere, escondido.
