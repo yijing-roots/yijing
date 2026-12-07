@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六五：射雉一矢亡，終以譽命。
+    mw: 六五射雉一矢亡乚冬以舉命乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -20,7 +20,15 @@ No [[Hex44L1]] (羸豕孚蹢躅, "o porco magro/preso fica inquieto"), onde o te
 * O nome ⿳亡口⿲月角凡 só descreve a forma impressa; não existe no Unicode.
 
 * Também no julgamento do [[Hex48]] (羸其瓶, "quebra o seu jarro"), escrito ⿳亡口⿲月角凡丌缾; ali os editores leem 羸 como "fraco, estragado" ([[Shangbo III]], p.200 do PDF). O Manuscrito de Mawangdui tem 纍 nesse lugar.
+* E no [[Hex56L1]] (旅瑣瑣, "o viajante, mesquinho"), seguido da marca de repetição (＝), onde o texto recebido e o Manuscrito de Mawangdui têm 瑣瑣 ("miúdo, mesquinho"). Ali os editores dizem ([[Shangbo III]], p.212 do PDF): "repetido; de 角, com o som de 羸; pode-se ler 瑣 (羸 e 瑣 estão no mesmo grupo de rima, 歌部): miúdo, insignificante". Citam o 《抱朴子·守堉》: "fica com a areia miúda (瑣沙) e joga fora as joias de 隋 e de 和"; 瑣瑣 é como "pequeno, pequeno".
+
+![Manuscrito](/chinese/pict/⿳亡口⿲月角凡-sh-original-2.png)
+
+::: figcaption
+[[Shangbo III]] \[p.69 do PDF, tira 53, 2º pedaço, no [[Hex56L1]], após 初六遊]
+:::
 
 ## Interpretações
 * (Editores) Variante de 羸, com 角 no lugar de 羊.
+* (Editores, no [[Hex56L1]]) Lido como 瑣, "miúdo", pelo som.
 * *(Interpretação nossa, a verificar)* 羸 tem um animal (羊) no meio; aqui o animal é trocado pelo chifre (角). Na mesma linha está o porco (豕), e no fim do hexagrama (L6) "os chifres" (丌角): talvez o copista tenha escolhido o chifre como a marca do animal, ou seja só uma forma regional de escrever 羸.

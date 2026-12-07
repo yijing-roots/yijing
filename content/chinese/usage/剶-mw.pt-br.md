@@ -18,6 +18,7 @@ No [[Hex23]], onde o texto recebido tem 剝 ("descascar, arrancar a casca"), o M
 * 彖 e 彔 são quase iguais na escrita da época, e se confundem com frequência.
 * 彖 é também o nome do comentário 彖傳 (*tuàn zhuàn*), que explica os julgamentos dos hexagramas.
 * Nas outras fontes: o Manuscrito de Fuyang tem 僕 no [[Hex23L1]], [[Hex23L2]] e [[Hex23L4]] (僕牀以辨…).
+* Fora do [[Hex23]], o mesmo 剶 aparece no [[Hex56L2]] (得童剶), onde o texto recebido tem 童僕 ("jovem servo"). [[Jicheng III]] o imprime 剶(剝—僕): lido como 剝, que ali vale 僕. É o caminho inverso do Manuscrito de Fuyang no [[Hex23]], que escreve 僕 onde o texto recebido tem 剝.
 
 ## Interpretações
 * (Jicheng) 剶 é só uma outra forma de escrever 剝, por causa da semelhança e do som próximo.

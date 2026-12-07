@@ -9,6 +9,8 @@ zhouyi: # judgement
       九三：旅焚其次，喪其童僕，貞厲。
     sh: |
       九晶焚其其僮僕貞礪
+    mw: 九三…亡亓…
+    sh2: 九晶[[⿺辶旅-sh]]焚丌宋[[⿰尢也-sh]]丌僮[[⿰亻⿱丵臣-sh]]貞＝[[𥖣-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

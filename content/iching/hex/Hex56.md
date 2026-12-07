@@ -18,6 +18,8 @@ name:
     fu: 旅
     wj: 旅
     ma: 旅
+    sh2: |
+      [[⿺辶旅-sh]]
 
 zhouyi: # judgement
   sources:
@@ -25,6 +27,9 @@ zhouyi: # judgement
       旅：小亨，旅貞吉。
     sh: |
        [[sh-outer-black]] 少鄉貞吉
+    mw: 旅少亨旅貞吉乚
+    sh2: |
+      [[⿺辶旅-sh]][[sh-outer-black]]少卿[[⿺辶旅-sh]]貞吉
 tuanzhuan: # commentary
   sources:
     re: |

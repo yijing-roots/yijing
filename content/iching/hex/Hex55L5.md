@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       六五章又慶懙吉
     mw: 六五來章有慶舉吉乚
-    sh2: 六五[[莝-sh]]章又慶㦛吉
+    sh2: 六五[[莝-sh]]章又慶[[㦛-sh]]吉
 tuanzhuan: # commentary
   sources:
     re: |
