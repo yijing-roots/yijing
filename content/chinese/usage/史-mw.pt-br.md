@@ -1,5 +1,5 @@
 ---
-title: escriba, escrito no lugar de 夬 (manuscrito de Mawangdui)
+title: 史 por 夬 (manuscrito de Mawangdui)
 ---
 No [[Hex10L5]], onde o texto recebido tem 夬履 ("pisar decidido"), o caractere no Manuscrito de Mawangdui tem exatamente a forma de 史 (escriba, registro):
 
@@ -17,6 +17,18 @@ No [[Hex10L5]], onde o texto recebido tem 夬履 ("pisar decidido"), o caractere
 * A nota 〔二〕 de [[Jicheng III]] diz: "史〈夬〉 segue a leitura de 張政烺; o 整理小組 (a equipe original de transcrição) leu diretamente 夬. Examinando a forma, ela é de fato idêntica a 史."
 * Na escrita clerical, 夬 (uma mão segurando um anel partido) e 史 (uma mão segurando um estilete/recipiente de registros) ficam muito parecidos.
 * O nome do [[Hex43]] é 夬 no texto recebido.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 史:
+    * Ossos oraculares (dinastia Shang, grupo 歷組; a data desse grupo é discutida, c. 1200-1100 AEC), uma mão que segura uma haste com a ponta em forquilha: ![ossos oraculares](/chinese/pict/hist/史-199_1_1-wbg.png) — [[Zi Tools]] 199_1_1.
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/史-83_0_2-wbg.png) — [[Zi Tools]] 83_0_2.
+* 夬:
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/夬-80_0_0-wbg.png) — [[Zi Tools]] 80_0_0. Em Qin, 史 e 夬 já são quase iguais: só o traço de cima e a mão mudam um pouco.
+* Segundo o [[CUHK Lexis]]:
+    * 史, 吏, 事 e 使 eram um só caractere. Nos ossos, uma mão que segura algo; o que ela segura é discutido: uma bandeira (吳其昌), um recipiente de tiras escritas (王國維), um pincel (馬敍倫), um instrumento de caça (陳夢家, 徐中舒). O [[Shuowen Jiezi]]: "記事者也" ("quem registra os fatos").
+    * Nos ossos, 史 é um cargo ("大乙史", o encarregado do culto a 大乙), "o assunto" e "enviar". Só no fim de Qin e no começo de Han os três se separaram: 史 quem segura os escritos, 吏 quem governa, 事 o serviço (segue 王國維).
 
 ## Interpretações
 * (Jicheng, 張政烺) Erro do copista: a intenção era 夬.
