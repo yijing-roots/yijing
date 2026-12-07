@@ -29,7 +29,7 @@ zhouyi: # judgement
     fu: |
       …不利涉大…
     mw: 訟有復洫寧[[哀-mw]]吉冬兇利用見大人乚不利涉大川乚
-    sh2: 訟[[sh-solid-red]]又孚懥中吉冬凶𥝢用見大人不𥝢涉大川
+    sh2: 訟[[sh-solid-red]]又孚懥[[⿱啇心-sh]]中吉冬凶利用見大人不利涉大川
 tuanzhuan: # commentary
   sources:
     re: |

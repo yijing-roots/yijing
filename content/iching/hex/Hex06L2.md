@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       九二不克訟䢜肤其邑人晶四戶亡
     mw: 九二不克訟歸而逋亓邑人三百戶无省乚
-    sh2: 九二不克訟䢜肤丌邑人晶[[四-sh]]戶亡𧚫
+    sh2: 九二不克訟䢜肤丌邑人晶[[四-sh]]戶亡[[⿰礻青-sh]]
 tuanzhuan: # commentary
   sources:
     re: |
