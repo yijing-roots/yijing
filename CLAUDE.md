@@ -286,6 +286,7 @@ Things learned while working that are not obvious from the files:
 
 ## Pending review by the user
 Decisions and uncertain points that the user has not reviewed yet (newest first). Remove an item once the user has reviewed it.
+* ⿰身宮-mw (the user's older page, Hex04L3 and Hex52L4): Jicheng prints the same form as ⿱穴⿰身巳-mw (穴 over 身 and 巳) in Hex04L3, Hex52L4 and Hex59L3; ⿰身宮 is Shaughnessy's reading. Hex04L3's mw now links ⿱穴⿰身巳-mw too (Hex52L4 already did), so ⿰身宮-mw is no longer linked from a hexagram; it is linked from ⿱穴⿰身巳-mw as the discussion of that reading. The user's conclusion (⿰身宮, the body as a palace) is kept under Interpretações.
 * 蔑-mw (Hex23L1, Hex23L2; the user's older page): Jicheng prints 蔕(幭—蔑), i.e. the silk has 蔕 (艹 over 帶), not the ⿰苜戈 that the page showed (its source is unknown; Shaughnessy has a similar form). The page's inline_text is now 蔕, so the mw text shows 蔕; the page name stays 蔑-mw. On the photo the character looks like the Qin 帶. The user may want to rename the page to 蔕-mw.
 * Hex52L5 mw corrected: 肞 (U+809E, 月 + 叉) → [[⿰肉父-mw]], the printed ⿰月父 (checked on Jicheng). There are now two pages for the same printed form: ⿰月父-mw (Hex31L6) and ⿰肉父-mw (Hex52L5, the user's older page arguing for 肉). The user may want to merge them.
 * Hex25L2 sh2 corrected: 掙 → [[⿰井爭-sh]] (the editors print 井 + 爭 and say so in the note, p.169; CUHK quotes the strip the same way). New usage page ⿰井爭-sh.
