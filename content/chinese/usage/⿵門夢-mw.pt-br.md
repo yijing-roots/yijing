@@ -18,8 +18,21 @@ No [[Hex38L6]] (匪寇婚媾, "não são ladrões, é um casamento"), onde o tex
 * O Manuscrito de Xangai tem 昏 (sem 女) nesse lugar.
 * O caractere não existe no Unicode; ⿵門夢 descreve a forma impressa, que a foto confirma.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿵門夢: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. O [[Zi Tools]] não tem formas antigas de 婚.
+* 昏:
+    * Ossos oraculares (dinastia Shang, grupo 何組, c. 1190-1100 AEC), o sol embaixo de uma pessoa: ![ossos oraculares](/chinese/pict/hist/昏-420_4_0-wbg.png) — [[Zi Tools]] 420_4_0.
+    * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/昏-646_10_0-wbg.png) — [[Zi Tools]] 646_10_0.
+* 夢:
+    * Tiras de bambu de Chu (子彈庫, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/夢-663_0_0-wbg.png) — [[Zi Tools]] 663_0_0.
+* Segundo o [[CUHK Lexis]]:
+    * 昏 é 日 (o sol) com 氏 (de 氐, "baixo"): o sol que se põe, a hora depois do pôr do sol (segue 郭沫若 e 姚孝遂). Nos ossos: "旦至于昏不雨", "da manhã ao 昏 não chove". **A partir do meio de Zhou do Oeste, 昏 e 婚 se trocam com 聞**: o casamento é escrito com 聞. Nas tiras de Chu, 昏 é usado por 聞 e por 問. Na seda de Han, 昏 é escrito com 民 (que dá o som).
+    * 夢: nos ossos, 爿 (a cama) com uma figura de olhos e sobrancelhas em movimento: o sonhador (segue 謝明文). Nos bronzes, com 夕 (a noite). Nos Reinos Combatentes, a parte de cima de 夢 se confunde com a de 蔑.
+
 ## Interpretações
 * (Jicheng) Usado por 婚.
-* *(Observação nossa, a verificar)* Não está claro qual parte dá o som: 門 é o fonético de 聞 e 問, de som próximo a 昏/婚, e 夢 também pode ser.
+* *(Observação nossa, a verificar)* Não está claro qual parte dá o som: 門 é o fonético de 聞 e 問, de som próximo a 昏/婚, e 夢 também pode ser. O [[CUHK Lexis]] diz que, desde Zhou do Oeste, 婚 é escrito com 聞 (que tem 門), o que apoia 門 como a parte do som.
 * 昏 é o crepúsculo: o casamento antigo era feito ao entardecer (o comentário de 鄭玄 ao 《儀禮·士昏禮》, citado pelos editores do [[Shangbo III]] na nota do mesmo verso, p.186 do PDF: "o casamento do oficial tem o crepúsculo como hora marcada", 士娶妻之禮，以昏為期).
 * *(Interpretação nossa, a verificar)* O desenho do manuscrito junta a porta e o sonho, a hora em que se fecha a porta e se vai dormir: o crepúsculo do casamento visto de dentro da casa. No [[Hex38L6]], quem chega à porta ao entardecer parece um ladrão, mas é o cortejo da noiva.
