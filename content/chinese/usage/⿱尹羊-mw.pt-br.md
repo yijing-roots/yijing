@@ -18,6 +18,19 @@ No [[Hex59L4]] (渙其群, "dispersa o seu grupo"), onde o texto recebido tem �
 * O Manuscrito de Xangai tem 羣 neste lugar.
 * O nome ⿱尹羊 só descreve a forma impressa; não o encontramos no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱尹羊: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 羣:
+    * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/羣-371_4_0-wbg.png) — [[Zi Tools]] 371_4_0. O [[Zi Tools]] só tem 羣 a partir do fim das Primaveras e Outonos.
+* 尹:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma mão que segura uma vara: ![ossos oraculares](/chinese/pict/hist/尹-186_3_2-wbg.png) — [[Zi Tools]] 186_3_2.
+* Segundo o [[CUHK Lexis]]:
+    * 尹 é a mão (又) que segura uma vara: quem tem o poder. Outra opinião: a mão que segura o pincel, porque 尹 era um cargo de escriba (segue 王國維 e 裘錫圭). Nos ossos, 尹 e 多尹 são altos ministros ("令尹作大田", "mandar o 尹 preparar o grande campo", 合集 9472).
+    * **Nos ossos, 君 e 尹 são o mesmo caractere: o 口 de 君 é só um enfeite** ("多君" = "多尹"). Os livros antigos também trocam 君氏 e 尹氏 (segue 章太炎).
+
 ## Interpretações
 * (Jicheng) 羣, "rebanho, grupo".
+* ([[CUHK Lexis]]) Como 君 e 尹 eram o mesmo caractere, ⿱尹羊 pode ser simplesmente 羣 sem o 口.
 * *(Interpretação nossa, a verificar)* 尹 desenha uma mão segurando um bastão: quem governa, quem conduz. Sobre o carneiro, é o pastor com o cajado: o rebanho que tem quem o guie. Sem o 口 (a boca que dá ordens), fica só a mão que conduz.
