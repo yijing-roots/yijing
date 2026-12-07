@@ -15,8 +15,8 @@ No [[Hex17L2]] (係小子，失丈夫, "prende-se ao menino, perde o homem feito
   ![Transcrito](/chinese/pict/unk-失-sh-transcr-wbg.png) — [[Shangbo III]] \[p.32 do PDF]
 
 * Na nota do [[Hex17L2]], explicam o sentido: "seguir isto e perder aquilo" (意從此失彼) ([[Shangbo III]], p.163 do PDF).
-* A forma impressa não existe no Unicode. [[Unearthing the Changes]] e a edição de biroco usam uma imagem para ele, também parecida com 遊.
-* Antes desta página, o caractere faltava no nosso sh2 do [[Hex17L2]] e do [[Hex17L3]] (como no sh, onde o caractere da área privada se perdeu); a nota da tira, "46 caracteres", confirma que ele está lá.
+* A forma impressa não existe no Unicode. A edição de biroco usa uma imagem para ele, também parecida com 遊.
+* [[Unearthing the Changes]] usa para ele o caractere da área privada U+EA76 (com página própria em `content/chinese/custom`), que também aparece no [[Hex08L5]] (王三驅失前禽). Antes desta página, nosso sh2 do [[Hex17]] usava esse mesmo caractere da área privada.
 * Mawangdui e o texto recebido têm 失.
 
 ## Interpretações
