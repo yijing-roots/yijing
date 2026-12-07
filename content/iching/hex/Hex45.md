@@ -16,6 +16,7 @@ name:
     mw: 卒
     wj: 卒
     ma: 萃
+    sh2: 啐
 
 zhouyi: # judgement
   sources:
@@ -26,6 +27,8 @@ zhouyi: # judgement
        [[sh-outer-red]] 王于𥝢見大人鄉𥝢貞用大牲𥝢又卣
     fu: |
       …吉
+    mw: 卒王段于廟利見大人亨利貞用大生吉利有攸往乚
+    sh2: 啐[[sh-outer-red]]王[[⿱吅各-sh]]于[[𫳝-sh]]利見大人卿利貞用大牲利又卣[[𨓏-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

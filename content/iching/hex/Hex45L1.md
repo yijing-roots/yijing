@@ -11,6 +11,8 @@ zhouyi: # judgement
       初六又孚不冬乃廼若一斛于笑勿卹亡咎
     fu: |
       初六有□…
+    mw: 初六有復不終乃乳乃卒若亓號一屋于芙勿血往无咎乚
+    sh2: 初六又孚不冬乃[[⿱⿲口幺口⿵冂又-sh]]卤啐若[[𫊝-sh]]一斛于芺勿卹[[𨓏-sh]]亡咎
 tuanzhuan: # commentary
   sources:
     re: |

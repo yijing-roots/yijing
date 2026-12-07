@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：大吉，无咎。
+    mw: 九四大吉无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
