@@ -36,6 +36,20 @@ Onde o texto recebido tem 號 ("gritar, clamar"), o Manuscrito de Xangai escreve
 * O Manuscrito de Mawangdui escreve 號 nos quatro lugares.
 * 𫊝 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𫊝:
+    * Tiras de bambu de Chu (上博, c. 300 AEC), 口 sob 虍: ![tiras de Chu](/chinese/pict/hist/𫊝-488_10_0-wbg.png) — [[Zi Tools]] 488_10_0.
+    * Tiras de bambu de Chu (天星觀, túmulo de c. 340 AEC): ![tiras de Chu](/chinese/pict/hist/𫊝-488_8_1-wbg.png) — [[Zi Tools]] 488_8_1. **O [[Zi Tools]] classifica essas formas sob 虐 ("cruel; desgraça")**, e tem a mesma forma em 包山 e 信陽.
+* 唬:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/唬-82_0_0-wbg.png) — [[Zi Tools]] 82_0_0.
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), a boca ao lado do tigre: ![bronze](/chinese/pict/hist/唬-130_4_0-wbg.png) — [[Zi Tools]] 130_4_0.
+* Segundo o [[CUHK Lexis]]:
+    * 唬 é 口 com 虎 (que também dá o som): o rugido do tigre. **Nos Reinos Combatentes, o 口 muitas vezes passa para baixo do tigre**, como na tira. Nos bronzes e nas tiras de 上博, 唬 é usado pela partícula 乎.
+    * O [[Shuowen Jiezi]] dá a forma 虎 + 口 como forma antiga de 虐; a inscrição de Qin 《詛楚文》 também escreve 虐 assim. 虐, nos ossos, é o tigre que agarra uma pessoa para devorá-la; daí "cruel" e "desgraça".
+
 ## Interpretações
 * (Editores) Forma de 唬, usada por 號.
+* ([[Zi Tools]], [[CUHK Lexis]]) A mesma forma é usada por 虐 ("crueldade, desgraça") em outros textos de Chu. Nas linhas do Zhouyi, os textos paralelos têm 號, o que apoia a leitura dos editores.
 * *(Interpretação nossa, a verificar)* O desenho é a boca (口) sob a cabeça do tigre (虍): o rugido. 號 também tem o tigre (虎) ao lado de 号 (grito). No [[Hex43]] (夬, "romper, decidir"), o grito aparece duas vezes: na L2, o alarme dado à noite, que afasta o medo; na L6, a falta do grito (忘𫊝, "esquecer/não ter o grito"), que termina mal.
