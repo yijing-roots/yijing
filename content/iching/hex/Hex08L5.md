@@ -12,6 +12,8 @@ zhouyi: # judgement
       九五顯比王晶驅前邑人不戒吉
     fu: |
       九五顯比王用三驅失前禽邑人不…
+    mw: 九五顯比王用三驅失前禽邑人不戒吉乚
+    sh2: 九五顯比王晶驅前邑人不戒吉
 tuanzhuan: # commentary
   sources:
     re: |

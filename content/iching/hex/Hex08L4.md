@@ -11,6 +11,8 @@ zhouyi: # judgement
       六四外𢻹之亡不𥝢
     fu: |
       …不獲
+    mw: 六四外比之貞吉乚
+    sh2: 六四外𢻹之亡不𥝢
 tuanzhuan: # commentary
   sources:
     re: |

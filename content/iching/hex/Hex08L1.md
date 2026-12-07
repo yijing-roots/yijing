@@ -12,6 +12,8 @@ zhouyi: # judgement
       初六又孚比之亡咎又孚缶冬逨又它吉
     fu: |
       …比之毋…
+    mw: 初六有復比之无咎有復盈缶冬來或沱吉乚
+    sh2: 初六又孚比之亡咎又孚海缶冬逨又它吉
 tuanzhuan: # commentary
   sources:
     re: |

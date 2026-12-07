@@ -9,6 +9,8 @@ zhouyi: # judgement
       六二：比之自內，貞吉。
     sh: |
       六二比之自內吉
+    mw: 六二比之…貞吉乚
+    sh2: 六二比之自內吉
 tuanzhuan: # commentary
   sources:
     re: |
