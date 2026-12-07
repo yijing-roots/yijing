@@ -22,7 +22,7 @@ zhouyi: # judgement
   sources:
     re: |
       晉：康侯用錫馬蕃庶，晝日三接。
-    mw: 溍康矦用[[𨲎]]馬蕃庶晝日三緁乚
+    mw: 溍康矦用[[𨲎-mw]]馬蕃庶晝日三緁乚
     sh2: …
 tuanzhuan: # commentary
   sources:
