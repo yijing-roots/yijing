@@ -18,6 +18,20 @@ No julgamento do [[Hex16]] (利建侯行師, "é favorável estabelecer senhores
 * O texto recebido tem 侯.
 * 𥎦 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 侯 / 𥎦:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), o alvo (厂) com a flecha (矢): ![ossos oraculares](/chinese/pict/hist/侯-353_2_0-wbg.png) — [[Zi Tools]] 353_2_0.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/侯-672_2_0-wbg.png) — [[Zi Tools]] 672_2_0; no [[CUHK Lexis]], o 令方彝 ("諸侯：侯、甸、男", os senhores de vários graus).
+    * Tiras de bambu de Chu (上博, c. 300 AEC, a mesma coleção do nosso Zhouyi), ainda sem 人: ![tiras de Chu](/chinese/pict/hist/侯-517_3_2-wbg.png) — [[Zi Tools]] 517_3_2.
+    * Selo do [[Shuowen Jiezi]] (c. 100 EC), já com 人: ![selo](/chinese/pict/hist/侯-529_1_3-wbg.png) — [[Zi Tools]] 529_1_3.
+    * (Observação nossa) Nas formas do [[Zi Tools]] anteriores a Qin (ossos, bronzes, Chu), não vemos o 人: são 厂 com 矢. O 人 aparece nas tiras de Qin e de Han.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e nos bronzes, 侯 é 厂 com 矢: flechas cravadas no alvo. O sentido original é "alvo" (antigamente, 射侯, "o alvo do tiro").
+    * Já nos ossos oraculares, 侯 é o título dos senhores (侯伯, 諸侯).
+    * O [[Shuowen Jiezi]] dá o rito: no banquete da primavera, cada grau atirava num alvo diferente (o rei, em ursos, tigres e leopardos; os senhores, em ursos, javalis e tigres; os grandes oficiais, em alces; os oficiais, em cervos e javalis), e a oração dizia: "não sejas como o senhor que não vem à corte do rei; por isso atiramos em ti".
+
 ## Interpretações
 * (《說文》, editores) 侯: o alvo de pano (厂) e a flecha (矢); o senhor é quem acerta o alvo.
 * *(Interpretação nossa, a verificar)* O desenho guarda a origem da palavra: antes de ser um título, 侯 era o alvo do tiro ritual. "Estabelecer senhores" seria, literalmente, armar o alvo.
