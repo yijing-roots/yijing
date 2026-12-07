@@ -1,5 +1,5 @@
 ---
-title: ⿱艹播, erro por 藩 (manuscrito de Mawangdui)
+title: ⿱艹播 por 藩 (manuscrito de Mawangdui)
 ---
 No [[Hex34L4]] (藩決不羸, "a cerca se rompe, e [o carneiro] não fica preso"), onde o texto recebido tem 藩 ("cerca, sebe"), o Manuscrito de Mawangdui escreve um caractere com 扌 (mão) no lugar de 氵 (água):
 
@@ -17,6 +17,17 @@ No [[Hex34L4]] (藩決不羸, "a cerca se rompe, e [o carneiro] não fica preso"
 * No mesmo hexagrama, o [[Hex34L3]] e o [[Hex34L6]] (羝羊觸藩, "o carneiro bate na cerca") têm 藩 escrito normalmente na seda.
 * Na foto, o 扌 e o 番 são claros; o 艹 em cima está apagado.
 * O caractere não existe no Unicode. O Manuscrito de Xangai não tem esse trecho.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱艹播: o [[Zi Tools]] não tem esta forma. O [[Zi Tools]] não tem formas antigas de 播 nem de 藩.
+* 番:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), 釆 sobre 田: ![bronze](/chinese/pict/hist/番-97_3_0-wbg.png) — [[Zi Tools]] 97_3_0.
+* Segundo o [[CUHK Lexis]]:
+    * 番 é 田 com 釆 dando o som; o sentido original é discutido: a mão que solta as sementes no campo, a forma antiga de 播 (高田忠周). **Na seda de Mawangdui, 番 é usado por 播** ("番于下土", "semear na terra de baixo"). O [[Shuowen Jiezi]] vê em 番 a pata de um animal.
+    * 播: nos bronzes, 釆 com 攴; "semear, espalhar", e também "exilar".
+    * 藩 é 艸 com 潘 dando o som: "a cerca viva". **O [[CUHK Lexis]] cita como exemplo o 大壯: "羝羊觸藩，羸其角"** ([[Hex34L3]]).
 
 ## Interpretações
 * (Jicheng) Erro do copista por 藩, "cerca".
