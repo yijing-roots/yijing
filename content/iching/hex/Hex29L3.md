@@ -7,8 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六三：來之坎坎，險且枕，入于坎窞，勿用。
-    mw: |
-      六三，來之贛贛，噞且訦， 人…贛閻，…。
+    mw: 六三來之贛＝噞且訦人�贛閻…乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

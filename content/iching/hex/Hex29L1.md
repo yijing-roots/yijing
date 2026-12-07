@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初六：習坎，入于坎窞，凶。
+    mw: 初六習贛人贛閻凶乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

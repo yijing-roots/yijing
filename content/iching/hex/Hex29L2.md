@@ -9,6 +9,8 @@ zhouyi: # judgement
       九二：坎有險，求小得。
     fu: |
       …有險…
+    mw: 九二贛有訦求少得乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,6 +10,8 @@ zhouyi: # judgement
     fu: |
       上六係用徽纆寘于叢棘…歲不得凶
       卜齊不齊卜田不得利中…
+    mw: 尚六系用諱纆[[⿰⿱示土見]]之于繱勒三歲弗得兇
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
