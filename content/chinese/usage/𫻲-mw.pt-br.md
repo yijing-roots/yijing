@@ -14,10 +14,23 @@ No [[Hex50L2]] (我仇有疾, "meu companheiro está doente"), onde o texto rece
 
   ![Transcrito](/chinese/pict/𫻲-mw-transcr-wbg.png) — [[Jicheng III]]
 
-* Na nota, citam Zhang Zhenglang ([[Jicheng III]], p.38 do PDF, nota 1): "o texto de 王弼 tem 仇. O caractere é 救 ('socorrer'); no manuscrito de seda, caracteres com 攴 (a mão com o bastão) muitas vezes são escritos por engano com 戈. Aqui é usado por 仇".
+* Na nota, o Jicheng cita Zhang Zhenglang ([[Jicheng III]], p.38 do PDF, nota 1): "o texto de 王弼 tem 仇. O caractere é 救 ('socorrer'); no manuscrito de seda, caracteres com 攴 (a mão com o bastão) muitas vezes são escritos por engano com 戈. Aqui é usado por 仇".
 * 求, 救 e 仇 têm som próximo.
 * O Manuscrito de Xangai perdeu este hexagrama.
 * 𫻲 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𫻲:
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC), 求 com 戈: ![tiras de Chu](/chinese/pict/hist/𫻲-305_6_0-wbg.png) — [[Zi Tools]] 305_6_0. O [[Zi Tools]] classifica essa forma sob 救: em Chu, 救 também era escrito com 戈, como na seda. O [[CUHK Lexis]] não tem 𫻲.
+* 救:
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), 求 com 攴 (a mão com o bastão): ![bronze](/chinese/pict/hist/救-386_3_0-wbg.png) — [[Zi Tools]] 386_3_0.
+* 求:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um bicho de muitas patas: ![ossos oraculares](/chinese/pict/hist/求-770_0_0-wbg.png) — [[Zi Tools]] 770_0_0 (classificado sob 蛷).
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e nos bronzes, 求 desenha um bicho de muitas patas (uma centopeia); é a forma original de 蛷 (segue 唐蘭 e 裘錫圭). O [[Shuowen Jiezi]] diz que 求 é a forma antiga de 裘 ("casaco de pele"), o que o [[CUHK Lexis]] considera errado.
+    * Já nos ossos, 求 é emprestado para "pedir, rogar", e lido como 咎 ("desgraça"). Nos bronzes: "procurar", "escolher" e "pedir (vida longa)".
 
 ## Interpretações
 * (Zhang Zhenglang) É 救, escrito com 戈 no lugar de 攴; usado por 仇 pelo som.
