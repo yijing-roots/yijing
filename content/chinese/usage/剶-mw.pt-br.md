@@ -20,6 +20,19 @@ No [[Hex23]], onde o texto recebido tem 剝 ("descascar, arrancar a casca"), o M
 * Nas outras fontes: o Manuscrito de Fuyang tem 僕 no [[Hex23L1]], [[Hex23L2]] e [[Hex23L4]] (僕牀以辨…).
 * Fora do [[Hex23]], o mesmo 剶 aparece no [[Hex56L2]] (得童剶), onde o texto recebido tem 童僕 ("jovem servo"). [[Jicheng III]] o imprime 剶(剝—僕): lido como 剝, que ali vale 僕. É o caminho inverso do Manuscrito de Fuyang no [[Hex23]], que escreve 僕 onde o texto recebido tem 剝.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 剶: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não o tem. 剝 só aparece no [[Zi Tools]] a partir do 熹平石經 (175-183 EC).
+* 彖:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um porco atravessado por um traço: ![ossos oraculares](/chinese/pict/hist/彖-575_4_1-wbg.png) — [[Zi Tools]] 575_4_1.
+* 彔:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um balde com gotas: ![ossos oraculares](/chinese/pict/hist/彔-446_5_1-wbg.png) — [[Zi Tools]] 446_5_1.
+* Segundo o [[CUHK Lexis]]:
+    * 彖: nos ossos, um porco com um traço, a flecha abreviada: o porco atingido por uma flecha; nos ossos, é uma vítima do sacrifício. Nos bronzes, a flecha atravessa o porco, ou uma corda o envolve: a caça do porco. O 彑 de cima é o pescoço do porco deformado. Nos bronzes, 彖 é lido 惰 ("negligente": "毋敢彖在乃服", "não ouses ser negligente no teu serviço", 毛公鼎, segundo 陳劍). O [[Shuowen Jiezi]]: "豕走也" ("o porco que escapa").
+    * 彔: talvez a roldana do poço (轆轤), com a alavanca em cima, o balde embaixo e as gotas de água (segue 李孝定). Nos ossos é lido 麓 ("o pé do monte"); nos bronzes, 祿 ("bênção, prosperidade").
+
 ## Interpretações
 * (Jicheng) 剶 é só uma outra forma de escrever 剝, por causa da semelhança e do som próximo.
+* ([[CUHK Lexis]]) 彖 é o porco abatido (atingido por uma flecha, ou amarrado); 彔 é a roldana do poço com as gotas de água.
 * *(Interpretação nossa, a verificar)* Pelo desenho: 彖 é um porco e 刂 é uma faca. A imagem seria a de esfolar ou esquartejar um porco, isto é, tirar-lhe a pele, o que combina com o sentido de "descascar, despir" do hexagrama. Já 彔 mostra um líquido escorrendo de um saco ou de um poço, e 剝 seria "raspar, descascar".
