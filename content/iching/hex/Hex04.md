@@ -16,7 +16,7 @@ name:
     mw: 蒙
     fu: 蒙
     ma: 蒙
-    sh2: 尨
+    sh2: …
   translations:
     pt-br:
       -
