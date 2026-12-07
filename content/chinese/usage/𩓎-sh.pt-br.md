@@ -18,6 +18,16 @@ No [[Hex16L4]] (勿疑, "não duvide"), onde o texto recebido tem 疑 ("dúvida"
 * O Manuscrito de Mawangdui tem outro caractere aqui (勿[[⿰𠤕子-mw]]); o texto recebido, 疑.
 * 𩓎 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𩓎: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 矣 (a parte que dá o som):
+    * Tiras de bambu de Chu (上博, c. 300 AEC, a mesma coleção do nosso Zhouyi): ![tiras de Chu](/chinese/pict/hist/矣-518_10_0-wbg.png) — [[Zi Tools]] 518_10_0. As formas mais antigas de 矣 no [[Zi Tools]] são dos Reinos Combatentes.
+* 頁 (a cabeça): veja as formas antigas em [[𩑋-sh]] (nos ossos e bronzes, uma pessoa ajoelhada com a cabeça grande).
+* 疑: veja as formas antigas em [[⿰𠤕子-mw]] (nos ossos, uma pessoa de pé, com um bastão, olhando para os lados sem saber para onde ir).
+
 ## Interpretações
 * (Editores) 疑, "duvidar", pelo som (矣 / 疑).
+* *(Interpretação nossa, a verificar)* O 疑 dos ossos oraculares já é uma pessoa que vira a cabeça, sem saber para onde ir (veja [[⿰𠤕子-mw]]); em 𩓎, essa cabeça é o próprio 頁.
 * *(Interpretação nossa, a verificar)* Com 頁, a cabeça: a dúvida como coisa da cabeça, o pensamento que hesita.
