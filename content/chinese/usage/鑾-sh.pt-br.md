@@ -18,6 +18,18 @@ No [[Hex53L2]] (飲食衎衎, "come e bebe com alegria"), onde o texto recebido 
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com outra forma (parecida com 堅): U+EB0C ([[]]).
 * O Manuscrito de Mawangdui tem 衎＝.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* O [[Zi Tools]] e o [[CUHK Lexis]] não têm formas antigas de 衎.
+* 鑾:
+    * Inscrições dos Tambores de Pedra (石鼓文, Primaveras e Outonos, data discutida, c. séc. VIII-V AEC), 䜌 com 金: ![tambores de pedra](/chinese/pict/hist/鑾-9_29-wbg.png) — [[Zi Tools]] 9_29.
+* 䜌:
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC), dois fios ligados com 言 no meio: ![tiras de Chu](/chinese/pict/hist/䜌-221_9_0-wbg.png) — [[Zi Tools]] 221_9_0. Não comparamos esta forma com a da tira em detalhe; elas não parecem iguais.
+* Segundo o [[CUHK Lexis]]:
+    * 鑾 é o sino preso ao jugo ou à barra do carro, que tilinta com o movimento, como o canto da ave 鸞; aparece em Zhou do Oeste. Nos bronzes é escrito 䜌, e só depois ganhou 金.
+    * 䜌 são dois fios ligados (a forma original de 聯, "ligar") com 言 no meio, que dá o som. Nos bronzes, 䜌 é usado por 蠻, 孌, 鑾 e 欒; nas tiras de Chu, por 變 ("mudar").
+
 ## Interpretações
 * (Editores) Não identificado; corresponde a 衎衎.
 * 鑾 é o sino que pendia dos arreios dos cavalos e do carro do soberano. *(a verificar: se a forma da tira é mesmo 鑾)*
