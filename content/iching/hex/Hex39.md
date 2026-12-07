@@ -14,6 +14,7 @@ name:
     mw: 䞿
     fu: 蹇
     ma: 蹇
+    sh2: 訐
 
 zhouyi: # judgement
   sources:
@@ -23,8 +24,8 @@ zhouyi: # judgement
       訐 [[sh-outer-red]] 𥝢西南不𥝢東北𥝢見大人
     fu: |
       …利西南…利東北利見…人貞吉卜…
-    mw: |
-      《蹇》：利西南，不利東北，利見大人，貞吉。
+    mw: 䞿利西南不利東北利見大人貞吉乚
+    sh2: 訐[[sh-outer-black]]𥝢西南不𥝢東北𥝢見大人
 tuanzhuan: # commentary
   sources:
     re: |

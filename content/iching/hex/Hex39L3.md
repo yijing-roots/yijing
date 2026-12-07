@@ -11,6 +11,8 @@ zhouyi: # judgement
       九晶訐反
     fu: |
       …往來反卜病不死…
+    mw: …
+    sh2: 九晶[[⿺辶生]]訐[[⿱來土]]反
 tuanzhuan: # commentary
   sources:
     re: |
