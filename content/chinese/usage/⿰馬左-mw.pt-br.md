@@ -14,9 +14,20 @@ No [[Hex45L3]] (萃如嗟如, "reunir-se, e suspirar"), onde o texto recebido te
 
   ![Transcrito](/chinese/pict/⿰馬左-mw-transcr-wbg.png) — [[Jicheng III]]
 
-* 嗟 tem 差 como componente fonético, e 差 contém 左; ⿰馬左 seria então lido pelo som. *(a verificar)*
+* 嗟 tem 差 como componente fonético, e 差 contém 左; ⿰馬左 seria então lido pelo som. Segundo o [[CUHK Lexis]], o próprio 左 é a parte que dá o som de 差 (veja abaixo).
 * O Manuscrito de Xangai perdeu esta linha.
 * O nome ⿰馬左 só descreve a forma impressa; não existe no Unicode.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰馬左: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. O [[Zi Tools]] só tem 嗟 nas pedras de Han.
+* 差:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/差-531_4_0-wbg.png) — [[Zi Tools]] 531_4_0.
+* Segundo o [[CUHK Lexis]]:
+    * 嗟 é 口 com 差 dando o som: uma exclamação ("ah!"), um suspiro. O [[CUHK Lexis]] cita o 離: "則大耋之嗟" ([[Hex30L3]]).
+    * **差: nos bronzes, 來 (o trigo) com a mão, esfregar o trigo para soltar o grão (a forma original de 搓, segue 夏淥); depois a mão ganhou 工 ou 口 embaixo, ficando igual a 左, que dá o som de 差.** Nos bronzes, 差 é usado por 佐 ("ajudar").
+    * 左 era, nos ossos, só a mão esquerda (𠂇); nos bronzes mais tardios ganha 工. É a forma original de 佐.
 
 ## Interpretações
 * (Jicheng) Usado por 嗟, pelo som.
