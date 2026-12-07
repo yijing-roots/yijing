@@ -18,6 +18,17 @@ No [[Hex43L5]] (莧陸夬夬, "o 莧 e o 陸, arrancados com decisão"), onde o 
 * [[Unearthing the Changes]] também transcreve 𦬩. O Manuscrito de Mawangdui escreve [[⿱勒灬-mw]].
 * 𦬩 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𦬩 e 𡴆: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não tem esses caracteres.
+* 六 (a parte que dá o som):
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), como um telhado: ![ossos oraculares](/chinese/pict/hist/六-819_0_1-wbg.png) — [[Zi Tools]] 819_0_1.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e bronzes mais antigos, 六 tem a mesma forma de 入 ("entrar"); talvez fossem um só caractere, e 六 tenha ganho dois traços para se distinguir quando foi emprestado para o número (segue 郭沫若, 李孝定, 丁山). Outra opinião: 六 desenha uma cabana, e seria a forma original de 廬 (segue 劉興隆). 裘錫圭 sugere que seja um antigo sinal de contar.
+    * O [[Shuowen Jiezi]] explica 六 pelo Yijing: "《易》之數，陰變於六，正於八" ("o número do Yi: o yin muda no seis e se firma no oito"); o [[CUHK Lexis]] diz que isso não é o sentido original.
+    * Nos bronzes, "西六𠂤" são os "seis exércitos do oeste" de Zhou.
+
 ## Interpretações
 * (Editores, 徐鍇) 陸 é 𡴆, um cogumelo; com o 莧 (o amaranto), são plantas tenras, fáceis de arrancar.
 * O texto recebido, com 陸 ("terra firme"), costuma ser lido como "a erva 莧 da terra" ou "o amaranto e o 商陸 (fitolaca)", conforme o comentário.
