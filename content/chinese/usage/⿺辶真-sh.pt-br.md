@@ -16,6 +16,18 @@ No [[Hex27L2]] e no [[Hex27L4]] (顛頤, "virar o queixo, alimentar-se ao contr�
 
 * O caractere não existe no Unicode com essa composição. Mawangdui e o texto recebido têm 顛.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿺辶真: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 真:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/真-1118_3_0-wbg.png) — [[Zi Tools]] 1118_3_0.
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/真-759_5_0-wbg.png) — [[Zi Tools]] 759_5_0.
+* Segundo o [[CUHK Lexis]]:
+    * **顛: nos ossos, uma pessoa (ou criança) de cabeça para baixo, caindo de um monte (阜): "cair"** (segue 唐蘭, 裘錫圭, 陳劍 e 蔣玉斌). Nos ossos: "子央亦顛", "子央também caiu (do carro)". Nos bronzes, 頁 com 真 dando o som; nas tiras de Chu, também 凵 com 真.
+    * **真 é 貝 (ou 鼎) com 𠂈 dando o som, e 𠂈 é a pessoa de cabeça para baixo, a forma original de 顛**: 真, 顛 e 殄 tinham som próximo. Para 何琳儀, 真 era a forma original de 珍 ("precioso").
+
 ## Interpretações
 * (Editores) 填頤, "encher a boca"; ou, como no texto recebido, 顛頤, "o queixo virado".
+* ([[CUHK Lexis]]) A parte de som de 真 (𠂈) já desenhava uma pessoa de cabeça para baixo, "cair": com 辶, o desenho junta a queda e o caminho.
 * *(Interpretação nossa, a verificar)* 顛 tem 頁 (cabeça): a cabeça de cabeça para baixo, cair. Com 辶, o manuscrito põe o movimento no lugar da cabeça: "andar atrás do alimento". O [[Hex27]] (頤, "a boca, o nutrir") pergunta de onde vem o alimento: buscar com as próprias pernas ou depender de outro.
