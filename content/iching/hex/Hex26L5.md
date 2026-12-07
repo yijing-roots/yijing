@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       六五芬豕之牙吉
     mw: 六五[[哭-mw]]豨之牙吉乚
-    sh2: 六五芬豕之[[𤘈]]吉
+    sh2: 六五芬豕之[[𤘈-sh]]吉
 tuanzhuan: # commentary
   sources:
     re: |

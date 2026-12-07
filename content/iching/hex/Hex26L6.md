@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       上九天之鄉 [[sh-hollow-black]]
     mw: 尚九何天之瞿亨
-    sh2: 上九[[⿰力可]]天之[[unk-衢-sh]]卿[[sh-hollow-black]]
+    sh2: 上九[[⿰力可-sh]]天之[[unk-衢-sh]]卿[[sh-hollow-black]]
 tuanzhuan: # commentary
   sources:
     re: |
