@@ -16,6 +16,7 @@ name:
     mw: 蒙
     fu: 蒙
     ma: 蒙
+    sh2: 尨
   translations:
     pt-br:
       -
@@ -32,6 +33,7 @@ zhouyi: # judgement
     mw: …求童＝蒙＝求我初筮吉再參[[擯-mw]]＝即不吉利貞乚
     fu:
       …我求童蒙求我…三瀆則不…
+    sh2: …
   translations:
     pt-br:
       - - o: 蒙：亨

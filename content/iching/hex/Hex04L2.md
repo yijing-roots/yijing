@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: |
       …老婦吉子克…人不吉
     mw: 九二枹蒙吉入婦吉子克家乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

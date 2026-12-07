@@ -8,6 +8,7 @@ zhouyi: # judgement
     re: |
       初六：發蒙，利用刑人，用說桎梏，以往吝。
     mw: 初六廢蒙利用㓝人乚用說桎梏巳往閵
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

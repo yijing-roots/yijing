@@ -193,7 +193,7 @@ Transcription conventions for `mw` and `sh2` (agreed while transcribing; see `co
 * Write exactly what is on the manuscript: no editorial punctuation, and the character as written, not the reading. Jicheng prints `X(Y)` for "X read as Y" and `X〈Y〉` for "X, a mistake for Y": we keep X in both cases (e.g. Hex05L5 is written 六五 on the silk, though Jicheng corrects it to 九五).
 * Jicheng's `【X】` means X is lost on the silk and restored by the editors: we write � (exactly one character clearly lost) or … (more, or an unknown count). Never copy the received text (or biroco's `[ ]`) into a gap.
 * Keep the silk's marks: the hook-shaped 句讀 mark on the silk (Jicheng prints it as 乚) is written 乚; the ditto mark 重文號 is written ＝ (e.g. 童＝蒙＝ = 童蒙童蒙).
-* If a whole Shanghai line is lost, leave `sh2` out; a wholly lost Mawangdui line is `mw: …`.
+* A wholly lost line is written `mw: …` / `sh2: …` (so we know it was checked).
 * The Shanghai strips have coloured marks after the hexagram name and after the last line; we write them as `[[sh-solid-red]]` etc. (see `content/sources/shanghai`).
 * When the photo and Jicheng (for Mawangdui) or the 上博（三） editors (for Shanghai) disagree, follow the editors and note the disagreement on a usage page.
 * A value that starts with `[[` must be written as a `|` block, otherwise YAML reads it as a list and the generator stops (`invalid type: null, expected struct BasePage`).
@@ -238,6 +238,7 @@ Please note that I don't read Chinese, so please let me know if you find anythin
 * [ ] Source transcriptions
     * [x] Transcriptions of sh, tsi, fu, ma, wj from edward-manuscripts.pdf
     * [-] Transcriptions of sh2 and mw (in progress: Hex01-05 done and checked against Jicheng / 上博（三）)
+* [ ] Literature pass on difficult characters: for every `unk-*` and other usage page, search for philological papers and discussions (e.g. 簡帛網 / bsm.org.cn, 復旦古文字網, 何琳仪, 陳劍, 季旭昇, 廖名春, 濮茅左...) and add their views, with references, to the page. To be done after the sh2/mw transcriptions; may also be done along the way when a character is hard.
 
 
 Currently, please finish the transcriptions, by following the work that has already been done (pay extra attention to `content/chinese/usage` and `content/chinese/pict` to see examples on how the unknown characters were transcribed). When there are questions about what the drawing/pictograms actually reference, please include all possible interpretations. Feel free to add new ones based on your own view and understanding. But please make sure that you find arguments that justify your claims. Also, despite this document having been written in english, this is a pt-br first project, so please add usage pages in pt-br, which we will at a later time translate.
