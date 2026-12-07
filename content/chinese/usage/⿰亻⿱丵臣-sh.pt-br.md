@@ -20,6 +20,20 @@ No [[Hex56L2]] e no [[Hex56L3]] (童僕, "jovem servo"), onde o texto recebido t
 * O Manuscrito de Mawangdui tem [[剶-mw]] no [[Hex56L2]] (o [[Hex56L3]] está perdido ali).
 * O nome ⿰亻⿱丵臣 só descreve a forma impressa (a parte de cima do componente da direita é como a de 業); não o encontramos no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰亻⿱丵臣: o [[Zi Tools]] não tem esta forma; o [[CUHK Lexis]] não a tem como verbete.
+* 僕:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/僕-285_4_0-wbg.png) — [[Zi Tools]] 285_4_0.
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC), com 臣: ![tiras de Chu](/chinese/pict/hist/僕-233_10_0-wbg.png) — [[Zi Tools]] 233_10_0. O [[Zi Tools]] tem formas parecidas em 郭店, 磚瓦廠 e 望山.
+* 臣:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um olho de pé: ![ossos oraculares](/chinese/pict/hist/臣-201_4_1-wbg.png) — [[Zi Tools]] 201_4_1.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e nos bronzes, 僕 é uma pessoa (com rabo, e com 辛, o instrumento de castigo, na cabeça) que segura um cesto (其) com sujeira: o servo que varre e limpa. Depois o 辛 virou 丵, que dá o som de 僕. **Nos Reinos Combatentes, 僕 é escrito com 臣**, como a forma antiga do [[Shuowen Jiezi]] (䑑). Nas tiras de 郭店, 僕 é usado por 樸 ("見素抱樸", "mostrar a simplicidade, abraçar a madeira bruta", 老子).
+    * 臣 é um olho de pé, bem aberto, olhando com raiva: a forma original de 瞋 ("arregalar os olhos") (segue 吳秋輝 e 汪寧生). Depois foi emprestado para "escravo" ("州臣有逃", "os escravos de 州 fugiram", 合集 849) e, daí, "ministro". O [[Shuowen Jiezi]] explica 臣 como "象屈服之形" ("a forma de quem se submete").
+
 ## Interpretações
 * (Editores) 僕, na forma antiga com 臣.
+* ([[CUHK Lexis]], segundo 吳秋輝 e 汪寧生) 臣 é um olho de pé, arregalado; o sentido "servo" é um empréstimo. Isso não apoia a leitura abaixo; o [[Shuowen Jiezi]], ao contrário, fala de "submissão".
 * *(Interpretação nossa, a verificar)* 臣 desenha um olho virado para baixo: quem abaixa os olhos diante do senhor. Uma pessoa (亻) de olhos baixos: o servo.
