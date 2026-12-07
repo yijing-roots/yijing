@@ -9,8 +9,8 @@ zhouyi: # judgement
       六二：艮其腓，不拯其隨，其心不快。
     sh: |
       六二艮其足不陞其其心不悸
-    mw: |
-      六二，根亓肥，不登亓隋，亓心不快。
+    mw: 六二根亓肥不登亓遀亓心不快乚
+    sh2: 六二艮丌足不陞丌陵丌心不悸
 tuanzhuan: # commentary
   sources:
     re: |

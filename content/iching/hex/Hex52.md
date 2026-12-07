@@ -14,6 +14,7 @@ name:
     mw: 根
     fu: 艮
     ma: 狠
+    sh2: 艮
 
 zhouyi: # judgement
   sources:
@@ -21,8 +22,8 @@ zhouyi: # judgement
       艮：艮其背，不獲其身，行其庭，不見其人，无咎。
     sh: |
       艮 [[sh-outer-black]] 其伓不蒦其身行其廷不…
-    mw: |
-      根 亓北, 不濩亓身。行亓廷, 不見亓人, 无咎。
+    mw: 根亓北不濩亓身乚行亓廷不見亓人无咎乚
+    sh2: 艮[[sh-outer-black]]丌伓不蒦丌身行丌廷不…
 tuanzhuan: # commentary
   sources:
     re: |

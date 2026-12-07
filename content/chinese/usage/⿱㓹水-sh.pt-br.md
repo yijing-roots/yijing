@@ -15,6 +15,7 @@ No [[Hex48L5]] (井洌寒泉食, "o poço é límpido, a fonte é fria, e se beb
   ![Transcrito](/chinese/pict/⿱㓹水-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota, explicam ([[Shangbo III]], p.202 do PDF): "de 水, com o som da parte de cima"; a parte de cima seria uma variante de 㓹, que o 《說文》 dá como a forma 籀文 de 銳 ("ponta"); o 《類篇》 lhe dá também o som de 列. Lido 洌, que o 《說文》 explica como "água límpida".
+* A mesma forma, sem o 水, aparece no [[Hex52L3]] por 列: ver [[㓹-sh]].
 * [[Unearthing the Changes]] transcreve só 汬寒泉飤, sem este caractere.
 * O Manuscrito de Mawangdui tem 戾 (lido 洌).
 * O nome ⿱㓹水 só descreve a forma impressa; não existe no Unicode.

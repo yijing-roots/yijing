@@ -9,8 +9,8 @@ zhouyi: # judgement
       六四：艮其身，无咎。
     sh: |
       六四艮其躳
-    mw: |
-      六四，根亓[[⿰身宮-mw]]。
+    mw: 大四根亓竆乚
+    sh2: 六四艮丌躳
 tuanzhuan: # commentary
   sources:
     re: |
