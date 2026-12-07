@@ -16,8 +16,23 @@ No [[Hex55L6]] (蔀其家, "cobre a sua casa"), onde o texto recebido e o Manusc
 
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA55 ([[]]).
 * O nome ⿱⺈豕 só descreve a forma impressa; não a encontramos no Unicode.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱⺈豕:
+    * Tiras de bambu de Chu (上博, c. 300 AEC, a mesma coleção do nosso Zhouyi), ⺈ sobre 豕: ![tiras de Chu](/chinese/pict/hist/家-678_7_1-wbg.png) — [[Zi Tools]] 678_7_1, classificado sob 家. O [[Zi Tools]] tem a mesma forma em 郭店: **era uma forma de 家 em Chu**.
+* 家:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um porco sob um telhado: ![ossos oraculares](/chinese/pict/hist/家-458_6_2-wbg.png) — [[Zi Tools]] 458_6_2.
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/家-980_4_0-wbg.png) — [[Zi Tools]] 980_4_0.
+* 豕:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), o porco de lado, com a barriga grande e o rabo caído: ![ossos oraculares](/chinese/pict/hist/豕-571_3_3-wbg.png) — [[Zi Tools]] 571_3_3.
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e nos bronzes, 家 é 宀 (a casa) com 豕 (o porco), ou com 豭 (o porco macho, que dá o som): os animais criados dentro da casa. Os 苗 de 雲南 e 貴州 ainda moram em casas onde as pessoas vivem em cima e os bois, carneiros e porcos embaixo (segue 李濟 e 衛聚賢).
+    * Nos ossos, 家 é também o templo e a família; nos bronzes, "a casa do rei" e as famílias de servos ("二百家", "duzentas famílias", 麥尊).
 * Também no [[Hex07L6]] (開國承家, "abrir o reino e manter a casa"), por 家: 啓邦丞⿱⺈豕 ([[Shangbo III]], p.24 do PDF, tira 8); [[Unearthing the Changes]] usa ali o mesmo U+EA55.
 
 ## Interpretações
 * (Editores) 家, "casa".
+* ([[Zi Tools]]) Nas tiras de Chu, o telhado de 家 é escrito assim, como ⺈.
 * *(Interpretação nossa, a verificar)* 家 desenha um porco (豕) sob um telhado (宀): a casa é onde se criam os animais. Aqui o telhado é só um traço, como uma cobertura leve (a linha fala de "cobrir" a casa, 蔀).
