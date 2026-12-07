@@ -9,6 +9,8 @@ zhouyi: # judgement
       六二：黃離，元吉。
     fu: |
       …之上吉非則凶
+    mw: 六二黃羅元吉乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

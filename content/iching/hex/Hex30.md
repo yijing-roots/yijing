@@ -14,6 +14,7 @@ name:
     fu: 離
     wj: 丽
     ma: 離
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -23,8 +24,8 @@ zhouyi: # judgement
     fu: |
       離利貞亨畜牝牛吉居官及家不吉罪人…
       …不解
-    mw: |
-      《羅》：利貞，亨；畜牝牛，吉。
+    mw: 羅利貞亨畜牝牛吉
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,8 @@ zhouyi: # judgement
       初九：履錯然，敬之无咎。
     fu: |
       初九履然…敬之无咎卜臨官立眾…敬其下乃吉…
+    mw: 初九禮昔然敬之无咎乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
