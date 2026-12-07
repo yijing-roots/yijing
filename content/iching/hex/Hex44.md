@@ -14,6 +14,7 @@ name:
     tsi: |
       [[unk-char-xi]]
     mw: 狗
+    sh2: 敂
 
 zhouyi: # judgement
   sources:
@@ -21,8 +22,8 @@ zhouyi: # judgement
       姤：女壯，勿用取女。
     sh: |
       敂 [[sh-outer-red]] 女藏勿用取女
-    mw: |
-      [《狗》]：女壯，勿用取女。
+    mw: �女壯勿用取女乚
+    sh2: 敂[[sh-outer-red]]女藏勿用取女
 tuanzhuan: # commentary
   sources:
     re: |

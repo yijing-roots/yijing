@@ -9,8 +9,8 @@ zhouyi: # judgement
       九四：包无魚，起凶。
     sh: |
       九四橐亡魚已凶
-    mw: |
-      九四，枹无魚，正兇。
+    mw: 九四枹无魚正兇乚
+    sh2: 九四橐亡魚已凶
 tuanzhuan: # commentary
   sources:
     re: |
