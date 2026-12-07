@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       上九肥亡不𥝢 [[sh-outer-black]]
     mw: 尚九肥掾先不利
-    sh2: 上九肥豚亡不𥝢[[sh-outer-black]]
+    sh2: 上九肥豚亡不利[[sh-outer-black]]
 tuanzhuan: # commentary
   sources:
     re: |

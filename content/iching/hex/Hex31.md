@@ -25,7 +25,7 @@ zhouyi: # judgement
     sh: |
       欽 [[sh-hollow-black]] 鄉𥝢貞取女吉
     mw: 欽亨利貞取女吉乚
-    sh2: 欽[[sh-hollow-black]]卿𥝢貞取女吉
+    sh2: 欽[[sh-hollow-black]]卿利貞取女吉
 tuanzhuan: # commentary
   sources:
     re: |

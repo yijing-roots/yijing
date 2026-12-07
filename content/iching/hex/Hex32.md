@@ -26,7 +26,7 @@ zhouyi: # judgement
        [[sh-outer-black]] 鄉 𥝢貞亡咎
     mw: 恆亨无咎利貞利有攸往乚
     sh2: |
-      [[𠄨-sh]][[sh-outer-black]]卿𥝢貞亡咎
+      [[𠄨-sh]][[sh-outer-black]]卿利貞亡咎
 tuanzhuan: # commentary
   sources:
     re: |

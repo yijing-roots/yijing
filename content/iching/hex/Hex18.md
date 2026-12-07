@@ -27,7 +27,7 @@ zhouyi: # judgement
     fu: |
       …日後甲三日…
     mw: 箇�吉亨利涉大川先甲三日後甲三日乚
-    sh2: 蛊[[sh-solid-black]]元卿𥝢涉大川选甲晶日甲晶日
+    sh2: 蛊[[sh-solid-black]]元卿利涉大川选甲晶日甲晶日
 tuanzhuan: # commentary
   sources:
     re: |

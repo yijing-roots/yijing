@@ -25,7 +25,7 @@ zhouyi: # judgement
     fu: |
       …利西南…利東北利見…人貞吉卜…
     mw: 䞿利西南不利東北利見大人貞吉乚
-    sh2: 訐[[sh-outer-black]]𥝢西南不𥝢東北𥝢見大人
+    sh2: 訐[[sh-outer-black]]利西南不利東北利見大人
 tuanzhuan: # commentary
   sources:
     re: |
