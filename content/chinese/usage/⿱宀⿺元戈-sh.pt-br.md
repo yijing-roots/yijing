@@ -18,7 +18,19 @@ No [[Hex40L3]] (致寇至, "atrai os ladrões") e no [[Hex38L6]] (匪寇婚媾, 
 * Na foto, o 宀 de cima não está claro; vê-se uma pessoa e um 戈 (alabarda) à direita.
 * Mawangdui e o texto recebido têm 寇.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿱宀⿺元戈: o [[Zi Tools]] não tem esta forma como verbete.
+* 寇:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/寇-216_7_0-wbg.png) — [[Zi Tools]] 216_7_0.
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), a casa, a pessoa e a mão com o bastão: ![bronze](/chinese/pict/hist/寇-389_1_0-wbg.png) — [[Zi Tools]] 389_1_0.
+* Segundo o [[CUHK Lexis]]:
+    * 寇 é 宀 (a casa), 元 (a pessoa) e 攴 (a mão com o bastão): alguém que bate nas pessoas dentro da casa, "a violência". **Nos bronzes dos Reinos Combatentes, 攴 é trocado por 戈 (a alabarda)**, com o mesmo sentido: é a forma desta tira.
+    * Nos bronzes: "寇曶禾十秭", "roubaram dez feixes de grão de 曶" (曶鼎), e o cargo de 司寇 (o encarregado da justiça).
+
 ## Interpretações
 * (Editores) É uma forma de 寇.
 * 寇 é tradicionalmente lido como "alguém que entra na casa e bate nas pessoas": o assaltante.
+* ([[CUHK Lexis]]) A forma com 戈 é a dos bronzes dos Reinos Combatentes.
 * *(Interpretação nossa, a verificar)* Com 戈, o desenho do manuscrito é mais explícito: o invasor armado dentro da casa. No [[Hex38L6]], o que parecia esse invasor (um carro cheio de espíritos, um porco coberto de lama) acaba sendo um cortejo de casamento.
