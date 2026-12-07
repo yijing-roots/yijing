@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       上六榠余成又愈亡咎 [[sh-solid-black]]
     mw: 尚六冥餘成或諭无咎
-    sh2: 上六杲[[⿸余彡]]成又愈亡咎[[sh-solid-black]]
+    sh2: 上六杲[[⿸余彡-sh]]成又愈亡咎[[sh-solid-black]]
 tuanzhuan: # commentary
   sources:
     re: |

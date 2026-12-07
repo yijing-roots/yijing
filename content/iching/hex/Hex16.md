@@ -17,7 +17,7 @@ name:
     wj: 介
     ma: 分
     sh2: |
-      [[⿸余彡]]
+      [[⿸余彡-sh]]
 
 zhouyi: # judgement
   sources:
@@ -27,7 +27,7 @@ zhouyi: # judgement
       余 [[sh-solid-black]] 𥝢建侯行帀
     mw: 餘利建矦行師乚
     sh2: |
-      [[⿸余彡]][[sh-solid-black]]𥝢建𥎦行帀
+      [[⿸余彡-sh]][[sh-solid-black]]𥝢建𥎦行帀
 tuanzhuan: # commentary
   sources:
     re: |

@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       …六鳴豫兇卜求有得也後必…
     mw: 初六鳴餘凶乚
-    sh2: 初六鳴[[⿸余彡]]凶
+    sh2: 初六鳴[[⿸余彡-sh]]凶
 tuanzhuan: # commentary
   sources:
     re: |
