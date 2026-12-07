@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：孚兌，吉，悔亡。
+    mw: 九二蜉吉[[悔-mw]]亡乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

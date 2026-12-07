@@ -13,11 +13,14 @@ name:
     mw: 奪
     wj: 兌
     ma: 兌
+    sh2: …
 
 zhouyi: # judgement
   sources:
     re: |
       兌：亨，利貞。
+    mw: 奪亨小利貞乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -7,6 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九五：孚于剝，有厲。
+    mw: …于…
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
