@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       初六㪫貞凶亡卣鄉
     mw: 初六夐恆貞凶无攸利乚
-    sh2: 初六㪫[[𠄨]]貞凶亡卣𥝢
+    sh2: 初六㪫[[𠄨-sh]]貞凶亡卣𥝢
 tuanzhuan: # commentary
   sources:
     re: |

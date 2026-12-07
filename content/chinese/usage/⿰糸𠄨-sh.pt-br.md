@@ -1,0 +1,24 @@
+---
+title: ⿰糸𠄨 por 恆 (manuscrito de Xangai)
+---
+No [[Hex32L3]] (不恆其德, "não manter constante a sua virtude") e no [[Hex32L5]] (恆其德), o Manuscrito de Xangai escreve 恆 com 糸 (fio) à esquerda de 𠄨:
+
+![Manuscrito](/chinese/pict/⿰糸𠄨-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.44 do PDF, tira 28, 3º pedaço, no [[Hex32L3]], após 九晶不]
+:::
+
+## Fatos
+* Os editores do [[Shangbo III]] imprimem o caractere assim e leem 恆:
+
+  ![Transcrito](/chinese/pict/⿰糸𠄨-sh-transcr-wbg.png) — [[Shangbo III]]
+
+* O caractere não existe no Unicode com essa composição. [[Unearthing the Changes]] transcreve 緪 (糸 + 亙), "corda esticada", que tem a mesma estrutura com a forma moderna de 𠄨.
+* No mesmo hexagrama, o nome e o 恆 das linhas 1 e 6 são escritos só [[𠄨-sh]], sem 糸.
+* Aparece em: [[Hex32L3]] e [[Hex32L5]].
+
+## Interpretações
+* (Editores) É uma forma de 恆, com 𠄨 dando o som.
+* *(Shaughnessy)* Lido como 緪, "corda esticada, tensa".
+* *(Interpretação nossa, a verificar)* O manuscrito distingue a constância como estado (𠄨, a lua que volta) da constância como ação (com 糸, o fio esticado que mantém algo no lugar). Nas duas linhas em que aparece, trata-se de manter a virtude (德) firme, como uma corda.

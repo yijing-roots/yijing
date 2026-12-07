@@ -1,0 +1,24 @@
+---
+title: ⿱今凶 por 禽 (manuscrito de Xangai)
+---
+No [[Hex32L4]] (田无禽, "na caçada, não há presa"), o Manuscrito de Xangai escreve 禽 como 今 em cima de uma rede (凶, um recipiente com um X):
+
+![Manuscrito](/chinese/pict/⿱今凶-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.44 do PDF, tira 28, 5º pedaço, no [[Hex32L4]], após 九四畋亡]
+:::
+
+## Fatos
+* Os editores do [[Shangbo III]] imprimem o caractere assim e leem 禽:
+
+  ![Transcrito](/chinese/pict/⿱今凶-sh-transcr-wbg.png) — [[Shangbo III]]
+
+* O caractere não existe no Unicode; ⿱今凶 descreve a forma impressa, que a foto confirma. [[Unearthing the Changes]] usa um caractere da área privada com a mesma estrutura.
+* O 禽 moderno é 今 + 凶 + 禸; o manuscrito não tem o 禸 de baixo.
+* O Manuscrito de Mawangdui tem nesse lugar outra forma, que [[Jicheng III]] considera um erro por 禽 ([[⿱今⿶凵⿴口乂]]).
+
+## Interpretações
+* (Editores) É uma forma de 禽, com 今 dando o som.
+* Nas formas antigas, 禽 é o desenho de uma rede de caça com cabo; 擒 ("capturar") vem dele.
+* *(Interpretação nossa, a verificar)* O desenho do manuscrito é a rede sem o cabo: a presa é "o que cai na rede". No [[Hex32L4]], a rede está vazia.

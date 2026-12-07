@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       九四畋亡
     mw: 九四田无[[⿱今⿶凵⿴口乂]]乚
-    sh2: 九四畋亡[[⿱今凶]]
+    sh2: 九四畋亡[[⿱今凶-sh]]
 tuanzhuan: # commentary
   sources:
     re: |
