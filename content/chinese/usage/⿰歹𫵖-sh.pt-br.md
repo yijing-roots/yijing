@@ -25,6 +25,18 @@ No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸, "o exército talvez carregue cad�
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA51 ([[]]).
 * O nome ⿰歹𫵖 só descreve a forma impressa; não o encontramos no Unicode.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰歹𫵖 e 屍: o [[Zi Tools]] não tem formas antigas, e o [[CUHK Lexis]] não tem esses caracteres.
+* 𫵖 (a parte da direita):
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/𫵖-31_4_0-wbg.png) — [[Zi Tools]] 31_4_0. Era uma forma comum de 尸 em Chu (veja [[𫵖-mw]]).
+* 尸:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma pessoa sentada: ![ossos oraculares](/chinese/pict/hist/尸-521_6_3-wbg.png) — [[Zi Tools]] 521_6_3. Segundo o [[CUHK Lexis]], é o 尸 sentado, o vivo que tomava o lugar do morto nos sacrifícios (veja [[𫵖-mw]]).
+* O [[Shuowen Jiezi]] explica:
+    * 歹 (escrito 歺): "𠛱骨之殘也。从半冎" ("o resto do osso descarnado; metade de 冎"); 徐鍇 acrescenta que 冎 é "tirar a carne e deixar o osso".
+    * 屍: "終主。从尸从死" ("o que preside o fim; de 尸 e de 死, a morte").
+
 ## Interpretações
 * (Editores) 尸 / 屍, "cadáver".
 * *(Interpretação nossa, a verificar)* 歹 é um osso descarnado, o sinal da morte; 尸 é o corpo deitado; 示 é o altar. O desenho junta o morto e o rito: o corpo que volta da guerra para ser chorado e oferecido aos ancestrais. Também pode lembrar o costume de pôr uma pessoa viva (o 尸) no lugar do morto nos sacrifícios.
