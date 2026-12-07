@@ -15,7 +15,7 @@ O nome do [[Hex16]] (豫 no texto recebido) é escrito no Manuscrito de Xangai c
   ![Transcrito](/chinese/pict/⿸余彡-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * O caractere não existe no Unicode; o nome ⿸余彡 descreve a forma impressa. [[Unearthing the Changes]] transcreve simplesmente 余.
-* Outros manuscritos escrevem o nome com o mesmo 余: Mawangdui tem 餘, o 《歸藏》 de Wangjiatai/Ma Guohan e o texto de Fuyang variam (ver [[Hex16]]); o Tsinghua tem 介.
+* Nos outros textos o nome é: 餘 em Mawangdui, 豫 em Fuyang e no texto recebido, 介 no Tsinghua e no 《歸藏》 de Wangjiatai, e 分 no 《歸藏》 de Ma Guohan.
 * Aparece em: [[Hex16]] (nome e julgamento), [[Hex16L1]], [[Hex16L3]], [[Hex16L4]] e [[Hex16L6]].
 
 ## Interpretações
