@@ -17,6 +17,16 @@ No [[Hex38L6]] (見豕負塗, "vê um porco coberto de lama"), onde o texto rece
 * Na nota, dizem que 𡌆 é o mesmo que 塗, e citam o 《集韻》: 塗 é "lama" e também "enfeitar"; e que o par 負塗 também pode ser lido como 伏途, "deitado no caminho" ([[Shangbo III]], p.185-186 do PDF).
 * Mawangdui e o texto recebido têm 塗 (氵 + 余 + 土).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 𡌆: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 余:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um telhado sobre um poste: ![ossos oraculares](/chinese/pict/hist/余-60_5_3-wbg.png) — [[Zi Tools]] 60_5_3.
+* 塗: o [[Zi Tools]] só tem a forma do 熹平石經 (175-183 EC).
+* Segundo o [[CUHK Lexis]]:
+    * Nos ossos e nos bronzes, 余 desenha uma cabana simples de palha; é a forma original de 舍 ("casa, pousada"). Já nos ossos foi emprestado para "eu" ("余一人", "eu, o único", diz o rei). Também era usado por 舍 ("dar") e por 餘 ("sobrar").
+
 ## Interpretações
 * (Editores) É 塗, "lama"; ou 途, "caminho".
 * *(Interpretação nossa, a verificar)* Sem a água, o desenho mostra só a terra (土) e 余, que dá o som. As duas leituras dos editores dão duas imagens do porco: coberto de lama, ou deitado no caminho. As duas cabem no [[Hex38L6]], uma linha de visões estranhas na estrada.
