@@ -26,6 +26,22 @@ No [[Hex06L2]], no [[Hex25]] (其匪正有眚, "se não for correto, haverá fal
 * O caractere não existe no Unicode. O 《廣韻》, citado pelos editores, explica 眚 como "erro; desastre" (過也，災也).
 * Mawangdui tem 省 ("examinar", 少 + 目) e o texto recebido 眚 (生 + 目): os dois com um olho embaixo.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰礻青: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 眚:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), um broto (屮) sobre o olho: ![bronze](/chinese/pict/hist/省-414_0_0-wbg.png) — [[Zi Tools]] 414_0_0 (o [[Zi Tools]] o classifica como 省).
+    * Tiras de bambu de Chu (上博, c. 300 AEC), 生 sobre 目: ![tiras de Chu](/chinese/pict/hist/眚-333_1_0-wbg.png) — [[Zi Tools]] 333_1_0.
+    * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/眚-332_10_0-wbg.png) — [[Zi Tools]] 332_10_0.
+* 青:
+    * Tiras de bambu de Chu (上博, c. 300 AEC), 生 sobre 丹: ![tiras de Chu](/chinese/pict/hist/青-501_3_2-wbg.png) — [[Zi Tools]] 501_3_2.
+* Segundo o [[CUHK Lexis]]:
+    * 眚: nos ossos e nos bronzes, 屮 (um broto) sobre 目: algo que cresce no olho, como mato no chão, e atrapalha a vista (segue 沈培): "doença do olho", depois "falha". **眚 e 省 eram um só caractere**; só em Qin e Han se separaram (省 "examinar", 眚 "doença do olho"). É por isso que Mawangdui tem 省.
+    * Nas tiras de Chu, 眚 é usado por 姓 ("百眚" = 百姓) e por 性 ("a natureza": "眚自命出", 郭店).
+    * 青 é 生 com 丹 (ou 井): a cor das plantas que crescem (segue 林義光). 生 e 井 dão o som. Nas tiras de Chu, 青 é usado por 情 ("青生於眚", "o sentimento nasce da natureza", 郭店).
+
 ## Interpretações
 * (Editores) Lido 眚, pelo som (生/青).
+* ([[CUHK Lexis]]) 眚 e 省 eram o mesmo caractere (o broto sobre o olho): o 省 de Mawangdui e o 眚 do texto recebido são a mesma palavra.
 * *(Interpretação nossa, a verificar)* 眚 é, pelo desenho, um olho (目) com algo crescendo (生): uma doença do olho, a vista turva, e daí "erro". Com 示 (o altar dos espíritos) no lugar do olho, a falha deixa de ser um erro de visão e passa a ser uma falta diante dos espíritos, um mal que vem do sagrado. É a mesma preocupação do nome do [[Hex25]], 亡忘 (无妄, "sem desatino").
