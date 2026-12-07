@@ -62,7 +62,7 @@ The generator is a Rust project that crawls through the content folder, reads th
     * If there is an article available for that specific Chinese word, it is linked in the HTML automatically (no need to add a wikilink for it), and its title is shown as a tooltip when a mouse over happens
 * Chinese font stripping - Collects all chinese words used and strips the web fonts so that only the characters used are available
 
-You can run the generator by running `cargo run`. It runs in the background and watches for changes, rebuilding when changes are detected. It's currently in a raw state and there are many things that can be improved in it - in terms of project structure, error reporting, and rebuilding (font updates take a long time to finish)
+You can run the generator by running `cargo run` (if `generator/target` is not executable for your user, set `CARGO_TARGET_DIR` to another folder). It prints `Done!` after the first build; check its output for `invalid wikilink reference` and `Error:` lines. It runs in the background and watches for changes, rebuilding when changes are detected. It's currently in a raw state and there are many things that can be improved in it - in terms of project structure, error reporting, and rebuilding (font updates take a long time to finish)
 
 ### content folder
 This is where the main content goes.
@@ -130,11 +130,11 @@ zhouyi: # judgement
       匪我求童蒙，童蒙求我。
       初筮告，再三瀆，瀆則不告。
       利貞。
-    mw:
-      # note here that we use … to indicate missing sections, and there are some `-mw` pages that reference usages specific to this manuscript
-      …求童蒙，童蒙求我；初筮吉，再參[[擯-mw]]，[[擯-mw]]即不吉, 利貞。
-    sh:
-      蒙亨匪我求童蒙童蒙求我 初噬告再三瀆瀆則不告利貞
+    # mw/sh2 follow the manuscript exactly: no punctuation, ＝ is the silk's ditto mark,
+    # 乚 is a mark written on the silk, … marks lost text, and there are some `-mw` pages that
+    # reference usages specific to this manuscript
+    mw: …求童＝蒙＝求我初筮吉再參[[擯-mw]]＝即不吉利貞乚
+    # (no sh/sh2 here: this part of the Shanghai strips is lost)
     fu:
       …我求童蒙求我…三瀆則不…
   translations:
@@ -177,8 +177,7 @@ zhouyi: # judgement
   sources:
     re: |
       初六：發蒙，利用刑人，用說桎梏，以往吝。
-    mw: |
-      初六，廢蒙，利用刑人，用説桎梏；已往，閵。
+    mw: 初六廢蒙利用㓝人乚用說桎梏巳往閵
 tuanzhuan: # commentary
   sources:
     re: |
@@ -190,34 +189,45 @@ Here are some guidelines for these texts:
 * Use � to represent a single missing character from the manuscripts, and … to represent multiple (note that this currently isn't consistent - as in … is used when there is a single missing character, and if you encounter such a case, please correct it)
 * Apart from the translation section, everything else here should be considered a fact and thus should be handled with the utmost care
 
+Transcription conventions for `mw` and `sh2` (agreed while transcribing; see `content/chinese/usage` for many examples):
+* Write exactly what is on the manuscript: no editorial punctuation, and the character as written, not the reading. Jicheng prints `X(Y)` for "X read as Y" and `X〈Y〉` for "X, a mistake for Y": we keep X in both cases (e.g. Hex05L5 is written 六五 on the silk, though Jicheng corrects it to 九五).
+* Jicheng's `【X】` means X is lost on the silk and restored by the editors: we write � (exactly one character clearly lost) or … (more, or an unknown count). Never copy the received text (or biroco's `[ ]`) into a gap.
+* Keep the silk's marks: the hook-shaped 句讀 mark on the silk (Jicheng prints it as 乚) is written 乚; the ditto mark 重文號 is written ＝ (e.g. 童＝蒙＝ = 童蒙童蒙).
+* If a whole Shanghai line is lost, leave `sh2` out; a wholly lost Mawangdui line is `mw: …`.
+* The Shanghai strips have coloured marks after the hexagram name and after the last line; we write them as `[[sh-solid-red]]` etc. (see `content/sources/shanghai`).
+* When the photo and Jicheng (for Mawangdui) or the 上博（三） editors (for Shanghai) disagree, follow the editors and note the disagreement on a usage page.
+* A value that starts with `[[` must be written as a `|` block, otherwise YAML reads it as a list and the generator stops (`invalid type: null, expected struct BasePage`).
+
+#### Images and usage pages
+* A usage page (`content/chinese/usage/X-mw.md` + `X-mw.pt-br.md`, or `-sh`) is written when a manuscript character is not in Unicode, is hard to identify, or has a noteworthy reading. Unclear ones are named `unk-<received char>-mw/-sh` for review. The pt-br page holds the content (sections "Fatos" and "Interpretações", with our own interpretations clearly marked); the `.md` page is a stub with `title`, `pinyin` and `inline_text` / `inline_img`.
+* Images: `X-mw-original-wbg.png` (silk photo, grayscale), `X-sh-original.png` (bamboo photo, colour, no `-wbg` because the background is not white), `X-mw-transcr-wbg.png` / `X-sh-transcr-wbg.png` (the editors' printed character), `-edward-wbg.png` (Shaughnessy), `-biroco-wbg.png`. One character per image, tightly cropped.
+* Check every crop: find an iconic character nearby (九, 六, 四, the line labels) and count characters from it, so the crop is exactly the intended one.
+* Under each image, cite where it was found with the PDF page number (and the silk column / strip), e.g. `[[Zhang Zhenglang]] \[p.15 do PDF, coluna 1下]`.
+* Do not create image pages for characters that some common OS font renders (the browser falls back to it); only for characters that are not in Unicode or that no installed font has.
+
 #### content/sources
 Stub articles (currently) to provide citation for the sources used - create as needed.
 
 ### srcmat (ignored in git)
 Contains the source material that is being used for this work. It is ignored from git for copyright reasons but should be available locally:
 
-* bambu-shanghai.pdf: 《上海博物館藏戰國楚竹書（三）》 source material for the Shanghai Manuscripts, as well as discussion and transcription
-    * pages 3-10: overview of the manuscripts
-    * pages 13-70: zoomed-in view - this is the view we want when taking pictures for character-specific discussions (search in content/chinese/pict for `-sh` files to see examples)
-    * pages 217-250: comparison between shanghai manuscript, transcription, mawangdui manuscript, transcription and received
-    * pages 264-308: transcription and discussion of characters - for characters whose transcriptions aren't clear, we want to use this as a _reference_ (not as the source of truth). We should include their interpretations for these cases, as well as any explanations that they may include.
+Page numbers below are **PDF page numbers** (the books' printed numbers differ). `srcmat/index.yaml` lists, for every hexagram, its page in each PDF; `srcmat/tools/` holds the helper scripts (see `srcmat/tools/README.md`).
 
-* mawangdui-hi.pdf: 《馬王堆帛書周易經傳校讀》 source material for the Mawangdui Manuscripts
-    * pages 3-37: original silk manuscripts. Note that the silk strips span through multiple pages. This is the view we want when taking pictures for character-specific discussions (search for `-mw` files in content/chinese/pict for examples)
-
-* mawangdui-jicheng.pdf: 《長沙馬王堆漢墓簡帛集成》（參）source material for the Mawangdui Manuscript discussion
-    * pages 15-41: transcription and transcription discussion - for characters whose transcriptions aren't clear, we want to use this as a _reference_ (not as the source of truth). We should include their interpretations for these cases, as well as any explanations that they may include.
-
-* mawangdui-edward.pdf: The Classic of Changes, by Edward L. Shaughnessy
-    * pages 38-180: Shaughnessy's transcription and translation of Mawangdui's manuscripts (as well as the received text + translation)
-
-* edward-manuscripts.pdf: Unearthing the Changes, by Edward L. Shaughnessy
-    * This entire PDF was already transcribed into this project, and provides the source of the sh, tsi, fu, ma, wj sections
-
+* bambu-shanghai-2.pdf (preferred: high resolution, colour) and bambu-shanghai.pdf (same page numbers in the Zhouyi part, lower quality): 《上海博物館藏戰國楚竹書（三）》, ed. 馬承源 (2003) — source page [[Shangbo III]]
+    * pp.7-14: overview photos of the strips
+    * pp.17-74: strip close-ups, strip N on about p.16+N, several pieces per page read right to left. The editors' transcription is printed beside the strips (red marks printed in red). This is the view for character crops.
+    * pp.135-218: 釋文考釋 (transcription + notes), strip 1 on p.140. Use as a _reference_ (not the source of truth) and quote its explanations.
+    * pp.220-254: comparison table (Shanghai, Mawangdui, received); pp.255-263: notes on the red/black marks
+* mawangdui-hi.pdf: 張政烺《馬王堆帛書周易經傳校讀》 — source page [[Zhang Zhenglang]]
+    * pp.14-25: the silk photos of the Zhouyi. Upper (上) and lower (下) halves of the same columns are on facing pages, with column numbers printed at the bottom (p.14: 1上-16上, p.15: 1下-16下, p.16-17: 17-31, p.18-19: 32-46, p.20-21: 47-64, p.22-23: 65-80, p.24-25: 81-96). Grayscale, about 300 dpi. A hexagram does not always start a new column.
+* mawangdui-jicheng.pdf: 《長沙馬王堆漢墓簡帛集成》（參）— source page [[Jicheng III]]
+    * pp.15-41: transcription (in Mawangdui order) with inline column markers such as `1上`, and notes. Use as a _reference_ and quote its notes for unclear characters. Its base text is 張政烺's.
+* mawangdui-edward.pdf: Shaughnessy, The Classic of Changes (1996) — [[Edward - Classic of Changes]]
+    * Mawangdui hexagram number n: Chinese on p.52+2n, translation on p.53+2n. Its text layer is unusable (crop images instead).
+* edward-manuscripts.pdf: Shaughnessy, Unearthing the Changes (2014) — [[Unearthing the Changes]]
+    * Already transcribed into this project (sh, tsi, fu, ma, wj). Shanghai section pp.96-163: the "(Strips N)" page is the manuscript with footnotes discussing hard characters; the next page is the received text. Its Private Use Area characters (U+E000-F8FF) are kept as they are and have pages in `content/chinese/custom`.
 * mw-sh-re-unicode.pdf: biroco.com (Joe Shmo)'s rendition in unicode of Mawangdui, Shanghai and Received texts (as well as simplified one, which is ignored)
-    * This is the main source for mw and sh2 sections. Transcribing this into this project is the current task at hand
-    * Note that some characters aren't in Unicode when they aren't available - for example, at the start of page 2 we have `"（帛）尚九，抗龍有<unknown character>"` - the unknown character being represented by just an image - you can see how it was transcribed by looking into [[Hex01L1]] - it was transcribed to a usage page, 悔-mw (see 悔-mw.pt-br). These are the characters that need to be consulted in the references listed above.
-    * Note that the author sometimes uses `[` and `]` to indicate a missing portion in the manuscript. In these cases, it adds the received text's contents. Please do not do that - use either � or …, as our standard defines.
+    * A useful pointer for mw and sh2, but not the source of truth: it normalises characters (e.g. 終 for the silk's 冬, 野 for 墅) and fills lacunae from the received text with `[ ]`. Do not copy those - use � or …. Characters it cannot encode are images (parsed into `srcmat/biroco.yaml` + `srcmat/biroco_img/`).
 
 Please note that I don't read Chinese, so please let me know if you find anything else that may be interesting in this material, and also these pages may be wrong. If so, please correct them.
 
@@ -227,7 +237,7 @@ Please note that I don't read Chinese, so please let me know if you find anythin
 * [x] Initial generator work + styling
 * [ ] Source transcriptions
     * [x] Transcriptions of sh, tsi, fu, ma, wj from edward-manuscripts.pdf
-    * [-] Transcriptions of sh2 and mw (in progress)
+    * [-] Transcriptions of sh2 and mw (in progress: Hex01-05 done and checked against Jicheng / 上博（三）)
 
 
 Currently, please finish the transcriptions, by following the work that has already been done (pay extra attention to `content/chinese/usage` and `content/chinese/pict` to see examples on how the unknown characters were transcribed). When there are questions about what the drawing/pictograms actually reference, please include all possible interpretations. Feel free to add new ones based on your own view and understanding. But please make sure that you find arguments that justify your claims. Also, despite this document having been written in english, this is a pt-br first project, so please add usage pages in pt-br, which we will at a later time translate.
