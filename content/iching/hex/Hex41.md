@@ -16,6 +16,7 @@ name:
     fu: 損
     wj: 損
     ma: 員
+    sh2: …
 
 zhouyi: # judgement
   sources:

@@ -14,6 +14,7 @@ name:
       [[unk-char-yi-3]]
     mw: 益
     ma: 諴
+    sh2: …
 
 zhouyi: # judgement
   sources:

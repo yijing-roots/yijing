@@ -15,6 +15,7 @@ name:
       [[unk-char-jie]]
     mw: 夬
     wj: 罽
+    sh2: …
 
 zhouyi: # judgement
   sources:
