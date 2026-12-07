@@ -18,6 +18,19 @@ No [[Hex38L3]] (見輿曳，其牛掣, "vê o carro sendo arrastado, o seu boi d
 * O Manuscrito de Xangai tem 遏 no lugar de 曳 e um trecho perdido depois de 牛.
 * O caractere não existe no Unicode; ⿰言⿱世止 descreve a forma impressa, e a foto confirma o 言 à esquerda.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰言⿱世止: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* 世:
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/世-249_3_0-wbg.png) — [[Zi Tools]] 249_3_0.
+    * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/世-209_2_0-wbg.png) — [[Zi Tools]] 209_2_0. Mais formas e a explicação em [[⿱丗止-mw]].
+* 曳:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/曳-854_1_1-wbg.png) — [[Zi Tools]] 854_1_1.
+* Segundo o [[CUHK Lexis]]:
+    * 世 é a parte de cima de 枼 (a árvore com folhas, a forma original de 葉), com as folhas reduzidas a pontos: as folhas que se renovam, daí "a geração" (segue 林義光, 裘錫圭 e 劉釗). Nos bronzes mais tardios, 世 ganha 立 (para o som) ou 歺 (a morte: uma vida inteira).
+    * 曳 é 申 com 𠂆 dando o som: "puxar, arrastar". O [[CUHK Lexis]] cita o 既濟: "曳其輪" ("arrastar as rodas", [[Hex63L1]]).
+
 ## Interpretações
 * (Zhang Zhenglang) Usado por 曳, "arrastar"; posição trocada com 掣.
 * *(Interpretação nossa, a verificar)* Lido na ordem do manuscrito, "vê o carro detido (恝/掣), o seu boi arrastado (曳)" também faz sentido: a cena é a mesma, um carro parado e um boi puxado à força. Os desenhos ajudam: 恝 tem o coração (心) e uma faca (刀/力), a coisa cortada, interrompida; o outro tem a palavra (言) e um pé (止), como quem é levado aos gritos.
