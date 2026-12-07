@@ -20,6 +20,12 @@ No [[Hex33L4]] (君子吉，小人否, "para o nobre, auspicioso; para o homem p
 
 * Também no fim do [[Hex07L6]] (小人勿用, "o homem pequeno não deve ser empregado"), escrito ⿱小人＝勿用 ([[Shangbo III]], p.24 do PDF, tira 8).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* O [[Zi Tools]] e o [[CUHK Lexis]] não têm este 合文.
+* A escrita de duas palavras num só bloco já existe nos ossos oraculares: segundo o [[CUHK Lexis]] (verbete 百), no fim de Shang se escrevia 二 ou 三 sobre 白 para "duzentos" e "trezentos", e o próprio 百 nasceu do bloco 一 + 白 ("um cem"). Veja as formas em [[四-sh]].
+
 ## Interpretações
 * (Editores) É o 合文 de 小人.
 * *(Interpretação nossa, a verificar)* Desenhado assim, "o homem pequeno" vira literalmente uma pessoa (人) com 小 ("pequeno") por cima: uma só figura, em contraste com 君子 ("o nobre"), escrito com dois caracteres separados na mesma linha.
