@@ -15,7 +15,7 @@ No [[Hex31L6]] (咸其輔頰舌, "sentir nas bochechas, nas maçãs do rosto e n
   ![Transcrito](/chinese/pict/⿰父頁-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na mesma linha, os editores leem 夾 como 頰 ("bochecha") e 䏦 como 舌 ("língua"). A nota da tira conta 14 caracteres.
-* O caractere não existe no Unicode. Mawangdui escreve [[⿰月父]] (肉 + 父), e o texto recebido 輔.
+* O caractere não existe no Unicode. Mawangdui escreve [[⿰月父-mw]] (肉 + 父), e o texto recebido 輔.
 
 ## Interpretações
 * (Editores) É 輔, "o maxilar".

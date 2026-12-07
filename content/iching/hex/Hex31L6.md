@@ -9,7 +9,7 @@ zhouyi: # judgement
       上六，咸其輔頰舌。
     sh: |
       上六欽夹䏦 [[sh-outer-black]]
-    mw: 尚六欽亓[[⿰月父]]陜舌
+    mw: 尚六欽亓[[⿰月父-mw]]陜舌
     sh2: 上六欽[[⿰父頁-sh]]夾䏦[[sh-outer-black]]
 tuanzhuan: # commentary
   sources:
