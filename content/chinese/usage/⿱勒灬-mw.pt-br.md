@@ -1,0 +1,30 @@
+---
+title: ⿱勒灬 por 陸 (manuscrito de Mawangdui)
+---
+No [[Hex43L5]] (莧陸夬夬, "o 莧 e o 陸, arrancados com decisão"), onde o texto recebido tem 陸, o Manuscrito de Mawangdui escreve um caractere com 勒 (革, couro, e 力, força) sobre 灬 (fogo):
+
+![Manuscrito](/chinese/pict/⿱勒灬-mw-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.20 do PDF, coluna 58上, após 九五莧]
+:::
+
+## Fatos
+* [[Jicheng III]] imprime o caractere assim e o lê como 陸:
+
+  ![Transcrito](/chinese/pict/⿱勒灬-mw-transcr-wbg.png) — [[Jicheng III]]
+
+* Na nota, o Jicheng cita Zhang Zhenglang ([[Jicheng III]], pp.31-32 do PDF, nota 5): "o texto de 王弼 tem 陸. ⿱勒灬 é de 火 (fogo), com o som de 勒, e não está nos dicionários. O 《淮南子·俶真》 tem 「窮領天地，襲九窾，重九⿱勒灬」, e ali 九⿱勒灬 se refere às nove terras. ⿱勒灬 e 陸 têm som próximo (mesma inicial), e se usam um pelo outro".
+* O Jicheng discorda em parte:
+    * 王念孫 (《讀書雜志》) considera o caractere do 《淮南子》 um erro por 墊, "limite"; então esse exemplo não serve de prova;
+    * na parte de cima à direita, a forma da seda não é bem 力; e 勒 dificilmente tem som próximo de 陸;
+    * por isso, sem o 火 de baixo, o resto do caractere talvez não seja 勒, e sim uma forma deturpada do componente fonético de 鞫 e 鞠, que é o desenho original de 梏 ("algemas, cepo"); 鞫 e 梏 têm som próximo de 陸;
+    * o texto de Xangai tem [[𦬩-sh]], outra variante de som próximo;
+    * para a origem desse componente, indica 趙平安, 《新出簡帛與古文字古文獻研究》 (商務印書館).
+* O nome ⿱勒灬 só descreve a forma impressa; não existe no Unicode.
+
+## Interpretações
+* (Zhang Zhenglang) De 火, com o som de 勒; usado por 陸.
+* (Jicheng) A parte de cima seria o desenho das algemas (梏), que dá o som; usado por 陸.
+* (Editores de Xangai, sobre [[𦬩-sh]]) 陸 é 𡴆, um cogumelo; com o 莧 (amaranto), são plantas tenras.
+* *(Interpretação nossa, a verificar)* Nenhuma das leituras explica o fogo (灬) de baixo além do som. Se o 莧陸 são plantas que se arrancam (夬夬), o fogo pode lembrar a queimada do campo, que vem depois de arrancar as ervas; mas o mais provável é que o copista tenha usado um caractere só pelo som.

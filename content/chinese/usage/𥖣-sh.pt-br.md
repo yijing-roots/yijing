@@ -17,7 +17,7 @@ Onde o texto recebido tem 厲 ("perigo, aspereza"), o Manuscrito de Xangai escre
 * 𥖣 existe no Unicode (U+255A3), mas nenhuma das fontes que usamos o desenha. [[Unearthing the Changes]] transcreve 礪 ("pedra de amolar"), que é a forma moderna mais próxima.
 * O 《說文》 explica 厲 como "pedra áspera" (旱石也), isto é, a pedra de amolar; o sentido "perigoso, severo" viria depois.
 * O Manuscrito de Mawangdui escreve nesses lugares [[𭙿-mw]] (广 + 萬).
-* Aparece em: [[Hex18L1]], [[Hex27L6]], [[Hex33L1]], [[Hex33L3]] e [[Hex38L4]].
+* Aparece em: [[Hex18L1]], [[Hex27L6]], [[Hex33L1]], [[Hex33L3]], [[Hex38L4]] e [[Hex43L3]].
 
 ## Interpretações
 * (Editores) É uma forma de 厲.
