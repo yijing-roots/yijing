@@ -9,6 +9,8 @@ zhouyi: # judgement
       六三：觀我生，進退。
     fu: |
       …三觀我產進退吏君先進而後退復…
+    mw: 六三觀我生進退乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

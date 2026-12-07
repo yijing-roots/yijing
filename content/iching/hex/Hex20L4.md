@@ -9,6 +9,8 @@ zhouyi: # judgement
       六四：觀國之光，利用賓于王。
     fu: |
       …之光利用…
+    mw: 六四觀國之光�用賓于王乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
