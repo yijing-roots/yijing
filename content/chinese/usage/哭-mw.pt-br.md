@@ -19,6 +19,16 @@ No [[Hex26L5]], onde o texto recebido tem 豶豕之牙 ("o dente do porco castra
 * O Manuscrito de Xangai tem 芬 aqui (芬豕之牙). Por isso, 李學勤 (2004/2006, citado pelo [[Jicheng III]]) acha que 哭 é um erro de cópia por 芬. O [[Jicheng III]] deixa a questão em aberto ("兩說何者為是待考").
 * No mesmo verso, Mawangdui tem 豨 (porco selvagem, javali) onde o texto recebido e Xangai têm 豕 (porco).
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 哭:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/哭-92_2_0-wbg.png) — [[Zi Tools]] 92_2_0.
+    * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/哭-126_6_2-wbg.png) — [[Zi Tools]] 126_6_2.
+* 吠 e 芬: o [[Zi Tools]] não tem formas antigas.
+* Segundo o [[CUHK Lexis]]:
+    * 哭 é 吅 (duas bocas), com o som de 獄 abreviado (segue o [[Shuowen Jiezi]]: "哀聲也", "o som do lamento"); "chorar alto". Também "dar os pêsames" e, às vezes, "cantar com tristeza" (《淮南子》).
+
 ## Interpretações
 * (Zhang Zhenglang, editores de Mawangdui) 哭 = 吠 ("latir"), empréstimo de som para 獖/豶, "porco castrado".
 * (李學勤) Erro de cópia: o copista confundiu 芬 com 哭. 芬 por sua vez seria empréstimo de som para 豶.
