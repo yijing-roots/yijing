@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       上九艮吉 [[sh-outer-black]]
     mw: 尚九敦根吉
-    sh2: 上九𦎫艮吉[[sh-outer-black]]
+    sh2: 上九[[𦎫-sh]]艮吉[[sh-outer-black]]
 tuanzhuan: # commentary
   sources:
     re: |
