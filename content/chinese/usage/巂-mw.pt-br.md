@@ -26,7 +26,17 @@ No julgamento do [[Hex29]] (有孚，維心亨, "há confiança; só o coração
 * O mesmo 巂 aparece no [[Hex17L6]] (乃從巂之, no recebido 乃從維之), impresso como [[⿱萑冏-mw]], e ali o Jicheng remete a esta nota.
 * O Manuscrito de Xangai não tem o [[Hex29]].
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 巂:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um pássaro com crista: ![ossos oraculares](/chinese/pict/hist/巂-255_3_0-wbg.png) — [[Zi Tools]] 255_3_0. Veja mais formas e a explicação em [[𥍋-sh]], onde o Manuscrito de Xangai escreve o mesmo 巂 com 目 ao lado.
+* 維: o [[Zi Tools]] só tem formas dos Reinos Combatentes em diante.
+* Segundo o [[CUHK Lexis]]:
+    * **維 é 糸 (o fio) com 隹 (o pássaro), que dá o som: a corda que amarra um passarinho (segue 馬敍倫)**; o sentido original é "amarrar" ("縶之維之", "prendê-lo e amarrá-lo", 《詩經》). Daí "a corda grossa", e "manter" (as "quatro cordas" do reino, no 管子).
+
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) 巂 usado por 維, pelo som.
 * O 《說文》 define 巂 como um pássaro (周燕), e o liga ao 子巂, o cuco.
+* ([[CUHK Lexis]], segundo 馬敍倫) O próprio 維 já seria a corda que amarra um pássaro (隹): o pássaro de 巂 tem paralelo no de 維.
 * *(Interpretação nossa, a verificar)* 維 é a corda que amarra, e também "só, somente". O Manuscrito de Mawangdui escreve a palavra com um pássaro nos dois lugares: no [[Hex17L6]], quem é amarrado (拘係之) e depois "seguido/preso" (從巂之); aqui, o coração que "só" atravessa o abismo. A imagem do pássaro preso, que não voa, combina com as duas linhas.
