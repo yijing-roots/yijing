@@ -8,6 +8,8 @@ zhouyi: # judgement
     re: |
       六四：中行，告公從。
       利用為依遷國。
+    mw: 六四中行告公從利用為家遷國乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
