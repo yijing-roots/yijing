@@ -10,6 +10,8 @@ zhouyi: # judgement
       自邑告命，貞吝。
     fu: |
       …自邑告命貞吝
+    mw: 尚六城復于湟��用師自邑[[舌-mw]]命貞閵
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

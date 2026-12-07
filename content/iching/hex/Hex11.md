@@ -15,11 +15,14 @@ name:
     mw: 泰
     wj: 柰
     ma: 泰
+    sh2: …
 
 zhouyi: # judgement
   sources:
     re: |
       泰：小往大來，吉亨。
+    mw: …
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

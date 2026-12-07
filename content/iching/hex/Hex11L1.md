@@ -9,6 +9,8 @@ zhouyi: # judgement
       初九：拔茅茹，以其彙，征吉。
     fu: |
       …拔茅茹…
+    mw: �九犮茅茹以亓胃�吉乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
