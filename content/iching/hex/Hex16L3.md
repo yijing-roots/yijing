@@ -12,6 +12,8 @@ zhouyi: # judgement
       六晶可余𢘓𨒈又𢘓
     fu: |
       六三歌豫悔夷…有悔卜…
+    mw: 六三杅餘[[悔-mw]]遲有[[悔-mw]]乚
+    sh2: 六晶可[[⿸余彡]]𢘓𨒈又𢘓
 tuanzhuan: # commentary
   sources:
     re: |
