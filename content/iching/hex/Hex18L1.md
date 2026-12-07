@@ -12,7 +12,7 @@ zhouyi: # judgement
     fu: |
       …六幹…咎厲冬吉卜有…
     mw: 初六榦父之箇有子巧无咎𭙿終吉
-    sh2: 初六父之蛊又子攷亡咎[[𥖣]]冬吉
+    sh2: 初六父之蛊又子攷亡咎[[𥖣-sh]]冬吉
 tuanzhuan: # commentary
   sources:
     re: |

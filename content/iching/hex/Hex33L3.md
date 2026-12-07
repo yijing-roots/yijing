@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       九晶係又疾礪畜臣妾吉
     mw: 九三爲掾有疾𭙿畜僕妾吉乚
-    sh2: 九晶係豚又疾[[𥖣]]畜臣妾吉
+    sh2: 九晶係豚又疾[[𥖣-sh]]畜臣妾吉
 tuanzhuan: # commentary
   sources:
     re: |
