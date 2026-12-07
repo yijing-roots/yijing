@@ -43,12 +43,12 @@ Onde o texto recebido tem 承 ("receber, sustentar, continuar"), o Manuscrito de
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 * 丞:
-    * Ossos oraculares (dinastia Shang, grupo 賓組): ![ossos oraculares](/chinese/pict/hist/丞-162_3_0-wbg.png) — [[Zi Tools]] 162_3_0. O [[CUHK Lexis]] mostra a mesma forma no 甲骨文合集 2279正.
-    * Bronze (fim dos Reinos Combatentes): ![bronze](/chinese/pict/hist/丞-287_0_1-wbg.png) — [[Zi Tools]] 287_0_1. O [[CUHK Lexis]] traz 16 exemplos em bronzes de Qin dessa época (por exemplo o 商鞅量, CHANT 10372).
-    * Tiras de bambu de Qin (睡虎地): ![tiras de Qin](/chinese/pict/hist/丞-72_4_2-wbg.png) — [[Zi Tools]] 72_4_2; no [[CUHK Lexis]], 睡虎地秦簡 (語書 13 e outras).
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/丞-162_3_0-wbg.png) — [[Zi Tools]] 162_3_0. O [[CUHK Lexis]] mostra a mesma forma no 甲骨文合集 2279正.
+    * Bronze (fim dos Reinos Combatentes, c. 300-221 AEC): ![bronze](/chinese/pict/hist/丞-287_0_1-wbg.png) — [[Zi Tools]] 287_0_1. O [[CUHK Lexis]] traz 16 exemplos em bronzes de Qin dessa época (por exemplo o 商鞅量, CHANT 10372: a medida é de 344 AEC, e o édito do Primeiro Imperador gravado nela, com 丞相, é de 221 AEC).
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/丞-72_4_2-wbg.png) — [[Zi Tools]] 72_4_2; no [[CUHK Lexis]], 睡虎地秦簡 (語書 13 e outras).
 * 承:
-    * Ossos oraculares (Shang, grupo 賓組): ![ossos oraculares](/chinese/pict/hist/承-702_4_1-wbg.png) — [[Zi Tools]] 702_4_1; no [[CUHK Lexis]], 合集 9175.
-    * Bronze (fim dos Reinos Combatentes): ![bronze](/chinese/pict/hist/承-1603_5_1-wbg.png) — [[Zi Tools]] 1603_5_1; no [[CUHK Lexis]], o 中山王圓壺 (CHANT 9734), onde 承 é usado por 蒸 ("sacrifício de inverno").
+    * Ossos oraculares (Shang, grupo 賓組, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/承-702_4_1-wbg.png) — [[Zi Tools]] 702_4_1; no [[CUHK Lexis]], 合集 9175.
+    * Bronze (fim dos Reinos Combatentes, c. 300-221 AEC): ![bronze](/chinese/pict/hist/承-1603_5_1-wbg.png) — [[Zi Tools]] 1603_5_1; no [[CUHK Lexis]], o 中山王圓壺 (CHANT 9734, c. 310 AEC), onde 承 é usado por 蒸 ("sacrifício de inverno").
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e bronzes, 丞 tem 廾 (duas mãos), 卩 (uma pessoa ajoelhada) e 凵 (um buraco): alguém que, de cima, tira com as duas mãos uma pessoa caída num buraco. 丞 é a forma original de 拯 e 抍 ("salvar").
     * 承 não tem 凵: as mãos estão embaixo e erguem a pessoa ("carregar, sustentar"; cita 許慎, 孫海波, 李孝定 e 沈培).

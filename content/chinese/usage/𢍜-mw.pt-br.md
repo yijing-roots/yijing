@@ -24,11 +24,11 @@ No [[Hex29L4]] (樽酒簋貳, "um jarro de vinho, duas tigelas"), onde o texto r
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 * 尊 / 𢍜:
-    * Ossos oraculares (dinastia Shang, grupo 𠂤組): ![ossos oraculares](/chinese/pict/hist/尊-859_0_0-wbg.png) — [[Zi Tools]] 859_0_0. O [[CUHK Lexis]] mostra duas formas nos ossos oraculares, uma com as duas mãos e outra com uma só.
-    * Bronze (dinastia Shang): ![bronze](/chinese/pict/hist/尊-2208_0_0-wbg.png) — [[Zi Tools]] 2208_0_0; no [[CUHK Lexis]], por exemplo o 小臣兒卣 (CHANT 5351).
-    * Bronze (Zhou do Oeste, período médio), com 酋 em cima: ![bronze](/chinese/pict/hist/尊-2209_3_1-wbg.png) — [[Zi Tools]] 2209_3_1; no [[CUHK Lexis]], o 陶子盤 (CHANT 10105) e outros.
-    * Tiras de bambu de Chu (郭店): ![tiras de Chu](/chinese/pict/hist/尊-1258_3_0-wbg.png) — [[Zi Tools]] 1258_3_0; no [[CUHK Lexis]], 郭店簡．尊德義 1 e 20, onde a mão (又) às vezes vai em cima do jarro.
-    * Nos outros textos de Mawangdui, o [[CUHK Lexis]] traz as duas formas, às vezes no mesmo texto: com 廾 (duas mãos), como aqui, no 老子甲本 51, no 老子甲本卷後古佚書 208, no 戰國縱橫家書 197-223 e no 老子乙本 198; com 寸 (uma mão), no 十問 5 e 29, no 老子甲本卷後古佚書 315 e 405, no 戰國縱橫家書 177 e no 老子乙本 187.
+    * Ossos oraculares (dinastia Shang, grupo 𠂤組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/尊-859_0_0-wbg.png) — [[Zi Tools]] 859_0_0. O [[CUHK Lexis]] mostra duas formas nos ossos oraculares, uma com as duas mãos e outra com uma só.
+    * Bronze (fim da dinastia Shang, c. 1300-1046 AEC): ![bronze](/chinese/pict/hist/尊-2208_0_0-wbg.png) — [[Zi Tools]] 2208_0_0; no [[CUHK Lexis]], por exemplo o 小臣兒卣 (CHANT 5351).
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), com 酋 em cima: ![bronze](/chinese/pict/hist/尊-2209_3_1-wbg.png) — [[Zi Tools]] 2209_3_1; no [[CUHK Lexis]], o 陶子盤 (CHANT 10105) e outros.
+    * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/尊-1258_3_0-wbg.png) — [[Zi Tools]] 1258_3_0; no [[CUHK Lexis]], 郭店簡．尊德義 1 e 20, onde a mão (又) às vezes vai em cima do jarro.
+    * Nos outros textos de Mawangdui (túmulo fechado em 168 AEC), o [[CUHK Lexis]] traz as duas formas, às vezes no mesmo texto: com 廾 (duas mãos), como aqui, no 老子甲本 51, no 老子甲本卷後古佚書 208, no 戰國縱橫家書 197-223 e no 老子乙本 198; com 寸 (uma mão), no 十問 5 e 29, no 老子甲本卷後古佚書 315 e 405, no 戰國縱橫家書 177 e no 老子乙本 187.
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e bronzes, 尊 é 酉 (o jarro) com 廾 (as duas mãos), ou só uma mão (又): as mãos que seguram e oferecem o jarro de vinho. O sentido original é "colocar, dispor" (as oferendas). Nos ossos oraculares é usado assim (合集 32125: "colocar o 甗 diante de 父丁", segundo 張玉金) e como nome de um sacrifício (合集 32536).
     * Os dois pontos em cima de 酋, nos bronzes de Zhou, são enfeite e não mudam o sentido. 酉 era o próprio jarro de vinho; como 酉 passou a ser usado no calendário, o jarro passou a ser escrito 尊.
