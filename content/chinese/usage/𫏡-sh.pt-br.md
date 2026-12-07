@@ -21,6 +21,8 @@ No [[Hex27L1]] (舍爾靈龜, "deixas a tua tartaruga sagrada"), onde o texto re
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 * 𫏡: nem o [[Zi Tools]] nem o [[CUHK Lexis]] têm formas antigas.
+* 豫:
+    * Bronze (fim das Primaveras e Outonos, c. 500 AEC, sino do marquês de 蔡), 予 (escrito 八 sobre 呂) com 象, e 土 embaixo: ![bronze](/chinese/pict/hist/豫-1385_0_1-wbg.png) — [[Zi Tools]] 1385_0_1.
 * 象:
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), o elefante de lado, com a tromba: ![ossos oraculares](/chinese/pict/hist/象-579_3_0-wbg.png) — [[Zi Tools]] 579_3_0.
 * 舍:
@@ -30,6 +32,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nas tiras dos Reinos Combatentes, 象 e 兔 (a lebre) se confundem: a lebre tem o rabo curto e levantado, o elefante o rabo partido e caído (segue 商承祚).
     * 舍 é 余 (uma cabana simples: o telhado, a viga e o poste) com 口, que seria a base da casa; o sentido original é "casa, pousada". Nos bronzes, 舍 é usado por 予 ("dar": "余其舍女臣十家", "eu te darei dez famílias de servos", 令鼎) e por "emitir (uma ordem)".
 
+* **O [[CUHK Lexis]], no verbete 豫, cita esta tira (上博 周易, tira 24) como "豫尒𩂩龜，觀我𣁋頤"**: transcreve o caractere como 豫 (象 com 予), e não como 𫏡 (象 com 𧾷). Diz que nas tiras de Chu 豫 é muitas vezes lido 舍, como aqui, onde Mawangdui e o texto recebido têm 舍 (segue 陳劍 para outro exemplo).
+    * Segundo o [[CUHK Lexis]], 予 e 呂 eram um só caractere, e 予 às vezes recebe 八 em cima para se distinguir. Na foto, a parte esquerda do caractere é exatamente isso: 八 em cima e dois círculos (呂) embaixo, como no bronze acima. A forma impressa pelos editores (口 sobre 止, isto é, 𧾷) parece ser outra leitura desses mesmos traços.
+
 ## Interpretações
 * (Editores) Usado por 舍, pelo som.
+* ([[CUHK Lexis]]) É 豫, lido 舍, como em outras tiras de Chu. A comparação com a foto (veja acima) favorece esta leitura; a página mantém o nome dos editores, 𫏡, até a revisão.
 * *(Interpretação nossa, a verificar)* O desenho é um pé ao lado de um elefante, ou o passo do elefante: algo grande que vai embora. Na linha, a tartaruga sagrada (o oráculo) é deixada para trás, e a pessoa olha para "o meu queixo caído" (觀我朵頤), isto é, para a própria fome.
