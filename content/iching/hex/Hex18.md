@@ -16,6 +16,7 @@ name:
     mw: 箇
     wj: 夜
     ma: 夜
+    sh2: 蛊
 
 zhouyi: # judgement
   sources:
@@ -25,8 +26,8 @@ zhouyi: # judgement
       蛊 [[sh-solid-black]] 元鄉 𥝢 涉大川选甲晶日甲晶日
     fu: |
       …日後甲三日…
-    mw: |
-      《箇》：□吉,亨；利涉大川，先甲三日，後甲三日。
+    mw: 箇�吉亨利涉大川先甲三日後甲三日乚
+    sh2: 蛊[[sh-solid-black]]元卿𥝢涉大川选甲晶日甲晶日
 tuanzhuan: # commentary
   sources:
     re: |

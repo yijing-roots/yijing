@@ -11,8 +11,8 @@ zhouyi: # judgement
       九二母之蛊不可貞
     fu: |
       …幹母之…
-    mw: |
-      …榦母之箇，不可貞。
+    mw: …榦母之箇不可貞乚
+    sh2: 九二母之蛊不可貞
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,8 +11,8 @@ zhouyi: # judgement
       九晶父之蛊少又…
     fu: |
       …小有悔…
-    mw: |
-      九三，榦父之箇，少有[[悔-mw]]，无大咎。
+    mw: 九三榦父之箇少有[[悔-mw]]无大咎乚
+    sh2: 九晶父之蛊少又…
 tuanzhuan: # commentary
   sources:
     re: |
