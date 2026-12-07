@@ -26,6 +26,20 @@ No [[Hex17L4]], a mesma palavra é escrita sem o 又: veja [[陸-sh]].
 * [[Unearthing the Changes]] desenha este caractere como [[unk-char-sui-2]], com a mesma forma.
 * A forma impressa, 陵, coincide com o caractere comum 陵 ("colina, túmulo"), mas aqui ela só descreve o desenho; a leitura é 隨.
 
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* 隓:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), 阜 com mãos e terra: ![bronze](/chinese/pict/hist/隓-2014_4_0-wbg.png) — [[Zi Tools]] 2014_4_0.
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/隓-1192_2_0-wbg.png) — [[Zi Tools]] 1192_2_0. A forma (阝, 左 e 土) é parecida com a desta tira.
+* 陸:
+    * Ossos oraculares (dinastia Shang, grupo 黃組, c. 1100-1046 AEC), 阜 com dois 圥: ![ossos oraculares](/chinese/pict/hist/陸-808_1_0-wbg.png) — [[Zi Tools]] 808_1_0.
+* Segundo o [[CUHK Lexis]]:
+    * **隓: nos bronzes, 阜 (o monte) com duas mãos (又) e dois 土 (terra): as mãos que empurram a terra do monte para baixo, "derrubar, cair"; é a forma original de 墮.** Depois, os dois 圣 (又 sobre 土) viraram dois 左, pela forma parecida e porque 左 tem som próximo de 墮 (segue 裘錫圭). Nos bronzes: "隓山、濬川", "derrubar montes e aprofundar rios" (o trabalho de 禹, 豳公盨).
+    * 隨 é 辵 com 𡐦 (uma forma de 隓) dando o som: "seguir". Os editores, que suspeitam que o caractere seja 隓, leem 隨 pelo mesmo som.
+    * 陸: 阜 com 圥 dando o som; "o monte grande", depois "a terra firme". **O [[CUHK Lexis]] cita o Zhouyi de Xangai, tira 50: "鴻漸于陸"** ([[Hex53L3]]), onde o manuscrito escreve 陸 com o sentido comum.
+
 ## Interpretações
 * (Editores) 隨, "seguir", pelo som; 陵 / 陸 como forma de Chu do mesmo caractere.
+* ([[CUHK Lexis]]) O 隓 dos bronzes desenha as mãos (又) que empurram a terra (土) do monte (阜): os mesmos componentes que se veem nesta forma. Isso apoia a suspeita dos editores de que seja 隓, lido 隨 pelo som.
 * *(Interpretação nossa, a verificar)* 阝 é o monte ou a escada de terra; 坴 é um torrão, terra amontoada; 又 é a mão. Uma mão que se apoia para subir a encosta atrás de alguém: seguir o caminho de quem vai à frente. 陵 é também o túmulo em colina — e o [[Hex17L6]] termina com uma oferenda no monte do oeste (王用亨于西山).
