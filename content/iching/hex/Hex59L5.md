@@ -9,6 +9,8 @@ zhouyi: # judgement
       九五：渙汗其大號，渙王居，无咎。
     sh: |
       九五其大其凥亡咎
+    mw: 九五渙亓肝大號渙王居无咎乚
+    sh2: 九五[[⿰睿爰-sh]]丌大[[𫊝-sh]][[⿰睿爰-sh]]丌尻亡咎
 tuanzhuan: # commentary
   sources:
     re: |

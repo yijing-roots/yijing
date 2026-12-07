@@ -4,7 +4,8 @@ title: 𫊝 (唬) por 號 (manuscrito de Xangai)
 Onde o texto recebido tem 號 ("gritar, clamar"), o Manuscrito de Xangai escreve um caractere com 虍 (a cabeça do tigre) sobre 口 (boca):
 * no [[Hex43L2]] (惕號, "grita de alarme"), escrito 啻𫊝;
 * no [[Hex43L6]] (无號, "sem gritar"), escrito 忘𫊝;
-* no [[Hex45L1]] (若號, "como quem grita"), escrito 若𫊝.
+* no [[Hex45L1]] (若號, "como quem grita"), escrito 若𫊝;
+* no [[Hex59L5]] (渙汗其大號, "dispersa o seu grande grito"), escrito 丌大𫊝.
 
 ![Manuscrito](/chinese/pict/𫊝-sh-original.png)
 
@@ -31,8 +32,8 @@ Onde o texto recebido tem 號 ("gritar, clamar"), o Manuscrito de Xangai escreve
 
 * Na nota, explicam ([[Shangbo III]], p.192 do PDF): é o caractere 唬. O 《說文》 (口部) diz: "唬 é o rugido do tigre; de 口 e 虎". 段玉裁 comenta: "唬 se lê como 呼, ..., de 虎 e 口, e 虎 também dá o som". O 《說文通訓定聲》 diz: "usado por empréstimo por 號". Outros o analisam como 口 com 號 abreviado, e não 口 com 虎; e ele se usa por 呼, 乎 e 號. 啻𫊝 seria "susto e grito".
 * Na nota da tira 39, sobre o [[Hex43L6]]: "忘𫊝, ou se lê 無號" ([[Shangbo III]], p.193 do PDF).
-* [[Unearthing the Changes]] transcreve 唬 no [[Hex43L2]], e no [[Hex43L6]] não transcreve este caractere (上六忘中又凶); os editores e a foto o mostram.
-* O Manuscrito de Mawangdui escreve 號 nos três lugares.
+* No [[Hex59L5]], [[Unearthing the Changes]] também não transcreve este caractere (九五其大其凥亡咎). [[Unearthing the Changes]] transcreve 唬 no [[Hex43L2]], e no [[Hex43L6]] não transcreve este caractere (上六忘中又凶); os editores e a foto o mostram.
+* O Manuscrito de Mawangdui escreve 號 nos quatro lugares.
 * 𫊝 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 
 ## Interpretações

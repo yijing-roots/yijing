@@ -1,0 +1,24 @@
+---
+title: ⿱穴⿰身巳 por 躬 (manuscrito de Mawangdui)
+---
+No [[Hex59L3]] (渙其躬, "dispersa o seu próprio corpo"), onde o texto recebido tem 躬 ("o corpo, a si mesmo"), o Manuscrito de Mawangdui escreve um caractere com 穴 (caverna, abrigo) sobre 身 (corpo) e 巳:
+
+![Manuscrito](/chinese/pict/⿱穴⿰身巳-mw-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.24 do PDF, coluna 90上, no [[Hex59L3]], após 六三渙亓]
+:::
+
+## Fatos
+* [[Jicheng III]] imprime este caractere e o explica como 竆 / 窮, lido como 躬:
+
+  ![Transcrito](/chinese/pict/⿱穴⿰身巳-mw-transcr-wbg.png) — [[Jicheng III]]
+
+* 竆 é 穴 sobre 躳 (身 + 呂), forma antiga de 窮 ("esgotar, o fim"); 躳 é forma antiga de 躬. Aqui o lugar de 呂 é ocupado por uma forma como 巳.
+* No [[Hex52L4]] (根亓竆) o mesmo manuscrito tem 竆 onde o texto recebido tem 身.
+* O Manuscrito de Xangai tem 躳 neste lugar.
+* O nome ⿱穴⿰身巳 só descreve a forma impressa; não o encontramos no Unicode.
+
+## Interpretações
+* (Jicheng) 竆 / 窮, lido como 躬.
+* *(Interpretação nossa, a verificar)* Um corpo (身) dentro de uma caverna (穴): o corpo encolhido, abrigado, ou encurralado (窮, "sem saída"). 巳 desenha um feto ou uma serpente enrolada: o corpo dobrado sobre si mesmo.
