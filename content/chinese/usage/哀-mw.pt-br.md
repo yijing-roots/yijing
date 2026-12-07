@@ -26,9 +26,10 @@ onde o texto recebido tem 中 em 窒惕中吉 (e o Manuscrito de Xangai também 
   * Na mesma nota: 洫 (aqui por 窒) seria 溢, como em outros textos Han.
 
 * O mesmo 哀 aparece no [[Hex14L3]], 小人弗哀, onde o texto recebido tem 小人弗克 ("o homem pequeno não consegue"). Ali o [[Jicheng III]] \[p.35 do PDF] transcreve 哀〈克〉 — "哀, erro por 克" —, ou seja, nesse ponto o próprio Jicheng lê 克, como Shaughnessy e biroco leem no [[Hex06]].
+* E de novo no [[Hex24L6]], 至十年弗哀正, onde o texto recebido tem 至于十年不克征; [[Jicheng III]] \[p.30 do PDF] transcreve outra vez 哀〈克〉.
 
 ## Interpretações
 * (張政烺, Jicheng) 充 escrito errado, lido como 中 pelo som.
 * (Shaughnessy, biroco) 克, "vencer, conseguir" — o que daria 克吉 no lugar de 中吉.
-* *(Interpretação nossa, a verificar)* O fato de o mesmo copista escrever 哀 onde o texto recebido tem 克 no [[Hex14L3]] dá peso à leitura 克 também no [[Hex06]]: 克 e 哀 (com 口 embaixo/dentro) devem ter tido formas parecidas no modelo que o copista seguia.
+* *(Interpretação nossa, a verificar)* O fato de o mesmo copista escrever 哀 onde o texto recebido tem 克 no [[Hex14L3]] e no [[Hex24L6]] dá peso à leitura 克 também no [[Hex06]]: 克 e 哀 (com 口 embaixo/dentro) devem ter tido formas parecidas no modelo que o copista seguia.
 * *(Interpretação nossa, a verificar)* As três leituras não são tão distantes no desenho: 衷 (o que está por dentro da roupa, o íntimo) é 衣 (roupa) com 中 (meio) dentro; 哀 é 衣 com 口 (boca) dentro. Um copista que via 衷 podia facilmente escrever 哀 — o "meio" que ficou "boca". Se a palavra pretendida é 衷, ela reforça o sentido de 中: o centro guardado por dentro, a sinceridade íntima.

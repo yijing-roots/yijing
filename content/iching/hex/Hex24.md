@@ -16,6 +16,7 @@ name:
     fu: 復
     wj: 復
     ma: 復
+    sh2: …
 
 zhouyi: # judgement
   sources:
@@ -24,6 +25,8 @@ zhouyi: # judgement
       反復其道，七日來復，利有攸往。
     fu: |
       …馮來无咎…
+    mw: 復亨出人无疾堋來无咎反復亓道七日來復利有攸往乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

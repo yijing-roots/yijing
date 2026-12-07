@@ -9,6 +9,8 @@ zhouyi: # judgement
       六四：中行獨復。
     fu: |
       …中行獨復…
+    mw: 六四中行獨復乚
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |

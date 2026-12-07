@@ -9,6 +9,8 @@ zhouyi: # judgement
       六二：休復，吉。
     fu: |
       六二休復吉卜…出妻皆復
+    mw: 六二休復�
+    sh2: …
 tuanzhuan: # commentary
   sources:
     re: |
