@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: |
       九五大訐不
     mw: 九五大䞿[[⿰亻匈]]來
-    sh2: 九五大訐不[[⿰木⿺辶來]]
+    sh2: 九五大訐不[[⿰木⿺辶來-sh]]
 tuanzhuan: # commentary
   sources:
     re: |
