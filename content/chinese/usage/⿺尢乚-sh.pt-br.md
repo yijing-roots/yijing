@@ -23,6 +23,10 @@ O mesmo desenho aparece sozinho, sem a marca ＝, no [[Hex43L4]] (牽羊悔亡, 
   ![Transcrito](/chinese/pict/⿺尢乚-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota, explicam: é o 合文 (escrita combinada) de 亡 e 喪; 喪 quer dizer "perder", e alguns o leem como 芒 ([[Shangbo III]], p.184 do PDF). A nota da tira conta "33 caracteres, entre eles um 合文" (p.183).
+* **Composição** (da forma impressa): ⿺尢乚, com a marca ＝
+    * Em cima, um elemento como 屮 (um broto); segundo 李守奎 e outros, é o 桑 (a amoreira) abreviado, a parte de cima de 喪.
+    * Embaixo, 亡 (uma lâmina quebrada, ou uma pessoa escondida num canto): "perder, não ter"; dá o som.
+    * 喪 antigo: a amoreira (桑) com várias bocas (口) entre os galhos, o choro do luto; e 亡 embaixo.
 * No [[Hex43L4]], os editores imprimem o mesmo caractere, sem ＝, e o leem só como 喪 (⿺尢乚羊𢘓亡, lido 喪羊悔亡); a nota da tira 38 conta "43 caracteres, entre eles um 重文" (o 夬＝ do [[Hex43L3]]), sem 合文 ([[Shangbo III]], p.191 do PDF). O Manuscrito de Mawangdui tem ali 桒 (lido 桑, isto é, 喪), e o texto recebido 牽 ("puxar, conduzir").
 * No julgamento do [[Hex48]] (无喪无得, "nada se perde, nada se ganha"), os editores imprimem o mesmo caractere, lido 喪: 亡⿺尢乚亡⿱目又 ([[Shangbo III]], p.200 do PDF).
 * O nome ⿺尢乚 só descreve a forma impressa; o caractere não existe no Unicode.
@@ -44,7 +48,18 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes, como o desenho de 桑 já se deformara, acrescentou-se 亡 para dar o som; e 亡 ("perder") também deixa claro o sentido.
     * 亡, nos ossos e bronzes, é 刀 (a faca) com um traço curto que marca o fio: é a forma original de 芒 (鋩, "o fio, a ponta") (segue 林潔明). "Fugir", "morrer" e "não ter" são empréstimos. Nos ossos é usado por 無 ("亡災", "sem desgraça").
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.96-97 do livro (p.100-101 do PDF), sobre o [[Hex38L1]] (喪馬勿逐):
+
+* Os editores: 合文 (dois caracteres num bloco) de 亡 e 喪: "perder"; ou lido 芒. Mawangdui tem 亡＝ (亡, 亡), o texto de Han e o recebido 喪馬.
+* 黃錫全 (2004-04-29; 2006-01): é 喪; 喪 tinha 桑 e depois passou a ter 亡 dando o som.
+* 李零 (2006-04): forma abreviada de 喪: guarda a parte de cima e a de baixo do 喪 dos bronzes de Zhou do Oeste e tira os quatro 口 e o traço do meio. O que parece 屮 em cima não é meio 艸, e não se deve transcrever 芒. Lido 亡, 亡; só aqui o 亡 é escrito com o 喪 abreviado.
+* 何琳儀 (2007-11): o texto de Han tem 亡，亡; lido 芒 = "não ter, perder".
+* 李守奎, 曲冰 e 孫偉龍 (2007-12, p.66): o 屮 de cima é 桑 abreviado.
+* Os organizadores (按): pela forma, transcrever 芒; é um erro pela forma da tira 44 (que reaparece na tira 53), isto é, 喪 abreviado. Como 合文, lê-se 亡 e 喪.
+
 ## Interpretações
+* (李零, 李守奎 e outros, os organizadores do [[Shangbo Jishi III]]) 喪 abreviado: a amoreira (桑) sobre 亡.
 * (Editores) Um só desenho vale por 亡 e por 喪: os dois têm som parecido, e 喪 é escrito com 亡 nas formas antigas.
 * ([[CUHK Lexis]]) O 亡 entrou em 喪 nos bronzes de Zhou do Oeste, para o som e o sentido (veja as formas antigas acima).
 * (Observação nossa, a verificar) O caractere da tira lembra o 喪 de Chu (郭店, acima) reduzido: fica o traço de 亡 que envolve por baixo, e, em cima, um resto do 桑 e das bocas. O Manuscrito de Mawangdui escreve 桒 (桑) no [[Hex43L4]], isto é, a outra metade do mesmo 喪: o desenho de Xangai guarda o 亡, e o de Mawangdui guarda a amoreira.

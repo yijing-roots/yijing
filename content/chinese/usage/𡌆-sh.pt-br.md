@@ -15,6 +15,10 @@ No [[Hex38L6]] (見豕負塗, "vê um porco coberto de lama"), onde o texto rece
   ![Transcrito](/chinese/pict/𡌆-wbg.svg) — forma padrão de 𡌆
 
 * Na nota, dizem que 𡌆 é o mesmo que 塗, e citam o 《集韻》: 塗 é "lama" e também "enfeitar"; e que o par 負塗 também pode ser lido como 伏途, "deitado no caminho" ([[Shangbo III]], p.185-186 do PDF).
+* **Composição:** ⿱余土
+    * 余: uma cabana leve, um teto pontudo sobre um poste; dá o som (tú / yú).
+    * 土: um monte de terra sobre o chão.
+    * A lama, a terra (土) com o som de 余; 塗 acrescenta a água (氵).
 * Mawangdui e o texto recebido têm 塗 (氵 + 余 + 土).
 
 ### Formas antigas
@@ -26,6 +30,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 塗: o [[Zi Tools]] só tem a forma do 熹平石經 (175-183 EC).
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e nos bronzes, 余 desenha uma cabana simples de palha; é a forma original de 舍 ("casa, pousada"). Já nos ossos foi emprestado para "eu" ("余一人", "eu, o único", diz o rei). Também era usado por 舍 ("dar") e por 餘 ("sobrar").
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.101-102 do livro (p.105-106 do PDF): os editores: 𡌆 = 塗; 何琳儀 (2007-11) transcreve 𡌆 (余 ao lado de 土). Nenhuma outra leitura.
 
 ## Interpretações
 * (Editores) É 塗, "lama"; ou 途, "caminho".

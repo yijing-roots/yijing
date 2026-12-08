@@ -15,6 +15,10 @@ No [[Hex39L5]] (大蹇朋來, "grande dificuldade; os amigos vêm"), o Manuscrit
   ![Transcrito](/chinese/pict/⿰木⿺辶來-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Nas outras linhas do [[Hex39]], 來 é escrito [[⿱來土-sh]]. Aqui, o manuscrito tem 不 onde o texto recebido tem 朋 ("amigos"): 大訐不來.
+* **Composição:** ⿰木⿺辶來
+    * 木: a árvore.
+    * 辶 (辵): "andar" (彳, um pedaço de rua; 止, o pé).
+    * 來: a planta de trigo; dá o som.
 * O caractere não existe no Unicode. Mawangdui tem 來 (com [[⿰亻匈-mw]] no lugar de 朋), e o texto recebido 朋來.
 
 ### Formas antigas
@@ -26,6 +30,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Tiras de bambu de Chu (上博, c. 300 AEC), 來 com 辵 (o caminho com o pé), forma que o [[Zi Tools]] classifica como 逨: ![tiras de Chu](/chinese/pict/hist/逨-525_5_0-wbg.png) — [[Zi Tools]] 525_5_0. Mais formas em [[⿱來土-sh]].
 * Segundo o [[CUHK Lexis]]:
     * 來 desenha o trigo (a espiga reta, as folhas caídas, o caule e a raiz): é a forma original de 麥. Foi emprestado para "vir" e nunca devolvido; o trigo passou a ser escrito 麥, com o pé (夊) embaixo. Uma opinião diz o contrário: 麥 (com o pé) era o "vir", e as duas palavras trocaram de caractere (segue 洪家義).
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.104 do livro (p.108 do PDF), sobre o [[Hex39L5]] (大蹇朋來): os estudiosos discutem o 不 do manuscrito no lugar do 朋 recebido (Mawangdui 倗). Os editores não o leem de outro modo; 李零 (2006-04): 不 e 朋 têm som parecido, e não se sabe qual ler; 于茀 (2007-01): os dois se trocam, mas 不來 ("não volta") também faz sentido: diante do perigo extremo, ir em frente e dar a vida; 何琳儀 (2007-11): 不 e 朋 têm som parecido; o caractere de Mawangdui seria um erro de escrita.
 
 ## Interpretações
 * (Editores) É 來, "vir".

@@ -15,6 +15,9 @@ No [[Hex38L5]] (往何咎, "ir, que culpa haveria?"), o Manuscrito de Xangai esc
   ![Transcrito](/chinese/pict/𢽃-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * 𢽃 existe no Unicode (U+22F43), mas nenhuma das fontes que usamos o desenha.
+* **Composição:** ⿰㞷攴
+    * 㞷 (⿱屮王; nas formas antigas, 止 sobre 王): o pé que sai; dá o som de 往.
+    * 攴 (攵): a mão com um bastão: "agir".
 * Nas outras linhas, o manuscrito escreve 往 como [[𨓏-sh]] (com 辶). O componente comum é 㞷 (屮 sobre 王, o fonético de 往): o próprio 𢽃 é, no Unicode, ⿰㞷攴. Isso apoia a identificação do outro 往 como 𨓏 (辶 + 㞷).
 * Mawangdui e o texto recebido têm 往.
 
@@ -30,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * A forma original de 往 é 㞷; os bronzes acrescentam 彳 (o caminho), e o 㞷 dá o som. Nas tiras de Chu, 往 às vezes tem 辵 (o caminho com o pé), como a forma antiga do [[Shuowen Jiezi]] ("古文从辵"): é o [[𨓏-sh]] das outras linhas. Depois, o 㞷 foi reduzido a 主, e daí veio 往.
     * Nos bronzes: "𢓸已", "vá!", num vaso que o rei de 吳 fez para o casamento da filha.
     * O [[CUHK Lexis]] não fala de uma forma com 攴.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.99-101 do livro (p.103-105 do PDF): os editores transcrevem a parte esquerda com 止 em cima; 丁四新 (2011-04): o texto recebido e o de Han têm 往.
 
 ## Interpretações
 * (Editores) É 往, "ir".

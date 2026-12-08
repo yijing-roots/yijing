@@ -317,7 +317,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex30L3, Hex61L3 (mw): 鼔 or 鼓.
 * Hex31L3, Hex07L5: 𡠦-sh, 女 or a deformed foot (止).
 * Hex33L2: ⿰玉弋-sh vs EA8F (戈 or 弋): a first look at the photo agrees with the editors (弋).
-* Hex38L3: 佊 vs Shaughnessy's EA93 (like 攸).
+* Hex38L3: 佊 vs Shaughnessy's EA93 (like 攸). The editors' print of the Hong Kong fragment (bambu-shanghai-2.pdf p.183, the line 據殘簡可補「牛…(掣)」) has 亻 and 攵 on the right, closer to EA93 than to our 佊; the fragment's photo is on the same page (small). The 集釋 transcribes 㪃 (掣).
 * Hex25L5: 菜 (received 喜): 林志鵬 reads 瘥 ("to recover from illness"); 徐在國 says the received 喜 should follow the slip's 菜; 黃錫全 reads 治. Articles not read yet: 〈上博竹书（三）《周易》"亡忘又疾，勿药又菜"试析〉 (https://m.bsm.org.cn/?chujian%2F4634.html=) and 鄭玉姍 on 勿藥有菜 (jianbo.sdu.edu.cn/info/1011/1873.htm).
 * Hex38L3: 遏 (received 曳, Mawangdui 恝): 林志鵬 reads 敝.
 * Hex45L1: 斛 = 握 and 芺 = 笑 (林志鵬, following 聞一多).

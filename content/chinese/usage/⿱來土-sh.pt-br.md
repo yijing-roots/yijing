@@ -15,6 +15,9 @@ O Manuscrito de Xangai escreve 來 ("vir") com um elemento a mais embaixo, que o
   ![Transcrito](/chinese/pict/⿱來土-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota do [[Hex39L1]], os editores dizem que o caractere "se usa por 來" (通「來」) ([[Shangbo III]], p.188 do PDF).
+* **Composição:** ⿱來土 (na foto, a parte de baixo pode ser 止)
+    * 來: uma planta de trigo, com a espiga caída e as folhas (o trigo veio "de fora", e daí "vir").
+    * 土: um monte de terra sobre o chão; ou 止, o pé, que daria o sentido de "chegar".
 * O caractere não existe no Unicode; o nome ⿱來土 é só uma descrição da forma impressa pelos editores. [[Unearthing the Changes]] usa um caractere da área privada com a mesma estrutura.
 * Na foto, a parte de baixo é curta e larga; pode ser 土 (terra), como imprimem os editores, ou 止 (pé). Isso ainda precisa ser comparado com outros manuscritos.
 * Aparece em: [[Hex39L1]], [[Hex39L3]], [[Hex39L4]], [[Hex39L6]], [[Hex40]] e [[Hex48]]. No [[Hex39L5]], o 朋來 do texto recebido aparece como 不[[⿰木⿺辶來-sh]], outra forma de 來.
@@ -35,6 +38,13 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Nas linhas do [[Hex39]], lê 來 como 徠 ("vir"), 反 como 辯 e 連 como 戾 ("raiva"), citando 范麗梅 e o 楚辭 (懷沙: "懲連改忿").
+
+Segundo o [[Shangbo Jishi III]], p.103-104 do livro (p.107-108 do PDF), sobre o [[Hex39]]:
+
+* Os editores: usado por 來 ("vir"). 往蹇來譽: "vou e falo com franqueza; o senhor vem e me elogia".
+* 于茀 (2007-01): no [[Hex39L1]], 往蹇來輿 (com o 輿 de Mawangdui): "ir mancando a pé e voltar de carro"; 連 ([[Hex39L4]]) também seria um carro (輦).
+* [[Lin Zhipeng 2007]] (2007-10-30; 2009-02): 來 = 徠, "fazer vir, provocar": "ir falar com franqueza provoca a réplica (反, [[Hex39L3]]) e a ira (連 = 戾, [[Hex39L4]])".
+* Os organizadores: remetem às notas sobre a mesma forma no 鄭子家喪 (vol. 7, 甲 1) e no 凡物流形 (vol. 7, 甲 6).
 
 ## Interpretações
 * (Editores) É uma forma de 來.
