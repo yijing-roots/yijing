@@ -14,6 +14,9 @@ No julgamento do [[Hex45]] (王假有廟, "o rei vai ao templo dos ancestrais"),
 
   ![Transcrito](/chinese/pict/⿱吅各-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿱吅各
+    * 吅: duas bocas lado a lado (falar alto, chamar).
+    * 各: um pé (夂) que chega a uma entrada ou cova (口): "chegar"; dá o som.
 * O Manuscrito de Mawangdui escreve 段 (lido 假), e o texto recebido 假.
 * O nome ⿱吅各 só descreve a forma impressa; não existe no Unicode.
 * O [[CUHK Lexis]] liga o 假 desta linha ao 各 dos bronzes: o 卲各 dos bronzes é o 昭假 dos textos recebidos, "chamar (os espíritos) para que venham". No 㝬鐘 (Zhou do Oeste, rei 厲王): "用卲各丕顯祖考先王", "para chamar os ilustres antepassados e os reis anteriores" (leitura de 郭沫若). O [[CUHK Lexis]] cita, como exemplo de 假 = "chegar", o 王假有家 do [[Hex37]], frase igual à deste julgamento.
@@ -32,7 +35,15 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos textos recebidos, esse "chegar" é escrito com 格 ou 假 (por 徦): o [[Shuowen Jiezi]] dá "徦，至也".
     * Mais tarde, 各 foi emprestado para "cada um", o sentido de hoje.
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.114 do livro (p.118 do PDF):
+
+* Os editores: 吅 com 各 dando o som; lido 格, "chegar". Mawangdui tem 叚, o texto recebido 假.
+* 黃錫全 (2004-06-22; 2006-01): o 吅 se lê 讙 ("gritar") e foi acrescentado para dar o som.
+* 陳惠玲 (2005-10, p.110): talvez este seja o caractere original.
+
 ## Interpretações
+* (黃錫全) 吅 (讙) acrescentado para o som.
 * (Editores) Lido 格, "chegar"; 各 dá o som.
 * ([[CUHK Lexis]], segundo 裘錫圭) Nas formas antigas, 各 desenha um pé (夂) entrando numa cova (凵, 口): "chegar" (veja as formas antigas acima).
 * (郭沫若, citado pelo [[CUHK Lexis]]) O 卲各 / 昭假 dos bronzes e dos textos é chamar os espíritos dos antepassados para que venham. Assim, 王假有廟 pode ser também "o rei faz (os antepassados) chegar ao templo".

@@ -15,6 +15,9 @@ No [[Hex45L1]] (乃亂乃萃, "então há desordem, então há reunião"), onde 
   ![Transcrito](/chinese/pict/⿱⿲口幺口⿵冂又-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.198 do PDF): "no 《集韻》, é a forma antiga (古文) de 亂; aparece também nas tiras de 包山 e nos manuscritos de seda de Mawangdui".
+* **Composição** (da forma impressa): ⿱⿲口幺口⿵冂又
+    * Em cima: 幺 (um fio) entre duas bocas (口): o fio embaraçado.
+    * Embaixo: 冂 com 又 (a mão) dentro: a mão que segura (para muitos, as duas mãos que desembaraçam o fio, como no 亂 antigo).
 * Na foto, o desenho parece diferente da forma impressa: as duas bocas ficam uma sobre a outra, à direita. *(Observação nossa, a verificar)*
 * Logo depois vem 卤, que os editores leem como 乃 (o 《說文繫傳》 diz que 卤 é "voz de espanto", e o 《玉篇》 que é o mesmo que 乃): 乃⿱⿲口幺口⿵冂又卤啐 = 乃亂乃萃. [[Unearthing the Changes]] transcreve só 乃廼若, sem estes caracteres.
 * O Manuscrito de Mawangdui tem 乳 (lido 亂).
@@ -36,6 +39,14 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
     * A seda antes de ser arrumada está embaraçada: daí 亂, "desordem". E arrumar a seda deu "governar, administrar": daí 𤔲 (司). 𤔔 é a forma original dos dois.
     * Alguns bronzes acrescentam quatro bocas (㗊). Para 陳英傑 e 孟蓬生, 㗊 dá o som de 亂; para 郭沫若, é o barulho de quem trabalha a seda.
     * Nos bronzes, 𤔔 é usado como "tratar de um assunto" (五年琱生簋: "余弗敢𤔔", "não ouso tratar [deste caso]", segundo 林澐).
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.114-115 do livro (p.118-119 do PDF), sobre o [[Hex45L1]]:
+
+* Os editores: no 集韻, o 古文 de 亂; Mawangdui tem 乳. 卤 = 乃. 一斛于笑 = 一握于笑, "num instante, o choro vira riso".
+* 季旭昇 (2004-04-24): 斛 tem 斗 dando o som.
+* 何琳儀 (2007-11): este caractere e o 乳 de Mawangdui têm a mesma consoante e se confundem pela forma.
+* 廖名春 (2009-01): 卤 = 攸, "o que"; 攸萃 = "o que se juntou" (o coração das pessoas); 號 seria erro por 遞, "mudar".
 
 ## Interpretações
 * (Editores) Forma antiga de 亂.
