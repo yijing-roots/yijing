@@ -30,6 +30,7 @@ Para comparar, o 見 do [[Hex04L3]] (見金夫), na tira 1:
 
   ![Cópia à mão, Hex27L4](/chinese/pict/視-sh-duben-wbg.png) ![Cópia à mão, Hex04L3](/chinese/pict/視-sh-jian-duben-wbg.png) — [[Shangbo Duben III]] \[pp.305 e 313 do livro]
 
+* Os outros 見 do Manuscrito de Xangai ([[Hex04L3]], [[Hex06]], [[Hex38L1]], [[Hex38L3]], [[Hex38L6]], [[Hex39]], [[Hex39L6]], [[Hex44L1]], [[Hex45]], [[Hex55L3]], [[Hex55L4]], [[Hex59]]) têm, nas cópias à mão do [[Shangbo Duben III]], a pessoa ajoelhada: o [[Hex27L4]] é o único 視 (nossa comparação, 2026-12-08).
 * O Manuscrito de Mawangdui e o texto recebido têm 視.
 
 ### Formas antigas
