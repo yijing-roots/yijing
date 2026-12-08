@@ -22,6 +22,13 @@ No [[Hex08]] (後夫凶, "quem vem por último: infortúnio") e no [[Hex18]] (�
 
   Impressa pequena, ela se parece com 逡 (qūn, "recuar"), que tem 夋 no lugar de 幺 e 夂; nas fotos, o 幺 (os dois laços) é claro.
 * A nota dos editores (p.153 do PDF) cita o [[Shuowen Jiezi]]: "古文後从辵" ("a forma antiga (古文) de 後 tem 辵"). É exatamente o caractere 𨒥, que o [[Shuowen Jiezi]] dá como forma antiga de 後.
+* **Composição:** ⿺辶⿱幺夂
+    * 辶 (forma antiga 辵): "andar".
+        * 彳: um pedaço de rua.
+        * 止: o pé.
+    * 幺: um fio pequeno e torcido; para muitos, a corda que prende o pé.
+    * 夂: o pé virado para trás, que vem atrás.
+    * O 後 de hoje tem 彳 no lugar de 辶: "o pé amarrado anda atrás, chega depois".
 * O mesmo caractere está nos dois lugares: no [[Hex08]] e no [[Hex18]] (後甲三日). No [[Hex18]], os editores observam que 选 (先, "antes") e 𨒥 (後, "depois") formam o par 先甲三日 / 後甲三日 (p.166 do PDF).
 * O Manuscrito de Mawangdui e o texto recebido têm 後.
 * 𨒥 está no Unicode (U+284A5), mas nenhuma das fontes que usamos o desenha. [[Unearthing the Changes]] o escreve com o código U+EA74, da área de uso privado do Unicode.
@@ -39,6 +46,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos, 後 tem 幺 (um fio) e 夂 (um pé): o pé preso por uma corda, que fica para trás e não consegue avançar (segue 林義光). Depois se acrescentou 彳 (o caminho), para marcar o andar. Outros acham que 幺 indica só o som (劉釗, 何琳儀).
     * Nos bronzes e nas tiras dos Reinos Combatentes, 彳 às vezes vira 辵, como na forma antiga do [[Shuowen Jiezi]].
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.39-40 do livro (p.43-44 do PDF): os editores citam o [[Shuowen Jiezi]] ("o 古文 de 後 tem 辵"). Nenhum outro estudioso discute o caractere.
 
 ## Interpretações
 * (Editores) 後, "depois, atrás, por último".

@@ -16,6 +16,12 @@ No [[Hex08]] (不寧方來, "os que não estão em paz chegam de todos os lados"
 
 * A nota dos editores (p.153 do PDF): a forma é o mesmo caractere que 寍, a forma antiga (古文) de 寧; 穴 e 宀 (o telhado) se trocam nos caracteres, como no dicionário 集韻 (séc. XI), onde 宇 tem a variante 穻. Citam o [[Shuowen Jiezi]]: "寍，安也。从宀、心在皿上，人之飲食器，所以安人" ("寍 é paz. Vem de 宀, com o coração sobre o vaso: o vaso de comer e beber das pessoas, aquilo com que se dá paz às pessoas").
 * Na foto, o telhado de cima e o 心 e o 皿 são claros; se o telhado tem os dois traços de 穴 (宀 com 八 embaixo) não dá para afirmar nesta resolução. Mantemos a forma dos editores.
+* **Composição:** ⿱穴𬐘
+    * 穴: a cova, a casa cavada na terra (宀, o teto, com 八, a entrada aberta embaixo); aqui no lugar de 宀.
+    * 𬐘 (⿱心皿):
+        * 心: o coração.
+        * 皿: a vasilha de comer, com pé.
+    * O [[Shuowen Jiezi]] explica 寍 (宀, 心, 皿): "o coração sobre a vasilha, debaixo do teto: a comida e a casa é que dão paz".
 * O Manuscrito de Mawangdui e o texto recebido têm 寧.
 * Não há código Unicode para esta forma: o nome ⿱穴𬐘 descreve o desenho (穴 sobre 𬐘, que é 心 sobre 皿). [[Unearthing the Changes]] a escreve com o código U+EA73, da área de uso privado do Unicode.
 
@@ -33,6 +39,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, 寧 tem 宀 (a casa), 皿 (o vaso) e 丂; os bronzes acrescentam 心 (o coração), ou deixam o 丂 de fora e escrevem 寍. 寧 e 寍 eram no começo um só caractere. 丂 seria um galho, 皿 um vaso, 宀 uma casa: um vaso guardado debaixo do telhado, a paz da casa (segue 徐中舒). Outra explicação: quem tem casa e o que comer e beber tem o coração em paz.
     * Nos ossos, 寧 é "calma, paz", e também nome de lugar; nos bronzes, "paz", "visitar para consolar" (盂爵: "王令盂寧鄧伯", "o rei mandou 盂 consolar o senhor de 鄧") e "antes, de preferência".
     * O [[Shuowen Jiezi]] separa 寧 ("palavra de desejo") e 寍 ("paz"); 段玉裁 diz que 寍 é a grafia correta de "paz", e que depois 寧 tomou o seu lugar.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.39-40 do livro (p.43-44 do PDF): os editores leem 寍, a forma antiga de 寧 ("paz"), e citam o [[Shuowen Jiezi]] (「寍，安也。从宀、心在皿上。皿，人之飲食器，所以安人」). Nenhum outro estudioso discute o caractere; 廖名春 (2004-04-16) e 張崇禮 (2008) tratam de outras palavras do julgamento (原筮).
 
 ## Interpretações
 * (Editores) 寧, "paz, sossego".

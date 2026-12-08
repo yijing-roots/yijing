@@ -14,6 +14,10 @@ No [[Hex08L4]] (外比之, "unir-se a ele de fora"), onde o texto recebido tem �
 
   ![Transcrito](/chinese/pict/𢻹-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿰比攵
+    * 比: duas pessoas lado a lado, uma atrás da outra, viradas para o mesmo lado: "juntar-se, comparar".
+        * 匕 + 匕: cada uma é uma pessoa de lado, curvada.
+    * 攵 (攴): a mão que segura um bastão: "fazer, agir sobre".
 * Nas outras linhas do [[Hex08]], o manuscrito escreve 比 sem 攵.
 * O Manuscrito de Mawangdui e o texto recebido têm 比.
 * 𢻹 está no Unicode, mas nenhuma das fontes que usamos o desenha.
@@ -29,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e nos bronzes, 比 são duas pessoas (人) lado a lado: "estar junto, alinhado". É parecido com 从 ("seguir"); a diferença é que em 比 as pessoas olham quase sempre para a direita, e em 从 para a esquerda (segue 屈萬里).
     * Nos ossos, 比 é usado por 妣 ("a mãe ancestral") e como "ajudar, apoiar" ("王比望乘", "o rei apoia 望乘", segundo 李宗焜).
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.42 do livro (p.46 do PDF): só a leitura dos editores (比). 廖名春 (2004-04-16) comenta a linha: "外比之" é o par de "比之自內" (o [[Hex08L2]]), que é "吉"; o manuscrito, com 亡不利 ("nada que não seja favorável") em vez do 貞吉 de Mawangdui e do texto recebido, faz o sentido mais suave, e isso seria melhor.
 
 ## Interpretações
 * (Editores) 比, "unir-se".

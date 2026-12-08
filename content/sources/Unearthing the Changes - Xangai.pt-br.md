@@ -138,8 +138,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 筮 → 箁; 𣴎 → 羕
 * [[Hex08L1]]
     * Shaughnessy: 初六又孚比之亡咎又孚缶冬逨又它吉
-    * Nosso: 初六又孚比之亡咎又孚海缶冬逨又它吉
-    * Diferenças:  → 海
+    * Nosso: 初六又孚比之亡咎又孚[[⿰氵夃-sh]]缶冬逨又它吉
+    * Sem diferenças.
 * [[Hex08L2]]
     * Shaughnessy: 六二比之自內吉
     * Nosso: 六二比之自內吉
