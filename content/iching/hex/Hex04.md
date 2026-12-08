@@ -10,13 +10,12 @@ seq:
 name:
   sources:
     re: 蒙
-    sh: 尨
     tsi: |
       [[unk-char-mang]]
     mw: 蒙
     fu: 蒙
     ma: 蒙
-    sh2: …
+    sh: …
   translations:
     pt-br:
       -
@@ -33,7 +32,7 @@ zhouyi: # judgement
     mw: …求童＝蒙＝求我初筮吉再參[[𢷺-mw]]＝即不吉利貞乚
     fu:
       …我求童蒙求我…三瀆則不…
-    sh2: …
+    sh: …
   translations:
     pt-br:
       - - o: 蒙：亨

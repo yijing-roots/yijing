@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九四：悔亡，有孚改命，吉。
     mw: 九四[[悔-mw]]�有復茞命吉
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

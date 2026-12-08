@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六四：翩翩，不富，以其鄰，不戒以孚。
     mw: …＝不富以…戒以�
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

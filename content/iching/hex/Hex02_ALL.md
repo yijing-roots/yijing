@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: 用六：利永貞。
     mw: 迵六利永貞
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: 用六永貞，以大終也。

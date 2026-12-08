@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六五：幹父之蠱，用譽。
     mw: 六五榦父之箇用輿乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

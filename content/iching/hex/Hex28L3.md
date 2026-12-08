@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九三：棟橈，凶。
     mw: 九三棟橈凶乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

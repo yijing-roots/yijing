@@ -14,14 +14,14 @@ name:
     fu: 節
     wj: 節
     ma: 節
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: |
       節：亨。苦節，不可貞。
     mw: 節亨枯節不可貞乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

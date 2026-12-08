@@ -10,25 +10,21 @@ seq:
 name:
   sources:
     re: 旅
-    sh: |
-      [[unk-char-lü-2]]
     tsi: |
       [[unk-char-lü-2]]
     mw: 旅
     fu: 旅
     wj: 旅
     ma: 旅
-    sh2: |
+    sh: |
       [[⿺辶旅-sh]]
 
 zhouyi: # judgement
   sources:
     re: |
       旅：小亨，旅貞吉。
-    sh: |
-      [[⿺辶旅-sh]] [[sh-outer-black]] 少鄉[[⿺辶旅-sh]]貞吉
     mw: 旅少亨旅貞吉乚
-    sh2: |
+    sh: |
       [[⿺辶旅-sh]][[sh-outer-black]]少卿[[⿺辶旅-sh]]貞吉
 tuanzhuan: # commentary
   sources:

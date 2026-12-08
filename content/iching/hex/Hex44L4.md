@@ -7,10 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九四：包无魚，起凶。
-    sh: |
-      九四橐亡魚已凶
     mw: 九四枹无魚正兇乚
-    sh2: 九四橐亡魚已凶
+    sh: 九四橐亡魚已凶
 tuanzhuan: # commentary
   sources:
     re: |

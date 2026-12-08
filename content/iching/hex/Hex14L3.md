@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九三：公用亨于天子，小人弗克。
     mw: 九三公用芳于天子�人弗[[哀-mw]]乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

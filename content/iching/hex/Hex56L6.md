@@ -9,7 +9,7 @@ zhouyi: # judgement
       上九：鳥焚其巢，旅人先笑後號咷。
       喪牛于易，凶。
     mw: 尚九歍棼亓巢旅人先芺後[[𢮎-mw]]桃亡牛于易兇
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

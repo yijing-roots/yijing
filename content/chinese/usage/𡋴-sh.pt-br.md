@@ -18,7 +18,7 @@ No [[Hex53L2]] (鴻漸于磐), onde o texto recebido tem 磐 ("rocha grande"), o
 * O Manuscrito de Mawangdui tem 坂 (土 ao lado de 反), a mesma palavra, "declive"; o texto recebido tem 磐.
 * Na foto, a tinta está gasta: veem-se o 阝 à esquerda, o 反 à direita e, embaixo, os traços horizontais do 土. A forma dos editores é mantida.
 * 𡋴 está no Unicode (U+212F4), mas nenhuma das fontes que usamos o desenha. [[Unearthing the Changes]] o escreve com o código U+EB0C, da área de uso privado do Unicode, com a mesma forma; a imagem usada no texto é a dele.
-* Correção (2026-12-08): o nosso sh2 tinha 陘 (阝 com 巠, "passagem entre montes"), um caractere parecido. A impressão dos editores tem 反 sobre 土, e a nota diz que é 阪.
+* Correção (2026-12-08): a nossa transcrição tinha 陘 (阝 com 巠, "passagem entre montes"), um caractere parecido. A impressão dos editores tem 反 sobre 土, e a nota diz que é 阪.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

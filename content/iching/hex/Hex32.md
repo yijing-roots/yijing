@@ -10,22 +10,19 @@ seq:
 name:
   sources:
     re: 恆
-    sh: 𠄨
     tsi: 恆
     mw: 恆
     wj: 恒我
     ma: 恆
-    sh2: |
+    sh: |
       [[𠄨-sh]]
 
 zhouyi: # judgement
   sources:
     re: |
       恆：亨，无咎，利貞，利有攸往。
-    sh: |
-      [[𠄨-sh]] [[sh-outer-black]] 鄉 𥝢貞亡咎
     mw: 恆亨无咎利貞利有攸往乚
-    sh2: |
+    sh: |
       [[𠄨-sh]][[sh-outer-black]]卿利貞亡咎
 tuanzhuan: # commentary
   sources:

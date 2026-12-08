@@ -10,7 +10,7 @@ zhouyi: # judgement
       震不于其躬，于其鄰，无咎。
       婚媾有言。
     mw: 尚六辰昔＝視懼＝正凶辰不于亓[[⿱宀躳-mw]]于亓鄰往无咎閩詬有言
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

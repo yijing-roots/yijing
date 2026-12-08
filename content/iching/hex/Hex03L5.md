@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       九五肫其膏小…貞吉大…貞凶
     mw: 九五屯亓膏小貞吉大貞凶乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

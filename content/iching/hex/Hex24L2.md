@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       六二休復吉卜…出妻皆復
     mw: 六二休復�
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

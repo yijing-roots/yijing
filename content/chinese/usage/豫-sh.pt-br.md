@@ -10,7 +10,7 @@ No [[Hex27L1]] (舍爾靈龜, "deixas a tua tartaruga sagrada"), onde o texto re
 :::
 
 ## Fatos
-* Na foto, a parte esquerda é 八 em cima e dois círculos (呂) embaixo: a forma de 予 que se vê no 豫 do bronze do marquês de 蔡 (veja Formas antigas). Por isso o nosso sh2 escreve 豫 (até 2026-12-07 seguia os editores e escrevia 𫏡).
+* Na foto, a parte esquerda é 八 em cima e dois círculos (呂) embaixo: a forma de 予 que se vê no 豫 do bronze do marquês de 蔡 (veja Formas antigas). Por isso a nossa transcrição escreve 豫 (até 2026-12-07 seguia os editores e escrevia 𫏡).
 * Os editores do [[Shangbo III]] transcrevem 𫏡 e, na nota, dizem que se lê 舍 ([[Shangbo III]], p.173 do PDF):
 
   ![Transcrito](/chinese/pict/豫-sh-transcr-wbg.png) — [[Shangbo III]]
@@ -38,5 +38,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ## Interpretações
 * (Editores) Usado por 舍, pelo som.
-* ([[CUHK Lexis]]) É 豫, lido 舍, como em outras tiras de Chu. A comparação com a foto (veja acima) favorece esta leitura, e o nosso sh2 a segue.
+* ([[CUHK Lexis]]) É 豫, lido 舍, como em outras tiras de Chu. A comparação com a foto (veja acima) favorece esta leitura, e a nossa transcrição a segue.
 * *(Interpretação nossa, a verificar, sobre a forma impressa pelos editores)* O desenho é um pé ao lado de um elefante, ou o passo do elefante: algo grande que vai embora. Na linha, a tartaruga sagrada (o oráculo) é deixada para trás, e a pessoa olha para "o meu queixo caído" (觀我朵頤), isto é, para a própria fome.

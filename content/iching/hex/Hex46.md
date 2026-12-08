@@ -16,14 +16,14 @@ name:
     fu: 登
     wj: 升
     ma: 稱
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: |
       升：元亨，用見大人，勿恤，南征吉。
     mw: 登元亨利見大人勿血南正吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

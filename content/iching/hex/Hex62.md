@@ -10,11 +10,10 @@ seq:
 name:
   sources:
     re: 小過
-    sh: 少[[unk-char-guo]]
     tsi: 少[[unk-char-guo]]
     mw: 少過
     ma: 小過
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -24,7 +23,7 @@ zhouyi: # judgement
     fu: |
       …不可大吏飛鳥遺音不宜上宜下…大吉…
     mw: 少過亨利貞可小事不可大事翡鳥遺之音不宜上宜下泰吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

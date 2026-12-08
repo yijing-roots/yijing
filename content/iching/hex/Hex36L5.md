@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六五：箕子之明夷，利貞。
     mw: 六五箕子之眀夷利貞乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

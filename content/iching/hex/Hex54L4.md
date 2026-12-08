@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九四：歸妹愆期，遲歸有時。
     mw: 六四歸妹衍期遲歸有時乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

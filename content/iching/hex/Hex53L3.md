@@ -7,10 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九三：鴻漸于陸，夫征不復，婦孕不育，凶；利禦寇。
-    sh: |
-      九晶䲨漸于陸夫征不[[⿺辶复-sh]]婦孕而
     mw: 九三鳿漸于陸…復婦繩不猷凶利所寇乚
-    sh2: 九晶鳿漸于陸夫征不遉婦孕而…
+    sh: 九晶鳿漸于陸夫征不遉婦孕而…
 tuanzhuan: # commentary
   sources:
     re: |

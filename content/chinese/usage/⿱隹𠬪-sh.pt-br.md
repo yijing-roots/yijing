@@ -16,7 +16,7 @@ No [[Hex17L4]] (隨有獲, "seguir e obter presa"), onde o texto recebido tem �
 
 * Na nota, explicam: é o primeiro caractere da tira 17; "de 隹 e de 𠬪, é o caractere 隻, a forma original de 獲; aparece nos ossos oraculares", com exemplos do 《京都大學人文科學研究所藏甲骨文字》 e do 《殷虛書契》, onde a forma "parece duas mãos agarrando um pássaro" (象雙手捕獲鳥之形). O 《說文》 explica 隻 como "um pássaro; com a mão (又) segurando um pássaro (隹)" ([[Shangbo III]], p.163-164 do PDF).
 * O nome ⿱隹𠬪 segue a descrição dos editores; a forma não existe no Unicode.
-* Antes desta página, nosso sh2 do [[Hex17L4]] tinha 九…蒦; a nota mostra que 四, o caractere para 隨 e 又 estão na tira 16, e que o 獲 é este caractere.
+* Antes desta página, a nossa transcrição do [[Hex17L4]] tinha 九…蒦; a nota mostra que 四, o caractere para 隨 e 又 estão na tira 16, e que o 獲 é este caractere.
 * Mawangdui e o texto recebido têm 獲.
 
 ### Formas antigas

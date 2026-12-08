@@ -10,10 +10,9 @@ seq:
 name:
   sources:
     re: 需
-    sh: 孠
     mw: 襦
     ma: 溽
-    sh2: |
+    sh: |
       [[⿰子而-sh]]
   translations:
     pt-br:
@@ -24,9 +23,8 @@ name:
 zhouyi: # judgement
   sources:
     re: 需：有孚，光亨，貞吉。利涉大川。
-    sh: 孠 [[sh-solid-red]] 又孚光鄉貞吉 𥝢 涉大川
     mw: 襦有復光亨貞吉利涉大川乚
-    sh2: |
+    sh: |
       [[⿰子而-sh]][[sh-solid-red]]又孚光卿貞吉利涉大川
 tuanzhuan: # commentary
   sources:

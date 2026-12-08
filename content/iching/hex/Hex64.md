@@ -10,19 +10,18 @@ seq:
 name:
   sources:
     re: 未濟
-    sh: 未淒
     tsi: |
       [[unk-char-qie?]]
     mw: 未濟
     ma: 未濟
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: |
       未濟：亨，小狐汔濟，濡其尾，无攸利。
     mw: 未濟亨小[[𧲲-mw]]气涉濡亓尾无攸利
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

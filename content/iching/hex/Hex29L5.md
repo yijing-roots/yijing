@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       …咎卜百吏盡吉
     mw: 九五贛不盈塭既平无咎乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

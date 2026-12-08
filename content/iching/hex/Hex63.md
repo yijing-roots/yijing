@@ -10,17 +10,16 @@ seq:
 name:
   sources:
     re: 既濟
-    sh: 既淒
     mw: 既濟
     wj: 䖭
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: |
       既濟：亨，小利貞，初吉終亂。
     mw: 既濟亨小利貞初吉冬乳乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

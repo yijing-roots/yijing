@@ -12,14 +12,14 @@ name:
     re: 巽
     mw: �
     ma: 巽
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: |
       巽：小亨，利攸往，利見大人。
     mw: …亨利有攸往利見大�
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

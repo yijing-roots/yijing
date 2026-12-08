@@ -10,20 +10,17 @@ seq:
 name:
   sources:
     re: 革
-    sh: 革
     tsi: 悈
     mw: 勒
     ma: 革
-    sh2: 革
+    sh: 革
 
 zhouyi: # judgement
   sources:
     re: |
       革：巳日乃孚，元亨利貞，悔亡。
-    sh: |
-      革 [[sh-outer-black]] 攺日廼孚元羕貞𥝢貞𠳨亡
     mw: �茞日乃復元亨利貞[[悔-mw]]亡乚
-    sh2: 革[[sh-outer-black]]攺日卤孚元羕貞利貞呣亡
+    sh: 革[[sh-outer-black]]攺日卤孚元羕貞利貞呣亡
 tuanzhuan: # commentary
   sources:
     re: |

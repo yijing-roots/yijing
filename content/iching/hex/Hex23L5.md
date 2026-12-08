@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六五：貫魚，以宮人寵，无不利。
     mw: 六五貫魚食宮人籠无不利乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

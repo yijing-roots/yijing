@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六二：豐其蔀，日中見斗，往得疑疾，有孚發若，吉。
     mw: 六二豐其剖日中見斗往得[[⿰𠤕子-mw]]�有復洫若乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

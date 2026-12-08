@@ -13,7 +13,7 @@ name:
     mw: 贛
     wj: 劳
     ma: 犖
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -22,7 +22,7 @@ zhouyi: # judgement
     fu: |
       …復雟心亨…
     mw: 習贛有復[[巂-mw]]心亨行有尚乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

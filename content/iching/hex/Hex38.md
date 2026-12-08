@@ -10,24 +10,21 @@ seq:
 name:
   sources:
     re: 睽
-    sh: 楑
     tsi: |
       [[unk-char-kui]]
     mw: 乖
     wj: 䂂
     ma: 瞿
-    sh2: 楑
+    sh: 楑
 
 zhouyi: # judgement
   sources:
     re: |
       睽：小事吉。
-    sh: |
-      楑 [[sh-outer-black]] 少事吉
     fu: |
       …吉大事敗
     mw: 乖小事吉乚
-    sh2: 楑[[sh-outer-black]]少事吉
+    sh: 楑[[sh-outer-black]]少事吉
 tuanzhuan: # commentary
   sources:
     re: |

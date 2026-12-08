@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六三：歸妹以須，反歸以娣。
     mw: 六三歸妹以嬬�歸以苐乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

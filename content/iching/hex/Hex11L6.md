@@ -11,7 +11,7 @@ zhouyi: # judgement
     fu: |
       …自邑告命貞吝
     mw: 尚六城復于湟��用師自邑[[舌-mw]]命貞閵
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

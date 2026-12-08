@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：有孚于飲酒，无咎，濡其首，有孚失是。
     mw: 尚九有復于歙酒无咎濡亓首有復失是
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

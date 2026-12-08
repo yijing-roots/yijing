@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       …亨以卜大人不吉小…人吉
     mw: 六二枹[[𢪻-mw]]小人吉乚大人不亨乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

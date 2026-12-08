@@ -9,7 +9,7 @@ zhouyi: # judgement
       六二：或益之，十朋之龜弗克違，永貞吉。
       王用享于帝，吉。
     mw: 九二或益之十傰之龜弗克回永貞吉王用芳于帝吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

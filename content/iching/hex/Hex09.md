@@ -14,7 +14,7 @@ name:
     mw: 少[[蓺-mw]]
     wj: 少督
     ma: 小毒畜
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -24,7 +24,7 @@ zhouyi: # judgement
     fu: |
       …雨自我西鄗卜…得也
     mw: 少[[蓺-mw]]亨密雲不雨自我西茭乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

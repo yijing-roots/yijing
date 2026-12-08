@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六四：入于左腹，獲明夷之心，出于門庭。
     mw: 六四眀夷＝于左腹獲眀夷之心于出門廷
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

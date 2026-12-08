@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六四：富家，大吉。
     mw: 六四富家大吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

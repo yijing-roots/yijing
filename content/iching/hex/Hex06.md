@@ -10,12 +10,11 @@ seq:
 name:
   sources:
     re: 訟
-    sh: 訟
     tsi: 訟
     mw: 訟
     wj: 訟
     ma: 訟
-    sh2: 訟
+    sh: 訟
 
 zhouyi: # judgement
   sources:
@@ -24,12 +23,10 @@ zhouyi: # judgement
       惕中吉。
       終凶。
       利見大人，不利涉大川。
-    sh: |
-      ䷅ 訟 又孚[[⿱啇心-sh]]中吉冬凶 𥝢 用見大人不 𥝢 涉大川
     fu: |
       …不利涉大…
     mw: 訟有復洫寧[[哀-mw]]吉冬兇利用見大人乚不利涉大川乚
-    sh2: 訟[[sh-solid-red]]又孚懥[[⿱啇心-sh]]中吉冬凶利用見大人不利涉大川
+    sh: 訟[[sh-solid-red]]又孚懥[[⿱啇心-sh]]中吉冬凶利用見大人不利涉大川
 tuanzhuan: # commentary
   sources:
     re: |

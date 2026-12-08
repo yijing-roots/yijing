@@ -7,12 +7,10 @@ zhouyi: # judgement
   sources:
     re: |
       九二：井谷射鮒，瓮敝漏。
-    sh: |
-      九二汬浴矤[[⿰豸丰-sh]]隹襒縷
     fu: |
       …敝屢卜半及家彼半…
     mw: 九二丼瀆射付唯敝句乚
-    sh2: 九二汬浴矤[[⿰豸丰-sh]]佳䘷縷
+    sh: 九二汬浴矤[[⿰豸丰-sh]]佳䘷縷
 tuanzhuan: # commentary
   sources:
     re: |

@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九五：萃有位，无咎。匪孚，元永貞，悔亡。
     mw: 九五卒有立无咎非復元永貞[[悔-mw]]亡乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：不明晦，初登于天，後入于地。
     mw: 尚六不眀海初登于天後人于地
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

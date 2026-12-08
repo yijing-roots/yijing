@@ -16,7 +16,7 @@ name:
     fu: 損
     wj: 損
     ma: 員
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -24,7 +24,7 @@ zhouyi: # judgement
       損：有孚，元吉，无咎，可貞，利有攸往。
       曷之用，二簋可用享。
     mw: 損有復元吉無咎可貞�有攸往[[⿱夂禸-mw]]之用二巧可用芳乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -17,7 +17,7 @@ No [[Hex16L2]], onde o texto recebido tem 介 (介于石), o Manuscrito de Xanga
 * A nota dos editores (p.160 do PDF): o caractere "vem de 矢 e de 介, e não está no [[Shuowen Jiezi]]"; o Manuscrito de Mawangdui tem 疥 e o texto recebido, 介; "lê-se 介". Citam o 經典釋文 ("介: o 古文 o escreve 砎", com 石, a pedra) e o 類篇 ("砎: duro; também se escreve com 界. 砎: outro sentido, moer"). Explicam 介於石 como duas pedras que se esfregam e batem e soltam fogo, e como manter a integridade, firme como a pedra.
 * Na foto, o 矢 à esquerda (a ponta em cima, a haste com a travessa) e o 介 à direita (o 人 em cima e os dois traços verticais) são claros.
 * O caractere não está no Unicode. [[Unearthing the Changes]] o escreve com o código U+EA7C, da área de uso privado do Unicode, com a mesma forma; a imagem usada no texto é a dele.
-* Correção (2026-12-08): o nosso sh2 tinha 紒 (糸 ao lado de 介), uma troca de 矢 por 糸. A foto e a impressão dos editores mostram 矢.
+* Correção (2026-12-08): a nossa transcrição tinha 紒 (糸 ao lado de 介), uma troca de 矢 por 糸. A foto e a impressão dos editores mostram 矢.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

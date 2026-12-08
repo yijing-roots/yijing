@@ -10,22 +10,19 @@ seq:
 name:
   sources:
     re: 漸
-    sh: 漸
     tsi: |
       [[unk-char-4]]
     mw: 漸
     wj: 漸
     ma: 漸
-    sh2: 漸
+    sh: 漸
 
 zhouyi: # judgement
   sources:
     re: |
       漸：女歸吉，利貞。
-    sh: |
-      漸 [[sh-outer-black]] 女䢜吉𥝢貞
     mw: 漸女歸吉利貞乚
-    sh2: 漸[[sh-outer-black]]女䢜吉利貞
+    sh: 漸[[sh-outer-black]]女䢜吉利貞
 tuanzhuan: # commentary
   sources:
     re: |

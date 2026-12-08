@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六五：震往來厲，億无喪，有事。
     mw: 六五辰往來[[𭙿-mw]]意无亡有事乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

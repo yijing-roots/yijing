@@ -12,7 +12,7 @@ name:
     re: 震
     mw: 辰
     ma: 釐
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -21,7 +21,7 @@ zhouyi: # judgement
       震來虩虩，笑言啞啞。
       震驚百里，不喪匕鬯。
     mw: 辰亨辰來朔＝芺言亞＝辰敬百里不亡釶腸乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

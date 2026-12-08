@@ -10,26 +10,23 @@ seq:
 name:
   sources:
     re: 无妄
-    sh: 亡忘
     tsi: 亡孟
     mw: 无孟
     fu: 无亡
     wj: 毋亡
     ma: 毋亡
-    sh2: 亡忘
+    sh: 亡忘
 
 zhouyi: # judgement
   sources:
     re: |
       无妄：元亨，利貞。
       其匪正有眚，不利有攸往。
-    sh: |
-      亡忘 [[sh-solid-black]] 元鄉𥝢貞其非[[⿺辶复-sh]]又不𥝢又卣[[𨓏-sh]]
     fu: |
       …无亡元亨利貞其匪𨒌有眚不利有攸往卜雨不雨不□…
       …齊不吏君不吉田魚不得
     mw: 无孟元亨利貞非正有省不利有攸往乚
-    sh2: 亡忘元卿利貞丌非[[⿺辶复-sh]]又[[⿰礻青-sh]]不利又卣[[𨓏-sh]]
+    sh: 亡忘元卿利貞丌非[[⿺辶复-sh]]又[[⿰礻青-sh]]不利又卣[[𨓏-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

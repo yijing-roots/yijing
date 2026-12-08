@@ -10,13 +10,12 @@ seq:
 name:
   sources:
     re: 復
-    sh: 𰻇
     tsi: 𰻇
     mw: 復
     fu: 復
     wj: 復
     ma: 復
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -26,7 +25,7 @@ zhouyi: # judgement
     fu: |
       …馮來无咎…
     mw: 復亨出人无疾堋來无咎反復亓道七日來復利有攸往乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

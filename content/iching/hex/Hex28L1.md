@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       初六□用白…不死
     mw: 初六籍用白茅无咎乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

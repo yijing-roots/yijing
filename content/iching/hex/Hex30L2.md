@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       …之上吉非則凶
     mw: 六二黃羅元吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -16,7 +16,7 @@ name:
     fu: 林
     wj: 臨
     ma: 林禍
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -25,7 +25,7 @@ zhouyi: # judgement
     fu: |
       林…至于…
     mw: …利貞至于八月有�乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

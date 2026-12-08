@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六三：萃如，嗟如，无攸利，往无咎，小吝。
     mw: 六三卒若[[⿰馬左-mw]]若无攸利往无咎少閵乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

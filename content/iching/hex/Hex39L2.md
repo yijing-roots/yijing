@@ -7,10 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：王臣蹇蹇，匪躬之故。
-    sh: |
-      六二王臣訐非今之古
     mw: 六二王僕䞿＝非�之故
-    sh2: 六二王臣訐＝非今之古
+    sh: 六二王臣訐＝非今之古
 
 tuanzhuan: # commentary
   sources:

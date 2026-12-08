@@ -10,22 +10,19 @@ seq:
 name:
   sources:
     re: 咸
-    sh: 欽
     tsi: |
       [[unk-char-qin]]
     mw: 欽
     wj: 咸
     ma: 欽
-    sh2: 欽
+    sh: 欽
 
 zhouyi: # judgement
   sources:
     re: |
       咸，亨，利貞，取女吉。
-    sh: |
-      欽 [[sh-hollow-black]] 鄉𥝢貞取女吉
     mw: 欽亨利貞取女吉乚
-    sh2: 欽[[sh-hollow-black]]卿利貞取女吉
+    sh: 欽[[sh-hollow-black]]卿利貞取女吉
 tuanzhuan: # commentary
   sources:
     re: |

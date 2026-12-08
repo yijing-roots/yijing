@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九二：鼎有實，我仇有疾，不我能即，吉。
     mw: 九二鼎有實我[[𫻲-mw]]有疾不我能節吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

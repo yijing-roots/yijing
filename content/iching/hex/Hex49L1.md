@@ -7,10 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       初九：鞏用黃牛之革。
-    sh: |
-      初九[[⿱巩女-sh]]用黃牛之革
     mw: 初九共用黃牛之勒乚
-    sh2: 初九[[⿱巩女-sh]]用黃牛之革
+    sh: 初九[[⿱巩女-sh]]用黃牛之革
 tuanzhuan: # commentary
   sources:
     re: |

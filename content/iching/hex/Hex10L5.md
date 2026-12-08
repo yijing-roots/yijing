@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九五：夬履，貞厲。
     mw: 九五[[史-mw]]禮貞[[𭙿-mw]]乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

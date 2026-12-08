@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九四：貞吉悔亡，藩決不羸，壯于大輿之輹。
     mw: 九四貞吉[[悔-mw]]亡乚[[⿱艹播-mw]]块不羸壯于泰車之緮乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

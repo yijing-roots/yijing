@@ -13,13 +13,13 @@ name:
     mw: 鍵
     wj: 天
     ma: 乾
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: 乾：元亨，利貞。
     mw: 鍵元享利貞乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

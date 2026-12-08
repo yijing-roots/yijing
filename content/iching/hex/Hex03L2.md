@@ -9,7 +9,7 @@ zhouyi: # judgement
       六二：屯如邅如，乘馬班如。
       匪寇婚媾，女子貞不字，十年乃字。
     mw: 六二屯如壇如乘馬煩如非寇閩厚�子貞不字十年乃字乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       九四乘高唐弗克…有為不成
     mw: …庸弗克攻吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

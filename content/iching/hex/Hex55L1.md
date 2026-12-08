@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       初九：遇其配主，雖旬无咎，往有尚。
     mw: 初九禺亓肥主唯旬无咎往有尚乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

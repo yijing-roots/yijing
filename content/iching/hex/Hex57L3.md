@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九三：頻巽，吝。
     mw: 九三編筭閵乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

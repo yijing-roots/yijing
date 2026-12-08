@@ -14,14 +14,14 @@ name:
       [[unk-char-yi-3]]
     mw: 益
     ma: 諴
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: |
       益：利有攸往，利涉大川。
     mw: 益利用攸往利涉大川乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -13,14 +13,14 @@ name:
     tsi: 亡[[unk-char-yi-2]]
     mw: 眀夷
     ma: 明𡰥
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: |
       明夷：利艱貞。
     mw: 眀夷利根貞乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

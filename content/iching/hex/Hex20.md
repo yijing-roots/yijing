@@ -14,14 +14,14 @@ name:
     fu: 觀
     wj: 灌
     ma: 觀
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: |
       觀：盥而不薦，有孚顒若。
     mw: 觀盥而不尊有復[[⿺走耳-mw]]若乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

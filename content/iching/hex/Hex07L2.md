@@ -7,10 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：在師中吉，无咎，王三錫命。
-    sh: |
-      九二才帀[[𫲹-sh]]吉亡咎王晶賜命
     mw: 九二在師中吉无咎王三湯命乚
-    sh2: 九二才帀[[𫲹-sh]]吉亡咎王晶賜命
+    sh: 九二才帀[[𫲹-sh]]吉亡咎王晶賜命
 tuanzhuan: # commentary
   sources:
     re: |

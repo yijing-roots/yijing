@@ -10,14 +10,12 @@ seq:
 name:
   sources:
     re: 渙
-    sh: |
-      [[unk-char-huan]]
     tsi: |
       [[unk-char-5]]
     mw: 渙
     wj: 渙
     ma: 奐
-    sh2: |
+    sh: |
       [[⿱⿰睿爰廾-sh]]
 
 zhouyi: # judgement
@@ -25,10 +23,8 @@ zhouyi: # judgement
     re: |
       渙：亨。
       王假有廟，利涉大川，利貞。
-    sh: |
-      [[⿱⿰睿爰廾-sh]] [[sh-solid-red-inner-black]] 鄉王叚于[[𫳝-sh]]𥝢見大人𥝢涉大川
     mw: 渙亨王叚于廟利涉大川乚利貞乚
-    sh2: |
+    sh: |
       [[⿱⿰睿爰廾-sh]][[sh-solid-red-inner-black]]卿王叚于[[𫳝-sh]]利見大人利涉大川
 tuanzhuan: # commentary
   sources:

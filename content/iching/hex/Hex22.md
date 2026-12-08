@@ -15,7 +15,7 @@ name:
     mw: 蘩
     fu: 賁
     ma: 岑𩃟
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -24,7 +24,7 @@ zhouyi: # judgement
     fu: |
       賁亨小利有攸往卜…
     mw: …有攸往
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

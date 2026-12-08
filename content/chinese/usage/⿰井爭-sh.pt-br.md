@@ -13,7 +13,7 @@ No [[Hex25L2]], onde o texto recebido tem 耕 ("arar"), o Manuscrito de Xangai e
 * Os editores do [[Shangbo III]] imprimem o caractere assim:
     * ![Transcrito](/chinese/pict/⿰井爭-sh-transcr-wbg.png) — [[Shangbo III]]
 * Na nota ([[Shangbo III]], p.169 do PDF): "「⿰井爭」，从井，爭聲，亦當「靜」字，可讀爲「耕」，上古同屬「耕」部韻" — "tem 井, com o som de 爭; deve ser também o caractere 靜; pode ser lido 耕, pois no chinês antigo estão no mesmo grupo de rimas (耕部)".
-* Nosso sh2 tinha antes 掙 (扌, a mão, com 爭); os editores imprimem 井, não 扌, e foi corrigido. O [[CUHK Lexis]] (verbete 穫) cita esta tira com o mesmo caractere de 井 e 爭: "不⿰井爭（耕）而穫".
+* A nossa transcrição tinha antes 掙 (扌, a mão, com 爭); os editores imprimem 井, não 扌, e foi corrigido. O [[CUHK Lexis]] (verbete 穫) cita esta tira com o mesmo caractere de 井 e 爭: "不⿰井爭（耕）而穫".
 * [[Unearthing the Changes]] chega ao mesmo caractere (井 + 爭). No PDF, ele é escrito com um caractere da área de uso privado do Unicode (U+EA82); o nosso `sh` agora aponta para esta página, e o desenho vetorial (svg) desse caractere é o que o site usa para mostrar ⿰井爭.
 * Mawangdui e o texto recebido têm 耕 (不耕穫); o manuscrito de Xangai tem 而 entre os dois verbos: 不⿰井爭而[[⿰禾隻-sh]].
 * O nome ⿰井爭 só descreve a forma impressa; não o encontramos no Unicode.

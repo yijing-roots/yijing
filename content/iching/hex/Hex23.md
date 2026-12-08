@@ -15,7 +15,7 @@ name:
       [[剶-mw]]
     fu: 僕
     ma: 僕
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -25,7 +25,7 @@ zhouyi: # judgement
       …終得不喜罪人不吉
     mw: |
       [[剶-mw]]不利有攸往乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：齎咨涕洟，无咎。
     mw: 尚六栥[[𭭇-mw]]涕洎无咎
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

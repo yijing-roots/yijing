@@ -7,10 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：曳其輪，貞吉。
-    sh: |
-      九二[[unk-曳-sh]]其輪貞吉𥝢涉大川
     mw: 九二抴亓綸貞乚
-    sh2: 九二[[unk-曳-sh]]丌輪貞吉利涉大川
+    sh: 九二[[unk-曳-sh]]丌輪貞吉利涉大川
 tuanzhuan: # commentary
   sources:
     re: |

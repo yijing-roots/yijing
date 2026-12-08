@@ -7,12 +7,10 @@ zhouyi: # judgement
   sources:
     re: |
       九二：輿說輹。
-    sh: |
-      九二車敓复
     fu: |
       …也
     mw: 九二車說緮乚
-    sh2: 九二車敓复
+    sh: 九二車敓复
 tuanzhuan: # commentary
   sources:
     re: |

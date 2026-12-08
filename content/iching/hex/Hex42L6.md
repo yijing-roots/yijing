@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：莫益之，或擊之，立心勿恆，凶。
     mw: 尚九莫益之或擊之立心勿恆兇
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

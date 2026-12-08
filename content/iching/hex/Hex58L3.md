@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六三：來兌，凶。
     mw: 九三來奪兇乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

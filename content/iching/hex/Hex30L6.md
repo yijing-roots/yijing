@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：王用出征，有嘉折首，獲匪其醜，无咎。
     mw: 尚九王出正有嘉折首獾不[[⿰壽戈-mw]]无咎
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

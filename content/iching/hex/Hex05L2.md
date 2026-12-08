@@ -8,12 +8,9 @@ zhouyi: # judgement
     re: |
       九二：需于沙。
       小有言，終吉。
-    sh: |
-      九 / 二孠于少又
-      言冬吉
     fu: …小有…
     mw: 九二襦于沙少有言冬吉
-    sh2: 九�[[⿰子而-sh]]于[[⿰土⿸尸少-sh]]少又言冬吉
+    sh: 九�[[⿰子而-sh]]于[[⿰土⿸尸少-sh]]少又言冬吉
 tuanzhuan: # commentary
   sources:
     re: |

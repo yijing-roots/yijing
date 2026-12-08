@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       …四僕牀以父凶
     mw: 六四[[剶-mw]]臧以膚兇乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

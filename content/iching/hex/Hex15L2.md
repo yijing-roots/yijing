@@ -7,10 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       六二：鳴謙，貞吉。
-    sh: |
-      六二鳴[[unk-char-qian]]…
     mw: 六二鳴嗛貞吉
-    sh2: 六二鳴[[unk-char-qian]]…
+    sh: 六二鳴[[unk-char-qian]]…
 tuanzhuan: # commentary
   sources:
     re: |

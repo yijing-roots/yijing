@@ -15,7 +15,7 @@ name:
     fu: 同人
     wj: 同人
     ma: 同人
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -24,7 +24,7 @@ zhouyi: # judgement
     fu: |
       同人于壄亨…君子之貞
     mw: 同人于[[墅-mw]]亨利涉大川利君子貞乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

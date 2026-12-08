@@ -10,23 +10,20 @@ seq:
 name:
   sources:
     re: 豫
-    sh: 余
     tsi: 介
     mw: 餘
     fu: 豫
     wj: 介
     ma: 分
-    sh2: |
+    sh: |
       [[⿸余彡-sh]]
 
 zhouyi: # judgement
   sources:
     re: |
       豫：利建侯，行師。
-    sh: |
-      余 [[sh-solid-black]] 𥝢建侯行帀
     mw: 餘利建矦行師乚
-    sh2: |
+    sh: |
       [[⿸余彡-sh]][[sh-solid-black]]利建[[𥎦-sh]]行帀
 tuanzhuan: # commentary
   sources:

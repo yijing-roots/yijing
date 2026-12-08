@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九四：履虎尾，愬愬，終吉。
     mw: 九四禮虎尾朔＝終吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

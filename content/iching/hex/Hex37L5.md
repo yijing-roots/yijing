@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九五：王假有家，勿恤，往吉。
     mw: 九五王叚有家勿血往吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

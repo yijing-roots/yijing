@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九四：商兌，未寧，介疾有喜。
     mw: 九四章奪未寧�疾有喜乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

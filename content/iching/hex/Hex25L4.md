@@ -7,12 +7,10 @@ zhouyi: # judgement
   sources:
     re: |
       九四：可貞，无咎。
-    sh: |
-      九四可貞亡咎
     fu: |
       九四可貞无咎…
     mw: 九四可貞无咎乚
-    sh2: 九四可貞亡咎
+    sh: 九四可貞亡咎
 tuanzhuan: # commentary
   sources:
     re: |

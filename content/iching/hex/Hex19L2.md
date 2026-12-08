@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九二：咸臨，吉无不利。
     mw: 九二禁林吉无不利乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

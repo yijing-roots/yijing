@@ -15,7 +15,7 @@ name:
     fu: 大有
     wj: 右
     ma: 大有
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -24,7 +24,7 @@ zhouyi: # judgement
     fu: |
       大有元亨卜雨不雨…无交害非咎艱則…
     mw: 大有元亨
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       初九屢校威…囚者桎梏吉不兇
     mw: 初九句…止无咎乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

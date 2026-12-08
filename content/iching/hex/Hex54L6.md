@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：女承筐无實，士刲羊无血，无攸利。
     mw: 尚六女[[𢪻-mw]]筐无實士刲羊无血无攸利
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

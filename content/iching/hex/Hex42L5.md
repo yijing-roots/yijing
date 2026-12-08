@@ -9,7 +9,7 @@ zhouyi: # judgement
       九五：有孚惠心，勿問元吉。
       有孚惠我德。
     mw: 九五有復惠心勿問元吉有復惠我德乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

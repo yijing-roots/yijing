@@ -9,7 +9,7 @@ zhouyi: # judgement
       六三：益之用凶事，无咎。
       有孚中行，告公用圭。
     mw: 六三益之用工事无咎有復中行告公用閨乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

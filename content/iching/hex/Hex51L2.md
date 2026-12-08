@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六二：震來厲，億喪貝，躋于九陵，勿逐，七日得。
     mw: 六二辰來[[𭙿-mw]]意亡貝齍于九陵勿遂七日得乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

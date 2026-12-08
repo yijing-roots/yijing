@@ -26,7 +26,7 @@ No [[Hex43L3]] (壯于頄, "força nas maçãs do rosto"), onde o texto recebido
 [[Shangbo III]] \[p.54 do PDF, tira 38, 2º pedaço: 九 no começo do [[Hex43L3]], o caractere discutido aqui, e 九 no começo do [[Hex43L4]] (4º pedaço)]
 :::
 
-Os editores imprimem 儿 embaixo (𩑋), mas a foto mostra 九 sob a cabeça de 頁: isto é, 頄 (九 com 頁), com os dois componentes um sobre o outro em vez de lado a lado. Por isso o nosso sh2 escreve ⿱𦣻九 (até 2026-12-07 seguia os editores e escrevia 𩑋). ⿱𦣻九 não existe no Unicode; a imagem usada no texto do hexagrama (svg) foi montada por nós com a fonte do site (LXGW WenKai): a cabeça de 頁 sobre 九, seguindo a foto.
+Os editores imprimem 儿 embaixo (𩑋), mas a foto mostra 九 sob a cabeça de 頁: isto é, 頄 (九 com 頁), com os dois componentes um sobre o outro em vez de lado a lado. Por isso a nossa transcrição escreve ⿱𦣻九 (até 2026-12-07 seguia os editores e escrevia 𩑋). ⿱𦣻九 não existe no Unicode; a imagem usada no texto do hexagrama (svg) foi montada por nós com a fonte do site (LXGW WenKai): a cabeça de 頁 sobre 九, seguindo a foto.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

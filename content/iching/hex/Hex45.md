@@ -10,25 +10,21 @@ seq:
 name:
   sources:
     re: 萃
-    sh: |
-      [[unk-char-cui]]
     tsi: 𰠄
     mw: 卒
     wj: 卒
     ma: 萃
-    sh2: 啐
+    sh: 啐
 
 zhouyi: # judgement
   sources:
     re: |
       萃：亨。王假有廟，利見大人，亨，利貞。
       用大牲吉，利有攸往。
-    sh: |
-       [[sh-outer-red]] 王[[⿱吅各-sh]]于[[𫳝-sh]]𥝢見大人鄉𥝢貞用大牲𥝢又卣[[𨓏-sh]]
     fu: |
       …吉
     mw: 卒王叚于廟利見大人亨利貞用大生吉利有攸往乚
-    sh2: 啐[[sh-outer-red]]王[[⿱吅各-sh]]于[[𫳝-sh]]利見大人卿利貞用大牲利又卣[[𨓏-sh]]
+    sh: 啐[[sh-outer-red]]王[[⿱吅各-sh]]于[[𫳝-sh]]利見大人卿利貞用大牲利又卣[[𨓏-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

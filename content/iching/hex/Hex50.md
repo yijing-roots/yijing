@@ -15,14 +15,14 @@ name:
     fu: 鼎
     wj: 鼑
     ma: 鼎
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
     re: |
       鼎：元吉，亨。
     mw: …
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

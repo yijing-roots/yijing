@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九二：大車以載，有攸往，无咎。
     mw: 九二泰車以載有攸往无咎乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

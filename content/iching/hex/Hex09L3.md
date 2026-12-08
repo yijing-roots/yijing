@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       …妻反目
     mw: 九三車說緮夫妻反目乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

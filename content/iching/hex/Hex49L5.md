@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九五：大人虎變，未占有孚。
     mw: 九五大人虎使未占有復乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

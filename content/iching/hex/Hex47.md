@@ -10,12 +10,11 @@ seq:
 name:
   sources:
     re: 困
-    sh: 困
     tsi: 困
     mw: 困
     wj: 囷
     ma: 困
-    sh2: …
+    sh: …
 
 zhouyi: # judgement
   sources:
@@ -24,7 +23,7 @@ zhouyi: # judgement
     fu: |
       …言不…
     mw: 困亨貞大人吉无咎有言不信乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

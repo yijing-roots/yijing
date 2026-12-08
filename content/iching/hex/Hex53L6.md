@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：鴻漸于陸，其羽可用為儀，吉。
     mw: 尚九鳿漸于陸其羽可用爲宜吉
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

@@ -15,12 +15,10 @@ pub enum HexSource
   /** Mǎwángduī Manuscripts (马王堆帛书 - 168 BCE) */
   #[serde(alias = "mw")]
   Mawangdui,
-  /** Shanghai Museum Manuscript (上博楚簡 - c. 300 BCE) */
+  /** Shanghai Museum Manuscript (上博楚簡 - c. 300 BCE), our own transcription
+   * (Shaughnessy's is kept in content/sources/Unearthing the Changes - Xangai) */
   #[serde(alias = "sh")]
   Shanghai,
-  /** Shanghai Museum Manuscript, (our own transcription) */
-  #[serde(alias = "sh2")]
-  Shanghai2,
   /** Tsinghua Bie Gua (c. 300 BCE)*/
   #[serde(alias = "tsi")]
   Tsinghua,
@@ -45,7 +43,6 @@ impl HexSource
     HexSource::Received,
     HexSource::Simplified,
     HexSource::Shanghai,
-    HexSource::Shanghai2,
     HexSource::Tsinghua,
     HexSource::Wangjiatai,
     HexSource::Fuyang,
@@ -60,7 +57,6 @@ impl HexSource
       Self::Simplified => "si",
       Self::Mawangdui => "mw",
       Self::Shanghai => "sh",
-      Self::Shanghai2 => "sh2",
       Self::Tsinghua => "tsi",
       Self::Wangjiatai => "wj",
       Self::Fuyang => "fu",
@@ -76,7 +72,6 @@ impl HexSource
       Self::Simplified => ctx.t.simplified,
       Self::Mawangdui => "Mawangdui",
       Self::Shanghai => "Shanghai",
-      Self::Shanghai2 => "Shanghai (2)",
       Self::Tsinghua => "Tsinghua",
       Self::Wangjiatai => "Wangjiatai",
       Self::Fuyang => "Fuyang",
@@ -92,7 +87,6 @@ impl HexSource
       Self::Simplified => ctx.t.simplified_desc,
       Self::Mawangdui => ctx.t.mw_desc,
       Self::Shanghai => ctx.t.sh_desc,
-      Self::Shanghai2 => ctx.t.sh2_desc,
       Self::Tsinghua => ctx.t.tsi_desc,
       Self::Wangjiatai => ctx.t.wj_desc,
       Self::Fuyang => ctx.t.fu_desc,

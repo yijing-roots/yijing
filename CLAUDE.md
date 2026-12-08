@@ -102,10 +102,9 @@ name:
   sources:
     # re = received
     re: 蒙
-    # sh = Shanghai Museum Manuscript (Shaughnessy transcription)
+    # sh = Shanghai Museum Manuscript (our own transcription; until 2026-12-08 this was `sh2`,
+    # and `sh` held Shaughnessy's, now kept in content/sources/Unearthing the Changes - Xangai.pt-br.md)
     sh: 尨
-    # sh2 = Shanghai Museum Manuscript (alternate = our own transcription)
-    sh2: 尨
     # Tsinghua Bie Gua (note that we support our markdown extensions on all these fields)
     tsi: |
       [[unk-char-mang]]
@@ -130,11 +129,11 @@ zhouyi: # judgement
       匪我求童蒙，童蒙求我。
       初筮告，再三瀆，瀆則不告。
       利貞。
-    # mw/sh2 follow the manuscript exactly: no punctuation, ＝ is the silk's ditto mark,
+    # mw/sh follow the manuscript exactly: no punctuation, ＝ is the silk's ditto mark,
     # 乚 is a mark written on the silk, … marks lost text, and there are some `-mw` pages that
     # reference usages specific to this manuscript
     mw: …求童＝蒙＝求我初筮吉再參[[擯-mw]]＝即不吉利貞乚
-    # (no sh/sh2 here: this part of the Shanghai strips is lost)
+    # (sh is … here: this part of the Shanghai strips is lost)
     fu:
       …我求童蒙求我…三瀆則不…
   translations:
@@ -189,11 +188,11 @@ Here are some guidelines for these texts:
 * Use � to represent a single missing character from the manuscripts, and … to represent multiple (note that this currently isn't consistent - as in … is used when there is a single missing character, and if you encounter such a case, please correct it)
 * Apart from the translation section, everything else here should be considered a fact and thus should be handled with the utmost care
 
-Transcription conventions for `mw` and `sh2` (agreed while transcribing; see `content/chinese/usage` for many examples):
+Transcription conventions for `mw` and `sh` (agreed while transcribing; see `content/chinese/usage` for many examples). Both are our own transcriptions, made from the photos; the editions (Jicheng, 上博（三）) and Shaughnessy are references, not rules (the user, 2026-12-08). Until 2026-12-08 our Shanghai transcription was the key `sh2` and `sh` was Shaughnessy's; they were merged (the user agreed), and Shaughnessy's text, with a list of its differences from ours, is in `content/sources/Unearthing the Changes - Xangai.pt-br.md`. In older notes below, "sh2" means our transcription:
 * Write exactly what is on the manuscript: no editorial punctuation, and the character as written, not the reading. Jicheng prints `X(Y)` for "X read as Y" and `X〈Y〉` for "X, a mistake for Y": we keep X in both cases (e.g. Hex05L5 is written 六五 on the silk, though Jicheng corrects it to 九五).
 * Jicheng's `【X】` means X is lost on the silk and restored by the editors: we write � (exactly one character clearly lost) or … (more, or an unknown count). Never copy the received text (or biroco's `[ ]`) into a gap.
 * Keep the silk's marks: the hook-shaped 句讀 mark on the silk (Jicheng prints it as 乚) is written 乚; the ditto mark 重文號 is written ＝ (e.g. 童＝蒙＝ = 童蒙童蒙). A small round dot between the lines (Hex41L1; Jicheng: there it is a 句讀 mark like 乚) is written ・.
-* A wholly lost line is written `mw: …` / `sh2: …` (so we know it was checked).
+* A wholly lost line is written `mw: …` / `sh: …` (so we know it was checked).
 * The Shanghai strips have coloured marks after the hexagram name and after the last line; we write them as `[[sh-solid-red]]` etc. (see `content/sources/shanghai`).
 * When the photo and Jicheng (for Mawangdui) or the 上博（三） editors (for Shanghai) disagree, follow the photo: we follow the facts, not the authorities (the user, 2026-12-07). Check the photo carefully first (zoom, compare with the same character elsewhere on the manuscript and with forms from other manuscripts); change only when the photo is clear, otherwise keep the editors' form and note the doubt. Keep the usage page, link it from the value, and give the editors' reading there, so the other reading stays visible.
 * A value that starts with `[[` must be written as a `|` block, otherwise YAML reads it as a list and the generator stops (`invalid type: null, expected struct BasePage`).
@@ -228,7 +227,7 @@ Page numbers below are **PDF page numbers** (the books' printed numbers differ).
 * edward-manuscripts.pdf: Shaughnessy, Unearthing the Changes (2014) — [[Unearthing the Changes]]
     * Already transcribed into this project (sh, tsi, fu, ma, wj). Shanghai section pp.96-163: the "(Strips N)" page is the manuscript with footnotes discussing hard characters; the next page is the received text. Its Private Use Area characters (U+E000-F8FF) are kept as they are and have pages in `content/chinese/custom`.
 * mw-sh-re-unicode.pdf: biroco.com (Joe Shmo)'s rendition in unicode of Mawangdui, Shanghai and Received texts (as well as simplified one, which is ignored)
-    * A useful pointer for mw and sh2, but not the source of truth: it normalises characters (e.g. 終 for the silk's 冬, 野 for 墅) and fills lacunae from the received text with `[ ]`. Do not copy those - use � or …. Characters it cannot encode are images (parsed into `srcmat/biroco.yaml` + `srcmat/biroco_img/`).
+    * A useful pointer for mw and sh, but not the source of truth: it normalises characters (e.g. 終 for the silk's 冬, 野 for 墅) and fills lacunae from the received text with `[ ]`. Do not copy those - use � or …. Characters it cannot encode are images (parsed into `srcmat/biroco.yaml` + `srcmat/biroco_img/`).
 * `Han Xiping Stone Fragments/`: 羅振玉《漢熹平石經殘字集錄》, scanned pages `e0004297_NNNN.png` from ctext.org (https://ctext.org/library.pl?if=gb&res=114009; the page images are at library.ctext.org/e0004297/). Han dynasty stone classics (熹平石經, carved 175-183 CE; the Yi text is the 梁丘 version).
     * p.12: summary (周易: 16 stones, 604 characters known to Luo). pp.14-23: 周易 (p.14 starts with 蒙/需/訟; p.17: 下經 家人 to 歸妹; p.23 ends with 序卦); p.24 starts 尚書.
     * It is not a photo: Luo writes out (寫定) each fragment in regular script, one stone row per column, □ for lost characters, with the received text in small characters beside it and a note (「右…合今本校讀，行均七十三字」) on where it falls and how it differs from the received text.
@@ -247,11 +246,11 @@ Please note that I don't read Chinese, so please let me know if you find anythin
 * [x] Initial structure
 * [x] Initial generator work + styling
 * [ ] Source transcriptions
-    * [x] Transcriptions of sh, tsi, fu, ma, wj from edward-manuscripts.pdf
+    * [x] Transcriptions of tsi, fu, ma, wj from edward-manuscripts.pdf (and of the Shanghai text, now kept as a list in `content/sources/Unearthing the Changes - Xangai.pt-br.md`)
     * [x] Transcriptions of sh2 and mw (Hex01-64, checked against Jicheng / 上博（三）; Hex01-03 and 09-13 are lost on the Shanghai strips (sh2 `…`). The sh2 of Hex01-17, first copied from Shaughnessy, was re-checked against the editors' print. Note: the editors print 利 and 丌 where Shaughnessy has 𥝢 and 其; and Shaughnessy writes many characters with Private Use Area glyphs that the terminal does not display — print values with PUA made visible before comparing)
 * [x] Usage pages for the image-only pages: since Hex17 many uncommon characters got only an image page (`content/chinese/X.md` with `inline_img`, no usage page). For each: crop the photo, check the printed form against it (rename if the IDS name is wrong; e.g. ⿰犭萑 was really 獾), and write the usage page (Fatos / Interpretações). List them with `grep -l inline_img content/chinese/*.md`.
     * Done for every character used in sh2 and mw (each sh2/mw value now links to its `-sh`/`-mw` page).
-    * [ ] Still pending (lower priority): the image pages used only in Shaughnessy's `sh` (his own forms; the sh2 page of the same character should name them: 𠳨 Hex49, 𡠗 Hex07L5, 𣪠 Hex04L6/Hex13L5, 𨍱 Hex40L3, EA93 Hex38L3, 𰻇 Hex24 name) and those of the other sources (tsi 𰠄 Hex45, 𰻇 Hex24; wj/ma 𨔡 Hex33; ma 𩃟 Hex22; 𠧩 𠨧 𣷞 𤵸 𦯔 𨒌 in the Gui Cang / fu lines). These have no photo in srcmat: a page would quote Shaughnessy's footnotes. 𧚫 and 𣞣/𣞤 are referenced only from other pages.
+    * [ ] Still pending (lower priority): the image pages used only in Shaughnessy's text (now on the page `Unearthing the Changes - Xangai`) (his own forms; the sh2 page of the same character should name them: 𠳨 Hex49, 𡠗 Hex07L5, 𣪠 Hex04L6/Hex13L5, 𨍱 Hex40L3, EA93 Hex38L3, 𰻇 Hex24 name) and those of the other sources (tsi 𰠄 Hex45, 𰻇 Hex24; wj/ma 𨔡 Hex33; ma 𩃟 Hex22; 𠧩 𠨧 𣷞 𤵸 𦯔 𨒌 in the Gui Cang / fu lines). These have no photo in srcmat: a page would quote Shaughnessy's footnotes. 𧚫 and 𣞣/𣞤 are referenced only from other pages.
 * [x] Historical forms for the uncommon characters: for every usage page, look up how the character (and its components) is written in other manuscripts and inscriptions (oracle bones, bronzes, Chu bamboo slips, Qin/Han silk), e.g. on zi.tools, dong-chinese.com, 小學堂 (xiaoxue.iis.sinica.edu.tw), and add the forms found (with the source) under Fatos, and new visual readings under Interpretações. These may suggest other possibilities for what the drawing shows.
     * Method (started 2026-12-07; example: `content/chinese/usage/𢪻-mw.pt-br.md`). Use at least two references for every form (the user asked for this):
         * [[Zi Tools]] (zi.tools): the images (`srcmat/tools/zt.py`).
@@ -277,11 +276,11 @@ Things learned while working that are not obvious from the files:
 * Building:
     * Run `cd generator && CARGO_TARGET_DIR=<a writable dir> cargo run`. It keeps watching for changes after `Done!`, so stop it once `Done!` appears, with `pkill -f '<target dir>/debu[g]'` (the brackets keep the pattern from matching, and killing, the shell that runs pkill).
     * Then grep the log for `invalid wikilink` and `Error:` (case-sensitive). The line `building path "../content/chinese/眚.md" for lang en title error (misfortune, ...)` is not an error: that page's English title starts with the word "error".
-* Linking sh2/mw values: a bare uncommon character in sh2/mw should be linked to its usage page (`[[X-sh]]` / `[[X-mw]]`). Don't do this for common characters that have a page about one specific use (四-sh, 欽-sh, 陵-sh, 陸-sh): a script that linked every character with a `-sh` page linked those too, and had to be reverted.
+* Linking sh/mw values: a bare uncommon character in sh/mw should be linked to its usage page (`[[X-sh]]` / `[[X-mw]]`). Don't do this for common characters that have a page about one specific use (四-sh, 欽-sh, 陵-sh, 陸-sh): a script that linked every character with a `-sh` page linked those too, and had to be reverted.
 * Usage page layout: the photo crops come first, each followed by a `::: figcaption` block with the source, PDF page and column/strip. A figcaption must not sit inside a list, or it breaks out of it. Under Fatos, the editors' printed form (`-transcr-wbg.png`) goes in a list item followed by `— [[Shangbo III]]`. The page title follows `X por Y (manuscrito de Xangai|Mawangdui)`. The `.md` stub has `title.en`, `pinyin` and `inline_img` pointing to the `-transcr-wbg.png`.
 * Page titles ("X por Y (manuscrito …)") are placeholders: later they will be replaced by the meaning in our interpretation, because the title is shown as a tooltip over the character in the texts, which helps reading and translating a passage (the user, 2026-12-07).
 * Shaughnessy's Private Use Area characters (`content/chinese/custom`): the svg images are much more legible in the text than png crops (the user). When a PUA glyph is the same form as an sh2 usage page, the `sh` value links the usage page, the usage page's `inline_img` is the PUA svg, and the PUA page only points to the usage page (done for 50 codepoints, 2026-12-07). Not merged, because the forms differ: EA45 (⿰土竺), EA6F (⿰礻青?), EA74 (⿺辶复), EB0B (⿲𠂤水𠂤), EB14 (⿱化止), EA87 (𫏡: the photo shows 豫). The PUAs whose sh2 is a Unicode character were not looked at.
-* The image-only pages that are still used only in Shaughnessy's `sh` or in the tsi/wj/ma/fu sources are listed under the "Usage pages" milestone above. The sh2 page of the same character usually already names Shaughnessy's form.
+* The image-only pages that are still used only in Shaughnessy's text (now on the page `Unearthing the Changes - Xangai`) or in the tsi/wj/ma/fu sources are listed under the "Usage pages" milestone above. The sh2 page of the same character usually already names Shaughnessy's form.
 * The user doesn't read Chinese. Explain Chinese terms in plain words in the reports, and say what was checked and what wasn't. They review later, so flag anything uncertain or any decision you made for them.
 * The user's own text on the pages may be corrected and rewritten when it is wrong or vague, supported by our findings (the user, 2026-12-08); their conclusions stay, marked as theirs.
 * Character images in the texts: prefer svg. For a form that is not in Unicode, compose one from the site font with `srcmat/tools/compose_svg.py OUT.svg CHAR:x0,y0,x1,y1[:clip=a,b] ...` (needs fontTools: unzip its py3-none-any wheel and set FT_PATH). Done for ⿱宀躳-mw and ⿱𦣻九-sh. The user remembers some CSS/JS that composed IDS automatically; it was not found in content/assets or the generator (2026-12-08).
@@ -292,11 +291,11 @@ Things learned while working that are not obvious from the files:
 ## To check when translating
 Doubts about what the manuscript shows, left open until the line is translated (the user, 2026-12-08: "we will check these when the translations of the lines start"). Each one is also marked on its page with a line that starts with **A conferir**, so `grep -rl 'A conferir' content` lists them. When a line is translated, look at its items here, decide on the photo, update the page and remove the item.
 * Hex05L2: ⿰土⿸尸少-sh, the editors' 尸 may be the Chu 尾. Shaughnessy's EA6A here has no page or image yet.
-* Hex05L3: Shaughnessy's EA6C has no page or image yet (sh2 圠).
+* Hex05L3: Shaughnessy's EA6C has no page or image yet (ours: 圠).
 * Hex06L2, Hex25, Hex25L6, Hex62L6: ⿰礻青-sh vs Shaughnessy's EA6F (示 on the right).
 * Hex06: 懥 vs Shaughnessy's EA6D (心 under 疐). Hex06L6: 繙 vs EA70 (top of 番).
 * Hex06L4: ⿺辶复-sh vs Shaughnessy's EA74 (幺 and 夂); a first look at the photo agrees with the editors.
-* Hex07L5: sh2 𧗿 vs the editors' printed form (行 around something like 幺 over 止); needs a usage page.
+* Hex07L5: our 𧗿 vs the editors' printed form (行 around something like 幺 over 止); needs a usage page.
 * Hex08: ⿱穴𬐘-sh (穴 or 宀 on top). Hex08L1: 海 vs Shaughnessy's EA75.
 * Hex15L5: ⿰貝畐-sh (貝 beside 畐, or 畐 over 貝).
 * Hex16L4: ⿱啇土-sh (badly faded).
@@ -318,6 +317,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 
 ## Pending review by the user
 Decisions and uncertain points that the user has not reviewed yet (newest first). Remove an item once the user has reviewed it.
+* sh and sh2 merged (2026-12-08, the user agreed): `sh` is now our transcription, and the generator no longer has `sh2` ("Shanghai (2)"). Shaughnessy's 217 values are on `content/sources/Unearthing the Changes - Xangai.pt-br.md`, each with ours and an automatic list of differences (150 lines differ; a private-use glyph counts as equal when its page says it is the same form as our usage page). The source descriptions of sh and mw now say "our own transcription". Not done: Shaughnessy's readings were not added one by one to the usage pages; most of those pages already name his form.
 * Shaughnessy's private-use characters in `sh` where sh2 is a Unicode character (2026-12-08). Every such glyph was compared with the editors' print (or, where marked on the page, only with the sh2 Unicode character), at small size:
     * Two sh2 errors found and corrected: Hex16L2 紒→⿰矢介 (矢 beside 介; the editors' note and CUHK, following 季旭昇, both say so) and Hex53L2 陘→𡋴 (阪 over 土, "slope"; the editors say it is 阪; Mawangdui has 坂). New usage pages ⿰矢介-sh and 𡋴-sh; their inline images are Shaughnessy's svgs (same form). The 鑾-sh page named the wrong codepoint (EB0C instead of EB0D) and was corrected.
     * Same form, so `sh` now links the usage page: EA9D 欽-sh (Hex44L5), EB0F ⿱來土-sh (Hex48) and 莝-sh (Hex55L5), EA4C 陵-sh (Hex52L2, the 隨 of 不拯其隨; sh2 also linked now, and the 陵-sh page mentions it, without a photo crop yet).
@@ -349,10 +349,10 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
 * The usage pages for the nine image-only Shanghai characters (commit 7588dc2: 𢘓 𨒈 𩓎 𥎦 𪺞 𥍋 𭞈 𢻹 𪊬) and for 𢼸 and 𦎫. In each one, the paraphrase of the editors' note is ours.
 * The four unidentified characters still named `unk-*` (unk-吝-mw, unk-失-sh, unk-曳-sh, unk-衢-sh) are waiting for the literature pass and the user's eye.
 * The Xiping stones and Dunhuang: the plan is to wait for 《漢石經集存》 and 《周易卦爻辭校釋》 (the user agreed). New `HexSource` keys need to be chosen (`xp` and `dh` are proposed).
-* The image-only pages used only by Shaughnessy's `sh` and by the tsi/wj/ma/fu sources have no usage page yet. This is low priority, since there are no photos of them in srcmat.
+* The image-only pages used only by Shaughnessy's text and by the tsi/wj/ma/fu sources have no usage page yet. This is low priority, since there are no photos of them in srcmat.
 
 ## Current work
-The sh2 and mw transcriptions are finished (Hex01-64), and every uncommon character in them has a usage page. The historical-forms pass is done (2026-12-07). Next: the literature pass (see Milestones), and the user's review of the items below. The Xiping stone and Dunhuang sources wait for two books (see srcmat).
+The sh and mw transcriptions are finished (Hex01-64), and every uncommon character in them has a usage page. The historical-forms pass is done (2026-12-07). Next: the literature pass (see Milestones), and the user's review of the items below. The Xiping stone and Dunhuang sources wait for two books (see srcmat).
 
 When a drawing could show different things, include every interpretation found, and add new ones of your own when you can argue for them, marked as ours. This is a pt-br first project: usage pages are written in pt-br and translated later.
 

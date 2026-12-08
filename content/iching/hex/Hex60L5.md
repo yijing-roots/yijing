@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九五：甘節，吉；往有尚。
     mw: …吉往得尚乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |

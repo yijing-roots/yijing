@@ -7,10 +7,8 @@ zhouyi: # judgement
   sources:
     re: |
       九二：悔亡。
-    sh: |
-      九二𢘓亡
     mw: 九二[[悔-mw]]亡乚
-    sh2: 九二[[𢘓-sh]]亡
+    sh: 九二[[𢘓-sh]]亡
 tuanzhuan: # commentary
   sources:
     re: |

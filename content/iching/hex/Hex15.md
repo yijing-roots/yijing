@@ -10,23 +10,19 @@ seq:
 name:
   sources:
     re: 謙
-    sh: |
-      [[unk-char-qian]]
     tsi: 謙
     mw: 嗛
     wj: 陵
     ma: 兼
-    sh2: |
+    sh: |
       [[unk-char-qian]]
 
 zhouyi: # judgement
   sources:
     re: |
       謙：亨，君子有終。
-    sh: |
-      [[unk-char-qian]] [[sh-solid-black]] 鄉君子又[[⿱冬心-sh]]
     mw: …子有終乚
-    sh2: |
+    sh: |
       [[unk-char-qian]][[sh-solid-black]]卿君子又[[⿱冬心-sh]]
 tuanzhuan: # commentary
   sources:

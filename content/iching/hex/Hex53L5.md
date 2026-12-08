@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九五：鴻漸于陵，婦三歲不孕，終莫之勝，吉。
     mw: 九五鳿漸于陵婦三歲不繩終莫之勝吉乚
-    sh2: …
+    sh: …
 tuanzhuan: # commentary
   sources:
     re: |
