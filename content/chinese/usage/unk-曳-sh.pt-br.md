@@ -30,7 +30,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 曳 é 申 com 𠂆 dando o som: "puxar, arrastar". O [[CUHK Lexis]] cita o 既濟: "曳其輪，濡其尾" ([[Hex63L1]]).
 
 ### Na literatura
-Segundo o 《上海博物館藏戰國楚簡集釋》, vol. 3 (社會科學文獻出版社, 2020), p.147-148 do livro (p.151-152 do PDF), que reúne as leituras publicadas. Ali o caractere é transcrito com 氵 à esquerda, e a linha é lida "逸→曳其輪" (逸, usado por 曳):
+Segundo o [[Shangbo Jishi III]], p.147-148 do livro (p.151-152 do PDF), que reúne as leituras publicadas. Ali o caractere é transcrito com 氵 à esquerda, e a linha é lida "逸→曳其輪" (逸, usado por 曳):
 
 * Os editores do [[Shangbo III]]: a forma impressa (veja acima); lida 曳, como o texto recebido, ou 抴, como Mawangdui.
 * 何琳儀 e 程燕 (2004-05-16): o caractere está danificado em cima e embaixo; restauram a parte esquerda como 爿, o que o aproxima da forma "antiga" (古文) de 逸 ("escapar") na pedra de três escritas (三體石經). 曳 e 逸 têm sons próximos (rimas 月 e 質).
@@ -39,12 +39,12 @@ Segundo o 《上海博物館藏戰國楚簡集釋》, vol. 3 (社會科學文獻
 * 李零 (2006-04): a metade de cima é 兔 (a lebre) com 肉 (月), o elemento de 逸; 逸 e 曳 têm sons próximos.
 * 何琳儀 (2007-11) e 陳劍 (2007-12-29): lêem 逸, cada um com uma transcrição um pouco diferente (氵 ou 月 ao lado da lebre).
 * 徐在國 (2013-12, p.2941): tem 水 (o sentido) e uma forma abreviada de um caractere com a lebre dando o som.
-* Os organizadores do 集釋 aceitam essa análise e remetem à nota do 容成氏 (vol. 2, tira 38).
+* Os organizadores do [[Shangbo Jishi III]] aceitam essa análise e remetem à nota do 容成氏 (vol. 2, tira 38).
 * 丁四新 (2011-04, p.183): o "利涉大川" desta linha, que não está no texto recebido, viria por engano da linha seguinte (六三).
 
 Isto quer dizer que a parte de cima não seria 厂 nem 日, como na forma impressa pelos editores, mas a lebre (兔) de 逸, e a parte de baixo seria água (水).
 
-**A conferir:** a foto, com essa leitura em mente (a lebre em cima, a água embaixo); e as transcrições exatas de 何琳儀, 陳劍 e 徐在國, que na digitalização do 集釋 são difíceis de ler.
+**A conferir:** a foto, com essa leitura em mente (a lebre em cima, a água embaixo); e as transcrições exatas de 何琳儀, 陳劍 e 徐在國, que na digitalização do [[Shangbo Jishi III]] são difíceis de ler.
 
 ## Interpretações
 * (Editores) Lido como 抴 / 曳, "puxar, arrastar".

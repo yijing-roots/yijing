@@ -30,7 +30,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * O [[Shuowen Jiezi]] explica 弗 como "撟" ("endireitar"), que 段玉裁 liga à ferramenta de endireitar flechas.
 
 ### Na literatura
-* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+* [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Lê o primeiro caractere como 拂 (弜 como 柲, segundo 王國維), e 經 como 徑 ("atalho"); o 北 seria um erro por 丘, e 洍 seria "a beira da água". Proposta: 拂徑于丘、洍.
 
 ## Interpretações

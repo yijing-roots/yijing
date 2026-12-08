@@ -16,7 +16,14 @@ onde o texto recebido e o Manuscrito de Mawangdui têm 沙 (areia).
 
   ![Transcrito](/chinese/pict/⿰土⿸尸少-sh-transcr-wbg.png) — [[Shangbo III]] \[p.142 do PDF]
 
-  e comentam: o caractere não está no 《說文》; é composto de 土 (terra) e 尸, com 少 como componente fonético, e se lê 沙. Nos 《包山楚簡》 (outros textos de bambu do reino de Chu), ⿸尸少 é usado por 沙, como em 長⿸尸少 = 長沙 (o nome do lugar, 包山楚簡 59, 61).
+  e comentam: 「《說文》所無，从土、从尾，少聲，讀爲『沙』」, "não está no 說文; tem 土 (terra) e 尾 (o rabo), com 少 dando o som; lê-se 沙". Ou seja, **os próprios editores analisam a parte de cima como 尾**, embora a forma impressa mostre só 尸 sobre 少 (o 少 ocupa o lugar dos pelos do 尾). Uma versão anterior desta página dizia, por engano, que eles escreviam 尸 (conferido na nota, 2026-12-08). Nos 《包山楚簡》 (outros textos de bambu do reino de Chu), ⿸尸少 é usado por 沙, como em 長⿸尸少 = 長沙 (o nome do lugar, 包山楚簡 59, 61).
+* **Composição:** ⿰土⿸尸少 na forma impressa; pela nota dos editores, 土 + 尾 + 少.
+    * 土: a terra, um monte de terra sobre o chão.
+    * 尾: o rabo.
+        * 尸: o corpo de uma pessoa (ou de um animal) visto de lado, agachado; aqui, a parte de trás do corpo.
+        * 毛: os pelos, que no 尾 pendem debaixo do 尸. Aqui, no lugar dos pelos, está o 少.
+    * 少: "pouco, miúdo". Nos ossos oraculares, quatro pontinhos (grãos); 小 são três pontinhos. Dá o som (沙, shā).
+    * Na foto, 土 está embaixo à esquerda, o traço curvo do 尸 desce por cima, e à direita há quatro ou cinco traços curtos paralelos (os pelos do 尾, ou o 少).
 * A transcrição em unicode de biroco simplifica para ⿰土户 (𡉴):
 
   ![biroco](/chinese/pict/⿰土⿸尸少-sh-biroco-wbg.png) — biroco \[p.5 do PDF]
@@ -43,9 +50,15 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes, "彤沙" é a borla vermelha das alabardas; havia um caractere próprio para ela, **尾 (o rabo, de iaque) com 少 embaixo**: as borlas eram feitas de rabo de iaque (segue 郭沫若). **Esse caractere de 尾 e 少 aparece também nas tiras de Chu, às vezes com 辵, lido 沙, como em "長沙"**: é o caso de 包山 citado pelos editores. Então o "尸" da forma impressa pode ser esse 尾.
 
 ### Na literatura
-* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+* [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Mantém a leitura 沙, mas analisa a forma como 土 (o sentido) com 尾 acrescentado para dar o som, uma variante do tipo de 徙 (segue 李家浩, sobre as tiras de 九店). Isso apoia a observação do [[CUHK Lexis]] de que o "尸" impresso pelos editores é o 尾 de Chu.
+* O [[Shangbo Jishi III]], p.27 do livro (p.31 do PDF), reúne as leituras:
+    * 黃錫全 (2004-04-29; 2006-01): o 需于沙 da linha pode ser entendido como "agachar-se escondido na areia da margem" (ele lê o nome do hexagrama como 俛, "agachar-se"; veja [[⿹勹子-sh]]).
+    * 黃人二 (2005-08, citado por 侯乃峰 2009-03, p.54), 林志鵬 (2007-10-30) e 何琳儀 (2007-11): a parte da direita, 尾 com 少, é a forma "antiga" (古文) de 徙 ("mudar de lugar") no 說文. 林志鵬: 土 com 少 seria uma variante de 沙, e o 尾 um som acrescentado. 何琳儀: a forma do 說文 tem a parte de baixo à direita um pouco deformada; na verdade tem 少 dando o som.
+    * Os organizadores do [[Shangbo Jishi III]]: aceitam que é o 古文 de 徙 do 說文, mas lembram que nem esta forma nem a do 說文 são o caractere original de 徙; aqui ela é usada pelo som (lida 沙).
 
 ## Interpretações
 * ([[CUHK Lexis]], segundo 郭沫若) O componente de cima seria 尾 (o rabo de iaque das borlas), e 少 o que pende dele; em Chu, esse caractere era lido 沙 pelo som.
+* (黃人二, 林志鵬, 何琳儀) A parte da direita é o 古文 de 徙, "mudar de lugar", usado pelo som; o caractere continua lido 沙.
+* (黃錫全) 需于沙: agachar-se escondido na areia.
 * *(Interpretação nossa, a verificar)* A troca de 氵 por 土 desloca o foco: 沙 com água evoca a areia levada pela água; ⿰土⿸尸少 com terra evoca o chão arenoso, a margem seca — o "terreno ao lado da água" de que fala 孔穎達. O 少 (pouco, fino) pode ser lido também pelo desenho: terra em grãos miúdos.

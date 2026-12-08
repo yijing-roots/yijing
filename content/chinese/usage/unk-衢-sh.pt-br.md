@@ -34,14 +34,14 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 Lido em 2026-12-08 (por meio de um resumo feito por outro agente; as citações em chinês são dos artigos):
 
-* 侯乃峰, 〈竹書《周易》"衢"字補釋（修訂）〉, publicado em 《古文字研究》 26 (中華書局, 2006) e no 簡帛網 (2006-12-01): <https://m.bsm.org.cn/?chujian%2F4688.html=>
+* [[Hou Naifeng 2006]] (侯乃峰, 〈竹書《周易》"衢"字補釋（修訂）〉, 《古文字研究》 26, 2006)
     * A parte de cima não é 丘, mas o elemento que o [[Shuowen Jiezi]] descreve como "chifres de carneiro" (𦍌: "羊角也，象形，讀若乖"). O caractere seria 釪, uma pá de duas lâminas (臿); o 木 de baixo seria o cabo.
     * 釪 e 瞿/衢 têm sons próximos (ambos da rima 魚), então 釪 está no lugar de 衢, que manteria o sentido de "caminho aberto em todas as direções" (四達). Ele cita 楊樹達 (《釋衢》: os caracteres com 瞿 têm o sentido de "abrir-se, ramificar-se").
     * Diz que 徐在國 (2004, no 簡帛網) já tinha negado o 丘 e proposto 釪, e que 禤健聰 (tese de 2006) chegou à mesma conclusão. Rejeita a leitura 庥 ("sombra, abrigo") de 鄭萬耕 (《周易研究》 2005.2), que segue 高亨.
-* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30: <https://m.bsm.org.cn/?chujian%2F4951.html=>
+* [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30)
     * Lê a forma como "從木，丘聲" (木 com 丘 dando o som), "即'休'之異體": uma variante de 休 ("descanso, proteção"), e o verso seria 何天之休, "receber a proteção (ou a bênção) do céu", como no 《詩·商頌·長發》 ("何天之休"). Segue 高亨, que já lia 衢 como 休.
     * Rejeita 逵 (季旭昇) e 逵 / 釪 (徐在國): "皆有未妥".
-* O 《上海博物館藏戰國楚簡集釋》, vol. 3 (社會科學文獻出版社, 2020), p.76-77 do livro (p.80-81 do PDF), reúne as leituras publicadas (lido diretamente na página):
+* O [[Shangbo Jishi III]], p.76-77 do livro (p.80-81 do PDF), reúne as leituras publicadas (lido diretamente na página):
     * Os editores do [[Shangbo III]]: transcrevem ⿱丘木, "字待考，疑兵器", "caractere ainda a estudar; talvez uma arma"; o caractere ⿰力可 seria 抲, que o 集韻 diz equivaler a 荷 / 何.
     * 廖名春 (2004-04-16): se 丘 dá o som, lê-se 衢 ou 瞿; 衢 = "caminho", e 天之衢 = "o caminho do céu"; 何 seria "可", "aprovar, seguir". Também cita a leitura 荷天之道, "carregar o mandato do céu, andar no caminho do céu" (黃沛榮).
     * 季旭昇 (2004-04-19): ou se lê direto 衢; ou primeiro 逵, trocado depois de Qin e Han por 衢, que tem o mesmo sentido e um som próximo.
@@ -53,10 +53,10 @@ Lido em 2026-12-08 (por meio de um resumo feito por outro agente; as citações 
     * 林志鵬 (2007-10-30): veja acima.
     * 吳辛丑 (2008-09): aceita ⿱丘木; uma arma ou ferramenta, ainda indefinida. O 衢 recebido está no lugar de 瞿, que é a forma antiga de 戵, uma lança de três pontas; 何 no sentido próprio ("carregar no ombro"), 天 = o rei: "carregar no ombro a lança do rei (e ir à guerra)".
     * 白於藍 (2009-01): 木 com 虍 (abreviado) dando o som, ou o 丘 de cima trocado por 虛; assim se liga a 瞿 / 衢.
-    * Os organizadores do 集釋 aceitam como possíveis tanto 釪 (lido 衢) quanto a leitura de 白於藍.
+    * Os organizadores do [[Shangbo Jishi III]] aceitam como possíveis tanto 釪 (lido 衢) quanto a leitura de 白於藍.
 * Um artigo do site 儒學簡帛 (Universidade de Shandong), 〈《上博三．周易》简23「何天之逵」说〉, lê 逵 ("caminho de nove direções"), perto do 衢 recebido: <http://www.jianbo.sdu.edu.cn/info/1011/1429.htm>. **Não conseguimos abrir a página** (erro de certificado); o autor e a data não foram conferidos.
 
-**A conferir:** a parte de cima, na foto: 丘 (editores, 林志鵬) ou os "chifres de carneiro" 𦍌 (徐在國, 侯乃峰)? A dúvida sobre 徐在國 está resolvida pelo 集釋 (釪); o 逵 é de 季旭昇.
+**A conferir:** a parte de cima, na foto: 丘 (editores, 林志鵬) ou os "chifres de carneiro" 𦍌 (徐在國, 侯乃峰)? A dúvida sobre 徐在國 está resolvida pelo [[Shangbo Jishi III]] (釪); o 逵 é de 季旭昇.
 
 ## Interpretações
 * (Texto recebido, tradicional) 衢 = encruzilhada, uma rua aberta em todas as direções; 何天之衢 = "que (amplo) caminho do céu!", ou "carregar o caminho do céu", um caminho livre.

@@ -31,7 +31,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nas tiras de Chu, 豫 é muitas vezes lido 舍 (veja [[豫-sh]]). O sentido "contente, à vontade" é o do 《爾雅》: "豫，樂也".
 
 ### Na literatura
-* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+* [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Sobre as linhas do [[Hex16]]: no [[Hex16L1]], 鳴 seria "cantar, entoar"; no [[Hex16L3]], 可 se leria 歌 ("cantar"; o 盱 recebido seria 謳), citando o 阜陽 "歌豫"; no [[Hex16L4]], 猷 se leria 謠 ("canção"); no [[Hex16L6]], o 杲 dos editores (lido 明) seria 矇 ("cego, escuro"), perto do 冥 recebido. Ele rejeita aqui as leituras de 陳偉 (晦) e de 徐在國 (com 李零: 木 com 冥).
 
 ## Interpretações

@@ -34,7 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes, 𢼸 é lido 美 ("髮𢼸", "cabelo bonito", 召卣) e é o nome do país 微 (史牆盤, segundo 李學勤).
 
 ### Na literatura
-* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+* [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Lê o caractere como 耑 com 攴, isto é 揣 ("mover, agitar"), como o 揣 de 京房 e o 端 de 阜陽 (o recebido tem 朵), citando o 廣雅疏證 de 王念孫.
 
 ## Interpretações

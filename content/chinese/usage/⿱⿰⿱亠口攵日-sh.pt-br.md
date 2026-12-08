@@ -26,7 +26,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/筮-505_4_0-wbg.png) — [[Zi Tools]] 505_4_0. O [[Zi Tools]] não tem 筮 nas tiras de Chu, e só tem 噬 a partir do 熹平石經 (175-183 EC); o [[CUHK Lexis]] só tem a forma do selo (小篆) de 筮, sem explicação.
 
 ### Na literatura
-* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+* [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Lê o caractere como 噬 ("morder"), pelos elementos que dão o som (segue 周鳳五); o 陞 antes dele seria 登, como em Mawangdui.
 
 ## Interpretações

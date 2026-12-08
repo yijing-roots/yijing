@@ -33,7 +33,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * **Uma opinião (洪家義): emprestado para "vir", 來 recebeu um pé (夊, o pé virado para baixo) para mostrar o movimento; como "vir" era muito usado, o pé foi depois tirado para escrever mais depressa, e a forma com o pé (麥) ficou para o trigo.** As duas palavras trocaram de caractere.
 
 ### Na literatura
-* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+* [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Nas linhas do [[Hex39]], lê 來 como 徠 ("vir"), 反 como 辯 e 連 como 戾 ("raiva"), citando 范麗梅 e o 楚辭 (懷沙: "懲連改忿").
 
 ## Interpretações

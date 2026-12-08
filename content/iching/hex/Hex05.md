@@ -13,7 +13,7 @@ name:
     mw: 襦
     ma: 溽
     sh: |
-      [[⿰子而-sh]]
+      [[⿹勹子-sh]]
   translations:
     pt-br:
       -
@@ -25,7 +25,7 @@ zhouyi: # judgement
     re: 需：有孚，光亨，貞吉。利涉大川。
     mw: 襦有復光亨貞吉利涉大川乚
     sh: |
-      [[⿰子而-sh]][[sh-solid-red]]又孚光卿貞吉利涉大川
+      [[⿹勹子-sh]][[sh-solid-red]]又孚光卿貞吉利涉大川
 tuanzhuan: # commentary
   sources:
     re: |

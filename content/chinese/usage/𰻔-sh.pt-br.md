@@ -14,6 +14,15 @@ No [[Hex17L2]] (係小子，失丈夫, "prende-se ao menino, perde o homem feito
 
   ![Transcrito](/chinese/pict/𰻔-sh-transcr-wbg.png) — [[Shangbo III]] \[p.32 do PDF]
 
+* **Composição:** ⿺辶⿰方⿱𠂉羊
+    * 辶 (forma antiga 辵): "andar, ir".
+        * 彳: um pedaço de rua, de 行 (o cruzamento de duas ruas).
+        * 止: o pé.
+    * 㫃 (方 + 𠂉): o mastro com a bandeira ao vento (como em 旅, 旗, 遊).
+        * 方: aqui é o mastro; nos desenhos antigos o 方 do lado esquerdo de 㫃 vem da haste com sua base, não do 方 "direção".
+        * 𠂉: a flâmula que tremula no alto do mastro.
+    * 羊: a cabeça de carneiro vista de frente, com os chifres curvados.
+    * Na foto, o 辶 está à esquerda e embaixo; a bandeira e o 羊 se veem acima dele.
 * Na nota do [[Hex17L2]], explicam o sentido: "seguir isto e perder aquilo" (意從此失彼) ([[Shangbo III]], p.163 do PDF).
 * Nenhuma das fontes que usamos desenha 𰻔. A edição de biroco usa uma imagem para ele.
 * [[Unearthing the Changes]] usa para ele o caractere da área privada U+EA76 (com página própria em `content/chinese/custom`), que também aparece no [[Hex08L5]] (王三驅失前禽). Antes desta página, a nossa transcrição do [[Hex17]] usava esse mesmo caractere da área privada.
@@ -30,13 +39,13 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 遊: nos ossos e nos primeiros bronzes, 斿, uma criança que leva uma bandeira; a partir das Primaveras e Outonos, ganha 彳 ou 辵: "passear, sair". Nas tiras de Chu, 遊 é usado por 由.
 
 ### Na literatura
-* Segundo o 《上海博物館藏戰國楚簡集釋》, vol. 3 (社會科學文獻出版社, 2020), p.42 e p.57 do livro (p.46 e p.62 do PDF), que reúne as leituras publicadas:
+* Segundo o [[Shangbo Jishi III]], p.42 e p.57 do livro (p.46 e p.62 do PDF), que reúne as leituras publicadas:
     * Os editores do [[Shangbo III]] (na nota ao [[Hex08L5]]): "楚文字中'失'字多作此形", "nos textos de Chu, 失 é escrito quase sempre assim". Ou seja, esta é a forma comum de 失 em Chu, não uma troca rara.
     * 劉大鈞 (2004-05): é a forma "antiga" (古文) de 失.
     * 何琳儀 (2007-11): o 羊 dá o som; 羊 e 失 teriam a mesma consoante inicial (喻紐四等 se juntaria a 定紐), e a troca seria frequente em Chu.
-    * Os organizadores do 集釋 remetem às notas do 緇衣 (vol. 1, tira 10) e do 凡物流形 (vol. 7, tira 甲3), onde a mesma forma aparece.
+    * Os organizadores do [[Shangbo Jishi III]] remetem às notas do 緇衣 (vol. 1, tira 10) e do 凡物流形 (vol. 7, tira 甲3), onde a mesma forma aparece.
 
-**A conferir:** o 讀本 de 季旭昇 (2005), que temos em `srcmat` (sem OCR bom ainda), e a nota do 緇衣 citada acima.
+**A conferir:** o [[Shangbo Duben III]] (2005), e a nota do 緇衣 citada acima.
 
 ## Interpretações
 * (Editores) Usado por 失, "perder, deixar escapar".

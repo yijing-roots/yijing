@@ -33,28 +33,28 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
 
 * [[Hex05]] (nome)
     * Shaughnessy: 孠
-    * Nosso: [[⿰子而-sh]]
-    * Diferenças: 孠 → [[⿰子而-sh]]
+    * Nosso: [[⿹勹子-sh]]
+    * Diferenças: 孠 → [[⿹勹子-sh]]
 * [[Hex05]] (texto)
     * Shaughnessy: 孠[[sh-solid-red]]又孚光鄉貞吉𥝢涉大川
-    * Nosso: [[⿰子而-sh]][[sh-solid-red]]又孚光卿貞吉利涉大川
-    * Diferenças: 孠 → [[⿰子而-sh]]; 鄉 → 卿; 𥝢 → 利
+    * Nosso: [[⿹勹子-sh]][[sh-solid-red]]又孚光卿貞吉利涉大川
+    * Diferenças: 孠 → [[⿹勹子-sh]]; 鄉 → 卿; 𥝢 → 利
 * [[Hex05L1]]
     * Shaughnessy: 初九孠于蒿𥝢用[[𠄨-sh]]亡咎
-    * Nosso: 初九[[⿰子而-sh]]于蒿利用[[𠄨-sh]]亡咎
-    * Diferenças: 孠 → [[⿰子而-sh]]; 𥝢 → 利
+    * Nosso: 初九[[⿹勹子-sh]]于蒿利用[[𠄨-sh]]亡咎
+    * Diferenças: 孠 → [[⿹勹子-sh]]; 𥝢 → 利
 * [[Hex05L2]]
     * Shaughnessy: 九/二孠于少又言冬吉
-    * Nosso: 九�[[⿰子而-sh]]于[[⿰土⿸尸少-sh]]少又言冬吉
-    * Diferenças: /二孠 → �[[⿰子而-sh]]
+    * Nosso: 九�[[⿹勹子-sh]]于[[⿰土⿸尸少-sh]]少又言冬吉
+    * Diferenças: /二孠 → �[[⿹勹子-sh]]
 * [[Hex05L3]]
     * Shaughnessy: 九晶孠于至[[[⿱宀⿺元戈-sh]]]至
-    * Nosso: 九晶[[⿰子而-sh]]于圠至[[⿱宀⿺元戈-sh]]至
-    * Diferenças: 孠 → [[⿰子而-sh]];  → 圠; [[[⿱宀⿺元戈-sh]]] → [[⿱宀⿺元戈-sh]]
+    * Nosso: 九晶[[⿹勹子-sh]]于圠至[[⿱宀⿺元戈-sh]]至
+    * Diferenças: 孠 → [[⿹勹子-sh]];  → 圠; [[[⿱宀⿺元戈-sh]]] → [[⿱宀⿺元戈-sh]]
 * [[Hex05L4]]
     * Shaughnessy: 六四孠于血出
-    * Nosso: 六四[[⿰子而-sh]]于血出…
-    * Diferenças: 孠 → [[⿰子而-sh]]; — → …
+    * Nosso: 六四[[⿹勹子-sh]]于血出…
+    * Diferenças: 孠 → [[⿹勹子-sh]]; — → …
 
 ## [[Hex06]]
 
