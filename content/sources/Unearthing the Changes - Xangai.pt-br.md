@@ -199,8 +199,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Nosso: …四亡不利[[⿱艹貨-sh]][[⿸厂⿱兼土-sh]]
     * Diferenças: 𥝢 → 利; [[unk-char-qian]] → [[⿸厂⿱兼土-sh]]
 * [[Hex15L5]]
-    * Shaughnessy: 六五不[[⿰貝畐-sh]]以其[[⿱𥫗吝-sh]]𥝢用[[𱟜-sh]]伐亡不𥝢
-    * Nosso: 六五不[[⿰貝畐-sh]]㠯丌[[⿱𥫗吝-sh]]利用[[𱟜-sh]]伐亡不利
+    * Shaughnessy: 六五不[[⿱畐貝-sh]]以其[[⿱𥫗吝-sh]]𥝢用[[𱟜-sh]]伐亡不𥝢
+    * Nosso: 六五不[[⿱畐貝-sh]]㠯丌[[⿱𥫗吝-sh]]利用[[𱟜-sh]]伐亡不利
     * Diferenças: 以其 → 㠯丌; 𥝢 → 利; 𥝢 → 利
 * [[Hex15L6]]
     * Shaughnessy: 上六鳴[[unk-char-qian]]可用行帀征邦[[sh-solid-black]]

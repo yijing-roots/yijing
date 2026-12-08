@@ -305,7 +305,6 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex05L3: our 圠 (page 圠-sh; the photo looks like 𰉖 ⿰土匚, a box with a thick corner) vs Shaughnessy's EA6C (土 beside a box with a black square). 林志鵬 (2007) reads the slip's form as the old drawing of 匿 (a box with a dot in the corner), used for 泥: Shaughnessy's square may be that dot.
 * Hex06: 懥-sh: on the photo there is no 心 beside 疐 (as the editors print); the bottom may be a Chu 心 (Shaughnessy's EA6D, 心 under 疐) or the 止 of 疐. The 讀本 tracing has no 心 beside either, and its text says the character has 心 (so they see it at the bottom).
 * Hex08: ⿱穴𬐘-sh (穴 or 宀 on top).
-* Hex15L5: ⿰貝畐-sh (貝 beside 畐, or 畐 over 貝).
 * Hex16L4: ⿱啇土-sh (badly faded).
 * Hex23L1, Hex23L2 (mw): 蔕-mw, 蔕 or ⿰苜戈.
 * Hex24L5: 𦎫-sh (one photo from the damaged top of the strip).
@@ -313,7 +312,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex27L1: 𢭃-mw (the right part does not clearly look like 豆).
 * Hex27L4 (mw): one damaged character (氵 visible) and a lost ＝; how to write it.
 * Hex30L3, Hex61L3 (mw): 鼔 or 鼓.
-* Hex31L3, Hex07L5: 𡠦-sh, 女 or a deformed foot (止).
+* Hex31L3, Hex07L5: 𡠦-sh, 女 or a deformed foot (止). The 讀本 transcribes Hex07L5 as 執 and its tracing has no separate 女 (the crossing at the bottom right is drawn as part of 丮); the strip-8 photo is now on the page.
 * Hex33L2: ⿰玉弋-sh vs EA8F (戈 or 弋): a first look at the photo agrees with the editors (弋).
 * Hex38L3: 佊 vs Shaughnessy's EA93 (like 攸). The editors' print of the Hong Kong fragment (bambu-shanghai-2.pdf p.183, the line 據殘簡可補「牛…(掣)」) has 亻 and 攵 on the right, closer to EA93 than to our 佊; the fragment's photo is on the same page (small). The 集釋 transcribes 㪃 (掣).
 * Hex25L5: 菜 (received 喜): 林志鵬 reads 瘥 ("to recover from illness"); 徐在國 says the received 喜 should follow the slip's 菜; 黃錫全 reads 治. Articles not read yet: 〈上博竹书（三）《周易》"亡忘又疾，勿药又菜"试析〉 (https://m.bsm.org.cn/?chujian%2F4634.html=) and 鄭玉姍 on 勿藥有菜 (jianbo.sdu.edu.cn/info/1011/1873.htm).
@@ -370,6 +369,8 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * New pages 备-sh and 箁-sh (Hex08 judgement, read 原筮), now linked from the sh value. 备 is the old 邍 (the foot over the field, "plain"), not the modern simplified 備. The note that 尚秉和's 野筮 ("divining in the open field") fits the drawing best is ours; the bottom of 箁 on the photo is unclear.
     * The 讀本 ([[Shangbo Duben III]]) as a second source (from 2026-12-08): its 〈周易〉隸定及摹字 (季旭昇's hand tracings of every character, book pp.293-313) is used to check the doubtful forms. "陳惠玲 (2005-10, p.N)" in the 集釋 is page N of this book; all such mentions now link it. Decisions:
         * ⿰礻青-sh renamed ⿱青示-sh (Hex06L2, Hex25, Hex25L6, Hex62L6): both photos have 青 over 示, and so does the 讀本 tracing (its transcription keeps the editors' ⿰礻青). Inline image: our svg. Shaughnessy's EA6F (示 on the right) differs.
+        * ⿰貝畐-sh renamed ⿱畐貝-sh (Hex15L5): the enlarged photo is one stacked form (畐 over the legs of 貝), and the 讀本 tracing stacks it too. Our svg.
+        * Hex16L4 ⿱啇土-sh: the 讀本 reads 疌 (劉樂賢), with its own question mark; its notes added.
         * Hex06L4: the photo (strip 5, now on ⿺辶复-sh) has the editors' 复, not Shaughnessy's 幺 (EA74); the 讀本 agrees. Settled.
         * Hex04L6: the 讀本 transcribes 墼 (土 under the left part); kept 毄, added to To check.
     * Scholars quoted through the 集釋 are summarised by us from its pages (read as images; some small glyphs could not be read and are marked).
@@ -384,7 +385,7 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * ⿱穴𬐘-sh (寧, Hex08) and 𨒥-sh (後, Hex08 and Hex18). U+EA74 is 𨒥 (辶 + 幺 + 夂, the 說文 古文 of 後), not 逡: the photos show the 幺 clearly.
     * ⿱冬心-sh (終, Hex15). Unicode has 㤏 (心 beside 冬), not this form.
     * ⿱艹貨-sh (撝, Hex15L4). Shaughnessy's glyph looks like 蕢 at small size; the editors' note says 艸 + 貨.
-    * ⿰貝畐-sh (富) and 𱟜-sh (侵), both in Hex15L5.
+    * ⿰貝畐-sh (富; renamed ⿱畐貝-sh on 2026-12-08) and 𱟜-sh (侵), both in Hex15L5.
     * 𰉼-sh (朋) and ⿱啇土-sh (簪; the editors read 適), both in Hex16L4.
     * ⿰木𠦝-sh (幹, Hex18L1-L3).
     * Doubts noted on the pages: on the photo, the top of ⿱穴𬐘 (穴 or 宀) and the layout of ⿰貝畐 (it may be 畐 over 貝) cannot be decided; ⿱啇土 is badly faded. In each case the editors' form is kept.

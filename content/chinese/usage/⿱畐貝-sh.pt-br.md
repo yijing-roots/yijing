@@ -1,9 +1,9 @@
 ---
-title: ⿰貝畐 por 富 (manuscrito de Xangai)
+title: ⿱畐貝 por 富 (manuscrito de Xangai)
 ---
 No [[Hex15L5]] (不富以其鄰, "não ser rico, com os seus vizinhos"), onde o texto recebido tem 富 ("rico, riqueza"), o Manuscrito de Xangai escreve 貝 (a concha, o dinheiro) e 畐 (o jarro cheio):
 
-![Manuscrito](/chinese/pict/⿰貝畐-sh-original.png)
+![Manuscrito](/chinese/pict/⿱畐貝-sh-original.png)
 
 ::: figcaption
 [[Shangbo III]] \[p.28 do PDF, tira 12, 6º pedaço, no fim da tira, no [[Hex15L5]], após 六五不]
@@ -12,16 +12,20 @@ No [[Hex15L5]] (不富以其鄰, "não ser rico, com os seus vizinhos"), onde o 
 ## Fatos
 * Os editores do [[Shangbo III]] imprimem 貝 à esquerda e 畐 à direita:
 
-  ![Transcrito](/chinese/pict/⿰貝畐-sh-transcr-wbg.png) — [[Shangbo III]]
+  ![Transcrito](/chinese/pict/⿱畐貝-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * A nota dos editores (p.158 do PDF): o caractere é provavelmente uma variante de 富; "o texto das tiras tem 貝 e 畐"; citam o 說文繫傳: "畐，滿也" ("畐 é cheio"), e dizem que é um caractere de sentido composto (會意): bens (貝) que enchem. Citam o 廣韻: "富，豐於財也" ("富 é ter bens em abundância").
-* Na foto, o pedaço está gasto: parece haver uma parte em cima (com traços horizontais, como 畐) e duas pernas embaixo (como as de 貝), um sobre o outro e não lado a lado. Não dá para afirmar nesta resolução; mantemos a forma dos editores.
-* **Composição** (da forma impressa): ⿰貝畐
+* Na foto, o pedaço está gasto: parece haver uma parte em cima (com traços horizontais, como 畐) e duas pernas embaixo (como as de 貝), um sobre o outro e não lado a lado. Ampliada (2026-12-08), a foto mostra uma só coluna: os traços horizontais de 畐 em cima e as duas pernas do 貝 de Chu embaixo, sem nada ao lado. A cópia à mão do [[Shangbo Duben III]] também empilha os dois (veja abaixo). Por isso, esta página se chama ⿱畐貝 desde 2026-12-08 (antes, ⿰貝畐, o impresso dos editores).
+* **Composição:** ⿱畐貝 (na foto); ⿰貝畐 no impresso dos editores.
     * 貝: a concha, que servia de dinheiro.
     * 畐: um jarro de barriga cheia (a parte de cima de 富 e de 福).
     * 富 de hoje tem 宀 (a casa) sobre 畐: "a casa com o jarro cheio".
 * O Manuscrito de Mawangdui e o texto recebido têm 富.
-* Esta forma não tem código Unicode: o nome ⿰貝畐 descreve o desenho impresso pelos editores. [[Unearthing the Changes]] a escreve com o código U+EA79, da área de uso privado do Unicode.
+* Nem ⿱畐貝 nem ⿰貝畐 têm código Unicode. [[Unearthing the Changes]] escreve a forma dos editores (⿰貝畐) com o código U+EA79, da área de uso privado do Unicode.
+
+* O [[Shangbo Duben III]] transcreve 貝 ao lado de 畐, como os editores, mas a cópia à mão (摹字, de 季旭昇) põe 畐 **sobre** 貝, como parece na foto:
+
+  ![Cópia à mão](/chinese/pict/⿱畐貝-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.309 do livro, tira 13]
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

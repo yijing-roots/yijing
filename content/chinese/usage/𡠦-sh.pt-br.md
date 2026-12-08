@@ -9,6 +9,12 @@ No [[Hex31L3]] (執其隨, "segura o que segue"), onde o texto recebido tem 執 
 [[Shangbo III]] \[p.42 do PDF, tira 26, 4º pedaço, no [[Hex31L3]], após 欽丌 e o caractere para 股]
 :::
 
+![Manuscrito, Hex07L5](/chinese/pict/𡠦-sh-original-2.png)
+
+::: figcaption
+[[Shangbo III]] \[p.24 do PDF, tira 8, 1º pedaço, no [[Hex07L5]], após 六五畋又⿱今凶利]
+:::
+
 ## Fatos
 * Os editores do [[Shangbo III]] imprimem 𡠦 e, na nota, o leem como 勢 ("força, situação") ([[Shangbo III]], p.176 do PDF):
 
@@ -22,7 +28,11 @@ No [[Hex31L3]] (執其隨, "segura o que segue"), onde o texto recebido tem 執 
 * 𡠦 existe no Unicode (U+21826, ⿱埶女), mas nenhuma das fontes que usamos o desenha.
 * 埶 desenha uma pessoa ajoelhada plantando uma muda (é a forma antiga de 藝, "cultivar"); é também o componente de 勢 e de 熱.
 * Mawangdui e o texto recebido têm 執 ("segurar"), que tem forma parecida com 埶.
-* Também no [[Hex07L5]] (利執言, "é favorável capturar"), escrito 利𡠦言 ([[Shangbo III]], p.24 do PDF, tira 8).
+* Também no [[Hex07L5]] (利執言, "é favorável capturar"), escrito 利𡠦言 ([[Shangbo III]], p.24 do PDF, tira 8; a segunda foto acima). Ali, à esquerda há a pilha de 坴 e, à direita, a mão de 丮; embaixo, à direita, um cruzamento de traços (乂) que pode ser o 女 ou as pernas da pessoa ajoelhada de 丮 (observação nossa).
+
+* O [[Shangbo Duben III]] transcreve aqui (no [[Hex07L5]]) 執, e não 𡠦. A cópia à mão (摹字, de 季旭昇) tem 坴 à esquerda e, à direita, 丮 com o cruzamento embaixo, sem um 女 separado:
+
+  ![Cópia à mão, Hex07L5](/chinese/pict/𡠦-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.311 do livro, tira 8]
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

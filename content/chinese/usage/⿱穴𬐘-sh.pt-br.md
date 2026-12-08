@@ -25,6 +25,12 @@ No [[Hex08]] (不寧方來, "os que não estão em paz chegam de todos os lados"
 * O Manuscrito de Mawangdui e o texto recebido têm 寧.
 * Não há código Unicode para esta forma: o nome ⿱穴𬐘 descreve o desenho (穴 sobre 𬐘, que é 心 sobre 皿). [[Unearthing the Changes]] a escreve com o código U+EA73, da área de uso privado do Unicode.
 
+* O [[Shangbo Duben III]] transcreve 寍 (宀, 心 e 皿), como a leitura dos editores. A cópia à mão (摹字, de 季旭昇) tem em cima um teto curvo, cujas duas pontas se dobram para dentro (o que lembra os dois traços de 穴), e embaixo uma forma em X sobre 丁 / 土:
+
+  ![Cópia à mão](/chinese/pict/⿱穴𬐘-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.311 do livro, tira 9]
+
+  Também ela não decide entre 穴 e 宀.
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
