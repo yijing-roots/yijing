@@ -9,6 +9,20 @@ No [[Hex07L4]] (師左次, "o exército acampa à esquerda"), onde o texto receb
 [[Shangbo III]] \[p.23 do PDF, tira 7, 5º pedaço, no [[Hex07L4]], após 六四帀左]
 :::
 
+A mesma forma reaparece duas vezes na tira 53, no [[Hex56L2]] (旅既次, "o viajante chega à pousada") e no [[Hex56L3]] (焚其次, "queima a pousada"):
+
+![Manuscrito, Hex56L2](/chinese/pict/⿱宀朿-sh-original-2.png)
+
+::: figcaption
+[[Shangbo III]] \[p.69 do PDF, tira 53, 3º pedaço, no [[Hex56L2]], após 六二旅既]
+:::
+
+![Manuscrito, Hex56L3](/chinese/pict/⿱宀朿-sh-original-3.png)
+
+::: figcaption
+[[Shangbo III]] \[p.69 do PDF, tira 53, 5º pedaço, no [[Hex56L3]], após 焚丌]
+:::
+
 ## Fatos
 * Os editores do [[Shangbo III]] imprimem esta forma e a leem como 次, porque os dois estão no mesmo grupo de rimas (脂部) ([[Shangbo III]], p.146 do PDF):
 

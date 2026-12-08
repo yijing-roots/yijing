@@ -341,7 +341,7 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * Hex05L2: the editors' note says 从尾 (the page had 尸 by mistake); compared with old forms, the short strokes look like the hairs of 尾/毛.
     * Hex06L6: our 繙 corrected to ⿰糸⿱半田 (new page ⿰糸⿱半田-sh): the editors print 半 over 田 and their note says 半聲; Shaughnessy's EA70 has the same form.
     * Hex06: new page 懥-sh. On the photo there is no 心 beside 疐 (as the editors print); the bottom may be a Chu 心 (as Shaughnessy draws) or the 止 of 疐; the transcription keeps 懥 for now.
-    * Hex56L2, Hex56L3: our 宋 corrected to ⿱宀朿-sh (the editors print it, the 集釋 says the strip-7 character recurs on strip 53, and Shaughnessy has it too). Another look-alike error of an earlier pass; no photo crop from strip 53 yet.
+    * Hex56L2, Hex56L3: our 宋 corrected to ⿱宀朿-sh (the editors print it, the 集釋 says the strip-7 character recurs on strip 53, and Shaughnessy has it too). Another look-alike error of an earlier pass. The two strip-53 crops (added 2026-12-08) show the same 宀-over-朿 form as strip 7.
     * Hex08L1: our 海 (the editors' print) changed to ⿰氵夃-sh after the photo: the right side has no 每 but a person over a crossed stroke (夃), as 季旭昇, 何琳儀, 侯乃峰, 趙平安 and the 集釋 read it, and as Shaughnessy draws it (EA75). Read 盈, as in Mawangdui.
     * Hex16L4 and Hex59L6: our 欲 (the editors' print) changed to 㰦-sh (去 beside 欠) after the photos: the left side has the crossbar of the Chu 去, not the two 八 of 谷. The 集釋 compilers, 陳偉, 何琳儀, 陳斯鵬 transcribe 㰦 too. The editors' note reads 欲 as 盍.
     * ⿸余彡-sh: the 集釋 compilers say the strokes under 余 are only decorative in Chu script and transcribe 余; the page name is kept.
