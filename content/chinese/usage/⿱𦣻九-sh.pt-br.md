@@ -1,9 +1,9 @@
 ---
-title: 𩑋 (頁) por 頄 (manuscrito de Xangai)
+title: ⿱𦣻九 (頄) por 頄 (manuscrito de Xangai)
 ---
-No [[Hex43L3]] (壯于頄, "força nas maçãs do rosto"), onde o texto recebido tem 頄 ("maçã do rosto"), o Manuscrito de Xangai escreve 𩑋, uma forma de 頁 (a cabeça):
+No [[Hex43L3]] (壯于頄, "força nas maçãs do rosto"), onde o texto recebido tem 頄 ("maçã do rosto"), o Manuscrito de Xangai escreve a cabeça de 頁 (𦣻) com 九 embaixo: o próprio 頄 (九 + 頁), com os dois componentes um sobre o outro. Os editores leem a parte de baixo como 儿 e imprimem 𩑋, uma forma de 頁 (a cabeça):
 
-![Manuscrito](/chinese/pict/𩑋-sh-original.png)
+![Manuscrito](/chinese/pict/⿱𦣻九-sh-original.png)
 
 ::: figcaption
 [[Shangbo III]] \[p.54 do PDF, tira 38, 2º pedaço, no [[Hex43L3]], após 九晶藏于]
@@ -12,7 +12,7 @@ No [[Hex43L3]] (壯于頄, "força nas maçãs do rosto"), onde o texto recebido
 ## Fatos
 * Os editores do [[Shangbo III]] imprimem 𩑋 (U+2944B, ⿱𦣻儿: 頁 com 儿, "pernas de gente", embaixo) e o leem como 頄; na nota, explicam 頄 como "o osso entre as bochechas", sem comentar a forma ([[Shangbo III]], p.192 do PDF):
 
-  ![Transcrito](/chinese/pict/𩑋-sh-transcr-wbg.png) — [[Shangbo III]]
+  ![Transcrito](/chinese/pict/⿱𦣻九-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * [[Unearthing the Changes]] transcreve 頄.
 * O Manuscrito de Mawangdui tem 頯 (lido 頄); 頄 tem 九 ao lado de 頁.
@@ -20,13 +20,13 @@ No [[Hex43L3]] (壯于頄, "força nas maçãs do rosto"), onde o texto recebido
 * O [[Shuowen Jiezi]] escreve 頁 justamente assim, 𦣻 (a cabeça) sobre 儿: "頁，頭也。从𦣻从儿。古文䭫首如此" ("頁 é a cabeça; de 𦣻 e 儿; é assim que a escrita antiga escreve o 'abaixar a cabeça' de 䭫首"). 𩑋 é a forma do selo do [[Shuowen Jiezi]] para 頁.
 * (Observação nossa sobre a foto) Na tira, a parte de baixo do caractere tem a mesma forma do 九 escrito pelo mesmo escriba: o traço em gancho à esquerda e o traço longo que dobra para a direita. Compare com o 九 de 九晶, na mesma linha, e com o de 九四, no [[Hex43L4]], na mesma tira:
 
-![nove, do mesmo escriba](/chinese/pict/九-sh-original.png) ![Manuscrito](/chinese/pict/𩑋-sh-original.png) ![nove, do mesmo escriba](/chinese/pict/九-sh-original-2.png)
+![nove, do mesmo escriba](/chinese/pict/九-sh-original.png) ![Manuscrito](/chinese/pict/⿱𦣻九-sh-original.png) ![nove, do mesmo escriba](/chinese/pict/九-sh-original-2.png)
 
 ::: figcaption
 [[Shangbo III]] \[p.54 do PDF, tira 38, 2º pedaço: 九 no começo do [[Hex43L3]], o caractere discutido aqui, e 九 no começo do [[Hex43L4]] (4º pedaço)]
 :::
 
-Os editores imprimem 儿 embaixo (𩑋); seguimos os editores na transcrição (sh2), mas a foto parece mostrar 九 sob a cabeça de 頁: isto é, 頄 (九 com 頁), com os dois componentes um sobre o outro em vez de lado a lado.
+Os editores imprimem 儿 embaixo (𩑋), mas a foto mostra 九 sob a cabeça de 頁: isto é, 頄 (九 com 頁), com os dois componentes um sobre o outro em vez de lado a lado. Por isso o nosso sh2 escreve ⿱𦣻九 (até 2026-12-07 seguia os editores e escrevia 𩑋). ⿱𦣻九 não existe no Unicode; a imagem usada no texto do hexagrama foi montada por nós a partir de uma fonte (a cabeça de 頁 sobre 九), seguindo a foto.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -44,5 +44,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ## Interpretações
 * (Editores) Usado por 頄.
 * ([[CUHK Lexis]]) Nas formas antigas, 頁 desenha uma pessoa ajoelhada com a cabeça grande em destaque (veja as formas antigas acima); 𩑋, como o selo do [[Shuowen Jiezi]], guarda as pernas da pessoa (儿) embaixo da cabeça.
-* *(Interpretação nossa, a verificar)* Se a parte de baixo é 九 (veja a comparação acima), o caractere da tira é o próprio 頄, "maçã do rosto", escrito com 九 embaixo da cabeça em vez de ao lado. Nesse caso não há diferença de palavra entre Xangai e o texto recebido, só de arranjo. [[Unearthing the Changes]] também transcreve 頄.
+* *(Interpretação nossa)* Se a parte de baixo é 九 (veja a comparação acima), o caractere da tira é o próprio 頄, "maçã do rosto", escrito com 九 embaixo da cabeça em vez de ao lado. Nesse caso não há diferença de palavra entre Xangai e o texto recebido, só de arranjo. [[Unearthing the Changes]] também transcreve 頄.
 * *(Interpretação nossa, a verificar; vale só se a leitura dos editores, 儿 embaixo, estiver certa)* Em Xangai, o caractere é só "a cabeça", sem o 九 que dá o som de 頄: a linha fala da força que aparece no rosto (壯于頄), e o desenho mostra a pessoa inteira com a cabeça em destaque.
