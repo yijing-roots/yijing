@@ -25,6 +25,12 @@ No [[Hex52L2]] (不拯其隨), o 隨 do texto recebido também é escrito assim:
   ![Transcrito](/chinese/pict/陵-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.163 do PDF): "陵 — o texto em bambu às vezes omite o 又 e escreve 陸 (veja abaixo); o caractere também aparece nos bambus de Guodian (《唐虞之道》) e não está no 《說文》". Em seguida: "alguns o explicam como a forma abreviada de um caractere com 差 sobre 土 (或以爲从…省); suspeitamos que seja o mesmo caractere que 隓; ou se lê 隨" (conferido no original); o bambu de Fuyang (阜陽漢簡) tem 隋, como o Manuscrito de Mawangdui.
+* **Composição** (da forma impressa): ⿰阝夌
+    * 阝 (阜): o monte em degraus, a encosta (desenhado de pé, como uma escada de terra).
+    * 夌 (⿱圥夂): uma pessoa que sobe.
+        * 圥: um torrão, um monte de terra.
+        * 夂: o pé que avança.
+    * Segundo os editores, a forma da tira tem 坴 (⿱圥土, a terra amontoada) com 又 (a mão), e sem o 又 vira 陸 ([[陸-sh]]); ou é 隓 abreviado (⿰阝𢀡: as mãos que derrubam a terra do monte).
 * [[Unearthing the Changes]] desenha este caractere como [[unk-char-sui-2]], com a mesma forma.
 * A forma impressa, 陵, coincide com o caractere comum 陵 ("colina, túmulo"), mas aqui ela só descreve o desenho; a leitura é 隨.
 
@@ -40,6 +46,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * **隓: nos bronzes, 阜 (o monte) com duas mãos (又) e dois 土 (terra): as mãos que empurram a terra do monte para baixo, "derrubar, cair"; é a forma original de 墮.** Depois, os dois 圣 (又 sobre 土) viraram dois 左, pela forma parecida e porque 左 tem som próximo de 墮 (segue 裘錫圭). Nos bronzes: "隓山、濬川", "derrubar montes e aprofundar rios" (o trabalho de 禹, 豳公盨).
     * 隨 é 辵 com 𡐦 (uma forma de 隓) dando o som: "seguir". Os editores, que suspeitam que o caractere seja 隓, leem 隨 pelo mesmo som.
     * 陸: 阜 com 圥 dando o som; "o monte grande", depois "a terra firme". **O [[CUHK Lexis]] cita o Zhouyi de Xangai, tira 50: "鴻漸于陸"** ([[Hex53L3]]), onde o manuscrito escreve 陸 com o sentido comum.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.58 do livro (p.62 do PDF): os editores leem 隨 ("seguir"): "陵, ou sem 又, 陸; ou abreviação de 𡍮, igual a 隓"; Mawangdui e o texto de Han (Fuyang) têm 隋. Nenhum outro estudioso discute a forma.
 
 ## Interpretações
 * (Editores) 隨, "seguir", pelo som; 陵 / 陸 como forma de Chu do mesmo caractere.

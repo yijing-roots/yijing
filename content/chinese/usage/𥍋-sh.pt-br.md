@@ -16,6 +16,9 @@ No [[Hex17L6]] (乃從維之, "e então o amarra"), onde o texto recebido tem �
 
 * Na nota ([[Shangbo III]], p.165 do PDF) dão uma forma variante e o leem como 纗, que o 《說文》 (糸部) explica como "a corda principal da rede" (維綱中繩), ou como 維.
 * O Manuscrito de Mawangdui tem outro caractere aqui (veja [[⿱萑冏-mw]]); o texto recebido, 維.
+* **Composição:** ⿰目巂
+    * 目: o olho.
+    * 巂: um pássaro de crista (o cuco, 子巂): a crista e a cabeça em cima, o corpo embaixo (o Unicode o decompõe como 崔 sobre 冏).
 * 巂 (o pássaro de crista) dá o som, como em 纗 e 攜. 𥍋 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
 ### Formas antigas
@@ -29,6 +32,22 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes, 巂 é 屮 (a crista) sobre 隹 (o pássaro), com 丙 embaixo (talvez a cauda; "a verificar", diz o [[CUHK Lexis]]). O sentido original é um pássaro. O selo acrescenta 口.
     * O [[Shuowen Jiezi]] diz que é o 周燕, e conta a lenda: o rei 望帝, de 蜀, envergonhado, fugiu e virou o pássaro 子巂 (o cuco); por isso, quando o povo de 蜀 ouve o cuco, diz "望帝".
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.60-62 do livro (p.64-66 do PDF):
+
+* Os editores: 𥍋 é o mesmo que 眭, lido 纗 ("amarrar") ou 維; Mawangdui tem uma forma de 巂, o texto recebido 維. 王 seria o rei 文王, e 西山 o monte 岐山, onde ele governava.
+* 李學勤 (2004-01): o 維 do texto recebido seria um 纗 que perdeu uma parte.
+* 劉大鈞 (2004-05): a forma de Mawangdui é variante de 巂, que se troca com 纗; 纗 pode ser empréstimo por 維.
+* 廖名春 (2004-04-16): 𥍋 se leria como um caractere que o 說文 explica como "ter dois corações" (deslealdade): o rei 紂 prendeu 文王 e depois o soltou, mas 文王 passou a ter outro coração.
+* 鄭玉姍 (2005-04-15) e 陳惠玲 (2005-10): 攜, "levar consigo, conduzir": prender quem não se submete, e, quando se submete, levá-lo ao lado.
+* 孟蓬生 (2006-08; 2009-05): 解, "soltar": primeiro amarrar os prisioneiros, depois soltá-los quando se submetem.
+* 鄭萬耕 (2007-05): "paz": a quem obedece, acalmá-lo.
+* 侯乃峰 (2009-03): o 說文 diz que 纗 se lê como 維; os sons são ligados.
+* 季旭昇 (2005-10): 王 não é necessariamente 文王, e 西山 não é necessariamente o 岐山.
+* Os organizadores (按): 纗 é "amarrar", 維 também; podem ser sinônimos que se trocam.
+
 ## Interpretações
+* (鄭玉姍, 陳惠玲) 攜, "levar consigo".
+* (孟蓬生) 解, "soltar" o prisioneiro.
 * (Editores) 纗 / 維, "amarrar".
 * *(Interpretação nossa, a verificar)* Com 目, o olho: "seguir com os olhos", vigiar o que foi amarrado. O hexagrama é 隨, "seguir".
