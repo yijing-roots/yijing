@@ -243,6 +243,9 @@ Please note that I don't read Chinese, so please let me know if you find anythin
 
 ## Milestones
 
+* Books suggested for the literature pass (not ordered yet):
+    * 季旭昇 主編《上海博物館藏戰國楚竹書（三）讀本》 (2005): notes on every hard character of the Shanghai Zhouyi, with the views of several scholars.
+    * 陳仁仁《戰國楚竹書〈周易〉研究》 (武漢大學出版社, 2010; title and publisher from memory, to be confirmed): probably contains his surveys of the readings.
 * [x] Initial structure
 * [x] Initial generator work + styling
 * [ ] Source transcriptions
