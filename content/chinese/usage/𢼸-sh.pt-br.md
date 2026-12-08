@@ -18,7 +18,7 @@ No [[Hex27L1]] (觀我朵頤, "olhar o meu queixo que mastiga"), onde o texto re
 * **Composição:** ⿰𡵂攵
     * 𡵂 (a parte esquerda de 微 e de 媺): para muitos, uma pessoa de cabelo comprido (長, o velho); para 李學勤 e 季旭昇, aqui 耑, a planta que brota com as raízes (o som de 端 e 揣).
     * 攵 (攴): a mão que segura um bastão: "bater, agir".
-* O Manuscrito de Mawangdui tem outro caractere ([[𢭃-mw]]); o texto recebido, 朵.
+* O Manuscrito de Mawangdui tem outro caractere ([[𢵦-mw]]); o texto recebido, 朵.
 * 𢼸 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
 ### Formas antigas

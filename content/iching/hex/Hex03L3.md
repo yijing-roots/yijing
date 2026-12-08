@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       六三畟鹿毋吳惟入于…子幾不如舍往吝卜有求不…
       …吉无不利
-    mw: 六三即鹿毋華唯人于林中君子幾不如舍往[[unk-吝-mw]]
+    mw: 六三即鹿毋華唯人于林中君子幾不如舍往[[𡜓-mw]]
     sh: …
 tuanzhuan: # commentary
   sources:
