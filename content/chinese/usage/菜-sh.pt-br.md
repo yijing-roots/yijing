@@ -1,0 +1,54 @@
+---
+title: 菜 por 喜 (manuscrito de Xangai)
+---
+No [[Hex25L5]] (无妄之疾，勿藥有喜, no texto recebido), onde o texto recebido tem 喜 ("alegria"), o Manuscrito de Xangai e o de Mawangdui têm 菜 ("verdura"):
+
+![Manuscrito](/chinese/pict/菜-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.37 do PDF, tira 21, 3º pedaço, depois de 勿藥又]
+:::
+
+## Fatos
+* Os editores do [[Shangbo III]] imprimem 菜:
+
+  ![Transcrito](/chinese/pict/菜-sh-transcr-wbg.png) — [[Shangbo III]] \[p.37 do PDF]
+
+* **Composição:** ⿱艹采
+    * 艹: as plantas, a relva.
+    * 采: uma mão (爫) sobre uma árvore ou planta (木): "colher".
+    * Na foto, as três partes são claras: 艹 em cima, a mão no meio, 木 embaixo.
+* A linha do manuscrito: 九五亡忘又疾勿藥又菜. Mawangdui também tem 菜; só o texto recebido tem 喜.
+* É um caractere comum: esta página existe pela leitura discutida, e o texto não está ligado a ela.
+
+### Formas antigas
+Imagens do [[Zi Tools]].
+
+* 采:
+    * Ossos oraculares (grupo 賓組, c. 1250-1190 AEC), a mão sobre a árvore: ![ossos oraculares](/chinese/pict/hist/采-383_5_3-wbg.png) — [[Zi Tools]] 383_5_3.
+    * Bronze (Zhou do Oeste, início, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/采-737_0_0-wbg.png) — [[Zi Tools]] 737_0_0.
+* 菜, tiras de Chu (上博): ![tiras de Chu](/chinese/pict/hist/菜-65_9_0-wbg.png) — [[Zi Tools]] 65_9_0.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.68-69 do livro (p.72-73 do PDF):
+
+* Os editores: o 說文 diz que 菜 é "a erva que se pode comer"; o sentido seria: uma doença nem sempre se trata com remédio; sem remédio, com verduras, também se pode sarar.
+* 高亨 (no seu 周易古經今注, citado por 王晶 e 胡海瓊): 喜 = "sarar da doença".
+* 廖名春 (2004-04-16): 喜 deve ser lido 譆, "grito de dor"; 菜 seria 悇, "ódio, pesar" (o 玉篇): a dor e o pesar de não ter remédio. Acha também que o 又 (有) antes de 疾 é um erro, vindo do 又菜 seguinte.
+* 徐在國 (2004-04-24): o 喜 recebido deve seguir o 菜 do manuscrito.
+* 張新俊 (2004-04-29): 菜 pode ser lido 喜.
+* 黃錫全 (2004-04-29; 2006-01): 喜 e 菜 são ambos empréstimos por 治, "curar": quem não age sem razão, mesmo doente, sara sem remédio.
+* 黃人二 (citado por 侯乃峰 2009): 菜 = 瘥, "sarar".
+* 王晶 e 胡海瓊 (2006-02): 菜 = 喜, "sarar".
+* 于茀 (2007-01): 菜 deve ser lido 如.
+* 鄭玉姍 (2007-10-19): segue 季旭昇, que lê 菜 como 怡 ("alegre"), perto de 喜; 菜 é empréstimo por 瘥.
+* [[Lin Zhipeng 2007]] (2007-10-30; 2009-02): 菜 = 瘥, "sarar"; chamar a cura de 差 (瘥) é próprio do dialeto de Chu. Sarar dá alegria, por isso o sentido do texto recebido está próximo.
+* 丁四新 (2011-04): o primeiro 有 (有疾) vale 之.
+* Os organizadores (按): a leitura dos editores (菜, a verdura) e a de 瘥 podem ambas ser consideradas.
+
+## Interpretações
+* (Editores) 菜, "verduras": sarar sem remédio, só com a comida da horta.
+* (林志鵬, 黃人二, 鄭玉姍) 瘥, "sarar da doença".
+* (黃錫全) 治, "curar".
+* (Texto recebido; 高亨) 喜, "alegria", aqui "a cura".
+* *(Interpretação nossa, a verificar)* O desenho é a mão que colhe a planta: o que cura não é o remédio (藥, que também tem 艹), mas o que se colhe e se come. Os dois caracteres da frase têm a planta em cima.

@@ -22,6 +22,10 @@ Onde o texto recebido tem 敦 ("espesso, generoso, firme"), o Manuscrito de Xang
 
 * Na nota ([[Shangbo III]], p.207 do PDF): o 《說文》 (亯部): "𦎫 é 'cozido'; tem 亯 e 羊; lê-se como 純; também quer dizer 'cozinhar'". O mesmo caractere aparece nos ossos oraculares e nos bronzes, e se lê 敦. Citam 孔穎達 ("敦 é espesso, generoso") e o 《爾雅》 ("敦 é esforçar-se").
 * Na nota do [[Hex24L5]] ([[Shangbo III]], p.167 do PDF): 𦎫復 é 敦復, "voltar com firmeza ao bem".
+* **Composição:** ⿱亯羊
+    * 亯: um templo ou salão de oferendas sobre uma base (a forma antiga de 享, "oferecer").
+    * 羊: a cabeça do carneiro, com os chifres.
+    * O carneiro oferecido no templo: no [[Shuowen Jiezi]], "cozido".
 * Aparece em: [[Hex24L5]], [[Hex52L6]] e, como parte de [[⿰𦎫⿱虫虫-sh]], no [[Hex27L4]].
 * O Manuscrito de Mawangdui e o texto recebido têm 敦. No 《說文》, 敦 é 攴 com 𦎫 dando o som.
 * 𦎫 está no Unicode, mas nenhuma das fontes que usamos o desenha.
@@ -40,6 +44,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos e nos bronzes, 𦎫 quase sempre significa "atacar" (敦伐: no 禹鼎, "敦伐噩", "atacou 噩"); por isso se acrescentou depois 攴, a mão que segura um bastão. Nos ossos é também nome de lugar.
     * Nos bronzes, é ainda o nome de um vaso para cereais (lido duì), e por isso às vezes leva 金 ou 皿.
     * O [[Shuowen Jiezi]] dá a 敦 o sentido de "irar-se, repreender" (怒也。詆也).
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.63-64 do livro (p.67-68 do PDF), sobre o [[Hex24L5]]: os editores leem 敦; 丁四新 (2011-04) nota que o texto de Han (Fuyang) também tem 敦. Os organizadores dizem que no alto da tira 19 sobram traços do 五 de 六五.
 
 ## Interpretações
 * (Editores) 敦, "espesso, generoso, firme".

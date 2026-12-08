@@ -47,6 +47,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nas tiras de Chu, 眚 é usado por 姓 ("百眚" = 百姓) e por 性 ("a natureza": "眚自命出", 郭店).
     * 青 é 生 com 丹 (ou 井): a cor das plantas que crescem (segue 林義光). 生 e 井 dão o som. Nas tiras de Chu, 青 é usado por 情 ("青生於眚", "o sentimento nasce da natureza", 郭店).
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.65 do livro (p.69 do PDF), sobre o [[Hex25]]: os editores leem 眚 (Mawangdui 省). 廖名春 (2004-04-16) acha que o 復 do manuscrito (o texto de Han tem 𨑓, o 古文 de 征) e o 正 recebido se leem 定, "estável": 其非定，有眚, "se não estiver estável, haverá desgraça".
+
 ## Interpretações
 * (Editores) Lido 眚, pelo som (生/青).
 * ([[CUHK Lexis]]) 眚 e 省 eram o mesmo caractere (o broto sobre o olho): o 省 de Mawangdui e o 眚 do texto recebido são a mesma palavra.

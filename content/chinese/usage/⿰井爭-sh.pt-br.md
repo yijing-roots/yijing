@@ -16,6 +16,10 @@ No [[Hex25L2]], onde o texto recebido tem 耕 ("arar"), o Manuscrito de Xangai e
 * A nossa transcrição tinha antes 掙 (扌, a mão, com 爭); os editores imprimem 井, não 扌, e foi corrigido. O [[CUHK Lexis]] (verbete 穫) cita esta tira com o mesmo caractere de 井 e 爭: "不⿰井爭（耕）而穫".
 * [[Unearthing the Changes]] chega ao mesmo caractere (井 + 爭). No PDF, ele é escrito com um caractere da área de uso privado do Unicode (U+EA82); o nosso `sh` agora aponta para esta página, e o desenho vetorial (svg) desse caractere é o que o site usa para mostrar ⿰井爭.
 * Mawangdui e o texto recebido têm 耕 (不耕穫); o manuscrito de Xangai tem 而 entre os dois verbos: 不⿰井爭而[[⿰禾隻-sh]].
+* **Composição:** ⿰井爭
+    * 井: o poço, uma moldura de madeira em forma de grade; aqui dá o som (jǐng, perto de 耕 gēng).
+    * 爭: duas mãos (爫 em cima, 又 embaixo) que puxam a mesma coisa: "disputar".
+    * Segundo 劉洪濤, 爭 seria aqui a forma original de 耕 (veja "Na literatura").
 * O nome ⿰井爭 só descreve a forma impressa; não o encontramos no Unicode.
 
 ### Formas antigas
@@ -35,7 +39,19 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 井 desenha a armação de madeira do poço (segue 徐中舒); também é a forma original de 阱 ("a armadilha") e de 刑/型 ("a lei, o molde"). O [[CUHK Lexis]] lembra que o Zhouyi de Xangai escreve o nome do [[Hex48]] (井) como 汬.
     * 耕 é 耒 (o arado) com 井 dando o som.
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.66-67 do livro (p.70-71 do PDF):
+
+* Os editores: 井 com o som de 爭; é também 靜, lido 耕 ("arar"). A parte de baixo da tira 20 está quebrada; o texto que falta (餘…) foi completado com o texto recebido.
+* 周鳳五 (1999-01): pelas formas de 爭, 靜 e 耕 nas tiras de Guodian, 爭 e 靜 têm 耕 como parte que dá o som.
+* 季旭昇 (2005-10): ⿰井爭 é 靜 abreviado.
+* 劉洪濤 (2010-04-09): é uma variante de 靜 feita acrescentando 井 (o som) a 爭; 爭 é a forma original de 耕; 靜 (爭 + 青, com 青 que tem 井 dando o som) é uma variante de 耕, e o sentido original é "arar".
+* 侯乃峰 (2017-08): a parte que os editores leem 爭 tem 井 e 耒 (o arado); lê 耕.
+* Os organizadores: a análise de 劉洪濤 pode ser considerada.
+
 ## Interpretações
+* (劉洪濤) 爭 já é "arar": duas mãos que puxam o arado; 井 dá o som.
+* (侯乃峰) A parte direita tem 耒, o arado.
 * (Editores) 井 com o som de 爭; o mesmo que 靜; lido 耕, "arar".
 * ([[CUHK Lexis]], segundo 劉洪濤) O próprio 爭 desenhava o arado puxado por duas mãos, e 靜 era o "arar": ⿰井爭 junta o 井 que dá o som de 耕 e o 爭 que desenha a lavoura.
 * *(Interpretação nossa, a verificar)* Junto do poço (井), as mãos no arado (爭): a terra lavrada ao lado da água. A linha fala de colher sem ter arado; o desenho mostra justamente o trabalho que se deixa de fazer.

@@ -17,6 +17,9 @@ No [[Hex62L6]] (是謂災眚, "isso se chama desgraça e falta"), onde o texto r
 * Na nota ([[Shangbo III]], p.216 do PDF): é a forma antiga de 災; o 《說文》 (火部) diz que a forma antiga (古文) de 烖 (= 災) "tem 才".
 * 才 dá o som (cái / zāi).
 * [[Unearthing the Changes]] escreve este caractere e o seguinte com caracteres próprios, da área de uso privado do Unicode: U+EA81 ([[]], a mesma forma) e U+EA6F ([[]], veja [[⿰礻青-sh]]).
+* **Composição:** ⿱才火
+    * 才: um broto que rompe o chão (ou uma estaca): dá o som.
+    * 火: o fogo, as chamas.
 * O Manuscrito de Mawangdui tem 兹 aqui (是謂兹省).
 * O nome ⿱才火 só descreve a forma impressa; não o encontramos no Unicode.
 
@@ -34,6 +37,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nas tiras e na seda, "desgraça" também se escreve 𥘔 (示 com 才): "天乃降𥘔" (上博 《三德》); "非必為𥘔" (Mawangdui, 《經法》).
     * 才 seria uma estaca de madeira (o mesmo caractere que 弋, segue 陳劍); emprestado para 在 ("estar em"). **Já nos ossos, 才 é usado por 災**: "王其狩，亡才", "o rei vai caçar: sem desgraça" (屯南 1128). O [[Shuowen Jiezi]] vê em 才 a planta que brota da terra.
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.67 do livro (p.71 do PDF): Mawangdui tem 兹 no [[Hex25L3]]; 劉寶俊 (2015-03): esta forma é o caractere próprio para "desastre pelo fogo" (incêndio).
+
 ## Interpretações
+* (劉寶俊) O desastre pelo fogo, o incêndio.
 * (Editores) Forma antiga de 災.
 * *(Interpretação nossa, a verificar)* O fogo (火) é a imagem da desgraça que vem de fora, o incêndio; 災 também se escreve 灾 (fogo sob o teto, a casa queimando). O pássaro que voa alto demais (飛鳥) e cai na rede é a desgraça desta linha.

@@ -16,6 +16,10 @@ No [[Hex25L2]] (不耕穫, "colher sem ter arado"), o Manuscrito de Xangai escre
 
 * O 穫 moderno tem 蒦 à direita; o manuscrito tem 隻, que os editores explicam (no [[Hex17L4]]) como a forma original de 獲, "capturar" (ver [[⿱隹𠬪-sh]]).
 * Na mesma linha, o manuscrito tem 不[[⿰井爭-sh]]而穫, onde o texto recebido tem 不耕穫; os editores leem ⿰井爭 como 耕 ("arar").
+* **Composição:** ⿰禾隻
+    * 禾: a espiga de grão, curvada no alto do pé.
+    * 隻 (⿱隹又): a mão (又) que pega o pássaro (隹): "capturar".
+    * A colheita do grão como uma captura.
 * O caractere não existe no Unicode. Mawangdui e o texto recebido têm 穫 (Mawangdui escreve 不耕穫).
 
 ### Formas antigas
@@ -29,6 +33,14 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 隻 é a mão (又) que segura um pássaro (隹): "capturar", a forma original de 獲. O sentido "um (pássaro)" do [[Shuowen Jiezi]] é emprestado.
     * 穫: nos bronzes dos Reinos Combatentes, 禾 com 戈 (a alabarda): cortar o cereal (segue 董珊 e 陳劍); no selo, 禾 com 蒦 dando o som. **O [[CUHK Lexis]] cita esta tira (tira 20, "不⿰井爭（耕）而穫")**.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.66-67 do livro (p.70-71 do PDF), sobre o [[Hex25L2]]:
+
+* Os editores: é 穫 ("colher"). 不畜之 [餘]: o texto de Mawangdui e o recebido têm 不菑畬 ("não lavrar o campo novo"). 畜 seria "criar animais".
+* 廖名春 (2004-04-16): o texto de Han tem 不耕獲; 不畜之 deve ser seguido por 餘 ("o que sobra"): 不菑餘 = 不畜之餘, "colher sem plantar, ter sobra sem criar".
+* 鄭萬耕 (2005-02): 畜 = 蓄, "guardar".
+* 陳劍 (2005-12): 畜 tinha nas cópias antigas 茲 ou 玆 em cima, que foi lido como o som e virou 菑; os organizadores acham isso aceitável. 李零 (2006-04): 畜 é erro por 畬. 徐在國 (recente): 畜 = 穡, "colher o grão".
 
 ## Interpretações
 * (Editores) É 穫, "colher".
