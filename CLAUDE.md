@@ -323,6 +323,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex45L1: 斛 = 握 and 芺 = 笑 (林志鵬, following 聞一多).
 * Hex47L6: the damaged character after 㓷 (written �): 袁瑩 (2008, in the 集釋) reads it as 帶; check on the photo whether its traces fit.
 * Hex56L2: our 㳄 (after 褱丌): the 集釋 compilers say the right side is unclear and that it may be the ⿰氵夃 of strip 9 (Hex08L1), read 盈; on the photo (strip 53, piece 4) only the water on the left is clear.
+* Hex64L1: the damaged first character of strip 58 (our …閵): the editors read 閵 (Mawangdui's form), 陳劍, 李零 and the 集釋 compilers read 利 (the end of 无攸利). On the photo only some horizontal strokes and a curve survive; it could be the bottom of 隹 or of 利. Kept 閵.
 * Hex64L2: unk-曳-sh, the 集釋 readings (逸, the hare on top and water below) to be checked on the photo.
 * Hex03L3 (mw): unk-吝-mw, no literature found yet.
 * Hex52L2: 陵-sh, no photo crop yet. Hex52L3: 瞙 vs Shaughnessy's EB06 (目 beside 堇); 徐在國 (in the 集釋) also reads 目 with 堇 (lido 限). Hex52L3: 同-sh, the editors' 同 (supported by the 民之父母 form) vs 㕣 / 𠔉 / 合 (several scholars).

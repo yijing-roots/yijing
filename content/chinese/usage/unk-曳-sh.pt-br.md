@@ -15,6 +15,12 @@ No [[Hex64L2]] (曳其輪, "puxa as suas rodas"), onde o texto recebido tem 曳 
   ![Transcrito](/chinese/pict/unk-曳-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.218 do PDF) dizem: "o caractere ainda precisa ser estudado (字待考); pelo manuscrito de seda e pelo texto recebido, pode ser lido como 抴 ou 曳". Citam o 《集韻》 (抴 = "puxar") e o 《左傳》 (僖公二十八年: 使輿曳柴而偽遁, "fez as carroças arrastarem lenha e fingiu fugir").
+* **Composição** (incerta; cada estudioso a analisa de um modo):
+    * Na forma impressa: 厂 (um rochedo, ou uma linha que cobre) por fora; dentro, algo como 日 sobre 氺 (a água).
+    * Segundo 李零: em cima, 兔 (a lebre) com 肉 (a carne), a mesma parte que está em 逸 ("fugir", a lebre que escapa).
+    * Segundo 何琳儀 e 程燕: completando as partes gastas, à esquerda há 爿 (a cama de lado), e a forma bate com o 古文 de 逸 nas pedras dos três estilos (三體石經).
+    * Segundo 黃人二: tem 月, que dá o som.
+    * Segundo 徐在國 (2013): 水 (a água) com 㲋 (um animal parecido com a lebre) abreviado dando o som.
 * O Manuscrito de Mawangdui tem 抴 aqui e no [[Hex63L1]] (抴亓綸); o texto recebido tem 曳 nos dois.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB16 ([[]]).
 * Na foto, a parte de baixo tem traços curtos que lembram 氺 ou 糸; a parte de cima está gasta.
