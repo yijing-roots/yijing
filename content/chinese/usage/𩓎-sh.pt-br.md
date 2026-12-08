@@ -15,6 +15,9 @@ No [[Hex16L4]] (勿疑, "não duvide"), onde o texto recebido tem 疑 ("dúvida"
   ![Transcrito](/chinese/pict/𩓎-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.161 do PDF): "tem 頁, com 矣 dando o som; não está no 《說文》; lê-se 疑". Leem também o 毋 anterior como 勿 ("não").
+* **Composição:** ⿰矣頁
+    * 矣: 厶 sobre 矢 (a flecha); no 說文, uma partícula final.
+    * 頁: a cabeça grande de uma pessoa ajoelhada.
 * O Manuscrito de Mawangdui tem outro caractere aqui (勿[[⿰𠤕子-mw]]); o texto recebido, 疑.
 * 𩓎 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
@@ -27,7 +30,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 頁 (a cabeça): veja as formas antigas em [[⿱𦣻九-sh]] (nos ossos e bronzes, uma pessoa ajoelhada com a cabeça grande).
 * 疑: veja as formas antigas em [[⿰𠤕子-mw]] (nos ossos, uma pessoa de pé, com um bastão, olhando para os lados sem saber para onde ir).
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.50 do livro (p.54 do PDF): os editores leem 疑 ("duvidar"; 頁 com 矣 dando o som) e 毋 = 勿. 廖名春 (2000-03): Mawangdui tem 疑 sem 止; 𩓎 é uma forma variante de 疑, com 頁, a cabeça da pessoa, no lugar de 子.
+
 ## Interpretações
+* (廖名春) Variante de 疑, com 頁 (a cabeça) no lugar de 子: a dúvida que está na cabeça.
 * (Editores) 疑, "duvidar", pelo som (矣 / 疑).
 * *(Interpretação nossa, a verificar)* O 疑 dos ossos oraculares já é uma pessoa que vira a cabeça, sem saber para onde ir (veja [[⿰𠤕子-mw]]); em 𩓎, essa cabeça é o próprio 頁.
 * *(Interpretação nossa, a verificar)* Com 頁, a cabeça: a dúvida como coisa da cabeça, o pensamento que hesita.

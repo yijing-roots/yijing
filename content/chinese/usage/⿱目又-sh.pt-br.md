@@ -14,6 +14,10 @@ No [[Hex40L2]], onde o texto recebido tem 得黃矢 ("obter a flecha amarela"), 
 
   ![Transcrito](/chinese/pict/⿱目又-sh-transcr-wbg.png) — [[Shangbo III]] \[p.190 do PDF]
 
+* **Composição:** ⿱目又
+    * 目: o olho.
+    * 又: a mão.
+    * O 得 antigo é a mão (又) que pega uma concha (貝), o dinheiro: "obter". Aqui, o 貝 está escrito como 目; nas tiras de Chu, 貝 e 目 se confundem com frequência.
 * Na nota da linha, os editores não comentam o caractere; na transcrição o leem 得 ([[Shangbo III]], p.190 do PDF).
 * [[Unearthing the Changes]] transcreve 𠭁 (⿱貝又), com 貝 (concha) em vez de 目 (olho).
 * Aparece em: [[Hex16L4]], [[Hex17L3]], [[Hex25L3]], [[Hex40L2]], [[Hex48]] e [[Hex56L2]]. Nos três primeiros, a nossa transcrição tinha antes 𠭁 (a forma de Shaughnessy); os editores imprimem ⿱目又 em todos (p.30, p.32 e p.169 do PDF).

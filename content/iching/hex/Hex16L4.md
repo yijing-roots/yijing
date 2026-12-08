@@ -10,7 +10,7 @@ zhouyi: # judgement
       勿疑。
       朋盍簪。
     mw: 九四[[允-mw]]餘大有得勿[[⿰𠤕子-mw]]傰甲讒乚
-    sh: 九四猷[[⿸余彡-sh]]大又[[⿱目又-sh]]毋[[𩓎-sh]][[𰉼-sh]]欲[[⿱啇土-sh]]
+    sh: 九四猷[[⿸余彡-sh]]大又[[⿱目又-sh]]毋[[𩓎-sh]][[𰉼-sh]][[㰦-sh]][[⿱啇土-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

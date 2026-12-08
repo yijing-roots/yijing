@@ -231,8 +231,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 余 → [[⿸余彡-sh]]
 * [[Hex16L4]]
     * Shaughnessy: 九四猷余大又𠭁毋𩓎[[𰉼-sh]]㰦[[⿱啇土-sh]]
-    * Nosso: 九四猷[[⿸余彡-sh]]大又[[⿱目又-sh]]毋[[𩓎-sh]][[𰉼-sh]]欲[[⿱啇土-sh]]
-    * Diferenças: 余 → [[⿸余彡-sh]]; 𠭁 → [[⿱目又-sh]]; 㰦 → 欲
+    * Nosso: 九四猷[[⿸余彡-sh]]大又[[⿱目又-sh]]毋[[𩓎-sh]][[𰉼-sh]][[㰦-sh]][[⿱啇土-sh]]
+    * Diferenças: 余 → [[⿸余彡-sh]]; 𠭁 → [[⿱目又-sh]]
 * [[Hex16L5]]
     * Shaughnessy: 六五貞疾[[𠄨-sh]]不死
     * Nosso: 六五貞疾[[𠄨-sh]]不死
@@ -912,8 +912,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 其 → 丌; 其凥 → 丌尻
 * [[Hex59L6]]
     * Shaughnessy: 上九[[⿰睿爰-sh]]其血㰦易出[[sh-solid-red-inner-black]]
-    * Nosso: 上九[[⿰睿爰-sh]]丌血欲易出[[sh-solid-red-inner-black]]
-    * Diferenças: 其 → 丌; 㰦 → 欲
+    * Nosso: 上九[[⿰睿爰-sh]]丌血[[㰦-sh]]易出[[sh-solid-red-inner-black]]
+    * Diferenças: 其 → 丌
 
 ## [[Hex62]]
 

@@ -14,6 +14,9 @@ No [[Hex16L2]], onde o texto recebido tem 介 (介于石), o Manuscrito de Xanga
 
   ![Transcrito](/chinese/pict/⿰矢介-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿰矢介
+    * 矢: a flecha, com a ponta, a haste e as penas.
+    * 介: uma pessoa (人) com traços dos dois lados: a armadura de placas que cobre o corpo; daí "separar, entre, firme".
 * A nota dos editores (p.160 do PDF): o caractere "vem de 矢 e de 介, e não está no [[Shuowen Jiezi]]"; o Manuscrito de Mawangdui tem 疥 e o texto recebido, 介; "lê-se 介". Citam o 經典釋文 ("介: o 古文 o escreve 砎", com 石, a pedra) e o 類篇 ("砎: duro; também se escreve com 界. 砎: outro sentido, moer"). Explicam 介於石 como duas pedras que se esfregam e batem e soltam fogo, e como manter a integridade, firme como a pedra.
 * Na foto, o 矢 à esquerda (a ponta em cima, a haste com a travessa) e o 介 à direita (o 人 em cima e os dois traços verticais) são claros.
 * O caractere não está no Unicode. [[Unearthing the Changes]] o escreve com o código U+EA7C, da área de uso privado do Unicode, com a mesma forma; a imagem usada no texto é a dele.
@@ -37,7 +40,17 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, 介 também quer dizer "secundário" (多介父, "os vários tios de ramo colateral"); nas tiras dos Reinos Combatentes, "um" (一介, "uma pessoa").
     * Sobre esta linha: ⿰矢介 escreve o 介 de "íntegro, reto como a pedra": manter a integridade como uma pedra; num só dia deixar o mal e corrigir-se, e por isso a firmeza traz sorte (segue 季旭昇).
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.48 do livro (p.52 do PDF):
+
+* Os editores: 矢 e 介; Mawangdui 疥, o texto recebido 介. O 經典釋文 dá 砎 como 古文 de 介; o 類篇: "砎 é duro". 介于石: "duas pedras que se esfregam e dão fogo": firme na conduta como a pedra.
+* 廖名春 (2000-03): forma mais complexa de 介, com 矢 acrescentado para dar o sentido (o 廣雅: "矢 é reto"). Em 2004 (05-08): "ser firme como a pedra, mas não por muito tempo".
+* 丁四新 (2011-04): 于 vale 如, "como".
+* 蔡飛舟 (2013-06): o sentido original seria "a armadura atingida por flecha"; 石 seria uma arma de pedra da guerra antiga: "ferido por uma pedra, não chega ao fim do dia".
+
 ## Interpretações
+* (廖名春) 介 com 矢 ("reto") acrescentado: a firmeza reta, como a pedra.
+* (蔡飛舟) A armadura (介) atingida pela flecha (矢): ferido pela pedra.
 * (Editores; [[CUHK Lexis]], seguindo 季旭昇) 介, "íntegro, firme", lido com o 介 do texto recebido.
 * (Editores, citando o 經典釋文 e o 類篇) a forma 砎 (com a pedra) liga o caractere a "duro" e a "moer": duas pedras que se batem.
 * *(Interpretação nossa, a verificar)* O 矢 pode estar ali pelo som (矢 e 介 não soam parecido, então isso é pouco provável) ou pelo sentido: a flecha é reta, e a flecha é uma imagem antiga da retidão (論語, 衛靈公: "直哉史魚！邦有道，如矢；邦無道，如矢", "Que reto é 史魚! Quando o Estado segue o caminho, ele é como uma flecha; quando não segue, é como uma flecha"). Assim ⿰矢介 seria o 介 de "reto, íntegro", e não o de "entre" ou "armadura".

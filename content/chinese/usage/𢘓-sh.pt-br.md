@@ -20,6 +20,9 @@ Onde o texto recebido tem 悔 ("arrependimento", em 悔亡 "o arrependimento des
 
   ![Transcrito](/chinese/pict/𢘓-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿱母心
+    * 母: a mulher ajoelhada (女), com dois pontos no peito (os seios): a mãe.
+    * 心: o coração.
 * Aparece em: [[Hex16L3]] (duas vezes), [[Hex24L5]], [[Hex31L4]], [[Hex31L5]], [[Hex32L2]], [[Hex38L1]], [[Hex38L5]], [[Hex43L4]], [[Hex47L6]], [[Hex52L5]], [[Hex59L1]] e [[Hex59L2]].
 * O Manuscrito de Mawangdui também escreve o coração embaixo (veja [[悔-mw]]).
 * 母, 每 e 悔 têm sons próximos (mǔ / měi / huǐ, do mesmo grupo antigo). 𢘓 está no Unicode, mas nenhuma das fontes que usamos o desenha.
@@ -41,6 +44,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 每 é 女 com um grampo (笄) no cabelo: a mulher já casada (as moças recebiam o grampo aos 15 anos e se casavam aos 20); 孫雲鶴 achava que 每 é uma variante de 母.
     * Nos ossos oraculares, 每 é usado como 母 e **também é lido 悔, "arrependimento" (悔吝)**. Nos bronzes, é lido 敏 ("rápido, diligente").
     * 悔 é 心 (o coração) com o som de 每; o sentido original é "arrepender-se". O [[CUHK Lexis]] lembra que no Yijing 悔 é também uma desgraça ("小有悔", [[Hex18L3]]), e que no 書．洪範 o trigrama de cima de um hexagrama se chama 悔 (o de baixo, 貞).
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.48-49 do livro (p.52-53 do PDF), sobre o [[Hex16L3]]: os editores leem 𢘓 como 悔 (Fuyang tem 𢘓 com 卜, Mawangdui 𢘓). 廖名春 (2000-03): a forma de Fuyang, com 卜 no lugar de 心, seria um caractere feito pelos adivinhos para o 周易. 廖名春 (2004-05-08) lê: 訶豫，悔；遲，又悔, "alegria descuidada traz arrependimento; demorar traz mais arrependimento".
 
 ## Interpretações
 * (Editores) 悔, "arrependimento", com 母 dando o som.

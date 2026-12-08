@@ -15,6 +15,9 @@ No [[Hex16L4]] (勿疑，朋盍簪, "não duvides: os amigos se juntam"), onde o
   ![Transcrito](/chinese/pict/𰉼-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * A nota dos editores (p.161 do PDF): o caractere "é intercambiável com 朋"; no 書·益稷, "朋淫于家", e o [[Shuowen Jiezi]] (na parte de 土) cita esse 朋 escrito 堋 (土 ao lado de 朋). Eles leem a frase 𰉼欲⿱啇土 como 朋盍簪: "os companheiros se juntam e seguem".
+* **Composição:** ⿱朋土
+    * 朋: dois colares de conchas lado a lado (o dinheiro antigo, contado em pares): "par, companheiro".
+    * 土: um monte de terra sobre o chão.
 * O Manuscrito de Mawangdui tem 傰 (人 ao lado de 朋), e o texto recebido tem 朋.
 * 𰉼 está no Unicode (U+3027C), mas nenhuma das fontes que usamos o desenha. [[Unearthing the Changes]] o escreve com o código U+EA7D, da área de uso privado do Unicode (a mesma forma, que usamos aqui como imagem).
 
@@ -30,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e nos bronzes, 朋 são dois fios de conchas (貝) amarrados. Na dinastia Shang, jade e conchas serviam de moeda, enfiados em fios: dois fios de jade são um 玨, dois fios de conchas são um 朋 (segue 王國維).
     * 堋 tem 土 e 朋 indicando o som; para o [[Shuowen Jiezi]], é "baixar o caixão na cova".
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.50-55 do livro (p.54-59 do PDF): os editores transcrevem 堋, lido 朋; Mawangdui 傰. Os organizadores notam que o caractere pode ser transcrito 𰉼 (朋 sobre 土). 蔡飛舟 (2013-06): 傰甲讒 de Mawangdui = 朋合速, "os amigos se juntam depressa".
 
 ## Interpretações
 * (Editores) 朋, "companheiro, amigo".
