@@ -307,6 +307,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex08: ⿱穴𬐘-sh (穴 or 宀 on top).
 * Hex16L4: ⿱啇土-sh (badly faded).
 * Hex23L1, Hex23L2 (mw): 蔕-mw, 蔕 or ⿰苜戈.
+* Hex16L6: 杲-sh: the photo's top is a half-black disc, not 日; the 讀本 and the 集釋 transcribe 榠 (木 + 冥). Decide whether to keep the editors' 杲 or write 榠, or compose an svg of the photo's form.
 * Hex24L5: 𦎫-sh (one photo from the damaged top of the strip).
 * Hex26: ⿰土竺-sh vs Shaughnessy's EA45 (土 underneath); the photo seems to agree with Shaughnessy.
 * Hex27L1: 𢭃-mw (the right part does not clearly look like 豆).
@@ -370,6 +371,7 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * The 讀本 ([[Shangbo Duben III]]) as a second source (from 2026-12-08): its 〈周易〉隸定及摹字 (季旭昇's hand tracings of every character, book pp.293-313) is used to check the doubtful forms. "陳惠玲 (2005-10, p.N)" in the 集釋 is page N of this book; all such mentions now link it. Decisions:
         * ⿰礻青-sh renamed ⿱青示-sh (Hex06L2, Hex25, Hex25L6, Hex62L6): both photos have 青 over 示, and so does the 讀本 tracing (its transcription keeps the editors' ⿰礻青). Inline image: our svg. Shaughnessy's EA6F (示 on the right) differs.
         * ⿰貝畐-sh renamed ⿱畐貝-sh (Hex15L5): the enlarged photo is one stacked form (畐 over the legs of 貝), and the 讀本 tracing stacks it too. Our svg.
+        * New page 杲-sh (Hex16L6, read 冥), linked from the sh value: the photo has 木 with a half-black disc on top (not 日); the 讀本 and the 集釋 transcribe 榠. The transcription keeps the editors' 杲 (no Unicode for the photo's form; see To check). Its inline image is the 讀本 tracing.
         * Hex16L4 ⿱啇土-sh: the 讀本 reads 疌 (劉樂賢), with its own question mark; its notes added.
         * Hex06L4: the photo (strip 5, now on ⿺辶复-sh) has the editors' 复, not Shaughnessy's 幺 (EA74); the 讀本 agrees. Settled.
         * Hex04L6: the 讀本 transcribes 墼 (土 under the left part); kept 毄, added to To check.
