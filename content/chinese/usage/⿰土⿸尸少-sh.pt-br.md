@@ -24,6 +24,8 @@ onde o texto recebido e o Manuscrito de Mawangdui têm 沙 (areia).
 * 沙 hoje é 氵 (água) + 少. Aqui, no lugar da água, aparece 土 (terra). O componente 少 (pouco, pequeno) é o mesmo, e é ele que dá o som (shǎo ~ shā).
 * O 《周易正義》 de 孔穎達 explica o 沙 da linha: 「沙是水傍之地，去水漸近」 — "a areia é o terreno ao lado da água, já próximo dela".
 
+* (Observação nossa sobre a foto, 2026-12-07) Na foto da tira, vê-se 土 embaixo à esquerda, um traço longo e curvo que desce da parte de cima (o 尸) e, à direita, quatro ou cinco traços curtos paralelos. Esses traços paralelos lembram os pelos (毛) do 尾 de Chu (veja o 尾 de 曾侯乙 acima) mais do que o 少 de Chu (小 com um traço inclinado). A foto é pequena demais para decidir; por isso o nosso sh2 continua com a forma dos editores, ⿰土⿸尸少.
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
@@ -31,6 +33,8 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 沙:
     * Ossos oraculares (dinastia Shang, grupo 無名組, c. 1150-1100 AEC), a água com grãos: ![ossos oraculares](/chinese/pict/hist/沙-645_4_0-wbg.png) — [[Zi Tools]] 645_4_0.
     * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/沙-1515_0_0-wbg.png) — [[Zi Tools]] 1515_0_0.
+* 尾:
+    * Tiras de bambu de Chu (曾侯乙墓, túmulo de c. 433 AEC), 尸 com os pelos do rabo (毛) em traços paralelos: ![tiras de Chu](/chinese/pict/hist/尾-781_4_0-wbg.png) — [[Zi Tools]] 781_4_0.
 * 少:
     * Ossos oraculares (dinastia Shang, grupo 歷組; a data desse grupo é discutida, c. 1200-1100 AEC), quatro pontinhos: ![ossos oraculares](/chinese/pict/hist/少-57_1_2-wbg.png) — [[Zi Tools]] 57_1_2.
 * Segundo o [[CUHK Lexis]]:
