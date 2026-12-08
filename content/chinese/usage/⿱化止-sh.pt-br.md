@@ -25,6 +25,10 @@ No [[Hex62L6]] (弗遇過之, "não o encontra, passa além dele"), onde o texto
 * 化 e 過 têm sons próximos (huà / guò).
 * O nome ⿱化止 só descreve a forma impressa; não o encontramos no Unicode.
 
+* O [[Shangbo Duben III]] transcreve como os editores (化 sobre 止), e a cópia à mão (摹字, de 季旭昇) também tem 化 sobre 止:
+
+  ![Cópia à mão](/chinese/pict/⿱化止-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.293 do livro, tira 56]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 

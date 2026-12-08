@@ -22,6 +22,12 @@ No [[Hex59L1]] (用拯馬壯，吉, no texto recebido), onde o texto recebido te
 * O Manuscrito de Mawangdui tem 撜; o texto recebido, 拯 (com 用 antes, que Mawangdui e o manuscrito não têm).
 * ⿰升攵 não existe no Unicode.
 
+* O [[Shangbo Duben III]] não transcreve: reproduz a forma da tira. A cópia à mão (摹字, de 季旭昇) desenha a parte esquerda como uma volta em cima com traços embaixo, mais parecida com 糸 (o fio) do que com 升; à direita, 攵:
+
+  ![Cópia à mão](/chinese/pict/⿰升攵-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.294 do livro, tira 54]
+
+  **A conferir** (quando a linha for traduzida): a parte esquerda, 升 (a nossa leitura da foto, com 徐在國 e outros) ou outra forma (陳惠玲, abaixo: nem 升 nem 丞; a cópia à mão parece 糸).
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
 
@@ -43,6 +49,10 @@ Segundo o [[Shangbo Jishi III]], p.142 do livro (p.146 do PDF), sobre o [[Hex59L
 * 李守奎, 曲冰 e 孫偉龍 (2007-12, p.823, 833): transcrevem com 升 e 攵.
 * 謝向榮 (2009-12-07): transcreve com 升, 攴 e 止; variante de 抍; 拯 devia ser 抍, "levantar, erguer" (承上); o julgamento fala do rei que vai ao templo dos antepassados (王假有廟), e no sacrifício convém oferecer um cavalo forte.
 * Os organizadores: a parte esquerda é a mesma do canto de cima à direita do 陞 das tiras 33 e 48; 李守奎 e outros (2007-12, p.406) a transcrevem de outro modo; os dois traços de cima abreviam os três traços de cima de um caractere do 采風曲目 (vol. 4, tira 3); pode-se transcrever ⿰升攵, ou ler 拯.
+
+Segundo o [[Shangbo Duben III]], p.158:
+
+* 陳惠玲: os editores transcrevem 拯, como o texto recebido; 徐在國 transcreve 抍. Mas a parte direita é 攴, e a parte esquerda não se parece nem com 丞 nem com 升; a forma da tira está borrada, e o caractere fica em dúvida (存疑待考).
 
 ## Interpretações
 * (Editores) 拯, "levantar, socorrer": "socorrer com um cavalo forte".

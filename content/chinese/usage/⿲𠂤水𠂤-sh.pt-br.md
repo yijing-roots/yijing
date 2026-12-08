@@ -22,6 +22,10 @@ No [[Hex53L1]] (鴻漸于干, "o ganso selvagem avança até a margem"), onde o 
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, de forma parecida (水 entre dois 阝): U+EB0B ([[]]).
 * O nome ⿲𠂤水𠂤 só descreve a forma impressa; não existe no Unicode.
 
+* O [[Shangbo Duben III]] transcreve uma forma com 水 entre dois 𠂤, e a cópia à mão (摹字, de 季旭昇) é:
+
+  ![Cópia à mão](/chinese/pict/⿲𠂤水𠂤-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.296 do livro, tira 50]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 

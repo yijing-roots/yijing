@@ -30,6 +30,10 @@ Onde o texto recebido tem 敦 ("espesso, generoso, firme"), o Manuscrito de Xang
 * O Manuscrito de Mawangdui e o texto recebido têm 敦. No 《說文》, 敦 é 攴 com 𦎫 dando o som.
 * 𦎫 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+* O [[Shangbo Duben III]] transcreve 𦎫, e a cópia à mão (摹字, de 季旭昇) desta ocorrência (no alto danificado da tira 19) é:
+
+  ![Cópia à mão](/chinese/pict/𦎫-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.307 do livro, tira 19]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 

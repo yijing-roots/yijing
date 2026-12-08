@@ -326,10 +326,10 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex03L3 (mw): unk-吝-mw, no literature found yet.
 * Hex52L2: 陵-sh, no photo crop yet. Hex52L3: 同-sh, the editors' 同 (supported by the 民之父母 form) vs 㕣 / 𠔉 / 合 (several scholars).
 * Hex53L1: ⿲𠂤水𠂤-sh vs EB0B.
-* Hex55L4: 斗 vs Shaughnessy's EB0E (something on the left). In the 集釋: 何琳儀 sees 主 written inside the dipper (an added sound element), 李零 compares it with the 斗 of the 曾侯乙 lacquer box (土 inside 斗), 曹錦炎 transcribes 抖. The 集釋 also marks a lost character between 日中 and 見; on the photo (strip 51, piece 3) the spacing of the characters is regular and no gap is visible (our check, 2026-12-08).
-* Hex59L1: now ⿰升攵-sh (the photo shows 升 + 攵; the editors print only their reading 拯); Shaughnessy's EB12 (like 整) matches 李零's reading 敕 = 整. Whether there is a 止 under 升 (謝向榮) is not clear on the photo.
+* Hex55L4: 斗 vs Shaughnessy's EB0E (something on the left). The 讀本 tracing also has a small form on the left of 斗 (no page for 斗). In the 集釋: 何琳儀 sees 主 written inside the dipper (an added sound element), 李零 compares it with the 斗 of the 曾侯乙 lacquer box (土 inside 斗), 曹錦炎 transcribes 抖. The 集釋 also marks a lost character between 日中 and 見; on the photo (strip 51, piece 3) the spacing of the characters is regular and no gap is visible (our check, 2026-12-08).
+* Hex59L1: now ⿰升攵-sh (the photo shows 升 + 攵; the editors print only their reading 拯); Shaughnessy's EB12 (like 整) matches 李零's reading 敕 = 整. Whether there is a 止 under 升 (謝向榮) is not clear on the photo. 陳惠玲 (讀本 p.158) says the left part is like neither 丞 nor 升 (blurred; 存疑), and the 讀本 tracing draws it like 糸.
 * Hex59L4: the 集釋 marks a lost character after the last 渙 of strip 54 (渙【54】☐丌丘); on the photo the rest of the strip after 渙 is blank with faint marks; the editors and the 讀本 print nothing. Not changed.
-* Hex62L6: ⿱化止-sh vs EB14 (like 湯).
+* Hex62L6: ⿱化止-sh vs EB14 (like 湯). The 讀本 transcription and tracing have 化 over 止, as the editors.
 * Hex63L4: 䋈-sh vs EB15.
 
 ## Pending review by the user
