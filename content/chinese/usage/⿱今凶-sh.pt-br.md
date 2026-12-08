@@ -14,6 +14,9 @@ No [[Hex07L5]], no [[Hex08L5]], no [[Hex32L4]] (田无禽, "na caçada, não há
 
   ![Transcrito](/chinese/pict/⿱今凶-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿱今凶
+    * 今: uma tampa (ou uma boca virada para baixo) sobre um traço: "agora"; aqui dá o som (禽 qín, 今 jīn).
+    * 凶: um buraco (凵) com um X dentro. Para o [[Shuowen Jiezi]], a terra cavada com algo que cai dentro: a armadilha. Para os organizadores do [[Shangbo Jishi III]], é o que sobra do desenho antigo de 禽: uma rede de caçar pássaros com cabo.
 * O caractere não existe no Unicode; ⿱今凶 descreve a forma impressa, que a foto confirma. [[Unearthing the Changes]] usa um caractere da área privada com a mesma estrutura.
 * Na nota da linha, os editores comentam "esforço sem resultado" (意勞而無獲) e citam o 《象》: "久非其位，安得禽也？" ("muito tempo fora do seu lugar, como obter a presa?") ([[Shangbo III]], p.179 do PDF).
 * O 禽 moderno é 今 + 凶 + 禸; o manuscrito não tem o 禸 de baixo.
@@ -42,7 +45,17 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 * [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Concorda com os editores: é 禽, com 凶 (o sentido) e 今 (o som); o 凶 seria o fosso usado como armadilha.
 
+* Segundo o [[Shangbo Jishi III]], p.38 do livro (p.42 do PDF):
+    * Os editores: tem 今 e 凶; é 禽.
+    * 廖名春 (2004-04-16): é 禽 abreviado; o 凶 é 畢 (a rede de caça) abreviado. 王弼 e 孔穎達 leem 田有禽 como "há bichos no campo"; 荀爽 e outros, como "a caça apanha presa". Como o hexagrama fala de exército, e a caça era um treino de guerra, a segunda leitura é a certa.
+    * 陳惠玲 (2005-10): segundo 季旭昇 (《說文新證》), o 凶 debaixo de 今 é 罕 (outra rede) abreviado.
+    * [[Lin Zhipeng 2007]]: veja acima.
+    * 何琳儀 (2007-11): o 凶 é um segundo elemento de som.
+    * 丁四新 (2011-04, p.24): o manuscrito de Han tem 田有禽.
+    * Os organizadores: o 凶 é o desenho antigo de 禽 abreviado (a rede de pássaros com cabo), e 今 dá o som.
+
 ## Interpretações
+* (廖名春, 季旭昇, os organizadores do [[Shangbo Jishi III]]) O 凶 é uma rede de caça (畢, 罕) abreviada; 今 dá o som.
 * (Editores) É uma forma de 禽, com 今 dando o som.
 * ([[CUHK Lexis]]) Nas formas antigas, 禽 é o desenho de uma rede de caça com cabo, e 今 foi acrescentado para o som; 擒 ("capturar") vem dele. Para 林沄, é também a forma original de 畢 ("rede de caça").
 * *(Interpretação nossa, a verificar)* O ⿱今凶 de Xangai guarda o 今 e a rede (凶: a caixa com o X da malha), mas não o cabo, que nos bronzes fica embaixo e depois virou o 禸 do 禽 moderno.

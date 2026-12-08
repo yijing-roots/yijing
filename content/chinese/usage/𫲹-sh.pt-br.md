@@ -14,6 +14,9 @@ No [[Hex07L2]] (在師中吉, "estar no meio do exército: favorável"), onde o 
 
   ![Transcrito](/chinese/pict/𫲹-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿱宀中
+    * 宀: o teto de uma casa.
+    * 中: um mastro com bandeiras que atravessa um círculo (ou um quadrado) pelo meio: o centro, o lugar onde se fincava a bandeira para reunir a gente.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA4F ([[]]).
 * O Manuscrito de Mawangdui e o texto recebido têm 中.
 * 𫲹 está no Unicode, mas nenhuma das fontes que usamos o desenha.
@@ -29,6 +32,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos, uma das formas de 中 é uma haste comprida com fitas em cima e embaixo: um instrumento para ver a direção do vento. Fincado no centro das marcas das quatro direções, deu o sentido de "centro" (segue 黃德寬 e 裘錫圭; as fitas embaixo mostram que não é uma bandeira, cujas fitas ficam só em cima).
     * Outra forma dos ossos é uma linha com um círculo no meio, que marca simplesmente "o meio"; as duas eram, na origem, caracteres diferentes.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.36 do livro (p.40 do PDF): sobre este caractere só há a leitura dos editores (中). 丁四新 (2011-04, p.22) nota que 才 está no lugar de 在 e que 吉 fecha a frase (在師中，吉).
 
 ## Interpretações
 * (Editores) 中, "meio".

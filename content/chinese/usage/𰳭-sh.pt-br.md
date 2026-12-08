@@ -15,6 +15,10 @@ No [[Hex07L5]] (長子帥師, "o filho mais velho comanda o exército"), onde o 
   ![Transcrito](/chinese/pict/𰳭-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * A nota dos editores (p.151 do PDF): o caractere "é o caractere 䢦" (辶 com 率). Citam o 玉篇 ("䢦: guiar à frente; separar; hoje se escreve 帥", e também "forma antiga de 帥") e o 古文四聲韻, que, sob 率, traz uma forma do 義雲章 "igual à da tira". E concluem: "䢦, 帥 e 率 se usavam um pelo outro na antiguidade".
+* **Composição:** ⿴行⿱幺止
+    * 行: o cruzamento de duas ruas; aqui aberto em duas metades (彳 à esquerda, 亍 à direita), com o resto dentro.
+    * 幺: um fio de seda pequeno e torcido (a parte de cima de 糸). Aqui toma o lugar de 率, a corda (com gotas de água em volta) usada para puxar ou pescar.
+    * 止: o pé.
 * Na foto, à esquerda se vê o 彳 (a metade esquerda de 行); no meio, um laço (o 幺) sobre o 止; a metade direita (亍) está apagada, na borda da tira.
 * O Manuscrito de Mawangdui tem 𧗿 (行 com 率 dentro); o texto recebido tem 帥.
 * Correção (2026-12-08): a nossa transcrição tinha 𧗿, a forma de Mawangdui; os editores imprimem 幺 e 止 dentro do 行, não 率. O [[Zi Tools]] também classifica 𰳭 como a forma de Chu de 𧗿.
@@ -37,6 +41,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 率 desenha uma corda grossa (o 糸) com quatro pontos, que seriam o brilho da seda (何琳儀) ou fiapos (徐中舒): uma corda ou cabo (戴侗; 商承祚 e 徐中舒). Com a corda se puxa, daí "conduzir" (率領). Outra leitura: a corda de um instrumento vibrando (張世超).
     * Em 䢦, os quatro pontos de 率 viraram 行 (o caminho), e embaixo se acrescentou 止 (o pé), para dizer "conduzir, ir à frente". O [[Shuowen Jiezi]]: "䢦, guiar à frente; com 辵, e 率 dá o som". Nos bronzes, 䢦 é "conduzir": "o marquês de 鄂 conduziu os 夷 do sul do 淮 e os 夷 do leste" (禹鼎).
     * 帥 nos ossos são duas mãos e um bastão (uma mão puxa a outra): "puxar", daí "conduzir"; nos bronzes se acrescenta 巾. Outra leitura: duas mãos segurando um pano, "lenço da cintura" (高鴻縉, 季旭昇).
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.38 do livro (p.42 do PDF): repete a nota dos editores (o caractere é 䢦, lido 帥, "comandar"; Mawangdui tem a mesma palavra, o texto recebido 帥; "䢦, 帥 e 率 se usavam um pelo outro"). Nenhum outro estudioso discute o caractere.
 
 ## Interpretações
 * (Editores; [[CUHK Lexis]]) 䢦 / 率 / 帥, "conduzir, comandar": o filho mais velho conduz o exército.

@@ -14,6 +14,10 @@ No [[Hex33L4]] (君子吉，小人否, "para o nobre, auspicioso; para o homem p
 
   ![Transcrito](/chinese/pict/⿱小人-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿱小人, mais a marca ＝
+    * 小: três traços ou pontos pequenos, "pouco, pequeno".
+    * 人: uma pessoa de pé, de lado, com os braços para a frente.
+    * ＝: a marca de leitura dupla (veja abaixo).
 * Na nota da tira, os editores contam "17 caracteres, entre eles um 合文" ([[Shangbo III]], p.182 do PDF). 合文 é a escrita de duas palavras num só bloco; a marca ＝ embaixo, à direita, avisa que o bloco deve ser lido como duas sílabas.
 * A mesma marca ＝ é usada nos manuscritos para repetir um caractere (重文); aqui ela indica a leitura dupla do bloco.
 * Mawangdui escreve 小人不 e o texto recebido 小人否.

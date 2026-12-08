@@ -14,6 +14,11 @@ No [[Hex31L3]] (執其隨, "segura o que segue"), onde o texto recebido tem 執 
 
   ![Transcrito](/chinese/pict/𡠦-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿱埶女
+    * 埶: uma pessoa que planta uma muda (a forma antiga de 藝, "cultivar").
+        * 坴: um monte de terra (土) com plantas (屮) em cima.
+        * 丸 (antes 丮): uma pessoa ajoelhada com as mãos estendidas.
+    * 女: uma mulher ajoelhada, com os braços cruzados. Para o [[CUHK Lexis]], nos bronzes este 女 debaixo de 埶 / 執 é um pé (止) deformado.
 * 𡠦 existe no Unicode (U+21826, ⿱埶女), mas nenhuma das fontes que usamos o desenha.
 * 埶 desenha uma pessoa ajoelhada plantando uma muda (é a forma antiga de 藝, "cultivar"); é também o componente de 勢 e de 熱.
 * Mawangdui e o texto recebido têm 執 ("segurar"), que tem forma parecida com 埶.

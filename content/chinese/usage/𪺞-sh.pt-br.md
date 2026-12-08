@@ -15,6 +15,9 @@ No [[Hex07L1]] (師出以律，否臧凶, "o exército sai em ordem; sem discipl
   ![Transcrito](/chinese/pict/𪺞-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.150 do PDF): tem 言, com 爿 dando o som; o caractere também aparece em selos (《璽印彙編》). Leem 藏 (o 《說文》: "藏 é esconder"; 徐鉉 observa que o 《漢書》 usa 臧 por 藏), ou 壯 ("forte"). Leem 不 como 否.
+* **Composição:** ⿰爿言
+    * 爿: uma cama (ou uma prancha) vista de lado, de pé: a tábua com os pés. Dá o som (臧, 藏, 壯, 將 têm 爿).
+    * 言: "falar". Uma boca (口) com um traço que sai dela (a língua, ou um instrumento de sopro), e traços em cima.
 * O Manuscrito de Mawangdui e o texto recebido têm 臧.
 * 𪺞 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
@@ -33,7 +36,15 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes, 臧 passa a ser 臣 com o som de 爿; nos Reinos Combatentes, escreve-se com o som de 戕 e com 口 ou 言, como nesta tira.
     * Sobre esta linha, o [[CUHK Lexis]] segue 季旭昇: 否 é "fracasso" e 臧 é "êxito": se o exército sai sem disciplina, fracassando ou tendo êxito, é 凶.
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.36 do livro (p.40 do PDF):
+
+* Os editores: lido 藏 ("esconder") ou 莊 ("sério, solene").
+* 于茀 (2007-01): lido 壯, "rápido, vigoroso"; ou 莊, "em ordem, disciplinado".
+* 丁四新 (2011-04, p.20-22): o manuscrito de Han (漢簡本) também tem 聿; lê 臧.
+
 ## Interpretações
+* (于茀) 壯, "rápido", ou 莊, "em ordem": um exército que sai com disciplina.
 * (Editores) 藏 / 臧, ou 壯.
 * (季旭昇, citado pelo [[CUHK Lexis]]) 不臧 = 否臧, "fracasso ou êxito": sem disciplina, os dois são 凶.
 * *(Interpretação nossa, a verificar)* Com 言, a palavra: a ordem falada, o comando. "Sem a palavra que ordena" o exército se perde — o mesmo sentido de 律 ("lei, disciplina") no começo da linha.
