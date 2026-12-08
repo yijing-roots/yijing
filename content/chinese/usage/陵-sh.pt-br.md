@@ -17,6 +17,8 @@ No nome do [[Hex17]] (隨, "seguir"), no julgamento e no [[Hex17L3]] (隨有求�
 
 No [[Hex17L4]], a mesma palavra é escrita sem o 又: veja [[陸-sh]].
 
+No [[Hex52L2]] (不拯其隨), o 隨 do texto recebido também é escrito assim: os editores imprimem 陵 (ainda não recortamos a foto desse lugar). [[Unearthing the Changes]] usa ali o código U+EA4C, da área de uso privado do Unicode, com a mesma forma.
+
 ## Fatos
 * Os editores do [[Shangbo III]] imprimem 陵 e o leem como 隨:
 

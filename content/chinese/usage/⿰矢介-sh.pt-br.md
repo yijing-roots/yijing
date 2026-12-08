@@ -1,0 +1,44 @@
+---
+title: ⿰矢介 por 介 (manuscrito de Xangai)
+---
+No [[Hex16L2]], onde o texto recebido tem 介 (介于石), o Manuscrito de Xangai escreve 矢 (a flecha) ao lado de 介:
+
+![Manuscrito](/chinese/pict/⿰矢介-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.30 do PDF, tira 14, 3º pedaço, no [[Hex16L2]], logo após 六二 e antes de 于石]
+:::
+
+## Fatos
+* Os editores do [[Shangbo III]] imprimem 矢 ao lado de 介 e o leem como 介:
+
+  ![Transcrito](/chinese/pict/⿰矢介-sh-transcr-wbg.png) — [[Shangbo III]]
+
+* A nota dos editores (p.160 do PDF): o caractere "vem de 矢 e de 介, e não está no [[Shuowen Jiezi]]"; o Manuscrito de Mawangdui tem 疥 e o texto recebido, 介; "lê-se 介". Citam o 經典釋文 ("介: o 古文 o escreve 砎", com 石, a pedra) e o 類篇 ("砎: duro; também se escreve com 界. 砎: outro sentido, moer"). Explicam 介於石 como duas pedras que se esfregam e batem e soltam fogo, e como manter a integridade, firme como a pedra.
+* Na foto, o 矢 à esquerda (a ponta em cima, a haste com a travessa) e o 介 à direita (o 人 em cima e os dois traços verticais) são claros.
+* O caractere não está no Unicode. [[Unearthing the Changes]] o escreve com o código U+EA7C, da área de uso privado do Unicode, com a mesma forma; a imagem usada no texto é a dele.
+* Correção (2026-12-08): o nosso sh2 tinha 紒 (糸 ao lado de 介), uma troca de 矢 por 糸. A foto e a impressão dos editores mostram 矢.
+
+### Formas antigas
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰矢介: o [[CUHK Lexis]] (verbete 介) cita esta mesma linha (上博竹書三．周易 tira 14) como o exemplo de 介 escrito com 矢 nas tiras de bambu dos Reinos Combatentes. Não achamos outras ocorrências.
+* 矢:
+    * Ossos oraculares (grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), a flecha com a ponta, a haste e as penas: ![ossos oraculares](/chinese/pict/hist/矢-351_5_1-wbg.png) — [[Zi Tools]] 351_5_1.
+    * Bronze (início da dinastia Zhou do Oeste, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/矢-669_0_0-wbg.png) — [[Zi Tools]] 669_0_0; o [[CUHK Lexis]] tem formas parecidas em bronzes Shang (矢宁父乙方鼎, CHANT 1825) e Zhou (小盂鼎, CHANT 2839).
+    * Tiras de bambu de Chu (上博, séc. IV AEC): ![tiras de Chu](/chinese/pict/hist/矢-516_8_1-wbg.png) — [[Zi Tools]] 516_8_1.
+* 介:
+    * Ossos oraculares (grupo 賓組, c. 1250-1190 AEC), uma pessoa entre pontos: ![ossos oraculares](/chinese/pict/hist/介-58_5_0-wbg.png) — [[Zi Tools]] 58_5_0; o [[CUHK Lexis]] cita 甲骨文合集 5.
+    * Tiras de bambu de Chu (信陽, séc. IV AEC): ![tiras de Chu](/chinese/pict/hist/介-87_3_0-wbg.png) — [[Zi Tools]] 87_3_0.
+    * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/介-23_1_0-wbg.png) — [[Zi Tools]] 23_1_0.
+* Segundo o [[CUHK Lexis]]:
+    * 矢 desenha a flecha, com a ponta, o entalhe e as penas; os ossos, os bronzes e as tiras às vezes a desenham de cabeça para baixo. O [[Shuowen Jiezi]] diz que 矢 vem de 入 ("entrar"), o que o CUHK nega.
+    * 介 nos ossos é 人 com dois ou quatro pontos dos lados: "estar entre dois" (segue 楊樹達 e 沈培). Daí 界 ("a divisa dos campos") e outros: "as coisas que se tocam se esfregam". Outra leitura: uma pessoa vestida de armadura, os pontos sendo as placas (羅振玉, 王國維, 馬敍倫); o 廣雅 diz "介 é armadura".
+    * Nos ossos, 介 também quer dizer "secundário" (多介父, "os vários tios de ramo colateral"); nas tiras dos Reinos Combatentes, "um" (一介, "uma pessoa").
+    * Sobre esta linha: ⿰矢介 escreve o 介 de "íntegro, reto como a pedra": manter a integridade como uma pedra; num só dia deixar o mal e corrigir-se, e por isso a firmeza traz sorte (segue 季旭昇).
+
+## Interpretações
+* (Editores; [[CUHK Lexis]], seguindo 季旭昇) 介, "íntegro, firme", lido com o 介 do texto recebido.
+* (Editores, citando o 經典釋文 e o 類篇) a forma 砎 (com a pedra) liga o caractere a "duro" e a "moer": duas pedras que se batem.
+* *(Interpretação nossa, a verificar)* O 矢 pode estar ali pelo som (矢 e 介 não soam parecido, então isso é pouco provável) ou pelo sentido: a flecha é reta, e a flecha é uma imagem antiga da retidão (論語, 衛靈公: "直哉史魚！邦有道，如矢；邦無道，如矢", "Que reto é 史魚! Quando o Estado segue o caminho, ele é como uma flecha; quando não segue, é como uma flecha"). Assim ⿰矢介 seria o 介 de "reto, íntegro", e não o de "entre" ou "armadura".
+* *(Interpretação nossa, a verificar)* O Manuscrito de Mawangdui escreve 疥 ("sarna"), que soa igual; isso mostra que a palavra era conhecida pelo som, e cada escriba a escreveu com um sinal de sentido diferente.

@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九五：以杞包瓜，含章，有隕自天。
     sh: |
-      九五以芑橐苽章又㥑自天
+      九五以芑橐苽[[欽-sh]]章又㥑自天
     mw: 五五以忌枹苽含章或塤自天乚
     sh2: 九五㠯芑橐苽[[欽-sh]]章又㥑自天
 tuanzhuan: # commentary

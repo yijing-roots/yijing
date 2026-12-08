@@ -8,9 +8,9 @@ zhouyi: # judgement
     re: |
       六二：鴻漸于磐，飲食衎衎，吉。
     sh: |
-      六二䲨漸于酓飤吉
+      六二䲨漸于[[𡋴-sh]]酓飤吉
     mw: 六二鳿漸于坂酒食衎＝吉乚
-    sh2: 六二鳿漸于陘酓飤[[鑾-sh]]＝吉
+    sh2: 六二鳿漸于[[𡋴-sh]]酓飤[[鑾-sh]]＝吉
 tuanzhuan: # commentary
   sources:
     re: |
