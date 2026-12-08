@@ -49,8 +49,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: /二孠 → �[[⿹勹子-sh]]
 * [[Hex05L3]]
     * Shaughnessy: 九晶孠于至[[[⿱宀⿺元戈-sh]]]至
-    * Nosso: 九晶[[⿹勹子-sh]]于圠至[[⿱宀⿺元戈-sh]]至
-    * Diferenças: 孠 → [[⿹勹子-sh]];  → 圠; [[[⿱宀⿺元戈-sh]]] → [[⿱宀⿺元戈-sh]]
+    * Nosso: 九晶[[⿹勹子-sh]]于[[圠-sh]]至[[⿱宀⿺元戈-sh]]至
+    * Diferenças: 孠 → [[⿹勹子-sh]];  → [[圠-sh]]; [[[⿱宀⿺元戈-sh]]] → [[⿱宀⿺元戈-sh]]
 * [[Hex05L4]]
     * Shaughnessy: 六四孠于血出
     * Nosso: 六四[[⿹勹子-sh]]于血出…
