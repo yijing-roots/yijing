@@ -46,6 +46,7 @@ Segundo o [[Shangbo Jishi III]], p.78-79 do livro (p.82-83 do PDF), sobre o [[He
 * Os editores: lido 舍 ("deixar"), como Mawangdui, o texto de Han e o recebido.
 * 廖名春 (2004-04-16) e 陳偉 (2004-04-19; 2010-03): é 豫, lido 予 ("dar"); 曹建國 (2005-12-05): 豫 lido 與 ("dar"): "dei-te a tartaruga sagrada".
 * 李守奎, 曲冰 e 孫偉龍 (2007-12, p.458): no caractere que os editores transcrevem 𫏡, a parte esquerda junta 谷 e 予 abreviados, e o caractere tem 谷, 予 e 兔 (a lebre), os três dando o som.
+* [[Wang Chen 2023]], pp.115-116: lembra que 陳劍 usou esta tira (tira 24, 豫 por 舍) para ler 豫 como 舍 ("acampamento do exército") no 曹沫之陳 (上博 IV), e cita 魏慈德: nas tiras de Chu, o escriba usava 豫 com frequência, e por isso o caractere servia também para emprestar o som de outros, como 舍.
 
 ## Interpretações
 * (廖名春, 陳偉, 曹建國) 豫 lido 予 / 與, "dar": "eu te dei a tartaruga sagrada".

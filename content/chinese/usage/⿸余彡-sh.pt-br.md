@@ -46,6 +46,7 @@ Segundo o [[Shangbo Jishi III]], p.46-52 e 56 do livro (p.50-56 e 60 do PDF):
 * No [[Hex16L4]] (猷余): os editores leem 猶豫, "hesitar"; 黃人二 e 林志鵬 leem 謠 ("canção"); 蔡飛舟 (2013-06): 由豫 é "seguir o caminho da alegria".
 * No [[Hex16L6]] (杲余): os editores leem 杲 como 杳 ("escuro", o sol debaixo da árvore), perto do 冥 recebido, ou como 明; 陳偉 (2004-04-19): 某, lido 晦; 徐在國 (2004-04-24): 木 com 冥, lido 冥; 廖名春: abreviação de 冥; 黃德寬 (2005-01): variante de 杳, com o sol pintado de preto.
 * Os organizadores (按): o caractere é 余 com os traços de enfeite; eles o transcrevem 余.
+* [[Wang Chen 2023]], pp.112-113: resume as relações entre os nomes do [[Hex16]] nas fontes: a forma das tiras de Chu (esta) é uma forma enfeitada (繁文) de 余; 余 (o 衷 de Mawangdui) e 餘 (o Yijing de Mawangdui) são empréstimos de som para 豫 (o texto recebido); o 介 de Tsinghua e de Wangjiatai seria uma troca por sinônimo (ou um erro de cópia), e o 分 do 歸藏 de 馬國翰, um erro de cópia de 介. Cita 濮茅左 (todos empréstimos de som, lidos 豫, "alegria"), 韓自強, 丁四新 e 李學勤 (o original seria 餘, com 介 e 分 por erro).
 
 ## Interpretações
 * (Organizadores do [[Shangbo Jishi III]]) 余 com traços de enfeite, sem sentido próprio; lido 豫.

@@ -47,11 +47,13 @@ Segundo o [[Shangbo Jishi III]], p.48 do livro (p.52 do PDF):
 * 廖名春 (2000-03): forma mais complexa de 介, com 矢 acrescentado para dar o sentido (o 廣雅: "矢 é reto"). Em 2004 (05-08): "ser firme como a pedra, mas não por muito tempo".
 * 丁四新 (2011-04): 于 vale 如, "como".
 * 蔡飛舟 (2013-06): o sentido original seria "a armadura atingida por flecha"; 石 seria uma arma de pedra da guerra antiga: "ferido por uma pedra, não chega ao fim do dia".
+* [[Wang Chen 2023]]: lista onze leituras de 介 no [[Hex16L2]] (介于石): "íntegro, firme" (王弼, 孔穎達), "duro como pedra" (王弼, 孔穎達, 高亨), "esfregar, roçar" (馬融, 鄭玄, 朱熹, 濮茅左), "grão minúsculo" (虞翻, 惠棟), "couraça" (羅振玉), "estar no meio" (胡煦, 李鏡池), "rancor" (聞一多), "descansar" (于省吾), "sarna" (鄧球柏, 蕭漢明; cf. o 疥 de Mawangdui) e "bater" (尚秉和, 舒大新). Ele próprio, seguindo 廖名春, lê 介 = 豫 = "grande; arrogante", e 于 = "e" (介于石 = "arrogância e inveja", com 石 por 妬). Não discute a forma das tiras.
 
 ## Interpretações
 * (廖名春) 介 com 矢 ("reto") acrescentado: a firmeza reta, como a pedra.
 * (蔡飛舟) A armadura (介) atingida pela flecha (矢): ferido pela pedra.
 * (Editores; [[CUHK Lexis]], seguindo 季旭昇) 介, "íntegro, firme", lido com o 介 do texto recebido.
 * (Editores, citando o 經典釋文 e o 類篇) a forma 砎 (com a pedra) liga o caractere a "duro" e a "moer": duas pedras que se batem.
+* ([[Wang Chen 2023]], seguindo 廖名春) 介 = 豫, "grande, arrogante"; 介于石 = "a arrogância e a inveja" (石 por 妬).
 * *(Interpretação nossa, a verificar)* O 矢 pode estar ali pelo som (矢 e 介 não soam parecido, então isso é pouco provável) ou pelo sentido: a flecha é reta, e a flecha é uma imagem antiga da retidão (論語, 衛靈公: "直哉史魚！邦有道，如矢；邦無道，如矢", "Que reto é 史魚! Quando o Estado segue o caminho, ele é como uma flecha; quando não segue, é como uma flecha"). Assim ⿰矢介 seria o 介 de "reto, íntegro", e não o de "entre" ou "armadura".
 * *(Interpretação nossa, a verificar)* O Manuscrito de Mawangdui escreve 疥 ("sarna"), que soa igual; isso mostra que a palavra era conhecida pelo som, e cada escriba a escreveu com um sinal de sentido diferente.
