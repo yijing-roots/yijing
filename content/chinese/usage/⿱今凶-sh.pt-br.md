@@ -17,7 +17,7 @@ No [[Hex07L5]], no [[Hex08L5]], no [[Hex32L4]] (田无禽, "na caçada, não há
 * O caractere não existe no Unicode; ⿱今凶 descreve a forma impressa, que a foto confirma. [[Unearthing the Changes]] usa um caractere da área privada com a mesma estrutura.
 * Na nota da linha, os editores comentam "esforço sem resultado" (意勞而無獲) e citam o 《象》: "久非其位，安得禽也？" ("muito tempo fora do seu lugar, como obter a presa?") ([[Shangbo III]], p.179 do PDF).
 * O 禽 moderno é 今 + 凶 + 禸; o manuscrito não tem o 禸 de baixo.
-* O Manuscrito de Mawangdui tem nesse lugar outra forma, que [[Jicheng III]] considera um erro por 禽 ([[⿱今⿶凵⿴口乂-mw]]).
+* O Manuscrito de Mawangdui tem nesse lugar outra forma, que [[Jicheng III]] considera um erro por 禽 ([[⿶凵⿴口乂-mw]]).
 
 * Também no [[Hex48L1]] (舊井无禽, "no poço velho não há bichos"), escrito 舊汬亡⿱今凶; os editores remetem à nota da tira 7 e leem 禽, "pegar (animais)" ([[Shangbo III]], p.200 do PDF).
 * Também no [[Hex08L5]] (失前禽, "deixa escapar a caça da frente"), escrito 前⿱今凶 ([[Shangbo III]], p.26 do PDF, tira 10).

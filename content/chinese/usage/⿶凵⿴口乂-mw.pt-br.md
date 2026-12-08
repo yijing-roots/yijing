@@ -1,9 +1,9 @@
 ---
-title: ⿱今⿶凵⿴口乂, erro por 禽 (manuscrito de Mawangdui)
+title: ⿶凵⿴口乂 por 禽 (manuscrito de Mawangdui)
 ---
-No [[Hex32L4]] (田无禽, "na caçada, não há presa"), onde o texto recebido tem 禽 ("presa, animal de caça"), o Manuscrito de Mawangdui escreve 今 sobre um recipiente (凵) com uma caixa marcada com um X (⿴口乂):
+No [[Hex32L4]] (田无禽, "na caçada, não há presa"), onde o texto recebido tem 禽 ("presa, animal de caça"), o Manuscrito de Mawangdui escreve uma caixa marcada com um X (⿴口乂) com uma curva embaixo (凵), sem o 今 que o [[Jicheng III]] imprime em cima:
 
-![Manuscrito](/chinese/pict/⿱今⿶凵⿴口乂-mw-original-wbg.png)
+![Manuscrito](/chinese/pict/⿶凵⿴口乂-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.19 do PDF, coluna 43下, após 九四田无]
@@ -12,12 +12,19 @@ No [[Hex32L4]] (田无禽, "na caçada, não há presa"), onde o texto recebido 
 ## Fatos
 * [[Jicheng III]] imprime o caractere assim e o marca como erro por 禽 (〈禽〉):
 
-  ![Transcrito](/chinese/pict/⿱今⿶凵⿴口乂-mw-transcr-wbg.png) — [[Jicheng III]]
+  ![Transcrito](/chinese/pict/⿶凵⿴口乂-mw-transcr-wbg.png) — [[Jicheng III]]
 
-* O caractere não existe no Unicode; ⿱今⿶凵⿴口乂 só descreve a forma impressa.
+* O caractere não existe no Unicode; ⿶凵⿴口乂 descreve a forma da seda. Até 2026-12-07 a página se chamava ⿱今⿶凵⿴口乂-mw e seguia a impressão do [[Jicheng III]]. A imagem usada no texto do hexagrama é a impressão do [[Jicheng III]] sem o 今 (recorte nosso).
 * O Manuscrito de Xangai escreve 禽 como [[⿱今凶-sh]] (今 sobre 凶), também sem o 禸 de baixo do 禽 moderno.
 * Nos outros três lugares em que o texto tem 禽 ([[Hex07L5]], [[Hex08L5]], [[Hex48L1]]), a seda escreve 禽 sem problema; só no [[Hex32L4]] aparece esta forma.
-* (Observação nossa sobre a foto) Na seda, o caractere é pequeno, e não se vê o 今 que o [[Jicheng III]] imprime em cima: vê-se uma caixa e, embaixo, uma volta. Conferimos a coluna 43下 inteira: depois de 九四田无 vem este caractere, o 乚 e 六五. Pode ser que o 今 esteja apagado, ou que o [[Jicheng III]] o tenha restituído. Seguimos o [[Jicheng III]] na transcrição.
+* (Observação nossa sobre a foto) Na seda, o caractere é pequeno, e não se vê o 今 que o [[Jicheng III]] imprime em cima: vê-se uma caixa e, embaixo, uma volta. Conferimos a coluna 43下 inteira: depois de 九四田无 vem este caractere, o 乚 e 六五. A seda está inteira acima do caractere, sem mancha nem rasgo: o espaço entre 无 e este caractere é o espaçamento normal da coluna, e não há traço de 今. Por isso o nosso mw escreve ⿶凵⿴口乂. A coluna em volta (四 田 无, o caractere, 乚, 六):
+
+![a coluna em volta](/chinese/pict/⿶凵⿴口乂-mw-context-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.19 do PDF, coluna 43下]
+:::
+
 
 ### Formas antigas
 Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CUHK Lexis]].
@@ -36,4 +43,4 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 ## Interpretações
 * (Jicheng) Erro do copista por 禽.
 * ([[CUHK Lexis]]) 禽, nas formas antigas, desenha uma rede de caça com cabo; 今 foi acrescentado em cima para dar o som (veja as formas antigas acima).
-* *(Interpretação nossa, a verificar)* A forma impressa pelo [[Jicheng III]] é parecida com a de Xangai: 今 sobre a rede (o X dentro da caixa é a malha), sem o cabo. Talvez não seja um erro, e sim uma forma antiga de 禽 que sobreviveu na cópia; os dois manuscritos concordam no desenho da rede. Contra isso: o mesmo escriba escreve o 禽 comum nos outros três lugares, e na foto não se vê o 今.
+* *(Interpretação nossa, a verificar)* Sem o 今, o desenho é a rede de caça (a caixa com a malha em X) com o cabo embaixo: a forma mais antiga de 禽, a dos ossos oraculares, antes de ganhar o 今 que dá o som (veja as formas antigas acima). Talvez não seja um erro, e sim uma forma antiga de 禽 que sobreviveu na cópia. Contra isso: o mesmo escriba escreve o 禽 comum nos outros três lugares.
