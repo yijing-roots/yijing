@@ -37,6 +37,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos: "雀今來复", "os 雀 agora voltam". **O [[CUHK Lexis]] cita o Zhouyi de Xangai, tira 22: "車敓复（輹）"** ([[Hex26L2]]), onde 复 é usado por 輹 (a amarra do eixo do carro).
     * Outra opinião: dois vasos (豆) e a comida que passa de um para o outro (張日昇).
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], nas linhas onde aparece ([[Hex06L4]], [[Hex24L5]], [[Hex25]], [[Hex38L1]], [[Hex40]]): os editores leem 復 ("voltar"), como Mawangdui e o texto recebido; nenhum estudioso discute a forma.
+
 ## Interpretações
 * (Editores) É uma forma de 復.
 * 复 é tradicionalmente lido como um pé (夂) indo e voltando de um lugar (para o [[CUHK Lexis]], a casa escavada na terra com o pé que entra e sai); com 彳 ou 辶 a ideia de caminho fica explícita: "voltar pelo caminho".

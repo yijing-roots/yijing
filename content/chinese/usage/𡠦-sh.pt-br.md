@@ -35,6 +35,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 執: nos ossos, 丮 com 㚔 (uma algema): a pessoa com as mãos presas; o sentido original é "prender (um prisioneiro)". O [[Shuowen Jiezi]]: "捕罪人也" ("prender o criminoso").
     * **Nos bronzes, os dois caracteres às vezes recebem um pé (止) embaixo da pessoa, e esse 止 depois se deformou em 女** (para 埶; para 執, no 多友鼎, do fim de Zhou do Oeste). O 女 de 𡠦 pode então ser esse pé deformado, e não uma mulher.
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.87-88 do livro (p.91-92 do PDF), sobre o [[Hex31L3]] (執其隨): os editores leem 執 ("segurar"); Mawangdui e o texto de 王弼 têm 執. 廖名春 (2004-04-16): deve ser lido 執; 執其隨, "agarrar a perna de alguém", o que provoca reação, por isso 吝. Nenhum estudioso discute a forma (o 女 embaixo).
+
 ## Interpretações
 * (Editores) Lido 勢.
 * (Mawangdui, texto recebido) 執, "segurar, agarrar".

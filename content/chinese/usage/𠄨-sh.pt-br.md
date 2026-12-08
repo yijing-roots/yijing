@@ -38,6 +38,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes dos Reinos Combatentes, acrescentou-se 卜 ao lado da lua, formando 外: é a forma antiga de 恆 do [[Shuowen Jiezi]], e a da tira. No selo, a lua virou 舟 (barco), e depois se acrescentou o coração (心): 恆.
     * No 老子 de 郭店 está "此亙足矣" ("isto é sempre bastante"), onde o 老子 de Mawangdui escreve 恆.
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.89-92 do livro (p.93-96 do PDF), sobre o [[Hex32]]: os editores leem o nome do hexagrama como 恆, como Mawangdui e o texto recebido; os estudiosos discutem as linhas (o 浚 / 振 do [[Hex32L1]] e do [[Hex32L6]]: 廖名春, 2004-04-16, lê 振恆 como "abalar o que é constante"; 劉大鈞, 2004-05, compara o 浚恆 da linha 1 com o 振恆 da linha 6, que Mawangdui escreve do mesmo modo), não a forma deste caractere.
+
 ## Interpretações
 * ([[CUHK Lexis]], segundo 何琳儀 e 徐灝) A lua incompleta entre o céu e a terra é o que dura (veja as formas antigas acima).
 * (《說文》) A lua entre os dois traços (céu em cima, terra embaixo) é o que sempre volta: a constância.

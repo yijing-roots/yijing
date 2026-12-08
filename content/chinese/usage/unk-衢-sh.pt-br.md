@@ -15,6 +15,9 @@ No [[Hex26L6]], onde o texto recebido tem 何天之衢 ("carregar a encruzilhada
   ![Transcrito](/chinese/pict/unk-衢-sh-transcr-wbg.png) — [[Shangbo III]] \[p.172 do PDF]
 
 * Nota dos editores \[p.172 do PDF]: "字待考，疑兵器": o caractere ainda precisa ser estudado, e talvez seja o nome de uma arma. Eles lembram que Mawangdui tem 瞿, que alguns também explicam como uma arma, e citam o 《書·顧命》: "一人冕，執瞿" ("um homem, de chapéu cerimonial, segura o *qú*"). Ali, 瞿 é uma arma de haste, carregada numa cerimônia da corte.
+* **Composição** (incerta; o caractere não foi identificado):
+    * Em cima: um elemento que os editores e outros veem como 丘 (o monte de duas corcovas) ou 斤 (o machado de cabo curvo); segundo [[Hou Naifeng 2006]] e 徐在國, é o 𦍌 do 說文, "os chifres do carneiro", e o conjunto é 釪 (a pá de duas lâminas).
+    * Embaixo: 木, a árvore ou a madeira (para 侯乃峰, o cabo da pá).
 * [[Unearthing the Changes]] usa o caractere ![Shaughnessy](/chinese/pict/unk-衢-sh-edward-wbg.png), com o mesmo desenho.
 * Nas outras fontes: Mawangdui tem 何天之瞿 ([[Hex26L6]]), e o texto recebido tem 何天之衢.
 * No mesmo verso, Xangai escreve 何 como ⿰力可 (力 + 可). Os editores dizem que é composto de 力 com o som de 可, que aparece também nas tiras de 包山, e que seria 抲, que o 《集韻》 liga a 荷 ("carregar").

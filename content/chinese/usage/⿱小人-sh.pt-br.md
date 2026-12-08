@@ -30,6 +30,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * O [[Zi Tools]] e o [[CUHK Lexis]] não têm este 合文.
 * A escrita de duas palavras num só bloco já existe nos ossos oraculares: segundo o [[CUHK Lexis]] (verbete 百), no fim de Shang se escrevia 二 ou 三 sobre 白 para "duzentos" e "trezentos", e o próprio 百 nasceu do bloco 一 + 白 ("um cem"). Veja as formas em [[四-sh]].
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.35 e p.95 do livro (p.39 e p.99 do PDF), sobre o [[Hex07L6]] (小人勿用) e o [[Hex33L4]] (君子吉，小人否): os editores leem 小人, "o homem pequeno, o comum"; é um 合文 (dois caracteres escritos num só, com a marca ＝). Nenhum estudioso discute a forma.
+
 ## Interpretações
 * (Editores) É o 合文 de 小人.
 * *(Interpretação nossa, a verificar)* Desenhado assim, "o homem pequeno" vira literalmente uma pessoa (人) com 小 ("pequeno") por cima: uma só figura, em contraste com 君子 ("o nobre"), escrito com dois caracteres separados na mesma linha.

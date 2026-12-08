@@ -33,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 得 é 貝 (a concha, o dinheiro) com 又 (a mão), às vezes com 彳: achar dinheiro no caminho; "obter riqueza", depois "obter". **Nos textos mais tardios, o 貝 se deforma em 目 ou 日**; no selo, em 見. Cita vários usos nas tiras de 郭店 e 上博 ("不貴難得之貨", "não dar valor aos bens difíceis de obter", 老子).
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.58 do livro (p.62 do PDF), sobre o [[Hex17L3]] (隨有求得): os editores leem 得 ("obter"). 劉大鈞 (2004-05): este caractere é o 古文 de 得 (o mesmo que o 說文 registra como forma antiga). 廖名春 (2004-04-16) lê a frase 隨，求有得: "seguindo, o que se busca se obtém". Nas outras linhas (Hex16L4, Hex25L3, Hex40L2, Hex48, Hex56L2) ninguém discute a forma.
+
 ## Interpretações
 * (Editores) É uma forma de 得, "obter".
 * A forma com 貝 + 又 é tradicionalmente lida como uma mão pegando uma concha, que era usada como dinheiro: "obter, ganhar".

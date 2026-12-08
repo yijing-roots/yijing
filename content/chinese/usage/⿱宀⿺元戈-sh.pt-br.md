@@ -34,6 +34,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 寇 é 宀 (a casa), 元 (a pessoa) e 攴 (a mão com o bastão): alguém que bate nas pessoas dentro da casa, "a violência". **Nos bronzes dos Reinos Combatentes, 攴 é trocado por 戈 (a alabarda)**, com o mesmo sentido: é a forma desta tira.
     * Nos bronzes: "寇曶禾十秭", "roubaram dez feixes de grão de 曶" (曶鼎), e o cargo de 司寇 (o encarregado da justiça).
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.23 do livro (p.27 do PDF) e nas outras linhas onde aparece: os editores leem 寇 ("o bandido, o invasor"), como Mawangdui e o texto recebido; o 集釋 o transcreve na mesma forma, sem discussão.
+
 ## Interpretações
 * (Editores) É uma forma de 寇.
 * 寇 é tradicionalmente lido como "alguém que entra na casa e bate nas pessoas": o assaltante.
