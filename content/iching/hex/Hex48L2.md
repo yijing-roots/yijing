@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       …敝屢卜半及家彼半…
     mw: 九二丼瀆射付唯敝句乚
-    sh: 九二汬浴矤[[⿰豸丰-sh]]佳䘷縷
+    sh: 九二汬浴矤[[⿰豕丰-sh]]佳䘷縷
 tuanzhuan: # commentary
   sources:
     re: |

@@ -54,6 +54,8 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
     * 丁四新 (2011-04, p.24): o manuscrito de Han tem 田有禽.
     * Os organizadores: o 凶 é o desenho antigo de 禽 abreviado (a rede de pássaros com cabo), e 今 dá o som.
 
+* No [[Hex48L1]], p.120-121 do livro (p.124-125 do PDF): os editores: 禽, "pegar" (擒). Sobre o caractere anterior (晉 / 替; Mawangdui e o texto recebido 泥): 陳偉 (2004-04-19; 2010-03), 孟蓬生 (2004-04-26; 2006-08) e 李零 (2006-04) leem 替, "abandonado"; 楊澤生 (2004-04-29; 2006-01) lê 涅 / 埿, "lama" (como no cantonês de hoje, 泥涅); 劉大鈞 (2004-06) acha que 普 se troca com 溥, de sentido perto de 泥. Os organizadores: a leitura de 李零 pode valer; 替 é, no 說文, dois 立 (um mais alto, outro mais baixo): "abandonar, trocar". 夏含夷 (2009-10): 汬 se lê 阱 ("fosso-armadilha"); o 說文 diz que 普 é "o sol sem cor": talvez um bicho do fosso que tomou sol não se come mais.
+
 ## Interpretações
 * (廖名春, 季旭昇, os organizadores do [[Shangbo Jishi III]]) O 凶 é uma rede de caça (畢, 罕) abreviada; 今 dá o som.
 * (Editores) É uma forma de 禽, com 今 dando o som.
