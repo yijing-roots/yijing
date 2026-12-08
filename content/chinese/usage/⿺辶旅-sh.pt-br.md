@@ -15,6 +15,9 @@ No [[Hex56]] (旅, "o viajante, a viagem"), o Manuscrito de Xangai escreve o nom
   ![Transcrito](/chinese/pict/⿺辶旅-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.212 do PDF): "de 辵 (= 辶), com o som de 旅; o caractere também aparece nas tiras de 包山 e de 曾侯乙 e em inscrições de bronze; é o mesmo que 旅".
+* **Composição:** ⿺辶旅
+    * 辶 (辵): o caminho e o pé: "andar".
+    * 旅: pessoas (从, duas pessoas) sob a bandeira (㫃): a tropa que marcha, depois "o viajante"; dá o som (lǚ).
 * Na tira 53, aparece no nome e no começo de cada linha: [[Hex56]], [[Hex56L1]], [[Hex56L2]], [[Hex56L3]] e [[Hex56L4]].
 * [[Unearthing the Changes]] imprime a mesma forma (ver [[unk-char-lü-2]]).
 * O Manuscrito de Mawangdui e o texto recebido têm 旅.
@@ -30,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 旅 é 㫃 (a bandeira) com duas pessoas (às vezes uma ou três): gente que sai em campanha sob o estandarte; "a tropa", depois "a viagem". Nos bronzes, às vezes ganha 車 (o carro de guerra), que reforça a marcha e dá o som. Nos Reinos Combatentes, a parte de cima da bandeira vira 止. Nos ossos: "振旅", "reorganizar a tropa".
     * Nos bronzes, 旅 é também "de viagem" ("旅盨", o vaso que se leva junto); nas tiras de Chu, 旅 é usado por 魯.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.138 do livro (p.142 do PDF): só a leitura dos editores: o mesmo que 旅, nome do hexagrama. Nenhum estudioso discute a forma.
 
 ## Interpretações
 * (Editores) O mesmo que 旅.

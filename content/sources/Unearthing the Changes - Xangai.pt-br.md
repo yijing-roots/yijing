@@ -838,8 +838,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 豐 → …
 * [[Hex55L3]]
     * Shaughnessy: 九晶豐其芾日中見芖折其右肱亡咎
-    * Nosso: 九晶豐丌芾日中見芾折丌右拡亡咎
-    * Diferenças: 其 → 丌; 芖 → 芾; 其 → 丌; 肱 → 拡
+    * Nosso: 九晶豐丌芾日中見[[茇-sh]]折丌右拡亡咎
+    * Diferenças: 其 → 丌; 芖 → [[茇-sh]]; 其 → 丌; 肱 → 拡
 * [[Hex55L4]]
     * Shaughnessy: 九四豐其坿日中見遇其夷主吉
     * Nosso: 九四豐丌坿日中見斗遇丌[[𡰥-sh]]宔吉
@@ -865,8 +865,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 鄉 → 卿
 * [[Hex56L1]]
     * Shaughnessy: 初六[[⿺辶旅-sh]][[⿳亡口⿲月角凡-sh]]此其所取懙
-    * Nosso: 初六[[⿺辶旅-sh]][[⿳亡口⿲月角凡-sh]]＝此丌所取[[㦛-sh]]
-    * Diferenças: — → ＝; 其 → 丌; 懙 → [[㦛-sh]]
+    * Nosso: 初六[[⿺辶旅-sh]][[⿳亡口⿲月角凡-sh]]此丌所取[[㦛-sh]]
+    * Diferenças: 其 → 丌; 懙 → [[㦛-sh]]
 * [[Hex56L2]]
     * Shaughnessy: 六二[[⿺辶旅-sh]]即[[⿱宀朿-sh]]褢其㳄𠭁僮僕之貞
     * Nosso: 六二[[⿺辶旅-sh]]既[[⿱宀朿-sh]]褱丌㳄[[⿱目又-sh]]僮[[⿰亻⿱丵臣-sh]]之貞
