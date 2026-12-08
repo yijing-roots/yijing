@@ -494,36 +494,36 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
 
 * [[Hex33]] (nome)
     * Shaughnessy: [[unk-char-dun]]
-    * Nosso: 豚
-    * Diferenças: [[unk-char-dun]] → 豚
+    * Nosso: [[𬛊-sh]]
+    * Diferenças: [[unk-char-dun]] → [[𬛊-sh]]
 * [[Hex33]] (texto)
     * Shaughnessy: [[sh-outer-black]]鄉少𥝢貞
-    * Nosso: 豚[[sh-outer-black]]卿少利貞
-    * Diferenças:  → 豚; 鄉 → 卿; 𥝢 → 利
+    * Nosso: [[𬛊-sh]][[sh-outer-black]]卿少利貞
+    * Diferenças: 鄉 → 卿; 𥝢 → 利
 * [[Hex33L1]]
     * Shaughnessy: 初六其尾礪勿用又卣[[𨓏-sh]]
-    * Nosso: 初六豚丌尾[[𥖣-sh]]勿用又卣[[𨓏-sh]]
-    * Diferenças: 其 → 豚丌; 礪 → [[𥖣-sh]]
+    * Nosso: 初六[[𬛊-sh]]丌尾[[𥖣-sh]]勿用又卣[[𨓏-sh]]
+    * Diferenças: 其 → 丌; 礪 → [[𥖣-sh]]
 * [[Hex33L2]]
     * Shaughnessy: 六二用黃牛之革莫之勝[[⿱丷犮-sh]]
-    * Nosso: 六二[[⿰玉弋]]用黃牛之革莫之[[⿰乘力-sh]][[⿱丷犮-sh]]
-    * Diferenças:  → [[⿰玉弋]]; 勝 → [[⿰乘力-sh]]
+    * Nosso: 六二[[⿰玉弋-sh]]用黃牛之革莫之[[⿰乘力-sh]][[⿱丷犮-sh]]
+    * Diferenças:  → [[⿰玉弋-sh]]; 勝 → [[⿰乘力-sh]]
 * [[Hex33L3]]
     * Shaughnessy: 九晶係又疾礪畜臣妾吉
-    * Nosso: 九晶係豚又疾[[𥖣-sh]]畜臣妾吉
-    * Diferenças:  → 豚; 礪 → [[𥖣-sh]]
+    * Nosso: 九晶係[[𬛊-sh]]又疾[[𥖣-sh]]畜臣妾吉
+    * Diferenças: 礪 → [[𥖣-sh]]
 * [[Hex33L4]]
     * Shaughnessy: 九四好君子吉[[⿱小人-sh]]否
-    * Nosso: 九四好豚君子吉[[⿱小人-sh]]＝否
-    * Diferenças:  → 豚;  → ＝
+    * Nosso: 九四好[[𬛊-sh]]君子吉[[⿱小人-sh]]＝否
+    * Diferenças:  → ＝
 * [[Hex33L5]]
     * Shaughnessy: 九五嘉吉
-    * Nosso: 九五嘉豚吉
-    * Diferenças:  → 豚
+    * Nosso: 九五嘉[[𬛊-sh]]吉
+    * Sem diferenças.
 * [[Hex33L6]]
     * Shaughnessy: 上九肥亡不𥝢[[sh-outer-black]]
-    * Nosso: 上九肥豚亡不利[[sh-outer-black]]
-    * Diferenças:  → 豚; 𥝢 → 利
+    * Nosso: 上九肥[[𬛊-sh]]亡不利[[sh-outer-black]]
+    * Diferenças: 𥝢 → 利
 
 ## [[Hex38]]
 

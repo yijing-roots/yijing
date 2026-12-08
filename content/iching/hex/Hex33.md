@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 遯
-    sh: 豚
+    sh: |
+      [[𬛊-sh]]
     tsi: 敚
     mw: 掾
     fu: 椽
@@ -20,7 +21,8 @@ name:
 zhouyi: # judgement
   sources:
     re: 遯：亨，小利貞。
-    sh: 豚[[sh-outer-black]]卿少利貞
+    sh: |
+      [[𬛊-sh]][[sh-outer-black]]卿少利貞
     fu: |
       …之以吉居事不吉
     mw: 掾亨小利貞乚

@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九三：係遯，有疾厲，畜臣妾吉。
     mw: 九三爲掾有疾[[𭙿-mw]]畜僕妾吉乚
-    sh: 九晶係豚又疾[[𥖣-sh]]畜臣妾吉
+    sh: 九晶係[[𬛊-sh]]又疾[[𥖣-sh]]畜臣妾吉
 tuanzhuan: # commentary
   sources:
     re: |

@@ -15,6 +15,10 @@ No [[Hex33L2]] (莫之勝說, "ninguém consegue soltá-lo"), onde o texto receb
   ![Transcrito](/chinese/pict/⿱丷犮-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota, dizem que o caractere "ainda precisa ser estudado" (字待考); uma possibilidade é lê-lo como 敓, que o 《廣韻》 explica como "tomar à força, forma antiga de 奪" ([[Shangbo III]], p.181 do PDF). Na transcrição, imprimem a leitura com ponto de interrogação (敓?).
+* **Composição** (da forma impressa): ⿱丷犮
+    * 丷 (八): dois traços que se abrem.
+    * 犮: um cão (犬) com um traço que o corta, "o cão que corre"; dá o som de 拔 e 跋.
+    * Os estudiosos veem aqui outras partes: 兌 com 又, 八 com 丈, 弁, 家 (veja "Na literatura").
 * O Manuscrito de Mawangdui tem 奪 ("arrancar, tirar") nesse lugar; Fuyang e o texto recebido têm 說.
 * O caractere não existe no Unicode; ⿱丷犮 é só uma descrição da forma impressa. Na foto, vê-se em cima dois traços curtos e embaixo um elemento parecido com 犮 ou 友.
 
@@ -31,7 +35,25 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos Reinos Combatentes, "tomar" também se escreve 敓: 攴 (a mão com o bastão) dá o sentido e 兌 o som. No 《緇衣》 de 郭店: "生不可敓志，死不可敓名" ("em vida não se pode tirar a vontade, na morte não se pode tirar o nome"), onde o 《禮記》 tem 奪.
     * O [[Shuowen Jiezi]] explica 奪 como "手持隹失之也" ("o pássaro que escapa da mão"): perder. 段玉裁 diz que "perder" é o sentido de 奪, e "tomar" o de 敓; depois o uso se inverteu.
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.93-95 do livro (p.97-99 do PDF), sobre o [[Hex33L2]] (莫之勝說):
+
+* Os editores: o caractere "precisa de estudo"; transcrevem uma forma com 八 em cima; ou se lê 敓 ("tomar à força", o 廣韻: o 古字 de 奪): "amarrado com firmeza". Mawangdui tem 奪, o texto recebido 說 ("soltar").
+* 楊澤生 (2004-04-24; 2006-01): 八 com 丈; 八 dá som e sentido; lido 判 / 胖 / 料; "dividir", perto de 說 = 脫, "soltar".
+* 何琳儀 e 程燕 (2004-05-16): talvez 兌, que se troca com 兌 de 說.
+* 黃錫全 (2004-06-22; 2006-01): 癹, lido 撥, "jogar fora, livrar-se"; ou 弁, lido 辨 / 判, "separar" (prefere 弁).
+* 陳斯鵬 (2005-04-25; 2008-03): 兌 com 又 (o último traço de 兌 serve também de primeiro traço de 又): é 敓 sem dúvida, que se troca com 說 e 奪.
+* 陳惠玲 (2005-10, p.81): talvez 夋, lido 判. 季旭昇 (2005-10): lido 判, mas a forma "precisa de estudo".
+* 李零 (2006-04): mal escrito; com 八, 子 e 又: um 敓 deformado.
+* 蘇建洲 (2007-01-17; 2008-01): a leitura de 何琳儀 é possível; ou é 家, com o 八 de cima sendo o 宀 partido; lido 說 / 脫 ou 解.
+* [[Lin Zhipeng 2007]]: 八 e 犮 dando o som; lido 拔, "arrancar": amarrado com o couro do boi amarelo, ninguém consegue arrancar.
+* 白於藍 (2008-01, p.204): um pouco apagado; é 敓.
+* Os organizadores (按): por enquanto seguem 兌 (何琳儀); lido 敓, "a confirmar".
+
 ## Interpretações
+* (陳斯鵬, 李零, 白於藍, os organizadores do [[Shangbo Jishi III]]) 敓 = 奪 / 說, "tirar, soltar".
+* ([[Lin Zhipeng 2007]]) 拔, "arrancar".
+* (楊澤生, 黃錫全, 陳惠玲) 判 / 辨, "separar".
 * (Editores, com dúvida) É 敓 = 奪, "arrancar": "ninguém consegue arrancá-lo", o que coincide com o 奪 de Mawangdui.
 * (Texto recebido) 說 = 脫, "soltar, desatar".
 * (林志鵬, [[Lin Zhipeng 2007]]; referência trazida pelo autor do projeto) O caractere tem 八 e 犮, os dois indicando o som, e deve ser lido 拔, "arrancar": no [[Shuowen Jiezi]], 犮 tem 犬 (o cão), mas aqui tem 又 (a mão), de onde o sentido de arrancar; 八 é um segundo indicador de som. A frase seria "amarra-se com o couro do boi amarelo, e ninguém consegue arrancá-lo". O artigo recusa a leitura dos editores (敚) e a de 楊澤生 (判), e nota que o 奪 de Mawangdui e o 說 (脫) do texto recebido têm sentidos próximos. O texto original e a tradução:

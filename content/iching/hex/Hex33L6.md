@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：肥遯，无不利。
     mw: 尚九肥掾先不利
-    sh: 上九肥豚亡不利[[sh-outer-black]]
+    sh: 上九肥[[𬛊-sh]]亡不利[[sh-outer-black]]
 tuanzhuan: # commentary
   sources:
     re: |
