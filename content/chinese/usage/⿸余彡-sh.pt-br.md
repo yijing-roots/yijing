@@ -28,7 +28,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 余: veja as formas antigas e a explicação do [[CUHK Lexis]] em [[𡌆-sh]] (uma cabana simples; a forma original de 舍).
 * Segundo o [[CUHK Lexis]]:
     * Nos bronzes, 豫 é 象 (o elefante) com 予 (que dá o som); 予 e 呂 eram um só caractere. O [[Shuowen Jiezi]] diz que o sentido original é "elefante grande".
-    * Nas tiras de Chu, 豫 é muitas vezes lido 舍 (veja [[𫏡-sh]]). O sentido "contente, à vontade" é o do 《爾雅》: "豫，樂也".
+    * Nas tiras de Chu, 豫 é muitas vezes lido 舍 (veja [[豫-sh]]). O sentido "contente, à vontade" é o do 《爾雅》: "豫，樂也".
 
 ## Interpretações
 * (Editores) É uma forma de 豫, com 余 dando o som.
