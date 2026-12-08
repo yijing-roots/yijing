@@ -324,7 +324,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex47L6: the damaged character after 㓷 (written �): 袁瑩 (2008, in the 集釋) reads it as 帶; check on the photo whether its traces fit.
 * Hex64L2: unk-曳-sh, the 集釋 readings (逸, the hare on top and water below) to be checked on the photo.
 * Hex03L3 (mw): unk-吝-mw, no literature found yet.
-* Hex52L2: 陵-sh, no photo crop yet. Hex52L3: 瞙 vs Shaughnessy's EB06 (目 beside 堇).
+* Hex52L2: 陵-sh, no photo crop yet. Hex52L3: 瞙 vs Shaughnessy's EB06 (目 beside 堇); 徐在國 (in the 集釋) also reads 目 with 堇 (lido 限). Hex52L3: 同-sh, the editors' 同 (supported by the 民之父母 form) vs 㕣 / 𠔉 / 合 (several scholars).
 * Hex53L1: ⿲𠂤水𠂤-sh vs EB0B. Hex53L2: 鑾-sh vs EB0D.
 * Hex55L4: 斗 vs Shaughnessy's EB0E (something on the left).
 * Hex59L1: 拯 vs Shaughnessy's EB12 (like 整).
@@ -353,6 +353,9 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * 𪚔-sh (Hex48): the scholars analyse the form very differently (龍 over 大 in the print; 李零: 采 月 / 隹 心 / 犬; 徐在國: 類 + 惟; 陳劍: the Chu 達 phonetic): the page lists all of them; not checked on the photo.
     * Hex49L3: our 敦 corrected to 𫿀-sh (U+2BFC0, 京 beside 攵): the editors print it, the photo has 京 (with 小 at the bottom, not the 子 of 享), and the 集釋 transcribes the same; another look-alike error. Per CUHK, the Chu 就 is 亯 over 京 sharing strokes, hence the 京. The interpretation on the page is ours.
     * Hex49: the 集釋 compilers say our 呣 is written top-bottom on the strip (每 over 口?), not side by side; not checked on the photo, transcription unchanged.
+    * Hex52L3: our 衛 corrected to ⿲彳⿱幺月亍-sh (行 split around 幺 over 月, the middle of 胤): the editors print it, the photo shows the 幺 loops, Shaughnessy's EB08 is the same form (his svg is the inline image), and CUHK files this slip's form under 胤. A look-alike error.
+    * Hex52L5: our 頰 corrected to ⿰父頁-sh (the same form as in Hex31L6; the editors print 父 beside 頁, and the photo matches the Hex31L6 one). A look-alike error.
+    * Hex52L3: new page 同-sh (not linked from the text, like 菜-sh): the form (two slanting strokes over 口) is read 同 by the editors and CUHK, 㕣 / 𠔉 / 合 by others; the old forms were compared with the photo (closest to the 同 of 民之父母 13). The interpretation 厲同心 = "danger joins the hearts" is ours.
     * Scholars quoted through the 集釋 are summarised by us from its pages (read as images; some small glyphs could not be read and are marked).
 * sh and sh2 merged (2026-12-08, the user agreed): `sh` is now our transcription, and the generator no longer has `sh2` ("Shanghai (2)"). Shaughnessy's 217 values are on `content/sources/Unearthing the Changes - Xangai.pt-br.md`, each with ours and an automatic list of differences (150 lines differ; a private-use glyph counts as equal when its page says it is the same form as our usage page). The source descriptions of sh and mw now say "our own transcription". Not done: Shaughnessy's readings were not added one by one to the usage pages; most of those pages already name his form.
 * Shaughnessy's private-use characters in `sh` where sh2 is a Unicode character (2026-12-08). Every such glyph was compared with the editors' print (or, where marked on the page, only with the sh2 Unicode character), at small size:

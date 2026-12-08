@@ -9,7 +9,20 @@ No [[Hex31L6]] (咸其輔頰舌, "sentir nas bochechas, nas maçãs do rosto e n
 [[Shangbo III]] \[p.43 do PDF, tira 27, 2º pedaço, no [[Hex31L6]], após 上六欽]
 :::
 
+O mesmo caractere aparece no [[Hex52L5]] (艮其輔, no texto recebido):
+
+![Manuscrito, tira 49](/chinese/pict/⿰父頁-sh-original-2.png)
+
+::: figcaption
+[[Shangbo III]] \[p.65 do PDF, tira 49, 2º pedaço, depois de 六五艮丌 ([[Hex52L5]])]
+:::
+
 ## Fatos
+* **No [[Hex52L5]]**, os editores imprimem a mesma forma:
+
+  ![Transcrito, tira 49](/chinese/pict/⿰父頁-sh-transcr-2-wbg.png) — [[Shangbo III]] \[p.65 do PDF]
+
+  A nossa transcrição tinha ali 頰 ("bochecha"), uma forma parecida (夾 no lugar de 父); corrigido em 2026-12-08. Mawangdui tem ali também [[⿰肉父-mw]]; as tiras Han têm 父; o texto recebido, 輔.
 * Os editores do [[Shangbo III]] imprimem o caractere assim e explicam: "com 父 e com 頁". O 《集韻》 registra a mesma palavra escrita com 車 + 頁, e também com 車 + 父; os editores concluem que é provavelmente 輔. Citam o 《釋名》: o maxilar se chama 輔車, "porque seus ossos são fortes e sustentam a boca" ([[Shangbo III]], p.178 do PDF):
 
   ![Transcrito](/chinese/pict/⿰父頁-sh-transcr-wbg.png) — [[Shangbo III]]
@@ -43,6 +56,8 @@ Segundo o [[Shangbo Jishi III]], p.89 do livro (p.93 do PDF), sobre o [[Hex31L6]
 * 徐在國 (2004-04-24): o caractere aparece também na tira 49; é um caractere que o 玉篇 explica como "o osso da bochecha" e o 集韻 diz que também se escreve 輔: é uma variante de 輔. O ⿰肉父 de Mawangdui é 脯, empréstimo por 輔.
 * 劉寶俊 (2015-03): o 輔 com 頁 (a cabeça) ou 面 (o rosto) é "a bochecha"; com 車 ou 木, é a peça do carro. 䏦 é, no chinês de Chu, a mesma palavra que o 集韻 explica como "gordo"; ou se lê 舌.
 * Os organizadores: seguem 徐在國.
+
+* No [[Hex52L5]], p.131-132 do livro (p.135-136 do PDF): os editores: Mawangdui tem a forma com 肉, o texto recebido 輔. 徐在國 (2004-04-24): é o mesmo que 𩒺 (甫 ao lado de 頁, a forma de 輔 registrada no 集韻). 何琳儀 (2007-11): as tiras Han têm 父. Sobre o caractere seguinte (畬 / 序): 黃人二 diz que tem 呂, com 余 dando o som, lido 序; 陳惠玲 (2005-10, p.140): de 余, com 呂 dando o som, transcrito 舒; 李守奎, 曲冰 e 孫偉龍 (2007-12): 予 e 余 dão os dois o som.
 
 ## Interpretações
 * (Editores) É 輔, "o maxilar".

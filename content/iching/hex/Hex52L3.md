@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       …厲薰…
     mw: 九…戾亓肥[[𭙿-mw]]熏心乚
-    sh: 九晶艮丌瞙[[㓹-sh]]丌衛[[𥖣-sh]]同心
+    sh: 九晶艮丌瞙[[㓹-sh]]丌[[⿲彳⿱幺月亍-sh]][[𥖣-sh]]同心
 tuanzhuan: # commentary
   sources:
     re: |

@@ -792,16 +792,16 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 其 → 丌; 其 → 丌; 其 → 丌
 * [[Hex52L3]]
     * Shaughnessy: 九晶艮其[[㓹-sh]]其礪同心
-    * Nosso: 九晶艮丌瞙[[㓹-sh]]丌衛[[𥖣-sh]]同心
-    * Diferenças: 其 → 丌瞙; 其礪 → 丌衛[[𥖣-sh]]
+    * Nosso: 九晶艮丌瞙[[㓹-sh]]丌[[⿲彳⿱幺月亍-sh]][[𥖣-sh]]同心
+    * Diferenças: 其 → 丌瞙; 其 → 丌; 礪 → [[𥖣-sh]]
 * [[Hex52L4]]
     * Shaughnessy: 六四艮其躳
     * Nosso: 六四艮丌躳
     * Diferenças: 其 → 丌
 * [[Hex52L5]]
     * Shaughnessy: 六五艮其[[⿰父頁-sh]]言又𢘓亡
-    * Nosso: 六五艮丌頰言又畬[[𢘓-sh]]亡
-    * Diferenças: 其[[⿰父頁-sh]] → 丌頰;  → 畬
+    * Nosso: 六五艮丌[[⿰父頁-sh]]言又畬[[𢘓-sh]]亡
+    * Diferenças: 其 → 丌;  → 畬
 * [[Hex52L6]]
     * Shaughnessy: 上九[[𦎫-sh]]艮吉[[sh-outer-black]]
     * Nosso: 上九[[𦎫-sh]]艮吉[[sh-outer-black]]

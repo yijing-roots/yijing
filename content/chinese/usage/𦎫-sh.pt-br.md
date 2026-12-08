@@ -48,6 +48,8 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.63-64 do livro (p.67-68 do PDF), sobre o [[Hex24L5]]: os editores leem 敦; 丁四新 (2011-04) nota que o texto de Han (Fuyang) também tem 敦. Os organizadores dizem que no alto da tira 19 sobram traços do 五 de 六五.
 
+* No [[Hex52L6]] (敦艮, no texto recebido), p.131-132 do livro (p.135-136 do PDF): os editores leem 敦; 黃人二 lê 頓, "parar"; 丁四新 (2011-04): o 艮 é igual no texto recebido e nas tiras Han.
+
 ## Interpretações
 * (Editores) 敦, "espesso, generoso, firme".
 * ([[CUHK Lexis]], segundo 馬如森, 馬敍倫 e 楊樹達) O desenho é um carneiro oferecido no templo, ou cozido para o sacrifício.
