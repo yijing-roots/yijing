@@ -326,7 +326,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex03L3 (mw): unk-吝-mw, no literature found yet.
 * Hex52L2: 陵-sh, no photo crop yet. Hex52L3: 瞙 vs Shaughnessy's EB06 (目 beside 堇); 徐在國 (in the 集釋) also reads 目 with 堇 (lido 限). Hex52L3: 同-sh, the editors' 同 (supported by the 民之父母 form) vs 㕣 / 𠔉 / 合 (several scholars).
 * Hex53L1: ⿲𠂤水𠂤-sh vs EB0B. Hex53L2: ⿱傿䖵-sh (傿 in the editors' print) vs 侃 over 虫虫 (陳偉, 李零, Shaughnessy's EB0D); the photo leans a little to 侃 (three slanting strokes like the bronze 侃's 彡).
-* Hex55L4: 斗 vs Shaughnessy's EB0E (something on the left).
+* Hex55L4: 斗 vs Shaughnessy's EB0E (something on the left). In the 集釋: 何琳儀 sees 主 written inside the dipper (an added sound element), 李零 compares it with the 斗 of the 曾侯乙 lacquer box (土 inside 斗), 曹錦炎 transcribes 抖. The 集釋 also marks a lost character between 日中 and 見; on the photo (strip 51, piece 3) the spacing of the characters is regular and no gap is visible (our check, 2026-12-08).
 * Hex59L1: 拯 vs Shaughnessy's EB12 (like 整).
 * Hex62L6: ⿱化止-sh vs EB14 (like 湯).
 * Hex63L4: 䋈-sh vs EB15.
@@ -357,6 +357,7 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * Hex52L5: our 頰 corrected to ⿰父頁-sh (the same form as in Hex31L6; the editors print 父 beside 頁, and the photo matches the Hex31L6 one). A look-alike error.
     * Hex52L3: new page 同-sh (not linked from the text, like 菜-sh): the form (two slanting strokes over 口) is read 同 by the editors and CUHK, 㕣 / 𠔉 / 合 by others; the old forms were compared with the photo (closest to the 同 of 民之父母 13). The interpretation 厲同心 = "danger joins the hearts" is ours.
     * Hex53L2: page 鑾-sh renamed ⿱傿䖵-sh: our transcription and the page had 鑾 (䜌 over 金), which is not the editors' print (亻 with 焉 / 鳶, over two 虫). 陳偉, 李零 and Shaughnessy see 侃 on top; the photo is unclear, so the page follows the print and lists both. The old 鑾/sino interpretation was dropped.
+    * Hex55L3: the second 芾 (日中見芾) changed to 茇-sh after the photo: the editors print 芾 twice, but on strip 51 the two characters differ (the first has 巿 below, the second a 犬-like form, as in 包山 6). 張新俊, 季旭昇, 何琳儀, 李零 read 茇. Our interpretation (two different words, not a repetition) is on the page.
     * Scholars quoted through the 集釋 are summarised by us from its pages (read as images; some small glyphs could not be read and are marked).
 * sh and sh2 merged (2026-12-08, the user agreed): `sh` is now our transcription, and the generator no longer has `sh2` ("Shanghai (2)"). Shaughnessy's 217 values are on `content/sources/Unearthing the Changes - Xangai.pt-br.md`, each with ours and an automatic list of differences (150 lines differ; a private-use glyph counts as equal when its page says it is the same form as our usage page). The source descriptions of sh and mw now say "our own transcription". Not done: Shaughnessy's readings were not added one by one to the usage pages; most of those pages already name his form.
 * Shaughnessy's private-use characters in `sh` where sh2 is a Unicode character (2026-12-08). Every such glyph was compared with the editors' print (or, where marked on the page, only with the sh2 Unicode character), at small size:

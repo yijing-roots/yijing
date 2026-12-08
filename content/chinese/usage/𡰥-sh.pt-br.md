@@ -15,6 +15,9 @@ No [[Hex55L4]] (遇其夷主, "encontra o seu senhor igual"), onde o texto receb
   ![Transcrito](/chinese/pict/𡰥-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.210 do PDF): 𡰥 é o mesmo que 夷; o 《集韻》 diz que 夷 ("plano; os povos do leste") "também se escreve 𡰥 ou 尼".
+* **Composição:** ⿸尸二
+    * 尸: uma pessoa sentada ou agachada, vista de lado (para muitos, o 夷, "o povo do leste", que se senta de cócoras).
+    * 二: dois traços (embaixo da pessoa: talvez a esteira, ou só uma marca).
 * [[Unearthing the Changes]] transcreve aqui 夷 (九四豐其坿日中見遇其夷主吉).
 
 ### Formas antigas
@@ -31,7 +34,18 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 夷: nos ossos e nos bronzes, 矢 (a flecha) com uma corda enrolada: a flecha amarrada a um fio, para recuperar a flecha e a presa (segue 陳秉新). **Nos ossos e nos bronzes, 尸 é muitas vezes usado por 夷.** O [[Shuowen Jiezi]] diz que 夷 é "plano" e "o povo do leste".
     * 仁: nos bronzes, 人 e 二 ("a afeição entre as pessoas"); alguns bronzes escrevem 尸 no lugar de 人, como a forma antiga do [[Shuowen Jiezi]]: nos textos antigos, 尸 é uma das maneiras de escrever "pessoa" (alguém sentado). 尸 também dá o som de 仁.
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.136 do livro (p.140 do PDF), sobre o [[Hex55L4]] (遇其夷主):
+
+* Os editores: o mesmo que 夷; 主 como no texto recebido; Mawangdui tem 夷主.
+* 何琳儀, 程燕 (e 房振三; 2004-05-16, 2005-04, 2006-01): 斗 e 主 têm o mesmo grupo de rima; o 主 escrito dentro da concha do 斗 é um elemento de som acrescentado; o mesmo se vê na caixa laqueada das 28 mansões lunares.
+* 李零 (2006-04): o 斗 da tira parece o 斗 do centro do mapa das 28 mansões na tampa da caixa laqueada do túmulo de 曾侯乙; os astrólogos antigos diziam que 斗 rege a terra (土), e ali o 土 está escrito fora do 斗; na tira, o 土 está escrito dentro.
+* 鄭任釗 e 鄭張尚芳 (2006-06): 斗 é a Ursa Maior (北斗); 𡰥主 é "o senhor do sacrifício".
+* 曹錦炎 (2007-11): transcreve o 斗 com 主 ao lado; 主 em forma cheia.
+* Os organizadores: sobre 𡰥, veja o 鬼神之明 (vol. 5, tira 3).
+
 ## Interpretações
+* (鄭任釗, 鄭張尚芳) 夷主, "o senhor do sacrifício".
 * ([[Shuowen Jiezi]], [[CUHK Lexis]]) 𡰥 é, em outros textos, uma forma antiga de 仁; e 尸 sozinho era usado por 夷. A tira pode ser lida como 夷 (com os editores) e, pelo desenho, lembra também 仁 ("a pessoa e o seu par").
 * (Editores) 夷: "plano, igual"; o 夷主 seria um senhor do mesmo nível.
 * *(Interpretação nossa, a verificar)* 尸 é o corpo de uma pessoa sentada ou deitada; 二 é "dois, um par". Uma pessoa com o seu par: o igual, o companheiro, como o "senhor igual" que esta linha encontra.

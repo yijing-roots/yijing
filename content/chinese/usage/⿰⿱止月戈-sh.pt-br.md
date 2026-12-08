@@ -15,6 +15,11 @@ No [[Hex55L6]] (三歲不覿, "três anos sem ver ninguém"), onde o texto receb
   ![Transcrito](/chinese/pict/⿰⿱止月戈-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.211 do PDF): "a forma é frequente nos textos em bambu e se usa por 歲".
+* **Composição:** ⿰⿱止月戈
+    * 止 (em cima à esquerda): o pé, o passo.
+    * 月 (embaixo à esquerda): a lua, o mês (ou 肉, a carne).
+    * 戈 (à direita): a alabarda; no 歲 antigo, uma arma de lâmina larga.
+    * O 歲 antigo é a arma (戉 / 戈) com dois pés (步); nas tiras de Chu, a forma com 月 (o mês, que conta o tempo) é a mais comum.
 * [[Unearthing the Changes]] transcreve 歲 (…其亡人晶歲不覿凶).
 * O [[Shuowen Jiezi]] explica 歲 como "木星也。越歷二十八宿，宣徧陰陽，十二月一次。从步、戌聲" ("a estrela 木星 (Júpiter); percorre as 28 mansões, passa por todo o yin e o yang, e a cada doze meses avança uma estação; de 步, com o som de 戌").
 * O nome ⿰⿱止月戈 só descreve a forma impressa; não existe no Unicode.
@@ -32,6 +37,9 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
     * Nos ossos, 歲 é o ano: um ciclo de colheita (segue 徐中舒).
     * Nos bronzes tardios, um dos pés caiu e entrou 月 (a lua), que dá ao mesmo tempo o sentido e o som (戉, 歲 e 月 rimavam). Nas tiras dos Reinos Combatentes, às vezes é 日 (o sol) em vez de 月: os dois marcam o tempo.
     * 歲 era também a estrela 歲星 (Júpiter), que dá uma volta no céu em cerca de doze anos, avançando uma estação por ano; daí, "ano". O 步 do selo combina com esse andar da estrela.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.137-138 do livro (p.141-142 do PDF), sobre o [[Hex55L6]] (三歲不覿): os editores: forma frequente nas tiras de bambu, usada por 歲 ("ano"). 李守奎, 曲冰 e 孫偉龍 (2007-12): é o 歲 da escrita de Chu. Os organizadores: veja também o 李頌 (vol. 8, tira 1, verso). O caractere seguinte (覿, "ver"): 徐在國 (2004-04-24) diz que tem 見 com 犢 dando o som, e se troca com o 覿 recebido e o 遂 de Mawangdui.
 
 ## Interpretações
 * (Editores) 歲, "ano".

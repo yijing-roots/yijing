@@ -14,6 +14,10 @@ No [[Hex55L5]] (來章, "vem a beleza"), onde o texto recebido e o Manuscrito de
 
   ![Transcrito](/chinese/pict/莝-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição** (da forma impressa): ⿱艹⿱來土 (艹 sobre 來 sobre 土; parecida com 莝, 艹 sobre 坐)
+    * 艹: as plantas.
+    * 來: o trigo, com a espiga e as raízes; dá o som (lái).
+    * 土: a terra. (Veja [[⿱來土-sh]], o mesmo 來 sobre 土, sem 艹.)
 * Na nota ([[Shangbo III]], p.210 do PDF), dizem que é "também o caractere 萊", lido como 來.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB0F ([[]]).
 * A forma impressa é 艹 sobre 來: o 來, com os dois 人 dos lados e os traços horizontais embaixo, é o que a faz parecer 坐.
@@ -35,6 +39,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Sobre o "mandado pelo Céu" do [[Shuowen Jiezi]], 張舜徽 e 李裕 lembram que o trigo não é nativo da China: veio do oeste (do Crescente Fértil), e por isso "o trigo" seria "o que veio".
     * Em Chu, há também uma variante de 來 com 止 (o pé) embaixo (segue 劉釗; 郭店．語叢四 21).
     * 萊 é uma erva comestível (藜), e também o campo deixado em pousio, ou o capim que cresce nele; e "limpar o capim".
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.137 do livro (p.141 do PDF), sobre o [[Hex55L5]] (來章): os editores: o mesmo que 萊, lido 來; 鄭任釗 e 鄭張尚芳 (2006-06) falam sobre o 㦛 seguinte (veja [[㦛-sh]]).
 
 ## Interpretações
 * (Editores) 萊 (uma erva), usado pelo som por 來 ("vir").
