@@ -54,6 +54,7 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; par
     * Pedras de Han (熹平石經, 175-183 EC): ![pedra de Han](/chinese/pict/hist/覿-35_23-wbg.png) — [[Zi Tools]] 35_23. O [[Zi Tools]] não diz de que trecho vem; no Yijing, 覿 só aparece em 三歲不覿 ([[Hex47L1]] e [[Hex55L6]]), e 羅振玉 registra o do [[Hex47L1]] (veja acima). 覿 também aparece em outros clássicos das pedras, então não sabemos se a imagem é deste trecho.
 
 ### Na literatura
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 34 (sobre o [[Hex04]]; p.72 do livro; escrita à mão; nossa leitura): "𢷺，王弼本作瀆。《說文》『黷，握持垢也』，則𢷺當是黷之異體" — "o texto de 王弼 tem 瀆. O 《說文》 diz: '黷 é segurar a sujeira'; então 𢷺 deve ser uma variante de 黷". 黷 (dú) é "sujar, profanar", a mesma palavra que o 瀆 do texto recebido ("profanação" pela repetição da consulta). Na mesma nota ele discute o 吉 da seda, onde o texto de 王弼 tem 告: 吉 e 告 às vezes se trocam na seda, e aqui o sentido pede 告; mas as pedras de Han também têm 不吉.
 * [[Liao Mingchun Mawangdui]] escreve, no [[Hex04]], o mesmo 𢷺 (扌 com 賣) \[p.3 do PDF]. No [[Hex47L1]], porém, o lado esquerdo é 彳 ("andar"), não 扌 \[p.10 do PDF]:
 
   ![Liao Mingchun](/chinese/pict/𢷺-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.10 do PDF]
@@ -61,6 +62,8 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; par
   Na foto da seda do [[Hex47L1]] (acima), o lado esquerdo também parece 彳: dois traços curtos inclinados e um vertical (nossa observação, 2026-12-08). **A conferir:** 扌 ou 彳 no [[Hex47L1]].
 
 ## Interpretações
+* (張政烺) 𢷺 é uma variante de 黷, "segurar a sujeira", "profanar".
+* *(Interpretação nossa, a verificar)* Se 𢷺 é 黷, a mão (扌) toma o lugar do 黑 (o preto, a sujeira): o desenho mostra a mão que pega a sujeira, como diz o 《說文》 ("握持垢"). Repetir a consulta (再三) seria sujar com as mãos o que é sagrado.
 * (Jicheng) Usado por 瀆 no [[Hex04]] e por 覿 no [[Hex47L1]], pelo som.
 * Observação anterior desta página: "vejo no componente direito 宀 seguido imediatamente por 目. Não vejo em nenhum lugar na evolução de 擯/賓 algo parecido com isso": (veja a imagem abaixo). De fato, o desenho não é 賓: o que parece um 宀 sobre 目 é a parte de cima de 賣 (𧶠), isto é, 𡍬, a forma antiga de 睦; e, segundo o [[Duanzhu Shuowen]], a parte de baixo de 𡍬 é mesmo um olho (目) antigo (veja as formas antigas acima).
 * *(Interpretação nossa, a verificar)* 𧶠 tem o olho (目), e 覿 é "ver, encontrar-se com alguém"; 瀆 é "profanar, tratar o sagrado sem respeito". 𢷺 põe a mão (扌) ao lado: tocar ou mexer no que só se deveria olhar. No [[Hex04]], perguntar de novo à divinação é como pôr a mão no que é sagrado.

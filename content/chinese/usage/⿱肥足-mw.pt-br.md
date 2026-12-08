@@ -36,6 +36,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.10 do PDF].
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 21 (sobre o [[Hex52L3]], 根其肥; p.71 do livro; escrita à mão, com acréscimos nas margens; nossa leitura): ali a seda escreve só 肥, onde as pedras de Han e o texto de 王弼 têm 腓; o 經典釋文 diz "腓，本又作肥" ("腓: outro texto escreve 肥"). Numa nota na margem, ele lembra que no 咸 ([[Hex31]]) a seda escreve este 肥 sobre 足, "com 足 e o som de 肥", e explica que 腓 é o que hoje se chama 腿肚子, a barriga da perna. No [[Hex52L3]], portanto, 肥 está emprestado por 腓.
 
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) No [[Hex31L2]], o caractere é uma forma de 腓 (panturrilha), com 足 indicando a parte do corpo e 肥 dando o som. No [[Hex31L3]], seria erro de cópia por 股.

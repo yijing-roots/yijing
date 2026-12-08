@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六三：得敵，或鼓或罷，或泣或歌。
-    mw: …或鼔或皮乚或汲乚或歌乚
+    mw: …或[[鼔-mw]]或皮乚或汲乚或歌乚
     sh: …
 tuanzhuan: # commentary
   sources:

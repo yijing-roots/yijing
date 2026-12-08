@@ -43,7 +43,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   ![Liao Mingchun](/chinese/pict/蔕-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
 * [[Liao Mingchun Mawangdui]] pula o [[Hex23L2]] inteiro: depois de 初六…兇 vem direto 六三 \[p.3 do PDF]. Na seda e no [[Jicheng III]] a linha está lá (六二剶臧以辯蔕貞兇); deve ser um salto de olho, porque as duas linhas são quase iguais.
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 29 (p.71 do livro; escrita à mão, com correções; nossa leitura): "蔑，原戴，為蔑之或誤字，假為蔑" — "蔑: o original [a seda] tem 戴; é uma variante ou um erro de escrita de 蔑, e está por 蔑". Ou seja, 張政烺 também leu 戴, como [[Liao Mingchun Mawangdui]]. Na margem há um acréscimo posterior que não conseguimos ler com segurança (começa com 疑是…, "talvez seja…", e cita o 《說文》 e o 老子 B). O [[Jicheng III]], mais recente, imprime 蔕, sem nota.
 
 ## Interpretações
+* (張政烺, 廖名春) 戴, variante ou erro de escrita de 蔑, usado por 蔑.
 * (Jicheng) 蔕, usado por 幭 e por 蔑.
 * *(Interpretação nossa, a verificar)* Na foto, a forma (um pente em cima, uma tampa no meio, 巾 embaixo) se parece com o 帶 de Qin acima, o que apoia o 蔕 do [[Jicheng III]]. O 戈 da direita, que aparece na forma ⿰苜戈, não está claro na foto.

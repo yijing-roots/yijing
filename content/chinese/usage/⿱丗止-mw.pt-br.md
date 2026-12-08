@@ -40,8 +40,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.6 do PDF].
+* [[Zhang Zhenglang]], 《六十四卦》校勘記 (sobre o [[Hex48L3]]; p.76 do livro; escrita à mão; nossa leitura): "⿱丗止，王弼本作渫。⿱丗止从止，世聲，即迣之異體" — "o texto de 王弼 tem 渫. O caractere tem 止 (o pé) e o som de 世: é uma variante de 迣 (com 辶, 'andar', no lugar de 止)". Daí a leitura 渫 pelo som.
 
 ## Interpretações
+* (張政烺) Variante de 迣 (止 por 辶, com 世 dando o som), usada por 渫.
 * (Jicheng) Usado por 泄/渫, pelo som de 世.
 * (Correção) Esta página dizia que, nos bronzes, 世 às vezes é escrito com 止 embaixo. As fontes não mostram isso: o que os bronzes tardios põem embaixo de 世 é 立 (veja as formas antigas acima). O que existe é a explicação de 于省吾, para quem o próprio 世 vem de 止.
 * *(Interpretação nossa, a verificar)* O 止 de Mawangdui pode estar no lugar do 立 que os bronzes tardios põem embaixo de 世 (os dois desenham os pés de uma pessoa: 止 o pé, 立 a pessoa de pé no chão). Também pode ser uma escrita de 世 que mostra o 止 que 于省吾 via nele.

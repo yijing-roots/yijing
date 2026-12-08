@@ -34,7 +34,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve 木 com uma parte direita que, nesta impressão pequena, parece mais 豖 (o que daria 椓) do que 尗 \[p.6 do PDF]:
 
   ![Liao Mingchun](/chinese/pict/𣐹-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.6 do PDF]
+* [[Zhang Zhenglang]], 《六十四卦》校勘記 (sobre o [[Hex48L4]]; p.76 do livro; escrita à mão; nossa leitura): "𣐹即椒，王弼本作甃。椒假為甃" — "𣐹 é 椒 (a pimenteira); o texto de 王弼 tem 甃 (o revestimento de tijolos do poço); 椒 está emprestado por 甃". 尗 é a forma antiga de 叔, a parte fonética de 椒.
 
 ## Interpretações
+* (張政烺) 𣐹 = 椒, usado por 甃 pelo som.
 * (Jicheng) Forma de 椒, usada por 甃 pelo som.
 * *(Interpretação nossa, a verificar)* Com 木, o desenho fala de madeira: um poço pode ser escorado com madeira antes de ser revestido de tijolos. Mas o mais provável é que seja só um empréstimo pelo som.

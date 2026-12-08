@@ -37,6 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve 親 \[p.4 do PDF]:
 
   ![Liao Mingchun](/chinese/pict/⿰⿱示土見-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.4 do PDF]
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 46 (p.74 do livro; escrita à mão): ele escreve a frase como 親之于繱勒 e só observa que o texto de 王弼 não tem o 之. Ou seja, nas notas dele o caractere ainda é 親, a leitura antiga que o [[Jicheng III]] depois abandonou (veja acima).
 
 ## Interpretações
 * (Jicheng) De 土, com o som de 視; usado por 寘, "colocar".

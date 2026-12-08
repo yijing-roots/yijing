@@ -38,6 +38,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve 欠 com uma parte esquerda que parece 束 (com o quadrado no meio), o que daria 欶, e não 朿; a diferença é pequena nesta impressão \[p.10 do PDF]:
 
   ![Liao Mingchun](/chinese/pict/𭭇-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.10 do PDF]
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 109 (sobre o [[Hex45L6]]; p.79 do livro; escrita à mão; nossa leitura): "𭭇，王弼本作咨，周易集解作資。𭭇从欠，朿聲" — o texto de 王弼 tem 咨 e o 周易集解 tem 資; o caractere tem 欠 e o som da parte esquerda. Na letra dele, não conseguimos ter certeza se a parte esquerda é 朿 (cì, som próximo de 咨 zī) ou 束; pelo som, 朿 é o mais provável.
 
 ## Interpretações
 * (Jicheng, 于豪亮) Usado por 咨, pelo som de 𠂔 (ou de 次).

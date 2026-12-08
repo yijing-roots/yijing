@@ -39,11 +39,18 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Os vasos 豆 aparecem em Shang e são comuns nas Primaveras e Outonos e nos Reinos Combatentes; eram de barro, de madeira ou de bronze, e serviam também nos ritos. Só depois 豆 foi emprestado para "feijão".
 
 ### Na literatura
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 36 (p.73 do livro; escrita à mão; nossa leitura): "王弼本作「觀我朵頤」。《釋文》云「朵，京作揣」。按《老子》第九章「揣而銳之」，帛書乙本揣作𢭃。𢭃字微殘，尚可辨認，是帛書與京本相同。𢭃、揣均讀為朵，動也。" Ou seja:
+    * o texto de 王弼 tem 朵; o 經典釋文 (de 陸德明, séc. VII) registra que o texto de 京房 (séc. I AEC) tinha 揣;
+    * no 老子 de Mawangdui (manuscrito B), o 揣 de 揣而銳之 ("forjar e afiar a lâmina", cap. 9) é escrito com este mesmo 𢭃;
+    * o caractere aqui está um pouco danificado, mas ainda se reconhece; portanto a seda concorda com o texto de 京房;
+    * 𢭃 e 揣 se leem 朵, "mexer-se".
 * [[Liao Mingchun Mawangdui]] escreve um caractere com 扌 (a mão) à esquerda, sem colchetes; nesta impressão pequena, a parte direita não se lê com certeza \[p.3 do PDF]:
 
   ![Liao Mingchun](/chinese/pict/𢭃-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
 
 ## Interpretações
+* (張政烺) 𢭃 é a forma com que a escrita de Mawangdui escreve 揣 (como no 老子 B); a seda concorda com o texto de 京房 (揣). Lido 朵, "mexer-se".
 * (Jicheng) Usado por 朵, pelo som.
 * *(Interpretação nossa, a verificar)* A mão junto do vaso de comida (豆): pegar comida. A linha fala de quem deixa a sua tartaruga sagrada para olhar o outro comer (觀我朵頤): na seda, o desenho mostra a mão que leva o alimento à boca.
+* *(Interpretação nossa, a verificar)* A nota de 張政烺 junta as três versões: 揣 (京房), 端 (Fuyang) e 朵 (texto recebido) soam parecido, e 揣 e 端 têm a mesma parte fonética, 耑 (duān). Se o 𢭃 da seda é o 揣 de 京房, Mawangdui e Fuyang escrevem a mesma palavra, e o 朵 do texto recebido é outra forma dela.
 * *(Interpretação nossa, a verificar)* O 康熙字典 dá a 𢭃 o som de 短, e o manuscrito de Fuyang tem 端, de som próximo: Mawangdui e Fuyang podem estar escrevendo a mesma palavra.

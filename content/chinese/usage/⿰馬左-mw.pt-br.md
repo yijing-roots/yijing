@@ -34,7 +34,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.10 do PDF].
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 108 (sobre o [[Hex45L3]]; p.79 do livro; escrita à mão; nossa leitura): "⿰馬左，王弼本作嗟。《爾雅·釋詁》『嗟、咨，𧨅也』。《釋文》云『本或作⿰馬左』。…字林…皆古嗟字" — o texto de 王弼 tem 嗟 ("ai!"); o 經典釋文 (séc. VII) registra que **outro texto do Yijing também escrevia ⿰馬左**; e (citando o 字林) seriam formas antigas de 嗟. Ou seja, a forma da seda não é só um erro do copista: ela circulava em outras versões.
 
 ## Interpretações
+* (張政烺) Forma antiga de 嗟, registrada também pelo 經典釋文 em outro texto do Yijing.
 * (Jicheng) Usado por 嗟, pelo som.
 * *(Interpretação nossa, a verificar)* Existe no Unicode o caractere 𩥙 (馬 com 差); ⿰馬左 pode ser uma forma abreviada dele, mas não sabemos seu sentido. Se 左 ("esquerda", também "desviado") é mais que o som, o cavalo que puxa para o lado combinaria com quem avança sem conseguir (无攸利, "nada é favorável").
