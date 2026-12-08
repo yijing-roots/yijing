@@ -1,9 +1,9 @@
 ---
-title: ⿰土竺 por 畜 (manuscrito de Xangai)
+title: ⿱竺土 por 畜 (manuscrito de Xangai)
 ---
 No nome do [[Hex26]] (texto recebido: 大畜), o Manuscrito de Xangai escreve 大 seguido de um caractere formado por 竹 (bambu), 二 e 土 (terra):
 
-![Manuscrito](/chinese/pict/⿰土竺-sh-original.png)
+![Manuscrito](/chinese/pict/⿱竺土-sh-original.png)
 
 ::: figcaption
 [[Shangbo III]] \[p.38 do PDF, tira 22, logo após 大]
@@ -12,20 +12,24 @@ No nome do [[Hex26]] (texto recebido: 大畜), o Manuscrito de Xangai escreve �
 ## Fatos
 * Os editores do [[Shangbo III]] transcrevem com 土 à esquerda e 竺 à direita:
 
-  ![Transcrito](/chinese/pict/⿰土竺-sh-transcr-wbg.png) — [[Shangbo III]] \[p.170 do PDF]
+  ![Transcrito](/chinese/pict/⿱竺土-sh-transcr-wbg.png) — [[Shangbo III]] \[p.170 do PDF]
 
 * Nota dos editores \[p.171 do PDF]: "從土，竺聲，《說文》所無。竺聲之字與「畜」同韻，也可讀為「畜」": o caractere é composto de 土 com o som de 竺, não está no 《說文》, e os caracteres com o som de 竺 rimam com 畜, podendo ser lidos como 畜.
-* Na foto, o 土 parece estar embaixo, e não à esquerda: 竹 em cima, 二 no meio, 土 embaixo, como no caractere que [[Unearthing the Changes]] usa (![Shaughnessy](/chinese/pict/unk-char-zhu-wbg.png), ⿱竺土). Seguimos os editores na transcrição, como de costume.
-* **Composição** (da forma impressa): ⿰土竺; na foto, talvez ⿱竺土.
+* Na foto, o 土 está embaixo, e não à esquerda: 竹 em cima, 二 no meio, 土 embaixo, como no caractere que [[Unearthing the Changes]] usa (U+EA45, ⿱竺土). A foto é clara (竹 em cima, 二 no meio, 土 embaixo, numa só coluna), e a cópia à mão do [[Shangbo Duben III]] também empilha os três; por isso esta página se chama ⿱竺土 desde 2026-12-08 (antes, ⿰土竺, o impresso dos editores). A imagem usada no texto é a de Shaughnessy, que tem a mesma forma.
+* **Composição:** ⿱竺土 (na foto); ⿰土竺 no impresso dos editores.
     * 土: um monte de terra sobre o chão.
     * 竺 (⿱𥫗二): o bambu (竹, dois ramos com folhas) sobre 二 (dois traços); dá o som.
 * Nas outras fontes: Mawangdui tem 泰蓄, e o texto recebido tem 大畜.
 * O mesmo hexagrama, no Manuscrito de Mawangdui, tem o desenho errado: dois trigramas 乾 em vez de 乾 embaixo e 艮 em cima (nota de Zhang Zhenglang no [[Jicheng III]]).
 
+* O [[Shangbo Duben III]] transcreve 土 ao lado de 竺, como os editores, mas a cópia à mão (摹字, de 季旭昇) põe 竺 sobre 土, como a foto:
+
+  ![Cópia à mão](/chinese/pict/⿱竺土-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.306 do livro, tira 22]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
-* ⿰土竺: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* ⿱竺土 (e ⿰土竺): o [[Zi Tools]] e o [[CUHK Lexis]] não têm esta forma.
 * 竺:
     * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/竺-1124_8_2-wbg.png) — [[Zi Tools]] 1124_8_2. O [[Zi Tools]] tem 竺 também em 仰天湖, 郭店, 九店 e 新蔡, e já nas 侯馬盟書 (juramentos de 晉, séc. V AEC).
 * 畜:
@@ -47,4 +51,4 @@ Segundo o [[Shangbo Jishi III]], p.70 do livro (p.74 do PDF):
 * ([[CUHK Lexis]]) 畜 desenha os animais amarrados no cercado; a ideia de "cercado" combina com a leitura abaixo.
 * *(Interpretação nossa, a verificar)* Pelo desenho: 竺 (bambu) sobre 土 (terra) lembra um cercado ou um depósito feito de bambu sobre o chão, o lugar onde se guarda o que foi juntado ou onde se criam animais, o que combina com o sentido de 畜.
 
-**A conferir** (quando a linha for traduzida): a forma de [[Unearthing the Changes]] (⿱竺土) difere da dos editores (⿰土竺), e a foto parece concordar com Shaughnessy. Decidir pela foto ampliada.
+A forma de [[Unearthing the Changes]] (⿱竺土) difere da dos editores (⿰土竺); a foto concorda com Shaughnessy (conferido em 2026-12-08).

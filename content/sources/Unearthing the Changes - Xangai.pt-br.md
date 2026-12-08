@@ -239,8 +239,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex16L6]]
     * Shaughnessy: 上六榠余成又愈亡咎[[sh-solid-black]]
-    * Nosso: 上六杲[[⿸余彡-sh]]成又愈亡咎[[sh-solid-black]]
-    * Diferenças: 榠余 → 杲[[⿸余彡-sh]]
+    * Nosso: 上六[[杲-sh]][[⿸余彡-sh]]成又愈亡咎[[sh-solid-black]]
+    * Diferenças: 榠余 → [[杲-sh]][[⿸余彡-sh]]
 
 ## [[Hex17]]
 
@@ -354,12 +354,12 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
 
 * [[Hex26]] (nome)
     * Shaughnessy: 大[[unk-char-zhu]]
-    * Nosso: 大[[⿰土竺-sh]]
-    * Diferenças: [[unk-char-zhu]] → [[⿰土竺-sh]]
+    * Nosso: 大[[⿱竺土-sh]]
+    * Diferenças: [[unk-char-zhu]] → [[⿱竺土-sh]]
 * [[Hex26]] (texto)
     * Shaughnessy: 大[[sh-solid-black]]𥝢貞不[[⿱⺈豕-sh]]而飤吉𥝢涉大川
-    * Nosso: 大[[⿰土竺-sh]][[sh-solid-black]]利貞不豙而飤吉利涉大川
-    * Diferenças:  → [[⿰土竺-sh]]; 𥝢 → 利; [[⿱⺈豕-sh]] → 豙; 𥝢 → 利
+    * Nosso: 大[[⿱竺土-sh]][[sh-solid-black]]利貞不豙而飤吉利涉大川
+    * Diferenças: 𥝢 → 利; [[⿱⺈豕-sh]] → 豙; 𥝢 → 利
 * [[Hex26L1]]
     * Shaughnessy: 初九又[[⿰石⿱萬土-sh]]𥝢已
     * Nosso: 初九又[[⿰石⿱萬土-sh]]利巳
