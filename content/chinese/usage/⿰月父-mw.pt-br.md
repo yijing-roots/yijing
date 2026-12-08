@@ -1,7 +1,7 @@
 ---
 title: ⿰月父 por 輔 (manuscrito de Mawangdui)
 ---
-No [[Hex31L6]] (咸其輔頰舌, "a influência chega às mandíbulas, às bochechas e à língua"), onde o texto recebido tem 輔 ("mandíbula"), o Manuscrito de Mawangdui escreve 月 (carne, parte do corpo) ao lado de 父:
+No [[Hex31L6]] (咸其輔頰舌, "a influência chega às mandíbulas, às bochechas e à língua"), onde o texto recebido tem 輔 ("mandíbula"), o Manuscrito de Mawangdui escreve 月 ao lado de 父. Aqui 月 não é a lua: à esquerda, 月 é a forma que 肉 (carne) toma como componente, nos caracteres de partes do corpo (肝 fígado, 肺 pulmão, 腹 barriga, 股 coxa). O caractere é então "carne + 父", o mesmo que [[⿰肉父-mw]]:
 
 ![Manuscrito](/chinese/pict/⿰月父-mw-original-wbg.png)
 
@@ -19,6 +19,7 @@ No [[Hex31L6]] (咸其輔頰舌, "a influência chega às mandíbulas, às boche
 * O Manuscrito de Xangai escreve o mesmo lugar com [[⿰父頁-sh]], 父 ao lado de 頁 (cabeça): os dois manuscritos usam 父 para o som, e mudam só a parte que indica o sentido.
 * A mesma forma aparece no [[Hex52L5]] (艮其輔), também lida 輔: veja [[⿰肉父-mw]].
 * O caractere não existe no Unicode (肞, U+809E, parece com ele, mas é 月 com 叉/义).
+* 月 (lua) e 肉 (carne) eram desenhos diferentes nos ossos e bronzes (a lua crescente; um pedaço de carne com fibras), mas como componente à esquerda 肉 foi se achatando até ficar igual a 月 na escrita clerical e na escrita moderna. Por isso o Unicode não os separa, e o [[Jicheng III]] imprime 月.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -38,4 +39,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ## Interpretações
 * (Jicheng) Usado por 輔, pelo som.
 * ([[CUHK Lexis]]) O 輔 do texto recebido era originalmente uma peça do carro (as varas que reforçam as rodas); o sentido "maxilar" vem da imagem do que sustenta.
-* *(Interpretação nossa, a verificar)* Os dois manuscritos escolhem um classificador do corpo: 月 (carne) em Mawangdui, 頁 (cabeça) em Xangai, enquanto o texto recebido usa 輔, com 車 (carro). Nos manuscritos, a palavra fica escrita com o corpo, o que combina com a linha, que fala das partes da boca depois de subir pelo corpo nas linhas anteriores (dedão do pé, panturrilha, coxa, costas).
+* *(Interpretação nossa, a verificar)* Os dois manuscritos escolhem um classificador do corpo: 月 (= 肉, carne) em Mawangdui, 頁 (cabeça) em Xangai, enquanto o texto recebido usa 輔, com 車 (carro). Nos manuscritos, a palavra fica escrita com o corpo, o que combina com a linha, que fala das partes da boca depois de subir pelo corpo nas linhas anteriores (dedão do pé, panturrilha, coxa, costas).

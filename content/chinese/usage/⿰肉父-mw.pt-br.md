@@ -11,6 +11,7 @@ No [[Hex52L5]] (艮其輔 no texto recebido), no Manuscrito de Mawangdui, vê-se
 ## Fatos
 * [[Jicheng III]] transcreve como ⿰月父 e lê 輔 (肞(輔) na impressão: a forma impressa é 月 com 父):
     * ![Transcrito](/chinese/pict/⿰肉父-mw-transcr-wbg.png) — [[Jicheng III]]
+* À esquerda, 月 é normalmente a forma de 肉 (carne) como componente, igual a 月 (lua) na escrita clerical e na moderna (veja [[⿰月父-mw]]): 肝, 肺, 腹, 股. Os nomes ⿰月父 e ⿰肉父 descrevem então o mesmo caractere.
 * [[Edward - Classic of Changes]] identifica esse caractere como ⿰月父: ![Shaughnessy](/chinese/pict/⿰肉父-mw-edward-wbg.png).
 * Esse caractere substitui o 輔 da versão recebida.
 * É a mesma forma do [[Hex31L6]] (咸其輔), onde o [[Jicheng III]] também imprime ⿰月父 e lê 輔: veja [[⿰月父-mw]]. Nosso mw do [[Hex52L5]] tinha 肞 (U+809E), que é outro caractere (月 com 叉/义, segundo o [[Zi Tools]]); foi trocado pelo link para esta página.
