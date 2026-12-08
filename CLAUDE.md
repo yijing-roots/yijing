@@ -268,6 +268,9 @@ Please note that I don't read Chinese, so please let me know if you find anythin
     * Most lines will have only a few characters on the stones: write the rest as …, as with the manuscripts.
     * The generator needs the new sources first (e.g. `xp` for 熹平石經, `dh` for Dunhuang). Each needs a variant in `HexSource` (`generator/src/model/iching/sources.rs`): serde alias, `ALL`, `alias()`, `to_string()`, `description()`. Each also needs `*_desc` strings in both languages in `generator/src/ctx.rs`, and a page in `content/sources`.
 * [ ] Literature pass on difficult characters: for every `unk-*` and other usage page, search for philological papers and discussions (e.g. 簡帛網 / bsm.org.cn, 復旦古文字網, 何琳仪, 陳劍, 季旭昇, 廖名春, 濮茅左...) and add their views, with references, to the page. To be done after the sh2/mw transcriptions; may also be done along the way when a character is hard.
+    * Started 2026-12-08. A page gets a `### Na literatura` subsection at the end of Fatos (author, title, venue, date, URL, and what it says), and the readings go to Interpretações with the scholar's name. Done: unk-衢-sh (侯乃峰 2006, 林志鵬 2007), and 林志鵬 2007's views were added to nine more Shanghai pages. Nothing found online for unk-失-sh, unk-曳-sh, unk-吝-mw (marked "A conferir").
+    * Sources still to read: 陳仁仁〈上博易文字考釋述要〉 and 〈上海博物馆藏战国楚竹书《周易》研究综述〉, and 〈《上博三．周易》简23「何天之逵」说〉, all on www.jianbo.sdu.edu.cn (its https certificate is wrong: WebFetch fails, and an insecure download was blocked by the permission system, so the user has to open them in a browser); 徐在國's 釋文補正 (簡帛研究網 2004-04-24); 季旭昇 (ed.)《上海博物館藏戰國楚竹書（三）讀本》 (2005); the Lingnan article 〈疊詞訓釋與經籍句讀: 楚竹書《周易》釋文辨正〉 (commons.ln.edu.hk, 403 to automated fetches).
+    * The article summaries were made by a web-reading agent: quote the articles word for word only after checking them.
 
 
 ## Notes for future sessions
@@ -291,7 +294,7 @@ Things learned while working that are not obvious from the files:
 ## To check when translating
 Doubts about what the manuscript shows, left open until the line is translated (the user, 2026-12-08: "we will check these when the translations of the lines start"). Each one is also marked on its page with a line that starts with **A conferir**, so `grep -rl 'A conferir' content` lists them. When a line is translated, look at its items here, decide on the photo, update the page and remove the item.
 * Hex05L2: ⿰土⿸尸少-sh, the editors' 尸 may be the Chu 尾.
-* Hex05L3: our 圠 vs Shaughnessy's EA6C (土 beside a box with a black square, probably his mark for an unread part).
+* Hex05L3: our 圠 vs Shaughnessy's EA6C (土 beside a box with a black square). 林志鵬 (2007) reads the slip's form as the old drawing of 匿 (a box with a dot in the corner), used for 泥: Shaughnessy's square may be that dot.
 * Hex06L2, Hex25, Hex25L6, Hex62L6: ⿰礻青-sh vs Shaughnessy's EA6F (示 on the right).
 * Hex06: 懥 vs Shaughnessy's EA6D (心 under 疐). Hex06L6: 繙 vs EA70 (top of 番).
 * Hex06L4: ⿺辶复-sh vs Shaughnessy's EA74 (幺 and 夂); a first look at the photo agrees with the editors.
@@ -307,6 +310,10 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex31L3, Hex07L5: 𡠦-sh, 女 or a deformed foot (止).
 * Hex33: 豚 vs Shaughnessy's EA4E (肉 over 豕). Hex33L2: ⿰玉弋 vs EA8F (戈 or 弋).
 * Hex38L3: 佊 vs Shaughnessy's EA93 (like 攸).
+* Hex25L5: 菜 (received 喜): 林志鵬 reads 瘥 ("to recover from illness"); 徐在國 says the received 喜 should follow the slip's 菜; 黃錫全 reads 治. Articles not read yet: 〈上博竹书（三）《周易》"亡忘又疾，勿药又菜"试析〉 (https://m.bsm.org.cn/?chujian%2F4634.html=) and 鄭玉姍 on 勿藥有菜 (jianbo.sdu.edu.cn/info/1011/1873.htm).
+* Hex38L3: 遏 (received 曳, Mawangdui 恝): 林志鵬 reads 敝.
+* Hex45L1: 斛 = 握 and 芺 = 笑 (林志鵬, following 聞一多).
+* Hex64L2, Hex17L2/L3, Hex08L5, Hex03L3 (mw): unk-曳-sh, unk-失-sh, unk-吝-mw: no literature found online; read 季旭昇's 讀本 (2005), 徐在國's 釋文補正 (2004) and 陳仁仁's 〈上博易文字考釋述要〉.
 * Hex52L2: 陵-sh, no photo crop yet. Hex52L3: 瞙 vs Shaughnessy's EB06 (目 beside 堇).
 * Hex53L1: ⿲𠂤水𠂤-sh vs EB0B. Hex53L2: 鑾-sh vs EB0D.
 * Hex55L4: 斗 vs Shaughnessy's EB0E (something on the left).

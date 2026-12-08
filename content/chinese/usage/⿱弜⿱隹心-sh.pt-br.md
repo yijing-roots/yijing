@@ -29,6 +29,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 弗: nos ossos, duas árvores (ou estacas) e uma flecha amarrada com um fio, cuja outra ponta se prende às árvores: **a flecha de caça com corda (弋射), para recolher a presa e não deixá-la fugir com a flecha** (segue 郭沫若); é o 茀矢 do 《周禮》. Depois a forma se simplificou em duas hastes com um fio. Já nos ossos e nos bronzes, 弗 é a negação "não".
     * O [[Shuowen Jiezi]] explica 弗 como "撟" ("endireitar"), que 段玉裁 liga à ferramenta de endireitar flechas.
 
+### Na literatura
+* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+    * Lê o primeiro caractere como 拂 (弜 como 柲, segundo 王國維), e 經 como 徑 ("atalho"); o 北 seria um erro por 丘, e 洍 seria "a beira da água". Proposta: 拂徑于丘、洍.
+
 ## Interpretações
 * (Editores) Lido 弗, "contrariar".
 * 弗 desenha duas varas amarradas por uma corda que as endireita à força (leitura do [[Shuowen Jiezi]] e de 段玉裁); para o [[CUHK Lexis]] (segue 郭沫若), é a flecha amarrada por um fio a duas árvores; 弜 (dois arcos) tem som e forma próximos.

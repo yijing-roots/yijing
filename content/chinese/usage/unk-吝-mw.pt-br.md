@@ -41,6 +41,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, o 吝 de 文 sobre 口 é um nome de lugar; 陳劍 lê como o 吝 de "arrependimento" outra forma, 又 (a mão) com um traço a mais.
     * 閵 é 門 com 隹 (o pássaro): o nome de um pássaro; 門 talvez dê o som (segue 陳秉新). Na seda de Mawangdui, 閵 é usado por 鄰.
 
+### Na literatura
+* Busca feita em 2026-12-08: não achamos na internet nenhuma discussão deste caractere (o [[Jicheng III]] não tem nota sobre ele). Fonte a consultar: o 《周易卦爻辭校釋》, quando chegar.
+
+**A conferir:** a forma na foto, e as fontes acima.
+
 ## Interpretações
 * **𡜓 (⿱吅女)**: leitura que segue biroco. Não há uma relação fonética evidente entre 𡜓 e 吝, então seria um empréstimo difícil de explicar.
 * ([[CUHK Lexis]], segundo 陳劍) 吝 e 閔 (門 com 文) seriam a mesma palavra; o 閵 (門 com 隹) que Mawangdui usa nas outras linhas pode ter vindo daí, pelo 門 e pelo som.

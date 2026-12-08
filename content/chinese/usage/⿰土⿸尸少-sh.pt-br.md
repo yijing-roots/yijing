@@ -42,6 +42,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos e nos primeiros bronzes, 沙 é a água com alguns pontos (pequenos 小): os grãos de areia à beira d'água. A partir do fim de Zhou do Oeste, os pontos viram 少. Um bronze (害簋) escreve 厂 (a pedra) com 小 no lugar da água.
     * Nos bronzes, "彤沙" é a borla vermelha das alabardas; havia um caractere próprio para ela, **尾 (o rabo, de iaque) com 少 embaixo**: as borlas eram feitas de rabo de iaque (segue 郭沫若). **Esse caractere de 尾 e 少 aparece também nas tiras de Chu, às vezes com 辵, lido 沙, como em "長沙"**: é o caso de 包山 citado pelos editores. Então o "尸" da forma impressa pode ser esse 尾.
 
+### Na literatura
+* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+    * Mantém a leitura 沙, mas analisa a forma como 土 (o sentido) com 尾 acrescentado para dar o som, uma variante do tipo de 徙 (segue 李家浩, sobre as tiras de 九店). Isso apoia a observação do [[CUHK Lexis]] de que o "尸" impresso pelos editores é o 尾 de Chu.
+
 ## Interpretações
 * ([[CUHK Lexis]], segundo 郭沫若) O componente de cima seria 尾 (o rabo de iaque das borlas), e 少 o que pende dele; em Chu, esse caractere era lido 沙 pelo som.
 * *(Interpretação nossa, a verificar)* A troca de 氵 por 土 desloca o foco: 沙 com água evoca a areia levada pela água; ⿰土⿸尸少 com terra evoca o chão arenoso, a margem seca — o "terreno ao lado da água" de que fala 孔穎達. O 少 (pouco, fino) pode ser lido também pelo desenho: terra em grãos miúdos.

@@ -34,7 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ## Interpretações
 * (Editores, com dúvida) É 敓 = 奪, "arrancar": "ninguém consegue arrancá-lo", o que coincide com o 奪 de Mawangdui.
 * (Texto recebido) 說 = 脫, "soltar, desatar".
-* (Artigo "上海博物館藏楚竹書《周易》字詞札記", no 簡帛網; referência trazida pelo autor do projeto) O caractere tem 八 e 犮, os dois indicando o som, e deve ser lido 拔, "arrancar": no [[Shuowen Jiezi]], 犮 tem 犬 (o cão), mas aqui tem 又 (a mão), de onde o sentido de arrancar; 八 é um segundo indicador de som. A frase seria "amarra-se com o couro do boi amarelo, e ninguém consegue arrancá-lo". O artigo recusa a leitura dos editores (敚) e a de 楊澤生 (判), e nota que o 奪 de Mawangdui e o 說 (脫) do texto recebido têm sentidos próximos. O texto original e a tradução:
+* (林志鵬, "上海博物館藏楚竹書《周易》字詞札記", 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=>; referência trazida pelo autor do projeto) O caractere tem 八 e 犮, os dois indicando o som, e deve ser lido 拔, "arrancar": no [[Shuowen Jiezi]], 犮 tem 犬 (o cão), mas aqui tem 又 (a mão), de onde o sentido de arrancar; 八 é um segundo indicador de som. A frase seria "amarra-se com o couro do boi amarelo, e ninguém consegue arrancá-lo". O artigo recusa a leitura dos editores (敚) e a de 楊澤生 (判), e nota que o 奪 de Mawangdui e o 說 (脫) do texto recebido têm sentidos próximos. O texto original e a tradução:
 
   > 「[⿱八犮]字整理者疑讀爲『敚』，楊澤生釋作『判』，均非。「[⿱八犮]」字從八從犮皆聲，當釋作『拔』。《說文》「犮」字從犬，訓爲犬走貌，此字從「又」，蓋取『拔』義，「八」則疊加聲符。「縶用黃牛之革，莫之勝拔」，謂以黃牛革系物，牢固莫能拔移也。馬王堆帛本作『奪』，今本作『說（脫解也）』，意義皆相近。
   > ^[上海博物館藏楚竹書《周易》字詞札記](http://m.bsm.org.cn/?chujian/4951.html)

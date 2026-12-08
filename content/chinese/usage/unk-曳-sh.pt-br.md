@@ -29,6 +29,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 原 é 厂 (o rochedo) com 泉 (a fonte): a água que sai da rocha; a forma original de 源 ("a nascente").
     * 曳 é 申 com 𠂆 dando o som: "puxar, arrastar". O [[CUHK Lexis]] cita o 既濟: "曳其輪，濡其尾" ([[Hex63L1]]).
 
+### Na literatura
+* Busca feita em 2026-12-08: não achamos na internet nenhum artigo sobre este caractere. Fontes que provavelmente o discutem e que ainda não lemos: 季旭昇 (org.), 《上海博物館藏戰國楚竹書（三）讀本》 (2005); 徐在國, 〈上博竹書（三）《周易》釋文補正〉, 簡帛研究網, 2004-04-24; 陳仁仁, 〈上博易文字考釋述要〉, no site 儒學簡帛 da Universidade de Shandong (<http://www.jianbo.sdu.edu.cn/info/1011/1751.htm>; não conseguimos abrir: erro de certificado do site).
+
+**A conferir:** ler essas fontes.
+
 ## Interpretações
 * (Editores) Lido como 抴 / 曳, "puxar, arrastar".
 * *(Interpretação nossa, a verificar)* A forma impressa é muito parecida com 原 (厂 com 泉, "a fonte que sai do barranco", veja acima). Não sabemos se 原 tem som próximo o bastante de 曳 para ser usado por ele; os editores não o mencionam.

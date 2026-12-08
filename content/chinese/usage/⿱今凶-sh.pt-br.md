@@ -38,6 +38,10 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
     * Para 林沄, o mesmo desenho é também a forma original de 畢, que o [[Shuowen Jiezi]] explica como "rede de caça": um desenho, mais de um uso.
     * Nos bronzes, 禽 é "capturar" e também "o prisioneiro capturado" (不其簋: "余來歸獻禽", "voltei e ofereci os capturados").
 
+### Na literatura
+* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+    * Concorda com os editores: é 禽, com 凶 (o sentido) e 今 (o som); o 凶 seria o fosso usado como armadilha.
+
 ## Interpretações
 * (Editores) É uma forma de 禽, com 今 dando o som.
 * ([[CUHK Lexis]]) Nas formas antigas, 禽 é o desenho de uma rede de caça com cabo, e 今 foi acrescentado para o som; 擒 ("capturar") vem dele. Para 林沄, é também a forma original de 畢 ("rede de caça").

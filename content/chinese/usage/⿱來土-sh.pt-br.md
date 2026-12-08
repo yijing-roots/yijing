@@ -32,6 +32,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, 來 desenha o trigo: a espiga reta no meio, as folhas caídas dos lados, o caule e as raízes embaixo (segue 羅振玉). Foi emprestado para "vir" e nunca devolvido.
     * **Uma opinião (洪家義): emprestado para "vir", 來 recebeu um pé (夊, o pé virado para baixo) para mostrar o movimento; como "vir" era muito usado, o pé foi depois tirado para escrever mais depressa, e a forma com o pé (麥) ficou para o trigo.** As duas palavras trocaram de caractere.
 
+### Na literatura
+* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+    * Nas linhas do [[Hex39]], lê 來 como 徠 ("vir"), 反 como 辯 e 連 como 戾 ("raiva"), citando 范麗梅 e o 楚辭 (懷沙: "懲連改忿").
+
 ## Interpretações
 * (Editores) É uma forma de 來.
 * 來 desenha originalmente uma planta de trigo (麥 e 來 têm a mesma origem); o sentido "vir" seria um empréstimo pelo som.

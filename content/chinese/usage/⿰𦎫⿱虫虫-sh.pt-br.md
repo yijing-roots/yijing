@@ -29,6 +29,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 眈 é 目 (o olho) com 冘 dando o som: "olhar fixo, ameaçador". **O [[Shuowen Jiezi]] cita esta mesma linha como exemplo: "《易》曰：虎視眈眈"** ("olha de perto, mas a intenção vai longe").
 
+### Na literatura
+* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+    * O elemento que dá o som (墉 com 蟲) seria o de 融 (segue 李家浩, sobre 祝融), e 融融 seria "claro, brilhante", não o 眈眈 recebido; o 攸攸 seguinte seria 悐悐, "o desejo de ganho" (segue 屈萬里).
+
 ## Interpretações
 * (Editores) Usado por 眈, pelo som: "olhar fixo, de cima para baixo".
 * *(Interpretação nossa, a verificar)* Com os dois 虫, o desenho evoca algo que se arrasta, que rasteja: o olhar do tigre seria o da fera que espreita, rente ao chão, antes do bote. A repetição (＝) dá o ritmo do olhar insistente.

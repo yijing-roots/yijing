@@ -37,6 +37,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, 四 são quatro traços: varetas de contar deitadas (segue 徐中舒). Desde as Primaveras e Outonos aparece a forma 四, que seria a forma original de 呬 ("respirar"): o ar que sai da boca e do nariz (segue 丁山 e 曾憲通). Foi emprestada para o número pelo som, e para "respirar" se criou 呬.
     * 百 é 一 com 白: o número "cem" era escrito com 白, emprestado pelo som, e 一 sobre 白 era "um cem"; como se dizia só "cem", a junção virou um caractere. No fim de Shang, também se escrevia 二 ou 三 sobre 白 para "duzentos" e "trezentos" (segue 周法高).
 
+### Na literatura
+* 林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30, <https://m.bsm.org.cn/?chujian%2F4951.html=> (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
+    * Segue o texto recebido e Mawangdui (三百戶, "trezentas famílias") contra a leitura 四 dos editores, citando o 論語 (公冶長: "十室之邑", "uma cidade de dez casas") e o 穀梁傳 (莊公九年).
+
 ## Interpretações
 * (Editores) Uma das versões é erro de cópia entre 四 e 百, que se parecem na escrita de Chu.
 * ([[CUHK Lexis]], segundo 丁山 e 曾憲通) A forma de "boca" de 四 é, na origem, 呬, "respirar"; o 四 mais antigo eram quatro traços.

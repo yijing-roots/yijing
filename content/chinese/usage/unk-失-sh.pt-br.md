@@ -29,6 +29,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 失 é 手 (a mão) com 乙 dando o som: "deixar escapar, perder" ("o que estava na mão e escapou", 段玉裁).
     * 遊: nos ossos e nos primeiros bronzes, 斿, uma criança que leva uma bandeira; a partir das Primaveras e Outonos, ganha 彳 ou 辵: "passear, sair". Nas tiras de Chu, 遊 é usado por 由.
 
+### Na literatura
+* Busca feita em 2026-12-08: não achamos na internet nenhum artigo sobre este caractere. Fontes que provavelmente o discutem e que ainda não lemos: 季旭昇 (org.), 《上海博物館藏戰國楚竹書（三）讀本》 (2005); 徐在國, 〈上博竹書（三）《周易》釋文補正〉, 簡帛研究網, 2004-04-24; 陳仁仁, 〈上博易文字考釋述要〉, no site 儒學簡帛 da Universidade de Shandong (<http://www.jianbo.sdu.edu.cn/info/1011/1751.htm>; não conseguimos abrir: erro de certificado do site).
+
+**A conferir:** ler essas fontes.
+
 ## Interpretações
 * (Editores) Usado por 失, "perder, deixar escapar".
 * *(Interpretação nossa, a verificar)* Se o caractere for mesmo da família de 遊 ("passear, vagar", com 辶 e a bandeira 㫃), o desenho seria "afastar-se, ir embora vagando": o que se perde é o que se deixa ir. Nas duas linhas, prender-se a um (係) é deixar o outro ir embora.
