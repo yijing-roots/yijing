@@ -321,6 +321,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex25L5: 菜 (received 喜): 林志鵬 reads 瘥 ("to recover from illness"); 徐在國 says the received 喜 should follow the slip's 菜; 黃錫全 reads 治. Articles not read yet: 〈上博竹书（三）《周易》"亡忘又疾，勿药又菜"试析〉 (https://m.bsm.org.cn/?chujian%2F4634.html=) and 鄭玉姍 on 勿藥有菜 (jianbo.sdu.edu.cn/info/1011/1873.htm).
 * Hex38L3: 遏 (received 曳, Mawangdui 恝): 林志鵬 reads 敝.
 * Hex45L1: 斛 = 握 and 芺 = 笑 (林志鵬, following 聞一多).
+* Hex47L6: the damaged character after 㓷 (written �): 袁瑩 (2008, in the 集釋) reads it as 帶; check on the photo whether its traces fit.
 * Hex64L2: unk-曳-sh, the 集釋 readings (逸, the hare on top and water below) to be checked on the photo.
 * Hex03L3 (mw): unk-吝-mw, no literature found yet.
 * Hex52L2: 陵-sh, no photo crop yet. Hex52L3: 瞙 vs Shaughnessy's EB06 (目 beside 堇).

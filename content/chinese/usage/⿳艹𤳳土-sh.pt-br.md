@@ -15,6 +15,11 @@ No [[Hex47L6]] (困于葛藟, "preso nas trepadeiras"), onde o texto recebido te
   ![Transcrito](/chinese/pict/⿳艹𤳳土-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.199 do PDF), dizem que é o caractere 蘲 (艹 sobre 壘), e que escrever com três ou com quatro 田 é o mesmo, como em outros textos de Chu (包山楚簡, 鄂君啟舟節). O 《集韻》 explica 蘲 como "cesto para carregar terra". Ou se lê 藟, "trepadeira".
+* **Composição:** ⿳艹𤳳土
+    * 艹: as plantas.
+    * 𤳳: quatro campos (田) juntos; em 壘 e 纍, os 田 desenham coisas empilhadas ou enroladas (os novelos, os muros de terra); dá o som (léi).
+    * 土: a terra.
+    * O 蘲 / 藟 é a trepadeira que se enrola.
 * O caractere anterior, 䔞, corresponde ao 葛 (kudzu) do texto recebido; os editores sugerem também lê-lo 葎, "erva trepadeira com espinhos" (《廣韻》).
 * [[Unearthing the Changes]] transcreve 蘲. O Manuscrito de Mawangdui escreve 纍 (lido 藟).
 * O nome ⿳艹𤳳土 só descreve a forma impressa; não existe no Unicode.
@@ -30,6 +35,16 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * **畾 é a forma original de 雷 ("o trovão"): o raio (申) com rodas de carro**, porque o rolar do carro lembrava o trovão; depois se acrescentou 雨. Nos bronzes, 畾 é usado por 罍 (um jarro de água).
     * 纍 é 糸 com 畾 dando o som: "a corda"; também "enroscar, trepar" ("葛藟纍之", "o kudzu e a trepadeira se enroscam nela", 《詩經》) e "prender, amarrar um prisioneiro".
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.116-117 do livro (p.120-121 do PDF), sobre o [[Hex47L6]] (困于葛藟，于臲卼):
+
+* Os editores: 蘲, que o 集韻 explica como "um cesto de terra" (ou 虆); ou, como no texto recebido, 藟 ("trepadeira"); Mawangdui tem 纍. O caractere anterior é transcrito 䔞 (o 集韻: "o broto que sai"), ou lido 葎 ("trepadeira com espinhos"); Mawangdui tem 褐, o texto recebido 葛.
+* 陳劍 (2006-03-10): o caractere anterior é 葛: tem 索 ou 素 (a corda), "a erva que serve de corda".
+* 林清源 (2008-12-08): transcreve 䔞, lido 葎; talvez seja a forma original, e os Han, sem reconhecê-la, puseram 葛.
+* 李零 (2006-04): o caractere depois de 劓 (parcialmente perdido) é o mesmo que corresponde a 紱 no [[Hex47L5]]; 劓 e 臲 se trocam.
+* 袁瑩 (2008-11-22): o caractere quebrado depois de 劓 é 帶; 劓帶 = 臲卼 ("instável").
+* Os organizadores: o caractere anterior pode ser transcrito 䔞 pela forma, analisado como 陳劍 propõe.
 
 ## Interpretações
 * (Editores) Forma de 蘲; lido 藟, "trepadeira".
