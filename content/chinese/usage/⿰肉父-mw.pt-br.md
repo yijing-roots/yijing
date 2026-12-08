@@ -85,6 +85,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 甫 é 田 (o campo) com 屮 (o broto): a horta (a forma original de 圃, segue 羅振玉). **Nos bronzes mais tardios, 甫 passa a ser escrito com 用 e 父, que dá o som.**
     * **輔 é 車 (o carro) com 甫 dando o som: as duas varas presas por fora das rodas para aguentar a carga** (segue o 漢語大字典); daí "ajudar, sustentar". 《詩經》: "其車既載，乃棄爾輔" ("o carro já está carregado, e você joga fora os seus 輔").
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.2 do PDF].
+
 ## Interpretações
 * (Jicheng) Usado por 輔, pelo som (父 dá o som de 甫 e de 輔).
 * ([[CUHK Lexis]]) O 輔 do texto recebido era originalmente uma peça do carro (as varas que reforçam as rodas); o sentido "maxilar" vem da imagem do que sustenta.

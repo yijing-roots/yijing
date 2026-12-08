@@ -36,6 +36,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nas tiras de 曾侯乙, "狐白" é a pele branca das axilas da raposa, muito valorizada para casacos.
     * O [[Shuowen Jiezi]]: "䄏獸也。鬼所乘之" ("animal de mau agouro, que os espíritos montam"), e conta que a raposa, ao morrer, vira a cabeça para o monte onde nasceu (狐死首丘).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 狐 (a forma do texto recebido) no [[Hex40L2]] e no [[Hex64]] \[pp.7, 12 do PDF].
+
 ## Interpretações
 * (Jicheng) É uma forma de 狐: 瓜 dá o som, e 豸 indica que é um animal.
 * *(Interpretação nossa, a verificar)* 豸 desenha um animal de corpo comprido, de costas arqueadas, à espreita. Para uma raposa, caçada no campo, o desenho com 豸 é tão natural quanto o com 犭 (cão).

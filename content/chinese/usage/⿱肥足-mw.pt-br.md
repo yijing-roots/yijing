@@ -34,6 +34,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 肥 é 肉 (a carne) com 卩 (a pessoa ajoelhada): "gordo".
     * 股: veja [[⿱癶月-sh]] (a forma original é 夃, segue 趙平安).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.10 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) No [[Hex31L2]], o caractere é uma forma de 腓 (panturrilha), com 足 indicando a parte do corpo e 肥 dando o som. No [[Hex31L3]], seria erro de cópia por 股.
 * *(Interpretação nossa, a verificar)* Como Mawangdui e Xangai têm a mesma palavra nas duas linhas, talvez não seja um erro, e o texto antigo dissesse mesmo "tocar a panturrilha" duas vezes. A sequência do hexagrama sobe pelo corpo (dedão, panturrilha, coxa, costas, rosto), e 股 no texto recebido pode ter sido uma correção posterior para manter essa ordem.

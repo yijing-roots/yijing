@@ -55,6 +55,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 * Logo em seguida, o caractere de lugar ("em …") é lido como 淵 (abismo, lago profundo) pelo [[Jicheng III]] e por [[Edward - Classic of Changes]], mas como 潚 na transcrição de biroco. Na foto que temos ([[Jicheng III]] é baseado em fotografias mais recentes), a seda está muito danificada para decidir. Seguimos o [[Jicheng III]].
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
+
 ## Interpretações
 * **Empréstimo fonético** (a visão mais comum): o escriba apenas usou 龠 pela pronúncia, e o componente 魚 não teria significado especial.
 * **Interpretação do editor deste site** (Claude), a ser debatida: a escolha de 魚 (peixe) ao lado de "em um abismo/lago profundo" (在淵) forma uma imagem coerente — algo que salta das águas profundas. No [[Hex01]], a linha 4 fica entre o dragão "no campo" (linha 2) e o dragão "voando no céu" (linha 5): o salto a partir das águas é o momento intermediário. É tentador lembrar a lenda da carpa que salta o Portão do Dragão (鯉魚跳龍門) e se transforma em dragão — mas essa lenda só é atestada em textos bem posteriores (dinastia Han em diante), então a conexão é apenas uma possibilidade, não um fato.

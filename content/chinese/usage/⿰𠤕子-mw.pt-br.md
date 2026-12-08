@@ -31,6 +31,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * O [[Shuowen Jiezi]] diz "惑也。从子、止、匕，矢聲"; 徐鍇 explicou o 匕 virado como "a criança pequena, que vive em dúvida" (幼子多惑). O [[CUHK Lexis]] acha que 徐鍇 não conhecia as formas antigas, onde a pessoa é um adulto de pé, mas que o "多惑" (muita dúvida) está certo.
     * O 牛 de alguns bronzes e o 子 e o 乙 das tiras de Qin e das sedas de Mawangdui seriam componentes de som, acrescentados em épocas diferentes.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.6 do PDF].
+
 ## Interpretações
 * (Jicheng) 疑, "duvidar, desconfiar".
 * ([[CUHK Lexis]], segundo 何琳儀) Nos ossos oraculares, 疑 desenha uma pessoa de pé, apoiada num bastão, de cabeça virada, sem saber para onde ir (veja as formas antigas acima).

@@ -35,6 +35,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos e nos bronzes, 求 desenha um bicho de muitas patas (uma centopeia); é a forma original de 蛷 (segue 唐蘭 e 裘錫圭). O [[Shuowen Jiezi]] diz que 求 é a forma antiga de 裘 ("casaco de pele"), o que o [[CUHK Lexis]] considera errado.
     * Já nos ossos, 求 é emprestado para "pedir, rogar", e lido como 咎 ("desgraça"). Nos bronzes: "procurar", "escolher" e "pedir (vida longa)".
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang) É 救, escrito com 戈 no lugar de 攴; usado por 仇 pelo som.
 * *(Interpretação nossa, a verificar)* 仇 quer dizer tanto "o par, o companheiro" quanto "o inimigo". Com 戈 (arma), o caractere da seda puxa para o lado do inimigo; como 救, para o lado de quem socorre. A linha diz que esse 仇 está doente e "não pode chegar até mim" (不我能即): o perigo, ou a ajuda, não chega.

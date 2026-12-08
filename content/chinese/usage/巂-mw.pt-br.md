@@ -39,6 +39,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * **維 é 糸 (o fio) com 隹 (o pássaro), que dá o som: a corda que amarra um passarinho (segue 馬敍倫)**; o sentido original é "amarrar" ("縶之維之", "prendê-lo e amarrá-lo", 《詩經》). Daí "a corda grossa", e "manter" (as "quatro cordas" do reino, no 管子).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.4 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) 巂 usado por 維, pelo som.
 * O 《說文》 define 巂 como um pássaro (周燕), e o liga ao 子巂, o cuco.

@@ -58,6 +58,9 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
     * Seda de Mawangdui (天文氣象雜占 40, túmulo fechado em 168 AEC): ![seda de Mawangdui](/chinese/pict/hist/蚩-cuhk-mwd-wbg.png) — [[CUHK Lexis]].
     * Segundo o [[CUHK Lexis]], 蚩 é, nos bronzes, 䖵 com o som de 寺, e em Chu e no selo, 虫 com o som de 之. É o nome de um bicho, e daí "tolo, ignorante".
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.11 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang) Forma abreviada de 䡇 (o pino do eixo), usada pelo som por 害 e por 曷.
 * *(Interpretação nossa, a verificar)* O pino do eixo é a peça pequena que segura a roda no lugar; sem ele, o carro se desfaz. No [[Hex14]], a linha seguinte fala de um grande carro carregado (大車以載, [[Hex14L2]]): se o desenho for mesmo o pino, a imagem do "dano" seria a de uma roda que se solta. No [[Hex41]] (損, "diminuir"), a pergunta 曷之用 ("de que serve?") é respondida com o mínimo: duas tigelas simples bastam; o pino também é uma peça mínima, mas essencial.

@@ -47,6 +47,9 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
     * Uma outra opinião (do 金文形義通解) é que 缶 seria 匋 abreviado: a mão com o pilão fazendo cerâmica. O [[CUHK Lexis]] a registra só como possibilidade.
     * O 缶 guardava água ou vinho, e era comum nas épocas das Primaveras e Outonos e dos Reinos Combatentes. Nos ossos é nome de lugar e de pessoa; nos bronzes, o vaso (蔡侯朱缶: "o 缶 de 朱, marquês de 蔡"). Também se usa por 寶 ("tesouro"), porque o 寶 dos bronzes contém 缶.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.11 do PDF].
+
 ## Interpretações
 * ([[Jicheng III]]) 𭎘 é 缶, a mesma palavra do texto recebido.
 * *(Interpretação nossa, a verificar)* O 土 ("terra, barro") ao lado do 缶 pode marcar o material: o jarro de barro. O mesmo escriba escreve 缶 sem o 土 quando o 缶 é um recipiente ([[Hex08L1]], [[Hex29L4]]), e com o 土 só aqui, onde o 缶 é tocado; o [[Shuowen Jiezi]] diz que o povo de Qin batia no 缶 para marcar o ritmo das canções. Talvez o 土 distinga o instrumento de barro do vaso. Contra isso: o [[Zi Tools]] dá 𭎘 apenas como outra grafia de 缶, e com um só exemplo na seda não se pode dizer se a diferença é intencional.

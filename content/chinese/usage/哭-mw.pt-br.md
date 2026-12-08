@@ -32,6 +32,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 哭 é 吅 (duas bocas), com o som de 獄 abreviado (segue o [[Shuowen Jiezi]]: "哀聲也", "o som do lamento"); "chorar alto". Também "dar os pêsames" e, às vezes, "cantar com tristeza" (《淮南子》).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.3 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang, editores de Mawangdui) 哭 = 吠 ("latir"), empréstimo de som para 獖/豶, "porco castrado".
 * (李學勤) Erro de cópia: o copista confundiu 芬 com 哭. 芬 por sua vez seria empréstimo de som para 豶.

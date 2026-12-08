@@ -31,6 +31,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 犬 desenha o cão de lado, com a barriga magra e o rabo enrolado (o porco, 豕, tem a barriga gorda e o rabo caído, segue 王國維). Nos ossos, "多犬" é o cargo dos encarregados da caça com cães ("乎多犬网鹿于辳", "mandar os 多犬 caçar veados com rede em 辳", 合集 10976).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.7 do PDF].
+
 ## Interpretações
 * (張政烺, Jicheng) Variante de 狊 ("o cão que olha"), lida como 闃 ("silêncio").
 * *(Interpretação nossa, a verificar)* A parte de cima, 眀, já tem 目 (o olho), como 狊 (o olho sobre o cão): a forma da seda pode ser 狊 com o olho "aceso" pela lua.

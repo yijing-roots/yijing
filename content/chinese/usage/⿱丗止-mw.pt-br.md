@@ -38,6 +38,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes mais tardios, acrescentou-se 立 como componente de som (talvez também "a pessoa de pé no mundo"), ou 歺 (o osso, a morte: "da vida até a morte é uma geração", 殜), ou 人 (偞).
     * Outra explicação (于省吾): 世 viria de 止, com três pontos acrescentados para distingui-lo, e 止 daria o som. O [[CUHK Lexis]] duvida disso, porque os sons de 止 e de 世 eram distantes.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.6 do PDF].
+
 ## Interpretações
 * (Jicheng) Usado por 泄/渫, pelo som de 世.
 * (Correção) Esta página dizia que, nos bronzes, 世 às vezes é escrito com 止 embaixo. As fontes não mostram isso: o que os bronzes tardios põem embaixo de 世 é 立 (veja as formas antigas acima). O que existe é a explicação de 于省吾, para quem o próprio 世 vem de 止.

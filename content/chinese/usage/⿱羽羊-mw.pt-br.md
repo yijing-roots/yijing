@@ -36,6 +36,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 祥 é 示 (os espíritos) com 羊, que dá o som e também o sentido: os caracteres com 羊 costumam ter sentido de "bom, auspicioso" (美, 善, 義). **Nos bronzes e nas tiras, 羊 sozinho é usado por 祥** ("不羊", "não auspicioso", em 中山王壺, 上博 e 睡虎地); nos bronzes, também 羕.
     * 羊 desenha a cabeça do carneiro com os chifres curvos. O [[Shuowen Jiezi]]: "羊，祥也".
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
+
 ## Interpretações
 * (Jicheng) Forma de 翔, usada por 祥, pelo som.
 * ([[CUHK Lexis]]) 羊 sozinho já era usado por 祥: o 羊 da forma da seda pode carregar o sentido, e não só o som.

@@ -33,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 舌 desenha a língua saindo da boca, às vezes com gotas de saliva; a ponta bifurcada vem da língua da cobra, fácil de reconhecer. Nos ossos, 舌 também é usado por "anunciar".
     * **告 nasceu de 舌: é o mesmo desenho, com o traço do meio passando para cima** (segue 張玉金): a boca aberta com a língua de fora, "falar, anunciar". Outra opinião: 牛 (o boi) com 口, anunciar aos espíritos com o sacrifício de um boi (張日昇). Nos ossos, 告 é um sacrifício (祰) e "relatar" ("犬來告有鹿", "o 犬 veio anunciar que há veados").
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 告 \[p.8 do PDF].
+
 ## Interpretações
 * (Jicheng) Erro de cópia: a intenção era 告.
 * ([[CUHK Lexis]], segundo 張玉金) 告 nasceu de 舌; as duas formas eram quase iguais desde os ossos, o que torna a troca do copista ainda mais fácil.

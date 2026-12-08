@@ -31,6 +31,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 樂 é 糸 (fios) com 木: as cordas presas à madeira, um instrumento (segue 羅振玉); daí "música" e "alegria". No meio de Zhou do Oeste entra 白, o polegar que toca a corda (田倩君), ou um componente de som (劉釗). **Nas tiras de Chu, 木 às vezes vira 矢, e o 白 às vezes vira 幺 pela influência dos fios ao lado.**
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.14 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang) Uma forma de 爍 ("queimar"), usada por 嗃 pelo som.
 * (鄭玄, via 《釋文》) 嗃嗃: "sofrer com o calor".

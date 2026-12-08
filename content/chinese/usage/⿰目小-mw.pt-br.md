@@ -33,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 眇 é 目 com 少, que também dá o som: "cego de um olho" (o [[Shuowen Jiezi]]: "一目小也"); para 段玉裁, "o olho pequeno". **O [[CUHK Lexis]] cita como exemplo esta mesma linha ("眇能視，跛能履")**. Depois, "pequeno, sutil", "olhar com os olhos apertados".
     * 小: três pontinhos, o que é miúdo (segue 商承祚 e 于省吾), ou os grãos de areia, a forma original de 沙 (segue 馬敍倫). 小 e 少 eram um só caractere.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
+
 ## Interpretações
 * (Tradicional) 眇 = cego de um olho, ou de visão fraca; a linha fala de alguém com uma deficiência que tenta agir como se não a tivesse ("o caolho consegue ver, o manco consegue andar").
 * ([[CUHK Lexis]]) Como 小 e 少 eram um só caractere, ⿰目小 é o próprio 眇 com a outra forma de 少.

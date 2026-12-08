@@ -34,6 +34,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 昏 é 日 (o sol) com 氏 (de 氐, "baixo"): o sol que se põe, a hora depois do pôr do sol (segue 郭沫若 e 姚孝遂). Nos ossos: "旦至于昏不雨", "da manhã ao 昏 não chove". **A partir do meio de Zhou do Oeste, 昏 e 婚 se trocam com 聞**: o casamento é escrito com 聞. Nas tiras de Chu, 昏 é usado por 聞 e por 問. Na seda de Han, 昏 é escrito com 民 (que dá o som).
     * 夢: nos ossos, 爿 (a cama) com uma figura de olhos e sobrancelhas em movimento: o sonhador (segue 謝明文). Nos bronzes, com 夕 (a noite). Nos Reinos Combatentes, a parte de cima de 夢 se confunde com a de 蔑.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve o que parece a mesma forma (a impressão é pequena) \[p.12 do PDF].
+
 ## Interpretações
 * (Jicheng) Usado por 婚.
 * *(Observação nossa, a verificar)* Não está claro qual parte dá o som: 門 é o fonético de 聞 e 問, de som próximo a 昏/婚, e 夢 também pode ser. O [[CUHK Lexis]] diz que, desde Zhou do Oeste, 婚 é escrito com 聞 (que tem 門), o que apoia 門 como a parte do som.

@@ -35,6 +35,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 萬 desenha um escorpião; foi emprestado para o número "dez mil", e para o escorpião se criou 蠆 (萬 com 虫). No período Qin, as pinças do escorpião viraram 艹.
 * Aparece em: [[Hex01L3]], [[Hex06L3]], [[Hex09L6]], [[Hex10L5]], [[Hex18L1]], [[Hex21L5]], [[Hex24L3]], [[Hex26L1]], [[Hex33L1]], [[Hex33L3]], [[Hex34L3]], [[Hex35L4]], [[Hex35L6]], [[Hex37L3]], [[Hex38L4]], [[Hex43]], [[Hex49L3]], [[Hex51L2]], [[Hex51L5]], [[Hex52L3]], [[Hex62L4]] e [[Hex63L6]].
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 厲 (a forma comum) em todos os lugares. No [[Hex49L3]], porém, ele põe 厲 (e o 革 seguinte) entre colchetes, como perdidos (貞[厲；革]言三) \[p.11 do PDF], enquanto o [[Jicheng III]] imprime 𭙿 e 勒 como legíveis. **A conferir:** na foto (coluna 63).
+
 ## Interpretações
 * (Jicheng) É uma forma de 厲; 广 e 厂 se trocam com facilidade na escrita.
 * 萬 é, na origem, o desenho de um escorpião.

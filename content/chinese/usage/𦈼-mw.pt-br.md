@@ -33,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * O sentido original de 垂 é "borda, fronteira" (depois escrito 陲); "pender, deixar cair" vem depois.
     * 缶 desenha um vaso, com a tampa em cima. O [[Shuowen Jiezi]]: "瓦器所以盛酒漿。秦人鼓之以節謌" ("vaso de barro para vinho e bebidas; o povo de Qin batia nele para marcar o ritmo do canto"). O mesmo gesto aparece no Yijing: "不鼓缶而歌" ("não bate no pote para cantar", [[Hex30L3]]). Outra opinião: 缶 seria uma forma abreviada de 匋 (fazer cerâmica). Era comum nas Primaveras e Outonos e nos Reinos Combatentes.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 垂 \[p.9 do PDF].
+
 ## Interpretações
 * (Jicheng) É 𦈼, usado por 垂.
 * ([[Shuowen Jiezi]], [[CUHK Lexis]]) Em 垂, quem desenha as folhas pendendo é o 𠂹, que dá o som; o sentido original de 垂 é "borda, fronteira".

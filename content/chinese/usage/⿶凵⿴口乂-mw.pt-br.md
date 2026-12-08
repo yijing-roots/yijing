@@ -28,7 +28,6 @@ No [[Hex32L4]] (田无禽, "na caçada, não há presa"), onde o texto recebido 
 [[Zhang Zhenglang]] \[p.19 do PDF, coluna 43下]
 :::
 
-
 ### Formas antigas
 Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CUHK Lexis]].
 
@@ -42,6 +41,9 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
     * Nos ossos oraculares, 禽 desenha uma rede de caça com cabo, e é usado para "capturar" ("禽鹿五十又六", "capturou 56 cervos", 合集 10308): é a forma original de 擒. Depois se acrescentou 今 em cima, para dar o som; nos bronzes, 禽 sempre tem 今.
     * Para 林沄, o mesmo desenho é também a forma original de 畢, que o [[Shuowen Jiezi]] explica como "rede de caça": um desenho, mais de um uso.
     * Nos bronzes, 禽 é "capturar" e também "o prisioneiro capturado" (不其簋: "余來歸獻禽", "voltei e ofereci os capturados").
+
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 禽 \[p.7 do PDF].
 
 ## Interpretações
 * (Jicheng) Erro do copista por 禽.

@@ -30,6 +30,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um pássaro com crista: ![ossos oraculares](/chinese/pict/hist/巂-255_3_0-wbg.png) — [[Zi Tools]] 255_3_0. Mais formas e a explicação em [[𥍋-sh]] e [[巂-mw]].
 * Segundo o [[CUHK Lexis]] (verbete 維): 維 é 糸 (o fio) com 隹 (o pássaro): a corda que amarra um passarinho (segue 馬敍倫). Veja [[巂-mw]].
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.11 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) 巂 usado por 維, "amarrar", pelo som.
 * *(Interpretação nossa, a verificar)* Ver [[巂-mw]]: o pássaro (隹) preso, que combina com a linha, em que alguém é amarrado (拘係之) e depois atado (維之) antes da oferenda do rei na Montanha do Oeste.

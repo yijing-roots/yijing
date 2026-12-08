@@ -32,6 +32,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 豚 é 肉 (a carne) com 豕 (o porco): o leitão. Nos bronzes, ganha 又 (a mão). Nos ossos, é animal de sacrifício ("十五豚", "quinze leitões"). O [[Shuowen Jiezi]] diz "a mão que segura a carne para os sacrifícios"; o [[CUHK Lexis]] corrige para "a mão que segura o leitão" (segue 董蓮池).
     * **O [[CUHK Lexis]] cita esta mesma frase do 中孚, "豚魚，吉"**, e lembra que o 《經典釋文》 registra que 黃 escrevia 遯 em vez de 豚.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.14 do PDF].
+
 ## Interpretações
 * (Jicheng) 豚, "leitão".
 * *(Interpretação nossa, a verificar)* Os mesmos elementos de 豚: o porco e a carne. O leitão é o porco criado para a carne das oferendas; leitões e peixes eram oferendas simples, e a confiança sincera (中孚) basta para que até elas sejam bem recebidas.

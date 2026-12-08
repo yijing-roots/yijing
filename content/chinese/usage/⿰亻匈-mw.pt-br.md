@@ -35,6 +35,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 朋 são dois fios de conchas amarrados: em Shang, o jade e as conchas eram dinheiro, enfiados em fios; dois fios de conchas eram um 朋 (segue 王國維). "易貝卅朋", "deu trinta 朋 de conchas" (何尊). 郭沫若 acha que as conchas eram antes colares.
     * Os ossos e os bronzes têm também 朋 com uma pessoa ao lado, que se transcreve 倗; **nos bronzes, essa pessoa às vezes é escrita 勹 (alguém curvado)**, e esse 倗 é que quer dizer "amigo"; o 朋 de hoje vem dele (segue 黃文傑).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.5 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang) Usado por 朋, pelo som.
 * (Jicheng, 何琳儀) Erro de escrita por 倗 = 朋.

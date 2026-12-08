@@ -33,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos Reinos Combatentes, os galhos e as folhas às vezes viraram 九, separados do tronco; no selo, as folhas viraram 叒 (três 又). O [[Shuowen Jiezi]]: "蠶所食葉木。从叒、木" ("a árvore cujas folhas o bicho-da-seda come; de 叒 e 木").
     * Nos ossos, 桑 é nome de lugar ("田桑", "caçar em 桑", 合集 37494) e de um país ("乎雀𦎫桑", "mandar 雀 atacar 桑", 合集 6959 — com o mesmo 𦎫 de [[𦎫-sh]]).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
+
 ## Interpretações
 * (Tradicional) 苞桑 = amoreira de raízes profundas, ou um tufo de amoreiras: algo firme a que se amarra; "talvez pereça, talvez pereça — amarrado à amoreira" é a imagem de quem se mantém seguro pensando no perigo.
 * *(Interpretação nossa, a verificar)* O 艹 acrescentado, junto com 枹 (tufo, moita), aponta para amoreiras baixas, em moita — como as podadas para colher folhas para o bicho-da-seda — e não para uma árvore grande.

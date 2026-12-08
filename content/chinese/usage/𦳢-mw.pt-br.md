@@ -32,6 +32,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes, 胃 é 肉 (a carne) com ◎, que desenha o estômago; os pontos dentro são os grãos de cereal (no selo, viraram 米). O [[Shuowen Jiezi]]: "穀府也" ("o depósito dos grãos").
     * Antes de Qin e em Han, 胃 era muito usado por 謂 ("dizer, chamar"): nas tiras de 睡虎地 e no 老子 de Mawangdui ("異名同胃", "nomes diferentes, o mesmo dizer"), e nas tiras de Chu de 信陽 e 郭店 ("是胃" = 是謂).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang) 𦳢 é a forma "antiga" (古文) do 《易》 para 彙, como registra o 《釋文》.
 * *(Interpretação nossa, a verificar)* 胃 é o estômago, um saco que junta; com o 艹 em cima, a imagem é a de um tufo de capim que se arranca com as raízes enredadas, tudo junto. O desenho combina com a linha, talvez mais que 彙 (cujo sentido original, no 《說文》, é um animal, o ouriço).

@@ -30,6 +30,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 號 é 虎 (o tigre), com 号 dando também o som. O sentido original é o rugido do tigre: antigamente as matas cobriam tudo e os tigres eram um perigo, e o rugido era o som mais assustador; por isso o grito se escreve com o tigre. Depois, o grito de qualquer bicho, e de qualquer coisa.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve o que parece a mesma forma (扌 com 號; a impressão é pequena) \[p.12 do PDF].
+
 ## Interpretações
 * (Jicheng) Erro de escrita por 號.
 * ([[CUHK Lexis]]) Em 號, o tigre (虎) dá o sentido (o rugido) e 号 dá o som. 𢮎 guarda o tigre e troca o 号 pela mão.

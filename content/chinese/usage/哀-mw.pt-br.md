@@ -44,6 +44,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 哀 é 口 (a boca: o lamento) com 衣 dando o som; "tristeza", "ter pena". Nos bronzes e nas tiras, às vezes 心 no lugar de 口 (segue 朱德熙 e 裘錫圭).
     * 克: uma pessoa que leva um peso nos ombros; o sentido original seria "carregar", e daí "dar conta, conseguir, vencer" (segue 林義光 e 李孝定). Nos ossos: "其克翦周", "conseguirá destruir Zhou?" (合集 20508); nos bronzes: "武王既克大邑商", "o rei Wu venceu a grande cidade de Shang" (何尊).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 克 nos três lugares ([[Hex06]], [[Hex14L3]], [[Hex24L6]]) \[pp.1, 9, 11 do PDF].
+
 ## Interpretações
 * (張政烺, Jicheng) 充 escrito errado, lido como 中 pelo som.
 * (Shaughnessy, biroco) 克, "vencer, conseguir" — o que daria 克吉 no lugar de 中吉.

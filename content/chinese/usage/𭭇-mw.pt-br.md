@@ -34,6 +34,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, 欠 desenha uma pessoa de boca aberta, soltando o ar. No selo, a boca aberta virou 彡, e por isso o [[Shuowen Jiezi]] explica: "張口气悟也。象气从人上出之形" ("abrir a boca e soltar o ar; desenha o ar saindo de cima da pessoa").
     * Daí "bocejar" ("君子欠伸", "o nobre boceja e se espreguiça", no 《儀禮》) e, mais tarde, "faltar, dever".
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 欠 com uma parte esquerda que parece 束 (com o quadrado no meio), o que daria 欶, e não 朿; a diferença é pequena nesta impressão \[p.10 do PDF]:
+
+  ![Liao Mingchun](/chinese/pict/𭭇-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.10 do PDF]
+
 ## Interpretações
 * (Jicheng, 于豪亮) Usado por 咨, pelo som de 𠂔 (ou de 次).
 * *(Interpretação nossa, a verificar)* 欠 desenha a pessoa de boca aberta, como em 次 (com as gotas de saliva) e em 咨: o desenho é o do suspiro e do lamento, o que combina com as lágrimas (涕) da mesma linha.

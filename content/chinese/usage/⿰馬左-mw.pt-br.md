@@ -32,6 +32,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * **差: nos bronzes, 來 (o trigo) com a mão, esfregar o trigo para soltar o grão (a forma original de 搓, segue 夏淥); depois a mão ganhou 工 ou 口 embaixo, ficando igual a 左, que dá o som de 差.** Nos bronzes, 差 é usado por 佐 ("ajudar").
     * 左 era, nos ossos, só a mão esquerda (𠂇); nos bronzes mais tardios ganha 工. É a forma original de 佐.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.10 do PDF].
+
 ## Interpretações
 * (Jicheng) Usado por 嗟, pelo som.
 * *(Interpretação nossa, a verificar)* Existe no Unicode o caractere 𩥙 (馬 com 差); ⿰馬左 pode ser uma forma abreviada dele, mas não sabemos seu sentido. Se 左 ("esquerda", também "desviado") é mais que o som, o cavalo que puxa para o lado combinaria com quem avança sem conseguir (无攸利, "nada é favorável").

@@ -33,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 尹 é a mão (又) que segura uma vara: quem tem o poder. Outra opinião: a mão que segura o pincel, porque 尹 era um cargo de escriba (segue 王國維 e 裘錫圭). Nos ossos, 尹 e 多尹 são altos ministros ("令尹作大田", "mandar o 尹 preparar o grande campo", 合集 9472).
     * **Nos ossos, 君 e 尹 são o mesmo caractere: o 口 de 君 é só um enfeite** ("多君" = "多尹"). Os livros antigos também trocam 君氏 e 尹氏 (segue 章太炎).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.14 do PDF].
+
 ## Interpretações
 * (Jicheng) 羣, "rebanho, grupo".
 * ([[CUHK Lexis]]) Como 君 e 尹 eram o mesmo caractere, ⿱尹羊 pode ser simplesmente 羣 sem o 口.

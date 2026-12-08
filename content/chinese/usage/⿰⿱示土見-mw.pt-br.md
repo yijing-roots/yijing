@@ -33,6 +33,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 視, nos ossos, é 目 (o olho) sobre 人 (a pessoa): olhar, "inspecionar" (o inimigo antes da batalha, segue 裘錫圭). Nos bronzes há três formas: a dos ossos, 見 com 氏 dando o som, e 目 com 氏. O [[Shuowen Jiezi]] analisa 視 como 見 e 示.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 親 \[p.4 do PDF]:
+
+  ![Liao Mingchun](/chinese/pict/⿰⿱示土見-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.4 do PDF]
+
 ## Interpretações
 * (Jicheng) De 土, com o som de 視; usado por 寘, "colocar".
 * *(Interpretação nossa, a verificar)* O desenho tem o altar (示), a terra (土) e o olho (見): pôr algo no chão, à vista. A linha fala de alguém amarrado com cordas e posto entre os espinheiros, à vista de todos, por três anos.

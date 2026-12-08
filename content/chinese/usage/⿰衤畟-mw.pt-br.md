@@ -35,6 +35,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * **昃 é 日 (o sol) com uma pessoa (大) inclinada: passou o meio-dia, o sol desce a oeste e a sombra da pessoa se inclina.** Depois 大 foi trocado por 夨, que dá o som (segue 裘錫圭); as pedras dos Três Estilos (三體石經) escrevem com 仄. Nos ossos: "昃雨自北", "na hora do 昃, chuva vinda do norte" (合集 20421).
     * Nas tiras de Qin, o 昃 é escrito 則 ("日則", 睡虎地), e nas de Chu, 昃 é usado por 側 ("ao lado").
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve o lado esquerdo como 禾 (o cereal), o que daria 稷, e não 衤 \[p.11 do PDF]:
+
+  ![Liao Mingchun](/chinese/pict/⿰衤畟-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.11 do PDF]
+
 ## Interpretações
 * ([[CUHK Lexis]]) O 昃 dos ossos já desenhava a tarde: a pessoa com a sombra inclinada sob o sol.
 * (Zhang Zhenglang) Uma variante de 稷, que nos textos Han se lê 昃, "o sol que declina".

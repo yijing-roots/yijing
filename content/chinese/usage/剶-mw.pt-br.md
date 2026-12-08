@@ -35,6 +35,13 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 彖: nos ossos, um porco com um traço, a flecha abreviada: o porco atingido por uma flecha; nos ossos, é uma vítima do sacrifício. Nos bronzes, a flecha atravessa o porco, ou uma corda o envolve: a caça do porco. O 彑 de cima é o pescoço do porco deformado. Nos bronzes, 彖 é lido 惰 ("negligente": "毋敢彖在乃服", "não ouses ser negligente no teu serviço", 毛公鼎, segundo 陳劍). O [[Shuowen Jiezi]]: "豕走也" ("o porco que escapa").
     * 彔: talvez a roldana do poço (轆轤), com a alavanca em cima, o balde embaixo e as gotas de água (segue 李孝定). Nos ossos é lido 麓 ("o pé do monte"); nos bronzes, 祿 ("bênção, prosperidade").
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 剝 (彔 com 刂), a forma do texto recebido, em todo o [[Hex23]] e no [[Hex56L2]] \[pp.3, 12 do PDF]:
+
+  ![Liao Mingchun](/chinese/pict/剶-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
+
+  Ele também pula o [[Hex23L2]] inteiro (veja [[蔕-mw]]).
+
 ## Interpretações
 * (Jicheng) 剶 é só uma outra forma de escrever 剝, por causa da semelhança e do som próximo.
 * ([[CUHK Lexis]]) 彖 é o porco abatido (atingido por uma flecha, ou amarrado); 彔 é a roldana do poço com as gotas de água.

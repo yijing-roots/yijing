@@ -33,6 +33,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, 允 é uma pessoa com a cabeça em destaque: quem acena com a cabeça, "consentir". Nos bronzes tardios, a cabeça virou 㠯 (以), que dá o som; embaixo, alguns bronzes acrescentam um pé (止, depois deformado em 女), forma da qual veio 夋.
     * Nos ossos, 允 é "de fato, como previsto", nas anotações do resultado: "今夕雨。允雨", "vai chover esta noite. De fato, choveu" (合集 29955). Nos bronzes, "sincero, verdadeiro" ("允哉若言", "verdadeiras são essas palavras", 中山王方壺), e às vezes por 以.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 允 seguido, entre 〈 〉, de um caractere pequeno \[p.6 do PDF]. Na transcrição dele, 〈 〉 marca a correção de um erro do copista (como 人〈入〉 no [[Hex03L3]]), então para ele 允 é um erro. O caractere da correção parece 冘 (yóu, "ir devagar, hesitar", que soa como o 由 do texto recebido) ou 宂 (a correção de 張政烺, acima); nesta impressão pequena não se distingue:
+
+  ![Liao Mingchun](/chinese/pict/允-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.6 do PDF]
+
 ## Interpretações
 * (Jicheng e a maioria) 允 = 由 pelo som: "a alegria vinda de [si]", ou 猶豫 "hesitação".
 * (張政烺) 允 é erro por 宂: 宂豫 = "hesitante, indeciso".

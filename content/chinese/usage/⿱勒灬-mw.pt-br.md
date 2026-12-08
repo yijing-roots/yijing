@@ -41,6 +41,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 勒 é 革 (o couro), com 力 dando o som: o freio de couro na boca do cavalo. Um bronze (盠方尊) escreve 朿 no lugar de 力, também pelo som.
     * 陸 é 阜 (o morro) com 圥, que dá o som: "o monte de terra grande", depois "terra firme". Desde as Primaveras e Outonos, alguns escrevem dois 六 no lugar de 圥, pelo som (como o [[𦬩-sh]] de Xangai, com 六). Nas tiras de Chu, 陸 aparece no próprio Zhouyi de Xangai (tira 50, "鴻漸于陸", "o ganso avança até o monte", [[Hex53L3]]).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.10 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang) De 火, com o som de 勒; usado por 陸.
 * (Jicheng) A parte de cima seria o desenho das algemas (梏), que dá o som; usado por 陸.

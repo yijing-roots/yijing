@@ -35,6 +35,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 高鴻縉 achava que 圭 é a forma original de 卦 (o "hexagrama" do Yijing), com o 士 desenhando varetas de contar cruzadas; o [[CUHK Lexis]] diz que isso não se sustenta.
     * Nos bronzes, o rei dava o 圭瓚 (uma concha de jade para o vinho das libações) (多友鼎). O [[Shuowen Jiezi]] dá o tamanho do 圭 de cada grau de nobreza ("上圜下方", "redondo em cima, quadrado embaixo").
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
+
 ## Interpretações
 * (Jicheng) Usado por 闚, "espiar".
 * *(Interpretação nossa, a verificar)* Os três desenhos trocam só o lugar de onde se olha: a porta (門), o buraco (穴) ou, na seda, nenhum lugar, apenas o som (圭) e o olho. A linha diz que espiar assim "é favorável à firmeza da mulher": o olhar de quem fica dentro de casa.

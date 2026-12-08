@@ -33,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 史, 吏, 事 e 使 eram um só caractere. Nos ossos, uma mão que segura algo; o que ela segura é discutido: uma bandeira (吳其昌), um recipiente de tiras escritas (王國維), um pincel (馬敍倫), um instrumento de caça (陳夢家, 徐中舒). O [[Shuowen Jiezi]]: "記事者也" ("quem registra os fatos").
     * Nos ossos, 史 é um cargo ("大乙史", o encarregado do culto a 大乙), "o assunto" e "enviar". Só no fim de Qin e no começo de Han os três se separaram: 史 quem segura os escritos, 吏 quem governa, 事 o serviço (segue 王國維).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 夬, como a equipe de edição original \[p.1 do PDF].
+
 ## Interpretações
 * (Jicheng, 張政烺) Erro do copista: a intenção era 夬.
 * (整理小組) O caractere é simplesmente 夬, escrito de modo pouco claro.

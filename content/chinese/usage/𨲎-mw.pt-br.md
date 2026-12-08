@@ -34,6 +34,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * O dar passa as coisas de uma mão para outra; daí "trocar, mudar" e, mais abstrato, a "mudança" de que trata o 周易. Num bronze de 中山, 易 é escrito com dois 易 de cabeça para baixo um em relação ao outro, mostrando a troca (segue 董蓮池).
     * O [[Shuowen Jiezi]] diz que 易 é o lagarto (蜥易), e cita o 《祕書》: "日月爲易，象陰陽也" ("o sol e a lua formam 易, que representa o yin e o yang").
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 錫 \[p.12 do PDF].
+
 ## Interpretações
 * (Jicheng) Usado por 錫, pelo som (易).
 * ([[CUHK Lexis]], segundo 郭沫若) 易 é a forma original de 賜, "dar"; nos bronzes, "o rei deu cavalos" se escreve com 易. Nos três caracteres, o 易 já carrega o sentido de 錫 nesta linha ("os cavalos dados ao marquês").

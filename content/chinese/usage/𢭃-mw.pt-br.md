@@ -38,6 +38,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 豆 é um vaso de comida alto, com pé, para conservas e carne em pasta. O traço de cima é a tampa, o meio é o corpo do vaso, embaixo ficam o pé e a base. O [[Shuowen Jiezi]] diz "古食肉器也" ("antigo vaso para comer carne").
     * Os vasos 豆 aparecem em Shang e são comuns nas Primaveras e Outonos e nos Reinos Combatentes; eram de barro, de madeira ou de bronze, e serviam também nos ritos. Só depois 豆 foi emprestado para "feijão".
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve um caractere com 扌 (a mão) à esquerda, sem colchetes; nesta impressão pequena, a parte direita não se lê com certeza \[p.3 do PDF]:
+
+  ![Liao Mingchun](/chinese/pict/𢭃-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
+
 ## Interpretações
 * (Jicheng) Usado por 朵, pelo som.
 * *(Interpretação nossa, a verificar)* A mão junto do vaso de comida (豆): pegar comida. A linha fala de quem deixa a sua tartaruga sagrada para olhar o outro comer (觀我朵頤): na seda, o desenho mostra a mão que leva o alimento à boca.

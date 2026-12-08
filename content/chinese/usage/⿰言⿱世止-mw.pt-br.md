@@ -34,6 +34,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 世 é a parte de cima de 枼 (a árvore com folhas, a forma original de 葉), com as folhas reduzidas a pontos: as folhas que se renovam, daí "a geração" (segue 林義光, 裘錫圭 e 劉釗). Nos bronzes mais tardios, 世 ganha 立 (para o som) ou 歺 (a morte: uma vida inteira).
     * 曳 é 申 com 𠂆 dando o som: "puxar, arrastar". O [[CUHK Lexis]] cita o 既濟: "曳其輪" ("arrastar as rodas", [[Hex63L1]]).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve o que parece a mesma forma (a impressão é pequena) \[p.12 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang) Usado por 曳, "arrastar"; posição trocada com 掣.
 * *(Interpretação nossa, a verificar)* Lido na ordem do manuscrito, "vê o carro detido (恝/掣), o seu boi arrastado (曳)" também faz sentido: a cena é a mesma, um carro parado e um boi puxado à força. Os desenhos ajudam: 恝 tem o coração (心) e uma faca (刀/力), a coisa cortada, interrompida; o outro tem a palavra (言) e um pé (止), como quem é levado aos gritos.

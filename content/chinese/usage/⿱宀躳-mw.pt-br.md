@@ -107,6 +107,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * **身, nos ossos e nos bronzes, é uma pessoa com a barriga destacada (às vezes com o umbigo): o sentido original é "a barriga". O [[CUHK Lexis]] cita como exemplo o próprio 艮: "艮其身", com o comentário de 虞翻: "身，腹也" ("身 é a barriga")** — é a linha do [[Hex52L4]]. Daí "estar grávida" (有身), "o corpo" e "si mesmo". Nos ossos: "王疾身", "o rei tem uma doença da barriga".
     * 宮: um telhado (宀) sobre dois quadrados, dois cômodos ligados (segue 李孝定); só depois se confundiu com 呂. O [[Shuowen Jiezi]] analisa 宮 com 躳 abreviado dando o som.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 竆, com 穴 (a caverna, com as duas marcas embaixo do teto) e não 宀, nos quatro lugares ([[Hex04L3]], [[Hex51L6]], [[Hex52L4]], [[Hex59L3]]) \[pp.2, 3, 6, 14 do PDF]:
+
+  ![Liao Mingchun](/chinese/pict/⿱宀躳-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.2 do PDF]
+
 ## Interpretações
 * (Jicheng) Variante de 竆 / 窮, lido como 躬.
 * (張政烺, na nota do [[Jicheng III]] citada acima) 躳 seria 身 com 宮 abreviado (só o 呂), que dá o som.

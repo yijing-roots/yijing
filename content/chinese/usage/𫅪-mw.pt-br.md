@@ -52,6 +52,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos e bronzes, 非 desenha duas asas abertas para a esquerda e para a direita; o sentido original é "asa" (segue 許慎 e 林義光). Como as duas asas ficam de costas uma para a outra, 非 passou a significar "opor-se", e daí "não".
     * Nos ossos oraculares já é usado como negação ("非𡆥", "sem desgraça", 合集 16927); nos bronzes, como "erro" (毛公鼎).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 翡 \[pp.1, 6, 7 do PDF].
+
 ## Interpretações
 * (Jicheng) Forma de 翡, usada por 飛, pelo som.
 * ([[CUHK Lexis]], [[Shuowen Jiezi]]) 非 desenha duas asas abertas, viradas para lados opostos (veja as formas antigas acima); o [[Shuowen Jiezi]] o tira das asas de 飛.

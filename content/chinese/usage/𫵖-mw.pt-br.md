@@ -37,6 +37,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos sacrifícios, um vivo, o 尸, tomava o lugar do morto e recebia as oferendas e a comida. Como só o 尸 se sentava assim durante o rito, a postura deu nome à função. Os textos falam em "坐尸" e "立尸" (o 尸 sentado ou de pé, conforme a dinastia).
     * 尸 também designava a tabuleta do morto: "載尸以行", "levar o 尸 no carro e partir", no 《史記》.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.9 do PDF].
+
 ## Interpretações
 * Leitura tradicional: 輿尸 = "carregar cadáveres em carroça" (a derrota do exército).
 * ([[CUHK Lexis]]) O 尸 sentado é o personificador do morto no sacrifício, e 尸 designa também a tabuleta do morto levada no carro ("載尸以行").

@@ -37,3 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * A forma original de 野 é 埜: 林 com 土, "o campo fora da cidade". Nos Reinos Combatentes, acrescentou-se 予 para dar o som; no selo, 林 foi trocado por 田 (o campo cultivado), de sentido próximo: daí 野. O [[Shuowen Jiezi]] analisa 野 com 里, o que o [[CUHK Lexis]] considera errado.
     * No 《五行》 de Mawangdui: "袁送于野" ("acompanhá-la longe, até o campo"), do 《詩經》. O 墅 desta seda junta as duas coisas: 野 (com 予) e o 土 de baixo.
+
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 野 (a forma comum) \[pp.2, 8 do PDF].
+

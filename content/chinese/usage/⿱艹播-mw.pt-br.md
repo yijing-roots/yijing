@@ -32,6 +32,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 播: nos bronzes, 釆 com 攴; "semear, espalhar", e também "exilar".
     * 藩 é 艸 com 潘 dando o som: "a cerca viva". **O [[CUHK Lexis]] cita como exemplo o 大壯: "羝羊觸藩，羸其角"** ([[Hex34L3]]).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 藩, a forma do texto recebido \[p.6 do PDF].
+
 ## Interpretações
 * (Jicheng) Erro do copista por 藩, "cerca".
 * *(Interpretação nossa, a verificar)* 播 é "espalhar, semear" (a mão que lança os grãos). O erro pode ter vindo do som igual e da forma parecida; mas a imagem combina com a linha: a cerca "se espalha", se desfaz, e o carneiro, que nas outras linhas fica com os chifres presos (羸其角), agora passa.

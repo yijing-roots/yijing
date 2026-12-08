@@ -39,6 +39,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 悔 é 心 com 每 dando o som: "arrepender-se". O [[CUHK Lexis]] lembra que, no 《書．洪範》, 悔 também é o nome do trigrama de cima de um hexagrama (o de baixo é 貞).
     * 每 é uma mulher (女) com um grampo no cabelo: a mulher casada; talvez uma variante de 母 (segue 孫雲鶴). **Nos ossos oraculares, 每 já é usado por 悔 ("arrependimento", nas fórmulas de adivinhação)**, e também por 母.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma (每 sobre 心) em quase todos os lugares; no [[Hex50L3]] escreve o 悔 comum \[p.13 do PDF].
+
 ## Interpretações
 * (Jicheng) É 悔, escrito com o coração embaixo.
 * ([[CUHK Lexis]]) Como nos ossos 每 sozinho já escrevia 悔, o 心 seria o acréscimo que marca o sentido: o arrependimento é do coração.

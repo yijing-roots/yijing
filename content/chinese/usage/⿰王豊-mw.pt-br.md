@@ -35,6 +35,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * **豊 é 玨 (duas peças de jade) com 壴 (o tambor): os objetos dos ritos; é a forma original de 禮 ("o rito")** (segue 林澐). Nos ossos, 豊 é usado por 醴 (o vinho doce): "舊豊", "o vinho velho". O [[Shuowen Jiezi]] vê 豆 embaixo, o que o [[CUHK Lexis]] considera errado. 豊 e 豐 tinham origens diferentes e só se confundiram em Han.
     * 體 ("o corpo") aparece tarde: nos bronzes dos Reinos Combatentes, com 身 (軆); nas tiras e na seda, em geral com 肉 (𦡊); com 骨, só num texto médico de Mawangdui (《五十二病方》).
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
+
 ## Interpretações
 * (Zhang Zhenglang) O caractere é composto de 玉 com o som de 豊, e seria um empréstimo para 體 ("partes do corpo" de um animal sacrificado, como espinha, costelas, ombro: 《周禮·內饔》, "辨體名肉物"). 乾體 e 乾胏 teriam sentido próximo.
 * (侯乃峰 2007; 丁四新 2011, citados por [[Jicheng III]]) O som de 豊 é próximo do de 胏, e o caractere seria apenas uma outra forma de escrever 胏. [[Jicheng III]] considera essa explicação melhor que a de Zhang.

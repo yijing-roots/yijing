@@ -33,6 +33,11 @@ Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC), 虎 com o traço a mais: ![tiras de Qin](/chinese/pict/hist/虒-141_0_0-wbg.png) — [[Zi Tools]] 141_0_0.
 * Segundo o [[CUHK Lexis]], 虒 tem nos bronzes 虎 e outro elemento, de sentido original não claro; nos bronzes é nome de pessoa e de lugar. O 說文: "o tigre com chifres"; o 廣韻: "parecido com o tigre, com chifres, e anda na água".
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 褫 (衤, a roupa, ao lado de 虒), a forma do texto recebido \[p.2 do PDF]:
+
+  ![Liao Mingchun](/chinese/pict/搋-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.2 do PDF]
+
 ## Interpretações
 * (張政烺, [[Jicheng III]]) 搋, emprestado por 褫 ("tirar").
 * *(Interpretação nossa)* A mão (扌) junto do animal (虒) pode desenhar a mão que arranca ou bate, o que combina com o sentido de 褫, "arrancar o cinto": 終朝三褫之, "três vezes, antes do fim da manhã, o cinto lhe é arrancado".

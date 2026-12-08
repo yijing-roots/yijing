@@ -35,6 +35,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * **Nos bronzes, o 方 de 衛 às vezes é trocado por 帀.** O [[Shuowen Jiezi]] também analisa 衞 com 韋, 帀 e 行 ("宿衞也", "a guarda noturna").
     * 帀 é "dar a volta, rodear" ("圍之數帀", "cercaram-no várias voltas", 莊子); nos bronzes e nas tiras, 帀 é usado por 師 ("exército, mestre").
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 衛 (a forma comum) \[p.3 do PDF].
+
 ## Interpretações
 * (Jicheng) Erro do copista por 衛.
 * ([[CUHK Lexis]]) Nos bronzes, 衛 às vezes já tem 帀 no lugar do 方; a forma da seda, com 帀 dentro de 行, guarda essa parte e perde os pés (韋).

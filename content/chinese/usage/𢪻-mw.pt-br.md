@@ -58,6 +58,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos textos dos Reinos Combatentes, as pernas de 卩 e o 凵 viraram 山; por isso o [[Shuowen Jiezi]] explica 丞 com 山 ("翊也。从𠬞从卪从山，山高奉承之義").
     * Quando 丞 passou a ser usado no título 丞相 ("ministro"), acrescentou-se mais uma mão (扌) para escrever "salvar": 拯.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 承 (o caractere do texto recebido) nos quatro lugares ([[Hex07L6]], [[Hex12L2]], [[Hex32L3]], [[Hex54L6]]) \[pp.1, 7, 9 do PDF], como a equipe de edição original.
+
 ## Interpretações
 * (Jicheng) Forma de 拯, usada por 承.
 * ([[CUHK Lexis]]) 丞 desenha duas mãos tirando uma pessoa de um buraco (凵), e é a forma original de 拯; 承 desenha mãos que erguem uma pessoa ajoelhada (veja as formas antigas acima).

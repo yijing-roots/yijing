@@ -38,6 +38,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes, 尊 vem antes do nome do vaso (尊鬲, 尊彝): segundo 唐蘭, é o vaso "colocado no seu lugar" no rito. Nas tiras dos Reinos Combatentes, já significa "honrar".
     * Nas tiras de Qin e nas sedas de Han, acrescentou-se um traço embaixo de 又, que virou 寸; no estilo regular (楷書) ficou só a forma com uma mão.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 奠 (o jarro de vinho 酋 sobre uma base), não 𢍜 (o jarro sobre as duas mãos) \[p.4 do PDF]:
+
+  ![Liao Mingchun](/chinese/pict/𢍜-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.4 do PDF]
+
 ## Interpretações
 * (Jicheng) Forma de 尊, "jarro de vinho" (樽).
 * ([[CUHK Lexis]]) O desenho é o de mãos que seguram o jarro, e o sentido original é "colocar, oferecer"; o jarro de vinho e o "honrar" vêm depois.

@@ -29,6 +29,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 未 é uma árvore (木) com dois andares de galhos e folhas; "ainda não" e o oitavo ramo terrestre são empréstimos. Nas tiras, 未 é usado por 味 ("o sabor").
     * 末 é uma árvore com um ponto ou traço na ponta: "a ponta, o fim". **Só na escrita regular se fixou a regra de 末 com o traço de cima longo e 未 com o de cima curto**, para distinguir os dois.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 苿 ou 茉 (a diferença, o traço de cima mais curto ou mais longo, não se vê nesta impressão) \[p.7 do PDF].
+
 ## Interpretações
 * (張政烺) 昧, "pequena estrela": ao meio-dia se veem as estrelas, como num eclipse.
 * *(Interpretação nossa, a verificar)* 未 também é "ainda não"; com 艹 em cima, a imagem é a de uma planta que ainda não cresceu. A luz que "ainda não é": um brilho fraco, no meio do dia escurecido.

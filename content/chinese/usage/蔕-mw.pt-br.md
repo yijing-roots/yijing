@@ -25,10 +25,6 @@ O [[Jicheng III]] imprime outra coisa: 蔕 (艹 sobre 帶), sem 戈. Na foto, a 
 
 **A conferir** (quando a linha for traduzida): 蔕 ou ⿰苜戈, pela foto ampliada.
 
-* [[Liao Mingchun Mawangdui]] transcreve, no [[Hex23L1]], 戴 (十 sobre 異, com 戈 à direita), sem colchetes; o texto recebido tem 蔑:
-
-  ![Liao Mingchun](/chinese/pict/蔕-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
-
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
@@ -41,6 +37,12 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * **蔑, nos ossos, é 戈 (a alabarda) com a pessoa de sobrancelhas grandes: a arma que corta as pernas da pessoa** (伐, ao contrário, é cortar a cabeça; segue 唐蘭 e 謝明文); "destruir", depois "pequeno, desprezar". Nos bronzes, "蔑曆" é uma fórmula de elogio do superior ao inferior.
     * 帶 desenha o cinto, com as franjas em cima e embaixo e os fios trançados no meio; "o cinto", depois "levar consigo". Nas tiras, ganha 糸.
+
+### Na literatura
+* [[Liao Mingchun Mawangdui]] transcreve, no [[Hex23L1]], 戴 (十 sobre 異, com 戈 à direita), sem colchetes; o texto recebido tem 蔑:
+
+  ![Liao Mingchun](/chinese/pict/蔕-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
+* [[Liao Mingchun Mawangdui]] pula o [[Hex23L2]] inteiro: depois de 初六…兇 vem direto 六三 \[p.3 do PDF]. Na seda e no [[Jicheng III]] a linha está lá (六二剶臧以辯蔕貞兇); deve ser um salto de olho, porque as duas linhas são quase iguais.
 
 ## Interpretações
 * (Jicheng) 蔕, usado por 幭 e por 蔑.

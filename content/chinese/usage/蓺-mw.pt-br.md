@@ -32,6 +32,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * **埶 é uma pessoa que estende as duas mãos para plantar uma árvore ou um broto (segue 羅振玉 e 裘錫圭): "plantar"; é a forma original de 蓺 e de 藝.** Nos bronzes, a pessoa às vezes ganha um pé (止), que depois virou 女; mais tarde se acrescentou 艸. Nos ossos: "埶木", "plantar árvores". 埶 também é usado por 設 ("instalar").
     * 畜 é 幺 (o fio, a corda) com 田 ou 囿 (o parque onde se guardavam os animais): o animal caçado, amarrado e criado no cercado; "criar animais". Nos ossos: "王畜馬", "o rei cria cavalos". O [[CUHK Lexis]] cita o Zhouyi de Xangai, tira 30, "畜臣妾" ([[Hex33L3]]), onde o manuscrito escreve 畜 normalmente.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 蓺 ou 蓻 (não se distingue nesta impressão) \[p.13 do PDF].
+
 ## Interpretações
 * (Tradicional) Lido como 畜: "o pequeno acúmulo / a pequena domesticação" — reter, conter, criar.
 * ([[CUHK Lexis]]) 埶/蓺 é plantar; 畜 é criar o animal amarrado no cercado. As duas palavras falam de cuidar de algo para que cresça.

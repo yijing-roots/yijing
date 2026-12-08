@@ -35,6 +35,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 走 era "correr" (não "andar"): a pessoa que corre balançando os braços; nos bronzes, ganha 止 (o pé). "Andar devagar é 步, depressa é 趨, correndo é 走" (《釋名》).
     * 耳 desenha a orelha. Nos ossos, "疾耳" é uma doença do ouvido.
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
+
 ## Interpretações
 * (Jicheng) Leitura 顒: o caractere seria um empréstimo de som. 顒 descreve a postura solene, de cabeça erguida, de quem participa de um rito; a frase seria "há confiança, solene".
 * *(Interpretação nossa, a verificar)* Pelo desenho: 走 (pés em movimento) + 耳 (orelha) — alguém que acorre ao ouvir, ou que se põe atento. No contexto do hexagrama (觀, observar uma cerimônia de oferenda), seria a atenção ou a pressa reverente de quem assiste ao rito.

@@ -30,6 +30,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/尗-458_0_0-wbg.png) — [[Zi Tools]] 458_0_0. O [[CUHK Lexis]] não tem 尗.
 * O [[Shuowen Jiezi]] explica 尗 como "豆也。象尗豆生之形也" ("feijão; o desenho do feijão brotando"), e 椒 (que escreve 茮) como "de 艸, com o som de 尗". 椒 também não tem formas antigas no [[Zi Tools]].
 
+### Na literatura
+* [[Liao Mingchun Mawangdui]] escreve 木 com uma parte direita que, nesta impressão pequena, parece mais 豖 (o que daria 椓) do que 尗 \[p.6 do PDF]:
+
+  ![Liao Mingchun](/chinese/pict/𣐹-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.6 do PDF]
+
 ## Interpretações
 * (Jicheng) Forma de 椒, usada por 甃 pelo som.
 * *(Interpretação nossa, a verificar)* Com 木, o desenho fala de madeira: um poço pode ser escorado com madeira antes de ser revestido de tijolos. Mas o mais provável é que seja só um empréstimo pelo som.
