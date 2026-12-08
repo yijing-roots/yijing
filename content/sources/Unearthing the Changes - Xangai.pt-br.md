@@ -892,8 +892,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 鄉 → 卿; 𥝢 → 利; 𥝢 → 利
 * [[Hex59L1]]
     * Shaughnessy: 初六馬藏吉𢘓亡
-    * Nosso: 初六拯馬藏吉[[𢘓-sh]]亡
-    * Diferenças:  → 拯
+    * Nosso: 初六[[⿰升攵-sh]]馬藏吉[[𢘓-sh]]亡
+    * Diferenças:  → [[⿰升攵-sh]]
 * [[Hex59L2]]
     * Shaughnessy: 九二[[⿰睿爰-sh]]走其凥𢘓亡
     * Nosso: 九二[[⿰睿爰-sh]]走丌尻[[𢘓-sh]]亡

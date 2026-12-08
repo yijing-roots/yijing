@@ -15,6 +15,11 @@ No nome do [[Hex59]] (渙, "dispersar, dissolver"), o Manuscrito de Xangai escre
   ![Transcrito](/chinese/pict/⿱⿰睿爰廾-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota ([[Shangbo III]], p.213 do PDF): "com o som de 爰; mais adiante (nas linhas) também se escreve [[⿰睿爰-sh]]; pode-se ler 渙: dispersar, separar. O caractere fica por examinar (字待考)".
+* **Composição:** ⿱⿰睿爰廾
+    * 睿: segundo o 說文, 𣦵 (o osso descarnado, ou "cavar fundo") com 目 (o olho) e 谷 (o vale): "ver fundo, perspicaz"; aqui, para 孟蓬生 e 李零, dá o som.
+        * Na forma de Chu, a parte de cima de 睿 é como 𣦵 / 歺 (o osso) com um traço, sobre 目.
+    * 爰: duas mãos (爪 em cima, 又 embaixo) que puxam juntas um bastão ou uma corda: "puxar, ajudar"; dá o som (yuán, perto de 渙 huàn).
+    * 廾 (embaixo): duas mãos que seguram ou levantam algo.
 * O Manuscrito de Mawangdui e o texto recebido têm 渙. [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA49 ([[]]).
 * 爰 e 渙 têm sons próximos (ambos com a rima -uan).
 * O nome ⿱⿰睿爰廾 só descreve a forma impressa (a parte da esquerda é parecida com 睿); não o encontramos no Unicode.
@@ -30,7 +35,17 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 渙 é 水 com 奐 dando o som: "escorrer, dispersar-se" ("渙兮若冰之將釋", "dissolve-se como o gelo que derrete", 老子).
     * **奐, nos bronzes, é 人 (a pessoa), 穴 (a casa) e 廾 (duas mãos) embaixo**: tirar algo da casa de outro (segue 徐在國); nos livros, "abundante, esplêndido".
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.141-142 do livro (p.145-146 do PDF), sobre o nome e o julgamento do [[Hex59]]:
+
+* Os editores: com 爰 dando o som; nas linhas, escrito também [[⿰睿爰-sh]]; "a examinar"; lido 渙, "dispersar, separar", como em Mawangdui e no texto recebido. 叚 (o 假 recebido) e 于 (o 有 recebido); o julgamento do manuscrito tem 利見大人, que o texto recebido e Mawangdui não têm; e não tem o 利貞 do fim.
+* 孟蓬生 (2005-03-31; 2006-08; 2009-05): de 廾, com ⿰睿爰 dando o som; e em ⿰睿爰, 睿 e 爰 dão os dois o som.
+* 陳惠玲 (2005-10, p.158): 有 e 于 têm som parecido.
+* 李零 (2006-04): em ⿰睿爰, 睿 e 爰 dão os dois o som; o nome é ⿰睿爰 com 廾, que é na verdade 奐 (com 爰 acrescentado); lido 渙.
+* 丁四新 (2011-04): o texto recebido tirou o 于 e pôs 有.
+
 ## Interpretações
+* (李零) 奐 com 爰 acrescentado, lido 渙.
 * (Editores) Lido como 渙, pelo som de 爰; caractere ainda não identificado.
 * ([[CUHK Lexis]]) 爰 já era usado por 換 nos ossos: ler 爰 por 渙 (de som parecido com 換) segue o mesmo caminho.
 * *(Interpretação nossa, a verificar)* O 廾 embaixo pode vir de 奐, a parte que dá o som de 渙: nos bronzes, 奐 também tem 廾 embaixo.

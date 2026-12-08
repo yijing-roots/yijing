@@ -62,6 +62,8 @@ Segundo o [[Shangbo Jishi III]], p.107 e 110 do livro (p.111 e 114 do PDF):
 * 李零 (2006-04): 𫊝 é usado uma vez por 號 e outra por 虐; às vezes também por 乎.
 * Os organizadores: pode ser lido 乎 / 呼 ou 號; remetem ao 容成氏 (vol. 2, tira 37).
 
+* No [[Hex59L5]] (渙汗其大號), p.144 do livro (p.148 do PDF): os editores leem 號, como Mawangdui e o texto recebido (veja [[⿰睿爰-sh]] para as leituras da frase).
+
 ## Interpretações
 * (Editores) Forma de 唬, usada por 號.
 * ([[Zi Tools]], [[CUHK Lexis]]) A mesma forma é usada por 虐 ("crueldade, desgraça") em outros textos de Chu. Nas linhas do Zhouyi, os textos paralelos têm 號, o que apoia a leitura dos editores.
