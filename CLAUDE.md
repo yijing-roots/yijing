@@ -372,6 +372,7 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
         * ⿰貝畐-sh renamed ⿱畐貝-sh (Hex15L5): the enlarged photo is one stacked form (畐 over the legs of 貝), and the 讀本 tracing stacks it too. Our svg.
         * New page 杲-sh (Hex16L6, read 冥), linked from the sh value: the photo has 木 with a half-black disc on top (not 日); the 讀本 and the 集釋 transcribe 榠. The transcription keeps the editors' 杲 (no Unicode for the photo's form; see To check). Its inline image is the 讀本 tracing.
         * ⿰土竺-sh renamed ⿱竺土-sh (Hex26 name): the photo is clearly stacked (竺 over 土), like the 讀本 tracing and Shaughnessy's EA45, whose svg is now the inline image.
+        * Hex27L4: our 見 (the editors' print) changed to 視 after the photo: the person under the eye stands (two straight legs), while the certain 見 of Hex04L3 kneels (the leg ends in a long stroke to the right); the editors' own note says 見 or 視, and 徐在國 and the 讀本 read 視. New page 視-sh with the comparison (not linked from the text: common character). The other 見 in sh are being checked against the 讀本 page by page.
         * Hex16L4 ⿱啇土-sh: the 讀本 reads 疌 (劉樂賢), with its own question mark; its notes added.
         * Hex06L4: the photo (strip 5, now on ⿺辶复-sh) has the editors' 复, not Shaughnessy's 幺 (EA74); the 讀本 agrees. Settled.
         * Hex04L6: the 讀本 transcribes 墼 (土 under the left part); kept 毄, added to To check.

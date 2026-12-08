@@ -409,8 +409,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: — → 利
 * [[Hex27L4]]
     * Shaughnessy: 六四[[⿺辶真-sh]]頤吉虎視融其猷攸亡咎
-    * Nosso: 六四[[⿺辶真-sh]]頤吉虎見[[⿰𦎫⿱虫虫-sh]]＝丌猷攸＝亡咎
-    * Diferenças: 視融其 → 見[[⿰𦎫⿱虫虫-sh]]＝丌;  → ＝
+    * Nosso: 六四[[⿺辶真-sh]]頤吉虎視[[⿰𦎫⿱虫虫-sh]]＝丌猷攸＝亡咎
+    * Diferenças: 融其 → [[⿰𦎫⿱虫虫-sh]]＝丌;  → ＝
 * [[Hex27L5]]
     * Shaughnessy: 六五[[⿱弜⿱隹心-sh]]經處貞吉不可涉大川
     * Nosso: 六五[[⿱弜⿱隹心-sh]]經凥貞吉不可涉大川
