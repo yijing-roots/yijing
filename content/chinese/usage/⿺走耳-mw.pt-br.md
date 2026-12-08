@@ -37,8 +37,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 158 (sobre o [[Hex20]]; p.91 do livro; escrita à mão; nossa leitura): "⿺走耳，漢石經、王弼本作顒" — as pedras dos clássicos da dinastia Han e o texto de 王弼 têm 顒. Numa anotação acrescentada ao lado, entre parênteses: "疑是雍字之誤", **"talvez seja um erro por 雍"**. O [[Jicheng III]] não traz essa nota.
 
 ## Interpretações
+* (張政烺, com dúvida) O caractere seria um erro do copista por 雍 (yōng, "harmonia"; o mesmo som de 顒 yóng).
 * (Jicheng) Leitura 顒: o caractere seria um empréstimo de som. 顒 descreve a postura solene, de cabeça erguida, de quem participa de um rito; a frase seria "há confiança, solene".
 * *(Interpretação nossa, a verificar)* Pelo desenho: 走 (pés em movimento) + 耳 (orelha) — alguém que acorre ao ouvir, ou que se põe atento. No contexto do hexagrama (觀, observar uma cerimônia de oferenda), seria a atenção ou a pressa reverente de quem assiste ao rito.
 * Falta pesquisar a literatura sobre esse caractere (por exemplo, 于豪亮《馬王堆帛書〈周易〉釋文校注》, 2013).

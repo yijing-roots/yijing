@@ -37,6 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 146 (sobre o [[Hex21L4]]; p.90 do livro; escrita à mão; nossa leitura): é a fonte da nota do [[Jicheng III]] acima. Ele acrescenta que o caractere "字書所無", **não está em nenhum dicionário**.
 
 ## Interpretações
 * (Zhang Zhenglang) O caractere é composto de 玉 com o som de 豊, e seria um empréstimo para 體 ("partes do corpo" de um animal sacrificado, como espinha, costelas, ombro: 《周禮·內饔》, "辨體名肉物"). 乾體 e 乾胏 teriam sentido próximo.

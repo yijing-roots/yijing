@@ -38,6 +38,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 狐 (a forma do texto recebido) no [[Hex40L2]] e no [[Hex64]] \[pp.7, 12 do PDF].
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 141 (sobre o [[Hex64]]; p.89 do livro; escrita à mão; nossa leitura): ele copia a frase da seda com o 狐 comum (小狐气涉濡其尾) e não comenta a forma do caractere; numa nota na margem, lembra que o 二三子問 (outro texto do mesmo rolo de seda) escreve 狐涉.
 
 ## Interpretações
 * (Jicheng) É uma forma de 狐: 瓜 dá o som, e 豸 indica que é um animal.
