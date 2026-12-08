@@ -43,7 +43,7 @@ Imagens do [[Zi Tools]].
 Segundo o [[Shangbo Jishi III]], p.92-95 do livro (p.96-99 do PDF):
 
 * Os editores: transcrevem 𬛊, nome do hexagrama, lido 遁 ("fugir, esconder-se, retirar-se"); Mawangdui tem 掾, o texto de Han 椽 (com 木).
-* 陳惠玲 (2005-10, p.79): 𬛊 tem 㒸 dando o som; 㒸 e 遯 / 遁 têm som e rima próximos e se trocam.
+* 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.79): 𬛊 tem 㒸 dando o som; 㒸 e 遯 / 遁 têm som e rima próximos e se trocam.
 * 李零 (2006-04): 遯 tem 肉 e 豕, e sobre o 豕 dois traços como 八.
 * 陳劍 (2007-04): nos caracteres de Han, 豕 pode ser escrito 㒸; 𬛊 é simplesmente 豚.
 * 王晶 e 胡海瓊 (2010-04): variante de 豚, lida 遯.

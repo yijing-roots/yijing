@@ -39,7 +39,7 @@ Segundo o [[Shangbo Jishi III]], p.60-62 do livro (p.64-66 do PDF):
 * 李學勤 (2004-01): o 維 do texto recebido seria um 纗 que perdeu uma parte.
 * 劉大鈞 (2004-05): a forma de Mawangdui é variante de 巂, que se troca com 纗; 纗 pode ser empréstimo por 維.
 * 廖名春 (2004-04-16): 𥍋 se leria como um caractere que o 說文 explica como "ter dois corações" (deslealdade): o rei 紂 prendeu 文王 e depois o soltou, mas 文王 passou a ter outro coração.
-* 鄭玉姍 (2005-04-15) e 陳惠玲 (2005-10): 攜, "levar consigo, conduzir": prender quem não se submete, e, quando se submete, levá-lo ao lado.
+* 鄭玉姍 (2005-04-15) e 陳惠玲 ([[Shangbo Duben III]], 2005-10): 攜, "levar consigo, conduzir": prender quem não se submete, e, quando se submete, levá-lo ao lado.
 * 孟蓬生 (2006-08; 2009-05): 解, "soltar": primeiro amarrar os prisioneiros, depois soltá-los quando se submetem.
 * 鄭萬耕 (2007-05): "paz": a quem obedece, acalmá-lo.
 * 侯乃峰 (2009-03): o 說文 diz que 纗 se lê como 維; os sons são ligados.

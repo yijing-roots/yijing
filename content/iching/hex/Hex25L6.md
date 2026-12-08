@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：无妄，行有眚，无攸利。
     mw: 尚九无孟之行有省无攸利
-    sh: 上九亡忘行又[[⿰礻青-sh]]亡卣利[[sh-solid-black]]
+    sh: 上九亡忘行又[[⿱青示-sh]]亡卣利[[sh-solid-black]]
 tuanzhuan: # commentary
   sources:
     re: |

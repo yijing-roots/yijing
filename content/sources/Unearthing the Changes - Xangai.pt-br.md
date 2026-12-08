@@ -72,8 +72,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: / → —; 御 → [[迎-sh]]
 * [[Hex06L2]]
     * Shaughnessy: 九二不克訟䢜肤其邑人晶四戶亡
-    * Nosso: 九二不克訟䢜肤丌邑人晶[[四-sh]]戶亡[[⿰礻青-sh]]
-    * Diferenças: 其 → 丌;  → [[⿰礻青-sh]]
+    * Nosso: 九二不克訟䢜肤丌邑人晶[[四-sh]]戶亡[[⿱青示-sh]]
+    * Diferenças: 其 → 丌;  → [[⿱青示-sh]]
 * [[Hex06L3]]
     * Shaughnessy: 六晶飤舊㥁貞礪冬吉或從王事亡成
     * Nosso: 六晶飤舊悳貞礪冬吉或從王事亡成
@@ -134,8 +134,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex08]] (texto)
     * Shaughnessy: 比[[sh-solid-red]]备筮元𣴎貞吉亡咎不[[⿱穴𬐘-sh]]方逨[[𨒥-sh]]夫凶
-    * Nosso: 比[[sh-solid-red]]备箁元羕貞吉亡咎不[[⿱穴𬐘-sh]]方逨[[𨒥-sh]]夫凶
-    * Diferenças: 筮 → 箁; 𣴎 → 羕
+    * Nosso: 比[[sh-solid-red]][[备-sh]][[箁-sh]]元羕貞吉亡咎不[[⿱穴𬐘-sh]]方逨[[𨒥-sh]]夫凶
+    * Diferenças: 筮 → [[箁-sh]]; 𣴎 → 羕
 * [[Hex08L1]]
     * Shaughnessy: 初六又孚比之亡咎又孚缶冬逨又它吉
     * Nosso: 初六又孚比之亡咎又孚[[⿰氵夃-sh]]缶冬逨又它吉
@@ -323,8 +323,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex25]] (texto)
     * Shaughnessy: 亡忘[[sh-solid-black]]元鄉𥝢貞其非[[⿺辶复-sh]]又不𥝢又卣[[𨓏-sh]]
-    * Nosso: 亡忘元卿利貞丌非[[⿺辶复-sh]]又[[⿰礻青-sh]]不利又卣[[𨓏-sh]]
-    * Diferenças: [[sh-solid-black]] → —; 鄉𥝢 → 卿利; 其 → 丌;  → [[⿰礻青-sh]]; 𥝢 → 利
+    * Nosso: 亡忘元卿利貞丌非[[⿺辶复-sh]]又[[⿱青示-sh]]不利又卣[[𨓏-sh]]
+    * Diferenças: [[sh-solid-black]] → —; 鄉𥝢 → 卿利; 其 → 丌;  → [[⿱青示-sh]]; 𥝢 → 利
 * [[Hex25L1]]
     * Shaughnessy: 初九亡忘吉
     * Nosso: 初九亡忘吉
@@ -347,8 +347,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 有 → 又
 * [[Hex25L6]]
     * Shaughnessy: 上九亡忘行有亡卣𥝢[[sh-solid-black]]
-    * Nosso: 上九亡忘行又[[⿰礻青-sh]]亡卣利[[sh-solid-black]]
-    * Diferenças: 有 → 又[[⿰礻青-sh]]; 𥝢 → 利
+    * Nosso: 上九亡忘行又[[⿱青示-sh]]亡卣利[[sh-solid-black]]
+    * Diferenças: 有 → 又[[⿱青示-sh]]; 𥝢 → 利
 
 ## [[Hex26]]
 
@@ -927,8 +927,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: — → …
 * [[Hex62L6]]
     * Shaughnessy: 上六弗遇之飛鳥羅之凶是胃亦[[⿱才火-sh]][[sh-outer-black]]
-    * Nosso: 上六弗遇[[⿱化止-sh]]之飛鳥羅之凶是胃亦[[⿱才火-sh]][[⿰礻青-sh]][[sh-outer-black]]
-    * Diferenças:  → [[⿱化止-sh]];  → [[⿰礻青-sh]]
+    * Nosso: 上六弗遇[[⿱化止-sh]]之飛鳥羅之凶是胃亦[[⿱才火-sh]][[⿱青示-sh]][[sh-outer-black]]
+    * Diferenças:  → [[⿱化止-sh]];  → [[⿱青示-sh]]
 
 ## [[Hex63]]
 

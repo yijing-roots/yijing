@@ -40,7 +40,7 @@ Segundo o [[Shangbo Jishi III]], p.124 do livro (p.128 do PDF), sobre o [[Hex48L
 * Os editores: de 鼠, com o som de 膚; entre parênteses, 甃 (o texto recebido: "revestir o poço de tijolos"), lido 扶, "ajudar, proteger": o poço consertado e protegido. Mawangdui tem 椒.
 * 劉大鈞 (2004-06): Mawangdui seria 俶, que se troca com o 甃 recebido.
 * 孟蓬生 (2005-03-31; 2006-08; 2009-05): os dois lados, 鼠 e 膚, dão o som; lido 抒 ("tirar a água, esvaziar"; o 說文: 抒 = 挹, "tirar com concha"): o poço foi limpo.
-* 陳惠玲 (2005-10, p.128): lido 疏, "limpar"; 疏 e 甃 têm os dois o sentido de "arrumar".
+* 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.128): lido 疏, "limpar"; 疏 e 甃 têm os dois o sentido de "arrumar".
 * 李零 (2006-04): tem 膚; talvez corresponda ao 渫 ("limpar o poço") do [[Hex48L3]].
 * 何琳儀 (2007-11): o sentido fica por examinar.
 * 夏含夷 (2009-10): se o lado esquerdo é 鼠 ou 豸 (a fera; na página do 集釋, pequena, parece 豸), ainda não se sabe; de qualquer modo, combina com o 阱 (fosso de caça) da linha 2.

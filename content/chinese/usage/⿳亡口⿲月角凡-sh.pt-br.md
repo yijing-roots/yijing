@@ -47,7 +47,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 Segundo o [[Shangbo Jishi III]], p.111-112 do livro (p.115-116 do PDF), sobre o [[Hex44L1]] (羸豕孚蹢躅):
 
 * Os editores: 羸豕, "o porco fraco"; ou 羸 lido 累, "o porco amarrado"; Mawangdui 羸豨復，適屬.
-* 陳惠玲 (2005-10, p.104) e 李零 (2006-04): 是蜀 se lê 蹢躅 ("andar sem sossego").
+* 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.104) e 李零 (2006-04): 是蜀 se lê 蹢躅 ("andar sem sossego").
 
 * No [[Hex56L1]], p.138-139 do livro (p.142-143 do PDF): os editores leem 瑣, "miúdo"; 瑣瑣 é "pequeno, mesquinho". 何琳儀 (2007-11): falta à tira a marca de repetição depois deste caractere (o 集釋 a acrescenta entre colchetes). Sobre o [[㦛-sh]] do fim da linha, veja aquela página.
 

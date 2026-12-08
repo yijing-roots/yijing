@@ -1,15 +1,15 @@
 ---
-title: ⿰礻青 por 眚 (manuscrito de Xangai)
+title: ⿱青示 por 眚 (manuscrito de Xangai)
 ---
 No [[Hex06L2]], no [[Hex25]] (其匪正有眚, "se não for correto, haverá falta") e no [[Hex25L6]] (行有眚), onde o texto recebido tem 眚 ("falha, desgraça"), o Manuscrito de Xangai tem um caractere com 示 (o altar):
 
-![Manuscrito](/chinese/pict/⿰礻青-sh-original.png)
+![Manuscrito](/chinese/pict/⿱青示-sh-original.png)
 
 ::: figcaption
 [[Shangbo III]] \[p.36 do PDF, tira 20, 2º pedaço, no julgamento do [[Hex25]], após 亓非復又]
 :::
 
-![Manuscrito](/chinese/pict/⿰礻青-sh-original-2.png)
+![Manuscrito](/chinese/pict/⿱青示-sh-original-2.png)
 
 ::: figcaption
 [[Shangbo III]] \[p.21 do PDF, tira 5, 1º pedaço, no [[Hex06L2]], após 四戶亡]
@@ -18,24 +18,27 @@ No [[Hex06L2]], no [[Hex25]] (其匪正有眚, "se não for correto, haverá fal
 ## Fatos
 * Os editores do [[Shangbo III]] imprimem o caractere com 礻 à esquerda e 青 à direita e, na nota, dizem que ele se lê 眚, remetendo à nota da tira 4 ([[Hex06]]) ([[Shangbo III]], p.168-169 do PDF):
 
-  ![Transcrito](/chinese/pict/⿰礻青-sh-transcr-wbg.png) — [[Shangbo III]]
+  ![Transcrito](/chinese/pict/⿱青示-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na foto, os componentes parecem estar um sobre o outro (um elemento como 生 em cima e 示 embaixo), e não lado a lado; o nome ⿰礻青 só descreve a forma impressa pelos editores.
-* **Composição** (da forma impressa): ⿰礻青; na foto, parece 生 sobre 示.
+* Na foto (nas duas tiras), os componentes estão um sobre o outro: 青 (生 sobre 丹) em cima e 示 embaixo, e não lado a lado como no impresso. Por isso esta página se chama ⿱青示 desde 2026-12-08 (antes, ⿰礻青, o impresso dos editores).
+* O [[Shangbo Duben III]] transcreve ⿰礻青, como os editores, mas na cópia à mão (摹字, de 季旭昇) desenha a forma empilhada, como a foto:
+
+  ![Cópia à mão](/chinese/pict/⿱青示-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.312 do livro, tira 5]
+* **Composição:** ⿱青示 (na foto); ⿰礻青 no impresso.
     * 礻 (示): o altar de pedra (ou a mesa das oferendas), "o que se mostra aos espíritos".
     * 青: "verde, azul".
         * 生: a planta que brota da terra (屮 sobre 土, ou sobre uma linha).
         * 丹 (embaixo de 青, hoje escrito 月): o poço de onde se tira o cinábrio, a tinta vermelha.
     * 生 dá o som (眚 shěng, 生 shēng).
 * O primeiro uso é no [[Hex06L2]] (人三百戶无眚), no alto da tira 5, onde os editores escrevem a nota a que remetem depois. [[Unearthing the Changes]] usa aqui, e nos outros lugares, um caractere próprio, da área de uso privado do Unicode, com 示 à direita: U+EA6F ([[]]); a nossa transcrição tinha [[𧚫]] (com 衤). A foto mostra a mesma forma empilhada (veja a segunda imagem acima).
-* Também no [[Hex62L6]] (是謂災眚), escrito 亦[[⿱才火-sh]]⿰礻青; os editores remetem de novo à nota da tira 4 ([[Shangbo III]], p.216 do PDF).
+* Também no [[Hex62L6]] (是謂災眚), escrito 亦[[⿱才火-sh]][[⿱青示-sh]]; os editores remetem de novo à nota da tira 4 ([[Shangbo III]], p.216 do PDF).
 * O caractere não existe no Unicode. O 《廣韻》, citado pelos editores, explica 眚 como "erro; desastre" (過也，災也).
 * Mawangdui tem 省 ("examinar", 少 + 目) e o texto recebido 眚 (生 + 目): os dois com um olho embaixo.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
-* ⿰礻青: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem.
+* ⿱青示 (e ⿰礻青): o [[Zi Tools]] e o [[CUHK Lexis]] não têm esta forma.
 * 眚:
     * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC), um broto (屮) sobre o olho: ![bronze](/chinese/pict/hist/省-414_0_0-wbg.png) — [[Zi Tools]] 414_0_0 (o [[Zi Tools]] o classifica como 省).
     * Tiras de bambu de Chu (上博, c. 300 AEC), 生 sobre 目: ![tiras de Chu](/chinese/pict/hist/眚-333_1_0-wbg.png) — [[Zi Tools]] 333_1_0.

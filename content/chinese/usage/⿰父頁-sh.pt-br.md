@@ -57,7 +57,7 @@ Segundo o [[Shangbo Jishi III]], p.89 do livro (p.93 do PDF), sobre o [[Hex31L6]
 * 劉寶俊 (2015-03): o 輔 com 頁 (a cabeça) ou 面 (o rosto) é "a bochecha"; com 車 ou 木, é a peça do carro. 䏦 é, no chinês de Chu, a mesma palavra que o 集韻 explica como "gordo"; ou se lê 舌.
 * Os organizadores: seguem 徐在國.
 
-* No [[Hex52L5]], p.131-132 do livro (p.135-136 do PDF): os editores: Mawangdui tem a forma com 肉, o texto recebido 輔. 徐在國 (2004-04-24): é o mesmo que 𩒺 (甫 ao lado de 頁, a forma de 輔 registrada no 集韻). 何琳儀 (2007-11): as tiras Han têm 父. Sobre o caractere seguinte (畬 / 序): 黃人二 diz que tem 呂, com 余 dando o som, lido 序; 陳惠玲 (2005-10, p.140): de 余, com 呂 dando o som, transcrito 舒; 李守奎, 曲冰 e 孫偉龍 (2007-12): 予 e 余 dão os dois o som.
+* No [[Hex52L5]], p.131-132 do livro (p.135-136 do PDF): os editores: Mawangdui tem a forma com 肉, o texto recebido 輔. 徐在國 (2004-04-24): é o mesmo que 𩒺 (甫 ao lado de 頁, a forma de 輔 registrada no 集韻). 何琳儀 (2007-11): as tiras Han têm 父. Sobre o caractere seguinte (畬 / 序): 黃人二 diz que tem 呂, com 余 dando o som, lido 序; 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.140): de 余, com 呂 dando o som, transcrito 舒; 李守奎, 曲冰 e 孫偉龍 (2007-12): 予 e 余 dão os dois o som.
 
 ## Interpretações
 * (Editores) É 輔, "o maxilar".

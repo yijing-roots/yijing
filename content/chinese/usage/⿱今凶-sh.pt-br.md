@@ -48,7 +48,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 * Segundo o [[Shangbo Jishi III]], p.38 do livro (p.42 do PDF):
     * Os editores: tem 今 e 凶; é 禽.
     * 廖名春 (2004-04-16): é 禽 abreviado; o 凶 é 畢 (a rede de caça) abreviado. 王弼 e 孔穎達 leem 田有禽 como "há bichos no campo"; 荀爽 e outros, como "a caça apanha presa". Como o hexagrama fala de exército, e a caça era um treino de guerra, a segunda leitura é a certa.
-    * 陳惠玲 (2005-10): segundo 季旭昇 (《說文新證》), o 凶 debaixo de 今 é 罕 (outra rede) abreviado.
+    * 陳惠玲 ([[Shangbo Duben III]], 2005-10): segundo 季旭昇 (《說文新證》), o 凶 debaixo de 今 é 罕 (outra rede) abreviado.
     * [[Lin Zhipeng 2007]]: veja acima.
     * 何琳儀 (2007-11): o 凶 é um segundo elemento de som.
     * 丁四新 (2011-04, p.24): o manuscrito de Han tem 田有禽.

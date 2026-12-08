@@ -40,7 +40,7 @@ Segundo o [[Shangbo Jishi III]], p.141-142 do livro (p.145-146 do PDF), sobre o 
 
 * Os editores: com 爰 dando o som; nas linhas, escrito também [[⿰睿爰-sh]]; "a examinar"; lido 渙, "dispersar, separar", como em Mawangdui e no texto recebido. 叚 (o 假 recebido) e 于 (o 有 recebido); o julgamento do manuscrito tem 利見大人, que o texto recebido e Mawangdui não têm; e não tem o 利貞 do fim.
 * 孟蓬生 (2005-03-31; 2006-08; 2009-05): de 廾, com ⿰睿爰 dando o som; e em ⿰睿爰, 睿 e 爰 dão os dois o som.
-* 陳惠玲 (2005-10, p.158): 有 e 于 têm som parecido.
+* 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.158): 有 e 于 têm som parecido.
 * 李零 (2006-04): em ⿰睿爰, 睿 e 爰 dão os dois o som; o nome é ⿰睿爰 com 廾, que é na verdade 奐 (com 爰 acrescentado); lido 渙.
 * 丁四新 (2011-04): o texto recebido tirou o 于 e pôs 有.
 

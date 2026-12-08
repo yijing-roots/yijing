@@ -9,6 +9,12 @@ O Manuscrito de Xangai escreve 復 ("voltar") com 辶 (andar) em volta de 复, e
 [[Shangbo III]] \[p.53 do PDF, tira 37, 2º pedaço, no [[Hex40]], em 丌來復吉]
 :::
 
+![Manuscrito, Hex06L4](/chinese/pict/⿺辶复-sh-original-2.png)
+
+::: figcaption
+[[Shangbo III]] \[p.21 do PDF, tira 5, 4º pedaço, no [[Hex06L4]], após 不克訟]
+:::
+
 ## Fatos
 * Os editores do [[Shangbo III]] imprimem o caractere assim e leem 復:
 
@@ -24,6 +30,10 @@ O Manuscrito de Xangai escreve 復 ("voltar") com 辶 (andar) em volta de 复, e
 * O caractere não existe no Unicode com essa composição; o nome ⿺辶复 descreve a forma impressa pelos editores, que a foto confirma.
 * Aparece em: [[Hex06L4]], [[Hex24L5]], [[Hex25]], [[Hex38L1]] e [[Hex40]].
 * 彳 e 辶 se trocam com frequência nos manuscritos de Chu: o mesmo acontece com 往, escrito [[𨓏-sh]].
+
+* O [[Shangbo Duben III]] transcreve ⿺辶复, como os editores, e a cópia à mão (摹字, de 季旭昇) tem 彳, 复 (com 夂 embaixo) e o traço de 辶:
+
+  ![Cópia à mão](/chinese/pict/⿺辶复-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.312 do livro, tira 5]
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -45,4 +55,4 @@ Segundo o [[Shangbo Jishi III]], nas linhas onde aparece ([[Hex06L4]], [[Hex24L5
 * 复 é tradicionalmente lido como um pé (夂) indo e voltando de um lugar (para o [[CUHK Lexis]], a casa escavada na terra com o pé que entra e sai); com 彳 ou 辶 a ideia de caminho fica explícita: "voltar pelo caminho".
 * *(Interpretação nossa, a verificar)* Com 辶, o desenho insiste no percurso feito para voltar. No [[Hex24L5]] (敦復, "retorno sincero"), um dos poucos trechos do [[Hex24]] que sobreviveram em Xangai, o retorno aparece assim, com o caminho desenhado.
 
-**A conferir** (quando a linha for traduzida): no [[Hex06L4]], [[Unearthing the Changes]] usa U+EA74 (辶 com 幺 e 夂, a forma de [[𨒥-sh]]), e os editores imprimem ⿺辶复. Um primeiro olhar na foto concorda com os editores; recortar e conferir.
+No [[Hex06L4]], [[Unearthing the Changes]] usa U+EA74 (辶 com 幺 e 夂, a forma de [[𨒥-sh]]), e os editores imprimem ⿺辶复. Na foto (a segunda acima, conferida em 2026-12-08), há 彳 e, à direita, uma forma quadrada sobre 夂, como 复; não há as voltas de 幺 de [[𨒥-sh]]. A cópia à mão do [[Shangbo Duben III]] também tem 复. A forma é a dos editores.

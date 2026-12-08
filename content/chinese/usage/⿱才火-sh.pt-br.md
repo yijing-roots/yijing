@@ -16,7 +16,7 @@ No [[Hex62L6]] (是謂災眚, "isso se chama desgraça e falta"), onde o texto r
 
 * Na nota ([[Shangbo III]], p.216 do PDF): é a forma antiga de 災; o 《說文》 (火部) diz que a forma antiga (古文) de 烖 (= 災) "tem 才".
 * 才 dá o som (cái / zāi).
-* [[Unearthing the Changes]] escreve este caractere e o seguinte com caracteres próprios, da área de uso privado do Unicode: U+EA81 ([[]], a mesma forma) e U+EA6F ([[]], veja [[⿰礻青-sh]]).
+* [[Unearthing the Changes]] escreve este caractere e o seguinte com caracteres próprios, da área de uso privado do Unicode: U+EA81 ([[]], a mesma forma) e U+EA6F ([[]], veja [[⿱青示-sh]]).
 * **Composição:** ⿱才火
     * 才: um broto que rompe o chão (ou uma estaca): dá o som.
     * 火: o fogo, as chamas.

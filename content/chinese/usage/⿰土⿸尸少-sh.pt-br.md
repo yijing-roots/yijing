@@ -34,6 +34,10 @@ onde o texto recebido e o Manuscrito de Mawangdui têm 沙 (areia).
 * (Observação nossa sobre a foto, 2026-12-07) Na foto da tira, vê-se 土 embaixo à esquerda, um traço longo e curvo que desce da parte de cima (o 尸) e, à direita, quatro ou cinco traços curtos paralelos. Esses traços paralelos lembram os pelos (毛) do 尾 de Chu (veja o 尾 de 曾侯乙 acima) mais do que o 少 de Chu (小 com um traço inclinado). A foto é pequena demais para decidir; por isso a nossa transcrição continua com a forma dos editores, ⿰土⿸尸少.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA6A ([[]]). A imagem usada no texto é a dele.
 
+* O [[Shangbo Duben III]] transcreve 土 ao lado de 尾 sobre 少. Na cópia à mão (摹字, de 季旭昇), desenha 尸 com três traços curtos (os pelos de 尾) por cima de 土; o 少 não aparece separado:
+
+  ![Cópia à mão](/chinese/pict/⿰土⿸尸少-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.312 do livro, tira 2]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
@@ -60,6 +64,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 黃錫全 (2004-04-29; 2006-01): o 需于沙 da linha pode ser entendido como "agachar-se escondido na areia da margem" (ele lê o nome do hexagrama como 俛, "agachar-se"; veja [[⿹勹子-sh]]).
     * 黃人二 (2005-08, citado por 侯乃峰 2009-03, p.54), 林志鵬 (2007-10-30) e 何琳儀 (2007-11): a parte da direita, 尾 com 少, é a forma "antiga" (古文) de 徙 ("mudar de lugar") no 說文. 林志鵬: 土 com 少 seria uma variante de 沙, e o 尾 um som acrescentado. 何琳儀: a forma do 說文 tem a parte de baixo à direita um pouco deformada; na verdade tem 少 dando o som.
     * Os organizadores do [[Shangbo Jishi III]]: aceitam que é o 古文 de 徙 do 說文, mas lembram que nem esta forma nem a do 說文 são o caractere original de 徙; aqui ela é usada pelo som (lida 沙).
+
+Segundo o [[Shangbo Duben III]] (陳惠玲, p.8):
+
+* 陳惠玲: o caractere tem 土 e dá o som com 尾 sobre 少. Essa parte foi lida 屎 por 胡厚宣 e 徙 ("mudar-se") por 李家浩 (veja 季旭昇,《說文新證》, vol. 1, p.112). Nos textos antigos, é usada por 徙, 選 e 沙; aqui, por 沙 ("areia"), e o 土 foi acrescentado para dar o sentido.
+* Sobre 少有言: os editores leem "repreender-se um ao outro", ou 言 como 愆, "pequena falta". 高亨 sugere que 言 seja um erro por 䇂 (nos ossos, "desgraça"). 陳惠玲 acha possível, mas segue a leitura comum, já que todas as versões têm 言.
 
 ## Interpretações
 * ([[CUHK Lexis]], segundo 郭沫若) O componente de cima seria 尾 (o rabo de iaque das borlas), e 少 o que pende dele; em Chu, esse caractere era lido 沙 pelo som.

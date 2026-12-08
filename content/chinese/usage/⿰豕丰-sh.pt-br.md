@@ -39,7 +39,7 @@ Segundo o [[Shangbo Jishi III]], p.121-123 do livro (p.125-127 do PDF), sobre o 
 
 * Os editores: 矤 tem 弓 e 矢 (o arco e a flecha), usado por 射 ("atirar"); o caractere seguinte fica por examinar, com 鮒 entre parênteses (sapo, ou peixinho do fundo do poço); Mawangdui tem 付.
 * 徐在國 (2004-04-26): de 豕, com 丰 dando o som; talvez uma variante de 冢 (mais tarde escrito 蒙); lido 鮒.
-* 陳惠玲 (2005-10, p.126): 丰 dá o som; lido 鮒.
+* 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.126): 丰 dá o som; lido 鮒.
 * 李零 (2006-04): este caractere e 鮒 se trocam pelo som.
 * 何琳儀 (2007-11): 矤 tem 弓 e uma flecha virada; é a forma antiga de 射.
 * 鄭萬耕 (2005-02): o 句 de Mawangdui (敝句) é 笱, o cesto de pegar peixe; atirar nos peixinhos do poço com arco é trabalho sem resultado.

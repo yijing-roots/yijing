@@ -45,7 +45,7 @@ O [[Shangbo Jishi III]], p.23-26 do livro (p.27-30 do PDF), reúne as leituras p
 * 禤健聰 (2004-05-12; 2006-01): 子 com o gancho dando o som; o gancho é 勹.
 * 何琳儀 e 程燕 (2004-05-16; 2005-04; com 房振三, 2006-01; 何琳儀 2007-11): transcrevem 孠 (司 sobre 子), a forma antiga de 嗣 na pedra das três escritas (三體石經); lido 需.
 * 陳斯鵬 (2005-04-25): 司 em cima e 子 embaixo, como já no sino do Marquês Yi de Zeng (曾侯乙鐘). 裘錫圭 e 李家浩 o identificam com a forma antiga de 嗣 no 說文. Lê 伺, "esperar, vigiar": "esperar no campo, na areia, na lama".
-* 陳惠玲 (2005-10): segundo a análise de 季旭昇, os nomes dos hexagramas no manuscrito não usam palavras de mesmo sentido e outro som; por isso 孠 = 嗣, lido 需, é o mais razoável.
+* 陳惠玲 ([[Shangbo Duben III]], 2005-10): segundo a análise de 季旭昇, os nomes dos hexagramas no manuscrito não usam palavras de mesmo sentido e outro som; por isso 孠 = 嗣, lido 需, é o mais razoável.
 * 胡志勇 (2006-01): é 孕 ("gravidez"). O 需 recebido estaria no lugar dele; o sentido seria "acolher e nutrir com brandura".
 * 李零 (2006-04): 勹 e 子, provavelmente o antigo 乳 (o 《古文四聲韻》 cita uma forma de 乳 do 《義雲章》 com 宀 e 呆; o 宀 seria um erro por 勹). 乳 e 需 têm som parecido.
 * 侯乃峰 (2009-03): talvez o gancho e o alto de 夅 sejam ambos 夗.

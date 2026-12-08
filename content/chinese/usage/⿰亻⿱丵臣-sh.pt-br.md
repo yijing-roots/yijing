@@ -43,7 +43,7 @@ Segundo o [[Shangbo Jishi III]], p.139-140 do livro (p.143-144 do PDF), sobre o 
 * Os editores: transcrevem com 臣; o 說文 diz que o 古文 de 僕 tem 臣. 僮僕, "o criado jovem": no texto recebido e em Mawangdui, 童僕 e 童剝; o texto recebido e Mawangdui não têm o 之 depois.
 * 黃人二: de 人, 菐 e 臣, perto do 古文 do 說文.
 * Os organizadores: nas tiras de Chu, a forma tem 僕 abreviado, e também pode ser transcrita com 亻 e 菐 sobre 臣, como faz o grupo de leitura da Universidade Fudan e de Jilin (2011-07-17).
-* No [[Hex56L3]] (貞＝厲): 黃人二 acha que o ＝ depois de 貞 é um acréscimo; 陳惠玲 (2005-10, p.155) acha que o texto recebido perdeu um 貞; 何琳儀 (2007-11): os dois traços vieram por engano do texto de cima; 孫偉龍 e 李守奎 (2008-10-14): traços acrescentados por engano; 丁四新 (2011-04): acréscimo.
+* No [[Hex56L3]] (貞＝厲): 黃人二 acha que o ＝ depois de 貞 é um acréscimo; 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.155) acha que o texto recebido perdeu um 貞; 何琳儀 (2007-11): os dois traços vieram por engano do texto de cima; 孫偉龍 e 李守奎 (2008-10-14): traços acrescentados por engano; 丁四新 (2011-04): acréscimo.
 
 ## Interpretações
 * (Editores) 僕, na forma antiga com 臣.

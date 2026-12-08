@@ -24,6 +24,12 @@ No [[Hex06]] (有孚窒惕, no texto recebido), onde o texto recebido tem 窒 ("
 * [[Unearthing the Changes]] usa para ele um caractere da área de uso privado (U+EA6D), desenhado com o 心 **embaixo** do 疐.
 * Mawangdui tem 洫, e o texto recebido 窒.
 
+* O [[Shangbo Duben III]] transcreve 懥, como os editores. Na cópia à mão (摹字, de 季旭昇), porém, não há 心 ao lado, como na foto. Embaixo há um traço que sobe em gancho, cortado por um vertical:
+
+  ![Cópia à mão](/chinese/pict/懥-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.312 do livro, tira 4]
+
+  O texto do livro diz que o caractere "tem 心". Como a cópia não tem 心 ao lado, os autores devem ver o 心 embaixo (dedução nossa).
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
@@ -57,6 +63,17 @@ Segundo o [[Shangbo Jishi III]], p.29-30 do livro (p.33-34 do PDF):
 * 蕭漢明 (2007-06): 懥 é "irado"; lê o caractere seguinte com outro de som parecido (a forma é difícil de ler na digitalização): falar, por raiva, de modo muito diferente do habitual.
 * 蔡飛舟 (2013-06): o 玉篇 (parte 心) diz 「懥，恨也」, "ressentimento"; 懥惕 = arrepender-se e ficar alerta.
 * Os organizadores do [[Shangbo Jishi III]]: 疐 (com ou sem 心) também aparece no vaso do rei de Zhongshan e em dois outros textos de Xangai (vol. 5, 融師有成氏, tira 5; vol. 6, 慎子曰恭儉, tira 1).
+
+Segundo o [[Shangbo Duben III]] (陳惠玲 e 季旭昇, p.11):
+
+* O livro relata as leituras de 何琳儀 e 程燕 (豈 sobre 心: 愷, "raiva", lido 窒) e de 楊澤生 (涉).
+* "O caractere tem 心 e 疐 (escrito como 步 com 田 no meio)". 朱賜麟 apoia a leitura 懥.
+* 季旭昇:
+    * A forma de pé + 田 + pé aparece no 說文 (古文 de 陟 e de 遠), na 三體石經 (遠), no 汗簡 (陟, 涉, 步, 遠), no vaso 中山王方壺 e nas tiras de 包山 (25, 105, 116, 151, 167, 194). Antes ela era lida 步, 陟 ou 袁.
+    * Aqui, as leituras 涉, 步 e 遠 não se ligam nem ao 窒 do texto recebido nem ao 洫 de Mawangdui; a leitura 疐 se liga facilmente.
+    * 疐 e 窒 têm o mesmo som (inicial 知, rima 質), e o som é parecido com o de 洫.
+    * Pela forma: o 屮 de cima de 疐 virou 止 (como no bronze 楚簋), e a parte do meio virou 田; assim surgiu esta forma.
+    * Por isso, a transcrição 懥 dos editores está certa. Ele remete ao seu artigo 〈懥三四戶〉.
 
 ## Interpretações
 * (Editores, 陳斯鵬) 窒, "tapar, obstruir": o coração travado.

@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：弗遇過之，飛鳥離之，凶，是謂災眚。
     mw: 尚六弗愚過之[[𫅪-mw]]鳥羅之凶是謂茲省
-    sh: 上六弗遇[[⿱化止-sh]]之飛鳥羅之凶是胃亦[[⿱才火-sh]][[⿰礻青-sh]][[sh-outer-black]]
+    sh: 上六弗遇[[⿱化止-sh]]之飛鳥羅之凶是胃亦[[⿱才火-sh]][[⿱青示-sh]][[sh-outer-black]]
 tuanzhuan: # commentary
   sources:
     re: |

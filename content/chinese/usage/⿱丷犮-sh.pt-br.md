@@ -43,7 +43,7 @@ Segundo o [[Shangbo Jishi III]], p.93-95 do livro (p.97-99 do PDF), sobre o [[He
 * 何琳儀 e 程燕 (2004-05-16): talvez 兌, que se troca com 兌 de 說.
 * 黃錫全 (2004-06-22; 2006-01): 癹, lido 撥, "jogar fora, livrar-se"; ou 弁, lido 辨 / 判, "separar" (prefere 弁).
 * 陳斯鵬 (2005-04-25; 2008-03): 兌 com 又 (o último traço de 兌 serve também de primeiro traço de 又): é 敓 sem dúvida, que se troca com 說 e 奪.
-* 陳惠玲 (2005-10, p.81): talvez 夋, lido 判. 季旭昇 (2005-10): lido 判, mas a forma "precisa de estudo".
+* 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.81): talvez 夋, lido 判. 季旭昇 (2005-10): lido 判, mas a forma "precisa de estudo".
 * 李零 (2006-04): mal escrito; com 八, 子 e 又: um 敓 deformado.
 * 蘇建洲 (2007-01-17; 2008-01): a leitura de 何琳儀 é possível; ou é 家, com o 八 de cima sendo o 宀 partido; lido 說 / 脫 ou 解.
 * [[Lin Zhipeng 2007]]: 八 e 犮 dando o som; lido 拔, "arrancar": amarrado com o couro do boi amarelo, ninguém consegue arrancar.

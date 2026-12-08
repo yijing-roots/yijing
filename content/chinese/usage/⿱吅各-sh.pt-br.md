@@ -40,7 +40,7 @@ Segundo o [[Shangbo Jishi III]], p.114 do livro (p.118 do PDF):
 
 * Os editores: 吅 com 各 dando o som; lido 格, "chegar". Mawangdui tem 叚, o texto recebido 假.
 * 黃錫全 (2004-06-22; 2006-01): o 吅 se lê 讙 ("gritar") e foi acrescentado para dar o som.
-* 陳惠玲 (2005-10, p.110): talvez este seja o caractere original.
+* 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.110): talvez este seja o caractere original.
 
 ## Interpretações
 * (黃錫全) 吅 (讙) acrescentado para o som.
