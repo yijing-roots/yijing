@@ -6,7 +6,7 @@ No [[Hex56L6]] (旅人先笑後號咷, "o viajante primeiro ri, depois grita e c
 ![Manuscrito](/chinese/pict/𢮎-mw-original-wbg.png)
 
 ::: figcaption
-[[Zhang Zhenglang]] \[p.23 do PDF, coluna 73下, no [[Hex56L6]], após 旅人先芙後]
+[[Zhang Zhenglang]] \[p.23 do PDF, coluna 73下, no [[Hex56L6]], após 旅人先芺後]
 :::
 
 ## Fatos

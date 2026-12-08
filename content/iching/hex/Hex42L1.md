@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初九：利用為大作，元吉，无咎。
-    mw: 初九利用為大作元吉无咎乚
+    mw: 初九利用爲大作元吉无咎乚
     sh2: …
 tuanzhuan: # commentary
   sources:
