@@ -823,8 +823,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 䲨 → 鳿;  → [[⿲𠂤水𠂤-sh]]; 礪有 → [[𥖣-sh]]又
 * [[Hex53L2]]
     * Shaughnessy: 六二䲨漸于[[𡋴-sh]]酓飤吉
-    * Nosso: 六二鳿漸于[[𡋴-sh]]酓飤[[⿱傿䖵-sh]]＝吉
-    * Diferenças: 䲨 → 鳿;  → [[⿱傿䖵-sh]]＝
+    * Nosso: 六二鳿漸于[[𡋴-sh]]酓飤[[⿱侃䖵-sh]]＝吉
+    * Diferenças: 䲨 → 鳿;  → ＝
 * [[Hex53L3]]
     * Shaughnessy: 九晶䲨漸于陸夫征不[[⿺辶复-sh]]婦孕而
     * Nosso: 九晶鳿漸于陸夫征不遉婦孕而…
