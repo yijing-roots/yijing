@@ -31,7 +31,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 苿 ou 茉 (a diferença, o traço de cima mais curto ou mais longo, não se vê nesta impressão) \[p.7 do PDF].
+* [[Ding Sixin 2011]], p.345 (sobre o [[Hex55L3]]): transcreve 茉 (艹 + 末, como a primeira edição) e o lê 昧, junto com o 茇 de Xangai ([[茇-sh]]). Cita 何琳儀 (〈帛書《周易》校記〉, 《周易研究》 2007, n.1, p.6): "pela seda, o texto recebido deveria ter 沫 e o de 鄭玄 昧…: 沫 (明紐月部) e 茇 (並紐月部) têm a mesma rima; com 沬 (明紐物部) a rima não fecha". Ele próprio entende 昧 como **a pequena estrela atrás da cabeça da Ursa Maior** (斗杓後星, a leitura dos Han: 虞翻, 九家易), e não como "luz fraca" (王弼), porque as linhas vizinhas falam de "ver a Ursa Maior ao meio-dia" (日中見斗).
 
 ## Interpretações
+* ([[Ding Sixin 2011]], com os comentadores Han) 昧 = uma pequena estrela junto da Ursa Maior: "ao meio-dia, vê a pequena estrela".
 * (張政烺) 昧, "pequena estrela": ao meio-dia se veem as estrelas, como num eclipse.
 * *(Interpretação nossa, a verificar)* 未 também é "ainda não"; com 艹 em cima, a imagem é a de uma planta que ainda não cresceu. A luz que "ainda não é": um brilho fraco, no meio do dia escurecido.

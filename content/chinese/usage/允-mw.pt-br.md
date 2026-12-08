@@ -37,6 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve 允 seguido, entre 〈 〉, de um caractere pequeno \[p.6 do PDF]. Na transcrição dele, 〈 〉 marca a correção de um erro do copista (como 人〈入〉 no [[Hex03L3]]), então para ele 允 é um erro. O caractere da correção parece 冘 (yóu, "ir devagar, hesitar", que soa como o 由 do texto recebido) ou 宂 (a correção de 張政烺, acima); nesta impressão pequena não se distingue:
 
   ![Liao Mingchun](/chinese/pict/允-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.6 do PDF]
+* [[Ding Sixin 2011]], p.319 e nota 1 (sobre o [[Hex16L4]]): cita o 校勘記 de 張政烺 ("允餘即冘豫…": 允餘 é 冘豫, "hesitar") e responde: "案：據圖版，帛本仍當隸作允，不作冘" — **"pela fotografia, o caractere da seda deve ser transcrito 允, e não 冘"**. Ele lê 允 como 由 (o 由豫 do texto recebido), pelo som: 允 tem o som de 以, próximo de 由.
 
 ## Interpretações
 * (Jicheng e a maioria) 允 = 由 pelo som: "a alegria vinda de [si]", ou 猶豫 "hesitação".

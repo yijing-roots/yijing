@@ -41,6 +41,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.4 do PDF].
+* [[Ding Sixin 2011]], p.418 (sobre o [[Hex17L6]], onde a seda escreve [[⿱萑冏-mw]]): segue 李學勤, para quem a forma do [[Hex17L6]] é este mesmo 巂 com a parte de cima escrita por engano como 萑; lido 纗, "amarrar", sinônimo de 維.
 
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) 巂 usado por 維, pelo som.

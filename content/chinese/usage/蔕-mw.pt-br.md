@@ -44,6 +44,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
   ![Liao Mingchun](/chinese/pict/蔕-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
 * [[Liao Mingchun Mawangdui]] pula o [[Hex23L2]] inteiro: depois de 初六…兇 vem direto 六三 \[p.3 do PDF]. Na seda e no [[Jicheng III]] a linha está lá (六二剶臧以辯蔕貞兇); deve ser um salto de olho, porque as duas linhas são quase iguais.
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 29 (p.71 do livro; escrita à mão, com correções; nossa leitura): "蔑，原戴，為蔑之或誤字，假為蔑" — "蔑: o original [a seda] tem 戴; é uma variante ou um erro de escrita de 蔑, e está por 蔑". Ou seja, 張政烺 também leu 戴, como [[Liao Mingchun Mawangdui]]. Na margem há um acréscimo posterior que não conseguimos ler com segurança (começa com 疑是…, "talvez seja…", e cita o 《說文》 e o 老子 B). O [[Jicheng III]], mais recente, imprime 蔕, sem nota.
+* [[Ding Sixin 2011]], p.233 (sobre o [[Hex23L1]]): imprime um caractere com 艹 em cima e, embaixo, uma parte como 巾 à esquerda e 戈 à direita (nem 蔕 nem 蔑, mas entre os dois):
+
+  ![Ding Sixin](/chinese/pict/蔕-mw-ding-wbg.png) — [[Ding Sixin 2011]] \[p.248 do PDF]
+
+  e anota: "[este caractere], 阜本作[outro], 今本作蔑 … 案：[os dois] 均從蔑聲，與蔑通。侯乃峰說前二字均為蔑字之變體" — "Fuyang tem outra forma, o texto recebido tem 蔑 … as duas formas têm o som de 蔑 e se leem 蔑; 侯乃峰 diz que ambas são variantes de 蔑". Ou seja, para ele a parte de baixo é o 蔑 deformado, e não o 帶 de 蔕.
 
 ## Interpretações
 * (張政烺, 廖名春) 戴, variante ou erro de escrita de 蔑, usado por 蔑.

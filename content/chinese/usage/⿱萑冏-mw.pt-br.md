@@ -32,6 +32,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.11 do PDF].
+* [[Ding Sixin 2011]], p.418 (sobre o [[Hex17L6]]): Xangai tem outra forma, o texto de Han e o recebido têm 維. Cita o 校勘記 de 張政烺 ("é o caractere 巂, usado por 纗") e 李學勤 (《周易溯源》, 2006, p.286): **a seda "escreveu por engano a parte de cima de 巂 como 萑"**. 丁四新 concorda, e lê 纗 ("amarrar"): 纗 e 維 são sinônimos e soam parecido, e nesta linha o verbo é "amarrar".
 
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) 巂 usado por 維, "amarrar", pelo som.

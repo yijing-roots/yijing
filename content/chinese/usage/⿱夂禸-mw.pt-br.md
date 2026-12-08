@@ -60,8 +60,14 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.11 do PDF].
+* [[Ding Sixin 2011]], pp.238-239 (sobre o [[Hex41]]): lembra que a primeira transcrição escrevia outra forma, e que 于豪亮 a explicava como forma simplificada de 䡇 (o pino do eixo), lida 曷 no [[Hex41]] e 害 no [[Hex14L1]]; o 校勘記 de 張政烺 diz o mesmo. Mas 丁四新 **muda a transcrição** para uma forma com uma parte como 丰 em cima de 禸:
+
+  ![Ding Sixin](/chinese/pict/⿱夂禸-mw-ding-wbg.png) — [[Ding Sixin 2011]] \[p.254 do PDF]
+
+  porque nas tiras de 郭店 (尊德義, tira 38: "轉而大有害者有之") 害 é escrito com essa forma sobre 心, e 劉釗 diz que essa forma "é o caractere original de 害". O [[Hex14L1]] (无交害 no texto recebido) seria a prova; 害 e 曷 tinham o mesmo som (匣紐月部) e se trocam também em outros textos (孟子: 時日害喪; 尚書: 曷).
 
 ## Interpretações
 * (Zhang Zhenglang) Forma abreviada de 䡇 (o pino do eixo), usada pelo som por 害 e por 曷.
+* ([[Ding Sixin 2011]], seguindo 劉釗) A forma é o caractere antigo de 害 ("dano"), como nas tiras de 郭店; no [[Hex41]] é usado por 曷, pelo som. Se for assim, a parte de cima não seria um pé (夂), mas o 丰 do 害 antigo; isto deve ser conferido na foto.
 * *(Interpretação nossa, a verificar)* O pino do eixo é a peça pequena que segura a roda no lugar; sem ele, o carro se desfaz. No [[Hex14]], a linha seguinte fala de um grande carro carregado (大車以載, [[Hex14L2]]): se o desenho for mesmo o pino, a imagem do "dano" seria a de uma roda que se solta. No [[Hex41]] (損, "diminuir"), a pergunta 曷之用 ("de que serve?") é respondida com o mínimo: duas tigelas simples bastam; o pino também é uma peça mínima, mas essencial.
 * *(Interpretação nossa, a verificar)* O [[Jicheng III]] remete ao artigo de 裘錫圭 《釋「蚩」》. Em 蚩, um pé (之) fica sobre uma cobra (虫); na seda, um pé (夂) fica sobre 禸, que é parecido com 虫 (compare as formas acima, mas a semelhança é só aproximada). Se o desenho for o de um pé sobre uma cobra, ele mostra o próprio "dano" (害) do [[Hex14L1]]: pisar na cobra, o perigo que as pessoas se desejavam evitar ("無它乎", veja acima). Isso precisa ser conferido no artigo de 裘錫圭.
