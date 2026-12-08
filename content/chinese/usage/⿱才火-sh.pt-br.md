@@ -40,6 +40,8 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.67 do livro (p.71 do PDF): Mawangdui tem 兹 no [[Hex25L3]]; 劉寶俊 (2015-03): esta forma é o caractere próprio para "desastre pelo fogo" (incêndio).
 
+* No [[Hex62L6]] (是謂災眚), p.145 do livro (p.149 do PDF): os editores: o 古文 de 災 ("desgraça"); Mawangdui tem 茲; o 亦 antes não está em Mawangdui nem no texto recebido. Nenhum estudioso discute a forma.
+
 ## Interpretações
 * (劉寶俊) O desastre pelo fogo, o incêndio.
 * (Editores) Forma antiga de 災.

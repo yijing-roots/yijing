@@ -16,6 +16,11 @@ No [[Hex62L6]] (弗遇過之, "não o encontra, passa além dele"), onde o texto
 
 * Na nota ([[Shangbo III]], p.216 do PDF): "nos textos em bambu, este caractere é usado muitas vezes por 過".
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com outra forma (氵 e 昜, como 湯): U+EB14 ([[]]).
+* **Composição:** ⿱化止
+    * 化: duas pessoas, uma de pé (亻) e outra de cabeça para baixo (匕): "transformar"; dá o som (huà).
+        * 亻 (人): a pessoa de pé.
+        * 匕: a pessoa virada, de cabeça para baixo.
+    * 止: o pé, o passo: "andar, passar" (o sentido de 過).
 * O Manuscrito de Mawangdui tem 過 (尚六弗愚過之).
 * 化 e 過 têm sons próximos (huà / guò).
 * O nome ⿱化止 só descreve a forma impressa; não o encontramos no Unicode.
@@ -31,6 +36,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 化 são duas pessoas, uma direita e outra virada: a inversão, "mudar". **Nas tiras de Chu, 化 é usado por 禍** ("化莫大乎不知足", "não há desgraça maior que não saber o bastante", 老子 de 郭店, onde o 老子 de Mawangdui tem 禍). 化, 禍 e 過 têm som próximo.
     * 過 é 辵 (andar) com 咼 dando o som; o sentido original é "atravessar". Aparece primeiro nos bronzes.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.145 do livro (p.149 do PDF), sobre o [[Hex62L6]] (弗遇過之，飛鳥離之): os editores: lido 過, como no título do hexagrama; Mawangdui tem 愚 no lugar de 遇, 翡 no de 飛; 羅 lido 離. Nenhum estudioso discute a forma. Sobre a linha 5 (取彼在穴), 李家浩 (2013-05) diz que o 坹 da tira é 穴 ("a toca") com 土 acrescentado, porque é uma toca na terra.
 
 ## Interpretações
 * (Editores) Usado por 過.

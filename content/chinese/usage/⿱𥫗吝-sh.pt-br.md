@@ -50,6 +50,8 @@ Segundo o [[Shangbo Jishi III]], p.46 do livro (p.50 do PDF):
 * 何琳儀 (2007-11): lê o caractere como 𠳵 (吅 sobre 文): 吅, duas bocas, é o desenho de 鄰 ("vizinhos"), e 文 foi acrescentado para dar o som.
 * No resto da linha: 廖名春 (2004-04-16) diz que um texto de Mawangdui (繆和) cita 征國, e que 國 veio do tabu do nome do primeiro imperador Han (劉邦); o manuscrito, com 征邦, tem a forma antiga. 何琳儀: o 可 do manuscrito e o 利 do texto recebido têm som parecido.
 
+* No [[Hex63L5]] (東鄰殺牛，不如西鄰之禴祭), p.146 do livro (p.150 do PDF): os editores leem 鄰 ("o vizinho"), como Mawangdui e o texto recebido. O 酌 do manuscrito: o 說文, "servir o vinho"; o 廣雅, "o sacrifício 酌"; Mawangdui tem 濯, o texto recebido 禴 (o sacrifício simples da primavera). 李零 (2006-04): 禴 também se escreve 礿; 酌 e 濯 são empréstimos de 禴 / 礿. 丁四新 (2011-04): Mawangdui acrescenta 以祭 depois de 殺牛; o manuscrito perdeu o 其 depois de 受.
+
 ## Interpretações
 * (何琳儀) 吅 (duas bocas lado a lado) é o desenho de 鄰, "os vizinhos que conversam"; 文 dá o som.
 * (Editores) Usado por 鄰, "vizinho".

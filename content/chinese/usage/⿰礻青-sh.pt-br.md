@@ -50,6 +50,8 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.65 do livro (p.69 do PDF), sobre o [[Hex25]]: os editores leem 眚 (Mawangdui 省). 廖名春 (2004-04-16) acha que o 復 do manuscrito (o texto de Han tem 𨑓, o 古文 de 征) e o 正 recebido se leem 定, "estável": 其非定，有眚, "se não estiver estável, haverá desgraça".
 
+* No [[Hex62L6]] (是謂災眚), p.145 do livro (p.149 do PDF): os editores: lido 眚 ("o erro, a desgraça que vem de fora"); Mawangdui tem 省.
+
 ## Interpretações
 * (Editores) Lido 眚, pelo som (生/青).
 * ([[CUHK Lexis]]) 眚 e 省 eram o mesmo caractere (o broto sobre o olho): o 省 de Mawangdui e o 眚 do texto recebido são a mesma palavra.
