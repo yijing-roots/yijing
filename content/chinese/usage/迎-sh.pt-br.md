@@ -18,6 +18,11 @@ onde o texto recebido tem 禦 (repelir, defender-se), em 不利為寇，利禦�
   ![Transcrito](/chinese/pict/迎-sh-transcr-wbg.png) — [[Shangbo III]] \[p.17 do PDF, transcrição ao lado da tira]
 
   isto é, 迎 (辶 caminhar + 卬), e comentam: 「迎」，同「御」，通「禦」 — "迎 é o mesmo que 御, e se usa por 禦". Citam ainda o 《象》: 「『利用禦寇』，上下順也。」
+* **Composição:** ⿺辶卬
+    * 辶 (forma antiga 辵): "andar, ir".
+        * 彳: um pedaço de rua, de 行 (o cruzamento de duas ruas).
+        * 止: o pé.
+    * 卬: duas pessoas, uma de pé e outra ajoelhada, que olha para cima. A pessoa que se volta para quem chega.
 * [[Unearthing the Changes]] transcreve diretamente como 御:
 
   ![Shaughnessy](/chinese/pict/迎-sh-edward-wbg.png) — [[Unearthing the Changes]] \[p.96 do PDF]
@@ -36,7 +41,19 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 御: nos ossos, 卩 (a pessoa ajoelhada) com 午 (o pilão, a forma original de 杵), que dá o som: alguém que trabalha com o pilão, "cuidar, administrar" (segue 季旭昇); nos bronzes, ganha 辵 (o caminho). A explicação antiga, a pessoa com as rédeas (孫海波, 羅振玉), é para 馭, que nos bronzes é outro caractere. **Nos ossos e nos bronzes, 御 já é "repelir" ("御羌方", "repelir os 羌")**, além de "servir" e "governar".
     * 迎 é "encontrar-se com, receber"; a forma antiga é 逆 (《方言》: a leste do passo se diz 逆, a oeste 迎).
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]]:
+
+* No [[Hex04L6]] (p.23 do livro, p.27 do PDF): os editores leem 迎 como 禦; Mawangdui tem 所, e o texto recebido 禦.
+* No [[Hex06L1]] (p.31 do livro, p.35 do PDF):
+    * Os editores: 不出迎事; o texto recebido e Mawangdui têm 不永所事. 出 poderia ser lido 黜 ("rebaixar"). 迎 = 御, "governar, cuidar"; 御事 = "cuidar dos assuntos".
+    * 廖名春 (2004-04-16): 所 e 迎 (御) têm som parecido. 迎 seria 迕 ("ir contra"), e 迕事 = "um assunto contrário, uma oposição"; 出 = "produzir, causar". 出迕事 seria "criar oposição", isto é, um litígio (訟). O 所 do texto recebido estaria no lugar de 迕, e o manuscrito teria a palavra original. 不永迕事: "não prolongar o assunto da oposição".
+    * 陳偉武 (2004-12): 出 no sentido próprio, "ir"; 迎 (御) = "governar".
+    * 何琳儀 (2007-11): no lugar de 出, Mawangdui tem 行 e o texto recebido 永; 不出 e 不行 têm o mesmo sentido.
+    * Os organizadores: seguem 陳偉武 para 出 ("ir") e os editores e 陳偉武 para 御事 ("cuidar dos assuntos"). O 行 de Mawangdui seria o mesmo caractere que o 永 de 比 (元永貞).
+
 ## Interpretações
+* (廖名春) 迕, "ir contra": 不出迕事, "não criar oposição". (陳偉武) 不出御事, "não sair para cuidar dos assuntos".
 * (Editores, Shaughnessy) Empréstimo fonético: 迎/御 pelo som de 禦, "repelir os saqueadores" — a leitura tradicional.
 * ([[CUHK Lexis]]) 御 já era "repelir" nos ossos e nos bronzes, sem precisar de 禦.
 * *(Interpretação nossa, a verificar)* A forma da tira é parecida com o 御 de Chu (辵 com uma parte em cima à direita, veja acima), o que explica a transcrição direta 御 de Shaughnessy.

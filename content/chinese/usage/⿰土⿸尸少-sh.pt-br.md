@@ -43,8 +43,12 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/沙-1515_0_0-wbg.png) — [[Zi Tools]] 1515_0_0.
 * 尾:
     * Tiras de bambu de Chu (曾侯乙墓, túmulo de c. 433 AEC), 尸 com os pelos do rabo (毛) em traços paralelos: ![tiras de Chu](/chinese/pict/hist/尾-781_4_0-wbg.png) — [[Zi Tools]] 781_4_0.
+* 毛 (os pelos):
+    * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC), um traço curvo cortado por dois ou três traços horizontais: ![tiras de Chu](/chinese/pict/hist/毛-777_4_0-wbg.png) — [[Zi Tools]] 777_4_0.
 * 少:
+    * Tiras de bambu de Chu (上博, c. 300 AEC), um traço vertical com dois traços dos lados e um inclinado: ![tiras de Chu](/chinese/pict/hist/少-80_0_2-wbg.png) — [[Zi Tools]] 80_0_2.
     * Ossos oraculares (dinastia Shang, grupo 歷組; a data desse grupo é discutida, c. 1200-1100 AEC), quatro pontinhos: ![ossos oraculares](/chinese/pict/hist/少-57_1_2-wbg.png) — [[Zi Tools]] 57_1_2.
+* **Comparação com a foto** (nossa, 2026-12-08): os traços curtos à direita, na foto, são horizontais e paralelos, como os traços que cortam a curva do 毛 (e do 尾 de 曾侯乙). O 少 de Chu tem um traço vertical com traços dos lados e um traço inclinado, e isso não se vê. A parte da direita parece então 尾 (尸 com os pelos). Na foto, pequena, não dá para dizer se também há um 少 ou se os pelos fazem o papel dele, como a forma impressa sugere.
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e nos primeiros bronzes, 沙 é a água com alguns pontos (pequenos 小): os grãos de areia à beira d'água. A partir do fim de Zhou do Oeste, os pontos viram 少. Um bronze (害簋) escreve 厂 (a pedra) com 小 no lugar da água.
     * Nos bronzes, "彤沙" é a borla vermelha das alabardas; havia um caractere próprio para ela, **尾 (o rabo, de iaque) com 少 embaixo**: as borlas eram feitas de rabo de iaque (segue 郭沫若). **Esse caractere de 尾 e 少 aparece também nas tiras de Chu, às vezes com 辵, lido 沙, como em "長沙"**: é o caso de 包山 citado pelos editores. Então o "尸" da forma impressa pode ser esse 尾.

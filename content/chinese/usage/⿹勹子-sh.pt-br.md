@@ -64,6 +64,16 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Tiras de bambu de Chu (上博, c. 300 AEC), 雨 sobre 而: ![tiras de Chu](/chinese/pict/hist/需-960_1_0-wbg.png) — [[Zi Tools]] 960_1_0. Não sabemos de que texto de 上博 é esta forma; não é a desta tira.
 * 乳:
     * Ossos oraculares (dinastia Shang, grupo 婦女卜辭, reinado de 武丁, c. 1250-1190 AEC), uma mulher que segura a criança de boca aberta junto ao peito: ![ossos oraculares](/chinese/pict/hist/乳-688_2_0-wbg.png) — [[Zi Tools]] 688_2_0.
+* As formas propostas pelos estudiosos (para comparar com a foto):
+    * 乳, tiras de Tsinghua (清華簡 一, 《楚居》, tira 11; Chu, c. 300 AEC), a forma composta "乳子" citada por 趙平安: ![tiras de Tsinghua](/chinese/pict/hist/乳-cuhk-qhchuju11.png) — [[CUHK Lexis]] (sob 乳).
+    * 乳 (ou 孠), sinos do Marquês Yi de Zeng (曾侯乙鐘, c. 433 AEC), a forma que 陳斯鵬 descreve como 司 sobre 子 e que o [[CUHK Lexis]] classifica como 乳: ![bronze](/chinese/pict/hist/乳-cuhk-chant289.png) — [[CUHK Lexis]], CHANT 289.
+    * 司, tiras de Chu (包山, túmulo de c. 316 AEC), um gancho com 口 dentro: ![tiras de Chu](/chinese/pict/hist/司-805_10_0-wbg.png) — [[Zi Tools]] 805_10_0.
+    * 孚 (爪, a mão que agarra, sobre 子), tiras de Chu (郭店, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/孚-251_1_0-wbg.png) — [[Zi Tools]] 251_1_0.
+* **Comparação com a foto** (nossa, 2026-12-08):
+    * A forma de Tsinghua é a mais parecida: o mesmo traço em gancho por cima e à direita do 子. Isso apoia 乳 (趙平安, os organizadores do [[Shangbo Jishi III]]).
+    * O 司 de Chu tem um 口 dentro do gancho. Na foto há um traço curto debaixo do gancho, que pode ser a cabeça do 子 ou o resto de um 口. Não dá para decidir, mas não se vê um 口 fechado; isso pesa um pouco contra 孠 (司 sobre 子).
+    * O 孚 de Chu tem em cima a mão (爪) com dedos, não um gancho liso: não combina com a foto.
+    * Nada na foto lembra 而 (a barba, com traços que pendem): isso pesa contra a forma impressa pelos editores.
 * 而:
     * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/而-831_10_0-wbg.png) — [[Zi Tools]] 831_10_0.
 * Segundo o [[CUHK Lexis]]:

@@ -14,6 +14,13 @@ O Manuscrito de Xangai escreve 復 ("voltar") com 辶 (andar) em volta de 复, e
 
   ![Transcrito](/chinese/pict/⿺辶复-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿺辶复
+    * 辶 (forma antiga 辵): "andar, ir".
+        * 彳: um pedaço de rua.
+        * 止: o pé.
+    * 复: "voltar pelo mesmo caminho".
+        * A parte de cima (日 com um traço em cima, antes 亯 / 㐭): nos ossos oraculares, um abrigo, uma casa semienterrada com duas saídas (ou um fole de forno).
+        * 夂: um pé que volta, virado para baixo.
 * O caractere não existe no Unicode com essa composição; o nome ⿺辶复 descreve a forma impressa pelos editores, que a foto confirma.
 * Aparece em: [[Hex06L4]], [[Hex24L5]], [[Hex25]], [[Hex38L1]] e [[Hex40]].
 * 彳 e 辶 se trocam com frequência nos manuscritos de Chu: o mesmo acontece com 往, escrito [[𨓏-sh]].

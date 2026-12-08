@@ -88,8 +88,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex06L6]]
     * Shaughnessy: 上九或賜𦄂冬朝晶𪊬之[[sh-solid-red]]
-    * Nosso: 上九或賜繙𦄂冬朝晶[[𪊬-sh]]之[[sh-solid-red]]
-    * Diferenças:  → 繙
+    * Nosso: 上九或賜[[⿰糸⿱半田-sh]]𦄂冬朝晶[[𪊬-sh]]之[[sh-solid-red]]
+    * Sem diferenças.
 
 ## [[Hex07]]
 

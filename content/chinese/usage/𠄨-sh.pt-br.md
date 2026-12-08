@@ -15,6 +15,9 @@ O nome do [[Hex32]] (恆, "constância") é escrito no Manuscrito de Xangai sem 
   ![Transcrito](/chinese/pict/𠄨-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * 𠄨 existe no Unicode (U+20128, ⿳一外一), mas nenhuma das fontes que usamos o desenha. [[Unearthing the Changes]] usa um caractere da área privada.
+* **Composição:** ⿳一外一 (na tira, o meio se parece com 月)
+    * 一 em cima e 一 embaixo: o céu e a terra (ou as duas margens).
+    * No meio, a lua (月) entre eles; o [[Shuowen Jiezi]] vê a lua crescente que se renova sempre, e por isso "constante".
 * O 《說文》 dá uma forma antiga de 恆 feita de 二 e 月 (古文恆从月), e explica: a lua entre o céu e a terra.
 * No mesmo hexagrama, quando 恆 é verbo ("manter constante", [[Hex32L3]], [[Hex32L5]]), o manuscrito escreve [[⿰糸𠄨-sh]], com 糸 (fio) ao lado.
 * O Manuscrito de Mawangdui escreve 恆 com o coração, como o texto recebido.

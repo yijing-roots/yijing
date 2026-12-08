@@ -21,6 +21,12 @@ No [[Hex06L2]], no [[Hex25]] (其匪正有眚, "se não for correto, haverá fal
   ![Transcrito](/chinese/pict/⿰礻青-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na foto, os componentes parecem estar um sobre o outro (um elemento como 生 em cima e 示 embaixo), e não lado a lado; o nome ⿰礻青 só descreve a forma impressa pelos editores.
+* **Composição** (da forma impressa): ⿰礻青; na foto, parece 生 sobre 示.
+    * 礻 (示): o altar de pedra (ou a mesa das oferendas), "o que se mostra aos espíritos".
+    * 青: "verde, azul".
+        * 生: a planta que brota da terra (屮 sobre 土, ou sobre uma linha).
+        * 丹 (embaixo de 青, hoje escrito 月): o poço de onde se tira o cinábrio, a tinta vermelha.
+    * 生 dá o som (眚 shěng, 生 shēng).
 * O primeiro uso é no [[Hex06L2]] (人三百戶无眚), no alto da tira 5, onde os editores escrevem a nota a que remetem depois. [[Unearthing the Changes]] usa aqui, e nos outros lugares, um caractere próprio, da área de uso privado do Unicode, com 示 à direita: U+EA6F ([[]]); a nossa transcrição tinha [[𧚫]] (com 衤). A foto mostra a mesma forma empilhada (veja a segunda imagem acima).
 * Também no [[Hex62L6]] (是謂災眚), escrito 亦[[⿱才火-sh]]⿰礻青; os editores remetem de novo à nota da tira 4 ([[Shangbo III]], p.216 do PDF).
 * O caractere não existe no Unicode. O 《廣韻》, citado pelos editores, explica 眚 como "erro; desastre" (過也，災也).

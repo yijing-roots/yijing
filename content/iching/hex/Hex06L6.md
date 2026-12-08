@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：或錫之鞶帶，終朝三褫之。
     mw: 尚九或賜之般帶終朝三[[⿰扌虒]]之
-    sh: 上九或賜繙𦄂冬朝晶[[𪊬-sh]]之[[sh-solid-red]]
+    sh: 上九或賜[[⿰糸⿱半田-sh]]𦄂冬朝晶[[𪊬-sh]]之[[sh-solid-red]]
 tuanzhuan: # commentary
   sources:
     re: |

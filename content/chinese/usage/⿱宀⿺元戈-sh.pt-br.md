@@ -15,6 +15,11 @@ No [[Hex40L3]] (致寇至, "atrai os ladrões") e no [[Hex38L6]] (匪寇婚媾, 
   ![Transcrito](/chinese/pict/⿱宀⿺元戈-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * O 寇 moderno é 宀 (casa) + 元 (uma pessoa, com destaque para a cabeça) + 攴 (mão com bastão). O nome ⿱宀⿺元戈 só descreve a forma impressa; o caractere não existe no Unicode.
+* **Composição** (da forma impressa): ⿱宀⿺元戈
+    * 宀: o teto de uma casa.
+    * 元: a pessoa (儿) com a cabeça destacada (o traço em cima).
+    * 戈: a alabarda, uma lâmina presa de lado na ponta de um cabo.
+    * O 寇 moderno tem 攴 (a mão com um bastão) no lugar de 戈: alguém que entra na casa e ataca a pessoa.
 * Na foto, o 宀 de cima não está claro; vê-se uma pessoa e um 戈 (alabarda) à direita.
 * Mawangdui e o texto recebido têm 寇.
 

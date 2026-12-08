@@ -24,6 +24,8 @@ No [[Hex06L2]], no Manuscrito de Xangai, onde o texto recebido e o Manuscrito de
 
   ![Shaughnessy](/chinese/pict/四-sh-edward-wbg.png) — [[Unearthing the Changes]] \[p.100 do PDF]
 
+* **Composição:** na tira, 四 é desenhado como uma boca (口) aberta com dois traços dentro (o hálito); não é composto de outros caracteres. Veja "Formas antigas".
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
@@ -38,10 +40,20 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 百 é 一 com 白: o número "cem" era escrito com 白, emprestado pelo som, e 一 sobre 白 era "um cem"; como se dizia só "cem", a junção virou um caractere. No fim de Shang, também se escrevia 二 ou 三 sobre 白 para "duzentos" e "trezentos" (segue 周法高).
 
 ### Na literatura
+* Segundo o [[Shangbo Jishi III]], p.31-32 do livro (p.35-36 do PDF):
+    * Os editores: Mawangdui e o texto recebido têm 百 no lugar de 四. 邑 é a aldeia; segundo o 周禮 (地官, 小司徒), "nove famílias fazem um poço (井), quatro poços fazem uma aldeia (邑)", ou, segundo o 國語 (齊語), "trinta famílias fazem uma aldeia". Por essas contas, 百 parece errado: o 四 da tira e o 百 se parecem, e Mawangdui e o texto recebido podem ter errado.
+    * 李學勤 (2004-01): 四 é um erro por 百.
+    * 廖名春 (2004-04-16): 四 é um erro de forma por 百; 邑人 = "a gente do país", e a aldeia tem trezentas famílias.
+    * 季旭昇 (2006-11): uma aldeia pequena pode ter só dez famílias; 三四戶 = 3 × 4 = doze famílias, e isso faz mais sentido para quem foge depois de perder o litígio. Cita o 左傳 (襄公 11), onde "女樂二八" quer dizer dezesseis musicistas.
+    * [[Lin Zhipeng 2007]] (2007-10-30): segue 三百戶 (veja abaixo).
+    * 侯乃峰 (2009-03, p.65): 三四戶 (doze famílias) e 三百戶 podem coexistir.
+    * 丁四新 (2011-04, p.15): 亡眚 ("sem desgraça") se lê junto com o que vem antes, como no 震 (六三, 震行无眚).
+    * Os organizadores: na ordem 2-3, 3-4, 4-5, dois números vizinhos querem dizer "uns poucos", não uma multiplicação. Preferem ler 四 como erro por 百, com 林志鵬.
 * [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Segue o texto recebido e Mawangdui (三百戶, "trezentas famílias") contra a leitura 四 dos editores, citando o 論語 (公冶長: "十室之邑", "uma cidade de dez casas") e o 穀梁傳 (莊公九年).
 
 ## Interpretações
+* (季旭昇) 三四戶 = doze famílias, uma aldeia pequena. (Os organizadores do [[Shangbo Jishi III]], 李學勤, 廖名春, [[Lin Zhipeng 2007]]) 四 é erro por 百: trezentas famílias. (侯乃峰) As duas leituras podem coexistir.
 * (Editores) Uma das versões é erro de cópia entre 四 e 百, que se parecem na escrita de Chu.
 * ([[CUHK Lexis]], segundo 丁山 e 曾憲通) A forma de "boca" de 四 é, na origem, 呬, "respirar"; o 四 mais antigo eram quatro traços.
 * *(Interpretação nossa, a verificar)* Lido como está, 三四戶 ("três ou quatro famílias") descreve uma aldeia minúscula — o lugar para onde se foge (歸而逋) depois de perder o litígio é um refúgio pequeno e discreto, o que combina com o 无眚 ("sem desgraça") do fim da linha. Já 三百戶 seria um feudo considerável. Note também que 四 no bambu é desenhado como uma boca aberta com algo dentro (respirar, soprar — o sentido antigo de 呬), bem diferente do 四 de quatro traços paralelos (亖) das inscrições mais antigas.
