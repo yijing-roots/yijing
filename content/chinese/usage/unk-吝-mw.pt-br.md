@@ -31,6 +31,10 @@ Na versão recebida, ele ocupa o lugar de 吝 (lìn, aflição, mesquinhez, arre
 * Nas outras 19 linhas em que o texto recebido tem 吝, o manuscrito de Mawangdui escreve 閵 (veja por exemplo [[Hex04L1]] e [[Hex04L4]]). Esta é a única exceção. [[Unearthing the Changes]] (nota ao [[Hex64]]) observa que o manuscrito de Xangai escreve normalmente 吝, e uma vez 閵.
 * Como a identificação não é segura, este caractere está marcado como desconhecido (`unk`) para revisão.
 
+* [[Liao Mingchun Mawangdui]] transcreve com 吅 (duas bocas) sobre 女, como biroco (𡜓), e sem colchetes (ou seja, como caractere legível):
+
+  ![Liao Mingchun](/chinese/pict/unk-吝-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.5 do PDF]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 

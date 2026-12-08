@@ -25,6 +25,10 @@ O [[Jicheng III]] imprime outra coisa: 蔕 (艹 sobre 帶), sem 戈. Na foto, a 
 
 **A conferir** (quando a linha for traduzida): 蔕 ou ⿰苜戈, pela foto ampliada.
 
+* [[Liao Mingchun Mawangdui]] transcreve, no [[Hex23L1]], 戴 (十 sobre 異, com 戈 à direita), sem colchetes; o texto recebido tem 蔑:
+
+  ![Liao Mingchun](/chinese/pict/蔕-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
