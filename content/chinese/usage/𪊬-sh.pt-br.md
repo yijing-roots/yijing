@@ -19,7 +19,7 @@ No [[Hex06L6]] (終朝三褫之, "numa só manhã, três vezes lhe é tirado"), 
     * 鹿: o veado, com a galhada, a cabeça, o corpo e as patas.
     * 衣: a roupa, a gola cruzada e as abas de uma túnica.
     * O elemento do meio: os estudiosos o leem como 刀 (a faca) ou como 豕 / 彖 (veja "Na literatura").
-* O Manuscrito de Mawangdui tem outro caractere aqui ([[⿰扌虒]]); o texto recebido, 褫.
+* O Manuscrito de Mawangdui tem outro caractere aqui ([[搋-mw]]); o texto recebido, 褫.
 * 𪊬 (⿸鹿衣) é o caractere do Unicode mais próximo da forma impressa; nenhuma das fontes que usamos o desenha.
 
 ### Formas antigas
