@@ -14,6 +14,9 @@ No julgamento do [[Hex35]] (康侯用錫馬蕃庶, "o marquês de Kang é presen
 
   ![Transcrito](/chinese/pict/𨲎-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰镸易
+    * 镸 (長): a pessoa de cabelo comprido: "longo".
+    * 易: para muitos, o líquido derramado de um vaso para outro (ou um lagarto); dá o som (yì).
 * 𨲎 existe no Unicode (U+28C8E, ⿰镸易), mas nenhuma das fontes que usamos o desenha. 鬄 (髟 + 易) é a forma com o radical completo do cabelo; 镸 é a sua parte da esquerda.
 * Os três caracteres (𨲎, 鬄, 錫) têm 易 como componente fonético.
 * O Manuscrito de Xangai não tem esse trecho.

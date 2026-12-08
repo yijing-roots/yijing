@@ -14,6 +14,9 @@ No [[Hex31]], o texto recebido tem 咸其腓 ("tocar a panturrilha", [[Hex31L2]]
 
   ![Transcrito](/chinese/pict/⿱肥足-mw-transcr-wbg.png) — [[Jicheng III]] \[p.32 do PDF]
 
+* **Composição:** ⿱肥足
+    * 肥: 月 (肉, a carne) com 巴 (uma pessoa ajoelhada): "gordo"; dá o som (féi, perto de 腓 féi).
+    * 足: a perna e o pé (o joelho 口 sobre 止).
 * O caractere não existe no Unicode.
 * Nota de Zhang Zhenglang, citada pelo [[Jicheng III]]: o texto de Wang Bi tem 股 no [[Hex31L3]], assim como o 《象傳》 e o 《釋文》; o manuscrito teria repetido por engano a palavra da linha anterior ("帛書涉六二爻辭而誤").
 * O Manuscrito de Xangai também escreve o mesmo caractere nas duas linhas: os editores transcrevem [[⿱癶月-sh]] ![Xangai](/chinese/pict/⿱癶月-sh-transcr-wbg.png) e leem 腓 nas duas \[[[Shangbo III]], p.175-176 do PDF].

@@ -14,6 +14,9 @@ No [[Hex10L3]], onde o texto recebido tem 眇能視 ("o caolho consegue ver"), o
 
   ![Transcrito](/chinese/pict/⿰目小-mw-transcr-wbg.png) — [[Jicheng III]] \[p.17 do PDF]
 
+* **Composição:** ⿰目小
+    * 目: o olho.
+    * 小: três pontos, coisas miúdas: "pequeno".
 * No manuscrito, o 目 é escrito na forma vertical da escrita clerical (隸書), o que o deixa parecido com 月.
 * 小 e 少 eram, na origem, o mesmo caractere (pontos/grãos pequenos), e só depois se separaram; nas inscrições antigas um é usado pelo outro com frequência.
 * O Manuscrito de Fuyang tem uma lacuna nesse ponto (…能視跛能…).

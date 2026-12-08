@@ -23,6 +23,9 @@ Na versão recebida, ele toma o lugar de 躍 (yuè, saltar).
 
 ## Fatos
 * O caractere é composto por 魚 (peixe) à esquerda e 龠 (yuè, uma flauta de bambu de vários tubos) à direita. Não existe no padrão Unicode, por isso usamos a sua forma IDS: ⿰魚龠.
+* **Composição:** ⿰魚龠
+    * 魚: o peixe, com a cabeça, as escamas e o rabo.
+    * 龠: a flauta de bambu de vários tubos, com a boca em cima; dá o som (yuè).
 * [[Jicheng III]], [[Edward - Classic of Changes]] e a transcrição em unicode de biroco concordam no componente 龠. Uma versão anterior deste site o transcrevia como 鯩 (魚 + 侖), o que foi corrigido: 侖 não contém os três "bocas" (口口口) de 龠.
 * 龠 (yuè) tem a mesma pronúncia que 躍 (yuè), o que faz dele um empréstimo fonético perfeito.
 * A nota do [[Jicheng III]] cita o comentário de Zhang Zhenglang (張政烺):

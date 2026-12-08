@@ -14,6 +14,9 @@ No [[Hex38L6]] (匪寇婚媾, "não são ladrões, é um casamento"), onde o tex
 
   ![Transcrito](/chinese/pict/⿵門夢-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿵門夢
+    * 門: a porta de duas folhas.
+    * 夢: o sonho: a pessoa deitada na cama, com os olhos e as sobrancelhas marcados (夕, a noite, embaixo); dá o som (mèng).
 * Na mesma linha, o segundo caractere do par é 厚 (por 媾).
 * O Manuscrito de Xangai tem 昏 (sem 女) nesse lugar.
 * O caractere não existe no Unicode; ⿵門夢 descreve a forma impressa, que a foto confirma.

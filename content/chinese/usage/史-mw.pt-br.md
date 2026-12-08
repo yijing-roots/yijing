@@ -14,6 +14,9 @@ No [[Hex10L5]], onde o texto recebido tem 夬履 ("pisar decidido"), o caractere
 
   ![Transcrito](/chinese/pict/史-mw-transcr-wbg.png) — [[Jicheng III]] \[p.17 do PDF]
 
+* **Composição:** 史
+    * 又: a mão.
+    * 中 (em cima): o que a mão segura (o pincel, o porta-flechas da contagem, ou o estojo dos registros, segundo várias leituras): "o escriba, o registro".
 * A nota 〔二〕 de [[Jicheng III]] diz: "史〈夬〉 segue a leitura de 張政烺; o 整理小組 (a equipe original de transcrição) leu diretamente 夬. Examinando a forma, ela é de fato idêntica a 史."
 * Na escrita clerical, 夬 (uma mão segurando um anel partido) e 史 (uma mão segurando um estilete/recipiente de registros) ficam muito parecidos.
 * O nome do [[Hex43]] é 夬 no texto recebido.

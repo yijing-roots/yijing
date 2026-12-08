@@ -14,6 +14,9 @@ No [[Hex17L6]] (乃從維之, "e então o prende/segue"), onde o texto recebido 
 
   ![Transcrito](/chinese/pict/⿱萑冏-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿱萑冏
+    * 萑: a coruja com os tufos de penas (como chifres) sobre os olhos (隹, o pássaro, com 卝 em cima).
+    * 冏: a janela redonda, a claridade (ou só a parte de baixo de 巂; veja [[巂-mw]]).
 * Na nota, o Jicheng cita Zhang Zhenglang: "巂: o texto da estela Han (漢石經) e o de 王弼 têm 維. 巂 é usado por 維; o 《說文》 diz que 繘 (com o som de 巂) às vezes se lê como 維". O Jicheng remete à nota do [[Hex29]] (ver [[巂-mw]]) e informa que os dois caracteres anteriores (之乃) estavam num pequeno pedaço da seda colado de cabeça para baixo na coluna 82下, e foram recolocados aqui ([[Jicheng III]], p.34 do PDF, nota 3).
 * Na foto, o caractere está apagado; vê-se a parte de cima, com traços horizontais, e o 冏 embaixo.
 * O nome ⿱萑冏 só descreve a forma impressa; não existe no Unicode. O mesmo 巂 aparece no julgamento do [[Hex29]], com uma cabeça de pássaro em cima ([[巂-mw]]).

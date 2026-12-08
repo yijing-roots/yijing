@@ -14,6 +14,9 @@ No [[Hex20L2]] (闚觀, "observar espiando"), onde o texto recebido tem 闚 ("es
 
   ![Transcrito](/chinese/pict/𧠹-mw-transcr-wbg.png) — forma padrão de 𧠹
 
+* **Composição:** ⿰圭見
+    * 圭: a placa de jade das cerimônias (dois 土); dá o som (guī, perto de 窺 kuī).
+    * 見: a pessoa (儿) com o olho grande (目) em cima: "ver".
 * 闚 tem 門 (porta) e 規 (que já contém 見); 窺, a forma mais comum hoje, tem 穴 (buraco). Todas guardam o olho que vê (見).
 * 圭 (uma placa de jade, ou montes de terra) é o componente fonético, de som próximo a 規.
 * 𧠹 existe no Unicode, mas nenhuma das fontes que usamos o desenha.

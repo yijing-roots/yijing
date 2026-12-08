@@ -14,6 +14,10 @@ No [[Hex16L4]], onde o texto recebido tem 由豫 ("a alegria/hesitação de onde
 
   ![Transcrito](/chinese/pict/允-mw-transcr-wbg.png) — [[Jicheng III]] \[p.26 do PDF]
 
+* **Composição:** ⿱厶儿
+    * 厶 (em cima): a cabeça que se inclina (segundo muitos, a pessoa que acena "sim").
+    * 儿: as pernas da pessoa.
+    * Juntos: a pessoa que concorda: "permitir, sincero".
 * A nota 〔一〕 de [[Jicheng III]]:
   * A transcrição original leu 允〈宂〉 ("允, erro por 宂").
   * 張政烺: o texto de 王弼 tem 由豫; o 《經典釋文》 diz que 馬融 escreve 猶 ("由, 馬 escreve 猶, e diz: 猶豫, dúvida"). 宂餘 seria 宂豫; o 《廣韻》 registra "宂豫不定" (hesitar sem se decidir). Por isso 允 seria um erro por 宂.

@@ -14,6 +14,9 @@ No [[Hex30L3]] (日昃之離, "o brilho do sol que se põe"), onde o texto receb
 
   ![Transcrito](/chinese/pict/⿰衤畟-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰衤畟
+    * 衤 (衣): a roupa (ou, segundo a nossa observação, 礻, o altar).
+    * 畟: 田 (o campo) sobre uma pessoa que anda (儿 com 夂): o lavrador; dá o som (cè, perto de 昃 zè e 稷 jì).
 * Na nota, o Jicheng cita Zhang Zhenglang: o texto de 王弼 tem 昃; inscrições em estelas da dinastia Han escrevem a mesma palavra com variantes de 稷, como 「日稷不夏」 (《靈臺碑》), 「□□日稷」 (《造橋碑》) e 「勉勞日稷兮」 (《鄘閣頌》), e todas se leem 昃 ([[Jicheng III]], p.35 do PDF, nota 1).
 * *(Observação nossa, a verificar)* Na foto, o lado esquerdo lembra mais o 示 (礻) da escrita da seda do que o 衣 (衤); seria então 禝 (U+799D), uma das formas citadas por Zhang. Seguimos a impressão do Jicheng.
 * O nome ⿰衤畟 só descreve a forma impressa; não existe no Unicode. O Manuscrito de Xangai não tem esse trecho.

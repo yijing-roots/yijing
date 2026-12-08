@@ -18,6 +18,9 @@ No [[Hex13L6]]:
 ## Fatos
 * [[Jicheng III]] imprime a forma abaixo e a lê como 悔 ("arrependimento"):
     * ![Transcrito](/chinese/pict/悔-mw-transcr-wbg.png) ![Transcrito](/chinese/pict/悔-2-mw-transcr-wbg.png) — [[Jicheng III]]
+* **Composição:** ⿰忄每
+    * 忄 (心): o coração.
+    * 每: a mulher (母) com um enfeite no cabelo; dá o som (měi, perto de 悔 huǐ).
 * É a forma vertical, com 心 (o coração) embaixo, em vez da horizontal 忄 ao lado. A parte de cima é provavelmente 每 (měi) ou 母 (mǔ), que dão o som de 悔. O nome ⿱每心 só descreve a forma impressa.
 * O Manuscrito de Xangai escreve a mesma palavra com 母 sobre 心: veja [[𢘓-sh]].
 * O Manuscrito de Mawangdui usa esta forma em todos os lugares onde o texto recebido tem 悔 (33 linhas, de [[Hex01L6]] a [[Hex64L5]]).

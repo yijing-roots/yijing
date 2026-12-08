@@ -8,6 +8,9 @@ No [[Hex55L2]] (往得疑疾, "ao ir, recebe desconfiança e rancor"), onde o te
 
   ![Transcrito](/chinese/pict/⿰𠤕子-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰𠤕子
+    * 𠤕: a pessoa (匕) que olha para trás, em dúvida, com 矢 (a flecha) dando o som (é a parte esquerda de 疑).
+    * 子: a criança.
 * Na nota ([[Jicheng III]], p.27 do PDF, nota 1): o pedaço de seda com a metade esquerda deste caractere e o último traço do 得 acima dele estava montado junto com o fragmento de pintura em seda nº 5; colocado aqui, ele "completa mais ou menos" o texto.
 * Na foto de [[Zhang Zhenglang]] (p.19 do PDF, coluna 41下) o alto da coluna está vazio: este caractere e o seguinte (疾, perdido) não aparecem. Por isso não há recorte da seda.
 * O 《說文》 descreve 疑 como "feito de 子, 止 e 匕, com 矢 como som". O 子 deste caractere também está nessa descrição.

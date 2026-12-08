@@ -14,6 +14,9 @@ No [[Hex21L4]], onde o texto recebido tem 噬乾胏 ("morder a carne seca com os
 
   ![Transcrito](/chinese/pict/⿰王豊-mw-transcr-wbg.png) — [[Jicheng III]] \[p.37 do PDF]
 
+* **Composição:** ⿰王豊
+    * 王: aqui provavelmente 玉 (o jade; na escrita antiga, 王 e 玉 se parecem).
+    * 豊: o vaso de pé (豆) cheio de jade ou de oferendas: o rito (é o 禮 antigo); dá o som (lǐ).
 * O caractere não existe no Unicode e, segundo Zhang Zhenglang, não está em nenhum dicionário ("字書所無").
 * Nota de Zhang citada por [[Jicheng III]]: o 《經典釋文》 traz, de Ma Rong, "胏, carne com osso" (有骨謂之胏).
 * No mesmo hexagrama, o [[Hex21L3]] tem 腊肉 e o [[Hex21L5]] tem 乾肉: as três linhas falam de comer carne seca.

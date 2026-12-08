@@ -14,6 +14,9 @@ No [[Hex50L2]] (我仇有疾, "meu companheiro está doente"), onde o texto rece
 
   ![Transcrito](/chinese/pict/𫻲-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰求戈
+    * 求: o 裘 antigo, a roupa de pele com os pelos; dá o som (qiú).
+    * 戈: a alabarda.
 * Na nota, o Jicheng cita Zhang Zhenglang ([[Jicheng III]], p.38 do PDF, nota 1): "o texto de 王弼 tem 仇. O caractere é 救 ('socorrer'); no manuscrito de seda, caracteres com 攴 (a mão com o bastão) muitas vezes são escritos por engano com 戈. Aqui é usado por 仇".
 * 求, 救 e 仇 têm som próximo.
 * O Manuscrito de Xangai perdeu este hexagrama.

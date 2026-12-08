@@ -14,6 +14,9 @@ No [[Hex10L6]] (視履考祥, "observa os passos e examina os sinais"), onde o t
 
   ![Transcrito](/chinese/pict/⿱羽羊-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿱羽羊
+    * 羽: as asas, as penas.
+    * 羊: o carneiro; dá o som (yáng).
 * 翔 ("planar, voar em círculos") tem os mesmos componentes, 羊 e 羽, lado a lado; a seda os põe um sobre o outro. 祥 tem 示 (altar) e 羊; em todos, 羊 dá o som.
 * O caractere anterior também difere: a seda tem 巧, lido como 考 ("examinar").
 * O Manuscrito de Xangai não tem esse trecho.

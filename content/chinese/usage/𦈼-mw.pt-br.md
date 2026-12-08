@@ -14,6 +14,9 @@ No [[Hex36L1]] (明夷于飛，垂其翼, "o faisão ferido voa, baixando as asa
 
   ![Transcrito](/chinese/pict/𦈼-mw-transcr-wbg.png) — forma padrão de 𦈼
 
+* **Composição:** ⿱垂缶
+    * 垂: os galhos de uma planta que pendem até o chão; dá o som (chuí).
+    * 缶: o pote de barro com tampa.
 * Na nota, o Jicheng explica que, na seda, a parte de baixo está escrita como 口, que é uma forma reduzida de 缶 (um pote de barro). Cita Zhang Zhenglang: "o texto de 王弼 não tem 左 (亓左翼), por um erro"; e acrescenta que, no texto de Fuyang, o caractere depois de 垂其 só tem um traço à direita, que não combina com 左 e se aproxima de 翼 ([[Jicheng III]], p.30 do PDF, nota 1).
 * Nenhuma das fontes que usamos desenha 𦈼.
 * O Manuscrito de Xangai não tem esse trecho.

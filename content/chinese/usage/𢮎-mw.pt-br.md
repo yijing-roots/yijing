@@ -14,6 +14,9 @@ No [[Hex56L6]] (旅人先笑後號咷, "o viajante primeiro ri, depois grita e c
 
   ![Transcrito](/chinese/pict/𢮎-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰扌虎
+    * 扌 (手): a mão.
+    * 虎: o tigre (a cabeça 虍 com as listras, e o corpo); dá o som.
 * 號 tem 虎 à direita (號 = 号 + 虎); 𢮎 troca o 号 (a boca que grita) por 扌 (a mão).
 * O caractere seguinte, 桃, é lido como 咷 ("chorar alto"); também ali o manuscrito usa outro componente (木) no lugar do 口 (boca).
 

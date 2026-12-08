@@ -14,6 +14,8 @@ No [[Hex11L6]], onde o texto recebido tem 自邑告命 ("da cidade, anunciar a o
 
   ![Transcrito](/chinese/pict/舌-mw-transcr-wbg.png) — [[Jicheng III]] \[p.28 do PDF]
 
+* **Composição:** 舌
+    * A língua que sai da boca (口), com a ponta bifurcada (como a língua da serpente) e gotas de saliva.
 * A nota 〔七〕 de [[Jicheng III]] diz: "A transcrição original (整理小組) escreveu diretamente 告. A forma original é idêntica à de 舌 na coluna 61下, e diferente de 告; deve ser considerada um erro de cópia."
 * 舌 e 告 têm em comum o 口 (boca) embaixo; a diferença está no traço de cima (干 em 舌, 牛 em 告), o que facilita a confusão.
 * O Manuscrito de Fuyang tem 告 (…自邑告命貞吝).

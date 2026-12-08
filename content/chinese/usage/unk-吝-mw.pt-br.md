@@ -23,6 +23,9 @@ Na versão recebida, ele ocupa o lugar de 吝 (lìn, aflição, mesquinhez, arre
 
 ## Fatos
 * O [[Jicheng III]] não traz nenhuma nota sobre este caractere, e também não indica uma leitura entre parênteses.
+* **Composição:** (incerta)
+    * Em cima: duas pequenas marcas (吅, duas bocas, na forma de biroco; dois traços como 八 / 癶 na impressão do Jicheng).
+    * Embaixo: 女, a mulher ajoelhada com os braços cruzados.
 * A forma de biroco corresponde ao caractere unicode 𡜓 (⿱吅女: 吅 - "duas bocas" - sobre 女, mulher). A forma impressa no [[Jicheng III]] tem a parte de cima diferente (dois traços em forma de 八 / 癶), sempre sobre 女.
 * Na seda, vêem-se duas pequenas marcas na parte de cima e, embaixo, algo que se parece com 女.
 * Nas outras 19 linhas em que o texto recebido tem 吝, o manuscrito de Mawangdui escreve 閵 (veja por exemplo [[Hex04L1]] e [[Hex04L4]]). Esta é a única exceção. [[Unearthing the Changes]] (nota ao [[Hex64]]) observa que o manuscrito de Xangai escreve normalmente 吝, e uma vez 閵.

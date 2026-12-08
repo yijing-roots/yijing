@@ -14,6 +14,9 @@ No [[Hex27L1]] (觀我朵頤, "olhar o meu queixo que mastiga"), onde o texto re
 
   ![Transcrito](/chinese/pict/𢭃-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰扌豆
+    * 扌 (手): a mão.
+    * 豆: o vaso de pé alto para as oferendas; dá o som (dòu).
 * [[Edward - Classic of Changes]] identifica o caractere assim:
 
   ![Shaughnessy](/chinese/pict/𢭃-mw-edward-wbg.png) — [[Edward - Classic of Changes]]

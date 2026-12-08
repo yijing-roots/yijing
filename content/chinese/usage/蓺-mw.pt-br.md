@@ -14,6 +14,9 @@ No nome do [[Hex09]], onde o texto recebido tem 小畜, o Manuscrito de Mawangdu
 
   ![Transcrito](/chinese/pict/蓺-mw-transcr-wbg.png) — [[Jicheng III]] \[p.39 do PDF]
 
+* **Composição:** ⿱艹埶
+    * 艹: as plantas.
+    * 埶: a pessoa ajoelhada (丮) que planta uma muda (屮 / 木) na terra (土): "plantar, cultivar".
 * A nota 〔一〕 de [[Jicheng III]] cita 張政烺: o 《繫辭》 do próprio manuscrito de seda escreve 小蓄; o texto de 王弼 tem 小畜; o 《經典釋文》 diz que outra edição tem 蓄 (acumular, guardar).
 * Já no [[Hex26]] (大畜 no texto recebido), o mesmo manuscrito não usa 蓺 (biroco transcreve 泰蓄).
 * 蓺 é a forma antiga de 藝 (arte, técnica — originalmente "plantar"); 埶 sozinho já é, nas inscrições em bronze, o desenho de uma pessoa ajoelhada segurando uma planta.

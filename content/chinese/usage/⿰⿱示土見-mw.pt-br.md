@@ -14,6 +14,9 @@ No [[Hex29L6]] (寘于叢棘, "colocado no meio dos espinheiros"), onde o texto 
 
   ![Transcrito](/chinese/pict/⿰⿱示土見-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰⿱示土見
+    * 示 sobre 土: o altar sobre a terra (a parte esquerda de 視 / 社).
+    * 見: a pessoa (儿) com o olho grande (目): "ver".
 * Na nota, o Jicheng explica ([[Jicheng III]], p.22 do PDF, nota 8):
     * o caractere foi lido antes como 親, mas a metade da esquerda não combina com 親;
     * deve ser analisado como 土 com o som de 視 (o 土 fica no canto de baixo à esquerda, como no 塗 da seda), e 視 tem o som de 示; os dois são muito próximos de 寘 no som antigo;

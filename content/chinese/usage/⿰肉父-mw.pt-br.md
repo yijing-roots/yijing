@@ -21,6 +21,9 @@ O Manuscrito de Mawangdui escreve este caractere (肉 "carne" + 父) em duas lin
 * [[Jicheng III]] transcreve as duas como ⿰月父 e lê 輔:
     * [[Hex52L5]]: ![Transcrito](/chinese/pict/⿰肉父-mw-transcr-wbg.png) — [[Jicheng III]]
     * [[Hex31L6]]: ![Transcrito](/chinese/pict/⿰肉父-mw-transcr-2-wbg.png) — [[Jicheng III]]
+* **Composição:** ⿰肉父
+    * 肉 (月): a carne, o corpo.
+    * 父: a mão (又) que segura um machado ou um bastão; dá o som (fù, perto de 輔 fǔ).
 * À esquerda, 月 é normalmente a forma de 肉 (carne) como componente, nos caracteres de partes do corpo (肝 fígado, 肺 pulmão, 腹 barriga, 股 coxa). Os nomes ⿰月父 e ⿰肉父 descrevem então o mesmo caractere.
 * 月 (lua) e 肉 (carne) eram desenhos diferentes nos ossos e bronzes (a lua crescente; um pedaço de carne com fibras), mas como componente à esquerda 肉 foi se achatando até ficar igual a 月 na escrita clerical e na escrita moderna. Por isso o Unicode não os separa, e o [[Jicheng III]] imprime 月.
 * Comparação na própria seda (fotos do [[Zhang Zhenglang]], todas do mesmo manuscrito):

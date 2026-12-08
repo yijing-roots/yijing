@@ -14,6 +14,9 @@ No [[Hex32L4]] (田无禽, "na caçada, não há presa"), onde o texto recebido 
 
   ![Transcrito](/chinese/pict/⿶凵⿴口乂-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿶凵⿴口乂
+    * 凵: a cova, o recipiente aberto em cima.
+    * 口 com 乂 dentro: uma abertura com uma cruz (o 凶 é 凵 com 乂: a cova com a armadilha, o perigo).
 * O caractere não existe no Unicode; ⿶凵⿴口乂 descreve a forma da seda. Até 2026-12-07 a página se chamava ⿱今⿶凵⿴口乂-mw e seguia a impressão do [[Jicheng III]]. A imagem usada no texto do hexagrama é a impressão do [[Jicheng III]] sem o 今 (recorte nosso).
 * O Manuscrito de Xangai escreve 禽 como [[⿱今凶-sh]] (今 sobre 凶), também sem o 禸 de baixo do 禽 moderno.
 * Nos outros três lugares em que o texto tem 禽 ([[Hex07L5]], [[Hex08L5]], [[Hex48L1]]), a seda escreve 禽 sem problema; só no [[Hex32L4]] aparece esta forma.

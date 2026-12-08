@@ -16,6 +16,9 @@ onde o texto recebido tem 中 em 窒惕中吉 (e o Manuscrito de Xangai também 
 
   ![Transcrito](/chinese/pict/哀-mw-transcr-wbg.png) — [[Jicheng III]] \[p.17 do PDF]
 
+* **Composição:** ⿴衣口
+    * 衣: a roupa, com a gola e as abas; dá o som (yī, perto de 哀 āi).
+    * 口 (dentro): a boca: o choro, o lamento.
 * [[Edward - Classic of Changes]] e a transcrição de biroco leem 克:
 
   ![Shaughnessy](/chinese/pict/哀-mw-edward-wbg.png) — [[Edward - Classic of Changes]] \[p.62 do PDF]

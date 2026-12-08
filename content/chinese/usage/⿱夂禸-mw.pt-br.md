@@ -22,6 +22,9 @@ O Manuscrito de Mawangdui escreve o mesmo caractere, com 夂 sobre 禸, em dois 
 
   ![Transcrito](/chinese/pict/⿱夂禸-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿱夂禸
+    * 夂: o pé que desce, o passo (o pé virado para baixo).
+    * 禸: a pegada do animal, as patas de trás (em 禽, 萬, 禹).
 * Outras transcrições do caractere do [[Hex41]]:
 
   ![biroco](/chinese/pict/⿱夂禸-mw-biroco-wbg.png) — biroco.com

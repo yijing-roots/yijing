@@ -14,6 +14,9 @@ No [[Hex48L4]] (井甃, "revestir o poço de tijolos"), onde o texto recebido te
 
   ![Transcrito](/chinese/pict/𣐹-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰木尗
+    * 木: a árvore, a madeira.
+    * 尗: a planta do feijão, com as raízes e as vagens embaixo; dá o som (shū, perto de 椒 jiāo).
 * 尗 é o componente de som de 叔 e de 椒; 𣐹 é uma forma de 椒 ("pimenteira").
 * O Manuscrito de Xangai tem [[⿰鼠膚-sh]] neste lugar, que os editores leem 扶.
 * 𣐹 existe no Unicode, mas nenhuma das fontes que usamos o desenha.

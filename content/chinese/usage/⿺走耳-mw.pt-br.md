@@ -14,6 +14,9 @@ No julgamento do [[Hex20]], onde o texto recebido tem 有孚顒若, o Manuscrito
 
   ![Transcrito](/chinese/pict/⿺走耳-mw-transcr-wbg.png) — [[Jicheng III]] \[p.39 do PDF]
 
+* **Composição:** ⿺走耳
+    * 走: a pessoa que corre, com os braços balançando (夭), sobre 止 (o pé).
+    * 耳: a orelha; dá o som (ěr).
 * O caractere não existe no Unicode. O mais próximo é 𧻃 (⿺走目), com 目 (olho) no lugar de 耳.
 * [[Edward - Classic of Changes]] deixa um quadrado em branco nesse ponto (觀盥而不尊有復□若): não identifica o caractere.
 * A transcrição de biroco usa uma imagem do mesmo desenho (走 + 耳).

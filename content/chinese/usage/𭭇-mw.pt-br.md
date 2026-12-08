@@ -14,6 +14,9 @@ No [[Hex45L6]] (齎咨涕洟, "suspiros e lamentos, lágrimas e ranho"), onde o 
 
   ![Transcrito](/chinese/pict/𭭇-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰朿欠
+    * 朿: o espinho, a árvore com pontas; dá o som (cì).
+    * 欠: a pessoa ajoelhada de boca aberta: "soprar, bocejar".
 * Na nota ([[Jicheng III]], p.32 do PDF, nota 5):
     * o texto de 王弼 tem 咨; o 《周易集解》 cita 荀爽 e 虞翻, e o 《古易音訓》 cita 陸希聲, com 資;
     * 于豪亮 (1984) diz que o caractere é a forma simplificada de um caractere que aparece nas receitas médicas de Mawangdui (《五十二病方》);

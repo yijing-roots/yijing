@@ -14,6 +14,9 @@ No [[Hex12L1]] (拔茅茹以其彙, "ao arrancar o capim, as raízes vêm juntas
 
   ![Transcrito](/chinese/pict/𦳢-mw-transcr-wbg.png) — forma padrão de 𦳢
 
+* **Composição:** ⿱艹胃
+    * 艹: as plantas.
+    * 胃: o estômago (em cima, a bolsa com o alimento dentro) e 月 (肉, a carne); dá o som (wèi).
 * Na nota, o Jicheng cita Zhang Zhenglang: "o texto de 王弼 tem 彙. O 《經典釋文·周易音義》 diz: '彙 se lê como 胃; o texto antigo escreve 𦳢'. A seda concorda com o 《易》 em escrita antiga" ([[Jicheng III]], p.16 do PDF, nota 2).
 * No [[Hex11L1]], a mesma frase aparece na seda com 胃 sem o 艹 (以亓胃).
 * 𦳢 existe no Unicode, mas nenhuma das fontes que usamos o desenha. O Manuscrito de Xangai não tem esse trecho.

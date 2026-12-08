@@ -14,6 +14,9 @@ No [[Hex37L3]] (家人嗃嗃, "na família, gritos severos"), onde o texto receb
 
   ![Transcrito](/chinese/pict/⿱⿲幺火幺大-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿱⿲幺火幺大
+    * Em cima, 火 (o fogo) entre dois 幺 (fios de seda torcidos).
+    * Embaixo, 大 (a pessoa de frente, de braços abertos).
 * Na nota, o Jicheng cita Zhang Zhenglang: "樊樊: o texto de 王弼 tem 嗃嗃. O 《釋文》 diz: 嗃嗃, segundo 鄭玄, é 'sofrer com o calor' (苦熱之意); 劉 escreve 熇熇. O caractere 樊 talvez seja uma escrita abreviada de 爍 ('brilhar, queimar'); 爍, 熇 e 嗃 têm som próximo e se usam um pelo outro" ([[Jicheng III]], p.41 do PDF, nota 2).
 * O nome ⿱⿲幺火幺大 só descreve a forma impressa; o caractere não existe no Unicode.
 * O Manuscrito de Xangai não tem esse trecho (as tiras do [[Hex37]] se perderam).

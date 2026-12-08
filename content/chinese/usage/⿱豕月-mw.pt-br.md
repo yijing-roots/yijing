@@ -14,6 +14,9 @@ No julgamento do [[Hex61]] (豚魚吉, "leitões e peixes: favorável"), onde o 
 
   ![Transcrito](/chinese/pict/⿱豕月-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿱豕月
+    * 豕: o porco, de pé, com a barriga e o rabo caído.
+    * 月 (肉): a carne (豚 é o leitão, 豕 com 肉).
 * 豚 é 月 (carne; aqui a forma de 肉) ao lado de 豕. No manuscrito os mesmos dois componentes estão um sobre o outro.
 * O nome ⿱豕月 só descreve a forma impressa; não o encontramos no Unicode.
 

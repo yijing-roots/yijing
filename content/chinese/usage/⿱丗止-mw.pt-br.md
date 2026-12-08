@@ -14,6 +14,9 @@ No [[Hex48L3]] (井渫不食, "o poço está limpo, mas ninguém bebe"), onde o 
 
   ![Transcrito](/chinese/pict/⿱丗止-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿱丗止
+    * 丗 (世): segundo muitos, três 十 ligados ("trinta anos", uma geração), ou os brotos de um galho; dá o som (shì, perto de 泄 xiè e 曳 yè).
+    * 止: o pé, o passo.
 * 世, 泄, 渫 e 枼 têm som próximo; 泄 é "deixar sair (a água)", e 渫 "limpar o poço, tirar o lodo".
 * O Manuscrito de Xangai tem 朻 neste lugar (e também no [[Hex48L6]], onde os outros textos têm 收).
 * O nome ⿱丗止 só descreve a forma impressa; não existe no Unicode.

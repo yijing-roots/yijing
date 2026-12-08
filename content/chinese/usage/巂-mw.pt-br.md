@@ -14,6 +14,10 @@ No julgamento do [[Hex29]] (有孚，維心亨, "há confiança; só o coração
 
   ![Transcrito](/chinese/pict/巂-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** 巂
+    * 屮 (em cima): o topete, a crista do pássaro.
+    * 隹: o pássaro.
+    * Embaixo, uma forma como 冏 (segundo o 說文, a parte que dá o som).
 * [[Edward - Classic of Changes]] transcreve:
 
   ![Shaughnessy](/chinese/pict/巂-mw-edward-wbg.png) — [[Edward - Classic of Changes]]

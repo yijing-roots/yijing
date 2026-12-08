@@ -14,6 +14,9 @@ No [[Hex59L4]] (渙其群, "dispersa o seu grupo"), onde o texto recebido tem �
 
   ![Transcrito](/chinese/pict/⿱尹羊-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿱尹羊
+    * 尹: a mão (又) que segura um bastão de comando: "governar".
+    * 羊: o carneiro, visto de frente, com os chifres.
 * 羣 é 君 (senhor) sobre 羊; 君 é 尹 com 口 (boca). Aqui falta o 口.
 * O Manuscrito de Xangai tem 羣 neste lugar.
 * O nome ⿱尹羊 só descreve a forma impressa; não o encontramos no Unicode.

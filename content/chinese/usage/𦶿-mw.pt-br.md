@@ -14,6 +14,9 @@ No [[Hex12L5]], onde o texto recebido tem 繫于苞桑 ("amarrado à amoreira fr
 
   ![Transcrito](/chinese/pict/𦶿-mw-transcr-wbg.png) — [[Jicheng III]] \[p.16 do PDF]
 
+* **Composição:** ⿱艹桑
+    * 艹: as plantas.
+    * 桑: a amoreira, a árvore (木) com as mãos (又) que colhem as folhas; dá o som (sāng).
 * A nota 〔四〕 de [[Jicheng III]] diz: "A transcrição original escreveu diretamente 桑. 范常喜 (2006) mostrou que se trata do 桑 'com 艸' — correto. Retirando o 艸 de cima e o 木 de baixo, o que resta no meio tem como característica três 又 (mãos) empilhados, e não dispostos em forma de 品 (dois embaixo, um em cima) ou de 品 invertido, como costuma ser a parte de cima de 桑 nos textos Qin-Han."
 * Na forma antiga (oráculos e bronzes), 桑 é o desenho de uma árvore com muitos galhos e folhas; as "mãos" (又) são a estilização das folhas (confirmado pelo [[CUHK Lexis]]: veja as formas antigas abaixo).
 * O mesmo verso usa 枹 (com 木) para 苞, e 擊 para 繫.

@@ -10,6 +10,9 @@ No [[Hex23L1]] (e [[Hex23L2]]), onde o texto recebido tem 蔑, no Manuscrito de 
 
 ## Fatos
 * [[Jicheng III]] imprime 蔕(幭—蔑) nas duas linhas: o caractere da seda é 蔕 (艹 sobre 帶), lido como 幭, e este como 蔑. Não há nota sobre ele ([[Jicheng III]], p.20 do PDF).
+* **Composição:** ⿱艹帶
+    * 艹: as plantas.
+    * 帶: o cinto, com os panos (巾) que pendem embaixo; dá o som (dài, perto de 蒂 dì).
 * A forma abaixo, com 戈 à direita (⿰苜戈), estava antes nesta página como a transcrição; não sabemos de que livro ela veio. Não é a forma impressa pelo [[Jicheng III]]:
     * ![Transcrito](/chinese/pict/蔕-mw-earlier-wbg.png)
 * [[Edward - Classic of Changes]] identifica esse caractere como ![Shaughnessy](/chinese/pict/蔕-mw-edward-wbg.png)

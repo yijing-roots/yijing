@@ -22,6 +22,9 @@ O Manuscrito de Mawangdui escreve 𢷺 (扌, a mão, ao lado de 賣) em dois lug
 
   ![Transcrito](/chinese/pict/𢷺-mw-transcr-wbg.png) ![Transcrito](/chinese/pict/𢷺-mw-transcr-2-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰扌賣
+    * 扌 (手): a mão.
+    * 賣: "vender": 出 (sair) sobre 買 ("comprar": 网, a rede, sobre 貝, a concha-moeda); dá o som.
 * Na seda do [[Hex04]], o caractere é escrito uma única vez, seguido do sinal de repetição (＝, 重文號, que indica que o caractere anterior deve ser lido duas vezes). O mesmo sinal aparece em 童＝蒙＝ (童蒙，童蒙) na mesma frase.
 * [[Edward - Classic of Changes]] transcreve o caractere do [[Hex04]] assim:
 

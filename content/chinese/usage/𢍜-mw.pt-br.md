@@ -14,6 +14,9 @@ No [[Hex29L4]] (樽酒簋貳, "um jarro de vinho, duas tigelas"), onde o texto r
 
   ![Transcrito](/chinese/pict/𢍜-mw-transcr-wbg.png) — forma padrão de 𢍜
 
+* **Composição:** ⿱酋廾
+    * 酋: o jarro de vinho (酉) com o vapor ou a bebida que transborda em cima (丷): o vinho velho, apurado.
+    * 廾: duas mãos que seguram e levantam (é o 尊 antigo: as mãos que oferecem o jarro de vinho).
 * Nas formas antigas, 尊 desenha duas mãos erguendo um jarro de vinho; no 尊 moderno, as duas mãos viraram uma só (寸). 𢍜 guarda as duas mãos (veja as formas antigas abaixo). 樽 é a forma posterior, com 木 (madeira).
 * No [[Shuowen Jiezi]], a entrada principal é 𢍜, e 尊 aparece como variante: "尊(𢍜)，酒器也。从酋，廾以奉之 … 尊，尊或从寸" ("vaso de vinho; de 酋, com 廾 que o oferece … 尊 é a variante com 寸").
 * A nota do Jicheng sobre esta linha trata dos caracteres seguintes (巧 lido como 簋, e o duvidoso 訹), não de 𢍜 ([[Jicheng III]], p.22 do PDF, nota 5).

@@ -14,6 +14,9 @@ No [[Hex30L3]], onde o texto recebido tem 缶 (um jarro de barro de boca estreit
 
   ![Transcrito](/chinese/pict/𭎘-mw-transcr-wbg.png) — [[Jicheng III]] \[p.34 do PDF]
 
+* **Composição:** ⿰土缶
+    * 土: a terra, o monte de terra.
+    * 缶: o pote de barro com tampa (o 缶 do texto recebido); dá o som (fǒu).
 * (Observação nossa sobre a foto) Na seda, o lado esquerdo é 土 (uma cruz sobre um traço de base), e o direito é 缶 (o traço inclinado e a cruz em cima, a "tigela" 凵 embaixo). A coluna em volta (不 鼔, este caractere, 而 歌 即):
 
 ![a coluna em volta](/chinese/pict/𭎘-mw-context-wbg.png)

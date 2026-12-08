@@ -14,6 +14,9 @@ No [[Hex26L3]] (曰閑輿衛, "pratica diariamente a condução do carro e a def
 
   ![Transcrito](/chinese/pict/⿲彳帀亍-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿲彳帀亍
+    * 彳 e 亍: as duas metades de 行, o cruzamento de caminhos.
+    * 帀 (no meio): "dar a volta" (o 帀 é o 之, o pé que anda, virado ao contrário).
 * Na foto que usamos, a seda está muito apagada neste ponto (é o penúltimo caractere da metade de cima da coluna 11), e não se distingue a forma; seguimos a leitura dos editores, que trabalharam com o original.
 * 衛 desenha 韋 (pés que andam em volta de um lugar) dentro de 行 (o cruzamento de caminhos): os que fazem a ronda.
 * O Manuscrito de Xangai tem, no mesmo lugar, 戏 (na nossa transcrição); o texto recebido tem 輿 no lugar de 車.

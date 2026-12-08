@@ -32,6 +32,9 @@ Onde o texto recebido tem 承 ("receber, sustentar, continuar"), o Manuscrito de
 
   ![Transcrito](/chinese/pict/𢪻-mw-transcr-wbg.png) — forma padrão de 𢪻
 
+* **Composição:** ⿱氶手
+    * 氶: a forma antiga de 丞: mãos que tiram uma pessoa de um buraco (levantar, socorrer).
+    * 手: a mão.
 * Na nota, o Jicheng explica ([[Jicheng III]], p.16 do PDF, nota 3):
     * a equipe de edição tinha escrito direto 承;
     * 𢪻 é uma variante de 拯 ("salvar, levantar"). O 《文字編》 (p.495) só registra, sob 拯, um exemplo (《合陰陽》, tira 103); mas todos os caracteres usados por 承 nos textos de Mawangdui são esse 拯 escrito em cima e embaixo (《文字編》 p.484, sob 承);

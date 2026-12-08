@@ -14,6 +14,9 @@ No [[Hex38L3]] (見輿曳，其牛掣, "vê o carro sendo arrastado, o seu boi d
 
   ![Transcrito](/chinese/pict/⿰言⿱世止-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰言⿱世止
+    * 言: a fala (a boca com o som que sai).
+    * 世 sobre 止: 世 (a geração, ou os brotos de um galho), que dá o som, sobre 止 (o pé).
 * Na nota, o Jicheng cita Zhang Zhenglang: o caractere é "com 言, e 世 dando o som", e pode ser lido como 曳 ("arrastar"); o 恝 anterior pode ser lido como 挈 (= 掣, "deter, puxar para trás"). O texto de 王弼 tem 見輿曳，其牛掣: os dois manuscritos usam palavras equivalentes, mas em posições trocadas, "provavelmente por um erro ao copiar". O 《釋文》 registra muitas variantes de 掣: 挈 (鄭玄: "os chifres do boi, os dois levantados"), 觢 (《說文》: "um chifre para cima, outro para baixo") e 契 (子夏) ([[Jicheng III]], p.37 do PDF, nota 3).
 * O Manuscrito de Xangai tem 遏 no lugar de 曳 e um trecho perdido depois de 牛.
 * O caractere não existe no Unicode; ⿰言⿱世止 descreve a forma impressa, e a foto confirma o 言 à esquerda.

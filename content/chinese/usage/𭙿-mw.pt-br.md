@@ -14,6 +14,9 @@ Onde o texto recebido tem 厲 ("perigo, aspereza"), o Manuscrito de Mawangdui es
 
   ![Transcrito](/chinese/pict/𭙿-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿸广萬
+    * 广: o abrigo, o teto apoiado numa parede.
+    * 萬: o escorpião (as pinças em cima, o corpo e a cauda embaixo); dá o som (wàn, perto de 厲 lì no chinês antigo).
 * 𭙿 existe no Unicode (U+2D67F, ⿸广萬), mas nenhuma das fontes que usamos o desenha.
 * O Manuscrito de Xangai escreve nesses lugares [[𥖣-sh]] (石 + 萬).
 

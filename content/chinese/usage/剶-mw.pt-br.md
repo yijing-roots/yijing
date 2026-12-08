@@ -14,6 +14,9 @@ No [[Hex23]], onde o texto recebido tem 剝 ("descascar, arrancar a casca"), o M
 
   ![Transcrito](/chinese/pict/剶-mw-transcr-wbg.png) — [[Jicheng III]] \[p.20 do PDF]
 
+* **Composição:** ⿰彖刂
+    * 彖: a cabeça do porco (彑) sobre 豕 (o porco): o javali; dá o som (tuàn).
+    * 刂 (刀): a faca.
 * No manuscrito, a parte esquerda tem 彑 (cabeça de porco) sobre 豕 (porco): é 彖, e não 彔.
 * 彖 e 彔 são quase iguais na escrita da época, e se confundem com frequência.
 * 彖 é também o nome do comentário 彖傳 (*tuàn zhuàn*), que explica os julgamentos dos hexagramas.

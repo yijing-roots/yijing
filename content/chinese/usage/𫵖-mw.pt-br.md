@@ -14,6 +14,9 @@ No [[Hex07L3]] e no [[Hex07L5]], onde o texto recebido tem 輿尸, o Manuscrito 
 
   ![Transcrito](/chinese/pict/𫵖-mw-transcr-wbg.png) — [[Jicheng III]] \[p.29 do PDF]
 
+* **Composição:** ⿸尸示
+    * 尸: a pessoa sentada, vista de lado (também o representante do morto no sacrifício).
+    * 示: o altar, a pedra das oferendas.
 * A nota 〔二〕 de [[Jicheng III]] cita 張政烺: "层 (= 𫵖): o texto de 王弼 tem 尸. O 《說文》 diz: 『尸，陳也』 (尸 = expor, dispor). 层 é formado por 尸 e 示, e deve ser uma variante de 尸. O 鄂君啟節 (credencial de bronze de Chu, séc. IV a.C.) escreve 『夏层之月』 (o mês 夏尸) e também escreve o caractere assim."
 * No Manuscrito de Xangai o caractere correspondente é outro, com 歹 (osso, morte) e 示 (), e 輿 é escrito com 止 () — ver [[Hex07L3]].
 * [[Edward - Classic of Changes]] também transcreve 层:

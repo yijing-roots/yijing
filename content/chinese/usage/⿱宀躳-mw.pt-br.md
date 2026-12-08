@@ -35,6 +35,9 @@ Em quatro linhas, onde o texto recebido tem 躬 ("o corpo, a si mesmo") ou 身 (
 * Nas três primeiras linhas, o [[Jicheng III]] imprime 穴 (caverna) sobre 身 e 巳, e explica o caractere como 竆 / 窮, lido como 躬:
     * [[Hex59L3]]: ![Transcrito](/chinese/pict/⿱宀躳-mw-transcr-wbg.png) — [[Jicheng III]]
     * [[Hex52L4]]: ![Transcrito](/chinese/pict/⿱宀躳-mw-transcr-2-wbg.png) — [[Jicheng III]]
+* **Composição:** ⿱宀躳
+    * 宀: o teto da casa.
+    * 躳: 身 (o corpo, a barriga) com 呂 (as vértebras da coluna): o corpo.
 * No [[Hex51L6]], o [[Jicheng III]] imprime 竆 (穴 sobre 躳) e o explica como 竆—窮—躬 (p.25 do PDF). Na seda, é a mesma forma das outras linhas. Até 2026-12-07, o nosso mw do [[Hex51L6]] escrevia 竆; agora aponta para esta página, como as outras três linhas.
 * [[Edward - Classic of Changes]] identifica o caractere como ⿰身宮: ![Shaughnessy](/chinese/pict/⿱宀躳-mw-edward-wbg.png)
 * O texto recebido tem 身 no [[Hex52L4]] e 躬 nas outras três linhas. O Manuscrito de Xangai tem 躳 no [[Hex04L3]] e no [[Hex59L3]].

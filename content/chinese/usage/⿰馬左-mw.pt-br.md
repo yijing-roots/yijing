@@ -14,6 +14,9 @@ No [[Hex45L3]] (萃如嗟如, "reunir-se, e suspirar"), onde o texto recebido te
 
   ![Transcrito](/chinese/pict/⿰馬左-mw-transcr-wbg.png) — [[Jicheng III]]
 
+* **Composição:** ⿰馬左
+    * 馬: o cavalo, com a crina, as patas e o rabo.
+    * 左: a mão esquerda (𠂇) com 工 (a ferramenta): "ajudar"; dá o som (zuǒ).
 * 嗟 tem 差 como componente fonético, e 差 contém 左; ⿰馬左 seria então lido pelo som. Segundo o [[CUHK Lexis]], o próprio 左 é a parte que dá o som de 差 (veja abaixo).
 * O Manuscrito de Xangai perdeu esta linha.
 * O nome ⿰馬左 só descreve a forma impressa; não existe no Unicode.
