@@ -15,6 +15,9 @@ No [[Hex43L4]] (聞言不信, "ouve as palavras, mas não acredita"), onde o tex
   ![Transcrito](/chinese/pict/𦖞-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * O 《說文》 registra 𦖞 como a forma "antiga" (古文) de 聞, com 昏 dando o som.
+* **Composição:** ⿰昏耳
+    * 昏: o sol (日) que desce sob uma pessoa (氏): o fim da tarde; dá o som.
+    * 耳: a orelha.
 * [[Unearthing the Changes]] também transcreve 𦖞. O Manuscrito de Mawangdui escreve 聞.
 * 𦖞 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 
@@ -29,6 +32,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos, 聞 desenha uma pessoa que cobre a boca com a mão e levanta a orelha para ouvir (segue 于省吾). Nos Reinos Combatentes surgem duas formas com som: 耳 com 昏 (a forma de Chu, igual à forma antiga do [[Shuowen Jiezi]]) e 耳 com 門 (a forma de Qin, a que ficou). O 門 de 聞 só dá o som.
     * 昏: nos ossos, o sol que desce, "o tempo escuro depois do pôr do sol" ("旦至于昏不雨", "da manhã ao anoitecer não choveu", 合集 29272). A partir do meio de Zhou do Oeste, 昏 e 聞 se trocam; nas tiras de Chu, 昏 sozinho é lido 聞 ("上士昏(聞)道", "o homem superior ouve o Dao", 老子 de 郭店).
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.109-110 do livro (p.113-114 do PDF), sobre o [[Hex43L4]] (聞言不信): os editores leem o 冬 seguinte como 聽 ("ouvir") e o texto recebido tem 信. 何琳儀 (2007-11): 不冬 = 不聽; 黃人二: 冬 = 聽; 丁四新 (2011-04): 冬 = 忡, "aflito"; os organizadores: 不終, "sem resultado": ouvir e não se mover, "entrar por um ouvido e sair pelo outro".
 
 ## Interpretações
 * (Editores, 《說文》) Forma antiga de 聞; 昏 dá o som.

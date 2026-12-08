@@ -15,6 +15,9 @@ No [[Hex43L3]] (壯于頄, "força nas maçãs do rosto"), onde o texto recebido
   ![Transcrito](/chinese/pict/⿱𦣻九-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * [[Unearthing the Changes]] transcreve 頄.
+* **Composição** (da foto): ⿱𦣻九
+    * 𦣻: a cabeça (a parte de cima de 頁, com o cabelo e o rosto).
+    * 九: um braço dobrado, ou um anzol; dá o som (qiú / jiǔ).
 * O Manuscrito de Mawangdui tem 頯 (lido 頄); 頄 tem 九 ao lado de 頁.
 * 𩑋 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 * O [[Shuowen Jiezi]] escreve 頁 justamente assim, 𦣻 (a cabeça) sobre 儿: "頁，頭也。从𦣻从儿。古文䭫首如此" ("頁 é a cabeça; de 𦣻 e 儿; é assim que a escrita antiga escreve o 'abaixar a cabeça' de 䭫首"). 𩑋 é a forma do selo do [[Shuowen Jiezi]] para 頁.
@@ -40,6 +43,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos e bronzes, 頁 é 卩 (uma pessoa ajoelhada) com 首 (a cabeça): o corpo pequeno faz a cabeça se destacar. O sentido original é "cabeça". 頁 e 首 eram o mesmo caractere, com e sem o corpo.
     * Nos ossos oraculares, 頁 é usado como "cabeça" ("豕頁", "cabeça de porco", 合集 15684) e em "五子叩頁" ("cinco meninos batem a cabeça [no chão]", 合集 22215). Nos bronzes, aparece em "拜手頁手" (卯簋蓋), em lugar do costumeiro "拜手䭫首" (o ritual de se ajoelhar e tocar o chão com a cabeça).
     * Nas formas dos Reinos Combatentes, o cabelo sobre a cabeça muitas vezes virou 止; o selo tirou o cabelo.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.108 do livro (p.112 do PDF): os editores leem 頄 ("a maçã do rosto"; Mawangdui 頯); 藏 = 藏 ou, como no texto recebido, 壯. Nenhum estudioso discute a forma.
 
 ## Interpretações
 * (Editores) Usado por 頄.

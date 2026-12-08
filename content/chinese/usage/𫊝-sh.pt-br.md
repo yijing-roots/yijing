@@ -31,6 +31,9 @@ Onde o texto recebido tem 號 ("gritar, clamar"), o Manuscrito de Xangai escreve
   ![Transcrito](/chinese/pict/𫊝-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota, explicam ([[Shangbo III]], p.192 do PDF): é o caractere 唬. O 《說文》 (口部) diz: "唬 é o rugido do tigre; de 口 e 虎". 段玉裁 comenta: "唬 se lê como 呼, ..., de 虎 e 口, e 虎 também dá o som". O 《說文通訓定聲》 diz: "usado por empréstimo por 號". Outros o analisam como 口 com 號 abreviado, e não 口 com 虎; e ele se usa por 呼, 乎 e 號. 啻𫊝 seria "susto e grito".
+* **Composição:** ⿸虍口
+    * 虍: a cabeça do tigre, com a boca aberta e as listras.
+    * 口: a boca: o rugido.
 * Na nota da tira 39, sobre o [[Hex43L6]]: "忘𫊝, ou se lê 無號" ([[Shangbo III]], p.193 do PDF).
 * No [[Hex59L5]] e no [[Hex43L6]], [[Unearthing the Changes]] escreve este caractere com um caractere próprio, da área de uso privado do Unicode: U+EA9C ([[]]); no [[Hex43L2]] transcreve 唬.
 * O Manuscrito de Mawangdui escreve 號 nos quatro lugares.
@@ -48,6 +51,16 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 唬 é 口 com 虎 (que também dá o som): o rugido do tigre. **Nos Reinos Combatentes, o 口 muitas vezes passa para baixo do tigre**, como na tira. Nos bronzes e nas tiras de 上博, 唬 é usado pela partícula 乎.
     * O [[Shuowen Jiezi]] dá a forma 虎 + 口 como forma antiga de 虐; a inscrição de Qin 《詛楚文》 também escreve 虐 assim. 虐, nos ossos, é o tigre que agarra uma pessoa para devorá-la; daí "cruel" e "desgraça".
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.107 e 110 do livro (p.111 e 114 do PDF):
+
+* Os editores: 𫊝 é 唬, "o rugido do tigre"; o 說文通訓定聲 diz que se empresta por 號 ("gritar"); ou 口 com 號 abreviado; troca-se com 乎 e 呼. No [[Hex43L6]]: 無號, avisar com um grito.
+* 李銳 (2004-04-18): tem 虎 abreviado dando o som; lido 號.
+* 劉樂賢 (2006-11): nas tiras de Chu, 𫊝 é dois caracteres diferentes: um se lê 乎 (呼), o outro 號 (e também 虐).
+* 李銳 (2008-03): os sons de 乎 e de 號 podiam se trocar.
+* 李零 (2006-04): 𫊝 é usado uma vez por 號 e outra por 虐; às vezes também por 乎.
+* Os organizadores: pode ser lido 乎 / 呼 ou 號; remetem ao 容成氏 (vol. 2, tira 37).
 
 ## Interpretações
 * (Editores) Forma de 唬, usada por 號.

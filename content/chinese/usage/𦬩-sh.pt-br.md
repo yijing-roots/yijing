@@ -15,6 +15,9 @@ No [[Hex43L5]] (莧陸夬夬, "o 莧 e o 陸, arrancados com decisão"), onde o 
   ![Transcrito](/chinese/pict/𦬩-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na nota, explicam ([[Shangbo III]], p.193 do PDF): 𦬩 é o mesmo que 𡴆 (屮 sobre 六). O 《說文》 (屮部) diz: "𡴆 é o cogumelo 菌𡴆, um fungo da terra que nasce em touceiras nos campos; de 屮 (broto), com o som de 六". 徐鍇 comenta: "o 屮 desenha três cogumelos que nascem juntos. O 《易》, no hexagrama 夬, diz 莧陸夬夬: 陸 é esse 𡴆; ele e o 莧 são coisas tenras e frágeis".
+* **Composição:** ⿱艹六
+    * 艹: as plantas.
+    * 六: segundo muitos, o desenho de uma cabana ou de um cogumelo (o 𡴆 do 說文); dá o som (lù).
 * [[Unearthing the Changes]] também transcreve 𦬩. O Manuscrito de Mawangdui escreve [[⿱勒灬-mw]].
 * 𦬩 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 
@@ -28,6 +31,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos e bronzes mais antigos, 六 tem a mesma forma de 入 ("entrar"); talvez fossem um só caractere, e 六 tenha ganho dois traços para se distinguir quando foi emprestado para o número (segue 郭沫若, 李孝定, 丁山). Outra opinião: 六 desenha uma cabana, e seria a forma original de 廬 (segue 劉興隆). 裘錫圭 sugere que seja um antigo sinal de contar.
     * O [[Shuowen Jiezi]] explica 六 pelo Yijing: "《易》之數，陰變於六，正於八" ("o número do Yi: o yin muda no seis e se firma no oito"); o [[CUHK Lexis]] diz que isso não é o sentido original.
     * Nos bronzes, "西六𠂤" são os "seis exércitos do oeste" de Zhou.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.110 do livro (p.114 do PDF): os editores: o mesmo que 𡴆, "o cogumelo da terra" (菌𡴆), que como o 莧 (o amaranto) é uma planta macia; Mawangdui tem uma forma com 勒. 丁四新 (2011-04): 中行 é uma frase à parte.
 
 ## Interpretações
 * (Editores, 徐鍇) 陸 é 𡴆, um cogumelo; com o 莧 (o amaranto), são plantas tenras, fáceis de arrancar.
