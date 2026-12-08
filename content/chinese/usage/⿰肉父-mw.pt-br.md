@@ -37,23 +37,23 @@ O Manuscrito de Mawangdui escreve este caractere (肉 "carne" + 父) em duas lin
 * Esta página juntou, em 2026-12-07, as antigas páginas ⿰月父-mw ([[Hex31L6]]) e ⿰肉父-mw ([[Hex52L5]]).
 
 ### Identificação
-Na seda, é possível facilmente identificar o componente direito como 父:
+O componente da direita é claramente 父 na seda; compare com a evolução do caractere:
 
 ![evolução do caractere](/chinese/pict/父-evolution-source-dong-chinese-wbg.png)
 ::: figcaption
 evolução do caractere 父 [^dong-chinese.com](https://www.dong-chinese.com/wiki/%E7%88%B6)
 :::
 
-Além da comparação visual, 父 (o componente fonético) é um empréstimo fonético perfeito para 輔.
+父 (fù) também tem som muito próximo de 輔 (fǔ): é um bom empréstimo pelo som.
 
-O caractere da esquerda parece ser 月 (lua):
+O componente da esquerda tem a forma de 月 (lua):
 
 ![evolução do caractere](/chinese/pict/月-evolution-source-dong-chinese-wbg.png)
 ::: figcaption
 evolução do caractere 月 [^dong-chinese.com](https://www.dong-chinese.com/wiki/%E6%9C%88)
 :::
 
-No entanto, em escrita clerical Han, o caractere 肉 (carne) também tem uma forma muito parecida. Principalmente quando é utilizado como um componente:
+Mas 肉 (carne), sobretudo como componente, chega à mesma forma na escrita clerical Han:
 
 ![evolução do caractere](/chinese/pict/肉-evolution-source-dong-chinese-wbg.png)
 ::: figcaption
@@ -65,7 +65,7 @@ evolução do caractere 肉 [^dong-chinese.com](https://www.dong-chinese.com/wik
 evolução do caractere 肉 [^zi.tools](https://zi.tools/zi/%E8%82%89)
 :::
 
-Por se tratar do [[Hex52]], e todas as linhas mencionam o corpo, acredito que esse caractere seja portanto ⿰肉父.
+Como mostra a comparação acima, nesta seda os dois já são iguais. A forma não decide; o sentido, sim: o caractere aparece no [[Hex31L6]] e no [[Hex52L5]], e nos dois hexagramas cada linha fala de uma parte do corpo. Por isso lemos o componente como 肉 (carne) e chamamos o caractere de ⿰肉父 (conclusão do autor do projeto).
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -86,4 +86,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Jicheng) Usado por 輔, pelo som (父 dá o som de 甫 e de 輔).
 * ([[CUHK Lexis]]) O 輔 do texto recebido era originalmente uma peça do carro (as varas que reforçam as rodas); o sentido "maxilar" vem da imagem do que sustenta.
 * *(Interpretação nossa, a verificar)* Os dois manuscritos escolhem um classificador do corpo: 肉 (carne) em Mawangdui, 頁 (cabeça) em Xangai, enquanto o texto recebido usa 輔, com 車 (carro). Nos manuscritos, a palavra fica escrita com o corpo, o que combina com as duas linhas: o [[Hex31]] e o [[Hex52]] sobem pelo corpo, linha a linha (do pé até a boca).
-* *(Interpretação nossa)* O [[Shuowen Jiezi]] identifica 父 como pais/mestres que lideram e ensinam. É composto por duas partes, uma delas contendo um bastão. Essa visão é muito poética como uma substituição de 輔 (mandíbula) - representaria assim a parte do corpo que lidera e ensina.
+* *(Interpretação nossa, do autor do projeto)* O [[Shuowen Jiezi]] explica 父 assim: "矩也。家長率教者。从又舉杖" ("é a regra: o chefe da família, que conduz e ensina; vem da mão (又) que ergue um bastão"). Lido assim, o 父 do maxilar seria a parte do corpo que conduz e ensina: a boca que fala, sustentada pelo maxilar.

@@ -34,5 +34,13 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ## Interpretações
 * (Editores, com dúvida) É 敓 = 奪, "arrancar": "ninguém consegue arrancá-lo", o que coincide com o 奪 de Mawangdui.
 * (Texto recebido) 說 = 脫, "soltar, desatar".
+* (Artigo "上海博物館藏楚竹書《周易》字詞札記", no 簡帛網; referência trazida pelo autor do projeto) O caractere tem 八 e 犮, os dois indicando o som, e deve ser lido 拔, "arrancar": no [[Shuowen Jiezi]], 犮 tem 犬 (o cão), mas aqui tem 又 (a mão), de onde o sentido de arrancar; 八 é um segundo indicador de som. A frase seria "amarra-se com o couro do boi amarelo, e ninguém consegue arrancá-lo". O artigo recusa a leitura dos editores (敚) e a de 楊澤生 (判), e nota que o 奪 de Mawangdui e o 說 (脫) do texto recebido têm sentidos próximos. O texto original e a tradução:
+
+  > 「[⿱八犮]字整理者疑讀爲『敚』，楊澤生釋作『判』，均非。「[⿱八犮]」字從八從犮皆聲，當釋作『拔』。《說文》「犮」字從犬，訓爲犬走貌，此字從「又」，蓋取『拔』義，「八」則疊加聲符。「縶用黃牛之革，莫之勝拔」，謂以黃牛革系物，牢固莫能拔移也。馬王堆帛本作『奪』，今本作『說（脫解也）』，意義皆相近。
+  > ^[上海博物館藏楚竹書《周易》字詞札記](http://m.bsm.org.cn/?chujian/4951.html)
+
+  Tradução:
+  > "Quanto ao caractere [⿱八犮], o editor (濮茅左) suspeita que seja lido como 敚; Yang Zesheng o lê como 判 — ambos estão errados. O caractere [⿱八犮] é composto de 八 + 犮, ambos servindo como elementos fonéticos, e deve ser lido como 拔 (arrancar). No Shuowen, 犮 é composto de 犬 e significa 'o andar do cão'; este caractere [do manuscrito] usa 又 [mão], tomando o sentido de 'arrancar', enquanto 八 é um reforço fonético sobreposto. '縶用黃牛之革，莫之勝拔' significa: 'amarrar com couro de boi, de modo tão firme que ninguém consegue arrancá-lo'. O texto de Mawangdui usa 奪, o texto recebido usa 說 (=脫, soltar); os sentidos são todos próximos."
+
 * ([[Shuowen Jiezi]], 段玉裁) 奪 é, na origem, "deixar escapar, perder"; o sentido "tomar à força" era o de 敓. As duas leituras ("soltar" e "arrancar") já convivem no próprio 奪.
 * *(Interpretação nossa, a verificar)* 犮 é tradicionalmente lido como um cão com uma marca na perna (um cão amarrado ou que corre); com os dois traços em cima, poderia ser algo que se solta, que escapa. É só uma possibilidade visual; o caractere ainda precisa ser comparado com outras formas de Chu.

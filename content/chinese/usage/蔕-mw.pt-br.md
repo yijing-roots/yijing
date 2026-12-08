@@ -16,7 +16,9 @@ No [[Hex23L1]] (e [[Hex23L2]]), onde o texto recebido tem 蔑, no Manuscrito de 
 * Nosso mw mostrava 蔑; agora mostra 蔕, a forma do [[Jicheng III]]. Até 2026-12-07, esta página se chamava 蔑-mw.
 
 ### Identificação
-Essa versão parece ser uma variação do próprio caractere 蔑, tomando a forma ⿰苜戈. O componente da esquerda tem três partes - acima, o que pode ser 屮 representando a sombrancelha (em caracteres mais modernos, a sombrancelha foi corrompida para 艹). No meio, 目 (olho), e abaixo pode ser a decoração inferior do olho / parte do 戍 (a pessoa).
+O autor do projeto tinha lido a forma ⿰苜戈 (acima) como uma variante do próprio 蔑. À esquerda, três partes: em cima talvez 屮, as sobrancelhas (que nos caracteres modernos viraram 艹); no meio 目 (o olho); embaixo, a parte de baixo do olho, ou da pessoa de 戍. À direita, 戈. Essa leitura combina com o 蔑 dos ossos: a pessoa de olho grande e a alabarda. A forma de [[Edward - Classic of Changes]] também tem 戈 à direita.
+
+O [[Jicheng III]] imprime outra coisa: 蔕 (艹 sobre 帶), sem 戈. Na foto, a tinta está borrada: há um traço que sai para a direita no alto, mas não se vê com clareza um 戈. As duas leituras ficam abertas: ⿰苜戈 / a forma de Shaughnessy (uma variante de 蔑, com 戈) e 蔕 (Jicheng, usado pelo som). Nosso mw segue o [[Jicheng III]].
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

@@ -291,6 +291,14 @@ Things learned while working that are not obvious from the files:
 
 ## Pending review by the user
 Decisions and uncertain points that the user has not reviewed yet (newest first). Remove an item once the user has reviewed it.
+* The user's older pages were revised (2026-12-08), as the user allowed; their conclusions are kept and marked as theirs:
+    * ⿰肉父-mw: Identificação tightened (the silk comparison already shows 月 = 肉; the conclusion now names both Hex31 and Hex52). The 說文 explanation of 父 is quoted exactly.
+    * 蔕-mw: Identificação now says which form it describes (the ⿰苜戈 of unknown source). Shaughnessy's form also has 戈. Both readings are left open; mw follows Jicheng.
+    * 無: corrected. The loan "not, without" begins in Western Zhou bronzes (萬年無疆), not after the Western Zhou. The 說文 gloss of 𣞤 is 豐也 ("abundance"), not 法也; 𡘲 is not "law". 亡 means "to lose", not "to destroy". The broken sentence was completed and the 段注 explained.
+    * 需: corrected. 而 is attested from early Western Zhou bronzes (大盂鼎) and 需 from Shang bronzes. The Shanghai title of Hex05 is ⿰子而, so the guess that 需 was not the original title was withdrawn (the page says so). The CUHK explanation of 需 and Lin Yiguang's 需 = 濡 were added.
+    * 蒙: rewritten with sources (說文 王女, 爾雅 / 郭璞 女蘿, CUHK). The unsourced "original sense (Shang-Zhou)" was dropped: the earliest 蒙 in CUHK is Warring States.
+    * ⿱八犮 (the user's page with the 簡帛網 article reading 拔): merged into ⿱丷犮-sh, under Interpretações, with the user's quote and translation.
+    * 悔-mw: added a link to 𢘓-sh (Shanghai's 母 over 心).
 * Systematic check of every sh2 value against the 上博 editors' print (2026-12-08, Hex18-64; Hex04-17 had been re-checked before). No transcription errors were found, but nine sh2 values still held Shaughnessy's Private Use Area characters, which the terminal does not show. They now link new usage pages, with photo, editors' print, the editors' note, Formas antigas, and an svg (ours, or Shaughnessy's when the form is the same):
     * ⿱穴𬐘-sh (寧, Hex08) and 𨒥-sh (後, Hex08 and Hex18). U+EA74 is 𨒥 (辶 + 幺 + 夂, the 說文 古文 of 後), not 逡: the photos show the 幺 clearly.
     * ⿱冬心-sh (終, Hex15). Unicode has 㤏 (心 beside 冬), not this form.
