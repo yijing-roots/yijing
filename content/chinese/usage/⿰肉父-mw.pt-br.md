@@ -1,20 +1,40 @@
 ---
 title: ⿰肉父 por 輔 (manuscrito de Mawangdui)
 ---
-No [[Hex52L5]] (艮其輔 no texto recebido), no Manuscrito de Mawangdui, vê-se:
+O Manuscrito de Mawangdui escreve este caractere (肉 "carne" + 父) em duas linhas, onde o texto recebido tem 輔 ("mandíbula"):
+
+* No [[Hex52L5]] (艮其輔 no texto recebido):
 
 ![Manuscrito](/chinese/pict/⿰肉父-mw-original-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[p.15 do PDF, coluna 10下, após 六五根亓]
 :::
 
+* No [[Hex31L6]] (咸其輔頰舌, "a influência chega às mandíbulas, às bochechas e à língua"):
+
+![Manuscrito](/chinese/pict/⿰肉父-mw-original-2-wbg.png)
+::: figcaption
+[[Zhang Zhenglang]] \[p.21 do PDF, coluna 61下, após 尚六欽亓]
+:::
+
 ## Fatos
-* [[Jicheng III]] transcreve como ⿰月父 e lê 輔 (肞(輔) na impressão: a forma impressa é 月 com 父):
-    * ![Transcrito](/chinese/pict/⿰肉父-mw-transcr-wbg.png) — [[Jicheng III]]
-* À esquerda, 月 é normalmente a forma de 肉 (carne) como componente, igual a 月 (lua) na escrita clerical e na moderna (veja [[⿰月父-mw]]): 肝, 肺, 腹, 股. Os nomes ⿰月父 e ⿰肉父 descrevem então o mesmo caractere. Nesta seda, até o 肉 escrito sozinho ([[Hex21L3]]) tem o mesmo desenho que o 月 "lua" ([[Hex61L4]]): veja a comparação em [[⿰月父-mw]].
+* [[Jicheng III]] transcreve as duas como ⿰月父 e lê 輔:
+    * [[Hex52L5]]: ![Transcrito](/chinese/pict/⿰肉父-mw-transcr-wbg.png) — [[Jicheng III]]
+    * [[Hex31L6]]: ![Transcrito](/chinese/pict/⿰肉父-mw-transcr-2-wbg.png) — [[Jicheng III]]
+* À esquerda, 月 é normalmente a forma de 肉 (carne) como componente, nos caracteres de partes do corpo (肝 fígado, 肺 pulmão, 腹 barriga, 股 coxa). Os nomes ⿰月父 e ⿰肉父 descrevem então o mesmo caractere.
+* 月 (lua) e 肉 (carne) eram desenhos diferentes nos ossos e bronzes (a lua crescente; um pedaço de carne com fibras), mas como componente à esquerda 肉 foi se achatando até ficar igual a 月 na escrita clerical e na escrita moderna. Por isso o Unicode não os separa, e o [[Jicheng III]] imprime 月.
+* Comparação na própria seda (fotos do [[Zhang Zhenglang]], todas do mesmo manuscrito):
+    * 月 "lua" ([[Hex61L4]], 月既朢, p.25 do PDF, coluna 88下): ![lua na seda](/chinese/pict/⿰肉父-mw-cmp-yue-wbg.png)
+    * 肉 "carne", sozinho ([[Hex21L3]], 腊肉, p.22 do PDF, coluna 79上): ![carne na seda](/chinese/pict/⿰肉父-mw-cmp-rou-wbg.png)
+    * 腊 "carne seca", com a carne à esquerda (mesma coluna, logo antes): ![carne seca na seda](/chinese/pict/⿰肉父-mw-cmp-la-wbg.png)
+    * 股 "coxa" ([[Hex31L5]], p.21 do PDF, coluna 61下, a mesma coluna do caractere do [[Hex31L6]]): ![coxa na seda](/chinese/pict/⿰肉父-mw-cmp-gu-wbg.png)
+    * Nesta seda, **o 肉 escrito sozinho tem o mesmo desenho que o 月 "lua"**: a moldura com dois traços horizontais dentro. Como componente à esquerda (腊, 股 e este caractere, nas duas linhas), a mesma forma fica estreita e alta. Na resolução das fotos (cerca de 300 dpi), não se vê nenhum traço que separe "lua" de "carne", nem sozinhos nem como componentes. O escriba, portanto, não distingue os dois pelo desenho: a leitura "carne" vem do sentido (partes do corpo), não da forma.
 * [[Edward - Classic of Changes]] identifica esse caractere como ⿰月父: ![Shaughnessy](/chinese/pict/⿰肉父-mw-edward-wbg.png).
-* Esse caractere substitui o 輔 da versão recebida.
-* É a mesma forma do [[Hex31L6]] (咸其輔), onde o [[Jicheng III]] também imprime ⿰月父 e lê 輔: veja [[⿰月父-mw]]. Nosso mw do [[Hex52L5]] tinha 肞 (U+809E), que é outro caractere (月 com 叉/义, segundo o [[Zi Tools]]); foi trocado pelo link para esta página.
+* O Jicheng não traz nota sobre este caractere. No [[Hex31L6]], a nota da linha trata do caractere seguinte, 陜 (lido 頰), que a equipe de edição tinha impresso por engano como 陝 ([[Jicheng III]], p.32 do PDF, nota 5).
+* 父 é o componente fonético de 甫, que por sua vez é o fonético de 輔.
+* O Manuscrito de Xangai escreve o lugar do [[Hex31L6]] com [[⿰父頁-sh]], 父 ao lado de 頁 (cabeça): os dois manuscritos usam 父 para o som, e mudam só a parte que indica o sentido. No [[Hex52L5]], Xangai escreve 頰 ("bochecha") no lugar de 輔.
+* O caractere não existe no Unicode. Nosso mw do [[Hex52L5]] tinha 肞 (U+809E), que parece com ele mas é outro caractere (月 com 叉/义, segundo o [[Zi Tools]]); foi trocado pelo link para esta página.
+* Esta página juntou, em 2026-12-07, as antigas páginas ⿰月父-mw ([[Hex31L6]]) e ⿰肉父-mw ([[Hex52L5]]).
 
 ### Identificação
 Na seda, é possível facilmente identificar o componente direito como 父:
@@ -48,8 +68,22 @@ evolução do caractere 肉 [^zi.tools](https://zi.tools/zi/%E8%82%89)
 Por se tratar do [[Hex52]], e todas as linhas mencionam o corpo, acredito que esse caractere seja portanto ⿰肉父.
 
 ### Formas antigas
-Veja [[⿰月父-mw]], com as formas antigas de 父, 甫 e 輔 e a explicação do [[CUHK Lexis]] (輔 eram originalmente as varas presas por fora das rodas do carro, para aguentar a carga).
+Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
+
+* ⿰肉父 (⿰月父): o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. Veja também [[⿰父頁-sh]].
+* 父:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma mão que segura um objeto: ![ossos oraculares](/chinese/pict/hist/父-184_3_2-wbg.png) — [[Zi Tools]] 184_3_2.
+* 甫:
+    * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): ![bronze](/chinese/pict/hist/甫-403_0_1-wbg.png) — [[Zi Tools]] 403_0_1.
+* 輔:
+    * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), 車 com 甫: ![bronze](/chinese/pict/hist/輔-1998_2_0-wbg.png) — [[Zi Tools]] 1998_2_0.
+* Segundo o [[CUHK Lexis]]:
+    * 父 é a mão (又) que segura algo, talvez um machado de pedra: o homem adulto que trabalha, o pai. O que a mão segura é discutido: um bastão de ensinar (o [[Shuowen Jiezi]]), uma tocha (羅振玉), um machado, sendo 父 a forma original de 斧 (郭沫若).
+    * 甫 é 田 (o campo) com 屮 (o broto): a horta (a forma original de 圃, segue 羅振玉). **Nos bronzes mais tardios, 甫 passa a ser escrito com 用 e 父, que dá o som.**
+    * **輔 é 車 (o carro) com 甫 dando o som: as duas varas presas por fora das rodas para aguentar a carga** (segue o 漢語大字典); daí "ajudar, sustentar". 《詩經》: "其車既載，乃棄爾輔" ("o carro já está carregado, e você joga fora os seus 輔").
 
 ## Interpretações
 * (Jicheng) Usado por 輔, pelo som (父 dá o som de 甫 e de 輔).
+* ([[CUHK Lexis]]) O 輔 do texto recebido era originalmente uma peça do carro (as varas que reforçam as rodas); o sentido "maxilar" vem da imagem do que sustenta.
+* *(Interpretação nossa, a verificar)* Os dois manuscritos escolhem um classificador do corpo: 肉 (carne) em Mawangdui, 頁 (cabeça) em Xangai, enquanto o texto recebido usa 輔, com 車 (carro). Nos manuscritos, a palavra fica escrita com o corpo, o que combina com as duas linhas: o [[Hex31]] e o [[Hex52]] sobem pelo corpo, linha a linha (do pé até a boca).
 * *(Interpretação nossa)* O [[Shuowen Jiezi]] identifica 父 como pais/mestres que lideram e ensinam. É composto por duas partes, uma delas contendo um bastão. Essa visão é muito poética como uma substituição de 輔 (mandíbula) - representaria assim a parte do corpo que lidera e ensina.

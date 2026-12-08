@@ -15,12 +15,12 @@ No [[Hex31L6]] (咸其輔頰舌, "sentir nas bochechas, nas maçãs do rosto e n
   ![Transcrito](/chinese/pict/⿰父頁-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na mesma linha, os editores leem 夾 como 頰 ("bochecha") e 䏦 como 舌 ("língua"). A nota da tira conta 14 caracteres.
-* O caractere não existe no Unicode. Mawangdui escreve [[⿰月父-mw]] (肉 + 父), e o texto recebido 輔.
+* O caractere não existe no Unicode. Mawangdui escreve [[⿰肉父-mw]] (肉 + 父), e o texto recebido 輔.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
-* ⿰父頁: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. Veja também [[⿰月父-mw]].
+* ⿰父頁: o [[Zi Tools]] não tem esta forma, e o [[CUHK Lexis]] não a tem. Veja também [[⿰肉父-mw]].
 * 父:
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma mão que segura um objeto: ![ossos oraculares](/chinese/pict/hist/父-184_3_2-wbg.png) — [[Zi Tools]] 184_3_2.
 * 頁:
