@@ -769,8 +769,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex49L3]]
     * Shaughnessy: 九晶征凶革言晶就又孚
-    * Nosso: 九晶征凶革言晶敦又孚
-    * Diferenças: 就 → 敦
+    * Nosso: 九晶征凶革言晶[[𫿀-sh]]又孚
+    * Diferenças: 就 → [[𫿀-sh]]
 
 ## [[Hex52]]
 
