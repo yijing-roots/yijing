@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：敦艮，吉。
     sh: |
-      上九艮吉 [[sh-outer-black]]
+      上九[[𦎫-sh]]艮吉 [[sh-outer-black]]
     mw: 尚九敦根吉
     sh2: 上九[[𦎫-sh]]艮吉[[sh-outer-black]]
 tuanzhuan: # commentary

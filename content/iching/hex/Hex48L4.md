@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六四：井甃，无咎。
     sh: |
-      六四汬亡咎
+      六四汬[[⿰鼠膚-sh]]亡咎
     mw: 六四丼[[𣐹-mw]]无咎乚
     sh2: 六四汬[[⿰鼠膚-sh]]亡咎
 tuanzhuan: # commentary

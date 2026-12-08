@@ -26,7 +26,7 @@ zhouyi: # judgement
       渙：亨。
       王假有廟，利涉大川，利貞。
     sh: |
-       [[sh-solid-red-inner-black]] 鄉王叚于𥝢見大人𥝢涉大川
+      [[⿱⿰睿爰廾-sh]] [[sh-solid-red-inner-black]] 鄉王叚于[[𫳝-sh]]𥝢見大人𥝢涉大川
     mw: 渙亨王叚于廟利涉大川乚利貞乚
     sh2: |
       [[⿱⿰睿爰廾-sh]][[sh-solid-red-inner-black]]卿王叚于[[𫳝-sh]]利見大人利涉大川

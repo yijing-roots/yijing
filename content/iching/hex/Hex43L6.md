@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：无號，終有凶。
     sh: |
-      上六忘中又凶 [[sh-outer-red]]
+      上六忘[[𫊝-sh]]中又凶 [[sh-outer-red]]
     mw: 尚六无號冬有兇
     sh2: 上六忘[[𫊝-sh]]中又凶[[sh-outer-red]]
 tuanzhuan: # commentary
