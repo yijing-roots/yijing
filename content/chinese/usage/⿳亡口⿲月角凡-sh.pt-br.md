@@ -25,6 +25,10 @@ No [[Hex44L1]] (羸豕孚蹢躅, "o porco magro/preso fica inquieto"), onde o te
 * [[Unearthing the Changes]] transcreve 羸. O Manuscrito de Mawangdui também tem 羸.
 * O nome ⿳亡口⿲月角凡 só descreve a forma impressa; não existe no Unicode.
 
+* O [[Shangbo Duben III]], no [[Hex56L1]], acrescenta um ＝ na transcrição (遊羸＝), mas a sua cópia à mão (摹字, de 季旭昇) não tem a marca: termina no próprio caractere, como a foto. O ＝ é uma restauração dos editores do livro, pelo texto recebido (瑣瑣):
+
+  ![Cópia à mão, Hex56L1](/chinese/pict/⿳亡口⿲月角凡-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.295 do livro, tira 53]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 

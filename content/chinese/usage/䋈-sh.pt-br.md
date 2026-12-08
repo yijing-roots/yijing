@@ -21,6 +21,10 @@ No [[Hex63L4]] (繻有衣袽, "a seda fina tem trapos"), onde o texto recebido t
     * 糸: o fio de seda torcido.
 * O Manuscrito de Mawangdui tem 茹; o texto recebido, 袽.
 
+* O [[Shangbo Duben III]] transcreve como os editores (奴 sobre 糸), mas a cópia à mão (摹字, de 季旭昇) põe 糸 à esquerda e a outra parte à direita, lado a lado, como a foto (nossa observação, 2026-12-08). A parte direita, na cópia e na foto, tem em cima um pequeno traço cruzado e embaixo uma curva cruzada, como o 女 das tiras de Chu; não se vê claramente um 又 separado:
+
+  ![Cópia à mão](/chinese/pict/䋈-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.292 do livro, tira 57]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
@@ -34,6 +38,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.145-146 do livro (p.149-150 do PDF), sobre o [[Hex63L4]] (繻有衣袽，終日戒): os editores: 需 é "precisar", ou lido 濡 ("molhado") ou, como no texto recebido, 繻 ("a seda fina", daí "as roupas rasgadas"); Mawangdui tem 襦. 䋈: o 說文 e o 玉篇 (veja acima); Mawangdui 茹, o texto recebido 袽. Nenhum estudioso discute a forma.
+
+Segundo o [[Shangbo Duben III]], p.168:
+
+* Os editores: talvez o mesmo que 袽 ("trapos, roupa velha").
+* 陳惠玲: o texto recebido tem 袽 ("a roupa velha com que se tapa o furo do barco"); 䋈 e 袽 têm a mesma rima e iniciais que se confundiam na época antiga, por isso se trocam pelo som.
 
 ## Interpretações
 * (Editores) 䋈 = 袽: trapo, estopa, usada para tapar furos no barco.

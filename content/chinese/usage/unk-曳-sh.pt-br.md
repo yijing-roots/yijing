@@ -25,6 +25,10 @@ No [[Hex64L2]] (曳其輪, "puxa as suas rodas"), onde o texto recebido tem 曳 
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB16 ([[]]).
 * Na foto, a parte de baixo tem traços curtos que lembram 氺 ou 糸; a parte de cima está gasta.
 
+* O [[Shangbo Duben III]] mantém na transcrição a forma dos editores (厂 sobre 泉, como 厡); a cópia à mão (摹字, de 季旭昇) tem uma linha que cobre por cima e à esquerda, dentro algo como 目 ou 日, e embaixo traços curtos como os de 水:
+
+  ![Cópia à mão](/chinese/pict/unk-曳-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.292 do livro, tira 58]
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
@@ -51,6 +55,11 @@ Segundo o [[Shangbo Jishi III]], p.147-148 do livro (p.151-152 do PDF), que reú
 Isto quer dizer que a parte de cima não seria 厂 nem 日, como na forma impressa pelos editores, mas a lebre (兔) de 逸, e a parte de baixo seria água (水).
 
 **A conferir:** a foto, com essa leitura em mente (a lebre em cima, a água embaixo); e as transcrições exatas de 何琳儀, 陳劍 e 徐在國, que na digitalização do [[Shangbo Jishi III]] são difíceis de ler.
+
+Segundo o [[Shangbo Duben III]], pp.171-172:
+
+* 陳惠玲 compara com o 古文 de 逸 nas pedras dos três estilos (三體石經): 何琳儀 e 程燕 têm razão em dizer que a parte esquerda (爿) está gasta, e o resto (a parte 目 / 肙) é igual; mas o 厂 de cima continua em dúvida. Segue 何琳儀 e 程燕 por ora: 逸, que tem som próximo do 抴 de Mawangdui e do 曳 do texto recebido.
+* Nota ainda que o "利涉大川" desta linha não está nem no texto recebido nem em Mawangdui; talvez reforce o bom agouro da linha.
 
 ## Interpretações
 * (Editores) Lido como 抴 / 曳, "puxar, arrastar".

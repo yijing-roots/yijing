@@ -319,8 +319,8 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex38L3: 遏 (received 曳, Mawangdui 恝): 林志鵬 reads 敝.
 * Hex45L1: 斛 = 握 and 芺 = 笑 (林志鵬, following 聞一多).
 * Hex47L6: the damaged character after 㓷 (written �): 袁瑩 (2008, in the 集釋) reads it as 帶; check on the photo whether its traces fit.
-* Hex56L2: our 㳄 (after 褱丌): the 集釋 compilers say the right side is unclear and that it may be the ⿰氵夃 of strip 9 (Hex08L1), read 盈; on the photo (strip 53, piece 4) only the water on the left is clear.
-* Hex64L1: the damaged first character of strip 58 (our …閵): the editors read 閵 (Mawangdui's form), 陳劍, 李零 and the 集釋 compilers read 利 (the end of 无攸利). On the photo only some horizontal strokes and a curve survive; it could be the bottom of 隹 or of 利. Kept 閵.
+* Hex56L2: our 㳄 (after 褱丌): the 集釋 compilers say the right side is unclear and that it may be the ⿰氵夃 of strip 9 (Hex08L1), read 盈; on the photo (strip 53, piece 4) only the water on the left is clear. The 讀本 transcribes 㳄 too, but its tracing's right part is not 欠 (no open-mouthed person): a horizontal, a vertical and a crossing stroke, like the right part of strip 9's ⿰氵夃 (both tracings are on ⿰氵夃-sh).
+* Hex64L1: the damaged first character of strip 58 (our …閵): the editors read 閵 (Mawangdui's form), 陳劍, 李零 and the 集釋 compilers read 利 (the end of 无攸利). On the photo only some horizontal strokes and a curve survive; it could be the bottom of 隹 or of 利. Kept 閵. The 讀本 (p.171) also reads 閵: the slip's form is damaged, but its 隹 is "roughly close"; it gives no tracing for it.
 * Hex04L6: 毄-sh: the 讀本 transcribes 墼 and its hand tracing has 土 under the left part; on the photo a vertical and a horizontal stroke there fit 土, but not clearly (kept 毄).
 * Hex64L2: unk-曳-sh, the 集釋 readings (逸, the hare on top and water below) to be checked on the photo.
 * Hex03L3 (mw): unk-吝-mw, no literature found yet.
@@ -328,7 +328,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex53L1: ⿲𠂤水𠂤-sh vs EB0B.
 * Hex55L4: 斗 vs Shaughnessy's EB0E (something on the left). In the 集釋: 何琳儀 sees 主 written inside the dipper (an added sound element), 李零 compares it with the 斗 of the 曾侯乙 lacquer box (土 inside 斗), 曹錦炎 transcribes 抖. The 集釋 also marks a lost character between 日中 and 見; on the photo (strip 51, piece 3) the spacing of the characters is regular and no gap is visible (our check, 2026-12-08).
 * Hex59L1: now ⿰升攵-sh (the photo shows 升 + 攵; the editors print only their reading 拯); Shaughnessy's EB12 (like 整) matches 李零's reading 敕 = 整. Whether there is a 止 under 升 (謝向榮) is not clear on the photo.
-* Hex59L4: the 集釋 marks a lost character after the last 渙 of strip 54 (渙【54】☐丌丘); on the photo the rest of the strip after 渙 is blank with faint marks; the editors print nothing. Not changed.
+* Hex59L4: the 集釋 marks a lost character after the last 渙 of strip 54 (渙【54】☐丌丘); on the photo the rest of the strip after 渙 is blank with faint marks; the editors and the 讀本 print nothing. Not changed.
 * Hex62L6: ⿱化止-sh vs EB14 (like 湯).
 * Hex63L4: 䋈-sh vs EB15.
 

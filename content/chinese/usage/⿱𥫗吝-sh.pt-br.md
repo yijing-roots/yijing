@@ -52,6 +52,10 @@ Segundo o [[Shangbo Jishi III]], p.46 do livro (p.50 do PDF):
 
 * No [[Hex63L5]] (東鄰殺牛，不如西鄰之禴祭), p.146 do livro (p.150 do PDF): os editores leem 鄰 ("o vizinho"), como Mawangdui e o texto recebido. O 酌 do manuscrito: o 說文, "servir o vinho"; o 廣雅, "o sacrifício 酌"; Mawangdui tem 濯, o texto recebido 禴 (o sacrifício simples da primavera). 李零 (2006-04): 禴 também se escreve 礿; 酌 e 濯 são empréstimos de 禴 / 礿. 丁四新 (2011-04): Mawangdui acrescenta 以祭 depois de 殺牛; o manuscrito perdeu o 其 depois de 受.
 
+Segundo o [[Shangbo Duben III]], p.168:
+
+* 陳惠玲: o caractere tem 厸 (a forma primitiva de 鄰, "vizinho"; cf. 何琳儀《戰國古文字典》, p.1149) em cima, com 吝 dando o som: é uma variante de 鄰.
+
 ## Interpretações
 * (何琳儀) 吅 (duas bocas lado a lado) é o desenho de 鄰, "os vizinhos que conversam"; 文 dá o som.
 * (Editores) Usado por 鄰, "vizinho".
