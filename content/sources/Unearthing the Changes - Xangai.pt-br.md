@@ -729,9 +729,9 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Nosso: 初六汬暜不飤舊汬亡[[⿱今凶-sh]]
     * Sem diferenças.
 * [[Hex48L2]]
-    * Shaughnessy: 九二汬浴矤[[⿰豸丰-sh]]隹襒縷
+    * Shaughnessy: 九二汬浴矤[[⿰豕丰-sh]]隹襒縷
     * Nosso: 九二汬浴矤[[⿰豕丰-sh]]佳䘷縷
-    * Diferenças: [[⿰豸丰-sh]]隹襒 → [[⿰豕丰-sh]]佳䘷
+    * Diferenças: 隹襒 → 佳䘷
 * [[Hex48L3]]
     * Shaughnessy: 九晶汬朻不飤為我心可以汲王明並受其福
     * Nosso: 九晶汬朻不飤為我心㥶可㠯汲王明並受丌福
