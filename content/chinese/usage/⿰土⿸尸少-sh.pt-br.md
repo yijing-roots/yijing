@@ -25,6 +25,7 @@ onde o texto recebido e o Manuscrito de Mawangdui têm 沙 (areia).
 * O 《周易正義》 de 孔穎達 explica o 沙 da linha: 「沙是水傍之地，去水漸近」 — "a areia é o terreno ao lado da água, já próximo dela".
 
 * (Observação nossa sobre a foto, 2026-12-07) Na foto da tira, vê-se 土 embaixo à esquerda, um traço longo e curvo que desce da parte de cima (o 尸) e, à direita, quatro ou cinco traços curtos paralelos. Esses traços paralelos lembram os pelos (毛) do 尾 de Chu (veja o 尾 de 曾侯乙 acima) mais do que o 少 de Chu (小 com um traço inclinado). A foto é pequena demais para decidir; por isso a nossa transcrição continua com a forma dos editores, ⿰土⿸尸少.
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA6A ([[]]). A imagem usada no texto é a dele.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

@@ -290,12 +290,11 @@ Things learned while working that are not obvious from the files:
 
 ## To check when translating
 Doubts about what the manuscript shows, left open until the line is translated (the user, 2026-12-08: "we will check these when the translations of the lines start"). Each one is also marked on its page with a line that starts with **A conferir**, so `grep -rl 'A conferir' content` lists them. When a line is translated, look at its items here, decide on the photo, update the page and remove the item.
-* Hex05L2: ⿰土⿸尸少-sh, the editors' 尸 may be the Chu 尾. Shaughnessy's EA6A here has no page or image yet.
-* Hex05L3: Shaughnessy's EA6C has no page or image yet (ours: 圠).
+* Hex05L2: ⿰土⿸尸少-sh, the editors' 尸 may be the Chu 尾.
+* Hex05L3: our 圠 vs Shaughnessy's EA6C (土 beside a box with a black square, probably his mark for an unread part).
 * Hex06L2, Hex25, Hex25L6, Hex62L6: ⿰礻青-sh vs Shaughnessy's EA6F (示 on the right).
 * Hex06: 懥 vs Shaughnessy's EA6D (心 under 疐). Hex06L6: 繙 vs EA70 (top of 番).
 * Hex06L4: ⿺辶复-sh vs Shaughnessy's EA74 (幺 and 夂); a first look at the photo agrees with the editors.
-* Hex07L5: our 𧗿 vs the editors' printed form (行 around something like 幺 over 止); needs a usage page.
 * Hex08: ⿱穴𬐘-sh (穴 or 宀 on top). Hex08L1: 海 vs Shaughnessy's EA75.
 * Hex15L5: ⿰貝畐-sh (貝 beside 畐, or 畐 over 貝).
 * Hex16L4: ⿱啇土-sh (badly faded).
@@ -322,8 +321,8 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * Two sh2 errors found and corrected: Hex16L2 紒→⿰矢介 (矢 beside 介; the editors' note and CUHK, following 季旭昇, both say so) and Hex53L2 陘→𡋴 (阪 over 土, "slope"; the editors say it is 阪; Mawangdui has 坂). New usage pages ⿰矢介-sh and 𡋴-sh; their inline images are Shaughnessy's svgs (same form). The 鑾-sh page named the wrong codepoint (EB0C instead of EB0D) and was corrected.
     * Same form, so `sh` now links the usage page: EA9D 欽-sh (Hex44L5), EB0F ⿱來土-sh (Hex48) and 莝-sh (Hex55L5), EA4C 陵-sh (Hex52L2, the 隨 of 不拯其隨; sh2 also linked now, and the 陵-sh page mentions it, without a photo crop yet).
     * Every one of these codepoints now has a pointer page in pt-br saying what the editors print and whether Shaughnessy's form is the same. Where it differs, the photo has not been checked yet; these are listed under "To check when translating" and marked on the pages: EB12 (Hex59L1, his glyph looks like 整, the editors print 拯), EB06 (Hex52L3, 目 beside 堇 / 瞙), EB0E (Hex55L4, 斗 with something on the left / 斗), EA75 (Hex08L1, / 海), EA84 (Hex26L3, / 戏), EA93 (Hex38L3, like 攸 / 佊), EB0D (鑾), EB15 (䋈), EA74 in Hex06L4 (his 𨒥 form; the editors print ⿺辶复, and a first look at the photo agrees with them). Slight layout differences only: EA4E (豚), EA6D (懥), EA8F (⿰玉弋), EA70 (繙).
-    * Hex07L5 sh2 has 𧗿, a rare character with no usage page; the editors' printed form (行 around something like 幺 over 止) should be checked against 𧗿 and given a page (the editors say it is the 帥 "to command" of the received text).
-    * EA6A (Hex05L2) and EA6C (Hex05L3) have no page and no image at all, so they show as nothing in the `sh` text: a crop from Shaughnessy's PDF is needed. The `[[⿰玉弋]]` link in Hex33L2 sh2 points to an old-style page without the `-sh` suffix.
+    * Hex07L5: our transcription had 𧗿 (Mawangdui's form); the editors print 𰳭 (U+30CED: 行 around 幺 over 止), which the photo shows, so it was corrected, with a new usage page 𰳭-sh (our svg). zi.tools files 𰳭 as the Chu form of 𧗿; CUHK (entry 䢦) explains the 行 and 止 added to 率.
+    * EA6A (Hex05L2) and EA6C (Hex05L3) had no image: both were extracted as svg from Shaughnessy's PDF (p.98, with pymupdf: crop box on the glyph, `get_svg_image(text_as_path=True)`). EA6A is the same form as ⿰土⿸尸少-sh, which now uses it as its inline image; EA6C has a black square, probably his mark for an unread part. The `[[⿰玉弋]]` link in Hex33L2 sh2 points to an old-style page without the `-sh` suffix.
 * Systematic check of every sh2 value against the 上博 editors' print (2026-12-08, Hex18-64; Hex04-17 had been re-checked before). No transcription errors were found, but nine sh2 values still held Shaughnessy's Private Use Area characters, which the terminal does not show. They now link new usage pages, with photo, editors' print, the editors' note, Formas antigas, and an svg (ours, or Shaughnessy's when the form is the same):
     * ⿱穴𬐘-sh (寧, Hex08) and 𨒥-sh (後, Hex08 and Hex18). U+EA74 is 𨒥 (辶 + 幺 + 夂, the 說文 古文 of 後), not 逡: the photos show the 幺 clearly.
     * ⿱冬心-sh (終, Hex15). Unicode has 㤏 (心 beside 冬), not this form.

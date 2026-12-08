@@ -46,7 +46,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
 * [[Hex05L2]]
     * Shaughnessy: 九/二孠于少又言冬吉
     * Nosso: 九�[[⿰子而-sh]]于[[⿰土⿸尸少-sh]]少又言冬吉
-    * Diferenças: /二孠 → �[[⿰子而-sh]];  → [[⿰土⿸尸少-sh]]
+    * Diferenças: /二孠 → �[[⿰子而-sh]]
 * [[Hex05L3]]
     * Shaughnessy: 九晶孠于至[[[⿱宀⿺元戈-sh]]]至
     * Nosso: 九晶[[⿰子而-sh]]于圠至[[⿱宀⿺元戈-sh]]至
@@ -119,8 +119,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex07L5]]
     * Shaughnessy: 六五畋有[[⿱今凶-sh]]𥝢𡠗言亡咎長子帀弟子[[𪴿-sh]][[⿰歹𫵖-sh]]貞凶
-    * Nosso: 六五畋又[[⿱今凶-sh]]利[[𡠦-sh]]言亡咎長子𧗿帀弟子[[𪴿-sh]][[⿰歹𫵖-sh]]貞凶
-    * Diferenças: 有 → 又; 𥝢𡠗 → 利[[𡠦-sh]];  → 𧗿
+    * Nosso: 六五畋又[[⿱今凶-sh]]利[[𡠦-sh]]言亡咎長子[[𰳭-sh]]帀弟子[[𪴿-sh]][[⿰歹𫵖-sh]]貞凶
+    * Diferenças: 有 → 又; 𥝢𡠗 → 利[[𡠦-sh]]
 * [[Hex07L6]]
     * Shaughnessy: 上六大君子又命啟邦丞[[⿱⺈豕-sh]][[⿱小人-sh]]勿用
     * Nosso: 上六大君子又命啓邦丞[[⿱⺈豕-sh]][[⿱小人-sh]]＝勿用
