@@ -16,6 +16,9 @@ No nome do [[Hex26]] (texto recebido: 大畜), o Manuscrito de Xangai escreve �
 
 * Nota dos editores \[p.171 do PDF]: "從土，竺聲，《說文》所無。竺聲之字與「畜」同韻，也可讀為「畜」": o caractere é composto de 土 com o som de 竺, não está no 《說文》, e os caracteres com o som de 竺 rimam com 畜, podendo ser lidos como 畜.
 * Na foto, o 土 parece estar embaixo, e não à esquerda: 竹 em cima, 二 no meio, 土 embaixo, como no caractere que [[Unearthing the Changes]] usa (![Shaughnessy](/chinese/pict/unk-char-zhu-wbg.png), ⿱竺土). Seguimos os editores na transcrição, como de costume.
+* **Composição** (da forma impressa): ⿰土竺; na foto, talvez ⿱竺土.
+    * 土: um monte de terra sobre o chão.
+    * 竺 (⿱𥫗二): o bambu (竹, dois ramos com folhas) sobre 二 (dois traços); dá o som.
 * Nas outras fontes: Mawangdui tem 泰蓄, e o texto recebido tem 大畜.
 * O mesmo hexagrama, no Manuscrito de Mawangdui, tem o desenho errado: dois trigramas 乾 em vez de 乾 embaixo e 艮 em cima (nota de Zhang Zhenglang no [[Jicheng III]]).
 
@@ -31,7 +34,15 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 畜 é 幺 (a corda) com 田 ou 囿 (o cercado onde se criavam os animais): os animais caçados, amarrados com corda e criados no cercado. O sentido original é "criar (animais)", e depois "os animais domésticos". Nos ossos: "王畜馬", "o rei cria cavalos" (合集 29415).
     * Nos bronzes, também "reunir (servidores)" e, por empréstimo, 孝 ("畜孫" = 孝孫, "neto piedoso"). **O [[CUHK Lexis]] cita o Zhouyi de Xangai** (tira 30, "畜臣妾", "criar servos e servas", [[Hex33L3]]), onde 畜 é escrito normalmente.
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.70 do livro (p.74 do PDF):
+
+* Os editores: 土 com o som de 竺, lido 畜 ("criar, juntar"). 不家而飤: os sábios do reino são empregados na corte e recebem dela o sustento, em vez de comer em casa.
+* 廖名春 (2004-04-16): transcreve ⿱竺土; é uma variante de 篤 / 筑 (o 古文 do 說文 para 築, "socar a terra"); 竺 seria 管 abreviado, e 管 e 篤 se trocam: 大篤, "grande generosidade (do céu)". 畜 ("acumular") e 篤 ("generoso") têm sentido e som próximos.
+* 吳新楚 e 吳辛丑 (2004-06; 2004-07-18; 2006-11): 家 se lê 稼 ("plantar"): 不稼而食, "comer sem plantar", como o 不耕而穫 do [[Hex25L2]].
+
 ## Interpretações
+* (廖名春) ⿱竺土, variante de 築 / 篤: "a grande generosidade".
 * (Editores) Empréstimo de som: o caractere é lido como 畜, "criar animais, acumular".
 * ([[CUHK Lexis]]) 畜 desenha os animais amarrados no cercado; a ideia de "cercado" combina com a leitura abaixo.
 * *(Interpretação nossa, a verificar)* Pelo desenho: 竺 (bambu) sobre 土 (terra) lembra um cercado ou um depósito feito de bambu sobre o chão, o lugar onde se guarda o que foi juntado ou onde se criam animais, o que combina com o sentido de 畜.

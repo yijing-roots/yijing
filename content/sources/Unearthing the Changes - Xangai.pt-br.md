@@ -370,8 +370,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex26L3]]
     * Shaughnessy: 九晶良馬由𥝢堇貞曰班車𥝢又卣[[𨓏-sh]]
-    * Nosso: 九晶良馬由利堇貞曰班車戏利又卣[[𨓏-sh]]
-    * Diferenças: 𥝢 → 利; 𥝢 → 戏利
+    * Nosso: 九晶良馬由利堇貞曰班車[[⿰爻戈-sh]]利又卣[[𨓏-sh]]
+    * Diferenças: 𥝢 → 利; 𥝢 → 利
 * [[Hex26L4]]
     * Shaughnessy: 六四僮牛之橭元吉
     * Nosso: 六四僮牛之檡元吉

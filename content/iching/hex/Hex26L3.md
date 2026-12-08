@@ -11,7 +11,7 @@ zhouyi: # judgement
     fu: |
       九三良馬遂利…
     mw: 九三良馬遂乚利根貞曰闌車[[⿲彳帀亍-mw]]利有攸往乚
-    sh: 九晶良馬由利堇貞曰班車戏利又卣[[𨓏-sh]]
+    sh: 九晶良馬由利堇貞曰班車[[⿰爻戈-sh]]利又卣[[𨓏-sh]]
 tuanzhuan: # commentary
   sources:
     re: |
