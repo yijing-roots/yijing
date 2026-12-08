@@ -3,7 +3,7 @@ title: 蔕 por 蔑 (manuscrito de Mawangdui)
 ---
 No [[Hex23L1]] (e [[Hex23L2]]), onde o texto recebido tem 蔑, no Manuscrito de Mawangdui, vê-se:
 
-![Manuscrito](/chinese/pict/蔑-mw-original-wbg.png)
+![Manuscrito](/chinese/pict/蔕-mw-original-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 12上, no [[Hex23L1]]]
 :::
@@ -11,9 +11,9 @@ No [[Hex23L1]] (e [[Hex23L2]]), onde o texto recebido tem 蔑, no Manuscrito de 
 ## Fatos
 * [[Jicheng III]] imprime 蔕(幭—蔑) nas duas linhas: o caractere da seda é 蔕 (艹 sobre 帶), lido como 幭, e este como 蔑. Não há nota sobre ele ([[Jicheng III]], p.20 do PDF).
 * A forma abaixo, com 戈 à direita (⿰苜戈), estava antes nesta página como a transcrição; não sabemos de que livro ela veio. Não é a forma impressa pelo [[Jicheng III]]:
-    * ![Transcrito](/chinese/pict/蔑-mw-transcr-wbg.png)
-* [[Edward - Classic of Changes]] identifica esse caractere como ![Shaughnessy](/chinese/pict/蔑-mw-edward-wbg.png)
-* Nosso mw mostrava 蔑; agora mostra 蔕, a forma do [[Jicheng III]].
+    * ![Transcrito](/chinese/pict/蔕-mw-earlier-wbg.png)
+* [[Edward - Classic of Changes]] identifica esse caractere como ![Shaughnessy](/chinese/pict/蔕-mw-edward-wbg.png)
+* Nosso mw mostrava 蔑; agora mostra 蔕, a forma do [[Jicheng III]]. Até 2026-12-07, esta página se chamava 蔑-mw.
 
 ### Identificação
 Essa versão parece ser uma variação do próprio caractere 蔑, tomando a forma ⿰苜戈. O componente da esquerda tem três partes - acima, o que pode ser 屮 representando a sombrancelha (em caracteres mais modernos, a sombrancelha foi corrompida para 艹). No meio, 目 (olho), e abaixo pode ser a decoração inferior do olho / parte do 戍 (a pessoa).

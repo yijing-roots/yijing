@@ -9,7 +9,7 @@ zhouyi: # judgement
       初六：剝床以足，蔑貞凶。
     fu: |
       初六僕…足蔑貞凶卜…
-    mw: 初六[[剶-mw]]臧以足[[蔑-mw]]貞兇乚
+    mw: 初六[[剶-mw]]臧以足[[蔕-mw]]貞兇乚
     sh2: …
 tuanzhuan: # commentary
   sources:
