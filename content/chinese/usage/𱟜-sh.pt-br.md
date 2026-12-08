@@ -15,6 +15,10 @@ No [[Hex15L5]] (利用侵伐, "é favorável invadir e atacar"), onde o texto re
   ![Transcrito](/chinese/pict/𱟜-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * A nota dos editores (p.158-159 do PDF): o caractere "vem de 戈, com 侵 abreviado indicando o som"; não está no [[Shuowen Jiezi]], mas aparece várias vezes nas tiras de 包山 e de 江陵望沙塚 (túmulos de Chu). Para eles, é provavelmente a grafia original do 侵 de 侵伐: o 戈 seria o sentido de "pegar em armas". Citam o 春秋集解: "聲罪致討曰伐，潛師掠境曰侵" ("anunciar o crime e punir chama-se 伐; mandar tropas às escondidas saquear a fronteira chama-se 侵").
+* **Composição:** ⿰帚戈
+    * 帚: a vassoura, um feixe de ramos amarrado num cabo (a parte de baixo de 侵 e de 婦).
+    * 戈: a alabarda, uma lâmina presa de lado na ponta de um cabo.
+    * 侵 tem 人 (a pessoa) e 又 (a mão) com 帚: alguém que avança varrendo; aqui, com a arma no lugar da pessoa.
 * Na foto, o 戈 à direita (a haste e a lâmina) e o 帚 à esquerda são claros.
 * O Manuscrito de Mawangdui está perdido neste ponto; o texto recebido tem 侵.
 * 𱟜 está no Unicode (U+317DC), mas nenhuma das fontes que usamos o desenha. [[Unearthing the Changes]] o escreve com o código U+EA7B, da área de uso privado do Unicode.
@@ -32,6 +36,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, 侵 tem 又 (a mão), 帚 (a vassoura), 牛 (o boi) e alguns pontos, que seriam gotas de água: lavar o boi com a vassoura e a água (segue 唐蘭 e 裘錫圭). Outra leitura: a mão com a vassoura tocando ou batendo no boi (徐中舒).
     * Nos ossos, 侵 já é "invadir": "土方侵我田十人" ("o povo 土方 invadiu os nossos campos, dez pessoas"). Nos bronzes, 侵 tem 人, 又 e 帚, a forma que o selo (篆) seguiu.
     * O [[Shuowen Jiezi]]: "漸進也。从人又持帚，若埽之進" ("avançar aos poucos: uma pessoa com a vassoura na mão, que avança como quem varre").
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.46 do livro (p.50 do PDF): só a leitura dos editores (侵, "invadir").
 
 ## Interpretações
 * (Editores) 侵, "invadir": 戈 marca a ação armada.

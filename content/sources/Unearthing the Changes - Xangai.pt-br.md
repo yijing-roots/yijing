@@ -180,32 +180,32 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
 
 * [[Hex15]] (nome)
     * Shaughnessy: [[unk-char-qian]]
-    * Nosso: [[unk-char-qian]]
-    * Sem diferenças.
+    * Nosso: [[⿸厂⿱兼土-sh]]
+    * Diferenças: [[unk-char-qian]] → [[⿸厂⿱兼土-sh]]
 * [[Hex15]] (texto)
     * Shaughnessy: [[unk-char-qian]][[sh-solid-black]]鄉君子又[[⿱冬心-sh]]
-    * Nosso: [[unk-char-qian]][[sh-solid-black]]卿君子又[[⿱冬心-sh]]
-    * Diferenças: 鄉 → 卿
+    * Nosso: [[⿸厂⿱兼土-sh]][[sh-solid-black]]卿君子又[[⿱冬心-sh]]
+    * Diferenças: [[unk-char-qian]] → [[⿸厂⿱兼土-sh]]; 鄉 → 卿
 * [[Hex15L1]]
     * Shaughnessy: 初六[[unk-char-qian]]君子用涉大川吉
-    * Nosso: 初六[[unk-char-qian]]君子甬涉大川吉
-    * Diferenças: 用 → 甬
+    * Nosso: 初六[[⿸厂⿱兼土-sh]]君子甬涉大川吉
+    * Diferenças: [[unk-char-qian]] → [[⿸厂⿱兼土-sh]]; 用 → 甬
 * [[Hex15L2]]
     * Shaughnessy: 六二鳴[[unk-char-qian]]…
-    * Nosso: 六二鳴[[unk-char-qian]]…
-    * Sem diferenças.
+    * Nosso: 六二鳴[[⿸厂⿱兼土-sh]]…
+    * Diferenças: [[unk-char-qian]] → [[⿸厂⿱兼土-sh]]
 * [[Hex15L4]]
     * Shaughnessy: …四亡不𥝢[[⿱艹貨-sh]][[unk-char-qian]]
-    * Nosso: …四亡不利[[⿱艹貨-sh]][[unk-char-qian]]
-    * Diferenças: 𥝢 → 利
+    * Nosso: …四亡不利[[⿱艹貨-sh]][[⿸厂⿱兼土-sh]]
+    * Diferenças: 𥝢 → 利; [[unk-char-qian]] → [[⿸厂⿱兼土-sh]]
 * [[Hex15L5]]
     * Shaughnessy: 六五不[[⿰貝畐-sh]]以其[[⿱𥫗吝-sh]]𥝢用[[𱟜-sh]]伐亡不𥝢
     * Nosso: 六五不[[⿰貝畐-sh]]㠯丌[[⿱𥫗吝-sh]]利用[[𱟜-sh]]伐亡不利
     * Diferenças: 以其 → 㠯丌; 𥝢 → 利; 𥝢 → 利
 * [[Hex15L6]]
     * Shaughnessy: 上六鳴[[unk-char-qian]]可用行帀征邦[[sh-solid-black]]
-    * Nosso: 上六鳴[[unk-char-qian]]可用行帀征邦[[sh-solid-black]]
-    * Sem diferenças.
+    * Nosso: 上六鳴[[⿸厂⿱兼土-sh]]可用行帀征邦[[sh-solid-black]]
+    * Diferenças: [[unk-char-qian]] → [[⿸厂⿱兼土-sh]]
 
 ## [[Hex16]]
 

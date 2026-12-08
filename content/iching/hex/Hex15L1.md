@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       初六：謙謙君子，用涉大川，吉。
     mw: 初六嗛＝君子用涉大川吉乚
-    sh: 初六[[unk-char-qian]]君子甬涉大川吉
+    sh: 初六[[⿸厂⿱兼土-sh]]君子甬涉大川吉
 tuanzhuan: # commentary
   sources:
     re: |

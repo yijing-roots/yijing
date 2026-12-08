@@ -22,6 +22,11 @@ No [[Hex63L5]] (東鄰殺牛，不如西鄰之禴祭, "o vizinho do leste mata u
 
 * Na nota ([[Shangbo III]], p.217 do PDF): "⿱𥫗吝 equivale a 鄰 (veja a nota da tira 12)".
 * Os editores imprimem a mesma forma no [[Hex15L5]] (不富以其鄰), no início da tira 13 ([[Shangbo III]], p.29 do PDF); ali também [[Unearthing the Changes]] usa U+EA7A.
+* **Composição:** ⿱𥫗吝
+    * 𥫗 (竹): dois ramos de bambu com folhas.
+    * 吝: "mesquinho, lamentar".
+        * 文: uma pessoa de frente com o peito tatuado ou enfeitado.
+        * 口: a boca.
 * 吝 e 鄰 têm sons próximos (lìn / lín). Na foto, a parte de baixo é 文 sobre 口, como em 吝.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA7A ([[]]).
 * O Manuscrito de Mawangdui tem 鄰.
@@ -38,6 +43,14 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 吝 é 口 com 文 dando o som; o sentido original é "arrepender-se, lamentar", e depois "avarento". O [[Shuowen Jiezi]] cita o Yijing: "《易》曰：『以往吝』". O 繫辭 diz que 吝 é mais leve que 凶: "悔吝者，言乎其小疵也" ("悔 e 吝 falam de pequenas falhas").
     * 吝, 愍 e 閔 (todos com 文 no som, "preocupar-se") talvez venham da mesma palavra (segue 陳劍).
 
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.46 do livro (p.50 do PDF):
+
+* Os editores: o segundo caractere da tira 13 é transcrito ⿱𥫗吝 e lido 鄰 ("vizinho"). O 玉篇 diz "厸，古鄰字", e o 古文四聲韻 cita uma forma de 鄰 do 古尚書 igual a esta.
+* 何琳儀 (2007-11): lê o caractere como 𠳵 (吅 sobre 文): 吅, duas bocas, é o desenho de 鄰 ("vizinhos"), e 文 foi acrescentado para dar o som.
+* No resto da linha: 廖名春 (2004-04-16) diz que um texto de Mawangdui (繆和) cita 征國, e que 國 veio do tabu do nome do primeiro imperador Han (劉邦); o manuscrito, com 征邦, tem a forma antiga. 何琳儀: o 可 do manuscrito e o 利 do texto recebido têm som parecido.
+
 ## Interpretações
+* (何琳儀) 吅 (duas bocas lado a lado) é o desenho de 鄰, "os vizinhos que conversam"; 文 dá o som.
 * (Editores) Usado por 鄰, "vizinho".
 * *(Interpretação nossa, a verificar)* 吝 dá o som. O bambu (𥫗) em cima pode lembrar as cercas e sebes de bambu que separam as casas vizinhas; mas pode ser só um enfeite comum na escrita de Chu.

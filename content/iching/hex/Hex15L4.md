@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六四：无不利，撝謙。
     mw: 六四无不利譌嗛乚
-    sh: …四亡不利[[⿱艹貨-sh]][[unk-char-qian]]
+    sh: …四亡不利[[⿱艹貨-sh]][[⿸厂⿱兼土-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

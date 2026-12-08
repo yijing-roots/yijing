@@ -16,6 +16,10 @@ No [[Hex15L5]] (不富以其鄰, "não ser rico, com os seus vizinhos"), onde o 
 
 * A nota dos editores (p.158 do PDF): o caractere é provavelmente uma variante de 富; "o texto das tiras tem 貝 e 畐"; citam o 說文繫傳: "畐，滿也" ("畐 é cheio"), e dizem que é um caractere de sentido composto (會意): bens (貝) que enchem. Citam o 廣韻: "富，豐於財也" ("富 é ter bens em abundância").
 * Na foto, o pedaço está gasto: parece haver uma parte em cima (com traços horizontais, como 畐) e duas pernas embaixo (como as de 貝), um sobre o outro e não lado a lado. Não dá para afirmar nesta resolução; mantemos a forma dos editores.
+* **Composição** (da forma impressa): ⿰貝畐
+    * 貝: a concha, que servia de dinheiro.
+    * 畐: um jarro de barriga cheia (a parte de cima de 富 e de 福).
+    * 富 de hoje tem 宀 (a casa) sobre 畐: "a casa com o jarro cheio".
 * O Manuscrito de Mawangdui e o texto recebido têm 富.
 * Esta forma não tem código Unicode: o nome ⿰貝畐 descreve o desenho impresso pelos editores. [[Unearthing the Changes]] a escreve com o código U+EA79, da área de uso privado do Unicode.
 
@@ -33,6 +37,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 畐 é um jarro de vinho, "de gargalo longo, barriga redonda e fundo arredondado" (cita 朱芳圃). Nos bronzes, 畐 é usado por 福 ("bênção"), e 福 é 畐 com 示 (o altar).
     * 富: nos ossos, 宀 (a casa) com 酉 (o jarro de vinho); nos bronzes, 宀 com 畐. Uma casa com vinho: só quem tem sobra de grão faz vinho, e só quem tem dinheiro o compra. 畐 indica também o som.
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.46 do livro (p.50 do PDF): os organizadores remetem à nota sobre 富 no vol. 7 de Xangai (武王踐阼, tira 10).
 
 ## Interpretações
 * (Editores) 富, "riqueza": bens (貝) que enchem (畐).
