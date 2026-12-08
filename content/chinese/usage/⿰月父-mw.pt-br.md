@@ -20,6 +20,12 @@ No [[Hex31L6]] (咸其輔頰舌, "a influência chega às mandíbulas, às boche
 * A mesma forma aparece no [[Hex52L5]] (艮其輔), também lida 輔: veja [[⿰肉父-mw]].
 * O caractere não existe no Unicode (肞, U+809E, parece com ele, mas é 月 com 叉/义).
 * 月 (lua) e 肉 (carne) eram desenhos diferentes nos ossos e bronzes (a lua crescente; um pedaço de carne com fibras), mas como componente à esquerda 肉 foi se achatando até ficar igual a 月 na escrita clerical e na escrita moderna. Por isso o Unicode não os separa, e o [[Jicheng III]] imprime 月.
+* Comparação na própria seda (fotos do [[Zhang Zhenglang]], todas do mesmo manuscrito):
+    * 月 "lua" ([[Hex61L4]], 月既朢, p.25 do PDF, coluna 88下): ![lua na seda](/chinese/pict/⿰月父-mw-cmp-yue-wbg.png)
+    * 肉 "carne", sozinho ([[Hex21L3]], 腊肉, p.22 do PDF, coluna 79上): ![carne na seda](/chinese/pict/⿰月父-mw-cmp-rou-wbg.png)
+    * 腊 "carne seca", com a carne à esquerda (mesma coluna, logo antes): ![carne seca na seda](/chinese/pict/⿰月父-mw-cmp-la-wbg.png)
+    * 股 "coxa" ([[Hex31L5]], p.21 do PDF, coluna 61下, a mesma coluna deste caractere): ![coxa na seda](/chinese/pict/⿰月父-mw-cmp-gu-wbg.png)
+    * Nesta seda, **o 肉 escrito sozinho tem o mesmo desenho que o 月 "lua"**: a moldura com dois traços horizontais dentro. Como componente à esquerda (腊, 股, este caractere e [[⿰肉父-mw]]), a mesma forma fica estreita e alta. Na resolução das fotos (cerca de 300 dpi), não se vê nenhum traço que separe "lua" de "carne", nem sozinhos nem como componentes. O escriba, portanto, não distingue os dois pelo desenho: a leitura "carne" vem do sentido (partes do corpo), não da forma.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
