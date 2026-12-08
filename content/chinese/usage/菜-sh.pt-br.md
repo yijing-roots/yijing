@@ -19,7 +19,6 @@ No [[Hex25L5]] (无妄之疾，勿藥有喜, no texto recebido), onde o texto re
     * 采: uma mão (爫) sobre uma árvore ou planta (木): "colher".
     * Na foto, as três partes são claras: 艹 em cima, a mão no meio, 木 embaixo.
 * A linha do manuscrito: 九五亡忘又疾勿藥又菜. Mawangdui também tem 菜; só o texto recebido tem 喜.
-* É um caractere comum: esta página existe pela leitura discutida, e o texto não está ligado a ela.
 
 ### Formas antigas
 Imagens do [[Zi Tools]].

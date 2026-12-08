@@ -19,7 +19,6 @@ No [[Hex52L3]] (厲薰心, no texto recebido), onde o texto recebido tem 薰 ("f
     * Para quem lê 㕣: 八 (duas linhas que se afastam) sobre 口.
     * Para quem lê 𠔉 / 卷: a parte de cima é 𠔉 abreviado.
 * O Manuscrito de Mawangdui, as tiras Han e o texto recebido têm 薰. O [[CUHK Lexis]] põe a forma desta tira (上博竹書三．周易．49) na entrada de 同.
-* O caractere não tem link no texto, por ser comum (como [[四-sh]]).
 
 * O [[Shangbo Duben III]] transcreve 𠔉 sobre 口 (a leitura de 季旭昇, abaixo); a cópia à mão (摹字) tem dois traços inclinados e um traço horizontal sobre 口:
 

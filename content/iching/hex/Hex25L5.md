@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九五：无妄之疾，勿藥有喜。
     mw: 九五无孟之疾勿藥有喜乚
-    sh: 九五亡忘又疾勿藥又菜
+    sh: 九五亡忘又疾勿藥又[[菜-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

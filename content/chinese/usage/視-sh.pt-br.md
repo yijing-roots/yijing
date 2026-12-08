@@ -3,6 +3,8 @@ title: 視, "olhar" (manuscrito de Xangai, Hex27L4)
 ---
 No [[Hex27L4]] (虎視眈眈, "o tigre olha fixo"), o Manuscrito de Xangai escreve um olho (目) sobre uma pessoa **em pé**. Nas tiras de Chu, essa é a forma de 視 ("olhar"); 見 ("ver") tem o olho sobre uma pessoa **ajoelhada**.
 
+**Este é o único caractere com a pessoa em pé em todo o Manuscrito de Xangai.** Nos outros doze lugares onde aparece este olho sobre uma pessoa (todos 見 no texto recebido), a pessoa está ajoelhada. Aqui, onde o texto recebido também tem 視, o escriba trocou o desenho. Isso indica que, para ele, "olhar fixo" (視, de pé, atento) e "ver, encontrar" (見, ajoelhado) eram palavras diferentes, e não uma só palavra escrita de duas maneiras (nossa leitura).
+
 ![Manuscrito, Hex27L4](/chinese/pict/視-sh-original.png)
 
 ::: figcaption
