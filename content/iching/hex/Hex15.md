@@ -24,10 +24,10 @@ zhouyi: # judgement
     re: |
       謙：亨，君子有終。
     sh: |
-      [[unk-char-qian]] [[sh-solid-black]] 鄉君子又
+      [[unk-char-qian]] [[sh-solid-black]] 鄉君子又[[⿱冬心-sh]]
     mw: …子有終乚
     sh2: |
-      [[unk-char-qian]][[sh-solid-black]]卿君子又
+      [[unk-char-qian]][[sh-solid-black]]卿君子又[[⿱冬心-sh]]
 tuanzhuan: # commentary
   sources:
     re: |
