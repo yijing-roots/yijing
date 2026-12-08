@@ -440,8 +440,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 其 → 丌; 處 → 凥
 * [[Hex31L3]]
     * Shaughnessy: 九晶欽其[[⿱癶月-sh]]執其隓吝
-    * Nosso: 九晶欽丌[[⿱癶月-sh]][[𡠦-sh]]丌隓吝
-    * Diferenças: 其 → 丌; 執其 → [[𡠦-sh]]丌
+    * Nosso: 九晶欽丌[[⿱癶月-sh]][[𡠦-sh]]丌[[陵-sh]]吝
+    * Diferenças: 其 → 丌; 執其隓 → [[𡠦-sh]]丌[[陵-sh]]
 * [[Hex31L4]]
     * Shaughnessy: 九四貞吉亡𢘓憧……志
     * Nosso: 九四貞吉亡[[𢘓-sh]]僮…志

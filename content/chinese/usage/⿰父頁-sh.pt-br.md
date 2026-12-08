@@ -15,6 +15,9 @@ No [[Hex31L6]] (咸其輔頰舌, "sentir nas bochechas, nas maçãs do rosto e n
   ![Transcrito](/chinese/pict/⿰父頁-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * Na mesma linha, os editores leem 夾 como 頰 ("bochecha") e 䏦 como 舌 ("língua"). A nota da tira conta 14 caracteres.
+* **Composição:** ⿰父頁
+    * 父: a mão (又) que segura um machado de pedra ou um bastão: "o pai, o chefe"; aqui dá o som (fù, perto de 輔 fǔ).
+    * 頁: a cabeça grande de uma pessoa ajoelhada: o rosto, a cabeça.
 * O caractere não existe no Unicode. Mawangdui escreve [[⿰肉父-mw]] (肉 + 父), e o texto recebido 輔.
 
 ### Formas antigas
@@ -31,6 +34,15 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 父 é a mão (又) que segura algo, talvez um machado de pedra: o homem adulto que trabalha, o pai. O que a mão segura é discutido: um bastão de ensinar (o [[Shuowen Jiezi]]), uma tocha (羅振玉), um machado, sendo 父 a forma original de 斧 (郭沫若).
     * 甫 é 田 (o campo) com 屮 (o broto): a horta (a forma original de 圃, segue 羅振玉). **Nos bronzes mais tardios, 甫 passa a ser escrito com 用 e 父, que dá o som.**
     * **輔 é 車 (o carro) com 甫 dando o som: as duas varas presas por fora das rodas para aguentar a carga** (segue o 漢語大字典); daí "ajudar, sustentar". 《詩經》: "其車既載，乃棄爾輔" ("o carro já está carregado, e você joga fora os seus 輔").
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.89 do livro (p.93 do PDF), sobre o [[Hex31L6]]:
+
+* Os editores: talvez 輔 ("a maçã do rosto"); Mawangdui tem ⿰肉父, o texto recebido 輔. 䏦 é, no 集韻, "gordo, gordura"; ou se lê 舌 ("língua"), como no texto recebido.
+* 廖名春 (2004-04-16): falta um 亓 (其) entre 欽 e o caractere.
+* 徐在國 (2004-04-24): o caractere aparece também na tira 49; é um caractere que o 玉篇 explica como "o osso da bochecha" e o 集韻 diz que também se escreve 輔: é uma variante de 輔. O ⿰肉父 de Mawangdui é 脯, empréstimo por 輔.
+* 劉寶俊 (2015-03): o 輔 com 頁 (a cabeça) ou 面 (o rosto) é "a bochecha"; com 車 ou 木, é a peça do carro. 䏦 é, no chinês de Chu, a mesma palavra que o 集韻 explica como "gordo"; ou se lê 舌.
+* Os organizadores: seguem 徐在國.
 
 ## Interpretações
 * (Editores) É 輔, "o maxilar".

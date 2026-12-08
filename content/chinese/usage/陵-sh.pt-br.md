@@ -15,11 +15,22 @@ No nome do [[Hex17]] (隨, "seguir"), no julgamento e no [[Hex17L3]] (隨有求�
 [[Shangbo III]] \[p.32 do PDF, tira 16, 5º pedaço, no [[Hex17L3]], após 少子]
 :::
 
+![Manuscrito](/chinese/pict/陵-sh-original-3.png)
+
+::: figcaption
+[[Shangbo III]] \[p.42 do PDF, tira 26, 4º pedaço, no [[Hex31L3]] (執其隨), depois de 丌]
+:::
+
 No [[Hex17L4]], a mesma palavra é escrita sem o 又: veja [[陸-sh]].
 
 No [[Hex52L2]] (不拯其隨), o 隨 do texto recebido também é escrito assim: os editores imprimem 陵 (ainda não recortamos a foto desse lugar). [[Unearthing the Changes]] usa ali o código U+EA4C, da área de uso privado do Unicode, com a mesma forma.
 
 ## Fatos
+* **No [[Hex31L3]]** (執其隨, no texto recebido), a foto mostra a mesma forma (阝, a parte direita com traços cruzados e a mão embaixo), mas os editores imprimem ali outra forma, ⿰阝⿱左土 (阝 com 左 sobre 土, como um 隓 com um só 左), e na nota a leem como 隓 (= 墮), ou 隋; Mawangdui e o texto recebido têm 隨:
+
+  ![Transcrito, Hex31L3](/chinese/pict/陵-sh-transcr-2-wbg.png) — [[Shangbo III]] \[p.42 do PDF]
+
+  A nossa transcrição tinha ali 隓, que é a leitura dos editores e não a forma. Comparando a foto com as do [[Hex17]] (acima), seguimos a foto e escrevemos o mesmo caractere desta página (2026-12-08). Segundo o [[Shangbo Jishi III]] (p.87 do livro), 俞樾 já ligava este 隨 ao 隨 do [[Hex52L2]] (不拯其隨): "o mesmo modo de dizer".
 * Os editores do [[Shangbo III]] imprimem 陵 e o leem como 隨:
 
   ![Transcrito](/chinese/pict/陵-sh-transcr-wbg.png) — [[Shangbo III]]
