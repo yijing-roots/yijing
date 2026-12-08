@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: |
       …失丈夫卜…吉
     mw: 六二係小子失丈夫乚
-    sh: 六二係少子[[unk-失-sh]]丈夫
+    sh: 六二係少子[[𰻔-sh]]丈夫
 tuanzhuan: # commentary
   sources:
     re: |

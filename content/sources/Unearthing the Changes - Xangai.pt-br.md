@@ -153,8 +153,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Nosso: 六四外[[𢻹-sh]]之亡不利
     * Diferenças: 𥝢 → 利
 * [[Hex08L5]]
-    * Shaughnessy: 九五顯比王晶驅[[unk-失-sh]]前[[⿱今凶-sh]]邑人不戒吉
-    * Nosso: 九五顯比王晶驅[[unk-失-sh]]前[[⿱今凶-sh]]邑人不戒吉
+    * Shaughnessy: 九五顯比王晶驅[[𰻔-sh]]前[[⿱今凶-sh]]邑人不戒吉
+    * Nosso: 九五顯比王晶驅[[𰻔-sh]]前[[⿱今凶-sh]]邑人不戒吉
     * Sem diferenças.
 * [[Hex08L6]]
     * Shaughnessy: 上六比之亡首凶[[sh-solid-red]]
@@ -257,12 +257,12 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Nosso: 初九官又愈貞吉出門交又工
     * Diferenças: 有 → 又
 * [[Hex17L2]]
-    * Shaughnessy: 六二係少子[[unk-失-sh]]丈夫
-    * Nosso: 六二係少子[[unk-失-sh]]丈夫
+    * Shaughnessy: 六二係少子[[𰻔-sh]]丈夫
+    * Nosso: 六二係少子[[𰻔-sh]]丈夫
     * Sem diferenças.
 * [[Hex17L3]]
-    * Shaughnessy: 六晶係丈夫[[unk-失-sh]]少子[[unk-char-sui-2]]求有𠭁𥝢凥貞
-    * Nosso: 六晶係丈夫[[unk-失-sh]]少子[[陵-sh]]求又[[⿱目又-sh]]利凥貞
+    * Shaughnessy: 六晶係丈夫[[𰻔-sh]]少子[[unk-char-sui-2]]求有𠭁𥝢凥貞
+    * Nosso: 六晶係丈夫[[𰻔-sh]]少子[[陵-sh]]求又[[⿱目又-sh]]利凥貞
     * Diferenças: [[unk-char-sui-2]] → [[陵-sh]]; 有𠭁𥝢 → 又[[⿱目又-sh]]利
 * [[Hex17L4]]
     * Shaughnessy: 九四[[unk-char-sui-2]]又巂貞工又孚才道已明可咎

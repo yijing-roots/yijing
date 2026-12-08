@@ -30,11 +30,24 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 曳 é 申 com 𠂆 dando o som: "puxar, arrastar". O [[CUHK Lexis]] cita o 既濟: "曳其輪，濡其尾" ([[Hex63L1]]).
 
 ### Na literatura
-* Busca feita em 2026-12-08: não achamos na internet nenhum artigo sobre este caractere. Fontes que provavelmente o discutem e que ainda não lemos: 季旭昇 (org.), 《上海博物館藏戰國楚竹書（三）讀本》 (2005); 徐在國, 〈上博竹書（三）《周易》釋文補正〉, 簡帛研究網, 2004-04-24; 陳仁仁, 〈上博易文字考釋述要〉, no site 儒學簡帛 da Universidade de Shandong (<http://www.jianbo.sdu.edu.cn/info/1011/1751.htm>; não conseguimos abrir: erro de certificado do site).
+Segundo o 《上海博物館藏戰國楚簡集釋》, vol. 3 (社會科學文獻出版社, 2020), p.147-148 do livro (p.151-152 do PDF), que reúne as leituras publicadas. Ali o caractere é transcrito com 氵 à esquerda, e a linha é lida "逸→曳其輪" (逸, usado por 曳):
 
-**A conferir:** ler essas fontes.
+* Os editores do [[Shangbo III]]: a forma impressa (veja acima); lida 曳, como o texto recebido, ou 抴, como Mawangdui.
+* 何琳儀 e 程燕 (2004-05-16): o caractere está danificado em cima e embaixo; restauram a parte esquerda como 爿, o que o aproxima da forma "antiga" (古文) de 逸 ("escapar") na pedra de três escritas (三體石經). 曳 e 逸 têm sons próximos (rimas 月 e 質).
+* 何琳儀, 程燕 (2005-04) e 何琳儀, 程燕, 房振三 (2006-01): "逸其輪" seria "曳其淪": o 廣韻 diz "水中曳船曰淪", "puxar o barco pela água chama-se 淪". A linha seria "puxar o barco pela água".
+* 黃人二 (citado por 侯乃峰, 2009-03, p.486-487): o caractere tem 月 dando o som; lê 曳 ou 抴.
+* 李零 (2006-04): a metade de cima é 兔 (a lebre) com 肉 (月), o elemento de 逸; 逸 e 曳 têm sons próximos.
+* 何琳儀 (2007-11) e 陳劍 (2007-12-29): lêem 逸, cada um com uma transcrição um pouco diferente (氵 ou 月 ao lado da lebre).
+* 徐在國 (2013-12, p.2941): tem 水 (o sentido) e uma forma abreviada de um caractere com a lebre dando o som.
+* Os organizadores do 集釋 aceitam essa análise e remetem à nota do 容成氏 (vol. 2, tira 38).
+* 丁四新 (2011-04, p.183): o "利涉大川" desta linha, que não está no texto recebido, viria por engano da linha seguinte (六三).
+
+Isto quer dizer que a parte de cima não seria 厂 nem 日, como na forma impressa pelos editores, mas a lebre (兔) de 逸, e a parte de baixo seria água (水).
+
+**A conferir:** a foto, com essa leitura em mente (a lebre em cima, a água embaixo); e as transcrições exatas de 何琳儀, 陳劍 e 徐在國, que na digitalização do 集釋 são difíceis de ler.
 
 ## Interpretações
 * (Editores) Lido como 抴 / 曳, "puxar, arrastar".
+* (何琳儀, 程燕, 李零, 陳劍) 逸, "escapar", usado pelo som no lugar de 曳. (何琳儀, 程燕, 房振三) A frase seria "puxar o barco pela água" (曳其淪).
 * *(Interpretação nossa, a verificar)* A forma impressa é muito parecida com 原 (厂 com 泉, "a fonte que sai do barranco", veja acima). Não sabemos se 原 tem som próximo o bastante de 曳 para ser usado por ele; os editores não o mencionam.
 * *(Interpretação nossa, a verificar)* Se o 厂 for um abrigo ou um barranco e a parte de baixo for água (氺), o desenho poderia mostrar o carro preso junto à margem, com as rodas na água — a mesma cena do [[Hex63L1]] e deste hexagrama (未濟, "ainda não atravessou"). É só uma leitura do desenho impresso, que pode não corresponder à forma real do bambu.

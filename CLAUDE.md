@@ -243,7 +243,7 @@ Please note that I don't read Chinese, so please let me know if you find anythin
 
 ## Milestones
 
-* Books suggested for the literature pass (not ordered yet):
+* Books for the literature pass. In srcmat (from the archive.org item shanghai-museum-bamboo-slips, found by the user, 2026-12-08): 《上海博物館藏戰國楚竹書(三)》讀本 (萬卷樓, 2005; root of srcmat, image-only, OCR in `srcmat/ocr/duben3`) and 《上海博物馆藏战国楚简集释》 vol. 3 (社會科學文獻出版社, 2020; `srcmat/books/jishi3.pdf`). Earlier notes:
     * 季旭昇 主編《上海博物館藏戰國楚竹書（三）讀本》 (2005): notes on every hard character of the Shanghai Zhouyi, with the views of several scholars.
     * 陳仁仁《戰國楚竹書〈周易〉研究》 (武漢大學出版社, 2010; title and publisher from memory, to be confirmed): probably contains his surveys of the readings.
 * [x] Initial structure
@@ -271,7 +271,8 @@ Please note that I don't read Chinese, so please let me know if you find anythin
     * Most lines will have only a few characters on the stones: write the rest as …, as with the manuscripts.
     * The generator needs the new sources first (e.g. `xp` for 熹平石經, `dh` for Dunhuang). Each needs a variant in `HexSource` (`generator/src/model/iching/sources.rs`): serde alias, `ALL`, `alias()`, `to_string()`, `description()`. Each also needs `*_desc` strings in both languages in `generator/src/ctx.rs`, and a page in `content/sources`.
 * [ ] Literature pass on difficult characters: for every `unk-*` and other usage page, search for philological papers and discussions (e.g. 簡帛網 / bsm.org.cn, 復旦古文字網, 何琳仪, 陳劍, 季旭昇, 廖名春, 濮茅左...) and add their views, with references, to the page. To be done after the sh2/mw transcriptions; may also be done along the way when a character is hard.
-    * Started 2026-12-08. A page gets a `### Na literatura` subsection at the end of Fatos (author, title, venue, date, URL, and what it says), and the readings go to Interpretações with the scholar's name. Done: unk-衢-sh (侯乃峰 2006, 林志鵬 2007), and 林志鵬 2007's views were added to nine more Shanghai pages. Nothing found online for unk-失-sh, unk-曳-sh, unk-吝-mw (marked "A conferir").
+    * Started 2026-12-08. A page gets a `### Na literatura` subsection at the end of Fatos (author, title, venue, date, URL, and what it says), and the readings go to Interpretações with the scholar's name. Done: unk-衢-sh (侯乃峰 2006, 林志鵬 2007, then every reading in the 集釋), and 林志鵬 2007's views were added to nine more Shanghai pages. From the 集釋 (2026-12-08): 𰻔-sh (the former unk-失-sh: the editors say it is the usual Chu form of 失; U+30ED4) and unk-曳-sh (most read 逸, with the hare 兔 on top). Nothing found yet for unk-吝-mw.
+    * **Main source for the Shanghai pages: the 集釋** (`srcmat/books/jishi3.pdf`, OCR in `srcmat/ocr/jishi3/pNNN.txt`; book page = PDF page - 4). It quotes, for each phrase of each strip, every published reading in date order (原釋 = the editors, then 廖名春, 季旭昇, 徐在國, 何琳儀, 陳劍, 李零, 林志鵬, 丁四新...), and ends with the compilers' view (按). Read the page image to quote: the OCR is rough. The next step is to go through it for every Shanghai usage page.
     * Sources still to read: 陳仁仁〈上博易文字考釋述要〉 and 〈上海博物馆藏战国楚竹书《周易》研究综述〉, and 〈《上博三．周易》简23「何天之逵」说〉, all on www.jianbo.sdu.edu.cn, which is offline (2026-12-08: the hostname no longer resolves for the user; the Wayback Machine has only one capture under jianbo.sdu.edu.cn/info/1011/, checked by the user, and it is the site's own "page not found" message (系统提示…您访问的页面未找到); web.archive.org itself cannot be fetched from here. These texts are lost online). 陳仁仁's surveys may be in his book 《戰國楚竹書〈周易〉研究》 (武漢大學出版社, 2010; title and publisher from memory, to be confirmed); 徐在國's 釋文補正 (簡帛研究網 2004-04-24); 季旭昇 (ed.)《上海博物館藏戰國楚竹書（三）讀本》 (2005); the Lingnan article 〈疊詞訓釋與經籍句讀: 楚竹書《周易》釋文辨正〉 (commons.ln.edu.hk, 403 to automated fetches).
     * The article summaries were made by a web-reading agent: quote the articles word for word only after checking them.
 
@@ -316,7 +317,8 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex25L5: 菜 (received 喜): 林志鵬 reads 瘥 ("to recover from illness"); 徐在國 says the received 喜 should follow the slip's 菜; 黃錫全 reads 治. Articles not read yet: 〈上博竹书（三）《周易》"亡忘又疾，勿药又菜"试析〉 (https://m.bsm.org.cn/?chujian%2F4634.html=) and 鄭玉姍 on 勿藥有菜 (jianbo.sdu.edu.cn/info/1011/1873.htm).
 * Hex38L3: 遏 (received 曳, Mawangdui 恝): 林志鵬 reads 敝.
 * Hex45L1: 斛 = 握 and 芺 = 笑 (林志鵬, following 聞一多).
-* Hex64L2, Hex17L2/L3, Hex08L5, Hex03L3 (mw): unk-曳-sh, unk-失-sh, unk-吝-mw: no literature found online; read 季旭昇's 讀本 (2005), 徐在國's 釋文補正 (2004) and 陳仁仁's 〈上博易文字考釋述要〉.
+* Hex64L2: unk-曳-sh, the 集釋 readings (逸, the hare on top and water below) to be checked on the photo.
+* Hex03L3 (mw): unk-吝-mw, no literature found yet.
 * Hex52L2: 陵-sh, no photo crop yet. Hex52L3: 瞙 vs Shaughnessy's EB06 (目 beside 堇).
 * Hex53L1: ⿲𠂤水𠂤-sh vs EB0B. Hex53L2: 鑾-sh vs EB0D.
 * Hex55L4: 斗 vs Shaughnessy's EB0E (something on the left).
@@ -356,7 +358,7 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
 * 𦎫-sh: one of the two photos (Hex24L5, strip 19) comes from the damaged top of the strip, so the character is only partly visible.
 * Every usage page written since the user's review of Hex01-05 has not been reviewed, and neither have the mw/sh2 values of Hex06-64. Commits are one per hexagram, to make this easier.
 * The usage pages for the nine image-only Shanghai characters (commit 7588dc2: 𢘓 𨒈 𩓎 𥎦 𪺞 𥍋 𭞈 𢻹 𪊬) and for 𢼸 and 𦎫. In each one, the paraphrase of the editors' note is ours.
-* The four unidentified characters still named `unk-*` (unk-吝-mw, unk-失-sh, unk-曳-sh, unk-衢-sh) are waiting for the literature pass and the user's eye.
+* unk-失-sh renamed 𰻔-sh (2026-12-08; the editors' print matches the Unicode character 𰻔, and the 集釋 quotes the editors: the usual Chu form of 失). Its earlier "遊" interpretation was rewritten. The three unidentified characters still named `unk-*` (unk-吝-mw, unk-曳-sh, unk-衢-sh) are waiting for the literature pass and the user's eye.
 * The Xiping stones and Dunhuang: the plan is to wait for 《漢石經集存》 and 《周易卦爻辭校釋》 (the user agreed). New `HexSource` keys need to be chosen (`xp` and `dh` are proposed).
 * The image-only pages used only by Shaughnessy's text and by the tsi/wj/ma/fu sources have no usage page yet. This is low priority, since there are no photos of them in srcmat.
 
