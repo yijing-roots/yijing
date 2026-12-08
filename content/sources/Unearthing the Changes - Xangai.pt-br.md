@@ -611,8 +611,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex40L2]]
     * Shaughnessy: 九二畋蒦晶[[⿰鼠瓜-sh]]𠭁黃矢貞吉
-    * Nosso: 九二畋蒦晶[[⿰鼠瓜-sh]][[⿱目又-sh]]黃矢貞吉
-    * Diferenças: 𠭁 → [[⿱目又-sh]]
+    * Nosso: 九二畋[[⿱隹𠬪-sh]]晶[[⿰鼠瓜-sh]][[⿱目又-sh]]黃矢貞吉
+    * Diferenças: 蒦 → [[⿱隹𠬪-sh]]; 𠭁 → [[⿱目又-sh]]
 * [[Hex40L3]]
     * Shaughnessy: 六晶[[⿰亻⿱不貝-sh]][[⿸虍⿱目夂-sh]]𨍱至[[⿱宀⿺元戈-sh]]至
     * Nosso: 六晶[[⿰亻⿱不貝-sh]][[⿸虍⿱目夂-sh]]輮至[[⿱宀⿺元戈-sh]]至
@@ -780,8 +780,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex52]] (texto)
     * Shaughnessy: 艮[[sh-outer-black]]其伓不蒦其身行其廷不…
-    * Nosso: 艮[[sh-outer-black]]丌伓不蒦丌身行丌廷不…
-    * Diferenças: 其 → 丌; 其 → 丌; 其 → 丌
+    * Nosso: 艮[[sh-outer-black]]丌伓不[[⿱隹𠬪-sh]]丌身行丌廷不…
+    * Diferenças: 其 → 丌; 蒦其 → [[⿱隹𠬪-sh]]丌; 其 → 丌
 * [[Hex52L1]]
     * Shaughnessy: …其止亡咎𥝢羕貞
     * Nosso: …丌止亡咎利羕貞

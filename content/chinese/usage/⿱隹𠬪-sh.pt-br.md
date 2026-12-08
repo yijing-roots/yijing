@@ -9,7 +9,26 @@ No [[Hex17L4]] (隨有獲, "seguir e obter presa"), onde o texto recebido tem �
 [[Shangbo III]] \[p.33 do PDF, tira 17, 1º caractere da tira]
 :::
 
+O mesmo caractere aparece no [[Hex40L2]] (田獲三狐, no texto recebido) e no [[Hex52]] (不獲其身):
+
+![Manuscrito, tira 37](/chinese/pict/⿱隹𠬪-sh-original-2.png)
+
+::: figcaption
+[[Shangbo III]] \[p.53 do PDF, tira 37, 4º pedaço, depois de 九二畋 ([[Hex40L2]])]
+:::
+
+![Manuscrito, tira 48](/chinese/pict/⿱隹𠬪-sh-original-3.png)
+
+::: figcaption
+[[Shangbo III]] \[p.64 do PDF, tira 48, 1º pedaço, depois de 丌伓不 ([[Hex52]])]
+:::
+
 ## Fatos
+* **No [[Hex40L2]] e no [[Hex52]]**, os editores imprimem a mesma forma:
+
+  ![Transcrito, tira 37](/chinese/pict/⿱隹𠬪-sh-transcr-2-wbg.png) ![Transcrito, tira 48](/chinese/pict/⿱隹𠬪-sh-transcr-3-wbg.png) — [[Shangbo III]] \[p.53 e p.64 do PDF]
+
+  A nossa transcrição tinha nesses dois lugares 蒦 (com 艹 em cima e um só 又), uma forma parecida (corrigido em 2026-12-08). Na tira 37 falta a parte esquerda que a tira 17 tem; segundo os organizadores do [[Shangbo Jishi III]], é o 丹 de 臒, cujo traço escrito fora da tira se perdeu.
 * Os editores do [[Shangbo III]] imprimem o caractere assim e leem 獲:
 
   ![Transcrito](/chinese/pict/⿱隹𠬪-sh-transcr-wbg.png) — [[Shangbo III]] \[p.33 do PDF]
@@ -42,6 +61,7 @@ Segundo o [[Shangbo Jishi III]], p.59 do livro (p.63 do PDF):
 * 李運富 (1997-10): nas tiras de Chu, a parte de cima desses caracteres é 隹, com os pés do pássaro passados para a esquerda; é 隻.
 * 黃錫全 (2004-04-29; 2006-01): o traço vertical direito de um 丹 à esquerda se junta ao vertical esquerdo de 隹; transcreve 臒, lido 獲.
 * 侯乃峰 (2009-03): é mais provável que a esquerda seja 爪 (a mão).
+* No [[Hex40L2]] (p.105-106 do livro): os editores leem 獲; 何琳儀 (2007-11) transcreve 臒; os organizadores: transcrever 臒; o 丹 da esquerda devia estar na margem, fora da tira, e o copista o perdeu (um "caractere com traço vazio", veja o 鄭子家喪, vol. 7, 甲 5).
 * Os organizadores (按): a mesma forma está nas tiras 37 e 48 deste texto e em outros textos de Chu (昭王與龔之脽, 曹沫之陳, 競公瘧); os editores do 曹沫之陳 a leem 臒 → 獲.
 * Sobre o resto da linha: 李學勤 (2004-01) acha 工 um erro; 廖名春 (2004-04-16) lê 功 ("mérito"); 丁四新 (2011-04) lê 凶 ("desgraça"), como o texto recebido; 張新俊 (2005-04) diz que o traço a mais à direita de 工, aqui e na tira anterior, é só enfeite.
 
