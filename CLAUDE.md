@@ -289,22 +289,41 @@ Things learned while working that are not obvious from the files:
 
 * Generator bug, for later (the user noticed, 2026-12-07): the characters 𢷺 and 𫅪 are not shown as their `inline_img` in the html, although their pages (`𢷺-mw.md`, `𫅪-mw.md`) define it.
 
+## To check when translating
+Doubts about what the manuscript shows, left open until the line is translated (the user, 2026-12-08: "we will check these when the translations of the lines start"). Each one is also marked on its page with a line that starts with **A conferir**, so `grep -rl 'A conferir' content` lists them. When a line is translated, look at its items here, decide on the photo, update the page and remove the item.
+* Hex05L2: ⿰土⿸尸少-sh, the editors' 尸 may be the Chu 尾. Shaughnessy's EA6A here has no page or image yet.
+* Hex05L3: Shaughnessy's EA6C has no page or image yet (sh2 圠).
+* Hex06L2, Hex25, Hex25L6, Hex62L6: ⿰礻青-sh vs Shaughnessy's EA6F (示 on the right).
+* Hex06: 懥 vs Shaughnessy's EA6D (心 under 疐). Hex06L6: 繙 vs EA70 (top of 番).
+* Hex06L4: ⿺辶复-sh vs Shaughnessy's EA74 (幺 and 夂); a first look at the photo agrees with the editors.
+* Hex07L5: sh2 𧗿 vs the editors' printed form (行 around something like 幺 over 止); needs a usage page.
+* Hex08: ⿱穴𬐘-sh (穴 or 宀 on top). Hex08L1: 海 vs Shaughnessy's EA75.
+* Hex15L5: ⿰貝畐-sh (貝 beside 畐, or 畐 over 貝).
+* Hex16L4: ⿱啇土-sh (badly faded).
+* Hex23L1, Hex23L2 (mw): 蔕-mw, 蔕 or ⿰苜戈.
+* Hex24L5: 𦎫-sh (one photo from the damaged top of the strip).
+* Hex26: ⿰土竺-sh vs Shaughnessy's EA45 (土 underneath); the photo seems to agree with Shaughnessy. Hex26L3: 戏 vs EA84.
+* Hex27L1: 𢭃-mw (the right part does not clearly look like 豆).
+* Hex27L4 (mw): one damaged character (氵 visible) and a lost ＝; how to write it.
+* Hex30L3, Hex61L3 (mw): 鼔 or 鼓.
+* Hex31L3, Hex07L5: 𡠦-sh, 女 or a deformed foot (止).
+* Hex33: 豚 vs Shaughnessy's EA4E (肉 over 豕). Hex33L2: ⿰玉弋 vs EA8F (戈 or 弋).
+* Hex38L3: 佊 vs Shaughnessy's EA93 (like 攸).
+* Hex52L2: 陵-sh, no photo crop yet. Hex52L3: 瞙 vs Shaughnessy's EB06 (目 beside 堇).
+* Hex53L1: ⿲𠂤水𠂤-sh vs EB0B. Hex53L2: 鑾-sh vs EB0D.
+* Hex55L4: 斗 vs Shaughnessy's EB0E (something on the left).
+* Hex59L1: 拯 vs Shaughnessy's EB12 (like 整).
+* Hex62L6: ⿱化止-sh vs EB14 (like 湯).
+* Hex63L4: 䋈-sh vs EB15.
+
 ## Pending review by the user
 Decisions and uncertain points that the user has not reviewed yet (newest first). Remove an item once the user has reviewed it.
 * Shaughnessy's private-use characters in `sh` where sh2 is a Unicode character (2026-12-08). Every such glyph was compared with the editors' print (or, where marked on the page, only with the sh2 Unicode character), at small size:
     * Two sh2 errors found and corrected: Hex16L2 紒→⿰矢介 (矢 beside 介; the editors' note and CUHK, following 季旭昇, both say so) and Hex53L2 陘→𡋴 (阪 over 土, "slope"; the editors say it is 阪; Mawangdui has 坂). New usage pages ⿰矢介-sh and 𡋴-sh; their inline images are Shaughnessy's svgs (same form). The 鑾-sh page named the wrong codepoint (EB0C instead of EB0D) and was corrected.
     * Same form, so `sh` now links the usage page: EA9D 欽-sh (Hex44L5), EB0F ⿱來土-sh (Hex48) and 莝-sh (Hex55L5), EA4C 陵-sh (Hex52L2, the 隨 of 不拯其隨; sh2 also linked now, and the 陵-sh page mentions it, without a photo crop yet).
-    * Every one of these codepoints now has a pointer page in pt-br saying what the editors print and whether Shaughnessy's form is the same. Where it differs, the photo has not been checked yet (next task): EB12 (Hex59L1, his glyph looks like 整, the editors print 拯), EB06 (Hex52L3, 目 beside 堇 / 瞙), EB0E (Hex55L4, 斗 with something on the left / 斗), EA75 (Hex08L1, / 海), EA84 (Hex26L3, / 戏), EA93 (Hex38L3, like 攸 / 佊), EB0D (鑾), EB15 (䋈), EA74 in Hex06L4 (his 𨒥 form; the editors print ⿺辶复, and a first look at the photo agrees with them). Slight layout differences only: EA4E (豚), EA6D (懥), EA8F (⿰玉弋), EA70 (繙).
+    * Every one of these codepoints now has a pointer page in pt-br saying what the editors print and whether Shaughnessy's form is the same. Where it differs, the photo has not been checked yet; these are listed under "To check when translating" and marked on the pages: EB12 (Hex59L1, his glyph looks like 整, the editors print 拯), EB06 (Hex52L3, 目 beside 堇 / 瞙), EB0E (Hex55L4, 斗 with something on the left / 斗), EA75 (Hex08L1, / 海), EA84 (Hex26L3, / 戏), EA93 (Hex38L3, like 攸 / 佊), EB0D (鑾), EB15 (䋈), EA74 in Hex06L4 (his 𨒥 form; the editors print ⿺辶复, and a first look at the photo agrees with them). Slight layout differences only: EA4E (豚), EA6D (懥), EA8F (⿰玉弋), EA70 (繙).
     * Hex07L5 sh2 has 𧗿, a rare character with no usage page; the editors' printed form (行 around something like 幺 over 止) should be checked against 𧗿 and given a page (the editors say it is the 帥 "to command" of the received text).
     * EA6A (Hex05L2) and EA6C (Hex05L3) have no page and no image at all, so they show as nothing in the `sh` text: a crop from Shaughnessy's PDF is needed. The `[[⿰玉弋]]` link in Hex33L2 sh2 points to an old-style page without the `-sh` suffix.
-* The user's older pages were revised (2026-12-08), as the user allowed; their conclusions are kept and marked as theirs:
-    * ⿰肉父-mw: Identificação tightened (the silk comparison already shows 月 = 肉; the conclusion now names both Hex31 and Hex52). The 說文 explanation of 父 is quoted exactly.
-    * 蔕-mw: Identificação now says which form it describes (the ⿰苜戈 of unknown source). Shaughnessy's form also has 戈. Both readings are left open; mw follows Jicheng.
-    * 無: corrected. The loan "not, without" begins in Western Zhou bronzes (萬年無疆), not after the Western Zhou. The 說文 gloss of 𣞤 is 豐也 ("abundance"), not 法也; 𡘲 is not "law". 亡 means "to lose", not "to destroy". The broken sentence was completed and the 段注 explained.
-    * 需: corrected. 而 is attested from early Western Zhou bronzes (大盂鼎) and 需 from Shang bronzes. The Shanghai title of Hex05 is ⿰子而, so the guess that 需 was not the original title was withdrawn (the page says so). The CUHK explanation of 需 and Lin Yiguang's 需 = 濡 were added.
-    * 蒙: rewritten with sources (說文 王女, 爾雅 / 郭璞 女蘿, CUHK). The unsourced "original sense (Shang-Zhou)" was dropped: the earliest 蒙 in CUHK is Warring States.
-    * ⿱八犮 (the user's page with the 簡帛網 article reading 拔): merged into ⿱丷犮-sh, under Interpretações, with the user's quote and translation.
-    * 悔-mw: added a link to 𢘓-sh (Shanghai's 母 over 心).
 * Systematic check of every sh2 value against the 上博 editors' print (2026-12-08, Hex18-64; Hex04-17 had been re-checked before). No transcription errors were found, but nine sh2 values still held Shaughnessy's Private Use Area characters, which the terminal does not show. They now link new usage pages, with photo, editors' print, the editors' note, Formas antigas, and an svg (ours, or Shaughnessy's when the form is the same):
     * ⿱穴𬐘-sh (寧, Hex08) and 𨒥-sh (後, Hex08 and Hex18). U+EA74 is 𨒥 (辶 + 幺 + 夂, the 說文 古文 of 後), not 逡: the photos show the 幺 clearly.
     * ⿱冬心-sh (終, Hex15). Unicode has 㤏 (心 beside 冬), not this form.

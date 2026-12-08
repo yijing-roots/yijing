@@ -34,3 +34,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Editores) É uma forma de 復.
 * 复 é tradicionalmente lido como um pé (夂) indo e voltando de um lugar (para o [[CUHK Lexis]], a casa escavada na terra com o pé que entra e sai); com 彳 ou 辶 a ideia de caminho fica explícita: "voltar pelo caminho".
 * *(Interpretação nossa, a verificar)* Com 辶, o desenho insiste no percurso feito para voltar. No [[Hex24L5]] (敦復, "retorno sincero"), um dos poucos trechos do [[Hex24]] que sobreviveram em Xangai, o retorno aparece assim, com o caminho desenhado.
+
+**A conferir** (quando a linha for traduzida): no [[Hex06L4]], [[Unearthing the Changes]] usa U+EA74 (辶 com 幺 e 夂, a forma de [[𨒥-sh]]), e os editores imprimem ⿺辶复. Um primeiro olhar na foto concorda com os editores; recortar e conferir.

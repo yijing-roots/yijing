@@ -32,3 +32,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ## Interpretações
 * (Editores) 䋈 = 袽: trapo, estopa, usada para tapar furos no barco.
 * *(Interpretação nossa, a verificar)* Os três textos usam o mesmo som (如 / 奴) com componentes diferentes: 糸 (fio), 衣 (roupa) e 艹 (planta). O fio fala do material, a roupa do trapo, a planta de uma fibra vegetal como estopa. A imagem do hexagrama 既濟 ("já atravessou o rio") é a do barco: mesmo depois da travessia, é preciso ter trapos à mão para tapar os furos.
+
+**A conferir** (quando a linha for traduzida): a forma de [[Unearthing the Changes]] (U+EB15, 糸 ao lado de algo como 交 ou 夌) difere da dos editores; ver qual a foto mostra.

@@ -35,3 +35,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Editores) Empréstimo de som: o caractere é lido como 畜, "criar animais, acumular".
 * ([[CUHK Lexis]]) 畜 desenha os animais amarrados no cercado; a ideia de "cercado" combina com a leitura abaixo.
 * *(Interpretação nossa, a verificar)* Pelo desenho: 竺 (bambu) sobre 土 (terra) lembra um cercado ou um depósito feito de bambu sobre o chão, o lugar onde se guarda o que foi juntado ou onde se criam animais, o que combina com o sentido de 畜.
+
+**A conferir** (quando a linha for traduzida): a forma de [[Unearthing the Changes]] (⿱竺土) difere da dos editores (⿰土竺), e a foto parece concordar com Shaughnessy. Decidir pela foto ampliada.

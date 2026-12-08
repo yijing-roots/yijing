@@ -34,3 +34,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Editores) Não identificado; corresponde a 衎衎.
 * 鑾 é o sino que pendia dos arreios dos cavalos e do carro do soberano. *(a verificar: se a forma da tira é mesmo 鑾)*
 * *(Interpretação nossa, a verificar)* Se for mesmo 鑾, a imagem é sonora: o tilintar dos sinos (鑾鑾) como o som da alegria de quem come e bebe em paz. O ganso, nesta linha, chegou à pedra grande (磐) e se alimenta com calma.
+
+**A conferir** (quando a linha for traduzida): a forma de [[Unearthing the Changes]] (U+EB0D, parecida com 保 sobre 黽) difere da dos editores; ver qual a foto mostra.

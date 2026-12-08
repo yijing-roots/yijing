@@ -35,3 +35,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ## Interpretações
 * (Editores) Usado por 過.
 * *(Interpretação nossa, a verificar)* 止 é o pé, o andar; 化 é a mudança (uma pessoa em pé e outra virada, de cabeça para baixo). Um pé que muda de lugar: passar, atravessar, ir além. É a mesma ideia de 過, que tem 辶 (andar).
+
+**A conferir** (quando a linha for traduzida): a forma de [[Unearthing the Changes]] (U+EB14, parecida com 湯) difere da dos editores; ver qual a foto mostra.

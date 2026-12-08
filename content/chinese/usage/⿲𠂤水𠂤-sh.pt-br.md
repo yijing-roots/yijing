@@ -37,3 +37,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Mawangdui) 淵, "águas fundas": a parte direita de 淵 (𣶒) também desenha água entre margens.
 * *(Interpretação nossa, a verificar)* O desenho da tira (água entre dois barrancos) é muito parecido com o 淵 antigo dos bronzes (água entre duas margens, 𣶒). Mawangdui escreve 淵 neste lugar: os dois manuscritos podem estar desenhando a mesma imagem.
 * *(Interpretação nossa, a verificar)* O desenho é quase uma paisagem vista de cima: dois barrancos e a água correndo no meio. O ganso que pousa ali está no primeiro degrau do seu avanço (漸): ainda junto à água, antes da terra firme, das árvores e dos montes das linhas seguintes.
+
+**A conferir** (quando a linha for traduzida): a forma de [[Unearthing the Changes]] (U+EB0B, 水 entre dois 阝) é parecida, mas não igual à dos editores; ver qual a foto mostra.

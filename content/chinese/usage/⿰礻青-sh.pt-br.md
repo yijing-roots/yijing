@@ -45,3 +45,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Editores) Lido 眚, pelo som (生/青).
 * ([[CUHK Lexis]]) 眚 e 省 eram o mesmo caractere (o broto sobre o olho): o 省 de Mawangdui e o 眚 do texto recebido são a mesma palavra.
 * *(Interpretação nossa, a verificar)* 眚 é, pelo desenho, um olho (目) com algo crescendo (生): uma doença do olho, a vista turva, e daí "erro". Com 示 (o altar dos espíritos) no lugar do olho, a falha deixa de ser um erro de visão e passa a ser uma falta diante dos espíritos, um mal que vem do sagrado. É a mesma preocupação do nome do [[Hex25]], 亡忘 (无妄, "sem desatino").
+
+**A conferir** (quando a linha for traduzida): a forma de [[Unearthing the Changes]] (U+EA6F, com 示 à direita) difere da dos editores; ver qual a foto mostra, em cada uma das quatro linhas.
