@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：擊蒙；不利為寇，利禦寇。
     mw: …九擊…利所寇
-    sh: 上九毄尨不利為[[⿱宀⿺元戈-sh]]利[[迎-sh]][[⿱宀⿺元戈-sh]]
+    sh: 上九[[毄-sh]]尨不利為[[⿱宀⿺元戈-sh]]利[[迎-sh]][[⿱宀⿺元戈-sh]]
 tuanzhuan: # commentary
   sources:
     re: |

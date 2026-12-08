@@ -26,8 +26,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex04L6]]
     * Shaughnessy: 上九𣪠尨不𥝢為[[⿱宀⿺元戈-sh]]𥝢御[[⿱宀⿺元戈-sh]]
-    * Nosso: 上九毄尨不利為[[⿱宀⿺元戈-sh]]利[[迎-sh]][[⿱宀⿺元戈-sh]]
-    * Diferenças: 𣪠 → 毄; 𥝢 → 利; 𥝢御 → 利[[迎-sh]]
+    * Nosso: 上九[[毄-sh]]尨不利為[[⿱宀⿺元戈-sh]]利[[迎-sh]][[⿱宀⿺元戈-sh]]
+    * Diferenças: 𣪠 → [[毄-sh]]; 𥝢 → 利; 𥝢御 → 利[[迎-sh]]
 
 ## [[Hex05]]
 
