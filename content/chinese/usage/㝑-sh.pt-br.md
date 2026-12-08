@@ -14,6 +14,9 @@ No [[Hex44L2]] (不利賓, "não é favorável aos hóspedes"), onde o texto rec
 
   ![Transcrito](/chinese/pict/㝑-sh-transcr-wbg.png) — [[Shangbo III]]
 
+* **Composição:** ⿱宀方
+    * 宀: o teto da casa.
+    * 方: aqui, o desenho da pessoa que chega (nos ossos oraculares, 賓 é uma pessoa, às vezes com o pé 止, debaixo do teto); escrito como 方 ou 万.
 * [[Unearthing the Changes]] transcreve 𡧊 (宀 sobre 万).
 * O Manuscrito de Mawangdui e o texto recebido têm 賓.
 * O [[Shuowen Jiezi]] explica 賓 como "所敬也。从貝𡧍聲" ("aquele a quem se honra; de 貝, com 𡧍 como som").
@@ -31,6 +34,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos oraculares, 賓 é 宀 (a casa) com 人 (uma pessoa), às vezes com 止 (o pé de quem chega): o anfitrião que recebe o hóspede sob o teto (segue 葉玉森). O sentido original é "hóspede". A pessoa às vezes é escrita como 万 (a forma antiga de 丏), que também dá o som. Nos ossos, 賓 é o nome de um sacrifício e um nome de pessoa.
     * Nos bronzes, acrescenta-se 貝: segundo 王國維, os presentes dados ao hóspede ("o hóspede que chega sempre recebe algo; dar o presente se chama 賓"). Por isso 賓 também quer dizer "presentear" (二祀𠨘其卣: "賓貝五朋", "presenteou cinco fios de conchas").
     * Nas tiras dos Reinos Combatentes, 賓 também é usado por 濱, "margem" (上博．容成氏: 河賓).
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.112 do livro (p.116 do PDF): os editores: 賓, "quem vem de fora"; o que está no saco não alcança os de fora, por isso "não é favorável ao hóspede". Mawangdui tem 枹 (e o texto recebido 包) no lugar do 橐 do manuscrito; 周波 (2004-06-06): nos Reinos Combatentes, 橐 se usa por 苞 / 包; 李零 (2006-04): 橐 é "o saco grande".
 
 ## Interpretações
 * (Editores) Forma antiga de 賓, igual à dos ossos oraculares.

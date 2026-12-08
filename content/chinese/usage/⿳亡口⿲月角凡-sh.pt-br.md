@@ -16,6 +16,12 @@ No [[Hex44L1]] (羸豕孚蹢躅, "o porco magro/preso fica inquieto"), onde o te
 
 * Na nota, explicam ([[Shangbo III]], p.195 do PDF): "de 角, com o som de 𣎆 (a parte de cima de 羸); o caractere aparece nas tiras de 望山 e de 曾侯乙, e se lê 羸". 羸豕 seria "o porco castrado", ou, lendo 累豕, "o porco amarrado".
 * Na foto, a tinta está muito apagada; só se distingue bem a parte de cima.
+* **Composição:** ⿳亡口⿲月角凡
+    * 亡 sobre 口, em cima: a parte de cima de 𣎆 / 羸 (para muitos, a cabeça de um animal).
+    * 月 (肉): a carne, o corpo.
+    * 角: o chifre.
+    * 凡: aqui no lugar das patas do animal (em 羸, embaixo há 羊, o carneiro).
+    * O 羸 de hoje é 𣎆 com 羊: "o carneiro magro, fraco".
 * [[Unearthing the Changes]] transcreve 羸. O Manuscrito de Mawangdui também tem 羸.
 * O nome ⿳亡口⿲月角凡 só descreve a forma impressa; não existe no Unicode.
 
@@ -36,6 +42,12 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ::: figcaption
 [[Shangbo III]] \[p.69 do PDF, tira 53, 2º pedaço, no [[Hex56L1]], após 初六遊]
 :::
+
+### Na literatura
+Segundo o [[Shangbo Jishi III]], p.111-112 do livro (p.115-116 do PDF), sobre o [[Hex44L1]] (羸豕孚蹢躅):
+
+* Os editores: 羸豕, "o porco fraco"; ou 羸 lido 累, "o porco amarrado"; Mawangdui 羸豨復，適屬.
+* 陳惠玲 (2005-10, p.104) e 李零 (2006-04): 是蜀 se lê 蹢躅 ("andar sem sossego").
 
 ## Interpretações
 * (Editores) Variante de 羸, com 角 no lugar de 羊.
