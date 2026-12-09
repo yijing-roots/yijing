@@ -1,7 +1,7 @@
 ---
 title: Citações antigas do Zhouyi
 ---
-Os textos mais antigos que citam o Zhouyi são histórias de consultas ao oráculo. Elas mostram que palavras do texto já circulavam, e como eram lidas, séculos antes dos manuscritos que temos. Esta página reúne as citações dos textos que temos em `srcmat/texts`: [[Zuozhuan]], [[Guoyu]] e [[Lunyu]]. As variantes que outras fontes registram (Han e depois) estão nas listas de variantes de cada linha.
+Os textos mais antigos que citam o Zhouyi são histórias de consultas ao oráculo. Elas mostram que palavras do texto já circulavam, e como eram lidas, séculos antes dos manuscritos que temos. Esta página reúne as citações dos textos que temos em `srcmat/texts`: [[Zuozhuan]], [[Guoyu]] e [[Lunyu]] (as consultas, séc. VII-V AEC), e [[Liji]], [[Xunzi]], [[Lushi Chunqiu]], [[Huainanzi]] e [[Shuoyuan]] (citações em argumentos, séc. IV-I AEC). As variantes que outras fontes registram (Han e depois) estão nas listas de variantes de cada linha.
 
 Os anos são os dos fatos narrados, não os da escrita: o [[Zuozhuan]] e o [[Guoyu]] foram compostos depois, provavelmente nos séc. V-IV AEC. "X之Y" quer dizer "X que se torna Y": o hexagrama obtido e o hexagrama que resulta quando a linha que muda se transforma. A linha citada é a linha que muda.
 
@@ -21,6 +21,20 @@ Os anos são os dos fatos narrados, não os da escrita: o [[Zuozhuan]] e o [[Guo
 * **486 AEC** (Zuozhuan, 哀公九年): 陽虎以周易筮之，遇泰之需: o comentário fala de 帝乙之元子, 歸妹 e 祉 ("bênção"), as palavras de [[Hex11L5]] (帝乙歸妹以祉), sem citá-las por inteiro.
 * **Séc. V AEC** ([[Lunyu]], 子路 13.22): 孔子 cita "不恆其德，或承之羞" = [[Hex32L3]], igual, e acrescenta: 不占而已矣 ("é só não consultar o oráculo", ou "basta não precisar consultar": leitura discutida).
 
+## Citações em argumentos (séc. IV-I AEC)
+Aqui o Zhouyi é citado como autoridade ("o Yi diz: …"), sem consulta. Só as frases do texto das linhas e dos julgamentos; as citações dos comentários (象, 彖, 繫辭, 文言) não estão listadas.
+* [[Liji]] (compilado no séc. I AEC; os capítulos são mais antigos):
+    * 表記: "初筮告，再三瀆，瀆則不告" = [[Hex04]]; "不家食，吉" = [[Hex26]]; "不事王侯，高尚其事" = [[Hex18L6]]. Todas iguais.
+    * 坊記: "東鄰殺牛，不如西鄰之禴祭，寔受其福" ≈ [[Hex63L5]] (寔 por 實); **"不耕穫，不菑畬，凶"** ≈ [[Hex25L2]], onde o texto recebido termina com 則利有攸往 ("então é favorável ter aonde ir"): o 坊記 conhecia a linha com o sentido oposto.
+    * 緇衣: "不恆其德，或承之羞" = [[Hex32L3]], e "恆其德偵，婦人吉，夫子凶" ≈ [[Hex32L5]] (偵 por 貞; ver [[偵]]).
+    * 經解: "君子慎始，差若豪氂，繆以千里" é dado como palavra do 易, mas não está no Zhouyi nem nos comentários que conhecemos ([[Shuoyuan]], 建本, cita algo parecido).
+* [[Xunzi]] (séc. III AEC), 大略: "復自道，何其咎" = [[Hex09L1]] (sem o 吉 final).
+* [[Lushi Chunqiu]] (c. 239 AEC): 務本, "復自道，何其咎，吉" = [[Hex09L1]], igual; **慎大, "愬愬履虎尾，終吉"** ≈ [[Hex10L4]] (recebido: 履虎尾，愬愬終吉), com a ordem trocada.
+* [[Huainanzi]] (139 AEC): 人間訓, "潛龍勿用" = [[Hex01L1]] e "君子終日乾乾，夕惕若厲，無咎" = [[Hex01L3]]; 繆稱訓, "亢龍有悔" = [[Hex01L6]], "含章可貞" = [[Hex02L3]], "乘馬班如，泣血漣如" = [[Hex03L6]], "即鹿無虞，惟入于林中，君子幾不如舍，往吝" = [[Hex03L3]], "同人於野，利涉大川" ≈ [[Hex13]] (sem 亨); 齊俗訓, "履霜，堅冰至" = [[Hex02L1]]; 氾論訓, "小過亨，利貞" = [[Hex62]]; 泰族訓, "鳴鶴在陰，其子和之" = [[Hex61L2]].
+* [[Shuoyuan]] (劉向, séc. I AEC; capítulos nomeados de memória): 正諫, "王臣蹇蹇，匪躬之故" = [[Hex39L2]]; 敬慎, **"謙亨，君子有終吉"** ≈ [[Hex15]] (recebido: 謙：亨，君子有終, sem 吉); 奉使, "渙其群，元吉" = [[Hex59L4]]; 至公, "無首，吉" = o 用九 de [[Hex01]]; 雜言, "困亨貞，大人吉，無咎。有言不信" = [[Hex47]]; 反質, "東鄰殺牛，不如西鄰之禴祭" = [[Hex63L5]]. O 反質 também conta que 孔子, ao tirar 賁, suspirou (a mesma história está no 孔子家語).
+
+As diferenças em negrito foram postas nas listas de variantes das linhas.
+
 ## Consultas sem citação do texto
 Consultas em que o texto dito não é o do Zhouyi que conhecemos (vem de outro livro de adivinhação, ou é a interpretação do adivinho):
 * 661 AEC (閔公元年): 遇屯之比 (畢萬); só a leitura dos trigramas.
@@ -34,7 +48,8 @@ Consultas em que o texto dito não é o do Zhouyi que conhecemos (vem de outro l
 ## O que não foi conferido
 * Os textos são os do Wikisource (`srcmat/texts`); não foram comparados com outra edição (ver a falta de 无 no 襄公九年).
 * As datas foram calculadas a partir do ano do duque (por exemplo, 莊公二十二年 = 672 AEC).
-* Outras obras antigas que citam o Zhouyi e que ainda não temos: 禮記 (緇衣, 經解…), 荀子 (大略, 非相), 呂氏春秋, 戰國策, 說苑, 淮南子, 史記, 漢書, e os textos de Chu escavados (por exemplo os 上博 que citam o Zhouyi).
+* Os textos dos séc. IV-I AEC também são do Wikisource e não foram comparados com outra edição; foram procurados pelas frases exatas do texto recebido (frases de 4 caracteres ou mais) e pelas palavras 易曰, 周易, 易稱: uma citação com outras palavras pode ter escapado.
+* Outras obras antigas que citam o Zhouyi e que ainda não temos: 戰國策 (o download falhou), 史記, 漢書, 後漢書, 春秋繁露, 新序, 法言, 鹽鐵論, 白虎通, e os textos escavados (por exemplo, textos de Chu do 上博 e do 郭店 que citam o Zhouyi).
 
 ## Interpretações
 * Nos séc. VII-V AEC, o Zhouyi era usado como hoje lemos: obtém-se um hexagrama, uma linha que muda, e lê-se a frase dessa linha. As frases citadas são quase sempre iguais ao texto recebido; as poucas diferenças (衁, 貺, 享) são de escrita, não de sentido (interpretação nossa).

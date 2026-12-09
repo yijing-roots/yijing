@@ -9,6 +9,13 @@ zhouyi: # judgement
       九五：東鄰殺牛，不如西鄰之禴祭，實受其福。
     mw: 九五東鄰殺牛以祭不若西鄰之濯祭實受亓福吉乚
     sh: 九五東[[⿱𥫗吝-sh]]殺牛不女西[[⿱𥫗吝-sh]]之酌祭是受福吉
+variants:
+  - s: yin
+    e: "禮記〈坊記〉"
+    et: "Liji (禮記), capítulo 坊記"
+    r: "實"
+    v: "寔"
+    p: "[[Liji]] 坊記 · [[Citações antigas do Zhouyi]]"
 tuanzhuan: # commentary
   sources:
     re: |

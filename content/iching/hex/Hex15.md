@@ -34,6 +34,12 @@ variants:
     r: "亨"
     v: "亯"
     p: "[[Wang Huaping 2020]] p.114"
+  - s: yin
+    e: "說苑〈敬慎〉"
+    et: "Shuoyuan (說苑, 劉向, séc. I AEC), capítulo 敬慎"
+    r: "君子有終"
+    v: "君子有終吉"
+    p: "[[Shuoyuan]] 敬慎 · [[Citações antigas do Zhouyi]]"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,6 +10,13 @@ zhouyi: # judgement
     fu: …不耕獲不…
     mw: 六二不耕穫不菑餘乚利有�往乚
     sh: 六二不[[⿰井爭-sh]]而[[⿰禾隻-sh]]不畜之…
+variants:
+  - s: yin
+    e: "禮記〈坊記〉"
+    et: "Liji (禮記), capítulo 坊記"
+    r: "則利有攸往"
+    v: "凶"
+    p: "[[Liji]] 坊記 · [[Citações antigas do Zhouyi]]"
 tuanzhuan: # commentary
   sources:
     re: |
