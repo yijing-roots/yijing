@@ -446,6 +446,8 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
 * The image-only pages used only by Shaughnessy's text and by the tsi/wj/ma/fu sources have no usage page yet. This is low priority, since there are no photos of them in srcmat.
 
 ## Current work
+Started 2026-12-09 (the user asked): `content/history/元亨利貞.pt-br.md`, a working page gathering every view of 元, 亨, 利, 貞 (facts first, with pre-Confucian uses; then the readings, ancient to modern and non-academic). The user wants many points of view, not only academic ones, preferably the oldest words used for them; to be explored together.
+
 The sh and mw transcriptions are finished (Hex01-64), and every uncommon character in them has a usage page. The historical-forms pass is done (2026-12-07). Next: the literature pass (see Milestones; next step: 丁四新's 校注 against every -mw and -sh usage page and the To check items), and the user's review of the items below. The Xiping stone and Dunhuang sources wait for two books (see srcmat).
 
 When a drawing could show different things, include every interpretation found, and add new ones of your own when you can argue for them, marked as ours. This is a pt-br first project: usage pages are written in pt-br and translated later.
