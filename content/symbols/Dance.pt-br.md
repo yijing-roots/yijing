@@ -13,6 +13,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Wen Yiduo]] (《說舞》, p. 180): partindo de uma dança dos aborígines australianos, a dança primitiva teria quatro fins: pôr em movimento toda a vida do grupo, exprimir a vida pelo ritmo, afirmar a vida (a caça, a guerra, o amor) e protegê-la, unindo o grupo.
 * [[Rutt]] (p. 346): a dança 萬, com flautas e plumas de faisão (Shijing, 簡兮: "左手執籥，右手秉翟"), era uma cerimônia de sacrifício; e o Shijing (宛丘: "坎其擊鼓，宛丘之下，無冬無夏，值其鷺羽"), a dança com a pluma de garça. O [[Hex53]] diz das penas do ganso: "其羽可用為儀".
 * [[Chang 1983]] (p. 47): os 巫, os xamãs da China antiga, dançavam para fazer descer os espíritos, e faziam chover.
 * [[Granet 1919]]: os mestres de dança do 周禮 dirigiam a dança das plumas nas cerimônias da seca.
