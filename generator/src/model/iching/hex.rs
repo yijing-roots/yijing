@@ -31,6 +31,10 @@ pub struct HexPage
   /** Wenyan Zhuan - commentary on the words - only available for hex1 and hex2 */
   pub wenyan: Option<MultiSourceLang>,
 
+  /** variant readings recorded by the commentaries and collations (a markdown list per language) */
+  #[serde(default)]
+  pub variants: Option<MultiLang>,
+
   /** interpretations of the meaning */
   #[serde(default)]
   pub interpretations: HashMap<String, MultiLang>,

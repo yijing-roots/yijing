@@ -13,6 +13,7 @@ pub struct Translations
 {
   pub lang: Language,
   pub name: &'static str,
+  pub variants: &'static str,
 
   // sources
   pub simplified: &'static str,
@@ -48,6 +49,7 @@ impl Translations
       lang: Language::PtBr,
 
       name: "Nome",
+      variants: "Variantes",
 
       simplified: "Simplificada",
       received: "Recebida (Clássica)",
@@ -79,6 +81,7 @@ impl Translations
       lang: Language::En,
 
       name: "Name",
+      variants: "Variants",
 
       simplified: "Received Simplified",
       received: "Received (traditional)",
