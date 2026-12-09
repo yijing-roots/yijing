@@ -1,0 +1,20 @@
+---
+title: Pé
+---
+Nos desenhos: 往 (o pé 止 sobre 王); 咎 (o pé que desce sobre a pessoa); 復 (o pé 夂 sob a casa).
+
+## Nos dicionários de símbolos
+Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do inconsciente coletivo). São interpretações, resumidas por nós.
+
+* [[Cirlot]] (verbete foot): símbolo ambivalente: para Jung, o pé liga o homem diretamente à realidade da terra; para Diel, o pé é a alma, porque sustenta o homem de pé.
+* [[Chevalier Gheerbrant]] (p. 397): as pegadas: o Buda que mede o universo com sete passos para cada lado, Vishnu com três passos (a terra, o espaço do meio e o céu). As pegadas de Deus e dos santos são veneradas na terra.
+
+## Sobre a China
+O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
+
+* Chevalier & Gheerbrant citam a pegada do 真人, o "homem verdadeiro" da tradição chinesa.
+* Fato do lado chinês: o Shijing (大雅, 生民) conta que a mãe dos Zhou, 姜嫄, concebeu ao pisar na pegada do deus: "履帝武敏歆" (conferido no texto baixado).
+
+## Com os desenhos
+
+* Nos desenhos, o pé diz a direção: virado para cima é ir (往), virado para baixo é vir ou chegar (各, 咎). Em 咎, o pé que vem sobre a pessoa é a desgraça que "chega". (interpretação nossa)
