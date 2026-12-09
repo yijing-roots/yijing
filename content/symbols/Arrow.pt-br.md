@@ -17,6 +17,7 @@ O que os dicionários dizem da China não foi conferido nas fontes chinesas, sal
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Wang Xiaodun]] (上册) (p. 295): 族, "clã", é uma flecha sob a bandeira (veja [[Flag]]).
 * [[Wang Xiaodun]] (p. 728), citando o 禮記 (月令) e 鄭玄: no rito de 高禖, a mulher recebia arco e flechas (授以弓矢), "sinal de pedir um filho homem" (não conferido).
 * [[Eberhard]] (PDF p.57): arco e flechas anunciam o nascimento de um menino; no terceiro dia, atiravam-se flechas de artemísia com um arco de amoreira, para afastar os maus espíritos (o 禮記 conta o costume; não conferido, o 禮記 não está em srcmat).
 * [[Eberhard]] (PDF p.24): partir uma flecha ao meio selava um acordo.
