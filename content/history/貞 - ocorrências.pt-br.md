@@ -1,9 +1,7 @@
 ---
 title: 貞 no Zhouyi - as ocorrências
 ---
-Todas as ocorrências de 貞 no texto recebido (julgamentos e linhas, com 用九/用六), agrupadas pela posição na frase. Só o texto, sem tradução: uma lista de trabalho para testar as leituras de 貞 (veja [[元亨利貞]]). Alguns grupos se sobrepõem (por exemplo 利永貞 está em "利 + palavra + 貞"); cada ocorrência aparece uma vez.
-Total: 111.
-
+Todas as ocorrências de 貞 no texto recebido (julgamentos e linhas, com 用九/用六), agrupadas pela posição na frase. Só o texto, sem tradução: uma lista de trabalho para testar as leituras de 貞 (veja [[元亨利貞]]). Alguns grupos se sobrepõem (por exemplo 利永貞 está em "利 + palavra + 貞"); cada ocorrência aparece uma vez. Total: 111.
 
 ## 利貞 (23)
 * [[Hex01]]: 乾：元亨，利**貞**。
