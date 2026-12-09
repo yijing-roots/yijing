@@ -1,7 +1,7 @@
 ---
 title: Citações antigas do Zhouyi
 ---
-Os textos mais antigos que citam o Zhouyi são histórias de consultas ao oráculo. Elas mostram que palavras do texto já circulavam, e como eram lidas, séculos antes dos manuscritos que temos. Esta página reúne as citações dos textos que temos em `srcmat/texts`: [[Zuozhuan]], [[Guoyu]] e [[Lunyu]] (as consultas, séc. VII-V AEC), e [[Liji]], [[Xunzi]], [[Lushi Chunqiu]], [[Huainanzi]] e [[Shuoyuan]] (citações em argumentos, séc. IV-I AEC). As variantes que outras fontes registram (Han e depois) estão nas listas de variantes de cada linha.
+Os textos mais antigos que citam o Zhouyi são histórias de consultas ao oráculo. Elas mostram que palavras do texto já circulavam, e como eram lidas, séculos antes dos manuscritos que temos. Esta página reúne as citações dos textos que temos em `srcmat/texts`: [[Zuozhuan]], [[Guoyu]] e [[Lunyu]] (as consultas, séc. VII-V AEC), [[Liji]], [[Xunzi]], [[Lushi Chunqiu]], [[Huainanzi]] e [[Shuoyuan]] (citações em argumentos, séc. IV-I AEC), e os textos Han (séc. II AEC - II EC). As variantes que outras fontes registram (Han e depois) estão nas listas de variantes de cada linha.
 
 Os anos são os dos fatos narrados, não os da escrita: o [[Zuozhuan]] e o [[Guoyu]] foram compostos depois, provavelmente nos séc. V-IV AEC. "X之Y" quer dizer "X que se torna Y": o hexagrama obtido e o hexagrama que resulta quando a linha que muda se transforma. A linha citada é a linha que muda.
 
@@ -35,6 +35,17 @@ Aqui o Zhouyi é citado como autoridade ("o Yi diz: …"), sem consulta. Só as 
 
 As diferenças em negrito foram postas nas listas de variantes das linhas.
 
+## Citações nos textos Han (séc. II AEC - II EC)
+Procuradas da mesma forma em [[Zhanguo Ce]], [[Shiji]], [[Hanshi Waizhuan]], [[Chunqiu Fanlu]], [[Xinxu]], [[Yantielun]], [[Hanshu]], [[Baihutong]], [[Lunheng]] e [[Hou Hanshu]] (lista completa em `srcmat/quotes/yiyue.tsv`). Nestes textos, a maior parte das citações do "易" é do 繫辭 e do 文言, não do texto das linhas. As citações das linhas são quase sempre iguais ao texto recebido, e as diferenças que importam já estão nas listas de variantes, porque o [[Wang Huaping 2020]] as registra: 史記 屈原傳, 井泄…可以汲 ([[Hex48L3]]); 史記 春申君傳 e 新序, 狐涉水，濡其尾 ([[Hex64]]); 白虎通, 介如石 ([[Hex16L2]]); 漢書, 日中見昧 ([[Hex55L3]]) e 在中餽，無攸遂 ([[Hex37L2]]); 淮南子 e 論衡, 窺 ([[Hex55L6]]). O que é novo:
+* [[Zhanguo Ce]], 秦策四 (fala de um conselheiro a 秦, séc. III AEC): "狐濡其尾", "isto quer dizer que começar é fácil, terminar é difícil" ([[Hex64]], abreviado). É a mesma fala que o [[Shiji]] (春申君傳) dá com 狐涉水，濡其尾.
+* [[Shiji]], 范雎蔡澤傳 (fala de 蔡澤, c. 255 AEC): "亢龍有悔" ([[Hex01L6]]) e, como "palavra do sábio", "飛龍在天，利見大人" ([[Hex01L5]]). 陳杞世家 e 田敬仲完世家 recontam a consulta de 672 AEC do 左傳 (觀之否); o 田敬仲完世家 diz 卜 ("consultar") onde o 陳杞世家 diz 以周易筮之.
+* [[Hanshi Waizhuan]], 卷3 (o conselho de 周公 a 伯禽) e 卷8: **"謙亨，君子有終吉"** ≈ [[Hex15]], com o mesmo 吉 a mais do [[Shuoyuan]]. A lista de variantes do 校釋 cita, para o 韓詩外傳, 危 em vez de 厲 em [[Hex52L3]]; o nosso texto do Wikisource tem 厲 (as edições diferem; não conferido).
+* [[Hanshu]], 宣元六王傳: **"借用白茅，無咎"** ≈ [[Hex28L1]] (借 por 藉).
+* [[Xinxu]], 雜事: "中孚處魚吉" ≈ [[Hex61]] (處 por 豚). Este texto do Wikisource tem erros de conversão (鹹 por 咸 na mesma frase), então o 處 pode ser erro da cópia: não foi posto nas variantes.
+* [[Yantielun]]: "焚如棄如" ([[Hex30L4]], sem o 死如 do meio) e "東鄰殺牛，不如西鄰之禴祭也" ([[Hex63L5]]); [[Lunheng]]: "東鄰殺牛，不如西鄰之祭" (sem 禴). São citações abreviadas, não variantes.
+* [[Chunqiu Fanlu]]: [[Hex09L1]] e [[Hex50L4]], iguais.
+* No [[Hou Hanshu]], várias citações estão nas notas de 李賢 (séc. VII EC), não no texto de 范曄 (por exemplo 以其匯徵吉, [[Hex11L1]]).
+
 ## Consultas sem citação do texto
 Consultas em que o texto dito não é o do Zhouyi que conhecemos (vem de outro livro de adivinhação, ou é a interpretação do adivinho):
 * 661 AEC (閔公元年): 遇屯之比 (畢萬); só a leitura dos trigramas.
@@ -51,7 +62,8 @@ Consultas em que o texto dito não é o do Zhouyi que conhecemos (vem de outro l
 * Os textos são os do Wikisource (`srcmat/texts`); não foram comparados com outra edição (ver a falta de 无 no 襄公九年).
 * As datas foram calculadas a partir do ano do duque (por exemplo, 莊公二十二年 = 672 AEC).
 * Os textos dos séc. IV-I AEC também são do Wikisource e não foram comparados com outra edição; foram procurados pelas frases exatas do texto recebido (frases de 4 caracteres ou mais) e pelas palavras 易曰, 周易, 易稱: uma citação com outras palavras pode ter escapado.
-* Outras obras antigas que citam o Zhouyi e que ainda não temos: 戰國策 (o download falhou), 史記, 漢書, 後漢書, 春秋繁露, 新序, 法言, 鹽鐵論, 白虎通, e os textos escavados (por exemplo, textos de Chu do 上博 e do 郭店 que citam o Zhouyi).
+* Também foram procurados, sem citações do Zhouyi: 法言, 儀禮, 周禮, 春秋公羊傳, 春秋穀梁傳, 列子, 墨子, 晏子春秋 (só frases comuns como 三日不食). O 潛夫論 não foi baixado (arquivos vazios). O 管子 traz um "易曰" que não é do Zhouyi.
+* Os textos escavados (por exemplo, os textos de Chu do 上博 e do 郭店) não estão no Wikisource: precisam dos livros com as fotos (ver a lista de livros a procurar).
 
 ## Interpretações
 * Nos séc. VII-V AEC, o Zhouyi era usado como hoje lemos: obtém-se um hexagrama, uma linha que muda, e lê-se a frase dessa linha. As frases citadas são quase sempre iguais ao texto recebido; as poucas diferenças (衁, 貺, 享) são de escrita, não de sentido (interpretação nossa).

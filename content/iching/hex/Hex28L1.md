@@ -15,6 +15,12 @@ variants:
     r: "藉"
     v: "籍"
     p: "[[Wang Huaping 2020]] p.203"
+  - s: yin
+    e: "漢書〈宣元六王傳〉"
+    et: "Hanshu (漢書, 班固, séc. I EC), capítulo 宣元六王傳"
+    r: "藉"
+    v: "借"
+    p: "[[Hanshu]] 宣元六王傳 · [[Citações antigas do Zhouyi]]"
 tuanzhuan: # commentary
   sources:
     re: |

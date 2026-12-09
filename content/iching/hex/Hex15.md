@@ -40,6 +40,12 @@ variants:
     r: "君子有終"
     v: "君子有終吉"
     p: "[[Shuoyuan]] 敬慎 · [[Citações antigas do Zhouyi]]"
+  - s: yin
+    e: "韓詩外傳 卷3、卷8"
+    et: "Hanshi waizhuan (韓詩外傳, 韓嬰, séc. II AEC), capítulos 3 e 8"
+    r: "君子有終"
+    v: "君子有終吉"
+    p: "[[Hanshi Waizhuan]] 卷3, 卷8 · [[Citações antigas do Zhouyi]]"
 tuanzhuan: # commentary
   sources:
     re: |
