@@ -12,6 +12,7 @@ zhouyi: # judgement
     mw: 六二蘩亓�
     sh: …
     xp: 六二賁其須
+    dh: 六二賁其須…
 tuanzhuan: # commentary
   sources:
     re: |

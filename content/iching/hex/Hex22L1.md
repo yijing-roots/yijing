@@ -12,6 +12,7 @@ zhouyi: # judgement
     mw: …舍車而徒乚
     sh: …
     xp: …轝而徒
+    dh: 初九賁其趾…
 tuanzhuan: # commentary
   sources:
     re: |
