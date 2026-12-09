@@ -1,0 +1,29 @@
+---
+title: 卣 por 攸 (manuscrito de Fuyang)
+---
+Onde o texto recebido tem 攸 (em 有攸往 "ter aonde ir", 无攸利 "nada a que seja favorável"), o 釋文 do editor das tiras de Fuyang (韓自強) imprime uma forma parecida com 函: um gancho por cima e, embaixo, uma caixa aberta em cima (凵) com um X dentro. Nós a escrevemos 卣, a palavra que o manuscrito de Xangai também usa no lugar de 攸 (ver [[卣]]). Mawangdui escreve 攸, como o texto recebido. Até 2026-12-09, o nosso `fu` tinha 攸, copiado de Shaughnessy.
+
+Desenho à mão do editor (à esquerda) e foto (à direita) da tira 21 (有 ⿰身宮 无 卣 利, [[Hex04L3]]); 卣 é o quarto caractere:
+
+![Tira 21 de Fuyang, desenho e foto](/chinese/pict/卣-fu-context-wbg.png)
+
+::: figcaption
+[[Fuyang]] \[p.15 do PDF, tira 21 (ampliada 2×): à esquerda o desenho (摹本), à direita a foto]
+:::
+
+## Fatos
+* O 釋文 imprime esta forma nas tiras 21 ([[Hex04L3]]), 106 ([[Hex22]]), 125 ([[Hex25]]), 138 ([[Hex28]]), 161 ([[Hex33L1]]) e 188 ([[Hex40]]), sempre onde o texto recebido tem 攸. Na tira 21:
+
+  ![Han Ziqiang](/chinese/pict/卣-fu-han-wbg.png) — [[Fuyang]] \[p.59 do PDF, tira 21]
+
+* Na introdução (p.46 do livro), o editor não inclui esta forma entre as variantes das tiras.
+* No desenho da tira 21, o quarto caractere é pequeno: um traço por cima e um recipiente embaixo. Não dá para conferir o X de dentro.
+* **Composição** (da forma impressa): um gancho (como 乙) sobre 凵 (o recipiente aberto) com 㐅 dentro. A forma lembra a do [[Shuowen Jiezi]] para o vaso 卣 (o 說文 o escreve com um gancho sobre o vaso; citado de memória, a conferir). Por isso a escrevemos 卣 (interpretação nossa da forma impressa).
+* O mesmo lugar em Xangai: 卣 (ver [[卣]]); em Mawangdui: 攸 (em todas as linhas); no texto recebido: 攸.
+
+### Formas antigas
+As formas antigas de 卣 estão na página [[卣]]. O [[CUHK Lexis]] não foi consultado para esta página (o site estava fora do ar em 2026-12-09).
+
+## Interpretações
+* Xangai (Chu, c. 300 AEC) e Fuyang (c. 165 AEC) escrevem 卣, o vaso do vinho dos sacrifícios, onde Mawangdui (c. 168 AEC) e o texto recebido têm 攸. A leitura comum é que 卣 está ali só pelo som. Fuyang, um texto Han, guarda aqui a escrita de Chu, enquanto Mawangdui, da mesma época, já usa 攸: as duas tradições de cópia conviviam (interpretação nossa).
+* Se a forma impressa for fiel à tira, o copista de Fuyang desenhou o vaso com a sua alça ou tampa por cima, um vaso de verdade, e não um sinal abstrato (interpretação nossa, a conferir numa foto melhor).

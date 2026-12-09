@@ -21,7 +21,7 @@ zhouyi: # judgement
   sources:
     re: |
       大過：棟橈，利有攸往，亨。
-    fu: ䷛大過橦橈利用卣往亨卜病者不死妻夫不相去…不死
+    fu: ䷛大過橦橈利用[[卣-fu]]往亨卜病者不死妻夫不相去…不死
     mw: 泰過棟龔利有攸往亨乚
     sh: …
 tuanzhuan: # commentary
