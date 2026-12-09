@@ -29,6 +29,18 @@ variants:
     r: "血"
     v: "衁"
     p: "[[Wang Huaping 2020]] p.381"
+  - s: yin
+    e: "左傳（僖公十五年）"
+    et: "Zuozhuan (春秋左氏傳), duque 僖, ano 15 (645 AEC)"
+    r: "實"
+    v: "貺"
+    p: "[[Zuozhuan]] 僖公十五年 · [[Citações antigas do Zhouyi]]"
+  - s: yin
+    e: "左傳（僖公十五年）"
+    et: "Zuozhuan (春秋左氏傳), duque 僖, ano 15 (645 AEC)"
+    r: "血"
+    v: "衁"
+    p: "[[Zuozhuan]] 僖公十五年 · [[Citações antigas do Zhouyi]]"
 tuanzhuan: # commentary
   sources:
     re: |
