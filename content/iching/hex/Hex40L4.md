@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 九四解亓栂傰至此復乚
     sh: 九四繲丌拇…
     xp: 九四解而拇朋至斯孚
+    dh: 九四解而栂朋至斯孚
 tuanzhuan: # commentary
   sources:
     re: |

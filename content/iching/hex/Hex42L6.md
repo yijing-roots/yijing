@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 尚九莫益之或擊之立心勿恆兇
     sh: …
     xp: 上九莫益之或擊之立心勿恆凶
+    dh: 上九莫益之或擊之立心勿恒凶
 tuanzhuan: # commentary
   sources:
     re: |

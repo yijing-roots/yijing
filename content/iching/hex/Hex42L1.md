@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 初九利用爲大作元吉无咎乚
     sh: …
     xp: 初九利用為大作元吉无咎
+    dh: 初九利用為大作元吉無咎
 tuanzhuan: # commentary
   sources:
     re: |

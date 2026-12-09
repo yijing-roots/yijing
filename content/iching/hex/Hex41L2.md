@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 九二利貞正兇弗損益之乚
     sh: …
     xp: 九二利貞征凶弗損益之
+    dh: 九二利貞征凶弗損益之
 tuanzhuan: # commentary
   sources:
     re: |

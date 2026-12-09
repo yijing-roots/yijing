@@ -16,6 +16,7 @@ name:
     ma: 諴
     sh: …
     xp: 益
+    dh: 益
 
 zhouyi: # judgement
   sources:
@@ -24,6 +25,7 @@ zhouyi: # judgement
     mw: 益利用攸往利涉大川乚
     sh: …
     xp: …益利用攸往利涉大川
+    dh: ䷩益利有攸往利涉大川
 tuanzhuan: # commentary
   sources:
     re: |

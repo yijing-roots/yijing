@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 九二或益之十傰之龜弗克回永貞吉王用芳于帝吉乚
     sh: …
     xp: 六二或益之十朋之龜…
+    dh: 六二或益之十朋之龜弗克違永貞吉王用享于帝吉
 tuanzhuan: # commentary
   sources:
     re: |

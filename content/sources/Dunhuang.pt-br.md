@@ -1,0 +1,11 @@
+---
+title: "Dunhuang (敦煌寫本)"
+---
+Os manuscritos de Dunhuang: rolos de papel encontrados em 1900 numa gruta selada do complexo de Mogao (敦煌, Gansu), copiados entre os séculos V e XI. Vários trazem o Zhouyi com o comentário de 王弼 (226-249 EC), da dinastia Tang (618-907). São as cópias à mão mais antigas que temos do texto recebido.
+
+## Pelliot chinois 2532 (P.2532)
+* Na Biblioteca Nacional da França; fotos do [IDP](https://idp.bl.uk/collection/E08626EE16FB244FB7D8F9367D288FC9/) (cópia em `srcmat/Dunhuang Manuscripts`).
+* Cópia Tang do 周易注 de 王弼: o texto, o 彖 e o 象, com as notas de 王弼 em letra pequena; termina com o título 周易第四. Cobre do 彖 do [[Hex40]] até o fim do [[Hex42]]: as linhas do Hex40 e todo o Hex41 e o Hex42.
+* Nossa fonte `dh`: só o texto do Zhouyi, lido por nós nas fotos (2026-12-09). Cada hexagrama começa com o seu desenho, com os trigramas escritos ao lado em letra pequena (兌下艮上, 震下巽上).
+* Como escrevemos: as formas de caligrafia comuns da época foram escritas na forma padrão (乗 → 乘, 淂 → 得, 𦤺 → 致, as formas do 寇 e do 吝 no Hex40L3, que o [[Wang Huaping 2020]] chama de formas vulgares, 俗體). Mantivemos o que é outro caractere: 無 (sempre, onde o texto recebido tem 无), 栂 por 拇 (Hex40L4, com 木 em vez de 扌, como Mawangdui), 巳 em 巳事 (Hex41L1), 剋 por 克 (Hex41L5; no Hex42L2 é 克), 珪 por 圭 (Hex42L3), 恒 por 恆 (Hex42L6), e a falta de 為 em 利用依遷國 (Hex42L4). O [[Wang Huaping 2020]] registra 栂, 剋, 珪 e a falta de 為.
+* Ainda não lidos: outros manuscritos de Dunhuang do Zhouyi que o [[Wang Huaping 2020]] lista (伯 e 斯), que não temos.

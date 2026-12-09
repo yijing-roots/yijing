@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 九五有復惠心勿問元吉有復惠我德乚
     sh: …
     xp: …惠心勿問元吉有孚惠我德
+    dh: 九五有孚惠心勿問元吉有孚惠我德
 tuanzhuan: # commentary
   sources:
     re: |

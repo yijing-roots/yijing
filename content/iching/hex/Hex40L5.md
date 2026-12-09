@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 六五君子唯有解吉乚有復于小人乚
     sh: …
     xp: 六五君子維有解吉有孚于小人
+    dh: 六五君子維有解吉有孚于小人
 tuanzhuan: # commentary
   sources:
     re: |

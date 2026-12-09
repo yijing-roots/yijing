@@ -10,6 +10,7 @@ zhouyi: # judgement
       利用為依遷國。
     mw: 六四中行告公從利用爲家遷國乚
     sh: …
+    dh: 六四中行告公從利用依遷國
 tuanzhuan: # commentary
   sources:
     re: |

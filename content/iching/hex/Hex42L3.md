@@ -10,6 +10,7 @@ zhouyi: # judgement
       有孚中行，告公用圭。
     mw: 六三益之用工事无咎有復中行告公用閨乚
     sh: …
+    dh: 六三益之用凶事無咎有孚中行告公用珪
 tuanzhuan: # commentary
   sources:
     re: |

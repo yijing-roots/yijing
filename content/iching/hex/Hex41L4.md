@@ -11,6 +11,7 @@ zhouyi: # judgement
       …四損其…
     mw: 六四損亓疾事端有喜无咎
     sh: …
+    dh: 六四損其疾使遄有喜無咎
 tuanzhuan: # commentary
   sources:
     re: |
