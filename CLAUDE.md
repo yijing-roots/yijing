@@ -260,6 +260,8 @@ Please note that I don't read Chinese, so please let me know if you find anythin
 
 ## Books to look for
 The user looks for these little by little (2026-12-08); most useful first. Put what is found in srcmat and note it above.
+* A better scan of 韓自強《阜陽漢簡〈周易〉研究》 (our `srcmat/阜阳汉简《周易》研究.pdf` has about 25 px per character in the 釋文 and very small plates: the Fuyang doubts under "Pending review" cannot be settled with it). The user will look for it (asked 2026-12-09, for 2026-12-10).
+* Better photos of the Mawangdui silk: our `mawangdui-hi.pdf` is a small grayscale halftone, too coarse for several -mw doubts (Hex27L4, Hex45L6, Hex47L1, Hex31L5, Hex49L3). 《長沙馬王堆漢墓簡帛集成》 volume 壹 has the colour plates of the silk (from memory, to check); we have only volume 參.
 * 何琳儀〈帛書《周易》校記〉, 《周易研究》 2007 n.1: notes on the whole Mawangdui text; 丁四新 quotes it for several -mw characters.
 * 侯乃峰《〈周易〉文字彙校集釋》 (台灣古籍, 2009), the full book (only the publisher's sample is in srcmat): every scholar's reading, character by character.
 * 王輝〈馬王堆帛書《六十四卦》校讀札記〉, 《古文字研究》 14 (1986): the source of the 𡜓-mw identification.
@@ -340,6 +342,20 @@ Things learned while working that are not obvious from the files:
 * The historical-form images are kept in the repository (decided by the user, 2026-12-07), so they survive if zi.tools goes offline. Always cite their source.
 
 * Generator bug, for later (the user noticed, 2026-12-07): the characters 𢷺 and 𫅪 are not shown as their `inline_img` in the html, although their pages (`𢷺-mw.md`, `𫅪-mw.md`) define it.
+
+## Open tasks (summary, 2026-12-09)
+A short list of what is not done yet, with pointers to the details elsewhere in this file. Keep it current.
+* Fuyang (`fu`): the 釋文's footnotes ①-⑧ and the editor's study (book p.87 on) not read; the hexagram names (`name.sources.fu`) still Shaughnessy's (to read from the 釋文 headings); pages for 𠧩 (悔), 卣 (攸), 倗 (朋), 嗔 (顛), 㬎 (顯) not written; the unplaced strips 222 on not used; doubts under "Pending review" (need a better scan, see "Books to look for").
+* CUHK (漢語多功能字庫) was down on 2026-12-09: add its references and 形義通解 to the pages made while it was down (蠪-fu, ⿸厂瓜-fu, ⿹戈正-fu; 驙 亶 般 冓 構 亯 享 偵 斧; 壇 煩 非 閩 厚 亓 丌 㥁 㳄 亡 僮 卣 又 壞 宿 帀 既 繲 肫 茨 褱 之).
+* 校釋 variants: the glyphs we could not read (`srcmat/variants/doubts.txt`, list under "To check on the printed books"); part 1 (Hex01-30) was being re-cropped after the crops.py heading bug, and whether every changed crop was re-read is not recorded: check before relying on Hex01-30.
+* Xiping (`xp`): check every value on the rubbings of the 集存 (only fragment 234 was checked) and against 羅振玉's 集錄 (`srcmat/Han Xiping Stone Fragments`, so far used only for the 73 characters per row); the 彖 columns of the Shanghai Museum stone not read; pages for the stone variants listed under "Pending review".
+* Dunhuang (`dh`): only P.2532 is transcribed; the other scrolls the 校釋 cites need photos (see "Books to look for"); 傅斯年 188071 gives only line openings (Hex22).
+* Literature: the -mw pages (no 集釋 for Mawangdui); books in srcmat not read yet: 王貴元 (Mawangdui character forms), 連劭名 (commentary), 侯乃峰's full 集釋, 李學勤《周易溯源》, 何琳儀《戰國古文字典》 (only checked), 趙建偉, Shaughnessy's *Origin*, the rest of 王小盾 and 葉舒憲.
+* The full read of the Shanghai books (集釋, 讀本, 考釋) phrase by phrase, and the character-by-character pass (see Milestones).
+* Pages for the image-only characters used only in Shaughnessy's text and in tsi/wj/ma (see Milestones).
+* 元亨利貞: the user's own view is not written yet (the user asked to wait).
+* Generator bug: 𢷺 and 𫅪 not shown as their `inline_img`.
+* The "To check when translating" items, and the translations themselves.
 
 ## To check on the printed books
 The user will have the printed books of 馬衡《漢石經集存》 and 王化平《〈周易〉卦爻辭校釋》 (on order) and can photograph any page at any quality (the user, 2026-12-09). Every doubt that comes from a poor scan of these books is listed here, with the page, so that a good photo can settle it. When one is settled, update the content and remove it.
