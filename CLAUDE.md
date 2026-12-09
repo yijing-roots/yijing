@@ -261,7 +261,7 @@ The user looks for these little by little (2026-12-08); most useful first. Put w
 * 侯乃峰《〈周易〉文字彙校集釋》 (台灣古籍, 2009), the full book (only the publisher's sample is in srcmat): every scholar's reading, character by character.
 * 王輝〈馬王堆帛書《六十四卦》校讀札記〉, 《古文字研究》 14 (1986): the source of the 𡜓-mw identification.
 * 韓自強《阜陽漢簡〈周易〉研究》 (上海古籍, 2004): photos and tracings of the Fuyang strips (to transcribe `fu` from the photos).
-* 《清華大學藏戰國竹簡（肆）》 (中西書局, 2013): photos of the Tsinghua 別卦 (to check `tsi`). Still missing: `srcmat/清華大學藏戰國竹簡.pdf` is volume 柒 (7; 子犯子餘…, checked 2026-12-09) and the 釋文 file is volume 貳 (繫年).
+* 《清華大學藏戰國竹簡（肆）》 (中西書局, 2013): photos of the Tsinghua 別卦 (to check `tsi`). Still missing: `srcmat/清華大學藏戰國竹簡.pdf` is volume 柒 (7; 子犯子餘…, checked 2026-12-09), the 釋文 file is volume 貳 (繫年), and `清華大學藏戰國竹簡 貳.pdf` (added 2026-12-09) is another series: 《清華大學藏戰國竹簡校釋（貳）：〈說命〉諸篇》 (石小力, ed. 黃德寬 and 夏含夷; 商務印書館, 2024; text layer), with no 別卦 (searched). The 別卦 is in the report volume 肆 (with 筮法); the 校釋 series may have it in a later volume (not checked).
 * 李學勤《周易溯源》 (巴蜀書社, 2006).
 * ~~王貴元《馬王堆帛書漢字構形系統研究》 (廣西教育, 1999)~~: found (see srcmat).
 * ~~何琳儀《戰國古文字典》 (中華書局, 1998)~~: found (`srcmat/何琳儀.pdf`, 1629 pages, image-only; checked by its preface, 2026-12-09).
