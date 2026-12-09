@@ -21,6 +21,7 @@ Cada item diz se foi conferido no texto que temos (`srcmat/texts`) ou se é cita
 * **朱熹《易學啓蒙》 (1186 EC)**: fixa as regras de leitura para 0 a 6 linhas que mudam (qual frase ler em cada caso). Talvez seja daí, ou de uma fonte mais tardia, a ideia de que a prática é recente. A prática em si é muito mais antiga.
 
 ## Interpretações
+* Nas duas consultas com várias linhas mudando (艮之八 em 564 AEC; 貞屯悔豫 em c. 637 AEC), ninguém cita a frase de uma linha: 穆姜 lê o julgamento de 隨 (元亨利貞，无咎), e 司空季子 os julgamentos de 屯 e de 豫. Quando muda uma linha só, cita-se a frase dessa linha. É a mesma regra que 朱熹 fixou muito depois (interpretação nossa; a leitura de 八 como "linha que não muda" é discutida: 杜預, por exemplo, diz que o adivinho de 穆姜 usava outro livro, citado de memória).
 * Os títulos das linhas (初九…) parecem posteriores ao modo de nomear do [[Zuozhuan]] ("X之Y"). Os manuscritos de c. 300 AEC já os têm: a mudança de nome teria acontecido entre os séc. V e IV AEC (interpretação nossa, a confrontar com a literatura).
 * Se 貞 é o hexagrama obtido (o "presente") e 悔 aquele para onde ele vai (o "depois"), então, numa consulta, 貞 é a situação como ela está. Isso pode interessar ao estudo de 貞 como "o que se pergunta / o que se põe à prova" (interpretação nossa).
 
