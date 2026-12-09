@@ -13,6 +13,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Allan 1991]] (p. 17): no mito, os Xia eram o inverso dos Shang: os Shang, o sol e os pássaros; os Xia, a lua, a água e os dragões.
 * [[Eberhard]] (PDF p.241): a lua é yin; a lua nova aparece primeiro no oeste; o oeste e o outono são femininos, e o outono era o tempo das execuções.
 * [[Rutt]] (p. 47): o calendário era lunar, e os ritos e trabalhos seguiam as luas (ritos e agricultura na primavera, punições no outono).
 

@@ -11,6 +11,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Allan 1991]] (pp. 75-78): para os Shang, a terra teria a forma do caractere 亞, uma cruz: um quadrado no centro com quatro terras (四方) em volta; a mesma forma aparece em túmulos reais e em sinais de clã nos bronzes. Ela a liga ao "simbolismo do centro" de Mircea Eliade. (Compare o desenho de 行, a encruzilhada; a ligação é nossa.)
 * [[Granet 1919]] (XXXII, 遵大路): "ao longo da grande estrada, eu te pego pela mão": o caminho é o lugar do encontro e da separação.
 
 ## Com os desenhos

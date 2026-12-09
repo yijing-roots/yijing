@@ -13,5 +13,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Allan 1997]] (cap. 1 e 2): a água e as plantas seriam as "metáforas-raiz" do pensamento chinês antigo, de todas as escolas: a água que corre sempre da fonte, que segue o seu leito, que desce, que é mole e vence o duro, que parada fica clara e reflete. 孟子: "人性之善也，猶水之就下也", "a bondade da natureza humana é como a água que corre para baixo" (告子上; conferido).
+* [[Allan 1997]] (p. 90): o 老子 fala de limpar o "espelho escuro" (玄鑒): o espelho de água, escuro como a água funda, é o coração, que deve ficar limpo e parado.
 * [[Granet 1919]] (L, 匏有苦葉: "濟有深涉，深則厲，淺則揭"): atravessar o vau, "na água funda, molhe a roupa; na rasa, levante-a": a travessia do rio é um dos grandes temas das festas da primavera (compare o 利涉大川 do Zhouyi).
 * [[Eberhard]] (PDF p.393): a água é yin, o norte, o preto; o 洪範 diz "水曰潤下", "a água umedece e desce".

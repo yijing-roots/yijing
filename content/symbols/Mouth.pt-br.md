@@ -12,6 +12,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Allan 1991]] (p. 170): o 饕餮 dos bronzes, feito de animais e homens usados no sacrifício, tem a boca aberta: uma passagem para o outro mundo, comer, matar. Os temas da arte Shang seriam a morte e a transformação.
 * [[Chang 1983]] (p. 74): nos bronzes, a cabeça humana junto à boca aberta do animal mostra a proximidade entre o homem e o animal (o xamã e o seu ajudante), não um devorar.
 
 ## Com os desenhos

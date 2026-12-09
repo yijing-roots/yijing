@@ -18,6 +18,9 @@ O que os dicionários dizem da China não foi conferido nas fontes chinesas, sal
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Allan 1991]] (pp. 27-30): o 說文 chama o 扶桑 de "árvore divina, de onde sai o sol"; nos ossos oraculares, 桑 (amoreira) é desenhado como uma árvore com muitas bocas entre os galhos, imagem boa para a árvore em que pousam muitos sóis. No estandarte funerário do túmulo 1 de Mawangdui (início dos Han), nove sóis estão nos galhos de uma árvore de tronco torcido, como a amoreira; o do alto tem um pássaro negro.
+* [[Allan 1991]] (pp. 41-42): os descendentes dos Shang, no Estado de 宋, faziam as oferendas no 桑林, o "bosque de amoreiras"; foi ali que 湯, o fundador dos Shang, se ofereceu em sacrifício para acabar com uma grande seca, e a chuva veio (o 墨子 e o 呂氏春秋 contam a história; não conferido). Allan lê o 桑林 como o altar do sol dos Shang.
+* [[Allan 1997]] (p. 56 e cap. 4): 孟子 compara a natureza humana às árvores do monte 牛山, que eram belas antes de os machados as cortarem e o gado as pastar (告子上: "牛山之木嘗美矣"; conferido).
 * [[Wang Xiaodun]] (p. 542): o sol mora numa árvore: 扶桑 a leste, 若木 a oeste; a árvore de bronze de 三星堆 (3,84 m) seria uma dessas árvores dos sóis (p. 543).
 * [[Eberhard]] (PDF p.378): a amoreira oca 扶桑, no leste, onde o sol nasce, era ao mesmo tempo árvore e montanha; nela pousavam os pássaros que eram os dez sóis, até que 羿 abateu nove deles.
 * [[Rutt]] (p. 8): na Idade do Bronze, as amoreiras eram plantadas junto às casas, para a seda; as árvores não ficavam nos campos lavrados.
