@@ -46,6 +46,8 @@ Consultas em que o texto dito não é o do Zhouyi que conhecemos (vem de outro l
 * Guoyu, 周語下: 遇乾之否, "配而不終，君三出焉" (consulta de 晉 para o duque 成公, c. 607 AEC).
 
 ## O que não foi conferido
+* **Nenhum destes textos é um manuscrito.** São textos transmitidos: copiados por mais de dois mil anos, fixados pelos editores Han (o 左傳 que lemos é o da edição com o comentário de 杜預, séc. III EC) e, aqui, numa edição moderna do Wikisource, em escrita normalizada. Os copistas podem ter acertado as citações pelo texto do Zhouyi que conheciam: por isso a igualdade com o texto recebido pesa pouco, e as formas dos caracteres não dizem nada sobre a época. O que resistiu a essa uniformização (衁, 貺, 享 no 左傳; 凶 no 禮記; as frases que não são do Zhouyi; o modo de nomear as linhas, "乾之姤", em vez de 初九) tem mais valor justamente por isso (interpretação nossa).
+* Para comparar com manuscritos: o capítulo 緇衣 existe também em tiras de bambu de Chu (郭店, c. 300 AEC, e 上博 vol. 1); vale ver se elas trazem a citação do Zhouyi e com que caracteres (não conferido: não temos esses livros). Do 左傳 e do 國語 não conhecemos manuscritos antigos com estas passagens (de memória, a conferir).
 * Os textos são os do Wikisource (`srcmat/texts`); não foram comparados com outra edição (ver a falta de 无 no 襄公九年).
 * As datas foram calculadas a partir do ano do duque (por exemplo, 莊公二十二年 = 672 AEC).
 * Os textos dos séc. IV-I AEC também são do Wikisource e não foram comparados com outra edição; foram procurados pelas frases exatas do texto recebido (frases de 4 caracteres ou mais) e pelas palavras 易曰, 周易, 易稱: uma citação com outras palavras pode ter escapado.
