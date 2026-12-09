@@ -11,7 +11,7 @@ name:
   sources:
     re: 蹇
     mw: 䞿
-    fu: 蹇
+    fu: 
     ma: 蹇
     sh: 訐
     yin: "謇（一切經音義）"

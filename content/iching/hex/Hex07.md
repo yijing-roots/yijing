@@ -13,8 +13,7 @@ name:
     tsi: |
       [[unk-char-shi]]
     mw: 師
-    fu: |
-      [[unk-char-shi]]
+    fu: 帀
     wj: |
       [[unk-char-shi]]
     ma: 師
