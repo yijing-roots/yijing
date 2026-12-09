@@ -31,13 +31,27 @@ pub struct HexPage
   /** Wenyan Zhuan - commentary on the words - only available for hex1 and hex2 */
   pub wenyan: Option<MultiSourceLang>,
 
-  /** variant readings recorded by the commentaries and collations (a markdown list per language) */
+  /** variant readings recorded by the commentaries and collations: source, received text, variant, reference */
   #[serde(default)]
-  pub variants: Option<MultiLang>,
+  pub variants: Vec<Variant>,
 
   /** interpretations of the meaning */
   #[serde(default)]
   pub interpretations: HashMap<String, MultiLang>,
+}
+
+#[derive(Deserialize, Debug)]
+pub struct Variant
+{
+  /** the source (markdown: a wikilink to its page) */
+  pub s: String,
+  /** the received text */
+  pub r: String,
+  /** what the source has instead */
+  pub v: String,
+  /** where it was found */
+  #[serde(default)]
+  pub p: Option<String>,
 }
 
 #[derive(Deserialize, Debug)]

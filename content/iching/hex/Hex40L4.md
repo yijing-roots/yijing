@@ -12,9 +12,10 @@ zhouyi: # judgement
     xp: 九四解而拇朋至斯孚
     dh: 九四解而栂朋至斯孚
 variants:
-  pt-br: |
-    * 拇: 荀爽 escrevia 母 (citado no 經典釋文: 荀作母) — [[Wang Huaping 2020]], p.287.
-    * 拇: Mawangdui e o manuscrito de Dunhuang P.2532 escrevem 栂 (木 em vez de 扌); 王化平: as duas partes se confundem facilmente, 栂 é um erro de cópia de 拇 — [[Wang Huaping 2020]], p.287.
+  - s: "[[Jingdian Shiwen]] 荀"
+    r: 拇
+    v: 母
+    p: "[[Wang Huaping 2020]] p.287"
 tuanzhuan: # commentary
   sources:
     re: |

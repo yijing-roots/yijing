@@ -86,10 +86,22 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
     h2 { ("Zhou Yi") }
     (msl(ctx, db, &mut docs, &page.zhouyi, "zhouyi"))
 
-    @if let Some(variants) = page.variants.as_ref().and_then(|v| v.get(ctx.t.lang))
+    @if !page.variants.is_empty()
     {
       h2 { (ctx.t.variants) }
-      section.variants { (mkdwn(ctx, db, &mut docs, variants, "variants")) }
+      section.sources.variants
+      {
+        dl {
+          @for (i, v) in page.variants.iter().enumerate()
+          {
+            dt { (mkdwn(ctx, db, &mut docs, &v.s, &format!("variants.{}.s", i))) }
+            dd {
+              span lang="zh-Hant" translate="no" { (mkdwn(ctx, db, &mut docs, &format!("{} → {}", v.r, v.v), &format!("variants.{}.v", i))) }
+              @if let Some(p) = &v.p { small.ref { (mkdwn(ctx, db, &mut docs, p, &format!("variants.{}.p", i))) } }
+            }
+          }
+        }
+      }
     }
   }
 }
