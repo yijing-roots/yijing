@@ -12,6 +12,12 @@ zhouyi: # judgement
     mw: 九五有復䜌如富以亓鄰乚
     sh: …
     xp: …孚攣如富…
+variants:
+  - s: jd
+    e: "子夏傳"
+    r: "攣"
+    v: "戀"
+    p: "[[Wang Huaping 2020]] p.77"
 tuanzhuan: # commentary
   sources:
     re: |

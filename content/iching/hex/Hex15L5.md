@@ -10,6 +10,12 @@ zhouyi: # judgement
     mw: 六五不富以亓鄰…不利乚
     sh: 六五不[[⿱畐貝-sh]]㠯丌[[⿱𥫗吝-sh]]利用[[𱟜-sh]]伐亡不利
     xp: …五不富以其鄰…
+variants:
+  - s: jd
+    e: "王廙"
+    r: "侵"
+    v: "寑"
+    p: "[[Wang Huaping 2020]] p.118"
 tuanzhuan: # commentary
   sources:
     re: |

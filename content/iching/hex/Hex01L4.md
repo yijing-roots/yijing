@@ -8,6 +8,16 @@ zhouyi: # judgement
     re: 九四，或躍在淵，无咎。
     mw: 九四或[[⿰魚龠-mw]]在淵无咎乚
     sh: …
+variants:
+  - s: jd
+    e: "古本"
+    r: "或"
+    v: "惑"
+    p: "[[Wang Huaping 2020]] p.8"
+  - s: zh
+    r: "躍"
+    v: "⿰魚翟"
+    p: "[[Wang Huaping 2020]] p.8"
 tuanzhuan: # commentary
   sources:
     re: 或躍在淵，進无咎也。

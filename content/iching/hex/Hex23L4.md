@@ -12,6 +12,12 @@ zhouyi: # judgement
     mw: 六四[[剶-mw]]臧以膚兇乚
     sh: …
     xp: 六四剝牀以簠凶
+variants:
+  - s: jd
+    e: "京"
+    r: "膚"
+    v: "簠"
+    p: "[[Wang Huaping 2020]] p.170"
 tuanzhuan: # commentary
   sources:
     re: |

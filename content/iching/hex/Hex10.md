@@ -24,6 +24,17 @@ zhouyi: # judgement
       履虎尾，不咥人，亨。
     mw: 禮虎尾不真人亨乚
     sh: …
+variants:
+  - s: yin
+    e: "文選〈西征賦〉注引鄭玄"
+    r: "咥"
+    v: "噬"
+    p: "[[Wang Huaping 2020]] p.80"
+  - s: jj
+    e: "荀"
+    r: "亨"
+    v: "亨利貞"
+    p: "[[Wang Huaping 2020]] p.80"
 tuanzhuan: # commentary
   sources:
     re: |

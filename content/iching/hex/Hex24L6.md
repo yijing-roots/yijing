@@ -12,6 +12,25 @@ zhouyi: # judgement
       上六迷復凶有囗…
     mw: 尚六迷復兇有茲省用行師終有大敗以亓國君凶乚至十年弗[[哀-mw]]正
     sh: 上六迷…
+variants:
+  - s: jd
+    r: "災"
+    v: "灾"
+    p: "[[Wang Huaping 2020]] p.179"
+  - s: jd
+    e: "鄭"
+    r: "災"
+    v: "烖"
+    p: "[[Wang Huaping 2020]] p.179"
+  - s: yin
+    e: "敦煌 伯2530"
+    r: "災"
+    v: "灾"
+    p: "[[Wang Huaping 2020]] p.179"
+  - s: mh
+    r: "征"
+    v: "佂"
+    p: "[[Wang Huaping 2020]] p.179"
 tuanzhuan: # commentary
   sources:
     re: |

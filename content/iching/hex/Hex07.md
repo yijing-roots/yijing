@@ -26,6 +26,12 @@ zhouyi: # judgement
       師：貞，丈人，吉无咎。
     mw: …人吉无咎乚
     sh: 帀[[sh-solid-red]]貞丈人吉亡咎
+variants:
+  - s: jj
+    e: "崔憬引《子夏傳》"
+    r: "丈人"
+    v: "大人"
+    p: "[[Wang Huaping 2020]] p.56"
 tuanzhuan: # commentary
   sources:
     re: |

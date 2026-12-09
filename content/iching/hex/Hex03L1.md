@@ -9,6 +9,26 @@ zhouyi: # judgement
     fu: 初九般…貞不字…十年廼字…
     mw: 初九半遠利居貞利建矦乚
     sh: …
+variants:
+  - s: jd
+    e: "本"
+    r: "磐"
+    v: "盤"
+    p: "[[Wang Huaping 2020]] p.25"
+  - s: jd
+    e: "又"
+    r: "磐"
+    v: "槃"
+    p: "[[Wang Huaping 2020]] p.25"
+  - s: yin
+    e: "爾雅釋文"
+    r: "磐"
+    v: "般"
+    p: "[[Wang Huaping 2020]] p.25"
+  - s: jj
+    r: "磐"
+    v: "盤"
+    p: "[[Wang Huaping 2020]] p.25"
 tuanzhuan: # commentary
   sources:
     re: |

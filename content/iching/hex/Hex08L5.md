@@ -13,6 +13,45 @@ zhouyi: # judgement
     mw: 九五顯比王用三驅失前禽邑人不戒吉乚
     sh: 九五顯比王晶驅[[𰻔-sh]]前[[⿱今凶-sh]]邑人不戒吉
     xp: 九五…三驅失…
+variants:
+  - s: zl
+    r: "三"
+    v: "參"
+    p: "[[Wang Huaping 2020]] p.71"
+  - s: mh
+    r: "三"
+    v: "參"
+    p: "[[Wang Huaping 2020]] p.71"
+  - s: zl
+    r: "驅"
+    v: "毆"
+    p: "[[Wang Huaping 2020]] p.71"
+  - s: mh
+    r: "驅"
+    v: "毆"
+    p: "[[Wang Huaping 2020]] p.71"
+  - s: jj
+    r: "驅"
+    v: "敺"
+    p: "[[Wang Huaping 2020]] p.71"
+  - s: jd
+    e: "鄭"
+    r: "驅"
+    v: "敺"
+    p: "[[Wang Huaping 2020]] p.71"
+  - s: zl
+    r: "誡"
+    v: "戒"
+    p: "[[Wang Huaping 2020]] p.71"
+  - s: mh
+    r: "誡"
+    v: "戒"
+    p: "[[Wang Huaping 2020]] p.71"
+  - s: ts
+    e: "初刻"
+    r: "誡"
+    v: "戒"
+    p: "[[Wang Huaping 2020]] p.71"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -12,6 +12,16 @@ zhouyi: # judgement
       …能視跛能…尾實人凶武人為…
     mw: 六三[[⿰目小-mw]]能視跛能利乚禮虎尾真人兇武人迵于大君乚
     sh: …
+variants:
+  - s: jj
+    r: "能"
+    v: "而"
+    p: "[[Wang Huaping 2020]] p.82"
+  - s: jd
+    e: "依字"
+    r: "跛"
+    v: "⿺尢皮"
+    p: "[[Wang Huaping 2020]] p.82"
 tuanzhuan: # commentary
   sources:
     re: |

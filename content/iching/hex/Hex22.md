@@ -25,6 +25,17 @@ zhouyi: # judgement
       賁亨小利有攸往卜…
     mw: …有攸往
     sh: …
+variants:
+  - s: yin
+    e: "一切經音義"
+    r: "小利有攸往"
+    v: "小利利有攸往"
+    p: "[[Wang Huaping 2020]] p.160"
+  - s: ts
+    e: "旁添"
+    r: "小利有攸往"
+    v: "小利貞有攸往"
+    p: "[[Wang Huaping 2020]] p.160"
 tuanzhuan: # commentary
   sources:
     re: |

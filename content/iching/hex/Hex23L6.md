@@ -11,6 +11,21 @@ zhouyi: # judgement
       …九碩果不食君子…
     mw: 尚九石果不食君子得車小人[[剶-mw]]蘆
     sh: …
+variants:
+  - s: jj
+    r: "得輿"
+    v: "德車"
+    p: "[[Wang Huaping 2020]] p.172"
+  - s: jd
+    e: "京"
+    r: "得輿"
+    v: "德輿"
+    p: "[[Wang Huaping 2020]] p.172"
+  - s: jd
+    e: "董"
+    r: "得輿"
+    v: "德車"
+    p: "[[Wang Huaping 2020]] p.172"
 tuanzhuan: # commentary
   sources:
     re: |

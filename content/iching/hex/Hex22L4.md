@@ -12,6 +12,17 @@ zhouyi: # judgement
     mw: 六四蘩茹蕃茹白馬榦茹非寇閩詬乚
     sh: …
     dh: 六四賁如…
+variants:
+  - s: jd
+    e: "鄭、陸"
+    r: "皤"
+    v: "燔"
+    p: "[[Wang Huaping 2020]] p.164"
+  - s: jd
+    e: "荀"
+    r: "皤"
+    v: "波"
+    p: "[[Wang Huaping 2020]] p.164"
 tuanzhuan: # commentary
   sources:
     re: |

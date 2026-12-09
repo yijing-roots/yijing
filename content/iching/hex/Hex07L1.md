@@ -11,6 +11,12 @@ zhouyi: # judgement
       …師出…
     mw: 初六師出以律不臧兇乚
     sh: 初六帀出以聿不[[𪺞-sh]]凶
+variants:
+  - s: yin
+    e: "呂祖謙《古易音訓》引《晁氏易》（劉、荀、陸、一行）"
+    r: "否"
+    v: "不"
+    p: "[[Wang Huaping 2020]] p.57"
 tuanzhuan: # commentary
   sources:
     re: |

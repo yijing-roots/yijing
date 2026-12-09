@@ -12,6 +12,12 @@ zhouyi: # judgement
     mw: …庸弗克攻吉乚
     sh: …
     xp: …弗…
+variants:
+  - s: jd
+    e: "鄭"
+    r: "墉"
+    v: "庸"
+    p: "[[Wang Huaping 2020]] p.105"
 tuanzhuan: # commentary
   sources:
     re: |

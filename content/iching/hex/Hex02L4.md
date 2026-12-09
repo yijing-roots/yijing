@@ -9,6 +9,15 @@ zhouyi: # judgement
     mw: …
     sh: …
     xp: …无咎无譽
+variants:
+  - s: ezw
+    r: "括"
+    v: "聒"
+    p: "[[Wang Huaping 2020]] p.19"
+  - s: zh
+    r: "括"
+    v: "聒"
+    p: "[[Wang Huaping 2020]] p.19"
 tuanzhuan: # commentary
   sources:
     re: 括囊无咎，慎不害也。

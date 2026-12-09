@@ -27,6 +27,20 @@ zhouyi: # judgement
     sh: |
       [[⿹勹子-sh]][[sh-solid-red]]又孚光卿貞吉利涉大川
     xp: …亨貞吉利…
+variants:
+  - s: xc
+    r: "需"
+    v: "嬬"
+    p: "[[Wang Huaping 2020]] p.40"
+  - s: zh
+    r: "需"
+    v: "嬬"
+    p: "[[Wang Huaping 2020]] p.40"
+  - s: yin
+    e: "胡一桂《周易啓蒙翼傳》引《歸藏》"
+    r: "需"
+    v: "溽"
+    p: "[[Wang Huaping 2020]] p.40"
 tuanzhuan: # commentary
   sources:
     re: |

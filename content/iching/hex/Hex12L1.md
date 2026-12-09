@@ -11,6 +11,12 @@ zhouyi: # judgement
       …吉大人不…
     mw: 初六犮茅茹以亓[[𦳢-mw]]貞吉亨乚
     sh: …
+variants:
+  - s: yin
+    e: "一切經音義"
+    r: "拔茅茹"
+    v: "拔茅連茹"
+    p: "[[Wang Huaping 2020]] p.96"
 tuanzhuan: # commentary
   sources:
     re: |

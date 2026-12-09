@@ -11,6 +11,17 @@ zhouyi: # judgement
       …金矢利貞吉卜有求也求…後吉…
     mw: 九四筮乾[[⿰王豊-mw]]得金矢根貞吉乚
     sh: …
+variants:
+  - s: sw
+    e: "肉部"
+    r: "胏"
+    v: "⿱仕肉"
+    p: "[[Wang Huaping 2020]] p.157"
+  - s: jd
+    e: "子夏"
+    r: "胏"
+    v: "脯"
+    p: "[[Wang Huaping 2020]] p.157"
 tuanzhuan: # commentary
   sources:
     re: |

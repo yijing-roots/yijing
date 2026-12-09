@@ -23,6 +23,15 @@ zhouyi: # judgement
       泰：小往大來，吉亨。
     mw: …
     sh: …
+variants:
+  - s: zl
+    r: "泰"
+    v: "奈"
+    p: "[[Wang Huaping 2020]] p.87"
+  - s: zl
+    r: "泰"
+    v: "柰"
+    p: "[[Wang Huaping 2020]] p.87"
 tuanzhuan: # commentary
   sources:
     re: |

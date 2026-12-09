@@ -25,6 +25,16 @@ zhouyi: # judgement
       …雨自我西鄗卜…得也
     mw: 少[[蓺-mw]]亨密雲不雨自我西茭乚
     sh: …
+variants:
+  - s: zh
+    r: "畜"
+    v: "蓄"
+    p: "[[Wang Huaping 2020]] p.73"
+  - s: jd
+    e: "本"
+    r: "畜"
+    v: "蓄"
+    p: "[[Wang Huaping 2020]] p.73"
 tuanzhuan: # commentary
   sources:
     re: |

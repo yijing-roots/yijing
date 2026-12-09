@@ -26,6 +26,15 @@ zhouyi: # judgement
     mw: …利用獄乚
     sh: …
     xp: …用獄
+variants:
+  - s: zh
+    r: "噬嗑"
+    v: "筮閘"
+    p: "[[Wang Huaping 2020]] p.153"
+  - s: xc
+    r: "噬嗑"
+    v: "筮蓋"
+    p: "[[Wang Huaping 2020]] p.153"
 tuanzhuan: # commentary
   sources:
     re: |

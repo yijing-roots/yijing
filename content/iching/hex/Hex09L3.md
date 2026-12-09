@@ -11,6 +11,26 @@ zhouyi: # judgement
       …妻反目
     mw: 九三車說緮夫妻反目乚
     sh: …
+variants:
+  - s: jd
+    e: "馬融"
+    r: "輿"
+    v: "車"
+    p: "[[Wang Huaping 2020]] p.75"
+  - s: sw
+    e: "車部"
+    r: "輿說輻"
+    v: "輿脫輹"
+    p: "[[Wang Huaping 2020]] p.75"
+  - s: jj
+    r: "輻"
+    v: "輹"
+    p: "[[Wang Huaping 2020]] p.75"
+  - s: jd
+    e: "本"
+    r: "輻"
+    v: "輹"
+    p: "[[Wang Huaping 2020]] p.75"
 tuanzhuan: # commentary
   sources:
     re: |

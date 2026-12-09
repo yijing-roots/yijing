@@ -10,6 +10,12 @@ zhouyi: # judgement
     mw: …蒙閵
     sh: 六四困尨吝
     xp: …蒙吝
+variants:
+  - s: jk
+    e: "古本"
+    r: "吝"
+    v: "咎"
+    p: "[[Wang Huaping 2020]] p.37"
 tuanzhuan: # commentary
   sources:
     re: |

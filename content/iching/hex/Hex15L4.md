@@ -9,6 +9,12 @@ zhouyi: # judgement
       六四：无不利，撝謙。
     mw: 六四无不利譌嗛乚
     sh: …四亡不利[[⿱艹貨-sh]][[⿸厂⿱兼土-sh]]
+variants:
+  - s: yin
+    e: "呂祖謙引《晁氏易》（京房）"
+    r: "撝"
+    v: "揮"
+    p: "[[Wang Huaping 2020]] p.117"
 tuanzhuan: # commentary
   sources:
     re: |

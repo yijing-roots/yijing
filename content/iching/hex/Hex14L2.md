@@ -9,6 +9,21 @@ zhouyi: # judgement
       九二：大車以載，有攸往，无咎。
     mw: 九二泰車以載有攸往无咎乚
     sh: …
+variants:
+  - s: jj
+    r: "車"
+    v: "轝"
+    p: "[[Wang Huaping 2020]] p.109"
+  - s: jd
+    e: "蜀才"
+    r: "車"
+    v: "輿"
+    p: "[[Wang Huaping 2020]] p.109"
+  - s: yin
+    e: "呂祖謙《古易音訓》引《晁氏易》（子夏傳）"
+    r: "車"
+    v: "輿"
+    p: "[[Wang Huaping 2020]] p.110"
 tuanzhuan: # commentary
   sources:
     re: |

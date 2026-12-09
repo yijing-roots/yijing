@@ -13,6 +13,12 @@ zhouyi: # judgement
     sh: …
     xp: 六二賁其須
     dh: 六二賁其須…
+variants:
+  - s: yin
+    e: "呂祖謙引《晁氏易》（今文）"
+    r: "須"
+    v: "嬬"
+    p: "[[Wang Huaping 2020]] p.163"
 tuanzhuan: # commentary
   sources:
     re: |

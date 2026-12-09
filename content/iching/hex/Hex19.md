@@ -26,6 +26,11 @@ zhouyi: # judgement
       林…至于…
     mw: …利貞至于八月有�乚
     sh: …
+variants:
+  - s: zh
+    r: "臨"
+    v: "林"
+    p: "[[Wang Huaping 2020]] p.142"
 tuanzhuan: # commentary
   sources:
     re: |

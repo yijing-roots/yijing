@@ -11,6 +11,21 @@ zhouyi: # judgement
       六三勿用取女見金…有无攸利
     mw: 六三勿用取…夫不有[[⿱宀躳-mw]]…
     sh: 六晶勿用取女見金夫不又躳亡卣利
+variants:
+  - s: jd
+    e: "本"
+    r: "取"
+    v: "娶"
+    p: "[[Wang Huaping 2020]] p.36"
+  - s: jj
+    r: "取"
+    v: "娶"
+    p: "[[Wang Huaping 2020]] p.36"
+  - s: jk
+    e: "足利本"
+    r: "取"
+    v: "娶"
+    p: "[[Wang Huaping 2020]] p.36"
 tuanzhuan: # commentary
   sources:
     re: |

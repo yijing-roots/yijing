@@ -10,6 +10,12 @@ zhouyi: # judgement
     mw: 初六廢蒙利用㓝人乚用說桎梏巳往閵
     sh: …
     xp: …六…
+variants:
+  - s: sw
+    e: "辵部"
+    r: "吝"
+    v: "遴"
+    p: "[[Wang Huaping 2020]] p.34"
 tuanzhuan: # commentary
   sources:
     re: |

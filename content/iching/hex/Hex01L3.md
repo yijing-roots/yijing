@@ -8,6 +8,28 @@ zhouyi: # judgement
     re: 九三，君子終日乾乾，夕惕若 厲，无咎。
     mw: 九三君子終日鍵＝夕沂若[[𭙿-mw]]无咎乚
     sh: …
+variants:
+  - s: ezw
+    r: "乾乾"
+    v: "鍵鍵"
+    p: "[[Wang Huaping 2020]] p.7"
+  - s: zh
+    r: "乾乾"
+    v: "鍵鍵"
+    p: "[[Wang Huaping 2020]] p.7"
+  - s: ezw
+    r: "惕"
+    v: "沂"
+    p: "[[Wang Huaping 2020]] p.7"
+  - s: zh
+    r: "惕"
+    v: "沂"
+    p: "[[Wang Huaping 2020]] p.7"
+  - s: sw
+    e: "夕部"
+    r: "厲"
+    v: "夤"
+    p: "[[Wang Huaping 2020]] p.7"
 tuanzhuan: # commentary
   sources:
     re: 終日乾乾，反復道也。

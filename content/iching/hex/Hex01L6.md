@@ -8,6 +8,41 @@ zhouyi: # judgement
     re: 上九，亢龍有悔。
     mw: 尚九抗龍有[[悔-mw]]乚
     sh: …
+variants:
+  - s: xc
+    r: "亢"
+    v: "抗"
+    p: "[[Wang Huaping 2020]] p.9"
+  - s: ezw
+    r: "亢"
+    v: "抗"
+    p: "[[Wang Huaping 2020]] p.9"
+  - s: zh
+    r: "亢"
+    v: "炕"
+    p: "[[Wang Huaping 2020]] p.9"
+  - s: sw
+    e: "心部"
+    r: "亢"
+    v: "忼"
+    p: "[[Wang Huaping 2020]] p.9"
+  - s: yin
+    e: "漢書"
+    r: "亢"
+    v: "炕"
+    p: "[[Wang Huaping 2020]] p.9"
+  - s: xc
+    r: "悔"
+    v: "⿱毋心"
+    p: "[[Wang Huaping 2020]] p.9"
+  - s: ezw
+    r: "悔"
+    v: "⿱毋心"
+    p: "[[Wang Huaping 2020]] p.9"
+  - s: zh
+    r: "悔"
+    v: "⿱毋心"
+    p: "[[Wang Huaping 2020]] p.9"
 tuanzhuan: # commentary
   sources:
     re: 亢龍有悔，盈不可久也。

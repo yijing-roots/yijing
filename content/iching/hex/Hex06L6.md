@@ -10,6 +10,21 @@ zhouyi: # judgement
     mw: 尚九或賜之般帶終朝三[[搋-mw]]之
     sh: 上九或賜[[⿰糸⿱半田-sh]]𦄂冬朝晶[[𪊬-sh]]之[[sh-solid-red]]
     xp: 上九或錫…
+variants:
+  - s: jd
+    e: "王肅"
+    r: "鞶"
+    v: "槃"
+    p: "[[Wang Huaping 2020]] p.54"
+  - s: jj
+    r: "褫"
+    v: "拕"
+    p: "[[Wang Huaping 2020]] p.54"
+  - s: jd
+    e: "鄭"
+    r: "褫"
+    v: "拕"
+    p: "[[Wang Huaping 2020]] p.54"
 tuanzhuan: # commentary
   sources:
     re: |

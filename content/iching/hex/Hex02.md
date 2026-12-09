@@ -29,6 +29,27 @@ zhouyi: # judgement
     mw: 川元亨利牝馬之貞君子有攸往先迷後得主利西南得朋東北亡朋安貞吉乚
     sh: …
     xp: ䷁巛元…
+variants:
+  - s: zh
+    r: "坤"
+    v: "川"
+    p: "[[Wang Huaping 2020]] p.14"
+  - s: mh
+    r: "坤"
+    v: "川"
+    p: "[[Wang Huaping 2020]] p.14"
+  - s: jd
+    r: "坤"
+    v: "巛"
+    p: "[[Wang Huaping 2020]] p.14"
+  - s: sf
+    r: "坤"
+    v: "⿱昆大"
+    p: "[[Wang Huaping 2020]] p.15"
+  - s: zh
+    r: "朋"
+    v: "崩"
+    p: "[[Wang Huaping 2020]] p.15"
 tuanzhuan: # commentary
   sources:
     re:

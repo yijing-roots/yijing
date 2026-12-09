@@ -9,6 +9,32 @@ zhouyi: # judgement
       上九：擊蒙；不利為寇，利禦寇。
     mw: …九擊…利所寇
     sh: 上九[[毄-sh]]尨不利為[[⿱宀⿺元戈-sh]]利[[迎-sh]][[⿱宀⿺元戈-sh]]
+variants:
+  - s: jd
+    e: "馬、鄭"
+    r: "擊"
+    v: "繫"
+    p: "[[Wang Huaping 2020]] p.39"
+  - s: yin
+    e: "晁氏易（荀爽、一行）"
+    r: "擊"
+    v: "繫"
+    p: "[[Wang Huaping 2020]] p.39"
+  - s: jd
+    e: "本"
+    r: "禦"
+    v: "衛"
+    p: "[[Wang Huaping 2020]] p.39"
+  - s: yin
+    e: "蔡邕〈明堂月令論〉"
+    r: "利禦寇"
+    v: "利用禦寇"
+    p: "[[Wang Huaping 2020]] p.39"
+  - s: jk
+    e: "古本"
+    r: "利禦寇"
+    v: "利用禦寇"
+    p: "[[Wang Huaping 2020]] p.39"
 tuanzhuan: # commentary
   sources:
     re: |

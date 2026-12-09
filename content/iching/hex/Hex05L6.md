@@ -10,6 +10,16 @@ zhouyi: # judgement
     mw: 尚六人于穴有不楚客三人來敬之終吉
     sh: …吉[[sh-solid-red]]
     xp: 上六入于穴…
+variants:
+  - s: zh
+    r: "速"
+    v: "遬"
+    p: "[[Wang Huaping 2020]] p.46"
+  - s: sw
+    e: "艸部"
+    r: "速"
+    v: "遬"
+    p: "[[Wang Huaping 2020]] p.46"
 tuanzhuan: # commentary
   sources:
     re: |

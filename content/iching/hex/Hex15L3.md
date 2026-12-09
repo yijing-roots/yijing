@@ -9,6 +9,19 @@ zhouyi: # judgement
       九三：勞謙，君子有終，吉。
     mw: 九三勞嗛君子有終吉乚
     sh: …
+variants:
+  - s: xc
+    r: "謙"
+    v: "溓"
+    p: "[[Wang Huaping 2020]] p.116"
+  - s: ezw
+    r: "謙"
+    v: "嗛"
+    p: "[[Wang Huaping 2020]] p.116"
+  - s: mh
+    r: "謙"
+    v: "嗛"
+    p: "[[Wang Huaping 2020]] p.116"
 tuanzhuan: # commentary
   sources:
     re: |

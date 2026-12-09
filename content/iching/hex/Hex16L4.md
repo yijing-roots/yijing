@@ -11,6 +11,45 @@ zhouyi: # judgement
       朋盍簪。
     mw: 九四[[允-mw]]餘大有得勿[[⿰𠤕子-mw]]傰甲讒乚
     sh: 九四猷[[⿸余彡-sh]]大又[[⿱目又-sh]]毋[[𩓎-sh]][[𰉼-sh]][[㰦-sh]][[⿱啇土-sh]]
+variants:
+  - s: jd
+    e: "馬"
+    r: "由"
+    v: "猶"
+    p: "[[Wang Huaping 2020]] p.125"
+  - s: jj
+    r: "盍"
+    v: "盇"
+    p: "[[Wang Huaping 2020]] p.125"
+  - s: jj
+    r: "簪"
+    v: "戠"
+    p: "[[Wang Huaping 2020]] p.125"
+  - s: jd
+    e: "古文"
+    r: "簪"
+    v: "貸"
+    p: "[[Wang Huaping 2020]] p.125"
+  - s: jd
+    e: "京"
+    r: "簪"
+    v: "撍"
+    p: "[[Wang Huaping 2020]] p.125"
+  - s: jd
+    e: "馬"
+    r: "簪"
+    v: "臧"
+    p: "[[Wang Huaping 2020]] p.125"
+  - s: jd
+    e: "荀"
+    r: "簪"
+    v: "宗"
+    p: "[[Wang Huaping 2020]] p.125"
+  - s: jd
+    e: "虞"
+    r: "簪"
+    v: "戠"
+    p: "[[Wang Huaping 2020]] p.125"
 tuanzhuan: # commentary
   sources:
     re: |

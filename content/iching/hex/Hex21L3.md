@@ -11,6 +11,11 @@ zhouyi: # judgement
       六三筮腊肉…
     mw: 六三筮腊肉愚毒少閵无咎乚
     sh: …
+variants:
+  - s: jj
+    r: "腊"
+    v: "昔"
+    p: "[[Wang Huaping 2020]] p.156"
 tuanzhuan: # commentary
   sources:
     re: |

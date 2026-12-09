@@ -8,6 +8,19 @@ zhouyi: # judgement
     re: 初九，潛龍勿用。
     mw: 初九濅龍勿用乚
     sh: …
+variants:
+  - s: ezw
+    r: "潛"
+    v: "寑"
+    p: "[[Wang Huaping 2020]] p.5"
+  - s: zh
+    r: "潛"
+    v: "橬"
+    p: "[[Wang Huaping 2020]] p.5"
+  - s: zh
+    r: "龍"
+    v: "蠪"
+    p: "[[Wang Huaping 2020]] p.5"
 tuanzhuan: # commentary
   sources:
     re: 潛龍勿用，陽在下也。

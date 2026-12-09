@@ -24,6 +24,12 @@ zhouyi: # judgement
     mw: 觀盥而不尊有復[[⿺走耳-mw]]若乚
     sh: …
     xp: ䷓觀盥而不薦有孚顒若
+variants:
+  - s: jd
+    e: "王肅"
+    r: "而不薦"
+    v: "而不觀薦"
+    p: "[[Wang Huaping 2020]] p.147"
 tuanzhuan: # commentary
   sources:
     re: |

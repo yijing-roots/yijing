@@ -9,6 +9,11 @@ zhouyi: # judgement
     fu: …九二見…
     mw: 九二見龍在田利見大人乚
     sh: …
+variants:
+  - s: zh
+    r: "龍"
+    v: "蠪"
+    p: "[[Wang Huaping 2020]] p.6"
 tuanzhuan: # commentary
   sources:
     re: 見龍在田，德施普也。

@@ -11,6 +11,17 @@ zhouyi: # judgement
       …拔茅茹…
     mw: �九犮茅茹以亓胃�吉乚
     sh: …
+variants:
+  - s: jd
+    e: "古文"
+    r: "彙"
+    v: "⿱艹胃"
+    p: "[[Wang Huaping 2020]] p.88"
+  - s: jk
+    e: "古本"
+    r: "征"
+    v: "往"
+    p: "[[Wang Huaping 2020]] p.88"
 tuanzhuan: # commentary
   sources:
     re: |

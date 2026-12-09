@@ -12,6 +12,22 @@ zhouyi: # judgement
       …自邑告命貞吝
     mw: 尚六城復于湟��用師自邑[[舌-mw]]命貞閵
     sh: …
+variants:
+  - s: jd
+    e: "子夏"
+    r: "隍"
+    v: "堭"
+    p: "[[Wang Huaping 2020]] p.93"
+  - s: jd
+    e: "姚"
+    r: "隍"
+    v: "湟"
+    p: "[[Wang Huaping 2020]] p.93"
+  - s: yin
+    e: "呂祖謙《古易音訓》引《晁氏易》古文"
+    r: "隍"
+    v: "皇"
+    p: "[[Wang Huaping 2020]] p.94"
 tuanzhuan: # commentary
   sources:
     re: |

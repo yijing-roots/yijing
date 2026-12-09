@@ -13,6 +13,12 @@ zhouyi: # judgement
     mw: 尚九枸係之乃從[[⿱萑冏-mw]]之王用芳于西山
     sh: 上六係而敂之從乃[[𥍋-sh]]之王用亯于西山[[sh-solid-black]]
     xp: …六拘係之乃從維…王用亨…
+variants:
+  - s: jd
+    e: "京房"
+    r: "亨"
+    v: "享"
+    p: "[[Wang Huaping 2020]] p.134"
 tuanzhuan: # commentary
   sources:
     re: |

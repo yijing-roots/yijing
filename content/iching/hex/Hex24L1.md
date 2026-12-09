@@ -11,6 +11,20 @@ zhouyi: # judgement
       …九不遠…智悔元吉卜…
     mw: 初九不遠復无提[[悔-mw]]元吉乚
     sh: …
+variants:
+  - s: yao
+    r: "祗"
+    v: "⿱艹是"
+    p: "[[Wang Huaping 2020]] p.176"
+  - s: jd
+    e: "王肅"
+    r: "祗"
+    v: "禔"
+    p: "[[Wang Huaping 2020]] p.176"
+  - s: yao
+    r: "悔"
+    v: "誨"
+    p: "[[Wang Huaping 2020]] p.176"
 tuanzhuan: # commentary
   sources:
     re: |

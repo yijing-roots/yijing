@@ -9,6 +9,21 @@ zhouyi: # judgement
       上六：乘馬班如，泣血漣如。
     mw: 尚六乘馬煩如汲血連如
     sh: …
+variants:
+  - s: sw
+    r: "血"
+    v: "洟"
+    p: "[[Wang Huaping 2020]] p.30"
+  - s: yin
+    e: "後漢書（注）"
+    r: "泣血"
+    v: "泣洟"
+    p: "[[Wang Huaping 2020]] p.30"
+  - s: yin
+    e: "隸釋（陳球後碑）"
+    r: "泣血"
+    v: "泣洟"
+    p: "[[Wang Huaping 2020]] p.30"
 tuanzhuan: # commentary
   sources:
     re: |

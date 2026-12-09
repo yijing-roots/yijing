@@ -10,6 +10,17 @@ zhouyi: # judgement
     mw: 九四禮虎尾朔＝終吉乚
     sh: …
     xp: …履虎尾…
+variants:
+  - s: sw
+    e: "虎部"
+    r: "愬愬"
+    v: "虩虩"
+    p: "[[Wang Huaping 2020]] p.83"
+  - s: jd
+    e: "馬"
+    r: "愬愬"
+    v: "虩虩"
+    p: "[[Wang Huaping 2020]] p.83"
 tuanzhuan: # commentary
   sources:
     re: |

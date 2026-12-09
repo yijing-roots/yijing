@@ -10,6 +10,15 @@ zhouyi: # judgement
     mw: 六五黃常元吉乚
     sh: …
     xp: 六…黃裳…
+variants:
+  - s: ezw
+    r: "裳"
+    v: "常"
+    p: "[[Wang Huaping 2020]] p.20"
+  - s: zh
+    r: "裳"
+    v: "常"
+    p: "[[Wang Huaping 2020]] p.20"
 tuanzhuan: # commentary
   sources:
     re: 黃裳元吉，文在中也。

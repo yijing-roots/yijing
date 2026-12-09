@@ -11,6 +11,12 @@ zhouyi: # judgement
       …四有復血去易…
     mw: 六四有復血去湯�无咎乚
     sh: …
+variants:
+  - s: jd
+    e: "馬"
+    r: "血"
+    v: "恤"
+    p: "[[Wang Huaping 2020]] p.77"
 tuanzhuan: # commentary
   sources:
     re: |

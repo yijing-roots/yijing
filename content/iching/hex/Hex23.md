@@ -26,6 +26,11 @@ zhouyi: # judgement
     mw: |
       [[剶-mw]]不利有攸往乚
     sh: …
+variants:
+  - s: zh
+    r: "剝"
+    v: "剶"
+    p: "[[Wang Huaping 2020]] p.167"
 tuanzhuan: # commentary
   sources:
     re: |

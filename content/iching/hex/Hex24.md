@@ -26,6 +26,17 @@ zhouyi: # judgement
       …馮來无咎…
     mw: 復亨出人无疾堋來无咎反復亓道七日來復利有攸往乚
     sh: …
+variants:
+  - s: jd
+    e: "京"
+    r: "朋"
+    v: "崩"
+    p: "[[Wang Huaping 2020]] p.174"
+  - s: jd
+    e: "本"
+    r: "反復"
+    v: "反覆"
+    p: "[[Wang Huaping 2020]] p.174"
 tuanzhuan: # commentary
   sources:
     re: |

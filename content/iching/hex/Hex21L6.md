@@ -11,6 +11,12 @@ zhouyi: # judgement
       …何校威耳…
     mw: 尚九荷校滅耳兇
     sh: …
+variants:
+  - s: jd
+    e: "本"
+    r: "何"
+    v: "荷"
+    p: "[[Wang Huaping 2020]] p.159"
 tuanzhuan: # commentary
   sources:
     re: |

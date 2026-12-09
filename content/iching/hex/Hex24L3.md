@@ -12,6 +12,22 @@ zhouyi: # judgement
     mw: 六三編復[[𭙿-mw]]无咎乚
     sh: …
     xp: …復厲无咎
+variants:
+  - s: jd
+    e: "本"
+    r: "頻"
+    v: "嚬"
+    p: "[[Wang Huaping 2020]] p.177"
+  - s: jd
+    e: "鄭"
+    r: "頻"
+    v: "顰"
+    p: "[[Wang Huaping 2020]] p.177"
+  - s: jk
+    e: "呂東萊引鄭"
+    r: "頻"
+    v: "卑"
+    p: "[[Wang Huaping 2020]] p.177"
 tuanzhuan: # commentary
   sources:
     re: |

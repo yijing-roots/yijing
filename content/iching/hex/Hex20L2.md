@@ -12,6 +12,12 @@ zhouyi: # judgement
     mw: |
       六二[[𧠹-mw]]觀利女貞乚
     sh: …
+variants:
+  - s: jd
+    e: "本"
+    r: "闚"
+    v: "窺"
+    p: "[[Wang Huaping 2020]] p.149"
 tuanzhuan: # commentary
   sources:
     re: |

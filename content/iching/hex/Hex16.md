@@ -25,6 +25,15 @@ zhouyi: # judgement
     mw: 餘利建矦行師乚
     sh: |
       [[⿸余彡-sh]][[sh-solid-black]]利建[[𥎦-sh]]行帀
+variants:
+  - s: xc
+    r: "豫"
+    v: "余"
+    p: "[[Wang Huaping 2020]] p.121"
+  - s: zh
+    r: "豫"
+    v: "余"
+    p: "[[Wang Huaping 2020]] p.121"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -12,6 +12,12 @@ zhouyi: # judgement
       …九官有…貞吉出門交有…
     mw: 初九官或諭貞吉出門交有功乚
     sh: 初九官又愈貞吉出門交又工
+variants:
+  - s: jd
+    e: "蜀才"
+    r: "官"
+    v: "館"
+    p: "[[Wang Huaping 2020]] p.130"
 tuanzhuan: # commentary
   sources:
     re: |

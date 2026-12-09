@@ -13,6 +13,22 @@ zhouyi: # judgement
     mw: 尚九既雨既處尚得載女貞[[𭙿-mw]]月幾朢君子正兇
     sh: …
     xp: …九既雨既…貞…近望君…
+variants:
+  - s: jd
+    e: "子夏傳"
+    r: "德"
+    v: "得"
+    p: "[[Wang Huaping 2020]] p.78"
+  - s: yin
+    e: "京房、虞翻"
+    r: "德"
+    v: "得"
+    p: "[[Wang Huaping 2020]] p.78"
+  - s: jd
+    e: "子夏傳"
+    r: "幾"
+    v: "近"
+    p: "[[Wang Huaping 2020]] p.78"
 tuanzhuan: # commentary
   sources:
     re: |

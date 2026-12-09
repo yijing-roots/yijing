@@ -9,6 +9,15 @@ zhouyi: # judgement
       上九：自天祐之，吉无不利。
     mw: 尚九自天右之吉无不利
     sh: 上九自天右之吉亡不利[[sh-solid-red]]
+variants:
+  - s: xc
+    r: "祐"
+    v: "右"
+    p: "[[Wang Huaping 2020]] p.113"
+  - s: jj
+    r: "祐"
+    v: "右"
+    p: "[[Wang Huaping 2020]] p.113"
 tuanzhuan: # commentary
   sources:
     re: |

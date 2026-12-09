@@ -10,6 +10,16 @@ zhouyi: # judgement
     mw: 六三[[剶-mw]]无咎乚
     sh: …
     xp: 六三剝无咎
+variants:
+  - s: yin
+    e: "敦煌 伯2530"
+    r: "剝之无咎"
+    v: "剝无咎"
+    p: "[[Wang Huaping 2020]] p.170"
+  - s: jd
+    r: "剝之无咎"
+    v: "剝无咎"
+    p: "[[Wang Huaping 2020]] p.170"
 tuanzhuan: # commentary
   sources:
     re: |

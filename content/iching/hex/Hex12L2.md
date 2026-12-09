@@ -12,6 +12,11 @@ zhouyi: # judgement
     mw: 六二枹[[𢪻-mw]]小人吉乚大人不亨乚
     sh: …
     xp: …承小人吉…否亨
+variants:
+  - s: ts
+    r: "包"
+    v: "苞"
+    p: "[[Wang Huaping 2020]] p.97"
 tuanzhuan: # commentary
   sources:
     re: |

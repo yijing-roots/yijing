@@ -12,6 +12,17 @@ zhouyi: # judgement
     mw: 六五蘩于…白戔＝閵終…
     sh: …
     dh: 六五賁於丘園…
+variants:
+  - s: jd
+    e: "黃本"
+    r: "賁"
+    v: "世"
+    p: "[[Wang Huaping 2020]] p.165"
+  - s: jd
+    e: "子夏傳"
+    r: "戔戔"
+    v: "殘殘"
+    p: "[[Wang Huaping 2020]] p.165"
 tuanzhuan: # commentary
   sources:
     re: |

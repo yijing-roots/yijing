@@ -12,6 +12,35 @@ zhouyi: # judgement
       六三歌豫悔夷…有悔卜…
     mw: 六三杅餘[[悔-mw]]遲有[[悔-mw]]乚
     sh: 六晶可[[⿸余彡-sh]][[𢘓-sh]][[𨒈-sh]]又[[𢘓-sh]]
+variants:
+  - s: jd
+    e: "子夏"
+    r: "盱"
+    v: "紆"
+    p: "[[Wang Huaping 2020]] p.124"
+  - s: jd
+    e: "京"
+    r: "盱"
+    v: "汙"
+    p: "[[Wang Huaping 2020]] p.124"
+  - s: jd
+    e: "姚"
+    r: "盱"
+    v: "旴"
+    p: "[[Wang Huaping 2020]] p.124"
+  - s: ezw
+    r: "豫"
+    v: "予"
+    p: "[[Wang Huaping 2020]] p.124"
+  - s: jk
+    e: "古本"
+    r: "盱豫悔"
+    v: "盱豫有悔"
+    p: "[[Wang Huaping 2020]] p.124"
+  - s: ts
+    r: "遲"
+    v: "遟"
+    p: "[[Wang Huaping 2020]] p.124"
 tuanzhuan: # commentary
   sources:
     re: |

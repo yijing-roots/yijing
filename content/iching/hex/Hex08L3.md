@@ -9,6 +9,12 @@ zhouyi: # judgement
       六三：比之匪人。
     mw: 六三比之非人乚
     sh: 六晶比之非人
+variants:
+  - s: jd
+    e: "王肅"
+    r: "匪人"
+    v: "匪人凶"
+    p: "[[Wang Huaping 2020]] p.69"
 tuanzhuan: # commentary
   sources:
     re: |

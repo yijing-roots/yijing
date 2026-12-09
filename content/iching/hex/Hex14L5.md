@@ -9,6 +9,15 @@ zhouyi: # judgement
       六五：厥孚交如，威如；吉。
     mw: 六五闕復交如委如終吉乚
     sh: 六五氒孚洨女[[𭞈-sh]]女吉
+variants:
+  - s: ezw
+    r: "交"
+    v: "絞"
+    p: "[[Wang Huaping 2020]] p.112"
+  - s: ezw
+    r: "威"
+    v: "委"
+    p: "[[Wang Huaping 2020]] p.112"
 tuanzhuan: # commentary
   sources:
     re: |

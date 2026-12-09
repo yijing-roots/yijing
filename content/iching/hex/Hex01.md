@@ -20,6 +20,24 @@ zhouyi: # judgement
     re: 乾：元亨，利貞。
     mw: 鍵元享利貞乚
     sh: …
+variants:
+  - s: ezw
+    r: "乾"
+    v: "鍵"
+    p: "[[Wang Huaping 2020]] p.2"
+  - s: zh
+    r: "乾"
+    v: "鍵"
+    p: "[[Wang Huaping 2020]] p.2"
+  - s: sf
+    r: "乾"
+    v: "倝"
+    p: "[[Wang Huaping 2020]] p.2"
+  - s: jd
+    e: "董遇"
+    r: "乾"
+    v: "幹"
+    p: "[[Wang Huaping 2020]] p.2"
 tuanzhuan: # commentary
   sources:
     re: |

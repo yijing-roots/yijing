@@ -11,6 +11,21 @@ zhouyi: # judgement
       …老婦吉子克…人不吉
     mw: 九二枹蒙吉入婦吉子克家乚
     sh: …
+variants:
+  - s: jd
+    e: "鄭"
+    r: "包"
+    v: "苞"
+    p: "[[Wang Huaping 2020]] p.35"
+  - s: yin
+    e: "晁說之《古周易》（京房、鄭、陸績、一行）"
+    r: "包"
+    v: "彪"
+    p: "[[Wang Huaping 2020]] p.35"
+  - s: ts
+    r: "包"
+    v: "苞"
+    p: "[[Wang Huaping 2020]] p.35"
 tuanzhuan: # commentary
   sources:
     re: |
