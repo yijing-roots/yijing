@@ -6,7 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: |
-      六三：系丈夫，失小子。
+      六三：係丈夫，失小子。
       隨有求得，利居貞。
     fu: |
       六三係小…丈夫失…小子隨有求…得利虛貞卜家…
@@ -15,5 +15,5 @@ zhouyi: # judgement
 tuanzhuan: # commentary
   sources:
     re: |
-      系丈夫，志舍下也。
+      係丈夫，志舍下也。
 ---

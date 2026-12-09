@@ -6,7 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: |
-      九五：井冽，寒泉食。
+      九五：井洌，寒泉食。
     fu: |
       九五井厲□…
     mw: 九五丼戾寒涼食乚

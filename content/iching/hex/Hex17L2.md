@@ -6,7 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: |
-      六二：系小子，失丈夫。
+      六二：係小子，失丈夫。
     fu: |
       …失丈夫卜…吉
     mw: 六二係小子失丈夫乚

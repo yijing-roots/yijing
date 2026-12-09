@@ -6,7 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: |
-      上六：拘系之，乃從維之。
+      上六：拘係之，乃從維之。
       王用亨于西山。
     fu: |
       …上六拘…亨於支山卜有求…
@@ -23,5 +23,5 @@ variants:
 tuanzhuan: # commentary
   sources:
     re: |
-      拘系之，上窮也。
+      拘係之，上窮也。
 ---
