@@ -12,7 +12,8 @@ zhouyi: # judgement
     xp: 九四解而拇朋至斯孚
     dh: 九四解而栂朋至斯孚
 variants:
-  - s: "[[Jingdian Shiwen]] 荀"
+  - s: jd
+    e: 荀
     r: 拇
     v: 母
     p: "[[Wang Huaping 2020]] p.287"

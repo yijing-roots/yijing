@@ -18,6 +18,16 @@ fn mkdwn(ctx: &mut Ctx, db: &DB, docs: &mut Document, s: &str, path: &str) -> Ma
   maud::PreEscaped(transformer.transform_markdown(docs, &mut ctx.all_chars, s))
 }
 
+/** markdown without the enclosing paragraph, for short inline values */
+fn mkdwn_inline(ctx: &mut Ctx, db: &DB, docs: &mut Document, s: &str, path: &str) -> Markup
+{
+  let mut transformer = Transformer::new(db, ctx.t.lang, s, path.to_owned(), 0);
+  let out = transformer.transform_markdown(docs, &mut ctx.all_chars, s);
+  let out = out.trim();
+  let out = out.strip_prefix("<p>").and_then(|o| o.strip_suffix("</p>")).unwrap_or(out);
+  maud::PreEscaped(out.to_owned())
+}
+
 fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str) -> Markup
 {
   html!
@@ -94,10 +104,10 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
         dl {
           @for (i, v) in page.variants.iter().enumerate()
           {
-            dt { (mkdwn(ctx, db, &mut docs, &v.s, &format!("variants.{}.s", i))) }
+            dt { cite data-tooltip=(v.s.description(ctx.t.lang)) { (v.s.alias()) } @if let Some(e) = &v.e { " " span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, e, &format!("variants.{}.e", i))) } } }
             dd {
-              span lang="zh-Hant" translate="no" { (mkdwn(ctx, db, &mut docs, &format!("{} → {}", v.r, v.v), &format!("variants.{}.v", i))) }
-              @if let Some(p) = &v.p { small.ref { (mkdwn(ctx, db, &mut docs, p, &format!("variants.{}.p", i))) } }
+              span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, &format!("{} → {}", v.r, v.v), &format!("variants.{}.v", i))) }
+              @if let Some(p) = &v.p { " " small.ref { (mkdwn_inline(ctx, db, &mut docs, p, &format!("variants.{}.p", i))) } }
             }
           }
         }
