@@ -12,6 +12,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Ye Shuxian]] (cap. 2, § 5): no 芣苢 ("采采芣苢"), colher a planta seria um encanto para conceber, por semelhança de som; a repetição do verso é a do encanto. [[Wang Xiaodun]] (p. 728): engolir algo (吞物) é um dos modos de conceber nos mitos.
 * [[Granet 1919]]: para conceber, uma mulher podia engolir um ovo ou uma semente, ou receber uma flor; o que contava era colhê-la ou recebê-la no lugar e no momento da festa.
 
 ## Com os desenhos

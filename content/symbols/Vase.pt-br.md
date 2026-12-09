@@ -12,6 +12,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Wang Xiaodun]] (p. 737): chama de "culto da cavidade" (空腔崇拜) a veneração de coisas ocas: a gruta, a cabaça, a caixa de madeira, o pote, o barco, o tambor, o ovo, a amoreira oca (空桑). A cavidade seria o ventre que guarda o embrião; ele resume também os estudos sobre a cabaça como útero e o "universo em forma de pote" de 小南一郎.
 * [[Chang 1983]] (p. 101): 容庚 classificou os bronzes rituais dos Shang e dos Zhou em vasos de comida, de vinho, de água e instrumentos de música; havia muitos outros, de cerâmica, madeira, cestaria e laca.
 
 ## Com os desenhos

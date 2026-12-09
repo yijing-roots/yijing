@@ -18,6 +18,7 @@ O que os dicionários dizem da China não foi conferido nas fontes chinesas, sal
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Wang Xiaodun]] (p. 542): os mitos do sol, registrados entre os Zhou do Leste e os Han, têm quatro temas: o sol se banha no 湯谷; mora numa árvore sagrada (扶桑 a leste, onde nasce; 若木 a oeste, onde se põe; um sol nos galhos de baixo, outro nos de cima); é filho de 羲和; e um herói abate os sóis a mais. Ele cita, entre as fontes, o 歸藏 (啓筮) através do comentário de 郭璞 (não conferido).
 * Shijing (東方之日): "東方之日兮，彼姝者子，在我室兮……履我即兮", "o sol no leste: a bela moça está no meu quarto… pisa nos meus passos (即)". [[Granet 1919]] (XLI) o lê como um canto de encontro.
 * [[Eberhard]] (PDF p.352): segundo Granet, um mito solar está nos fragmentos do 歸藏: 羲和, mãe dos sóis, que sobe pela amoreira oca no vale do nascer do sol (veja [[Tree]]).
 * [[Rutt]] (p. 316): a noiva de 齊 parte ao entardecer (齊子發夕), a hora do 昏 de 婚.

@@ -18,6 +18,7 @@ O que os dicionários dizem da China não foi conferido nas fontes chinesas, sal
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Wang Xiaodun]] (p. 542): o sol mora numa árvore: 扶桑 a leste, 若木 a oeste; a árvore de bronze de 三星堆 (3,84 m) seria uma dessas árvores dos sóis (p. 543).
 * [[Eberhard]] (PDF p.378): a amoreira oca 扶桑, no leste, onde o sol nasce, era ao mesmo tempo árvore e montanha; nela pousavam os pássaros que eram os dez sóis, até que 羿 abateu nove deles.
 * [[Rutt]] (p. 8): na Idade do Bronze, as amoreiras eram plantadas junto às casas, para a seda; as árvores não ficavam nos campos lavrados.
 * [[Granet 1919]]: as amoreiras do vale baixo (隰桑, Shijing: "隰桑有阿，其葉有難") são o lugar do encontro com o amado; para Granet, as imagens de plantas dos cantos vêm das festas das estações no campo.

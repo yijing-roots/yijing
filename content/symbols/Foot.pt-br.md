@@ -18,6 +18,7 @@ O que os dicionários dizem da China não foi conferido nas fontes chinesas, sal
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Wang Xiaodun]] (p. 728): pisar na "pegada do grande homem" (履大人之迹) era um dos atos do rito de 高禖 para pedir um filho; há pinturas rupestres de pegadas, que ele liga a esse rito.
 * [[Granet 1919]] e o Shijing (生民: "履帝武敏歆"): 姜嫄 pisa na pegada do deus e concebe; segundo a tradição, na festa de 高禖, nos arredores do sul.
 * [[Rutt]] (p. 332): 聞一多 lê o 元夫 do [[Hex38]] como 兀, "de pés cortados", uma punição.
 

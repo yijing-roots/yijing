@@ -17,6 +17,7 @@ O que os dicionários dizem da China não foi conferido nas fontes chinesas, sal
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
+* [[Wang Xiaodun]] (pp. 544 e 646): o povo Shang venerava o sol e tinha o pássaro negro (玄鳥) como totem; o 帝嚳 do mito de 玄鳥 seria o deus-sol desse povo. No rito de 高禖, o dia do sacrifício era o da volta das andorinhas (p. 728).
 * Shijing (玄鳥): "天命玄鳥，降而生商", o pássaro negro, enviado pelo céu, está na origem dos Shang. [[Granet 1919]] (IX, 鵲巢): "維鵲有巢……之子于歸", o ninho da pega, onde vem morar a pomba, é a casa que recebe a noiva; e XXXIV (防有鵲巢).
 * [[Chang 1983]] (p. 69): o xamã, em transe, voa como um pássaro para o mundo de cima; os animais dos bronzes seriam os seus ajudantes.
 * [[Rutt]] (p. 192): uma leitura do 左傳 (昭公 5) do [[Hex36]] compara o sol a um pássaro que voa de asas caídas (明夷于飛，垂其翼).

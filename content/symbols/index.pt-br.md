@@ -3,7 +3,7 @@ title: Símbolos
 ---
 Os desenhos dos caracteres antigos mostram coisas (a árvore, o pé, a lua, a concha…) que também são símbolos em muitas culturas. Estas páginas reúnem o que dizem deles três dicionários de símbolos ([[Cirlot]], [[Chevalier Gheerbrant]] e [[Chetwynd]]), que leem os símbolos pela mitologia comparada e pela psicologia de Jung: os arquétipos do inconsciente coletivo.
 
-Cada página tem também uma seção "Na China antiga", com o que dizem livros sobre a China antiga ([[Granet 1919]], [[Rutt]], [[Chang 1983]], [[Eberhard]]) e os poemas do Shijing onde a mesma imagem aparece.
+Cada página tem também uma seção "Na China antiga", com o que dizem livros sobre a China antiga ([[Granet 1919]], [[Rutt]], [[Chang 1983]], [[Eberhard]], [[Wang Xiaodun]], [[Ye Shuxian]]) e os poemas do Shijing onde a mesma imagem aparece.
 
 São interpretações, não fatos sobre a China antiga: ajudam a pensar o que um desenho pode evocar, ao lado das leituras dos estudiosos chineses, que ficam na página de cada caractere.
 
