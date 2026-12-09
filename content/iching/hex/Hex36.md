@@ -21,6 +21,7 @@ zhouyi: # judgement
       明夷：利艱貞。
     mw: 眀夷利根貞乚
     sh: …
+    xp: …艱貞
 tuanzhuan: # commentary
   sources:
     re: |

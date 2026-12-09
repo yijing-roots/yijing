@@ -9,6 +9,7 @@ zhouyi: # judgement
       初九：巳事遄往，无咎，酌損之。
     mw: 初九巳事端往无咎酌損之・
     sh: …
+    xp: …无咎酌損之
 tuanzhuan: # commentary
   sources:
     re: |

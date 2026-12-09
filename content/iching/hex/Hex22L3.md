@@ -9,6 +9,7 @@ zhouyi: # judgement
       九三：賁如濡如，永貞吉。
     mw: 九三蘩茹濡茹永貞吉乚
     sh: …
+    xp: 九三賁如濡如…
 tuanzhuan: # commentary
   sources:
     re: |

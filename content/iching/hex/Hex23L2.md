@@ -11,6 +11,7 @@ zhouyi: # judgement
       …僕牀以辨蔑貞…
     mw: 六二[[剶-mw]]臧以辯[[蔕-mw]]貞兇乚
     sh: …
+    xp: …貞凶
 tuanzhuan: # commentary
   sources:
     re: |

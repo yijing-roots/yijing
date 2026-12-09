@@ -12,6 +12,7 @@ zhouyi: # judgement
       …戰斲遆強不得志卜病者不死乃𤵸
     mw: 九三服容�莽登亓高�三歲不興
     sh: …
+    xp: 九三…莽升其高陵…
 tuanzhuan: # commentary
   sources:
     re: |

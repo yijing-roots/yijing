@@ -16,6 +16,7 @@ name:
     wj: 右
     ma: 大有
     sh: …
+    xp: 大有
 
 zhouyi: # judgement
   sources:
@@ -25,6 +26,7 @@ zhouyi: # judgement
       大有元亨卜雨不雨…无交害非咎艱則…
     mw: 大有元亨
     sh: …
+    xp: …大有元…
 tuanzhuan: # commentary
   sources:
     re: |

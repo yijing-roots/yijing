@@ -25,6 +25,7 @@ zhouyi: # judgement
       筮閘亨利用獄訟者…
     mw: …利用獄乚
     sh: …
+    xp: …用獄
 tuanzhuan: # commentary
   sources:
     re: |

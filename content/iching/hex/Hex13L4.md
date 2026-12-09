@@ -11,6 +11,7 @@ zhouyi: # judgement
       九四乘高唐弗克…有為不成
     mw: …庸弗克攻吉乚
     sh: …
+    xp: …弗…
 tuanzhuan: # commentary
   sources:
     re: |

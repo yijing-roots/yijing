@@ -9,6 +9,7 @@ zhouyi: # judgement
       六二：引吉，无咎，孚乃利用禴。
     mw: 六二引吉无咎復乃利用濯乚
     sh: …
+    xp: 六二引吉无咎孚乃利…
 tuanzhuan: # commentary
   sources:
     re: |

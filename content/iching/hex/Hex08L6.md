@@ -11,6 +11,7 @@ zhouyi: # judgement
       …六比毋首…
     mw: 尚六比无首兇
     sh: 上六比亡首凶[[sh-solid-red]]
+    xp: …六比无…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,7 @@ zhouyi: # judgement
       六四：井甃，无咎。
     mw: 六四丼[[𣐹-mw]]无咎乚
     sh: 六四汬[[⿰鼠膚-sh]]亡咎
+    xp: 六四井甃无咎
 tuanzhuan: # commentary
   sources:
     re: |

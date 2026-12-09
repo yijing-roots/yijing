@@ -9,6 +9,7 @@ zhouyi: # judgement
       六四：困蒙，吝。
     mw: …蒙閵
     sh: 六四困尨吝
+    xp: …蒙吝
 tuanzhuan: # commentary
   sources:
     re: |

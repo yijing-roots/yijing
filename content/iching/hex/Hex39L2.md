@@ -9,6 +9,7 @@ zhouyi: # judgement
       六二：王臣蹇蹇，匪躬之故。
     mw: 六二王僕䞿＝非�之故
     sh: 六二王臣訐＝非今之古
+    xp: 六二王臣蹇蹇匪躬之故
 
 tuanzhuan: # commentary
   sources:

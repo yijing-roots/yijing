@@ -9,6 +9,7 @@ zhouyi: # judgement
       上六：入于穴，有不速之客三人來，敬之終吉。
     mw: 尚六人于穴有不楚客三人來敬之終吉
     sh: …吉[[sh-solid-red]]
+    xp: 上六入于穴…
 tuanzhuan: # commentary
   sources:
     re: |

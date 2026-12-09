@@ -6,9 +6,10 @@ title:
 zhouyi: # judgement
   sources:
     re: |
-      九五：王假有家，勿恤，往吉。
+      九五：王假有家，勿恤，吉。
     mw: 九五王叚有家勿血往吉乚
     sh: …
+    xp: 九五王假有家勿恤吉
 tuanzhuan: # commentary
   sources:
     re: |

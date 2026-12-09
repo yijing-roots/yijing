@@ -9,6 +9,7 @@ zhouyi: # judgement
       九三：臀无膚，其行次且，厲，无大咎。
     mw: 九三脤无…无大咎乚
     sh: 九晶誫亡肤丌行緀疋[[𥖣-sh]]亡大咎
+    xp: 九三臀无膚其行次且厲无大咎
 tuanzhuan: # commentary
   sources:
     re: |

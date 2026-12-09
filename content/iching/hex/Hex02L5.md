@@ -9,6 +9,7 @@ zhouyi: # judgement
     fu: …事
     mw: 六五黃常元吉乚
     sh: …
+    xp: 六…黃裳…
 tuanzhuan: # commentary
   sources:
     re: 黃裳元吉，文在中也。

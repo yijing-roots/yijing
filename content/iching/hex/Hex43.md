@@ -15,6 +15,7 @@ name:
     mw: 夬
     wj: 罽
     sh: …
+    xp: 夬
 
 zhouyi: # judgement
   sources:
@@ -22,6 +23,7 @@ zhouyi: # judgement
       夬：揚于王庭，孚號，有厲，告自邑，不利即戎，利有攸往。
     mw: 夬陽于王廷復號有[[𭙿-mw]]告自邑乚不利節戎利有攸往乚
     sh: …
+    xp: ䷪夬揚于…
 tuanzhuan: # commentary
   sources:
     re: |

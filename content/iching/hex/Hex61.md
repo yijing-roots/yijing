@@ -23,6 +23,7 @@ zhouyi: # judgement
       …大谷
     mw: 中復[[⿱豕月-mw]]魚吉和涉大川利貞
     sh: …
+    xp: …涉大川利…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,6 +11,7 @@ zhouyi: # judgement
       …□筮膚往何…
     mw: 六五[[悔-mw]]亡登宗筮膚往何咎乚
     sh: 六五[[𢘓-sh]]亡陞宗[[⿱⿰⿱亠口攵日-sh]]肤[[𢽃-sh]]可咎
+    xp: 六五悔亡厥宗噬膚往何咎
 tuanzhuan: # commentary
   sources:
     re: |

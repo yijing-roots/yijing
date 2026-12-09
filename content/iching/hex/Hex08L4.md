@@ -11,6 +11,7 @@ zhouyi: # judgement
       …不獲
     mw: 六四外比之貞吉乚
     sh: 六四外[[𢻹-sh]]之亡不利
+    xp: …之貞吉
 tuanzhuan: # commentary
   sources:
     re: |

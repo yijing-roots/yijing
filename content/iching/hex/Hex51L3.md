@@ -9,6 +9,7 @@ zhouyi: # judgement
       六三：震蘇蘇，震行无眚。
     mw: 六三辰疏＝辰行無省乚
     sh: …
+    xp: 六三震蘇蘇震行无眚
 tuanzhuan: # commentary
   sources:
     re: |

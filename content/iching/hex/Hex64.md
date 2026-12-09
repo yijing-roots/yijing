@@ -15,6 +15,7 @@ name:
     mw: 未濟
     ma: 未濟
     sh: …
+    xp: 未濟
 
 zhouyi: # judgement
   sources:
@@ -22,6 +23,7 @@ zhouyi: # judgement
       未濟：亨，小狐汔濟，濡其尾，无攸利。
     mw: 未濟亨小[[𧲲-mw]]气涉濡亓尾无攸利
     sh: …
+    xp: ䷿未濟亨小狐汔濟濡其尾无攸…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,7 @@ zhouyi: # judgement
       上六：濡其首，厲。
     mw: 尚六濡亓首[[𭙿-mw]]
     sh: 上六需丌首礪[[sh-solid-red-inner-black]]
+    xp: …六濡其首厲
 tuanzhuan: # commentary
   sources:
     re: |

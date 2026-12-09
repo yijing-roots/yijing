@@ -11,6 +11,7 @@ zhouyi: # judgement
       …三歲不□…
     mw: 初六辰困于株木入于要浴三歲不[[𢷺-mw]]凶乚
     sh: …
+    xp: …入于幽谷三歲不覿
 tuanzhuan: # commentary
   sources:
     re: |

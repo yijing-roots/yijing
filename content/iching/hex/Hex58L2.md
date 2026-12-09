@@ -9,6 +9,7 @@ zhouyi: # judgement
       九二：孚兌，吉，悔亡。
     mw: 九二蜉吉[[悔-mw]]亡乚
     sh: …
+    xp: 九二孚兌吉悔…
 tuanzhuan: # commentary
   sources:
     re: |

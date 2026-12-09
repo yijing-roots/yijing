@@ -25,6 +25,8 @@ pub struct Translations
   pub tsi_desc: &'static str,
   pub wj_desc: &'static str,
   pub fu_desc: &'static str,
+  pub xp_desc: &'static str,
+  pub dh_desc: &'static str,
   pub ma_desc: &'static str,
   pub suggested_desc: &'static str,
 
@@ -57,6 +59,8 @@ impl Translations
       tsi_desc: "Tsinghua Bie Gua (c. 300 AEC)",
       wj_desc: "Wangjiatai Gui Cang (c. 228 AEC)",
       fu_desc: "Manuscrito de Fuyang Zhou Yi (c. 165 AEC - Dinastia Han 阜阳汉简)",
+      xp_desc: "Estelas de pedra Xiping (熹平石經, gravadas em 175-183 EC; texto da escola 梁丘) - os fragmentos conhecidos, a partir da transcrição e dos decalques do 漢石經集存 de 馬衡 (1957); o que não sobreviveu é escrito …",
+      dh_desc: "Manuscritos de Dunhuang (敦煌寫本, dinastia Tang, c. séculos VII-VIII) - nossa transcrição, a partir das fotos; só o texto do Zhouyi, sem o comentário de 王弼",
       ma_desc: "Ma Guohan Gui Cang (1794-1857 - 馬國翰)",
       suggested_desc: "Sugestão",
 
@@ -86,6 +90,8 @@ impl Translations
       tsi_desc: "Tsinghua Bie Gua (c. 300 BCE)",
       wj_desc: "Wangjiatai Gui Cang (c. 228 BCE)",
       fu_desc: "Fuyang Zhou Yi Manuscript (c. 165 BCE - Han Dynasty 阜阳汉简)",
+      xp_desc: "Xiping stone classics (熹平石經, carved 175-183 CE; the 梁丘 text) - the known fragments, from the transcription and the rubbings in 馬衡's 漢石經集存 (1957); what did not survive is written …",
+      dh_desc: "Dunhuang manuscripts (敦煌寫本, Tang dynasty, c. 7th-8th centuries) - our own transcription, from the photos; only the Zhouyi text, without 王弼's commentary",
       ma_desc: "Ma Guohan Gui Cang (1794-1857 - 馬國翰)",
       suggested_desc: "Suggestion",
 

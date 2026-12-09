@@ -9,6 +9,7 @@ zhouyi: # judgement
       九五：訟元吉。
     mw: 九五訟元吉乚
     sh: 九五訟元吉
+    xp: 九五訟元吉
 tuanzhuan: # commentary
   sources:
     re: |

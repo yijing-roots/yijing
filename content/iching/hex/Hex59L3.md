@@ -9,6 +9,7 @@ zhouyi: # judgement
       六三：渙其躬，无悔。
     mw: 六三渙亓[[⿱宀躳-mw]]无咎乚
     sh: 六晶[[⿰睿爰-sh]]丌躳亡咎
+    xp: 六三渙其…
 tuanzhuan: # commentary
   sources:
     re: |

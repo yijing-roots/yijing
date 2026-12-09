@@ -17,9 +17,10 @@ name:
 zhouyi: # judgement
   sources:
     re: |
-      巽：小亨，利攸往，利見大人。
+      巽：小亨，利有攸往，利見大人。
     mw: …亨利有攸往利見大�
     sh: …
+    xp: …小亨…攸往利見…
 tuanzhuan: # commentary
   sources:
     re: |

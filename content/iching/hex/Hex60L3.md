@@ -11,6 +11,7 @@ zhouyi: # judgement
       …不節若則…
     mw: 六三不節若乚則…无咎乚
     sh: …
+    xp: 六三不節若則嗟若无咎
 tuanzhuan: # commentary
   sources:
     re: |

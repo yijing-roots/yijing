@@ -9,6 +9,7 @@ zhouyi: # judgement
       初六：用拯馬壯，吉。
     mw: 初六撜馬吉[[悔-mw]]亡
     sh: 初六[[⿰升攵-sh]]馬藏吉[[𢘓-sh]]亡
+    xp: …馬壯吉
 tuanzhuan: # commentary
   sources:
     re: |

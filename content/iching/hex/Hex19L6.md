@@ -9,6 +9,7 @@ zhouyi: # judgement
       上六：敦臨，吉无咎。
     mw: …敦林吉无咎
     sh: …
+    xp: …臨吉无咎
 tuanzhuan: # commentary
   sources:
     re: |

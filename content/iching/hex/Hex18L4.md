@@ -9,6 +9,7 @@ zhouyi: # judgement
       六四：裕父之蠱，往見吝。
     mw: 六四浴父之箇往見閵乚
     sh: …
+    xp: …吝
 tuanzhuan: # commentary
   sources:
     re: |

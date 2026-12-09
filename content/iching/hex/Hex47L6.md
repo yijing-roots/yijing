@@ -10,6 +10,7 @@ zhouyi: # judgement
       有悔，征吉。
     mw: 尚六困于褐纍于貳掾曰[[悔-mw]]夷有[[悔-mw]]貞吉
     sh: 上六困于䔞[[⿳艹𤳳土-sh]]于㓷�曰迖[[𢘓-sh]]又[[𢘓-sh]]征吉[[sh-outer-red]]
+    xp: …困于葛藟于劓刖曰動悔有悔征吉
 tuanzhuan: # commentary
   sources:
     re: |

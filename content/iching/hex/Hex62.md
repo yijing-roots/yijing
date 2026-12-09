@@ -14,6 +14,7 @@ name:
     mw: 少過
     ma: 小過
     sh: …
+    xp: …過
 
 zhouyi: # judgement
   sources:
@@ -24,6 +25,7 @@ zhouyi: # judgement
       …不可大吏飛鳥遺音不宜上宜下…大吉…
     mw: 少過亨利貞可小事不可大事翡鳥遺之音不宜上宜下泰吉乚
     sh: …
+    xp: …過亨…
 tuanzhuan: # commentary
   sources:
     re: |

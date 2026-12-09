@@ -11,6 +11,7 @@ zhouyi: # judgement
       …四僕牀以父凶
     mw: 六四[[剶-mw]]臧以膚兇乚
     sh: …
+    xp: 六四剝牀以簠凶
 tuanzhuan: # commentary
   sources:
     re: |

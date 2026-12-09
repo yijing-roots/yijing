@@ -9,6 +9,7 @@ zhouyi: # judgement
       初九：歸妹以娣，跛能履，征吉。
     mw: 初九歸妹以弟跛能利正吉乚
     sh: …
+    xp: 初九歸昧以娣跛能履征…
 tuanzhuan: # commentary
   sources:
     re: |

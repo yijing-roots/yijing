@@ -11,6 +11,7 @@ zhouyi: # judgement
       六三見…車𣷞其牛絜其人天且劓…无初有…
     mw: 六三見車恝亓牛[[⿰言⿱世止-mw]]亓…且埶无初有終乚
     sh: 六晶見車遏丌牛佊丌人天[[⿸虍⿱目夂-sh]]劓亡初又冬
+    xp: …初有終
 tuanzhuan: # commentary
   sources:
     re: |

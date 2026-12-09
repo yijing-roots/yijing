@@ -24,6 +24,7 @@ zhouyi: # judgement
       升：元亨，用見大人，勿恤，南征吉。
     mw: 登元亨利見大人勿血南正吉乚
     sh: …
+    xp: …見大人勿恤南征吉
 tuanzhuan: # commentary
   sources:
     re: |

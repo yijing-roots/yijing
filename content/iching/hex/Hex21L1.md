@@ -11,6 +11,7 @@ zhouyi: # judgement
       初九屢校威…囚者桎梏吉不兇
     mw: 初九句…止无咎乚
     sh: …
+    xp: 初九屨校威止无咎
 tuanzhuan: # commentary
   sources:
     re: |

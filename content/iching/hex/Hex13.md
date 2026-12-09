@@ -16,6 +16,7 @@ name:
     wj: 同人
     ma: 同人
     sh: …
+    xp: …人
 
 zhouyi: # judgement
   sources:
@@ -25,6 +26,7 @@ zhouyi: # judgement
       同人于壄亨…君子之貞
     mw: 同人于[[墅-mw]]亨利涉大川利君子貞乚
     sh: …
+    xp: …人于野…
 tuanzhuan: # commentary
   sources:
     re: |

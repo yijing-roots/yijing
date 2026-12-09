@@ -9,6 +9,7 @@ zhouyi: # judgement
       九四：豐其蔀，日中見斗，遇其夷主，吉。
     mw: 九四豐亓剖日中見斗禺亓夷主吉乚
     sh: 九四豐丌坿日中見斗遇丌[[𡰥-sh]]宔吉
+    xp: 九…其夷主吉
 tuanzhuan: # commentary
   sources:
     re: |

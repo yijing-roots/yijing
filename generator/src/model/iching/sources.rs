@@ -28,6 +28,12 @@ pub enum HexSource
   /** Fuyang Zhou Yi Manuscript (Han Dynasty 阜阳汉简 - c. 165 BCE) */
   #[serde(alias = "fu")]
   Fuyang,
+  /** Xiping stone classics (熹平石經, carved 175-183 CE), our own transcription of the fragments */
+  #[serde(alias = "xp")]
+  Xiping,
+  /** Dunhuang manuscripts (敦煌寫本, Tang dynasty), our own transcription */
+  #[serde(alias = "dh")]
+  Dunhuang,
   /** Ma Guohan Gui Cang (馬國翰 - 1794-1857) - see page 310 The Origin and Early Development of the Zhou Changes */
   #[serde(alias = "ma")]
   MaGuohan,
@@ -47,6 +53,8 @@ impl HexSource
     HexSource::Wangjiatai,
     HexSource::Fuyang,
     HexSource::Mawangdui,
+    HexSource::Xiping,
+    HexSource::Dunhuang,
     HexSource::MaGuohan
   ];
 
@@ -60,6 +68,8 @@ impl HexSource
       Self::Tsinghua => "tsi",
       Self::Wangjiatai => "wj",
       Self::Fuyang => "fu",
+      Self::Xiping => "xp",
+      Self::Dunhuang => "dh",
       Self::MaGuohan => "ma",
       Self::Suggested => "sg",
     }
@@ -75,6 +85,8 @@ impl HexSource
       Self::Tsinghua => "Tsinghua",
       Self::Wangjiatai => "Wangjiatai",
       Self::Fuyang => "Fuyang",
+      Self::Xiping => "Xiping",
+      Self::Dunhuang => "Dunhuang",
       Self::MaGuohan => "Ma Guohan",
       Self::Suggested => ctx.t.suggested,
     }
@@ -90,6 +102,8 @@ impl HexSource
       Self::Tsinghua => ctx.t.tsi_desc,
       Self::Wangjiatai => ctx.t.wj_desc,
       Self::Fuyang => ctx.t.fu_desc,
+      Self::Xiping => ctx.t.xp_desc,
+      Self::Dunhuang => ctx.t.dh_desc,
       Self::MaGuohan => ctx.t.ma_desc,
       Self::Suggested => ctx.t.suggested_desc,
     }

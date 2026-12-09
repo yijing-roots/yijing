@@ -9,6 +9,7 @@ zhouyi: # judgement
       九四：震遂泥。
     mw: 九四辰遂沂乚
     sh: …
+    xp: 九…
 tuanzhuan: # commentary
   sources:
     re: |

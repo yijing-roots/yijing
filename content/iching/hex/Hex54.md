@@ -16,6 +16,7 @@ name:
     wj: 歸妹
     ma: 歸妹
     sh: …
+    xp: …昧
 
 zhouyi: # judgement
   sources:
@@ -23,6 +24,7 @@ zhouyi: # judgement
       歸妹：征凶，无攸利。
     mw: 歸妹正凶无攸利乚
     sh: …
+    xp: …昧征凶无攸利
 tuanzhuan: # commentary
   sources:
     re: |

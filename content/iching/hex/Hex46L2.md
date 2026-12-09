@@ -9,6 +9,7 @@ zhouyi: # judgement
       九二：孚乃利用禴，无咎。
     mw: 九二復乃利用濯无咎
     sh: …
+    xp: 九二孚乃利禴无咎
 tuanzhuan: # commentary
   sources:
     re: |

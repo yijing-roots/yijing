@@ -9,6 +9,7 @@ zhouyi: # judgement
       九五：需于酒食，貞吉。
     mw: 六五襦于酒食貞吉乚
     sh: …
+    xp: …吉
 tuanzhuan: # commentary
   sources:
     re: |

@@ -14,6 +14,7 @@ name:
     wj: 兌
     ma: 兌
     sh: …
+    xp: 兌
 
 zhouyi: # judgement
   sources:
@@ -21,6 +22,7 @@ zhouyi: # judgement
       兌：亨，利貞。
     mw: 奪亨小利貞乚
     sh: …
+    xp: ䷹兌亨…
 tuanzhuan: # commentary
   sources:
     re: |

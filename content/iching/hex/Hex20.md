@@ -15,6 +15,7 @@ name:
     wj: 灌
     ma: 觀
     sh: …
+    xp: 觀
 
 zhouyi: # judgement
   sources:
@@ -22,6 +23,7 @@ zhouyi: # judgement
       觀：盥而不薦，有孚顒若。
     mw: 觀盥而不尊有復[[⿺走耳-mw]]若乚
     sh: …
+    xp: ䷓觀盥而不薦有孚顒若
 tuanzhuan: # commentary
   sources:
     re: |

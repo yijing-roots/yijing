@@ -9,6 +9,7 @@ zhouyi: # judgement
       初九：曳其輪，濡其尾，无咎。
     mw: 初六抴亓綸濡亓尾无咎乚
     sh: …
+    xp: 初九曳其輪濡其尾…
 tuanzhuan: # commentary
   sources:
     re: |

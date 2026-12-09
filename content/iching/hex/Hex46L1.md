@@ -9,6 +9,7 @@ zhouyi: # judgement
       初六：允升，大吉。
     mw: 初六允登大吉乚
     sh: …
+    xp: 初六允升大吉
 tuanzhuan: # commentary
   sources:
     re: |

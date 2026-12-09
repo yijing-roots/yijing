@@ -9,6 +9,7 @@ zhouyi: # judgement
       上六：公用射隼于高墉之上，獲之，无不利。
     mw: 尚六公用射夐于高庸之上獾之无不利
     sh: …
+    xp: 上六…
 tuanzhuan: # commentary
   sources:
     re: |

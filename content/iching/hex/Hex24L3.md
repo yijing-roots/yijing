@@ -11,6 +11,7 @@ zhouyi: # judgement
       六三頻…
     mw: 六三編復[[𭙿-mw]]无咎乚
     sh: …
+    xp: …復厲无咎
 tuanzhuan: # commentary
   sources:
     re: |

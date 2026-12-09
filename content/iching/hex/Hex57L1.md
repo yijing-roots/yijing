@@ -9,6 +9,7 @@ zhouyi: # judgement
       初六：進退，利武人之貞。
     mw: 初六進內利武人之貞乚
     sh: …
+    xp: …之貞
 tuanzhuan: # commentary
   sources:
     re: |

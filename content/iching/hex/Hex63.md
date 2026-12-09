@@ -13,6 +13,7 @@ name:
     mw: 既濟
     wj: 䖭
     sh: …
+    xp: 既濟
 
 zhouyi: # judgement
   sources:
@@ -20,6 +21,7 @@ zhouyi: # judgement
       既濟：亨，小利貞，初吉終亂。
     mw: 既濟亨小利貞初吉冬乳乚
     sh: …
+    xp: ䷾既濟亨小利貞初吉終亂
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,7 @@ zhouyi: # judgement
       上九：渙其血，去逖出，无咎。
     mw: 尚九渙亓血去湯出
     sh: 上九[[⿰睿爰-sh]]丌血[[㰦-sh]]易出[[sh-solid-red-inner-black]]
+    xp: 上九…
 tuanzhuan: # commentary
   sources:
     re: |

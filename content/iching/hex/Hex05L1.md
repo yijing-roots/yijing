@@ -10,6 +10,7 @@ zhouyi: # judgement
       利用恆，无咎。
     mw: 初九襦于茭利用恆无咎乚
     sh: 初九[[⿹勹子-sh]]于蒿利用[[𠄨-sh]]亡咎
+    xp: 初九…
 tuanzhuan: # commentary
   sources:
     re: |

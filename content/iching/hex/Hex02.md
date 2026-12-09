@@ -15,6 +15,7 @@ name:
     ma: |
       [[unk-char-kun]]
     sh: …
+    xp: 巛
 
 zhouyi: # judgement
   sources:
@@ -27,6 +28,7 @@ zhouyi: # judgement
       …貞吉卜…
     mw: 川元亨利牝馬之貞君子有攸往先迷後得主利西南得朋東北亡朋安貞吉乚
     sh: …
+    xp: ䷁巛元…
 tuanzhuan: # commentary
   sources:
     re:

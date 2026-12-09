@@ -15,6 +15,7 @@ name:
     wj: 豐
     ma: 豐
     sh: …
+    xp: 豐
 
 zhouyi: # judgement
   sources:
@@ -22,6 +23,7 @@ zhouyi: # judgement
       豐：亨，王假之，勿憂，宜日中。
     mw: 豐亨王叚之勿憂宜日中乚
     sh: …
+    xp: ䷶豐亨王假之…
 tuanzhuan: # commentary
   sources:
     re: |

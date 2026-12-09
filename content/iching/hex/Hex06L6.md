@@ -9,6 +9,7 @@ zhouyi: # judgement
       上九：或錫之鞶帶，終朝三褫之。
     mw: 尚九或賜之般帶終朝三[[搋-mw]]之
     sh: 上九或賜[[⿰糸⿱半田-sh]]𦄂冬朝晶[[𪊬-sh]]之[[sh-solid-red]]
+    xp: 上九或錫…
 tuanzhuan: # commentary
   sources:
     re: |

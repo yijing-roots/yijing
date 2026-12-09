@@ -11,6 +11,7 @@ zhouyi: # judgement
       六四月幾望…
     mw: 六四月既朢馬必亡无咎乚
     sh: …
+    xp: 六四月幾…咎
 tuanzhuan: # commentary
   sources:
     re: |

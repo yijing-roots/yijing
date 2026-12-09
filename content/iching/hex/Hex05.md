@@ -26,6 +26,7 @@ zhouyi: # judgement
     mw: 襦有復光亨貞吉利涉大川乚
     sh: |
       [[⿹勹子-sh]][[sh-solid-red]]又孚光卿貞吉利涉大川
+    xp: …亨貞吉利…
 tuanzhuan: # commentary
   sources:
     re: |

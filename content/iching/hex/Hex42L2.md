@@ -10,6 +10,7 @@ zhouyi: # judgement
       王用享于帝，吉。
     mw: 九二或益之十傰之龜弗克回永貞吉王用芳于帝吉乚
     sh: …
+    xp: 六二或益之十朋之龜…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -16,6 +16,7 @@ name:
     wj: 䂂
     ma: 瞿
     sh: 楑
+    xp: 睽
 
 zhouyi: # judgement
   sources:
@@ -25,6 +26,7 @@ zhouyi: # judgement
       …吉大事敗
     mw: 乖小事吉乚
     sh: 楑[[sh-outer-black]]少事吉
+    xp: ䷥睽小事…
 tuanzhuan: # commentary
   sources:
     re: |

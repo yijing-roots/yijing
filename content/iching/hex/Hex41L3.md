@@ -10,6 +10,7 @@ zhouyi: # judgement
       一人行，則得其友。
     mw: 六三＝人行則損一＝人＝行則得亓友乚
     sh: …
+    xp: 六三三人行則損一人一人行則得其友
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,6 +11,7 @@ zhouyi: # judgement
       …視履…
     mw: 尚九視禮巧[[⿱羽羊-mw]]亓睘元吉
     sh: …
+    xp: …考…旋元吉
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,6 +11,7 @@ zhouyi: # judgement
       …取婦嫁女不吉田不得
     mw: 九五有復論如无咎乚
     sh: …
+    xp: …孿…
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,7 @@ zhouyi: # judgement
       六四：富家，大吉。
     mw: 六四富家大吉乚
     sh: …
+    xp: 六四富家大吉
 tuanzhuan: # commentary
   sources:
     re: |

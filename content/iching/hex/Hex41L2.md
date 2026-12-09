@@ -9,6 +9,7 @@ zhouyi: # judgement
       九二：利貞，征凶，弗損，益之。
     mw: 九二利貞正兇弗損益之乚
     sh: …
+    xp: 九二利貞征凶弗損益之
 tuanzhuan: # commentary
   sources:
     re: |

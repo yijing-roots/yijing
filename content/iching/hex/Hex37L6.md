@@ -11,6 +11,7 @@ zhouyi: # judgement
       …如終吉卜…
     mw: 尚九有復委如終吉
     sh: …
+    xp: 上九有孚威如終吉
 tuanzhuan: # commentary
   sources:
     re: |

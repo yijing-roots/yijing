@@ -9,6 +9,7 @@ zhouyi: # judgement
       九四：旅于處，得其資斧，我心不快。
     mw: �四旅…其溍斧我心不快乚
     sh: 九四[[⿺辶旅-sh]]…
+    xp: …于處得其齊斧我…
 tuanzhuan: # commentary
   sources:
     re: |

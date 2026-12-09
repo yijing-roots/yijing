@@ -15,6 +15,7 @@ name:
     wj: 井
     ma: 井
     sh: 汬
+    xp: 井
 
 zhouyi: # judgement
   sources:
@@ -25,6 +26,7 @@ zhouyi: # judgement
       …邑不…
     mw: 丼茞邑不茞丼乚先亡无得往來丼＝歖至亦未汲丼纍其㓝垪凶乚
     sh: 汬[[sh-outer-red]]攺邑不攺汬亡[[⿺尢乚-sh]]亡[[⿱目又-sh]][[𨓏-sh]][[⿱來土-sh]]汬＝气至亦母[[𪚔-sh]]汬[[⿳亡口⿲月角凡-sh]]丌缾凶
+    xp: ䷯井改邑不改井无…
 tuanzhuan: # commentary
   sources:
     re: |

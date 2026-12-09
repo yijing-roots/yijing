@@ -9,6 +9,7 @@ zhouyi: # judgement
       六三：負且乘，致寇至，貞吝。
     mw: …且乘致寇至貞閵乚
     sh: 六晶[[⿰亻⿱不貝-sh]][[⿸虍⿱目夂-sh]]輮至[[⿱宀⿺元戈-sh]]至
+    xp: …負且乘致寇至貞吝
 tuanzhuan: # commentary
   sources:
     re: |

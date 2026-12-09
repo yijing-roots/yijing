@@ -9,6 +9,7 @@ zhouyi: # judgement
       六三：剝之，无咎。
     mw: 六三[[剶-mw]]无咎乚
     sh: …
+    xp: 六三剝无咎
 tuanzhuan: # commentary
   sources:
     re: |

@@ -9,6 +9,7 @@ zhouyi: # judgement
       上九：巽在床下，喪其資斧，貞凶。
     mw: 尚九筭在牀下亡亓溍斧貞凶
     sh: …
+    xp: 上九巽在牀下喪其齊斧貞凶
 tuanzhuan: # commentary
   sources:
     re: |
