@@ -10,7 +10,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Chevalier Gheerbrant]] (p. 465): a mão exprime a ação, o poder, o domínio. Nas línguas do Extremo Oriente, "pôr a mão" e "tirar a mão" querem dizer começar e terminar um trabalho.
 * [[Chetwynd]] (PDF p.204): o homem inteiro em miniatura, o mapa da vida e da psique (a quiromancia).
 
-## Sobre a China
+## Sobre a China, nos dicionários
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * Chevalier & Gheerbrant: na China, a direita corresponde em geral à ação, e a esquerda à não-ação e à sabedoria (Laozi, cap. 31).

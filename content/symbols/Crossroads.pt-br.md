@@ -8,6 +8,11 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 
 * [[Chevalier Gheerbrant]] (p. 257): a encruzilhada é símbolo universal: o cruzamento de dois caminhos é o centro do mundo para quem está ali. É lugar de revelações, de espíritos que precisam ser apaziguados; lá se erguiam altares e pedras. É a passagem de um mundo para outro, da vida para a morte. Para Jung, a encruzilhada é um símbolo materno e a união dos opostos; Hermes, guia das almas, é o deus das encruzilhadas.
 
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* [[Granet 1919]] (XXXII, 遵大路): "ao longo da grande estrada, eu te pego pela mão": o caminho é o lugar do encontro e da separação.
+
 ## Com os desenhos
 
 * 行 é a encruzilhada vista de cima; 彳 é a sua metade. Nos caracteres, ela quer dizer "caminho, andar". 德 tem o olhar reto no meio da encruzilhada: o lugar onde se escolhe o caminho (interpretação nossa).

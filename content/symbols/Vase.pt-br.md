@@ -9,6 +9,11 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Cirlot]] (verbete vase e vessel): o vaso cheio liga-se à planta da vida e à fertilidade; o recipiente em geral é o lugar onde as forças se misturam e dão origem ao mundo material, e daí a matriz feminina.
 * [[Chevalier Gheerbrant]] (p. 1059): na Cabala, o vaso é o tesouro; o vaso alquímico é o lugar onde se dão os milagres, o ventre onde se forma o novo nascimento.
 
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* [[Chang 1983]] (p. 101): 容庚 classificou os bronzes rituais dos Shang e dos Zhou em vasos de comida, de vinho, de água e instrumentos de música; havia muitos outros, de cerâmica, madeira, cestaria e laca.
+
 ## Com os desenhos
 
 * 即: chegar ao vaso cheio de comida, "ir até, estar junto". Nos ritos, a comida no vaso era também a oferta aos ancestrais. (interpretação nossa)

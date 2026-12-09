@@ -9,10 +9,17 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Cirlot]] (verbete mountain): altura, verticalidade, massa: a elevação do espírito; o eixo do mundo, que liga o céu e a terra.
 * [[Chevalier Gheerbrant]] (p. 679 e p. 505): o monte é onde o céu e a terra se encontram, onde os deuses moram; o centro do mundo e o eixo. A colina é o primeiro lugar a sair do caos (no Egito), em escala humana.
 
-## Sobre a China
+## Sobre a China, nos dicionários
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * Chevalier & Gheerbrant: os imperadores chineses sacrificavam no alto dos montes (o 封禪 no 泰山), o 崑崙 é o monte-eixo da China, e os imortais taoístas subiam ao céu dos montes. [[Cirlot]]: o monte é o quarto dos doze emblemas imperiais chineses.
+
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* [[Granet 1919]] e o Shijing (崧高: "維嶽降神，生甫及申"): "das montanhas sagradas desceram os espíritos que fizeram nascer os príncipes de 甫 e de 申"; montes e rios são intermediários do poder que ordena o país.
+* [[Granet 1919]] (LIX, 草蟲): "陟彼南山，言采其蕨", "subo ao monte do sul a colher samambaia": subir o monte é um tema das festas e dos encontros.
+* [[Eberhard]] (PDF p.243): o culto dos cinco montes (五嶽), lugares de sacrifício desde a antiguidade.
 
 ## Com os desenhos
 

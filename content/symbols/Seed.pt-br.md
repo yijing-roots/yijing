@@ -9,6 +9,11 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Cirlot]] (verbete seed): as forças latentes, ainda não manifestas, as possibilidades escondidas que justificam a esperança; o centro místico de onde sai cada ramo da árvore do mundo.
 * [[Chevalier Gheerbrant]] (p. 841): a semente que morre e brota: a alternância da vida e da morte, do escondido e do manifesto; os mistérios de Elêusis.
 
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* [[Granet 1919]]: para conceber, uma mulher podia engolir um ovo ou uma semente, ou receber uma flor; o que contava era colhê-la ou recebê-la no lugar e no momento da festa.
+
 ## Com os desenhos
 
 * 屯: o broto que faz força para sair da terra, "com dificuldade" (o 說文). É a semente no momento em que deixa de ser escondida (o [[Hex03]]: o começo difícil). (interpretação nossa)

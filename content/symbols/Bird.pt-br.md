@@ -9,10 +9,17 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Cirlot]] (verbete bird): todo ser alado é símbolo de espiritualização. Para Jung, o pássaro é um animal benéfico: os espíritos ou anjos, a ajuda sobrenatural, os pensamentos e os voos da fantasia. Nos Upanishads, dois pássaros na mesma árvore: um come o fruto, o outro só olha (a alma individual e o espírito).
 * [[Chevalier Gheerbrant]] (p. 85): pelo voo, os pássaros ligam o céu e a terra; em grego, a palavra "pássaro" também queria dizer presságio, mensagem do céu. No taoísmo, os imortais tomam a forma de pássaros, pela leveza.
 
-## Sobre a China
+## Sobre a China, nos dicionários
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * Chevalier & Gheerbrant: na literatura chinesa da época Han, os pássaros azuis são fadas, imortais e mensageiros do céu; o Caos (混沌) é um pássaro sem rosto, com seis pés e quatro asas; e, para os chineses antigos, o pássaro que destrói o próprio ninho anuncia desordem no império.
+
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* Shijing (玄鳥): "天命玄鳥，降而生商", o pássaro negro, enviado pelo céu, está na origem dos Shang. [[Granet 1919]] (IX, 鵲巢): "維鵲有巢……之子于歸", o ninho da pega, onde vem morar a pomba, é a casa que recebe a noiva; e XXXIV (防有鵲巢).
+* [[Chang 1983]] (p. 69): o xamã, em transe, voa como um pássaro para o mundo de cima; os animais dos bronzes seriam os seus ajudantes.
+* [[Rutt]] (p. 192): uma leitura do 左傳 (昭公 5) do [[Hex36]] compara o sol a um pássaro que voa de asas caídas (明夷于飛，垂其翼).
 
 ## Com os desenhos
 

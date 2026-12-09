@@ -9,10 +9,15 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Cirlot]] (verbete flower): a flor é o passageiro, a primavera, a beleza; pela forma, o centro, e por isso uma imagem arquetípica da alma.
 * [[Chevalier Gheerbrant]] (p. 393): princípio passivo; o cálice recebe a chuva e o orvalho do céu; a flor que sai da terra e da água é a manifestação. As flores são figuras arquetípicas da alma.
 
-## Sobre a China
+## Sobre a China, nos dicionários
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * [[Cirlot]] e Chevalier & Gheerbrant citam o 太乙金華宗旨 ("O segredo da flor de ouro", texto taoísta tardio, publicado por Richard Wilhelm e Jung em 1929).
+
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* [[Granet 1919]] (I, 桃夭): "桃之夭夭，灼灼其華，之子于歸，宜其室家", "o pessegueiro em flor, brilhante: a moça vai se casar". As flores e as colheitas de plantas são temas das festas da primavera.
 
 ## Com os desenhos
 

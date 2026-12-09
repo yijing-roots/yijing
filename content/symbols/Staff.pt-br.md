@@ -9,10 +9,15 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Cirlot]] (verbete staff): duplo sentido: o apoio e o instrumento de punição.
 * [[Chevalier Gheerbrant]] (p. 917): a arma (sobretudo mágica), o apoio do peregrino e do pastor, e o eixo do mundo.
 
-## Sobre a China
+## Sobre a China, nos dicionários
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * Chevalier & Gheerbrant: na China antiga, os bastões de pessegueiro afastavam as más influências no ano novo; os mestres taoístas são pintados com bastões vermelhos.
+
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* [[Granet 1919]] (apêndice, de fonte tardia): uma lenda conta que uma mulher concebeu no meio de um rio, tocada por um bastão que boiava.
 
 ## Com os desenhos
 

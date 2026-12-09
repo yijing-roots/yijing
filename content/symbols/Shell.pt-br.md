@@ -9,7 +9,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Cirlot]] (verbete shell): um dos oito emblemas de boa sorte do budismo chinês, sinal de viagem próspera; o favor vem da ligação da concha com a água, fonte da fertilidade. Ligada à lua e à mulher; Afrodite nasce de uma concha.
 * [[Chevalier Gheerbrant]] (p. 871 e p. 239): as conchas lembram as águas onde se formam e o órgão sexual feminino: fertilidade, e daí prosperidade e sorte. O cauri, mais que qualquer outra, foi moeda por séculos, no Extremo Oriente e depois na África, e amuleto.
 
-## Sobre a China
+## Sobre a China, nos dicionários
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * Chevalier & Gheerbrant: os chineses quase sempre representavam os imperadores com uma concha.

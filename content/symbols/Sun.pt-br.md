@@ -10,10 +10,17 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Chevalier Gheerbrant]] (p. 945, 275 e 1047): o sol dá a vida e queima. A aurora é a promessa e a esperança. O crepúsculo liga-se ao oeste, para onde o sol vai morrer: o fim de um ciclo e a preparação de outro; as grandes façanhas que mudam o mundo acontecem numa viagem para o oeste.
 * [[Chetwynd]] (PDF p.405): o eu consciente, masculino: a força que traz luz, forma e ordem ao caos, que separa e distingue.
 
-## Sobre a China
+## Sobre a China, nos dicionários
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * Chevalier & Gheerbrant: os chineses acreditavam que o calor excessivo do sol devia ser destruído a flechadas (a lenda de 羿).
+
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* Shijing (東方之日): "東方之日兮，彼姝者子，在我室兮……履我即兮", "o sol no leste: a bela moça está no meu quarto… pisa nos meus passos (即)". [[Granet 1919]] (XLI) o lê como um canto de encontro.
+* [[Eberhard]] (PDF p.352): segundo Granet, um mito solar está nos fragmentos do 歸藏: 羲和, mãe dos sóis, que sobe pela amoreira oca no vale do nascer do sol (veja [[Tree]]).
+* [[Rutt]] (p. 316): a noiva de 齊 parte ao entardecer (齊子發夕), a hora do 昏 de 婚.
 
 ## Com os desenhos
 

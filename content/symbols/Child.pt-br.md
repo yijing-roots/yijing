@@ -10,7 +10,13 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Chevalier Gheerbrant]] (p. 189): a infância é a inocência, o estado anterior à queda, a espontaneidade: é o sentido que lhe dão os taoístas ("apesar da idade, você tem o frescor da infância", Zhuangzi, cap. 6).
 * [[Chetwynd]] (PDF p.95): a criança é dependente e vulnerável, e pode guardar desejos primitivos que precisam ser transformados devagar à luz da consciência. Cada deus representado como criança é uma função da psique ainda em estado primordial.
 
-## Sobre a China
+## Sobre a China, nos dicionários
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * Chevalier & Gheerbrant citam o [[Zhuangzi]] (cap. 6) e o Laozi: o sábio volta a ser como a criança recém-nascida.
+
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* [[Granet 1919]] e o Shijing (生民): a mãe dos Zhou, 姜嫄, concebeu ao pisar na pegada do deus; o Shijing (玄鳥) diz que o céu mandou o pássaro negro descer e gerar os Shang ("天命玄鳥，降而生商"). Granet: para conceber, a mulher podia engolir um ovo, pisar numa pegada, receber uma flor ou uma semente.
+* [[Eberhard]] (PDF p.76): no Shijing (斯干), o adivinho interpreta o sonho: ursos são sinal de filho homem, serpentes de filha ("維熊維羆，男子之祥。維虺維蛇，女子之祥").

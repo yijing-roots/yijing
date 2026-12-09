@@ -9,11 +9,17 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 * [[Cirlot]] (verbete foot): símbolo ambivalente: para Jung, o pé liga o homem diretamente à realidade da terra; para Diel, o pé é a alma, porque sustenta o homem de pé.
 * [[Chevalier Gheerbrant]] (p. 397): as pegadas: o Buda que mede o universo com sete passos para cada lado, Vishnu com três passos (a terra, o espaço do meio e o céu). As pegadas de Deus e dos santos são veneradas na terra.
 
-## Sobre a China
+## Sobre a China, nos dicionários
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * Chevalier & Gheerbrant citam a pegada do 真人, o "homem verdadeiro" da tradição chinesa.
 * Fato do lado chinês: o Shijing (大雅, 生民) conta que a mãe dos Zhou, 姜嫄, concebeu ao pisar na pegada do deus: "履帝武敏歆" (conferido no texto baixado).
+
+## Na China antiga
+Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
+
+* [[Granet 1919]] e o Shijing (生民: "履帝武敏歆"): 姜嫄 pisa na pegada do deus e concebe; segundo a tradição, na festa de 高禖, nos arredores do sul.
+* [[Rutt]] (p. 332): 聞一多 lê o 元夫 do [[Hex38]] como 兀, "de pés cortados", uma punição.
 
 ## Com os desenhos
 
