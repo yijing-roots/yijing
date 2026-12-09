@@ -17,21 +17,21 @@ variants:
     et: "estela Han de Heng Fang (衛尉衡方碑)"
     r: "王臣蹇蹇"
     v: "謇謇王臣"
-    p: "[[Wang Huaping 2020]] p.278"
+    p: "[[Wang Huaping 2020]] p.278 · [[Hex39 - 蹇 e 謇]]"
   - s: yin
     e: "王逸《離騷注》、後漢書〈楊震傳〉注、三國志〈陳群傳〉注、文選〈辯亡論〉注"
     et: "comentários Han e posteriores (Wang Yi, Hou Hanshu, Sanguozhi, Wenxuan)"
     r: "蹇蹇"
     v: "謇謇"
-    p: "[[Wang Huaping 2020]] p.278"
+    p: "[[Wang Huaping 2020]] p.278 · [[Hex39 - 蹇 e 謇]]"
   - s: mw-ezw
     r: "蹇蹇"
     v: "䞿䞿"
-    p: "[[Wang Huaping 2020]] p.281"
+    p: "[[Wang Huaping 2020]] p.281 · [[Hex39 - 蹇 e 謇]]"
   - s: mw-ezw
     r: "躬"
     v: "今"
-    p: "[[Wang Huaping 2020]] p.281"
+    p: "[[Wang Huaping 2020]] p.281 · [[Hex39 - 蹇 e 謇]]"
 tuanzhuan: # commentary
   sources:
     re: |

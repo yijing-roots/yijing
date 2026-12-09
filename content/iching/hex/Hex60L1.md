@@ -13,7 +13,7 @@ variants:
   - s: mw-xc
     r: "庭"
     v: "牖"
-    p: "[[Wang Huaping 2020]] p.416"
+    p: "[[Wang Huaping 2020]] p.417 · [[Hex60L1 - 戶庭 e 戶牖]]"
 tuanzhuan: # commentary
   sources:
     re: |

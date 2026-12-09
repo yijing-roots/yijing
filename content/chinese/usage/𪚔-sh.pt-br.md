@@ -52,3 +52,5 @@ Segundo o [[Shangbo Jishi III]], p.118-120 do livro (p.122-124 do PDF), sobre o 
 * (Editores) Não identificado; talvez 汲 ou 繘.
 * ([[CUHK Lexis]]) O dragão é o animal que traz a chuva; nos ossos, um dragão de barro era feito para pedir chuva.
 * *(Interpretação nossa, a verificar)* O dragão (龍) é o animal das águas, e a corda que desce no poço é comprida e se enrola como ele. Se a parte de baixo for 廾 (duas mãos), como em 龏, o desenho seria "segurar (o dragão, a corda)" com as duas mãos.
+
+Veja também a página [[Hex48 - 繘井]], com as outras variantes do julgamento e a discussão do [[Wang Huaping 2020]].

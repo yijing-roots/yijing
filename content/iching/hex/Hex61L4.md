@@ -18,13 +18,13 @@ variants:
     et: "edição de Jing Fang (京)"
     r: "幾"
     v: "近"
-    p: "[[Wang Huaping 2020]] p.424"
+    p: "[[Wang Huaping 2020]] p.424 · [[月幾望]]"
   - s: jd
     e: "荀"
     et: "edição de Xun Shuang (荀)"
     r: "幾"
     v: "既"
-    p: "[[Wang Huaping 2020]] p.424"
+    p: "[[Wang Huaping 2020]] p.424 · [[月幾望]]"
 tuanzhuan: # commentary
   sources:
     re: |

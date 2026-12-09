@@ -19,19 +19,19 @@ variants:
     et: "Zixia zhuan (子夏傳)"
     r: "德"
     v: "得"
-    p: "[[Wang Huaping 2020]] p.78"
+    p: "[[Wang Huaping 2020]] p.78 · [[月幾望]]"
   - s: yin
     e: "京房、虞翻"
     et: "Jing Fang e Yu Fan (京房、虞翻)"
     r: "德"
     v: "得"
-    p: "[[Wang Huaping 2020]] p.78"
+    p: "[[Wang Huaping 2020]] p.78 · [[月幾望]]"
   - s: jd
     e: "子夏傳"
     et: "Zixia zhuan (子夏傳)"
     r: "幾"
     v: "近"
-    p: "[[Wang Huaping 2020]] p.78"
+    p: "[[Wang Huaping 2020]] p.78 · [[月幾望]]"
 tuanzhuan: # commentary
   sources:
     re: |

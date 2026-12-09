@@ -14,13 +14,13 @@ variants:
   - s: mw-zl
     r: "月幾望"
     v: "良月幾望"
-    p: "[[Wang Huaping 2020]] p.380"
+    p: "[[Wang Huaping 2020]] p.380 · [[月幾望]]"
   - s: jd
     e: "荀"
     et: "edição de Xun Shuang (荀)"
     r: "幾"
     v: "既"
-    p: "[[Wang Huaping 2020]] p.380"
+    p: "[[Wang Huaping 2020]] p.380 · [[月幾望]]"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -34,7 +34,7 @@ variants:
     et: "edição de Shucai (蜀才)"
     r: "羸"
     v: "累"
-    p: "[[Wang Huaping 2020]] p.336"
+    p: "[[Wang Huaping 2020]] p.336 · [[Hex48 - 繘井]]"
 tuanzhuan: # commentary
   sources:
     re: |
