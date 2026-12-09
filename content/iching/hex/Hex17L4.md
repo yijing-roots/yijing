@@ -8,8 +8,7 @@ zhouyi: # judgement
     re: |
       九四：隨有獲，貞凶。
       有孚在道，以明，何咎。
-    fu: |
-      …罪
+    fu: …罪
     mw: 九四隋有獲貞凶有復在道巳眀何咎乚
     sh: 九四[[陸-sh]]又[[⿱隹𠬪-sh]]貞工又孚才道已明可咎
 tuanzhuan: # commentary

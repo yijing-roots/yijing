@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六三：不節若，則嗟若，无咎。
-    fu: |
-      …不節若則…
+    fu: …不節若則…
     mw: 六三不節若乚則…无咎乚
     sh: …
     xp: 六三不節若則嗟若无咎

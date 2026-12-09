@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初六：師出以律，否臧凶。
-    fu: |
-      …師出…
+    fu: …帀出…
     mw: 初六師出以律不臧兇乚
     sh: 初六帀出以聿不[[𪺞-sh]]凶
 variants:

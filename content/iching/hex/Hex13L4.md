@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九四：乘其墉，弗克攻，吉。
-    fu: |
-      九四乘高唐弗克…有為不成
+    fu: ・九四乘高唐弗克…有爲不成
     mw: …庸弗克攻吉乚
     sh: …
     xp: …弗…

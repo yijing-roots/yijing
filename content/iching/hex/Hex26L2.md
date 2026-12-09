@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九二：輿說輹。
-    fu: |
-      …也
+    fu: …也
     mw: 九二車說緮乚
     sh: 九二車敓复
 variants:

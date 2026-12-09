@@ -23,8 +23,7 @@ zhouyi: # judgement
   sources:
     re: |
       睽：小事吉。
-    fu: |
-      …吉大事敗
+    fu: …吉大事敗
     mw: 乖小事吉乚
     sh: 楑[[sh-outer-black]]少事吉
     xp: ䷥睽小事…

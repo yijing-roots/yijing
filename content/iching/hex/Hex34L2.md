@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九二：貞吉。
-    fu: |
-      …二貞吉…
+    fu: …二貞吉…
     mw: 九二貞吉乚
     sh: …
 tuanzhuan: # commentary

@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九四：貞吉，悔亡，震用伐鬼方，三年有賞于大國。
-    fu: |
-      …大國…
+    fu: …大國…
     mw: 九四貞吉[[悔-mw]]亡…鬼方三年有商于大國乚
     sh: 九四貞吉…
 variants:

@@ -7,8 +7,6 @@ zhouyi: # judgement
   sources:
     re: |
       初六，拔茅茹，以其彙，貞 吉 亨。
-    fu: |
-      …吉大人不…
     mw: 初六犮茅茹以亓[[𦳢-mw]]貞吉亨乚
     sh: …
 variants:

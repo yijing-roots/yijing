@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初九：无妄，往吉。
-    fu: |
-      初九无亡往吉卜田魚得而…
+    fu: ・初九无亡往吉卜田魚得而…
     mw: 初九无孟往吉乚
     sh: 初九亡忘吉
 tuanzhuan: # commentary

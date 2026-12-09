@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六四：乘馬班如，求婚媾，往吉，无不利。
-    fu: |
-      六四乘馬班如求婚媾往吉无不利
+    fu: …吉无不利…
     mw: 六四乘馬�如求閩厚往吉无不利
     sh: …
 tuanzhuan: # commentary

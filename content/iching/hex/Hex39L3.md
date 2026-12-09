@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九三：往蹇來反。
-    fu: |
-      …往來反卜病不死…
+    fu: …往來反卜病不死…
     mw: …
     sh: 九晶[[𨓏-sh]]訐[[⿱來土-sh]]反
     xp: 九三往蹇來反

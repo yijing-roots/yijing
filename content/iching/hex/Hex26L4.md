@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六四：童牛之牿，元吉。
-    fu: |
-      …四童…
+    fu: …四童…
     mw: 六四童牛之鞫元吉乚
     sh: 六四僮牛之檡元吉
 variants:

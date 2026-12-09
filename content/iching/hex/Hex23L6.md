@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       上九：碩果不食，君子得輿，小人剝廬。
-    fu: |
-      …九碩果不食君子…
+    fu: …九碩果不食君子…
     mw: 尚九石果不食君子得車小人[[剶-mw]]蘆
     sh: …
 variants:

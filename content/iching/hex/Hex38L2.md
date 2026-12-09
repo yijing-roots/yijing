@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九二：遇主于巷，无咎。
-    fu: |
-      …厲不得
+    fu: …厲不得
     mw: 九二无咎乚九二愚主于巷无咎乚
     sh: 九二遇宔于衖亡咎
 variants:

@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六四：損其疾，使遄有喜，无咎。
-    fu: |
-      …四損其…
+    fu: …四損其…
     mw: 六四損亓疾事端有喜无咎
     sh: …
     dh: 六四損其疾使遄有喜無咎

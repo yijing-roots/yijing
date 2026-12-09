@@ -21,8 +21,7 @@ zhouyi: # judgement
   sources:
     re: |
       否之匪人，不利 君子貞，大往小來。
-    fu: |
-      …貞大往小來[卜]…
+    fu: …貞大往小來卜…
     mw: 婦之非人不利君子貞乚大往小來乚
     sh: …
 tuanzhuan: # commentary

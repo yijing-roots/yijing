@@ -21,8 +21,7 @@ zhouyi: # judgement
   sources:
     re: |
       賁：亨。小利有攸往。
-    fu: |
-      賁亨小利有攸往卜…
+    fu: ䷕賁亨小利有卣往卜…
     mw: …有攸往
     sh: …
 variants:

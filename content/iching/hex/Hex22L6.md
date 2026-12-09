@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       上九：白賁，无咎。
-    fu: |
-      上九白賁无…
+    fu: ・上九白賁无…
     mw: …无咎
     sh: …
 tuanzhuan: # commentary

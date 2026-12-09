@@ -6,7 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: 上六：龍戰于野，其血玄黃。
-    fu: 上六[[蠪-fu]]戰于野其…玄黃
+    fu: ・上六[[蠪-fu]]戰于野其…玄黃…
     mw: 尚六龍戰于[[墅-mw]]亓血玄黃乚
     sh: …
 variants:

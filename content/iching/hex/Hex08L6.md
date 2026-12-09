@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       上六：比之无首，凶。
-    fu: |
-      …六比毋首…
+    fu: …六比毋首…
     mw: 尚六比无首兇
     sh: 上六比亡首凶[[sh-solid-red]]
     xp: …六比无…

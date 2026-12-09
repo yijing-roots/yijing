@@ -19,8 +19,7 @@ zhouyi: # judgement
   sources:
     re: |
       中孚：豚魚吉，利涉大川，利貞。
-    fu: |
-      …大谷
+    fu: …大谷
     mw: 中復[[⿱豕月-mw]]魚吉和涉大川利貞
     sh: …
     xp: …涉大川利…

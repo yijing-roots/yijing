@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初九：虞吉，有它不燕。
-    fu: |
-      初九吳…
+    fu: ・初九吳…
     mw: 初九杅吉有它不寧乚
     sh: …
 variants:

@@ -23,8 +23,7 @@ zhouyi: # judgement
   sources:
     re: |
       噬嗑：亨。利用獄。
-    fu: |
-      筮閘亨利用獄訟者…
+    fu: …筮閘亨利用獄訟者…
     mw: …利用獄乚
     sh: …
     xp: …用獄

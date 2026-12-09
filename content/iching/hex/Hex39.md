@@ -21,8 +21,7 @@ zhouyi: # judgement
   sources:
     re: |
       蹇：利西南，不利東北；利見大人，貞吉。
-    fu: |
-      …利西南…利東北利見…人貞吉卜…
+    fu: …利西南…利東北利見…人貞吉卜…
     mw: 䞿利西南不利東北利見大人貞吉乚
     sh: 訐[[sh-outer-black]]利西南不利東北利見大人
 tuanzhuan: # commentary

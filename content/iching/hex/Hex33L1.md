@@ -8,8 +8,7 @@ zhouyi: # judgement
     re: |
       初六，遯 尾，厲，勿用有攸往。
     sh: 初六[[𬛊-sh]]丌尾[[𥖣-sh]]勿用又卣[[𨓏-sh]]
-    fu: |
-      初六椽…厲勿用有攸初六遯尾厲勿用有攸往…
+    fu: ・初六椽…厲勿用有卣…
     mw: 初六掾尾[[𭙿-mw]]勿用有攸往乚
     xp: …勿…
 tuanzhuan: # commentary

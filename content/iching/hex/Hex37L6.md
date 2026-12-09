@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       上九：有孚威如，終吉。
-    fu: |
-      …如終吉卜…
+    fu: …如冬吉卜…
     mw: 尚九有復委如終吉
     sh: …
     xp: 上九有孚威如終吉

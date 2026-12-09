@@ -9,6 +9,7 @@ zhouyi: # judgement
       初九：无交害，匪咎，艱則无咎。
     mw: 初九无交[[⿱夂禸-mw]]非咎根則无咎乚
     sh: …
+    fu: …无交害非咎則…
 tuanzhuan: # commentary
   sources:
     re: |

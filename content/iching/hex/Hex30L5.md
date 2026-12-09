@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六五：出涕沱若，戚嗟若，吉。
-    fu: |
-      …差若吉卜…
+    fu: …差若吉卜…
     mw: 六五出涕沱若卒䦈若吉乚
     sh: …
 variants:

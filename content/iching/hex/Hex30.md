@@ -23,9 +23,7 @@ zhouyi: # judgement
     re: |
       離：利貞，亨。
       畜牝牛，吉。
-    fu: |
-      離利貞亨畜牝牛吉居官及家不吉罪人…
-      …不解
+    fu: ䷝離利貞亨畜牝牛吉…居官及家不吉罪人不解
     mw: 羅利貞亨畜牝牛吉
     sh: …
 tuanzhuan: # commentary

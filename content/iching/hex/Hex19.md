@@ -23,8 +23,7 @@ zhouyi: # judgement
   sources:
     re: |
       臨：元，亨，利，貞。至于八月有凶。
-    fu: |
-      林…至于…
+    fu: ䷒林…至于…
     mw: …利貞至于八月有�乚
     sh: …
 tuanzhuan: # commentary

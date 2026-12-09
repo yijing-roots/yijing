@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六三：噬腊肉，遇毒；小吝，无咎。
-    fu: |
-      六三筮腊肉…
+    fu: …六三筮腊肉…
     mw: 六三筮腊肉愚毒少閵无咎乚
     sh: …
 variants:

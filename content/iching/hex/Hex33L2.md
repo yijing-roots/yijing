@@ -8,8 +8,7 @@ zhouyi: # judgement
     re: |
       六二，執之用黃牛之革，莫之勝說。
     sh: 六二[[⿰玉弋-sh]]用黃牛之革莫之[[⿰乘力-sh]][[⿱丷犮-sh]]
-    fu: |
-      …莫之勝說…
+    fu: …莫之…
     mw: 六二共之用黃牛之勒莫之勝奪
 tuanzhuan: # commentary
   sources:

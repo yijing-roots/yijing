@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九二：包蒙吉；納婦吉；子克家。
-    fu: |
-      …老婦吉子克…人不吉
+    fu: …老婦吉子克…家利嫁…人不吉
     mw: 九二枹蒙吉入婦吉子克家乚
     sh: …
 variants:

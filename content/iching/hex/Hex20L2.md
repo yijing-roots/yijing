@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六二：闚觀，利女貞。
-    fu: |
-      …利女子…
+    fu: …利女子之…
     mw: |
       六二[[𧠹-mw]]觀利女貞乚
     sh: …

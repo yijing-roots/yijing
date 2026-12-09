@@ -26,7 +26,7 @@ Foto da tira e desenho à mão do editor (o caractere é o quarto de cima para b
     * 蠪 (Han) / 龍 (Shaughnessy). No desenho, o caractere tem a parte de cima de 龍 e traços curvos embaixo; na foto, há tinta embaixo também. Isso combina com 蠪, mas a foto do livro é pequena.
     * 于 (Han) / 於 (Shaughnessy). No desenho e na foto, 于 é claro (sem o 方 de 於). Corrigido para 于.
     * 野 (Han) / 壄 (Shaughnessy). No desenho, o caractere parece ter 田 (ou 日) ao lado de 予 sobre 土, nem o 野 comum nem 壄 (com 林); a foto é borrada. Mantivemos o 野 do editor (interpretação nossa da forma, a conferir numa foto melhor). O comentário 衷 de Mawangdui, ao citar esta linha, escreve 野 como ⿰田予 ([[Wang Huaping 2020]], p.21): é uma forma próxima.
-    * A marca ・ (um quadradinho preto) entre 事 e 上六 está no desenho e na foto. Ela separa a linha anterior desta; como nas outras linhas de `fu`, não a escrevemos no começo da linha.
+    * A marca ・ (um quadradinho preto) entre 事 e 上六 está no desenho e na foto. O editor diz (p.57 do PDF, p.46 do livro) que todos os títulos de linha das tiras têm esse ponto redondo antes deles (爻題前均有圓墨點間隔). Desde 2026-12-09 nós o escrevemos (・), como as outras marcas dos manuscritos.
 * **Composição:** ⿱龍虫
     * 龍: o dragão (a cabeça com a crista, a boca aberta e o corpo enrolado).
     * 虫: a serpente, o "bicho".

@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六五：鼎黃耳，金鉉，利貞。
-    fu: |
-      …大事凶
+    fu: …大事兇
     mw: 六五鼎黃耳金…
     sh: …
     xp: 六五鼎…

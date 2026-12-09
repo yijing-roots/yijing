@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初六：幹父之蠱，有子，考无咎，厲終吉。
-    fu: |
-      …六幹…咎厲冬吉卜有…
+    fu: …六榦…咎厲冬吉卜有…
     mw: 初六榦父之箇有子巧无咎[[𭙿-mw]]終吉
     sh: 初六[[⿰木𠦝-sh]]父之蛊又子攷亡咎[[𥖣-sh]]冬吉
 tuanzhuan: # commentary

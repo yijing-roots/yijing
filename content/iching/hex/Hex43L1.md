@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初九：壯于前趾，往不勝為咎。
-    fu: |
-      …勝為咎…
+    fu: …勝爲咎…
     mw: 初九牀于前止往不勝乚爲咎乚
     sh: …
 variants:

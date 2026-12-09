@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       上九：何校滅耳，凶。
-    fu: |
-      …何校威耳…
+    fu: …何校威耳…
     mw: 尚九荷校滅耳兇
     sh: …
 variants:

@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六四：剝床以膚，凶。
-    fu: |
-      …四僕牀以父凶
+    fu: …四僕牀以父兇�…
     mw: 六四[[剶-mw]]臧以膚兇乚
     sh: …
     xp: 六四剝牀以簠凶

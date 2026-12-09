@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九五：嘉遯，貞吉。
-    fu: |
-      九五嘉椽貞吉卜病不死行作之…
+    fu: ・九五嘉椽貞吉卜病不死行作之…
     mw: 九五嘉掾貞吉乚
     sh: 九五嘉[[𬛊-sh]]吉
 tuanzhuan: # commentary

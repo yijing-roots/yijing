@@ -22,8 +22,7 @@ zhouyi: # judgement
   sources:
     re: |
       隨：元亨利貞，无咎。
-    fu: |
-      …貞无咎卜病者…
+    fu: …貞无咎卜病者…
     mw: 隋元亨利貞无咎乚
     sh: |
       [[陵-sh]][[sh-solid-black]]元卿利貞亡咎

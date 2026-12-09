@@ -8,8 +8,7 @@ zhouyi: # judgement
     re: |
       六三：甘臨，无攸利。
       既憂之，无咎。
-    fu: |
-      …憂之无咎…
+    fu: …�憂之无咎…
     mw: 六三甘林无攸利既憂之无咎乚
     sh: …
 tuanzhuan: # commentary

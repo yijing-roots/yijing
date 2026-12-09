@@ -7,8 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初九：賁其趾，舍車而徒。
-    fu: |
-      初九賁…其趾舍…
+    fu: …初九賁…其止舍…
     mw: …舍車而徒乚
     sh: …
     xp: …轝而徒

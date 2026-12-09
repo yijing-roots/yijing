@@ -21,8 +21,7 @@ zhouyi: # judgement
   sources:
     re: |
       坎：習坎，有孚，維心亨，行有尚。
-    fu: |
-      …復雟心亨…
+    fu: …復雟心亨…
     mw: 習贛有復[[巂-mw]]心亨行有尚乚
     sh: …
 tuanzhuan: # commentary
