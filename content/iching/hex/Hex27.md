@@ -26,6 +26,12 @@ zhouyi: # judgement
       …□吉
     mw: …口實乚
     sh: 頤[[sh-outer-red]]貞吉觀頤自求口實
+variants:
+  - s: jk
+    e: "edições Min, Mingjian e Mao (閩本、明監本、毛本)"
+    r: "實"
+    v: "食"
+    p: "[[Wang Huaping 2020]] p.195"
 tuanzhuan: # commentary
   sources:
     re: |

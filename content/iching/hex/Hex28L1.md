@@ -11,6 +11,11 @@ zhouyi: # judgement
       初六□用白…不死
     mw: 初六籍用白茅无咎乚
     sh: …
+variants:
+  - s: xc
+    r: "藉"
+    v: "籍"
+    p: "[[Wang Huaping 2020]] p.203"
 tuanzhuan: # commentary
   sources:
     re: |

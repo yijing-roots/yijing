@@ -14,7 +14,7 @@ variants:
     v: "蜚"
     p: "[[Wang Huaping 2020]] p.8"
   - s: yin
-    e: "史記"
+    e: "Shiji (史記)"
     r: "飛"
     v: "蜚"
     p: "[[Wang Huaping 2020]] p.8"

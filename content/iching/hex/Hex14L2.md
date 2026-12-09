@@ -15,12 +15,12 @@ variants:
     v: "轝"
     p: "[[Wang Huaping 2020]] p.109"
   - s: jd
-    e: "蜀才"
+    e: "edição de Shucai (蜀才)"
     r: "車"
     v: "輿"
     p: "[[Wang Huaping 2020]] p.109"
   - s: yin
-    e: "呂祖謙《古易音訓》引《晁氏易》（子夏傳）"
+    e: "Lü Zuqian citando o Yi de Chao: Zixia zhuan (子夏傳)"
     r: "車"
     v: "輿"
     p: "[[Wang Huaping 2020]] p.110"

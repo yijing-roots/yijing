@@ -13,12 +13,12 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: sw
-    e: "肉部"
+    e: "seção 肉部"
     r: "胏"
     v: "⿱仕肉"
     p: "[[Wang Huaping 2020]] p.157"
   - s: jd
-    e: "子夏"
+    e: "Zixia zhuan (子夏)"
     r: "胏"
     v: "脯"
     p: "[[Wang Huaping 2020]] p.157"

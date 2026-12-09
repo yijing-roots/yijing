@@ -12,32 +12,32 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: sw
-    e: "馬部"
+    e: "seção 馬部"
     r: "邅"
     v: "驙"
     p: "[[Wang Huaping 2020]] p.25"
   - s: yin
-    e: "漢書（顏師古注）"
+    e: "Hanshu, comentário de Yan Shigu (漢書 顏師古注)"
     r: "邅"
     v: "亶"
     p: "[[Wang Huaping 2020]] p.25"
   - s: jd
-    e: "宋本"
+    e: "a edição Song do próprio Shiwen (宋本)"
     r: "邅"
     v: "亶"
     p: "[[Wang Huaping 2020]] p.25"
   - s: jd
-    e: "鄭"
+    e: "edição de Zheng Xuan (鄭)"
     r: "班"
     v: "般"
     p: "[[Wang Huaping 2020]] p.26"
   - s: jd
-    e: "本"
+    e: "outra edição (本)"
     r: "媾"
     v: "冓"
     p: "[[Wang Huaping 2020]] p.26"
   - s: jd
-    e: "或本"
+    e: "outra edição (或本)"
     r: "媾"
     v: "構"
     p: "[[Wang Huaping 2020]] p.26"

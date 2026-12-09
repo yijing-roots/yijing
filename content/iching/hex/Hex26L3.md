@@ -12,6 +12,12 @@ zhouyi: # judgement
       九三良馬遂利…
     mw: 九三良馬遂乚利根貞曰闌車[[⿲彳帀亍-mw]]利有攸往乚
     sh: 九晶良馬由利堇貞曰班車[[⿰爻戈-sh]]利又卣[[𨓏-sh]]
+variants:
+  - s: jd
+    e: "edição de Zheng Xuan (鄭)"
+    r: "逐"
+    v: "逐逐"
+    p: "[[Wang Huaping 2020]] p.189"
 tuanzhuan: # commentary
   sources:
     re: |

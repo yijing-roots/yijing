@@ -18,7 +18,7 @@ variants:
     v: "而"
     p: "[[Wang Huaping 2020]] p.82"
   - s: jd
-    e: "依字"
+    e: "a forma \"correta\" do caractere (依字)"
     r: "跛"
     v: "⿺尢皮"
     p: "[[Wang Huaping 2020]] p.82"

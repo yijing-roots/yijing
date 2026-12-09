@@ -12,7 +12,7 @@ zhouyi: # judgement
     xp: …五不富以其鄰…
 variants:
   - s: jd
-    e: "王廙"
+    e: "edição de Wang Yi (王廙)"
     r: "侵"
     v: "寑"
     p: "[[Wang Huaping 2020]] p.118"

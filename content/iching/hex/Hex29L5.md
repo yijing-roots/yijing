@@ -11,6 +11,20 @@ zhouyi: # judgement
       …咎卜百吏盡吉
     mw: 九五贛不盈塭既平无咎乚
     sh: …
+variants:
+  - s: sw
+    r: "祗"
+    v: "禔"
+    p: "[[Wang Huaping 2020]] p.213"
+  - s: jj
+    r: "祗"
+    v: "禔"
+    p: "[[Wang Huaping 2020]] p.213"
+  - s: jd
+    e: "edição de Jing Fang (京)"
+    r: "祗"
+    v: "禔"
+    p: "[[Wang Huaping 2020]] p.213"
 tuanzhuan: # commentary
   sources:
     re: |

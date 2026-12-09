@@ -35,7 +35,7 @@ variants:
     v: "敺"
     p: "[[Wang Huaping 2020]] p.71"
   - s: jd
-    e: "鄭"
+    e: "edição de Zheng Xuan (鄭)"
     r: "驅"
     v: "敺"
     p: "[[Wang Huaping 2020]] p.71"
@@ -48,7 +48,7 @@ variants:
     v: "戒"
     p: "[[Wang Huaping 2020]] p.71"
   - s: ts
-    e: "初刻"
+    e: "primeira gravação, depois corrigida (初刻)"
     r: "誡"
     v: "戒"
     p: "[[Wang Huaping 2020]] p.71"

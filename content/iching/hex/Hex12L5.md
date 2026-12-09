@@ -20,12 +20,12 @@ variants:
     v: "包"
     p: "[[Wang Huaping 2020]] p.99"
   - s: jk
-    e: "石經初刻"
+    e: "primeira gravação das estelas Tang (石經初刻)"
     r: "苞"
     v: "包"
     p: "[[Wang Huaping 2020]] p.99"
   - s: jk
-    e: "古本"
+    e: "edição antiga guardada no Japão (古本)"
     r: "繫于苞桑"
     v: "繫苞桑"
     p: "[[Wang Huaping 2020]] p.99"

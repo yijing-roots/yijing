@@ -14,12 +14,12 @@ zhouyi: # judgement
     dh: 六五賁於丘園…
 variants:
   - s: jd
-    e: "黃本"
+    e: "edição de Huang (黃本)"
     r: "賁"
     v: "世"
     p: "[[Wang Huaping 2020]] p.165"
   - s: jd
-    e: "子夏傳"
+    e: "Zixia zhuan (子夏傳)"
     r: "戔戔"
     v: "殘殘"
     p: "[[Wang Huaping 2020]] p.165"

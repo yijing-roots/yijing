@@ -26,6 +26,15 @@ zhouyi: # judgement
       …不解
     mw: 羅利貞亨畜牝牛吉
     sh: …
+variants:
+  - s: sf
+    r: "離"
+    v: "羅"
+    p: "[[Wang Huaping 2020]] p.216"
+  - s: xc
+    r: "離"
+    v: "羅"
+    p: "[[Wang Huaping 2020]] p.216"
 tuanzhuan: # commentary
   sources:
     re: |

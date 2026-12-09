@@ -11,6 +11,21 @@ zhouyi: # judgement
       …也
     mw: 九二車說緮乚
     sh: 九二車敓复
+variants:
+  - s: jd
+    e: "outra edição (本)"
+    r: "輿"
+    v: "轝"
+    p: "[[Wang Huaping 2020]] p.188"
+  - s: jj
+    r: "輹"
+    v: "腹"
+    p: "[[Wang Huaping 2020]] p.189"
+  - s: jd
+    e: "outra edição (或)"
+    r: "輹"
+    v: "輻"
+    p: "[[Wang Huaping 2020]] p.189"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,6 +11,31 @@ zhouyi: # judgement
       六四顛頤吉虎視眈二其…遂无咎卜此大…
     mw: 六四顛頤吉虎視��亓容笛＝无咎
     sh: 六四[[⿺辶真-sh]]頤吉虎[[視-sh]][[⿰𦎫⿱虫虫-sh]]＝丌猷攸＝亡咎
+variants:
+  - s: jj
+    r: "視"
+    v: "眎"
+    p: "[[Wang Huaping 2020]] p.199"
+  - s: yin
+    e: "Zhouli, subcomentário de Jia Gongyan (周禮 賈公彥疏)"
+    r: "視"
+    v: "眂"
+    p: "[[Wang Huaping 2020]] p.199"
+  - s: jd
+    e: "Zixia zhuan (子夏傳)"
+    r: "逐逐"
+    v: "攸攸"
+    p: "[[Wang Huaping 2020]] p.199"
+  - s: jd
+    e: "edição de Xun Shuang (荀)"
+    r: "逐逐"
+    v: "悠悠"
+    p: "[[Wang Huaping 2020]] p.199"
+  - s: yin
+    e: "Hanshu, Xuzhuan (漢書 敘傳下)"
+    r: "逐逐"
+    v: "浟浟"
+    p: "[[Wang Huaping 2020]] p.199"
 tuanzhuan: # commentary
   sources:
     re: |

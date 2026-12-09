@@ -17,7 +17,7 @@ variants:
     v: "⿱艹是"
     p: "[[Wang Huaping 2020]] p.176"
   - s: jd
-    e: "王肅"
+    e: "edição de Wang Su (王肅)"
     r: "祗"
     v: "禔"
     p: "[[Wang Huaping 2020]] p.176"

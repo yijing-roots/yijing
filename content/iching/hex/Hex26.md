@@ -21,6 +21,16 @@ zhouyi: # judgement
       大畜：利貞，不家食吉，利涉大川。
     mw: 泰蓄利貞不家食吉利涉大川乚
     sh: 大[[⿱竺土-sh]][[sh-solid-black]]利貞不豙而飤吉利涉大川
+variants:
+  - s: zh
+    r: "畜"
+    v: "蓄"
+    p: "[[Wang Huaping 2020]] p.187"
+  - s: jd
+    e: "outra edição (本)"
+    r: "畜"
+    v: "蓄"
+    p: "[[Wang Huaping 2020]] p.187"
 tuanzhuan: # commentary
   sources:
     re: |

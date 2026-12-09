@@ -14,17 +14,17 @@ zhouyi: # judgement
     sh: 六晶可[[⿸余彡-sh]][[𢘓-sh]][[𨒈-sh]]又[[𢘓-sh]]
 variants:
   - s: jd
-    e: "子夏"
+    e: "Zixia zhuan (子夏)"
     r: "盱"
     v: "紆"
     p: "[[Wang Huaping 2020]] p.124"
   - s: jd
-    e: "京"
+    e: "edição de Jing Fang (京)"
     r: "盱"
     v: "汙"
     p: "[[Wang Huaping 2020]] p.124"
   - s: jd
-    e: "姚"
+    e: "edição de Yao Xin (姚)"
     r: "盱"
     v: "旴"
     p: "[[Wang Huaping 2020]] p.124"
@@ -33,7 +33,7 @@ variants:
     v: "予"
     p: "[[Wang Huaping 2020]] p.124"
   - s: jk
-    e: "古本"
+    e: "edição antiga guardada no Japão (古本)"
     r: "盱豫悔"
     v: "盱豫有悔"
     p: "[[Wang Huaping 2020]] p.124"

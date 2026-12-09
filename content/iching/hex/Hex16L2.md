@@ -11,22 +11,22 @@ zhouyi: # judgement
     sh: 六二[[⿰矢介-sh]]于石不冬日貞吉
 variants:
   - s: jd
-    e: "古文"
+    e: "texto em escrita antiga (古文)"
     r: "介"
     v: "砎"
     p: "[[Wang Huaping 2020]] p.123"
   - s: jd
-    e: "馬"
+    e: "edição de Ma Rong (馬)"
     r: "介"
     v: "扴"
     p: "[[Wang Huaping 2020]] p.123"
   - s: yin
-    e: "白虎通〈諫諍〉"
+    e: "Baihu tong (白虎通 諫諍)"
     r: "介于石"
     v: "介如石"
     p: "[[Wang Huaping 2020]] p.123"
   - s: yin
-    e: "中論〈智行〉"
+    e: "Zhonglun (中論 智行)"
     r: "介于石"
     v: "介於石"
     p: "[[Wang Huaping 2020]] p.123"

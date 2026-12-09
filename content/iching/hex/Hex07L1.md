@@ -13,7 +13,7 @@ zhouyi: # judgement
     sh: 初六帀出以聿不[[𪺞-sh]]凶
 variants:
   - s: yin
-    e: "呂祖謙《古易音訓》引《晁氏易》（劉、荀、陸、一行）"
+    e: "Lü Zuqian citando o Yi de Chao: Liu Biao, Xun Shuang, Lu Ji, Yixing"
     r: "否"
     v: "不"
     p: "[[Wang Huaping 2020]] p.57"

@@ -11,6 +11,15 @@ zhouyi: # judgement
       九四其出如其來如紛如棄…
     mw: 九四出如來如乚紛如死如棄如乚
     sh: …
+variants:
+  - s: jj
+    r: "突"
+    v: "𠫓"
+    p: "[[Wang Huaping 2020]] p.219"
+  - s: ts
+    r: "棄"
+    v: "弃"
+    p: "[[Wang Huaping 2020]] p.219"
 tuanzhuan: # commentary
   sources:
     re: |

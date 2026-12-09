@@ -18,12 +18,12 @@ variants:
     v: "灾"
     p: "[[Wang Huaping 2020]] p.179"
   - s: jd
-    e: "鄭"
+    e: "edição de Zheng Xuan (鄭)"
     r: "災"
     v: "烖"
     p: "[[Wang Huaping 2020]] p.179"
   - s: yin
-    e: "敦煌 伯2530"
+    e: "manuscrito de Dunhuang P.2530 (伯2530)"
     r: "災"
     v: "灾"
     p: "[[Wang Huaping 2020]] p.179"

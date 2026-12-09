@@ -11,7 +11,7 @@ zhouyi: # judgement
     sh: 九晶[[⿹勹子-sh]]于[[圠-sh]]至[[⿱宀⿺元戈-sh]]至
 variants:
   - s: jd
-    e: "鄭、王肅"
+    e: "edições de Zheng Xuan e Wang Su (鄭、王肅)"
     r: "寇"
     v: "戎"
     p: "[[Wang Huaping 2020]] p.45"

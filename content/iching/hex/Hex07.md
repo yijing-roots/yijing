@@ -28,7 +28,7 @@ zhouyi: # judgement
     sh: 帀[[sh-solid-red]]貞丈人吉亡咎
 variants:
   - s: jj
-    e: "崔憬引《子夏傳》"
+    e: "Cui Jing citando o Zixia zhuan (崔憬引子夏傳)"
     r: "丈人"
     v: "大人"
     p: "[[Wang Huaping 2020]] p.56"

@@ -12,12 +12,12 @@ zhouyi: # judgement
     xp: …其孚于…
 variants:
   - s: yin
-    e: "王逸《離騷注》"
+    e: "Wang Yi, comentário ao Lisao (王逸 離騷注)"
     r: "陂"
     v: "頗"
     p: "[[Wang Huaping 2020]] p.91"
   - s: sw
-    e: "目部"
+    e: "seção 目部"
     r: "恤"
     v: "卹"
     p: "[[Wang Huaping 2020]] p.91"

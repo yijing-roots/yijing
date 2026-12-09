@@ -12,7 +12,7 @@ zhouyi: # judgement
     xp: 六三剝无咎
 variants:
   - s: yin
-    e: "敦煌 伯2530"
+    e: "manuscrito de Dunhuang P.2530 (伯2530)"
     r: "剝之无咎"
     v: "剝无咎"
     p: "[[Wang Huaping 2020]] p.170"

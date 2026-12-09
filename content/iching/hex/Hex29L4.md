@@ -11,6 +11,17 @@ zhouyi: # judgement
       …自牖終无咎卜病…
     mw: 六四[[𢍜-mw]]酒巧訹用缶人葯自牖終无咎
     sh: …
+variants:
+  - s: yin
+    e: "Yi de Chao: Jing Fang, Yixing (晁氏易)"
+    r: "納"
+    v: "內"
+    p: "[[Wang Huaping 2020]] p.211"
+  - s: jd
+    e: "edição de Lu Ji (陸)"
+    r: "牖"
+    v: "誘"
+    p: "[[Wang Huaping 2020]] p.211"
 tuanzhuan: # commentary
   sources:
     re: |

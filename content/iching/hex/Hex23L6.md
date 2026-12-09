@@ -17,12 +17,12 @@ variants:
     v: "德車"
     p: "[[Wang Huaping 2020]] p.172"
   - s: jd
-    e: "京"
+    e: "edição de Jing Fang (京)"
     r: "得輿"
     v: "德輿"
     p: "[[Wang Huaping 2020]] p.172"
   - s: jd
-    e: "董"
+    e: "edição de Dong Yu (董)"
     r: "得輿"
     v: "德車"
     p: "[[Wang Huaping 2020]] p.172"

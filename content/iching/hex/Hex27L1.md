@@ -11,6 +11,12 @@ zhouyi: # judgement
       初九舍而靈龜觀我…端頤凶濟…吏
     mw: 初九舍而靈龜�我[[𢵦-mw]]頤凶乚
     sh: 初九[[豫-sh]]尒霝龜觀我[[𢼸-sh]]頤凶
+variants:
+  - s: jd
+    e: "edição de Jing Fang (京)"
+    r: "朵"
+    v: "揣"
+    p: "[[Wang Huaping 2020]] p.196"
 tuanzhuan: # commentary
   sources:
     re: |

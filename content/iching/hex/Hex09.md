@@ -31,7 +31,7 @@ variants:
     v: "蓄"
     p: "[[Wang Huaping 2020]] p.73"
   - s: jd
-    e: "本"
+    e: "outra edição (本)"
     r: "畜"
     v: "蓄"
     p: "[[Wang Huaping 2020]] p.73"

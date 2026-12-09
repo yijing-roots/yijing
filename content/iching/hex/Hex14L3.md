@@ -12,7 +12,7 @@ zhouyi: # judgement
     xp: …天子小人弗克
 variants:
   - s: jd
-    e: "京房"
+    e: "edição de Jing Fang (京房)"
     r: "亨"
     v: "享"
     p: "[[Wang Huaping 2020]] p.110"

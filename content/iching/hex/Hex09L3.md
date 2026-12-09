@@ -13,12 +13,12 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "馬融"
+    e: "edição de Ma Rong (馬融)"
     r: "輿"
     v: "車"
     p: "[[Wang Huaping 2020]] p.75"
   - s: sw
-    e: "車部"
+    e: "seção 車部"
     r: "輿說輻"
     v: "輿脫輹"
     p: "[[Wang Huaping 2020]] p.75"
@@ -27,7 +27,7 @@ variants:
     v: "輹"
     p: "[[Wang Huaping 2020]] p.75"
   - s: jd
-    e: "本"
+    e: "outra edição (本)"
     r: "輻"
     v: "輹"
     p: "[[Wang Huaping 2020]] p.75"

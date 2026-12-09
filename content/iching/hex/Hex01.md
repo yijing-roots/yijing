@@ -34,7 +34,7 @@ variants:
     v: "倝"
     p: "[[Wang Huaping 2020]] p.2"
   - s: jd
-    e: "董遇"
+    e: "edição de Dong Yu (董遇)"
     r: "乾"
     v: "幹"
     p: "[[Wang Huaping 2020]] p.2"

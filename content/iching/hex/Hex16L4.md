@@ -13,7 +13,7 @@ zhouyi: # judgement
     sh: 九四猷[[⿸余彡-sh]]大又[[⿱目又-sh]]毋[[𩓎-sh]][[𰉼-sh]][[㰦-sh]][[⿱啇土-sh]]
 variants:
   - s: jd
-    e: "馬"
+    e: "edição de Ma Rong (馬)"
     r: "由"
     v: "猶"
     p: "[[Wang Huaping 2020]] p.125"
@@ -26,27 +26,27 @@ variants:
     v: "戠"
     p: "[[Wang Huaping 2020]] p.125"
   - s: jd
-    e: "古文"
+    e: "texto em escrita antiga (古文)"
     r: "簪"
     v: "貸"
     p: "[[Wang Huaping 2020]] p.125"
   - s: jd
-    e: "京"
+    e: "edição de Jing Fang (京)"
     r: "簪"
     v: "撍"
     p: "[[Wang Huaping 2020]] p.125"
   - s: jd
-    e: "馬"
+    e: "edição de Ma Rong (馬)"
     r: "簪"
     v: "臧"
     p: "[[Wang Huaping 2020]] p.125"
   - s: jd
-    e: "荀"
+    e: "edição de Xun Shuang (荀)"
     r: "簪"
     v: "宗"
     p: "[[Wang Huaping 2020]] p.125"
   - s: jd
-    e: "虞"
+    e: "edição de Yu Fan (虞)"
     r: "簪"
     v: "戠"
     p: "[[Wang Huaping 2020]] p.125"

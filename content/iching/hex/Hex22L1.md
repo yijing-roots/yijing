@@ -15,17 +15,17 @@ zhouyi: # judgement
     dh: 初九賁其趾…
 variants:
   - s: jd
-    e: "一本"
+    e: "outra edição (一本)"
     r: "趾"
     v: "止"
     p: "[[Wang Huaping 2020]] p.162"
   - s: jd
-    e: "鄭、張"
+    e: "edições de Zheng Xuan e Zhang (鄭、張)"
     r: "車"
     v: "輿"
     p: "[[Wang Huaping 2020]] p.162"
   - s: yin
-    e: "一切經音義"
+    e: "Yiqiejing yinyi (一切經音義, Tang)"
     r: "舍車而徒"
     v: "捨車而塗"
     p: "[[Wang Huaping 2020]] p.162"

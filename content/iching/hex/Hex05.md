@@ -37,7 +37,7 @@ variants:
     v: "嬬"
     p: "[[Wang Huaping 2020]] p.40"
   - s: yin
-    e: "胡一桂《周易啓蒙翼傳》引《歸藏》"
+    e: "o Guicang, citado por Hu Yigui (胡一桂 周易啓蒙翼傳)"
     r: "需"
     v: "溽"
     p: "[[Wang Huaping 2020]] p.40"

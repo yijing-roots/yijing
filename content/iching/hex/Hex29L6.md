@@ -12,6 +12,32 @@ zhouyi: # judgement
       卜齊不齊卜田不得利中…
     mw: 尚六系用諱纆[[⿰⿱示土見-mw]]之于繱勒三歲弗得兇
     sh: …
+variants:
+  - s: yin
+    e: "Guliang zhuan, comentário de Fan Ning (穀梁傳 范甯集解)"
+    r: "係"
+    v: "繼"
+    p: "[[Wang Huaping 2020]] p.214"
+  - s: jd
+    e: "edição de Liu Biao (劉)"
+    r: "寘"
+    v: "示"
+    p: "[[Wang Huaping 2020]] p.214"
+  - s: jd
+    e: "Zixia zhuan (子夏傳)"
+    r: "寘"
+    v: "湜"
+    p: "[[Wang Huaping 2020]] p.214"
+  - s: jd
+    e: "edição de Yao Xin (姚)"
+    r: "寘"
+    v: "寔"
+    p: "[[Wang Huaping 2020]] p.214"
+  - s: jd
+    e: "edição de Zhang (張)"
+    r: "寘"
+    v: "置"
+    p: "[[Wang Huaping 2020]] p.214"
 tuanzhuan: # commentary
   sources:
     re: |

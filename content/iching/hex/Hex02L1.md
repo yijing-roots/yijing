@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "鄭"
+    e: "edição de Zheng Xuan (鄭)"
     r: "履"
     v: "禮"
     p: "[[Wang Huaping 2020]] p.17"

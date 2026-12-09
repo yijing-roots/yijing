@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "古本"
+    e: "edição antiga (古本)"
     r: "或"
     v: "惑"
     p: "[[Wang Huaping 2020]] p.8"

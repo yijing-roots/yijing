@@ -23,6 +23,21 @@ zhouyi: # judgement
       …復雟心亨…
     mw: 習贛有復[[巂-mw]]心亨行有尚乚
     sh: …
+variants:
+  - s: zh
+    r: "坎"
+    v: "勞"
+    p: "[[Wang Huaping 2020]] p.208"
+  - s: jd
+    e: "outra edição (本)"
+    r: "坎"
+    v: "埳"
+    p: "[[Wang Huaping 2020]] p.208"
+  - s: jd
+    e: "edições de Jing Fang e Liu Biao (京、劉)"
+    r: "坎"
+    v: "欿"
+    p: "[[Wang Huaping 2020]] p.208"
 tuanzhuan: # commentary
   sources:
     re: |

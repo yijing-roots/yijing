@@ -11,6 +11,41 @@ zhouyi: # judgement
       九三日昃之離…歌則大…
     mw: 九三日[[⿰衤畟-mw]]之羅不[[鼔-mw]][[𭎘-mw]]而歌即大絰之䦈凶乚
     sh: …
+variants:
+  - s: jd
+    e: "edição de Wang Sizong (王嗣宗本)"
+    r: "昃"
+    v: "仄"
+    p: "[[Wang Huaping 2020]] p.218"
+  - s: jd
+    e: "edição de Zheng Xuan (鄭)"
+    r: "鼓"
+    v: "擊"
+    p: "[[Wang Huaping 2020]] p.218"
+  - s: jd
+    e: "edição de Jing Fang (京)"
+    r: "耋"
+    v: "絰"
+    p: "[[Wang Huaping 2020]] p.218"
+  - s: jd
+    e: "edição de Shucai (蜀才)"
+    r: "耋"
+    v: "咥"
+    p: "[[Wang Huaping 2020]] p.218"
+  - s: jj
+    r: "嗟"
+    v: "差"
+    p: "[[Wang Huaping 2020]] p.218"
+  - s: jd
+    e: "edição de Xun Shuang (荀)"
+    r: "嗟"
+    v: "差"
+    p: "[[Wang Huaping 2020]] p.218"
+  - s: jd
+    e: "texto em escrita antiga e Zheng Xuan (古文、鄭)"
+    r: "嗟凶"
+    v: "嗟"
+    p: "[[Wang Huaping 2020]] p.218"
 tuanzhuan: # commentary
   sources:
     re: |

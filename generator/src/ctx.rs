@@ -14,6 +14,7 @@ pub struct Translations
   pub lang: Language,
   pub name: &'static str,
   pub variants: &'static str,
+  pub variants_intro: &'static str,
 
   // sources
   pub simplified: &'static str,
@@ -50,6 +51,7 @@ impl Translations
 
       name: "Nome",
       variants: "Variantes",
+      variants_intro: "Como outros textos antigos, que não transcrevemos por inteiro, escrevem esta passagem: à esquerda o texto recebido → o que o outro texto tem; à direita, onde está (passe o mouse sobre o nome para saber o que é). Os manuscritos acima não são repetidos aqui.",
 
       simplified: "Simplificada",
       received: "Recebida (Clássica)",
@@ -82,6 +84,7 @@ impl Translations
 
       name: "Name",
       variants: "Variants",
+      variants_intro: "How other early texts, which we do not transcribe in full, write this passage: on the left the received text → what the other text has; on the right, where it is (hover over the name to see what it is). The manuscripts above are not repeated here.",
 
       simplified: "Received Simplified",
       received: "Received (traditional)",

@@ -14,7 +14,7 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "王肅"
+    e: "edição de Wang Su (王肅)"
     r: "鹿"
     v: "麓"
     p: "[[Wang Huaping 2020]] p.26"

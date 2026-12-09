@@ -15,12 +15,12 @@ variants:
     v: "賜"
     p: "[[Wang Huaping 2020]] p.58"
   - s: jd
-    e: "鄭"
+    e: "edição de Zheng Xuan (鄭)"
     r: "錫"
     v: "賜"
     p: "[[Wang Huaping 2020]] p.58"
   - s: yin
-    e: "敦煌 伯2616"
+    e: "manuscrito de Dunhuang P.2616 (伯2616)"
     r: "錫命"
     v: "錫命也"
     p: "[[Wang Huaping 2020]] p.58"

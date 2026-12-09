@@ -99,19 +99,45 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
     @if !page.variants.is_empty()
     {
       h2 { (ctx.t.variants) }
+      p.variants-intro { small { (ctx.t.variants_intro) } }
       section.sources.variants
       {
         dl {
-          @for (i, v) in page.variants.iter().enumerate()
+          @for (gi, (r, v, items)) in group_variants(&page.variants).iter().enumerate()
           {
-            dt { cite data-tooltip=(v.s.description(ctx.t.lang)) { (v.s.alias()) } @if let Some(e) = &v.e { " " span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, e, &format!("variants.{}.e", i))) } } }
+            dt { span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, &format!("{} → {}", r, v), &format!("variants.{}.v", gi))) } }
             dd {
-              span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, &format!("{} → {}", v.r, v.v), &format!("variants.{}.v", i))) }
-              @if let Some(p) = &v.p { " " small.ref { (mkdwn_inline(ctx, db, &mut docs, p, &format!("variants.{}.p", i))) } }
+              @for (k, (i, x)) in items.iter().enumerate()
+              {
+                @if k > 0 { " · " }
+                @let (zh, lat) = x.s.name();
+                @if !zh.is_empty() { cite data-tooltip=(x.s.description(ctx.t.lang)) { span lang="zh-Hant" translate="no" { (zh) } " " (lat) } }
+                @let g = x.s.group(ctx.t.lang);
+                @if !g.is_empty() { " (" (g) ")" }
+                @if let Some(e) = &x.e {
+                  @if !zh.is_empty() { ", " }
+                  span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, e, &format!("variants.{}.e", i))) }
+                }
+                @if let Some(p) = &x.p { " " small.ref { "(" (mkdwn_inline(ctx, db, &mut docs, p, &format!("variants.{}.p", i))) ")" } }
+              }
             }
           }
         }
       }
     }
   }
+}
+/** the variants with the same received text and variant, in order of first appearance */
+fn group_variants(vs: &[crate::model::iching::variants::Variant]) -> Vec<(String, String, Vec<(usize, &crate::model::iching::variants::Variant)>)>
+{
+  let mut out: Vec<(String, String, Vec<(usize, &crate::model::iching::variants::Variant)>)> = Vec::new();
+  for (i, v) in vs.iter().enumerate()
+  {
+    match out.iter_mut().find(|(r, x, _)| *r == v.r && *x == v.v)
+    {
+      Some(g) => g.2.push((i, v)),
+      None => out.push((v.r.clone(), v.v.clone(), vec![(i, v)])),
+    }
+  }
+  out
 }

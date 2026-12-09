@@ -34,7 +34,7 @@ variants:
     v: "无孟"
     p: "[[Wang Huaping 2020]] p.181"
   - s: yin
-    e: "史記〈春申君列傳〉"
+    e: "Shiji, biografia de Chunshen jun (史記 春申君列傳)"
     r: "无妄"
     v: "毋望"
     p: "[[Wang Huaping 2020]] p.181"

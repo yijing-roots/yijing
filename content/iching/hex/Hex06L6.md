@@ -12,7 +12,7 @@ zhouyi: # judgement
     xp: 上九或錫…
 variants:
   - s: jd
-    e: "王肅"
+    e: "edição de Wang Su (王肅)"
     r: "鞶"
     v: "槃"
     p: "[[Wang Huaping 2020]] p.54"
@@ -21,7 +21,7 @@ variants:
     v: "拕"
     p: "[[Wang Huaping 2020]] p.54"
   - s: jd
-    e: "鄭"
+    e: "edição de Zheng Xuan (鄭)"
     r: "褫"
     v: "拕"
     p: "[[Wang Huaping 2020]] p.54"

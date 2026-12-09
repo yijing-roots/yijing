@@ -34,7 +34,7 @@ variants:
     v: "容"
     p: "[[Wang Huaping 2020]] p.48"
   - s: jd
-    e: "馬融、鄭玄"
+    e: "edições de Ma Rong e Zheng Xuan (馬融、鄭玄)"
     r: "窒"
     v: "咥"
     p: "[[Wang Huaping 2020]] p.48"

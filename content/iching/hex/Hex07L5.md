@@ -15,7 +15,7 @@ zhouyi: # judgement
     xp: 六五…師弟子輿尸�凶
 variants:
   - s: jd
-    e: "徐"
+    e: "edição de Xu Miao (徐)"
     r: "禽"
     v: "擒"
     p: "[[Wang Huaping 2020]] p.63"

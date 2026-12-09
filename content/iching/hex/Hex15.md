@@ -46,12 +46,12 @@ variants:
     v: "嗛"
     p: "[[Wang Huaping 2020]] p.114"
   - s: yin
-    e: "漢書〈藝文志〉"
+    e: "Hanshu, Yiwenzhi (漢書 藝文志)"
     r: "謙"
     v: "嗛"
     p: "[[Wang Huaping 2020]] p.114"
   - s: jd
-    e: "子夏"
+    e: "Zixia zhuan (子夏)"
     r: "謙"
     v: "嗛"
     p: "[[Wang Huaping 2020]] p.114"

@@ -48,6 +48,33 @@ impl VariantSource
     }
   }
 
+  /** the name shown on the page: the Chinese title and its romanization */
+  pub fn name(&self) -> (&'static str, &'static str)
+  {
+    match self
+    {
+      Self::TangStone => ("唐石經", "Tang shijing"), Self::SongPrint => ("南宋初刻本", "Nan Song chukeben"),
+      Self::Jiaokanji => ("校勘記", "Jiaokanji"), Self::Jijie => ("周易集解", "Zhouyi jijie"),
+      Self::Shiwen => ("經典釋文", "Jingdian shiwen"), Self::Shuowen => ("說文", "Shuowen"),
+      Self::Ersanzi => ("二三子問", "Ersanzi wen"), Self::SilkXici => ("帛書繫辭", "Xici em seda"),
+      Self::Zhong => ("衷", "Zhong"), Self::Yao => ("要", "Yao"), Self::Miuhe => ("繆和", "Miu He"),
+      Self::Zhaoli => ("昭力", "Zhao Li"), Self::Shifa => ("筮法", "Shifa"), Self::Quote => ("", ""),
+    }
+  }
+
+  /** a group shown after the name, for the sources found together */
+  pub fn group(&self, lang: Language) -> &'static str
+  {
+    let pt = lang == Language::PtBr;
+    match self
+    {
+      Self::Ersanzi | Self::SilkXici | Self::Zhong | Self::Yao | Self::Miuhe | Self::Zhaoli =>
+        if pt { "comentário de Mawangdui" } else { "Mawangdui commentary" },
+      Self::Shifa => if pt { "tiras de Tsinghua" } else { "Tsinghua slips" },
+      _ => "",
+    }
+  }
+
   pub fn description(&self, lang: Language) -> &'static str
   {
     let pt = lang == Language::PtBr;

@@ -16,7 +16,7 @@ variants:
     v: "遬"
     p: "[[Wang Huaping 2020]] p.46"
   - s: sw
-    e: "艸部"
+    e: "seção 艸部"
     r: "速"
     v: "遬"
     p: "[[Wang Huaping 2020]] p.46"

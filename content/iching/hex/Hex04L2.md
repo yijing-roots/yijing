@@ -13,12 +13,12 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "鄭"
+    e: "edição de Zheng Xuan (鄭)"
     r: "包"
     v: "苞"
     p: "[[Wang Huaping 2020]] p.35"
   - s: yin
-    e: "晁說之《古周易》（京房、鄭、陸績、一行）"
+    e: "Chao Yuezhi, Gu Zhouyi: Jing Fang, Zheng Xuan, Lu Ji, Yixing (晁說之 古周易)"
     r: "包"
     v: "彪"
     p: "[[Wang Huaping 2020]] p.35"

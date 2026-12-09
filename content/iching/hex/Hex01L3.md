@@ -26,7 +26,7 @@ variants:
     v: "沂"
     p: "[[Wang Huaping 2020]] p.7"
   - s: sw
-    e: "夕部"
+    e: "seção 夕部"
     r: "厲"
     v: "夤"
     p: "[[Wang Huaping 2020]] p.7"

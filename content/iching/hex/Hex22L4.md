@@ -14,12 +14,12 @@ zhouyi: # judgement
     dh: 六四賁如…
 variants:
   - s: jd
-    e: "鄭、陸"
+    e: "edições de Zheng Xuan e Lu Ji (鄭、陸)"
     r: "皤"
     v: "燔"
     p: "[[Wang Huaping 2020]] p.164"
   - s: jd
-    e: "荀"
+    e: "edição de Xun Shuang (荀)"
     r: "皤"
     v: "波"
     p: "[[Wang Huaping 2020]] p.164"

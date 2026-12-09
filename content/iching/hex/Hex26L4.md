@@ -11,6 +11,27 @@ zhouyi: # judgement
       …四童…
     mw: 六四童牛之鞫元吉乚
     sh: 六四僮牛之檡元吉
+variants:
+  - s: sw
+    e: "seção 告部"
+    r: "童"
+    v: "僮"
+    p: "[[Wang Huaping 2020]] p.190"
+  - s: jd
+    e: "o dicionário Guangcang (廣蒼)"
+    r: "童"
+    v: "犝"
+    p: "[[Wang Huaping 2020]] p.190"
+  - s: sw
+    e: "seção 告部"
+    r: "牿"
+    v: "告"
+    p: "[[Wang Huaping 2020]] p.190"
+  - s: jd
+    e: "as Nove Escolas (九家)"
+    r: "牿"
+    v: "告"
+    p: "[[Wang Huaping 2020]] p.190"
 tuanzhuan: # commentary
   sources:
     re: |

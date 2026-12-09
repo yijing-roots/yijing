@@ -22,12 +22,12 @@ variants:
     v: "炕"
     p: "[[Wang Huaping 2020]] p.9"
   - s: sw
-    e: "心部"
+    e: "seção 心部"
     r: "亢"
     v: "忼"
     p: "[[Wang Huaping 2020]] p.9"
   - s: yin
-    e: "漢書"
+    e: "Hanshu (漢書)"
     r: "亢"
     v: "炕"
     p: "[[Wang Huaping 2020]] p.9"
