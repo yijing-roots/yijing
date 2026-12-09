@@ -28,6 +28,20 @@ fn mkdwn_inline(ctx: &mut Ctx, db: &DB, docs: &mut Document, s: &str, path: &str
   maud::PreEscaped(out.to_owned())
 }
 
+/** the source's alias, linked to the page that explains it */
+fn source_cite(ctx: &Ctx, source: HexSource) -> Markup
+{
+  html!
+  {
+    @if let Some(page) = source.page()
+    {
+      cite data-tooltip=(source.description(ctx)) { a href=(format!("/{}/sources/{}.html", ctx.t.lang.as_str(), page.replace(' ', "%20"))) { (source.alias()) } }
+    } @else {
+      cite data-tooltip=(source.description(ctx)) { (source.alias()) }
+    }
+  }
+}
+
 fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str) -> Markup
 {
   html!
@@ -39,7 +53,7 @@ fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path:
         {
           @if source != HexSource::Simplified // simplified is not very useful for our work here
           {
-            dt { cite data-tooltip=(source.description(ctx)) { (source.alias()) } }
+            dt { (source_cite(ctx, source)) }
             dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
           }
         }
@@ -105,21 +119,18 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
         dl {
           @for (gi, (r, v, items)) in group_variants(&page.variants).iter().enumerate()
           {
-            dt { span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, &format!("{} → {}", r, v), &format!("variants.{}.v", gi))) } }
-            dd {
+            dt {
               @for (k, (i, x)) in items.iter().enumerate()
               {
-                @if k > 0 { " · " }
-                @let (zh, lat) = x.s.name();
-                @if !zh.is_empty() { cite data-tooltip=(x.s.description(ctx.t.lang)) { span lang="zh-Hant" translate="no" { (zh) } " " (lat) } }
-                @let g = x.s.group(ctx.t.lang);
-                @if !g.is_empty() { " (" (g) ")" }
-                @if let Some(e) = &x.e {
-                  @if !zh.is_empty() { ", " }
-                  span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, e, &format!("variants.{}.e", i))) }
-                }
-                @if let Some(p) = &x.p { " " small.ref { "(" (mkdwn_inline(ctx, db, &mut docs, p, &format!("variants.{}.p", i))) ")" } }
+                @if k > 0 { ", " }
+                (source_cite(ctx, x.s))
+                @if let Some(e) = &x.e { " " span lang="zh-Hant" translate="no" data-tooltip=[x.et.as_deref()] { (mkdwn_inline(ctx, db, &mut docs, e, &format!("variants.{}.e", i))) } }
               }
+            }
+            dd {
+              span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, &format!("{} → {}", r, v), &format!("variants.{}.v", gi))) }
+              @let refs: Vec<&String> = { let mut rs: Vec<&String> = Vec::new(); for (_, x) in items.iter() { if let Some(p) = &x.p { if !rs.contains(&p) { rs.push(p); } } } rs };
+              @for (k, p) in refs.iter().enumerate() { " " small.ref { (mkdwn_inline(ctx, db, &mut docs, p, &format!("variants.{}.p{}", gi, k))) } }
             }
           }
         }
@@ -139,5 +150,9 @@ fn group_variants(vs: &[crate::model::iching::variants::Variant]) -> Vec<(String
       None => out.push((v.r.clone(), v.v.clone(), vec![(i, v)])),
     }
   }
+  // historical order: each group by its oldest source, the sources inside a group too
+  let rank = |s: HexSource| HexSource::ALL.iter().position(|x| *x == s).unwrap_or(usize::MAX);
+  for g in out.iter_mut() { g.2.sort_by_key(|(_, x)| rank(x.s)); }
+  out.sort_by_key(|g| rank(g.2[0].1.s));
   out
 }

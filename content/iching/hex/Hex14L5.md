@@ -10,11 +10,11 @@ zhouyi: # judgement
     mw: 六五闕復交如委如終吉乚
     sh: 六五氒孚洨女[[𭞈-sh]]女吉
 variants:
-  - s: ezw
+  - s: mw-ezw
     r: "交"
     v: "絞"
     p: "[[Wang Huaping 2020]] p.112"
-  - s: ezw
+  - s: mw-ezw
     r: "威"
     v: "委"
     p: "[[Wang Huaping 2020]] p.112"

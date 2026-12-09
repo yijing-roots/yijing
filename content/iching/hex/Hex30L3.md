@@ -13,22 +13,26 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "edição de Wang Sizong (王嗣宗本)"
+    e: "王嗣宗本"
+    et: "edição de Wang Sizong (王嗣宗本)"
     r: "昃"
     v: "仄"
     p: "[[Wang Huaping 2020]] p.218"
   - s: jd
-    e: "edição de Zheng Xuan (鄭)"
+    e: "鄭"
+    et: "edição de Zheng Xuan (鄭)"
     r: "鼓"
     v: "擊"
     p: "[[Wang Huaping 2020]] p.218"
   - s: jd
-    e: "edição de Jing Fang (京)"
+    e: "京"
+    et: "edição de Jing Fang (京)"
     r: "耋"
     v: "絰"
     p: "[[Wang Huaping 2020]] p.218"
   - s: jd
-    e: "edição de Shucai (蜀才)"
+    e: "蜀才"
+    et: "edição de Shucai (蜀才)"
     r: "耋"
     v: "咥"
     p: "[[Wang Huaping 2020]] p.218"
@@ -37,12 +41,14 @@ variants:
     v: "差"
     p: "[[Wang Huaping 2020]] p.218"
   - s: jd
-    e: "edição de Xun Shuang (荀)"
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
     r: "嗟"
     v: "差"
     p: "[[Wang Huaping 2020]] p.218"
   - s: jd
-    e: "texto em escrita antiga e Zheng Xuan (古文、鄭)"
+    e: "古文、鄭"
+    et: "texto em escrita antiga e Zheng Xuan (古文、鄭)"
     r: "嗟凶"
     v: "嗟"
     p: "[[Wang Huaping 2020]] p.218"

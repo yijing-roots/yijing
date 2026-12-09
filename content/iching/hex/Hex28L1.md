@@ -12,7 +12,7 @@ zhouyi: # judgement
     mw: 初六籍用白茅无咎乚
     sh: …
 variants:
-  - s: xc
+  - s: mw-xc
     r: "藉"
     v: "籍"
     p: "[[Wang Huaping 2020]] p.203"

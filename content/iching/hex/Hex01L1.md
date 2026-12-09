@@ -9,15 +9,15 @@ zhouyi: # judgement
     mw: 初九濅龍勿用乚
     sh: …
 variants:
-  - s: ezw
+  - s: mw-ezw
     r: "潛"
     v: "寑"
     p: "[[Wang Huaping 2020]] p.5"
-  - s: zh
+  - s: mw-zh
     r: "潛"
     v: "橬"
     p: "[[Wang Huaping 2020]] p.5"
-  - s: zh
+  - s: mw-zh
     r: "龍"
     v: "蠪"
     p: "[[Wang Huaping 2020]] p.5"

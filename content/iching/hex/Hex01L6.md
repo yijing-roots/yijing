@@ -9,37 +9,39 @@ zhouyi: # judgement
     mw: 尚九抗龍有[[悔-mw]]乚
     sh: …
 variants:
-  - s: xc
+  - s: mw-xc
     r: "亢"
     v: "抗"
     p: "[[Wang Huaping 2020]] p.9"
-  - s: ezw
+  - s: mw-ezw
     r: "亢"
     v: "抗"
     p: "[[Wang Huaping 2020]] p.9"
-  - s: zh
+  - s: mw-zh
     r: "亢"
     v: "炕"
     p: "[[Wang Huaping 2020]] p.9"
   - s: sw
-    e: "seção 心部"
+    e: "心部"
+    et: "seção 心部"
     r: "亢"
     v: "忼"
     p: "[[Wang Huaping 2020]] p.9"
   - s: yin
-    e: "Hanshu (漢書)"
+    e: "漢書"
+    et: "Hanshu (漢書)"
     r: "亢"
     v: "炕"
     p: "[[Wang Huaping 2020]] p.9"
-  - s: xc
+  - s: mw-xc
     r: "悔"
     v: "⿱毋心"
     p: "[[Wang Huaping 2020]] p.9"
-  - s: ezw
+  - s: mw-ezw
     r: "悔"
     v: "⿱毋心"
     p: "[[Wang Huaping 2020]] p.9"
-  - s: zh
+  - s: mw-zh
     r: "悔"
     v: "⿱毋心"
     p: "[[Wang Huaping 2020]] p.9"

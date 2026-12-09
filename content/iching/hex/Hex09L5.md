@@ -14,7 +14,8 @@ zhouyi: # judgement
     xp: …孚攣如富…
 variants:
   - s: jd
-    e: "Zixia zhuan (子夏傳)"
+    e: "子夏傳"
+    et: "Zixia zhuan (子夏傳)"
     r: "攣"
     v: "戀"
     p: "[[Wang Huaping 2020]] p.77"

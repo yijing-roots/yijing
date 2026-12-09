@@ -14,27 +14,32 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: yin
-    e: "Guliang zhuan, comentário de Fan Ning (穀梁傳 范甯集解)"
+    e: "穀梁傳（范甯集解）"
+    et: "Guliang zhuan, comentário de Fan Ning (穀梁傳 范甯集解)"
     r: "係"
     v: "繼"
     p: "[[Wang Huaping 2020]] p.214"
   - s: jd
-    e: "edição de Liu Biao (劉)"
+    e: "劉"
+    et: "edição de Liu Biao (劉)"
     r: "寘"
     v: "示"
     p: "[[Wang Huaping 2020]] p.214"
   - s: jd
-    e: "Zixia zhuan (子夏傳)"
+    e: "子夏傳"
+    et: "Zixia zhuan (子夏傳)"
     r: "寘"
     v: "湜"
     p: "[[Wang Huaping 2020]] p.214"
   - s: jd
-    e: "edição de Yao Xin (姚)"
+    e: "姚"
+    et: "edição de Yao Xin (姚)"
     r: "寘"
     v: "寔"
     p: "[[Wang Huaping 2020]] p.214"
   - s: jd
-    e: "edição de Zhang (張)"
+    e: "張"
+    et: "edição de Zhang (張)"
     r: "寘"
     v: "置"
     p: "[[Wang Huaping 2020]] p.214"

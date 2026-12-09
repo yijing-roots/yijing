@@ -13,12 +13,14 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: yin
-    e: "Yi de Chao: Jing Fang, Yixing (晁氏易)"
+    e: "晁氏易（京、一行）"
+    et: "Yi de Chao: Jing Fang, Yixing (晁氏易)"
     r: "納"
     v: "內"
     p: "[[Wang Huaping 2020]] p.211"
   - s: jd
-    e: "edição de Lu Ji (陸)"
+    e: "陸"
+    et: "edição de Lu Ji (陸)"
     r: "牖"
     v: "誘"
     p: "[[Wang Huaping 2020]] p.211"

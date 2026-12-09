@@ -14,7 +14,8 @@ zhouyi: # judgement
     sh: 初六又孚比之亡咎又孚[[⿰氵夃-sh]]缶冬逨又它吉
 variants:
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "它"
     v: "他"
     p: "[[Wang Huaping 2020]] p.68"

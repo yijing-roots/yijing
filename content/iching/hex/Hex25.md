@@ -16,6 +16,8 @@ name:
     wj: 毋亡
     ma: 毋亡
     sh: 亡忘
+    mw-zh: "无孟"
+    yin: "毋望（史記〈春申君列傳〉）"
 
 zhouyi: # judgement
   sources:
@@ -28,16 +30,6 @@ zhouyi: # judgement
     mw: 无孟元亨利貞非正有省不利有攸往乚
     sh: 亡忘元卿利貞丌非[[⿺辶复-sh]]又[[⿱青示-sh]]不利又卣[[𨓏-sh]]
     xp: …有…
-variants:
-  - s: zh
-    r: "无妄"
-    v: "无孟"
-    p: "[[Wang Huaping 2020]] p.181"
-  - s: yin
-    e: "Shiji, biografia de Chunshen jun (史記 春申君列傳)"
-    r: "无妄"
-    v: "毋望"
-    p: "[[Wang Huaping 2020]] p.181"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -26,12 +26,14 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: yin
-    e: "Wenxuan, nota citando Zheng Xuan (文選 西征賦)"
+    e: "文選〈西征賦〉注引鄭玄"
+    et: "Wenxuan, nota citando Zheng Xuan (文選 西征賦)"
     r: "咥"
     v: "噬"
     p: "[[Wang Huaping 2020]] p.80"
   - s: jj
-    e: "citando Xun Shuang (荀)"
+    e: "荀"
+    et: "citando Xun Shuang (荀)"
     r: "亨"
     v: "亨利貞"
     p: "[[Wang Huaping 2020]] p.80"

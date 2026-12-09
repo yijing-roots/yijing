@@ -11,11 +11,11 @@ zhouyi: # judgement
     sh: …
     xp: 六…黃裳…
 variants:
-  - s: ezw
+  - s: mw-ezw
     r: "裳"
     v: "常"
     p: "[[Wang Huaping 2020]] p.20"
-  - s: zh
+  - s: mw-zh
     r: "裳"
     v: "常"
     p: "[[Wang Huaping 2020]] p.20"

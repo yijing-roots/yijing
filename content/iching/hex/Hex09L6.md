@@ -15,17 +15,20 @@ zhouyi: # judgement
     xp: …九既雨既…貞…近望君…
 variants:
   - s: jd
-    e: "Zixia zhuan (子夏傳)"
+    e: "子夏傳"
+    et: "Zixia zhuan (子夏傳)"
     r: "德"
     v: "得"
     p: "[[Wang Huaping 2020]] p.78"
   - s: yin
-    e: "Jing Fang e Yu Fan (京房、虞翻)"
+    e: "京房、虞翻"
+    et: "Jing Fang e Yu Fan (京房、虞翻)"
     r: "德"
     v: "得"
     p: "[[Wang Huaping 2020]] p.78"
   - s: jd
-    e: "Zixia zhuan (子夏傳)"
+    e: "子夏傳"
+    et: "Zixia zhuan (子夏傳)"
     r: "幾"
     v: "近"
     p: "[[Wang Huaping 2020]] p.78"

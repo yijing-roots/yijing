@@ -9,20 +9,21 @@ zhouyi: # judgement
     mw: 九五[[𫅪-mw]]蠪在天利見大人乚
     sh: …
 variants:
-  - s: ezw
+  - s: mw-ezw
     r: "飛"
     v: "蜚"
     p: "[[Wang Huaping 2020]] p.8"
   - s: yin
-    e: "Shiji (史記)"
+    e: "史記"
+    et: "Shiji (史記)"
     r: "飛"
     v: "蜚"
     p: "[[Wang Huaping 2020]] p.8"
-  - s: zh
+  - s: mw-zh
     r: "飛"
     v: "𫅪"
     p: "[[Wang Huaping 2020]] p.8"
-  - s: zh
+  - s: mw-zh
     r: "龍"
     v: "蠪"
     p: "[[Wang Huaping 2020]] p.9"

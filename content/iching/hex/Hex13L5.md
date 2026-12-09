@@ -13,11 +13,11 @@ zhouyi: # judgement
     mw: 九五同人先號桃後芺大師克相遇乚
     sh: …
 variants:
-  - s: xc
+  - s: mw-xc
     r: "咷"
     v: "逃"
     p: "[[Wang Huaping 2020]] p.106"
-  - s: xc
+  - s: mw-xc
     r: "笑"
     v: "哭"
     p: "[[Wang Huaping 2020]] p.106"

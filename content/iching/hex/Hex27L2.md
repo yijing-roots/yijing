@@ -13,12 +13,14 @@ zhouyi: # judgement
     sh: 六二曰[[⿺辶真-sh]]頤[[⿱弜⿱隹心-sh]]經于北洍征凶
 variants:
   - s: jd
-    e: "Zixia zhuan (子夏傳)"
+    e: "子夏傳"
+    et: "Zixia zhuan (子夏傳)"
     r: "拂"
     v: "弗"
     p: "[[Wang Huaping 2020]] p.197"
   - s: yin
-    e: "dicionário Yupian (玉篇 口部)"
+    e: "玉篇〈口部〉"
+    et: "dicionário Yupian (玉篇 口部)"
     r: "拂"
     v: "咈"
     p: "[[Wang Huaping 2020]] p.197"

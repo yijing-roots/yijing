@@ -15,7 +15,8 @@ zhouyi: # judgement
     dh: 六二賁其須…
 variants:
   - s: yin
-    e: "Lü Zuqian citando o Yi de Chao: texto moderno (今文)"
+    e: "呂祖謙引《晁氏易》（今文）"
+    et: "Lü Zuqian citando o Yi de Chao: texto moderno (今文)"
     r: "須"
     v: "嬬"
     p: "[[Wang Huaping 2020]] p.163"

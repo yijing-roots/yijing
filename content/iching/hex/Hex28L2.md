@@ -15,17 +15,20 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: yin
-    e: "manuscrito de Dunhuang P.2530 (伯2530)"
+    e: "敦煌 伯2530"
+    et: "manuscrito de Dunhuang P.2530 (伯2530)"
     r: "稊"
     v: "梯"
     p: "[[Wang Huaping 2020]] p.204"
   - s: jd
-    e: "edição de Zheng Xuan (鄭)"
+    e: "鄭"
+    et: "edição de Zheng Xuan (鄭)"
     r: "稊"
     v: "荑"
     p: "[[Wang Huaping 2020]] p.204"
   - s: yin
-    e: "Hou Hanshu, comentário (後漢書 方術列傳)"
+    e: "後漢書〈方術列傳〉注"
+    et: "Hou Hanshu, comentário (後漢書 方術列傳)"
     r: "稊"
     v: "荑"
     p: "[[Wang Huaping 2020]] p.204"

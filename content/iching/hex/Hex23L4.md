@@ -14,7 +14,8 @@ zhouyi: # judgement
     xp: 六四剝牀以簠凶
 variants:
   - s: jd
-    e: "edição de Jing Fang (京)"
+    e: "京"
+    et: "edição de Jing Fang (京)"
     r: "膚"
     v: "簠"
     p: "[[Wang Huaping 2020]] p.170"

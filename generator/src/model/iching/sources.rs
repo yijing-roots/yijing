@@ -37,6 +37,43 @@ pub enum HexSource
   /** Ma Guohan Gui Cang (馬國翰 - 1794-1857) - see page 310 The Origin and Early Development of the Zhou Changes */
   #[serde(alias = "ma")]
   MaGuohan,
+  /** Tsinghua slips, 筮法 (c. 305 BCE): names of the trigrams/hexagrams */
+  #[serde(alias = "tsi-sf", alias = "sf")]
+  TsinghuaShifa,
+  /** Mawangdui silk commentaries (168 BCE), quoting the lines */
+  #[serde(alias = "mw-ezw", alias = "ezw")]
+  MwErsanzi,
+  #[serde(alias = "mw-xc", alias = "xc")]
+  MwXici,
+  #[serde(alias = "mw-zh", alias = "zh")]
+  MwZhong,
+  #[serde(alias = "mw-yao", alias = "yao")]
+  MwYao,
+  #[serde(alias = "mw-mh", alias = "mh")]
+  MwMiuhe,
+  #[serde(alias = "mw-zl", alias = "zl")]
+  MwZhaoli,
+  /** 許慎《說文解字》 (100 CE), quoting the Yi */
+  #[serde(alias = "sw")]
+  Shuowen,
+  /** 陸德明《經典釋文》 (c. 583-589 CE), quoting the lost editions */
+  #[serde(alias = "jd")]
+  Shiwen,
+  /** 李鼎祚《周易集解》 (Tang, c. 762 CE), quoting the Han and Wei commentators */
+  #[serde(alias = "jj")]
+  Jijie,
+  /** 唐開成石經 (837 CE) */
+  #[serde(alias = "ts")]
+  TangStone,
+  /** 南宋初刻本《周易注疏》 (12th c.) */
+  #[serde(alias = "sn")]
+  SongPrint,
+  /** 阮元《周易注疏校勘記》 (1806), the variants of the old editions */
+  #[serde(alias = "jk")]
+  Jiaokanji,
+  /** quotations of the Yi in other texts (which one is said in the variant's `e`) */
+  #[serde(alias = "yin")]
+  Quote,
   /** The suggested version, from the sources */
   #[serde(alias = "sg")]
   Suggested
@@ -50,12 +87,26 @@ impl HexSource
     HexSource::Simplified,
     HexSource::Shanghai,
     HexSource::Tsinghua,
+    HexSource::TsinghuaShifa,
     HexSource::Wangjiatai,
-    HexSource::Fuyang,
     HexSource::Mawangdui,
+    HexSource::MwErsanzi,
+    HexSource::MwXici,
+    HexSource::MwZhong,
+    HexSource::MwYao,
+    HexSource::MwMiuhe,
+    HexSource::MwZhaoli,
+    HexSource::Fuyang,
+    HexSource::Shuowen,
     HexSource::Xiping,
+    HexSource::Shiwen,
     HexSource::Dunhuang,
-    HexSource::MaGuohan
+    HexSource::Jijie,
+    HexSource::TangStone,
+    HexSource::SongPrint,
+    HexSource::Jiaokanji,
+    HexSource::MaGuohan,
+    HexSource::Quote,
   ];
 
   pub fn alias(&self) -> &'static str
@@ -72,6 +123,10 @@ impl HexSource
       Self::Dunhuang => "dh",
       Self::MaGuohan => "ma",
       Self::Suggested => "sg",
+      Self::TsinghuaShifa => "tsi-sf", Self::MwErsanzi => "mw-ezw", Self::MwXici => "mw-xc", Self::MwZhong => "mw-zh",
+      Self::MwYao => "mw-yao", Self::MwMiuhe => "mw-mh", Self::MwZhaoli => "mw-zl", Self::Shuowen => "sw",
+      Self::Shiwen => "jd", Self::Jijie => "jj", Self::TangStone => "ts", Self::SongPrint => "sn",
+      Self::Jiaokanji => "jk", Self::Quote => "yin",
     }
   }
 
@@ -89,6 +144,10 @@ impl HexSource
       Self::Dunhuang => "Dunhuang",
       Self::MaGuohan => "Ma Guohan",
       Self::Suggested => ctx.t.suggested,
+      Self::TsinghuaShifa => "Tsinghua 筮法", Self::MwErsanzi => "Mawangdui 二三子問", Self::MwXici => "Mawangdui 繫辭",
+      Self::MwZhong => "Mawangdui 衷", Self::MwYao => "Mawangdui 要", Self::MwMiuhe => "Mawangdui 繆和",
+      Self::MwZhaoli => "Mawangdui 昭力", Self::Shuowen => "說文解字", Self::Shiwen => "經典釋文", Self::Jijie => "周易集解",
+      Self::TangStone => "唐石經", Self::SongPrint => "南宋初刻本", Self::Jiaokanji => "校勘記", Self::Quote => "引",
     }
   }
 
@@ -106,6 +165,46 @@ impl HexSource
       Self::Dunhuang => ctx.t.dh_desc,
       Self::MaGuohan => ctx.t.ma_desc,
       Self::Suggested => ctx.t.suggested_desc,
+      _ => self.desc_extra(ctx.t.lang == Language::PtBr),
+    }
+  }
+
+  fn desc_extra(&self, pt: bool) -> &'static str
+  {
+    match self
+    {
+      Self::TsinghuaShifa => if pt { "Tiras de Tsinghua, 筮法 (c. 305 AEC): só os nomes" } else { "Tsinghua slips, 筮法 (c. 305 BCE): names only" },
+      Self::MwErsanzi => if pt { "Mawangdui, comentário 二三子問 (Ersanzi wen, seda, 168 AEC), que cita as linhas" } else { "Mawangdui, the 二三子問 commentary (Ersanzi wen, silk, 168 BCE), which quotes the lines" },
+      Self::MwXici => if pt { "Mawangdui, 繫辭 em seda (Xici, 168 AEC), que cita as linhas" } else { "Mawangdui, the silk 繫辭 (Xici, 168 BCE), which quotes the lines" },
+      Self::MwZhong => if pt { "Mawangdui, comentário 衷 (Zhong, seda, 168 AEC), que cita as linhas" } else { "Mawangdui, the 衷 commentary (Zhong, silk, 168 BCE), which quotes the lines" },
+      Self::MwYao => if pt { "Mawangdui, comentário 要 (Yao, seda, 168 AEC), que cita as linhas" } else { "Mawangdui, the 要 commentary (Yao, silk, 168 BCE), which quotes the lines" },
+      Self::MwMiuhe => if pt { "Mawangdui, comentário 繆和 (Miu He, seda, 168 AEC), que cita as linhas" } else { "Mawangdui, the 繆和 commentary (Miu He, silk, 168 BCE), which quotes the lines" },
+      Self::MwZhaoli => if pt { "Mawangdui, comentário 昭力 (Zhao Li, seda, 168 AEC), que cita as linhas" } else { "Mawangdui, the 昭力 commentary (Zhao Li, silk, 168 BCE), which quotes the lines" },
+      Self::Shuowen => if pt { "許慎, 說文解字 (Shuowen jiezi, 100 EC), quando cita o Yi (segue a seção)" } else { "許慎, 說文解字 (Shuowen jiezi, 100 CE), when it quotes the Yi (the section follows)" },
+      Self::Shiwen => if pt { "陸德明, 經典釋文 (Jingdian shiwen, c. 583 EC): as edições perdidas (segue de quem é a edição)" } else { "陸德明, 經典釋文 (Jingdian shiwen, c. 583 CE): the lost editions (whose edition follows)" },
+      Self::Jijie => if pt { "李鼎祚, 周易集解 (Zhouyi jijie, Tang): os comentadores Han e Wei" } else { "李鼎祚, 周易集解 (Zhouyi jijie, Tang): the Han and Wei commentators" },
+      Self::TangStone => if pt { "Estelas de pedra Tang de 開成 (唐開成石經, 837 EC)" } else { "Tang stone classics of 開成 (唐開成石經, 837 CE)" },
+      Self::SongPrint => if pt { "Edição impressa do início dos Song do Sul (南宋初刻本, séc. XII)" } else { "Early Southern Song printed edition (南宋初刻本, 12th c.)" },
+      Self::Jiaokanji => if pt { "阮元, 周易注疏校勘記 (1806): as variantes das edições antigas (segue qual)" } else { "阮元, 周易注疏校勘記 (1806): the variants of the old editions (which one follows)" },
+      Self::Quote => if pt { "Citação do Yi em outro texto (segue qual)" } else { "A quotation of the Yi in another text (which one follows)" },
+      _ => "",
+    }
+  }
+
+  /** the page in content/sources that explains the source, if any */
+  pub fn page(&self) -> Option<&'static str>
+  {
+    match self
+    {
+      Self::Mawangdui => Some("Zhang Zhenglang"), Self::Shanghai => Some("Shangbo III"),
+      Self::Tsinghua | Self::Wangjiatai | Self::MaGuohan => Some("Unearthing the Changes"),
+      Self::Fuyang => Some("Fuyang"),
+      Self::Xiping => Some("Xiping"), Self::Dunhuang => Some("Dunhuang"),
+      Self::TsinghuaShifa => Some("Tsinghua Shifa"),
+      Self::MwErsanzi | Self::MwXici | Self::MwZhong | Self::MwYao | Self::MwMiuhe | Self::MwZhaoli => Some("Mawangdui Yizhuan"),
+      Self::Shuowen => Some("Shuowen Jiezi"), Self::Shiwen => Some("Jingdian Shiwen"), Self::Jijie => Some("Zhouyi Jijie"),
+      Self::TangStone => Some("Tang Stone Classics"), Self::SongPrint => Some("Nan Song Chukeben"), Self::Jiaokanji => Some("Ruan Yuan Jiaokanji"),
+      _ => None,
     }
   }
 }

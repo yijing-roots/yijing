@@ -15,6 +15,7 @@ name:
     wj: 㫘
     ma: 否
     sh: …
+    mw-zh: "婦"
 
 zhouyi: # judgement
   sources:
@@ -24,11 +25,6 @@ zhouyi: # judgement
       …貞大往小來[卜]…
     mw: 婦之非人不利君子貞乚大往小來乚
     sh: …
-variants:
-  - s: zh
-    r: "否"
-    v: "婦"
-    p: "[[Wang Huaping 2020]] p.95"
 tuanzhuan: # commentary
   sources:
     re: |

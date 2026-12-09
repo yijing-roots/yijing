@@ -11,7 +11,8 @@ zhouyi: # judgement
     sh: …四亡不利[[⿱艹貨-sh]][[⿸厂⿱兼土-sh]]
 variants:
   - s: yin
-    e: "Lü Zuqian citando o Yi de Chao: Jing Fang (京房)"
+    e: "呂祖謙引《晁氏易》（京房）"
+    et: "Lü Zuqian citando o Yi de Chao: Jing Fang (京房)"
     r: "撝"
     v: "揮"
     p: "[[Wang Huaping 2020]] p.117"

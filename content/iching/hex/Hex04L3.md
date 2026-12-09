@@ -13,7 +13,8 @@ zhouyi: # judgement
     sh: 六晶勿用取女見金夫不又躳亡卣利
 variants:
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "取"
     v: "娶"
     p: "[[Wang Huaping 2020]] p.36"
@@ -22,7 +23,8 @@ variants:
     v: "娶"
     p: "[[Wang Huaping 2020]] p.36"
   - s: jk
-    e: "edição de Ashikaga, Japão (足利本)"
+    e: "足利本"
+    et: "edição de Ashikaga, Japão (足利本)"
     r: "取"
     v: "娶"
     p: "[[Wang Huaping 2020]] p.36"

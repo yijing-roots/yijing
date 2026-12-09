@@ -10,7 +10,7 @@ zhouyi: # judgement
     mw: 六二鳴嗛貞吉
     sh: 六二鳴[[⿸厂⿱兼土-sh]]…
 variants:
-  - s: zh
+  - s: mw-zh
     r: "謙"
     v: "嗛"
     p: "[[Wang Huaping 2020]] p.116"

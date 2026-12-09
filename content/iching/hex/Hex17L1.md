@@ -14,7 +14,8 @@ zhouyi: # judgement
     sh: 初九官又愈貞吉出門交又工
 variants:
   - s: jd
-    e: "edição de Shucai (蜀才)"
+    e: "蜀才"
+    et: "edição de Shucai (蜀才)"
     r: "官"
     v: "館"
     p: "[[Wang Huaping 2020]] p.130"

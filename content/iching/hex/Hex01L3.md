@@ -9,24 +9,25 @@ zhouyi: # judgement
     mw: 九三君子終日鍵＝夕沂若[[𭙿-mw]]无咎乚
     sh: …
 variants:
-  - s: ezw
+  - s: mw-ezw
     r: "乾乾"
     v: "鍵鍵"
     p: "[[Wang Huaping 2020]] p.7"
-  - s: zh
+  - s: mw-zh
     r: "乾乾"
     v: "鍵鍵"
     p: "[[Wang Huaping 2020]] p.7"
-  - s: ezw
+  - s: mw-ezw
     r: "惕"
     v: "沂"
     p: "[[Wang Huaping 2020]] p.7"
-  - s: zh
+  - s: mw-zh
     r: "惕"
     v: "沂"
     p: "[[Wang Huaping 2020]] p.7"
   - s: sw
-    e: "seção 夕部"
+    e: "夕部"
+    et: "seção 夕部"
     r: "厲"
     v: "夤"
     p: "[[Wang Huaping 2020]] p.7"

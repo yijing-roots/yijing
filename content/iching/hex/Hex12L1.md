@@ -13,7 +13,8 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: yin
-    e: "Yiqiejing yinyi (一切經音義, Tang)"
+    e: "一切經音義"
+    et: "Yiqiejing yinyi (一切經音義, Tang)"
     r: "拔茅茹"
     v: "拔茅連茹"
     p: "[[Wang Huaping 2020]] p.96"

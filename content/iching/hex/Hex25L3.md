@@ -11,7 +11,8 @@ zhouyi: # judgement
     sh: …人之[[⿱目又-sh]]邑人之[[⿱才火-sh]]
 variants:
   - s: yin
-    e: "manuscrito de Dunhuang P.2530 (伯2530)"
+    e: "敦煌 伯2530"
+    et: "manuscrito de Dunhuang P.2530 (伯2530)"
     r: "災"
     v: "灾"
     p: "[[Wang Huaping 2020]] p.184"

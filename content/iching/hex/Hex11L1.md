@@ -13,12 +13,14 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "texto em escrita antiga (古文)"
+    e: "古文"
+    et: "texto em escrita antiga (古文)"
     r: "彙"
     v: "⿱艹胃"
     p: "[[Wang Huaping 2020]] p.88"
   - s: jk
-    e: "edição antiga guardada no Japão (古本)"
+    e: "古本"
+    et: "edição antiga guardada no Japão (古本)"
     r: "征"
     v: "往"
     p: "[[Wang Huaping 2020]] p.88"

@@ -10,7 +10,7 @@ zhouyi: # judgement
     mw: 尚九自天右之吉无不利
     sh: 上九自天右之吉亡不利[[sh-solid-red]]
 variants:
-  - s: xc
+  - s: mw-xc
     r: "祐"
     v: "右"
     p: "[[Wang Huaping 2020]] p.113"

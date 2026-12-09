@@ -28,7 +28,8 @@ zhouyi: # judgement
     sh: 頤[[sh-outer-red]]貞吉觀頤自求口實
 variants:
   - s: jk
-    e: "edições Min, Mingjian e Mao (閩本、明監本、毛本)"
+    e: "閩本、明監本、毛本"
+    et: "edições Min, Mingjian e Mao (閩本、明監本、毛本)"
     r: "實"
     v: "食"
     p: "[[Wang Huaping 2020]] p.195"

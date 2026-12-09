@@ -13,11 +13,11 @@ zhouyi: # judgement
     sh: …
     xp: 上九不…
 variants:
-  - s: zh
+  - s: mw-zh
     r: "尚"
     v: "上"
     p: "[[Wang Huaping 2020]] p.141"
-  - s: zh
+  - s: mw-zh
     r: "事"
     v: "德"
     p: "[[Wang Huaping 2020]] p.141"

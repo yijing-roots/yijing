@@ -11,7 +11,8 @@ zhouyi: # judgement
     sh: 六晶比之非人
 variants:
   - s: jd
-    e: "edição de Wang Su (王肅)"
+    e: "王肅"
+    et: "edição de Wang Su (王肅)"
     r: "匪人"
     v: "匪人凶"
     p: "[[Wang Huaping 2020]] p.69"

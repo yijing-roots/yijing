@@ -12,16 +12,17 @@ zhouyi: # judgement
     mw: 初九不遠復无提[[悔-mw]]元吉乚
     sh: …
 variants:
-  - s: yao
+  - s: mw-yao
     r: "祗"
     v: "⿱艹是"
     p: "[[Wang Huaping 2020]] p.176"
   - s: jd
-    e: "edição de Wang Su (王肅)"
+    e: "王肅"
+    et: "edição de Wang Su (王肅)"
     r: "祗"
     v: "禔"
     p: "[[Wang Huaping 2020]] p.176"
-  - s: yao
+  - s: mw-yao
     r: "悔"
     v: "誨"
     p: "[[Wang Huaping 2020]] p.176"

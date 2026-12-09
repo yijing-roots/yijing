@@ -14,30 +14,16 @@ name:
     wj: 天
     ma: 乾
     sh: …
+    mw-ezw: "鍵"
+    mw-zh: "鍵"
+    tsi-sf: "倝"
+    jd: "幹（董遇）"
 
 zhouyi: # judgement
   sources:
     re: 乾：元亨，利貞。
     mw: 鍵元享利貞乚
     sh: …
-variants:
-  - s: ezw
-    r: "乾"
-    v: "鍵"
-    p: "[[Wang Huaping 2020]] p.2"
-  - s: zh
-    r: "乾"
-    v: "鍵"
-    p: "[[Wang Huaping 2020]] p.2"
-  - s: sf
-    r: "乾"
-    v: "倝"
-    p: "[[Wang Huaping 2020]] p.2"
-  - s: jd
-    e: "edição de Dong Yu (董遇)"
-    r: "乾"
-    v: "幹"
-    p: "[[Wang Huaping 2020]] p.2"
 tuanzhuan: # commentary
   sources:
     re: |

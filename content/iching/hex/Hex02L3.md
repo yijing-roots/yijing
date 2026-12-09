@@ -9,7 +9,7 @@ zhouyi: # judgement
     mw: 六三合章可貞或從王事无�有終
     sh: …
 variants:
-  - s: zh
+  - s: mw-zh
     r: "或從王事"
     v: "或從事"
     p: "[[Wang Huaping 2020]] p.19"

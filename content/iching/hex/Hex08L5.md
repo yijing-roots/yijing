@@ -14,19 +14,19 @@ zhouyi: # judgement
     sh: 九五顯比王晶驅[[𰻔-sh]]前[[⿱今凶-sh]]邑人不戒吉
     xp: 九五…三驅失…
 variants:
-  - s: zl
+  - s: mw-zl
     r: "三"
     v: "參"
     p: "[[Wang Huaping 2020]] p.71"
-  - s: mh
+  - s: mw-mh
     r: "三"
     v: "參"
     p: "[[Wang Huaping 2020]] p.71"
-  - s: zl
+  - s: mw-zl
     r: "驅"
     v: "毆"
     p: "[[Wang Huaping 2020]] p.71"
-  - s: mh
+  - s: mw-mh
     r: "驅"
     v: "毆"
     p: "[[Wang Huaping 2020]] p.71"
@@ -35,20 +35,22 @@ variants:
     v: "敺"
     p: "[[Wang Huaping 2020]] p.71"
   - s: jd
-    e: "edição de Zheng Xuan (鄭)"
+    e: "鄭"
+    et: "edição de Zheng Xuan (鄭)"
     r: "驅"
     v: "敺"
     p: "[[Wang Huaping 2020]] p.71"
-  - s: zl
+  - s: mw-zl
     r: "誡"
     v: "戒"
     p: "[[Wang Huaping 2020]] p.71"
-  - s: mh
+  - s: mw-mh
     r: "誡"
     v: "戒"
     p: "[[Wang Huaping 2020]] p.71"
   - s: ts
-    e: "primeira gravação, depois corrigida (初刻)"
+    e: "初刻"
+    et: "primeira gravação, depois corrigida (初刻)"
     r: "誡"
     v: "戒"
     p: "[[Wang Huaping 2020]] p.71"

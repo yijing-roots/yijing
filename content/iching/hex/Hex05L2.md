@@ -13,12 +13,14 @@ zhouyi: # judgement
     sh: 九�[[⿹勹子-sh]]于[[⿰土⿸尸少-sh]]少又言冬吉
 variants:
   - s: jd
-    e: "edição de Zheng Xuan (鄭)"
+    e: "鄭"
+    et: "edição de Zheng Xuan (鄭)"
     r: "沙"
     v: "沚"
     p: "[[Wang Huaping 2020]] p.44"
   - s: yin
-    e: "edição de Meng Xi, citada por He Kai (孟喜本)"
+    e: "何楷《古周易訂詁》引孟喜本"
+    et: "edição de Meng Xi, citada por He Kai (孟喜本)"
     r: "需于沙"
     v: "需于沙衍"
     p: "[[Wang Huaping 2020]] p.44"

@@ -16,7 +16,8 @@ variants:
     v: "篇篇"
     p: "[[Wang Huaping 2020]] p.92"
   - s: jd
-    e: "texto em escrita antiga (古文)"
+    e: "古文"
+    et: "texto em escrita antiga (古文)"
     r: "翩翩"
     v: "偏偏"
     p: "[[Wang Huaping 2020]] p.92"

@@ -51,7 +51,7 @@ impl Translations
 
       name: "Nome",
       variants: "Variantes",
-      variants_intro: "Como outros textos antigos, que não transcrevemos por inteiro, escrevem esta passagem: à esquerda o texto recebido → o que o outro texto tem; à direita, onde está (passe o mouse sobre o nome para saber o que é). Os manuscritos acima não são repetidos aqui.",
+      variants_intro: "Outros textos antigos, que não transcrevemos por inteiro, que escrevem esta passagem de outro jeito. À esquerda a fonte (clique para ver o que é; o que segue o nome diz qual edição ou texto dentro dela); à direita, o texto recebido → o que ela tem.",
 
       simplified: "Simplificada",
       received: "Recebida (Clássica)",
@@ -84,7 +84,7 @@ impl Translations
 
       name: "Name",
       variants: "Variants",
-      variants_intro: "How other early texts, which we do not transcribe in full, write this passage: on the left the received text → what the other text has; on the right, where it is (hover over the name to see what it is). The manuscripts above are not repeated here.",
+      variants_intro: "Other early texts, which we do not transcribe in full, that write this passage differently. On the left the source (click to see what it is; what follows the name says which edition or text inside it); on the right, the received text → what it has.",
 
       simplified: "Received Simplified",
       received: "Received (traditional)",

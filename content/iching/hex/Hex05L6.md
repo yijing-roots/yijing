@@ -11,12 +11,13 @@ zhouyi: # judgement
     sh: …吉[[sh-solid-red]]
     xp: 上六入于穴…
 variants:
-  - s: zh
+  - s: mw-zh
     r: "速"
     v: "遬"
     p: "[[Wang Huaping 2020]] p.46"
   - s: sw
-    e: "seção 艸部"
+    e: "艸部"
+    et: "seção 艸部"
     r: "速"
     v: "遬"
     p: "[[Wang Huaping 2020]] p.46"

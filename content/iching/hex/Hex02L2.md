@@ -10,7 +10,7 @@ zhouyi: # judgement
     mw: 六二直方大不習无不利乚
     sh: …
 variants:
-  - s: zh
+  - s: mw-zh
     r: "无不利"
     v: "吉"
     p: "[[Wang Huaping 2020]] p.18"

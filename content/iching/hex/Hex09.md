@@ -26,12 +26,13 @@ zhouyi: # judgement
     mw: 少[[蓺-mw]]亨密雲不雨自我西茭乚
     sh: …
 variants:
-  - s: zh
+  - s: mw-zh
     r: "畜"
     v: "蓄"
     p: "[[Wang Huaping 2020]] p.73"
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "畜"
     v: "蓄"
     p: "[[Wang Huaping 2020]] p.73"

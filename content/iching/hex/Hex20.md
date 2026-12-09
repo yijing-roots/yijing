@@ -26,7 +26,8 @@ zhouyi: # judgement
     xp: ䷓觀盥而不薦有孚顒若
 variants:
   - s: jd
-    e: "edição de Wang Su (王肅)"
+    e: "王肅"
+    et: "edição de Wang Su (王肅)"
     r: "而不薦"
     v: "而不觀薦"
     p: "[[Wang Huaping 2020]] p.147"

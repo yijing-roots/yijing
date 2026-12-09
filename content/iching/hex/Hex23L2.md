@@ -14,7 +14,8 @@ zhouyi: # judgement
     xp: …貞凶
 variants:
   - s: yin
-    e: "manuscrito de Dunhuang P.2530 (伯2530)"
+    e: "敦煌 伯2530"
+    et: "manuscrito de Dunhuang P.2530 (伯2530)"
     r: "辨"
     v: "辯"
     p: "[[Wang Huaping 2020]] p.169"

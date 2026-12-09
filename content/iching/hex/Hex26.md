@@ -22,12 +22,13 @@ zhouyi: # judgement
     mw: 泰蓄利貞不家食吉利涉大川乚
     sh: 大[[⿱竺土-sh]][[sh-solid-black]]利貞不豙而飤吉利涉大川
 variants:
-  - s: zh
+  - s: mw-zh
     r: "畜"
     v: "蓄"
     p: "[[Wang Huaping 2020]] p.187"
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "畜"
     v: "蓄"
     p: "[[Wang Huaping 2020]] p.187"

@@ -18,7 +18,8 @@ variants:
     v: "詳"
     p: "[[Wang Huaping 2020]] p.85"
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "祥"
     v: "詳"
     p: "[[Wang Huaping 2020]] p.85"

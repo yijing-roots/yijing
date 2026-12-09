@@ -10,11 +10,11 @@ zhouyi: # judgement
     mw: 尚六鳴嗛可用行…
     sh: 上六鳴[[⿸厂⿱兼土-sh]]可用行帀征邦[[sh-solid-black]]
 variants:
-  - s: mh
+  - s: mw-mh
     r: "謙"
     v: "溓"
     p: "[[Wang Huaping 2020]] p.119"
-  - s: mh
+  - s: mw-mh
     r: "征邑國"
     v: "征國"
     p: "[[Wang Huaping 2020]] p.119"

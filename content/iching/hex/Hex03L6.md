@@ -15,12 +15,14 @@ variants:
     v: "洟"
     p: "[[Wang Huaping 2020]] p.30"
   - s: yin
-    e: "Hou Hanshu, comentário (後漢書 注)"
+    e: "後漢書（注）"
+    et: "Hou Hanshu, comentário (後漢書 注)"
     r: "泣血"
     v: "泣洟"
     p: "[[Wang Huaping 2020]] p.30"
   - s: yin
-    e: "Lishi, estela de Chen Qiu (隸釋 陳球後碑)"
+    e: "隸釋（陳球後碑）"
+    et: "Lishi, estela de Chen Qiu (隸釋 陳球後碑)"
     r: "泣血"
     v: "泣洟"
     p: "[[Wang Huaping 2020]] p.30"

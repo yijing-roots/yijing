@@ -15,7 +15,8 @@ zhouyi: # judgement
     xp: …六拘係之乃從維…王用亨…
 variants:
   - s: jd
-    e: "edição de Jing Fang (京房)"
+    e: "京房"
+    et: "edição de Jing Fang (京房)"
     r: "亨"
     v: "享"
     p: "[[Wang Huaping 2020]] p.134"

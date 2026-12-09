@@ -16,6 +16,11 @@ name:
     ma: 兼
     sh: |
       [[⿸厂⿱兼土-sh]]
+    mw-ezw: "嗛"
+    mw-zh: "兼; 嗛"
+    mw-mh: "溓; 嗛"
+    yin: "嗛（漢書〈藝文志〉）"
+    jd: "嗛（子夏）"
 
 zhouyi: # judgement
   sources:
@@ -25,37 +30,7 @@ zhouyi: # judgement
     sh: |
       [[⿸厂⿱兼土-sh]][[sh-solid-black]]卿君子又[[⿱冬心-sh]]
 variants:
-  - s: ezw
-    r: "謙"
-    v: "嗛"
-    p: "[[Wang Huaping 2020]] p.114"
-  - s: zh
-    r: "謙"
-    v: "兼"
-    p: "[[Wang Huaping 2020]] p.114"
-  - s: zh
-    r: "謙"
-    v: "嗛"
-    p: "[[Wang Huaping 2020]] p.114"
-  - s: mh
-    r: "謙"
-    v: "溓"
-    p: "[[Wang Huaping 2020]] p.114"
-  - s: mh
-    r: "謙"
-    v: "嗛"
-    p: "[[Wang Huaping 2020]] p.114"
-  - s: yin
-    e: "Hanshu, Yiwenzhi (漢書 藝文志)"
-    r: "謙"
-    v: "嗛"
-    p: "[[Wang Huaping 2020]] p.114"
-  - s: jd
-    e: "Zixia zhuan (子夏)"
-    r: "謙"
-    v: "嗛"
-    p: "[[Wang Huaping 2020]] p.114"
-  - s: mh
+  - s: mw-mh
     r: "亨"
     v: "亯"
     p: "[[Wang Huaping 2020]] p.114"

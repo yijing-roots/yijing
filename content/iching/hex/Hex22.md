@@ -27,12 +27,14 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: yin
-    e: "Yiqiejing yinyi (一切經音義, Tang)"
+    e: "一切經音義"
+    et: "Yiqiejing yinyi (一切經音義, Tang)"
     r: "小利有攸往"
     v: "小利利有攸往"
     p: "[[Wang Huaping 2020]] p.160"
   - s: ts
-    e: "acrescentado ao lado (旁添)"
+    e: "旁添"
+    et: "acrescentado ao lado (旁添)"
     r: "小利有攸往"
     v: "小利貞有攸往"
     p: "[[Wang Huaping 2020]] p.160"

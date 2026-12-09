@@ -12,7 +12,8 @@ zhouyi: # judgement
     xp: …六…
 variants:
   - s: sw
-    e: "seção 辵部"
+    e: "辵部"
+    et: "seção 辵部"
     r: "吝"
     v: "遴"
     p: "[[Wang Huaping 2020]] p.34"

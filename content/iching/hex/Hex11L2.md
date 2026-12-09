@@ -11,7 +11,8 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "包"
     v: "苞"
     p: "[[Wang Huaping 2020]] p.89"
@@ -20,7 +21,8 @@ variants:
     v: "苞"
     p: "[[Wang Huaping 2020]] p.89"
   - s: sw
-    e: "seção 川部"
+    e: "川部"
+    et: "seção 川部"
     r: "荒"
     v: "巟"
     p: "[[Wang Huaping 2020]] p.89"
@@ -29,7 +31,8 @@ variants:
     v: "巟"
     p: "[[Wang Huaping 2020]] p.89"
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "荒"
     v: "巟"
     p: "[[Wang Huaping 2020]] p.90"

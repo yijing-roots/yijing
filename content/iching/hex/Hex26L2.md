@@ -13,7 +13,8 @@ zhouyi: # judgement
     sh: 九二車敓复
 variants:
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "輿"
     v: "轝"
     p: "[[Wang Huaping 2020]] p.188"
@@ -22,7 +23,8 @@ variants:
     v: "腹"
     p: "[[Wang Huaping 2020]] p.189"
   - s: jd
-    e: "outra edição (或)"
+    e: "或"
+    et: "outra edição (或)"
     r: "輹"
     v: "輻"
     p: "[[Wang Huaping 2020]] p.189"

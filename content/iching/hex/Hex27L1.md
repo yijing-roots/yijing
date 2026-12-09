@@ -13,7 +13,8 @@ zhouyi: # judgement
     sh: 初九[[豫-sh]]尒霝龜觀我[[𢼸-sh]]頤凶
 variants:
   - s: jd
-    e: "edição de Jing Fang (京)"
+    e: "京"
+    et: "edição de Jing Fang (京)"
     r: "朵"
     v: "揣"
     p: "[[Wang Huaping 2020]] p.196"

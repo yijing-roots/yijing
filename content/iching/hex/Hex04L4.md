@@ -12,7 +12,8 @@ zhouyi: # judgement
     xp: …蒙吝
 variants:
   - s: jk
-    e: "edição antiga guardada no Japão (古本)"
+    e: "古本"
+    et: "edição antiga guardada no Japão (古本)"
     r: "吝"
     v: "咎"
     p: "[[Wang Huaping 2020]] p.37"

@@ -13,7 +13,8 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "edição de Ma Rong (馬)"
+    e: "馬"
+    et: "edição de Ma Rong (馬)"
     r: "血"
     v: "恤"
     p: "[[Wang Huaping 2020]] p.77"

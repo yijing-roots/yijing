@@ -12,12 +12,14 @@ zhouyi: # judgement
     xp: …履虎尾…
 variants:
   - s: sw
-    e: "seção 虎部"
+    e: "虎部"
+    et: "seção 虎部"
     r: "愬愬"
     v: "虩虩"
     p: "[[Wang Huaping 2020]] p.83"
   - s: jd
-    e: "edição de Ma Rong (馬)"
+    e: "馬"
+    et: "edição de Ma Rong (馬)"
     r: "愬愬"
     v: "虩虩"
     p: "[[Wang Huaping 2020]] p.83"

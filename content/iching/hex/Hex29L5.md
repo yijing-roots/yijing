@@ -21,7 +21,8 @@ variants:
     v: "禔"
     p: "[[Wang Huaping 2020]] p.213"
   - s: jd
-    e: "edição de Jing Fang (京)"
+    e: "京"
+    et: "edição de Jing Fang (京)"
     r: "祗"
     v: "禔"
     p: "[[Wang Huaping 2020]] p.213"

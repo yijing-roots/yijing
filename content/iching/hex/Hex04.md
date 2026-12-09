@@ -51,44 +51,49 @@ zhouyi: # judgement
         - o: 利貞。
           t: É benéfico `[manter a]` firmeza aos preceitos da natureza.
 variants:
-  - s: mh
+  - s: mw-mh
     r: "亨"
     v: "亯"
     p: "[[Wang Huaping 2020]] p.32"
-  - s: mh
+  - s: mw-mh
     r: "童"
     v: "蕫"
     p: "[[Wang Huaping 2020]] p.32"
   - s: jd
-    e: "um dicionário (字書)"
+    e: "字書"
+    et: "um dicionário (字書)"
     r: "童"
     v: "僮"
     p: "[[Wang Huaping 2020]] p.32"
   - s: yin
-    e: "Lüshi chunqiu, comentário de Gao You (呂氏春秋 高誘注)"
+    e: "呂氏春秋（高誘注）"
+    et: "Lüshi chunqiu, comentário de Gao You (呂氏春秋 高誘注)"
     r: "童蒙求我"
     v: "童蒙來求我"
     p: "[[Wang Huaping 2020]] p.32"
   - s: yin
-    e: "Cai Yong, epitáfio de Hun Shuze (蔡邕 處士圂叔則銘)"
+    e: "蔡邕〈處士圂叔則銘〉"
+    et: "Cai Yong, epitáfio de Hun Shuze (蔡邕 處士圂叔則銘)"
     r: "童蒙求我"
     v: "童蒙來求"
     p: "[[Wang Huaping 2020]] p.32"
   - s: jk
-    e: "edição antiga guardada no Japão (古本)"
+    e: "古本"
+    et: "edição antiga guardada no Japão (古本)"
     r: "童蒙求我"
     v: "童蒙來求我"
     p: "[[Wang Huaping 2020]] p.32"
-  - s: mh
+  - s: mw-mh
     r: "告"
     v: "吉"
     p: "[[Wang Huaping 2020]] p.33"
-  - s: mh
+  - s: mw-mh
     r: "瀆"
     v: "讀"
     p: "[[Wang Huaping 2020]] p.33"
   - s: sw
-    e: "seção 黑部"
+    e: "黑部"
+    et: "seção 黑部"
     r: "瀆"
     v: "黷"
     p: "[[Wang Huaping 2020]] p.33"

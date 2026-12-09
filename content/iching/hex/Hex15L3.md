@@ -10,15 +10,15 @@ zhouyi: # judgement
     mw: 九三勞嗛君子有終吉乚
     sh: …
 variants:
-  - s: xc
+  - s: mw-xc
     r: "謙"
     v: "溓"
     p: "[[Wang Huaping 2020]] p.116"
-  - s: ezw
+  - s: mw-ezw
     r: "謙"
     v: "嗛"
     p: "[[Wang Huaping 2020]] p.116"
-  - s: mh
+  - s: mw-mh
     r: "謙"
     v: "嗛"
     p: "[[Wang Huaping 2020]] p.116"

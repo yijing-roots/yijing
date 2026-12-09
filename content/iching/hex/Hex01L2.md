@@ -10,7 +10,7 @@ zhouyi: # judgement
     mw: 九二見龍在田利見大人乚
     sh: …
 variants:
-  - s: zh
+  - s: mw-zh
     r: "龍"
     v: "蠪"
     p: "[[Wang Huaping 2020]] p.6"

@@ -10,17 +10,19 @@ zhouyi: # judgement
     mw: 九二在師中吉无咎王三湯命乚
     sh: 九二才帀[[𫲹-sh]]吉亡咎王晶賜命
 variants:
-  - s: zl
+  - s: mw-zl
     r: "錫"
     v: "賜"
     p: "[[Wang Huaping 2020]] p.58"
   - s: jd
-    e: "edição de Zheng Xuan (鄭)"
+    e: "鄭"
+    et: "edição de Zheng Xuan (鄭)"
     r: "錫"
     v: "賜"
     p: "[[Wang Huaping 2020]] p.58"
   - s: yin
-    e: "manuscrito de Dunhuang P.2616 (伯2616)"
+    e: "敦煌 伯2616"
+    et: "manuscrito de Dunhuang P.2616 (伯2616)"
     r: "錫命"
     v: "錫命也"
     p: "[[Wang Huaping 2020]] p.58"

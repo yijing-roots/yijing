@@ -28,12 +28,14 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "edição de Jing Fang (京)"
+    e: "京"
+    et: "edição de Jing Fang (京)"
     r: "朋"
     v: "崩"
     p: "[[Wang Huaping 2020]] p.174"
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "反復"
     v: "反覆"
     p: "[[Wang Huaping 2020]] p.174"

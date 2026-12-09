@@ -10,11 +10,11 @@ zhouyi: # judgement
     sh: …
     xp: …无咎无譽
 variants:
-  - s: ezw
+  - s: mw-ezw
     r: "括"
     v: "聒"
     p: "[[Wang Huaping 2020]] p.19"
-  - s: zh
+  - s: mw-zh
     r: "括"
     v: "聒"
     p: "[[Wang Huaping 2020]] p.19"

@@ -14,7 +14,8 @@ zhouyi: # judgement
     xp: …弗…
 variants:
   - s: jd
-    e: "edição de Zheng Xuan (鄭)"
+    e: "鄭"
+    et: "edição de Zheng Xuan (鄭)"
     r: "墉"
     v: "庸"
     p: "[[Wang Huaping 2020]] p.105"

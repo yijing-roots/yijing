@@ -14,17 +14,20 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "Zixia zhuan (子夏)"
+    e: "子夏"
+    et: "Zixia zhuan (子夏)"
     r: "隍"
     v: "堭"
     p: "[[Wang Huaping 2020]] p.93"
   - s: jd
-    e: "edição de Yao Xin (姚)"
+    e: "姚"
+    et: "edição de Yao Xin (姚)"
     r: "隍"
     v: "湟"
     p: "[[Wang Huaping 2020]] p.93"
   - s: yin
-    e: "Lü Zuqian citando o Yi de Chao: escrita antiga (古文)"
+    e: "呂祖謙《古易音訓》引《晁氏易》古文"
+    et: "Lü Zuqian citando o Yi de Chao: escrita antiga (古文)"
     r: "隍"
     v: "皇"
     p: "[[Wang Huaping 2020]] p.94"

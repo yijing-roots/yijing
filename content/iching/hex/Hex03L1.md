@@ -11,17 +11,20 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "磐"
     v: "盤"
     p: "[[Wang Huaping 2020]] p.25"
   - s: jd
-    e: "outra edição (又)"
+    e: "又"
+    et: "outra edição (又)"
     r: "磐"
     v: "槃"
     p: "[[Wang Huaping 2020]] p.25"
   - s: yin
-    e: "Erya shiwen (爾雅釋文)"
+    e: "爾雅釋文"
+    et: "Erya shiwen (爾雅釋文)"
     r: "磐"
     v: "般"
     p: "[[Wang Huaping 2020]] p.25"

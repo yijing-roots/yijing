@@ -14,17 +14,20 @@ zhouyi: # judgement
     xp: …復厲无咎
 variants:
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "頻"
     v: "嚬"
     p: "[[Wang Huaping 2020]] p.177"
   - s: jd
-    e: "edição de Zheng Xuan (鄭)"
+    e: "鄭"
+    et: "edição de Zheng Xuan (鄭)"
     r: "頻"
     v: "顰"
     p: "[[Wang Huaping 2020]] p.177"
   - s: jk
-    e: "Lü Donglai citando Zheng Xuan (呂東萊引鄭)"
+    e: "呂東萊引鄭"
+    et: "Lü Donglai citando Zheng Xuan (呂東萊引鄭)"
     r: "頻"
     v: "卑"
     p: "[[Wang Huaping 2020]] p.177"

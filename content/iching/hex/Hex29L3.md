@@ -11,17 +11,20 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "texto em escrita antiga, Zheng Xuan e Xiang Xiu (古文、鄭、向)"
+    e: "古文、鄭、向"
+    et: "texto em escrita antiga, Zheng Xuan e Xiang Xiu (古文、鄭、向)"
     r: "險"
     v: "檢"
     p: "[[Wang Huaping 2020]] p.210"
   - s: jd
-    e: "as Nove Escolas (九家)"
+    e: "九家"
+    et: "as Nove Escolas (九家)"
     r: "枕"
     v: "玷"
     p: "[[Wang Huaping 2020]] p.210"
   - s: jd
-    e: "texto em escrita antiga (古文)"
+    e: "古文"
+    et: "texto em escrita antiga (古文)"
     r: "枕"
     v: "沈"
     p: "[[Wang Huaping 2020]] p.210"

@@ -13,3 +13,17 @@ Os manuscritos de Dunhuang: rolos de papel encontrados em 1900 numa gruta selada
 * É o subcomentário de 孔穎達 (周易正義, 653 EC) sobre o [[Hex22]]: cita cada linha só pelas primeiras e últimas palavras ("初九賁其趾至義弗乘", isto é, "de 初九賁其趾 até 義弗乘", que já é o 象). Na fonte `dh` escrevemos só as primeiras palavras de cada linha, com … ([[Hex22L1]] a [[Hex22L5]]; o fragmento termina no 六五). Escreve 於 em 賁於丘園 ([[Hex22L5]]) e 無 em 無敢折獄 (o 象).
 
 * Ainda não lidos: outros manuscritos de Dunhuang do Zhouyi que o [[Wang Huaping 2020]] lista (伯 e 斯), que não temos.
+
+## Manuscritos a procurar
+Outros manuscritos de Dunhuang com o Zhouyi que o [[Wang Huaping 2020]] cita (encontrados lendo as páginas e buscando no OCR do livro, que é ruim: a lista pode estar incompleta). Os números são os da coleção Pelliot (伯, Paris) e Stein (斯, Londres); as imagens devem estar no IDP (idp.bl.uk) ou na Gallica. O 校釋 diz que tirou os dados de Dunhuang de 張涌泉《敦煌經部文獻合集》 (中華書局, 2008).
+
+* P.2530 (伯2530): citado do [[Hex22]] ao [[Hex30]] (por exemplo, 灾, 辯, 梯).
+* P.2616 (伯2616): citado no [[Hex07]].
+* S.6162 (斯6162): citado no [[Hex31]].
+* P.2332 (伯2332): citado no [[Hex40]] (linha 4).
+* P.2532 (伯2532): já transcrito (ver acima), [[Hex40]] a [[Hex42]].
+* P.3640 (伯3640): citado no [[Hex42]] e no [[Hex43]].
+* P.2619 (伯2619): citado do [[Hex59]] ao [[Hex62]].
+* P.3872 (伯3872, parte B): citado no [[Hex62]] e no [[Hex63]].
+
+Os trechos exatos que cada um cobre ainda não foram conferidos.

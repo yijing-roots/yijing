@@ -10,7 +10,7 @@ zhouyi: # judgement
     sh: …
     xp: …九見羣龍无首吉
 variants:
-  - s: zh
+  - s: mw-zh
     r: "龍"
     v: "蠪"
     p: "[[Wang Huaping 2020]] p.10"

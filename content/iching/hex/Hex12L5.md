@@ -11,7 +11,7 @@ zhouyi: # judgement
     mw: 九五休婦大人吉亓＝亡＝擊于枹[[𦶿-mw]]乚
     sh: …
 variants:
-  - s: yao
+  - s: mw-yao
     r: "苞"
     v: "枹"
     p: "[[Wang Huaping 2020]] p.99"
@@ -20,12 +20,14 @@ variants:
     v: "包"
     p: "[[Wang Huaping 2020]] p.99"
   - s: jk
-    e: "primeira gravação das estelas Tang (石經初刻)"
+    e: "石經初刻"
+    et: "primeira gravação das estelas Tang (石經初刻)"
     r: "苞"
     v: "包"
     p: "[[Wang Huaping 2020]] p.99"
   - s: jk
-    e: "edição antiga guardada no Japão (古本)"
+    e: "古本"
+    et: "edição antiga guardada no Japão (古本)"
     r: "繫于苞桑"
     v: "繫苞桑"
     p: "[[Wang Huaping 2020]] p.99"

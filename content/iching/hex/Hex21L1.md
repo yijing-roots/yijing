@@ -13,15 +13,15 @@ zhouyi: # judgement
     sh: …
     xp: 初九屨校威止无咎
 variants:
-  - s: zh
+  - s: mw-zh
     r: "屨"
     v: "屢"
     p: "[[Wang Huaping 2020]] p.154"
-  - s: xc
+  - s: mw-xc
     r: "屨"
     v: "構"
     p: "[[Wang Huaping 2020]] p.154"
-  - s: xc
+  - s: mw-xc
     r: "趾"
     v: "止"
     p: "[[Wang Huaping 2020]] p.154"

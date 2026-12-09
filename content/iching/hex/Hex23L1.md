@@ -13,7 +13,8 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "edição de Xun Shuang (荀)"
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
     r: "蔑"
     v: "滅"
     p: "[[Wang Huaping 2020]] p.168"

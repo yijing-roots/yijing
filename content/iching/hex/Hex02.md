@@ -16,6 +16,10 @@ name:
       [[unk-char-kun]]
     sh: …
     xp: 巛
+    mw-zh: "川"
+    mw-mh: "川"
+    jd: "巛"
+    tsi-sf: "⿱昆大"
 
 zhouyi: # judgement
   sources:
@@ -30,23 +34,7 @@ zhouyi: # judgement
     sh: …
     xp: ䷁巛元…
 variants:
-  - s: zh
-    r: "坤"
-    v: "川"
-    p: "[[Wang Huaping 2020]] p.14"
-  - s: mh
-    r: "坤"
-    v: "川"
-    p: "[[Wang Huaping 2020]] p.14"
-  - s: jd
-    r: "坤"
-    v: "巛"
-    p: "[[Wang Huaping 2020]] p.14"
-  - s: sf
-    r: "坤"
-    v: "⿱昆大"
-    p: "[[Wang Huaping 2020]] p.15"
-  - s: zh
+  - s: mw-zh
     r: "朋"
     v: "崩"
     p: "[[Wang Huaping 2020]] p.15"

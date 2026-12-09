@@ -12,7 +12,7 @@ zhouyi: # judgement
     mw: 六二休復�
     sh: …
 variants:
-  - s: mh
+  - s: mw-mh
     r: "復"
     v: "覆"
     p: "[[Wang Huaping 2020]] p.177"

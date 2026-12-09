@@ -13,7 +13,8 @@ zhouyi: # judgement
     sh: …
 variants:
   - s: jd
-    e: "outra edição (本)"
+    e: "本"
+    et: "outra edição (本)"
     r: "何"
     v: "荷"
     p: "[[Wang Huaping 2020]] p.159"
