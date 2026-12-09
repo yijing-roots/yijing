@@ -261,10 +261,11 @@ The user looks for these little by little (2026-12-08); most useful first. Put w
 * 侯乃峰《〈周易〉文字彙校集釋》 (台灣古籍, 2009), the full book (only the publisher's sample is in srcmat): every scholar's reading, character by character.
 * 王輝〈馬王堆帛書《六十四卦》校讀札記〉, 《古文字研究》 14 (1986): the source of the 𡜓-mw identification.
 * 韓自強《阜陽漢簡〈周易〉研究》 (上海古籍, 2004): photos and tracings of the Fuyang strips (to transcribe `fu` from the photos).
-* 《清華大學藏戰國竹簡（肆）》 (中西書局, 2013): photos of the Tsinghua 別卦 (to check `tsi`).
+* 《清華大學藏戰國竹簡（肆）》 (中西書局, 2013): photos of the Tsinghua 別卦 (to check `tsi`). Still missing: `srcmat/清華大學藏戰國竹簡.pdf` is volume 柒 (7; 子犯子餘…, checked 2026-12-09) and the 釋文 file is volume 貳 (繫年).
+* 王小盾《中國早期思想與符號研究》, first half (pp.1-530: the totems of the snake, turtle, bird and tiger; the cosmology of the four): srcmat has only pp.531-851.
 * 李學勤《周易溯源》 (巴蜀書社, 2006).
 * ~~王貴元《馬王堆帛書漢字構形系統研究》 (廣西教育, 1999)~~: found (see srcmat).
-* 何琳儀《戰國古文字典》 (中華書局, 1998): reference dictionary of Warring States forms.
+* ~~何琳儀《戰國古文字典》 (中華書局, 1998)~~: found (`srcmat/何琳儀.pdf`, 1629 pages, image-only; checked by its preface, 2026-12-09).
 * 趙建偉《出土簡帛〈周易〉疏證》 (萬卷樓, 2000); 廖名春《帛書〈周易〉論集》 (上海古籍, 2008); 劉大鈞《今、帛、竹書〈周易〉綜考》 (2005); 濮茅左《楚竹書〈周易〉研究》 (2006); 陳仁仁《戰國楚竹書〈周易〉研究》 (2010).
 * 陳伯适 (陳睿宏)〈出土簡帛《周易》參校鄭玄與王弼異文〉, 《出土文獻研究視野與方法》 1 (2009), pp.1-52 (no longer online).
 * Already on order: 馬衡《漢石經集存》 and 《周易卦爻辭校釋》 (see srcmat).
