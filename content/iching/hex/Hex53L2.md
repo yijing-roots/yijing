@@ -10,6 +10,13 @@ zhouyi: # judgement
     mw: 六二鳿漸于坂酒食衎＝吉乚
     sh: 六二鳿漸于[[𡋴-sh]]酓飤[[⿱侃䖵-sh]]＝吉
     xp: 六二鳿漸于般飲食衎衎吉
+variants:
+  - s: yin
+    e: "史記〈孝武本紀〉、〈封禪書〉、漢書〈郊祀志上〉"
+    et: "Shiji e Hanshu (capítulos sobre os sacrifícios)"
+    r: "鴻漸于磐"
+    v: "鴻漸于般"
+    p: "[[Wang Huaping 2020]] p.368"
 tuanzhuan: # commentary
   sources:
     re: |

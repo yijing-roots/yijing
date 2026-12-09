@@ -14,6 +14,8 @@ name:
     fu: 艮
     ma: 狠
     sh: 艮
+    mw-ezw: "根"
+    mw-zh: "謹"
 
 zhouyi: # judgement
   sources:
@@ -21,6 +23,15 @@ zhouyi: # judgement
       艮：艮其背，不獲其身，行其庭，不見其人，无咎。
     mw: 根亓北不濩亓身乚行亓廷不見亓人无咎乚
     sh: 艮[[sh-outer-black]]丌伓不[[⿱隹𠬪-sh]]丌身行丌廷不…
+variants:
+  - s: mw-ezw
+    r: "背"
+    v: "北"
+    p: "[[Wang Huaping 2020]] p.363"
+  - s: mw-ezw
+    r: "庭"
+    v: "廷"
+    p: "[[Wang Huaping 2020]] p.363"
 tuanzhuan: # commentary
   sources:
     re: |

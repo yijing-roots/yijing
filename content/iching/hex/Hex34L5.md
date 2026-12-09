@@ -9,6 +9,13 @@ zhouyi: # judgement
       六五：喪羊于易，无悔。
     mw: 六五亡羊于易无[[悔-mw]]乚
     sh: …
+variants:
+  - s: jd
+    e: "陸"
+    et: "edição de Lu Ji (陸)"
+    r: "易"
+    v: "埸"
+    p: "[[Wang Huaping 2020]] p.248"
 tuanzhuan: # commentary
   sources:
     re: |

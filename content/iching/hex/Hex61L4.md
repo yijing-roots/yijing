@@ -12,6 +12,19 @@ zhouyi: # judgement
     mw: 六四月既朢馬必亡无咎乚
     sh: …
     xp: 六四月幾…咎
+variants:
+  - s: jd
+    e: "京"
+    et: "edição de Jing Fang (京)"
+    r: "幾"
+    v: "近"
+    p: "[[Wang Huaping 2020]] p.424"
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "幾"
+    v: "既"
+    p: "[[Wang Huaping 2020]] p.424"
 tuanzhuan: # commentary
   sources:
     re: |

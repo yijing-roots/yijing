@@ -10,6 +10,17 @@ zhouyi: # judgement
     mw: 九三鳿漸于陸…復婦繩不猷凶利所寇乚
     sh: 九晶鳿漸于陸夫征不遉婦孕而…
     xp: 九三鳿漸…
+variants:
+  - s: mw-zh
+    r: "孕"
+    v: "繩"
+    p: "[[Wang Huaping 2020]] p.369"
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "孕"
+    v: "乘"
+    p: "[[Wang Huaping 2020]] p.369"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -12,6 +12,15 @@ zhouyi: # judgement
     sh: …
     xp: …惠心勿問元吉有孚惠我德
     dh: 九五有孚惠心勿問元吉有孚惠我德
+variants:
+  - s: mw-mh
+    r: "有孚惠心"
+    v: "有覆惠心"
+    p: "[[Wang Huaping 2020]] p.300"
+  - s: mw-mh
+    r: "有孚惠我德"
+    v: "有復惠我德"
+    p: "[[Wang Huaping 2020]] p.300"
 tuanzhuan: # commentary
   sources:
     re: |

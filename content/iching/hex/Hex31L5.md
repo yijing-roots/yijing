@@ -11,6 +11,19 @@ zhouyi: # judgement
       …其父…
     mw: 九五欽亓[[股-mw]]无[[悔-mw]]乚
     sh: 九五欽丌拇亡[[𢘓-sh]]
+variants:
+  - s: yin
+    e: "呂祖謙引《晁氏易》"
+    et: "Lü Zuqian citando o Yi de Chao (晁氏易)"
+    r: "脢"
+    v: "脥"
+    p: "[[Wang Huaping 2020]] p.228"
+  - s: yin
+    e: "呂祖謙引《晁氏易》"
+    et: "Lü Zuqian citando o Yi de Chao (晁氏易)"
+    r: "脢"
+    v: "膴"
+    p: "[[Wang Huaping 2020]] p.228"
 tuanzhuan: # commentary
   sources:
     re: |

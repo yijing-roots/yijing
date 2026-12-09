@@ -10,6 +10,17 @@ zhouyi: # judgement
     mw: 六五帝乙歸妹亓君之袂不若亓苐之快良日月既朢吉乚
     sh: …
     xp: …既望吉
+variants:
+  - s: mw-zl
+    r: "月幾望"
+    v: "良月幾望"
+    p: "[[Wang Huaping 2020]] p.380"
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "幾"
+    v: "既"
+    p: "[[Wang Huaping 2020]] p.380"
 tuanzhuan: # commentary
   sources:
     re: |

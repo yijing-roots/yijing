@@ -24,6 +24,25 @@ zhouyi: # judgement
     mw: 中復[[⿱豕月-mw]]魚吉和涉大川利貞
     sh: …
     xp: …涉大川利…
+variants:
+  - s: jd
+    e: "黃"
+    et: "edição de Huang Ying (黃穎)"
+    r: "豚"
+    v: "遯"
+    p: "[[Wang Huaping 2020]] p.419"
+  - s: yin
+    e: "敦煌 伯2619"
+    et: "manuscrito de Dunhuang P.2619 (伯2619)"
+    r: "豚"
+    v: "腞"
+    p: "[[Wang Huaping 2020]] p.419"
+  - s: yin
+    e: "敦煌 伯2619"
+    et: "manuscrito de Dunhuang P.2619 (伯2619)"
+    r: "涉"
+    v: "沺"
+    p: "[[Wang Huaping 2020]] p.419"
 tuanzhuan: # commentary
   sources:
     re: |

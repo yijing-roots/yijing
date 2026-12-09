@@ -13,6 +13,13 @@ zhouyi: # judgement
     mw: 九四无咎弗過愚之往[[𭙿-mw]]必革勿用永貞乚
     sh: …
     xp: …无咎弗…
+variants:
+  - s: yin
+    e: "敦煌 伯2619"
+    et: "manuscrito de Dunhuang P.2619 (伯2619)"
+    r: "弗過遇之"
+    v: "弗過之"
+    p: "[[Wang Huaping 2020]] p.429"
 tuanzhuan: # commentary
   sources:
     re: |

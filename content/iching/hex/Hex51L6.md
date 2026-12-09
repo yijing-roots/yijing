@@ -11,6 +11,13 @@ zhouyi: # judgement
       婚媾有言。
     mw: 尚六辰昔＝視懼＝正凶辰不于亓[[⿱宀躳-mw]]于亓鄰往无咎閩詬有言
     sh: …
+variants:
+  - s: jk
+    e: "古本"
+    et: "edição antiga guardada no Japão (古本)"
+    r: "征"
+    v: "往"
+    p: "[[Wang Huaping 2020]] p.362"
 tuanzhuan: # commentary
   sources:
     re: |

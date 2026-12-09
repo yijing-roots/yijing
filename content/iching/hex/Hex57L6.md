@@ -10,6 +10,17 @@ zhouyi: # judgement
     mw: 尚九筭在牀下亡亓溍斧貞凶
     sh: …
     xp: 上九巽在牀下喪其齊斧貞凶
+variants:
+  - s: yin
+    e: "漢書〈王莽傳下〉、〈敘傳〉（及顏師古注）"
+    et: "Hanshu, biografia de Wang Mang e Xuzhuan, com o comentário de Yan Shigu"
+    r: "資"
+    v: "齊"
+    p: "[[Wang Huaping 2020]] p.403"
+  - s: jj
+    r: "資"
+    v: "齊"
+    p: "[[Wang Huaping 2020]] p.403"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,6 +10,13 @@ zhouyi: # judgement
     mw: 九三編筭閵乚
     sh: …
     xp: …顯巽吝
+variants:
+  - s: jk
+    e: "古本"
+    et: "edição antiga guardada no Japão (古本)"
+    r: "頻"
+    v: "嚬"
+    p: "[[Wang Huaping 2020]] p.401"
 tuanzhuan: # commentary
   sources:
     re: |

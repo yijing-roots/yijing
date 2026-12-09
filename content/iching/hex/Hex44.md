@@ -14,6 +14,8 @@ name:
       [[unk-char-xi]]
     mw: 狗
     sh: 敂
+    mw-zh: "坸; 句"
+    jd: "遘（古文（薛））; 遘（鄭）"
 
 zhouyi: # judgement
   sources:
@@ -21,6 +23,11 @@ zhouyi: # judgement
       姤：女壯，勿用取女。
     mw: �女壯勿用取女乚
     sh: 敂[[sh-outer-red]]女藏勿用取女
+variants:
+  - s: jd
+    r: "取"
+    v: "娶"
+    p: "[[Wang Huaping 2020]] p.310"
 tuanzhuan: # commentary
   sources:
     re: |

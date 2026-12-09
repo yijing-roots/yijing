@@ -14,6 +14,8 @@ name:
     mw: 泰壯
     wj: 大壯
     sh: …
+    mw-xc: "大莊"
+    mw-zh: "大牀"
 
 zhouyi: # judgement
   sources:

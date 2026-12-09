@@ -11,6 +11,19 @@ zhouyi: # judgement
     mw: 尚六困于褐纍于貳掾曰[[悔-mw]]夷有[[悔-mw]]貞吉
     sh: 上六困于䔞[[⿳艹𤳳土-sh]]于㓷�曰迖[[𢘓-sh]]又[[𢘓-sh]]征吉[[sh-outer-red]]
     xp: …困于葛藟于劓刖曰動悔有悔征吉
+variants:
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "藟"
+    v: "虆"
+    p: "[[Wang Huaping 2020]] p.333"
+  - s: jd
+    e: "薛"
+    et: "edição de Xue (薛)"
+    r: "卼"
+    v: "杌"
+    p: "[[Wang Huaping 2020]] p.333"
 tuanzhuan: # commentary
   sources:
     re: |

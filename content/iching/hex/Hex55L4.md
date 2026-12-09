@@ -10,6 +10,11 @@ zhouyi: # judgement
     mw: 九四豐亓剖日中見斗禺亓夷主吉乚
     sh: 九四豐丌坿日中見斗遇丌[[𡰥-sh]]宔吉
     xp: 九…其夷主吉
+variants:
+  - s: mw-mh
+    r: "蔀"
+    v: "剖"
+    p: "[[Wang Huaping 2020]] p.388"
 tuanzhuan: # commentary
   sources:
     re: |

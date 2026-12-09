@@ -9,6 +9,23 @@ zhouyi: # judgement
       上六：齎咨涕洟，无咎。
     mw: 尚六栥[[𭭇-mw]]涕洎无咎
     sh: …
+variants:
+  - s: jj
+    r: "咨"
+    v: "資"
+    p: "[[Wang Huaping 2020]] p.321"
+  - s: yin
+    e: "文選〈長笛賦〉注"
+    et: "Wenxuan, comentário ao Changdi fu (文選 長笛賦)"
+    r: "咨"
+    v: "諮"
+    p: "[[Wang Huaping 2020]] p.321"
+  - s: yin
+    e: "呂祖謙引《晁氏易》（陸希聲）"
+    et: "Lü Zuqian citando o Yi de Chao: Lu Xisheng (陸希聲)"
+    r: "咨"
+    v: "資"
+    p: "[[Wang Huaping 2020]] p.322"
 tuanzhuan: # commentary
   sources:
     re: |

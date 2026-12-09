@@ -11,6 +11,55 @@ zhouyi: # judgement
     mw: 九四脤无膚亓行郪胥桒羊[[悔-mw]]亡聞言不信乚
     sh: 九四誫亡肤丌行緀疋[[⿺尢乚-sh]]羊[[𢘓-sh]]亡[[𦖞-sh]]言不冬
     xp: 九四臀无膚其行次且牽羊悔亡聞言…
+variants:
+  - s: yin
+    e: "新序〈雜事五〉"
+    et: "Xinxu, Zashi 5 (新序 雜事五)"
+    r: "次且"
+    v: "趦趄"
+    p: "[[Wang Huaping 2020]] p.306"
+  - s: yin
+    e: "敦煌 伯3640"
+    et: "manuscrito de Dunhuang P.3640 (伯3640)"
+    r: "次且"
+    v: "趑趄"
+    p: "[[Wang Huaping 2020]] p.306"
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "次"
+    v: "趀"
+    p: "[[Wang Huaping 2020]] p.306"
+  - s: jd
+    e: "或"
+    et: "outra edição (或)"
+    r: "次"
+    v: "⿰足次"
+    p: "[[Wang Huaping 2020]] p.306"
+  - s: jd
+    e: "說文、鄭"
+    et: "o Shuowen e a edição de Zheng Xuan (說文、鄭)"
+    r: "次"
+    v: "趑"
+    p: "[[Wang Huaping 2020]] p.306"
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "且"
+    v: "趄"
+    p: "[[Wang Huaping 2020]] p.306"
+  - s: jd
+    e: "或"
+    et: "outra edição (或)"
+    r: "且"
+    v: "跙"
+    p: "[[Wang Huaping 2020]] p.306"
+  - s: jd
+    e: "子夏"
+    et: "Zixia zhuan (子夏)"
+    r: "牽"
+    v: "掔"
+    p: "[[Wang Huaping 2020]] p.306"
 tuanzhuan: # commentary
   sources:
     re: |

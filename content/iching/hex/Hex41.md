@@ -27,6 +27,13 @@ zhouyi: # judgement
     mw: 損有復元吉無咎可貞�有攸往[[⿱夂禸-mw]]之用二巧可用芳乚
     sh: …
     dh: ䷨損有孚元吉無咎可貞利有攸往曷之用二簋可用享
+variants:
+  - s: jd
+    e: "蜀才"
+    et: "edição de Shucai (蜀才)"
+    r: "簋"
+    v: "軌"
+    p: "[[Wang Huaping 2020]] p.290"
 tuanzhuan: # commentary
   sources:
     re: |

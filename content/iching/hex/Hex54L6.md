@@ -10,6 +10,25 @@ zhouyi: # judgement
     mw: 尚六女[[𢪻-mw]]筐无實士刲羊无血无攸利
     sh: …
     xp: …无實…刲羊无血无攸利
+variants:
+  - s: mw-mh
+    r: "承"
+    v: "⿱丞手"
+    p: "[[Wang Huaping 2020]] p.381"
+  - s: mw-mh
+    r: "筐"
+    v: "匡"
+    p: "[[Wang Huaping 2020]] p.381"
+  - s: jd
+    r: "筐"
+    v: "匡"
+    p: "[[Wang Huaping 2020]] p.381"
+  - s: sw
+    e: "血部"
+    et: "seção 血部"
+    r: "血"
+    v: "衁"
+    p: "[[Wang Huaping 2020]] p.381"
 tuanzhuan: # commentary
   sources:
     re: |

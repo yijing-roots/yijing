@@ -11,6 +11,13 @@ zhouyi: # judgement
     sh: …
     xp: 六五君子維有解吉有孚于小人
     dh: 六五君子維有解吉有孚于小人
+variants:
+  - s: jj
+    e: "虞"
+    et: "citando Yu Fan (虞)"
+    r: "維"
+    v: "惟"
+    p: "[[Wang Huaping 2020]] p.287"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -12,6 +12,11 @@ zhouyi: # judgement
     mw: 六三不節若乚則…无咎乚
     sh: …
     xp: 六三不節若則嗟若无咎
+variants:
+  - s: jj
+    r: "嗟"
+    v: "差"
+    p: "[[Wang Huaping 2020]] p.417"
 tuanzhuan: # commentary
   sources:
     re: |

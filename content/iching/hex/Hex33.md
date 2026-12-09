@@ -17,6 +17,8 @@ name:
     fu: 椽
     wj: 𨔡
     ma: 𨔡
+    mw-zh: "掾"
+    jd: "⿺辶彖（又）; 遁（又）"
 
 zhouyi: # judgement
   sources:

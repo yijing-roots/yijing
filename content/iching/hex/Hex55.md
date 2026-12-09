@@ -16,6 +16,7 @@ name:
     ma: 豐
     sh: …
     xp: 豐
+    mw-zh: "酆"
 
 zhouyi: # judgement
   sources:
@@ -24,6 +25,11 @@ zhouyi: # judgement
     mw: 豐亨王叚之勿憂宜日中乚
     sh: …
     xp: ䷶豐亨王假之…
+variants:
+  - s: mw-ezw
+    r: "假"
+    v: "叚"
+    p: "[[Wang Huaping 2020]] p.383"
 tuanzhuan: # commentary
   sources:
     re: |

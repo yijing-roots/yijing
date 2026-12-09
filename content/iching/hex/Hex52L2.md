@@ -10,6 +10,17 @@ zhouyi: # judgement
     mw: 六二根亓肥不登亓遀亓心不快乚
     sh: 六二艮丌足不陞丌[[陵-sh]]丌心不悸
     xp: 六二艮其腓不拼其…
+variants:
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "腓"
+    v: "肥"
+    p: "[[Wang Huaping 2020]] p.365"
+  - s: jd
+    r: "拯"
+    v: "承"
+    p: "[[Wang Huaping 2020]] p.365"
 tuanzhuan: # commentary
   sources:
     re: |

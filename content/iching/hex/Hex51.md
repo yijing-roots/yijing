@@ -13,6 +13,8 @@ name:
     mw: 辰
     ma: 釐
     sh: …
+    tsi-sf: "來"
+    mw-zh: "辰"
 
 zhouyi: # judgement
   sources:
@@ -22,6 +24,19 @@ zhouyi: # judgement
       震驚百里，不喪匕鬯。
     mw: 辰亨辰來朔＝芺言亞＝辰敬百里不亡釶腸乚
     sh: …
+variants:
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "虩虩"
+    v: "愬愬"
+    p: "[[Wang Huaping 2020]] p.357"
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "言"
+    v: "語"
+    p: "[[Wang Huaping 2020]] p.357"
 tuanzhuan: # commentary
   sources:
     re: |

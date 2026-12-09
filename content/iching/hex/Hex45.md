@@ -25,6 +25,13 @@ zhouyi: # judgement
       …吉
     mw: 卒王叚于廟利見大人亨利貞用大生吉利有攸往乚
     sh: 啐[[sh-outer-red]]王[[⿱吅各-sh]]于[[𫳝-sh]]利見大人卿利貞用大牲利又卣[[𨓏-sh]]
+variants:
+  - s: jd
+    e: "馬、鄭、陸、虞"
+    et: "edições de Ma Rong, Zheng Xuan, Lu Ji e Yu Fan"
+    r: "萃亨"
+    v: "萃"
+    p: "[[Wang Huaping 2020]] p.317"
 tuanzhuan: # commentary
   sources:
     re: |

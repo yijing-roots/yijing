@@ -11,6 +11,45 @@ zhouyi: # judgement
       …我有好爵吾與…
     mw: 九二鳴鶴在陰亓子和之…好爵吾…羸�
     sh: …
+variants:
+  - s: mw-xc
+    r: "爾"
+    v: "壐"
+    p: "[[Wang Huaping 2020]] p.423"
+  - s: mw-ezw
+    r: "爾"
+    v: "壐"
+    p: "[[Wang Huaping 2020]] p.423"
+  - s: mw-mh
+    r: "爾"
+    v: "壐"
+    p: "[[Wang Huaping 2020]] p.423"
+  - s: mw-ezw
+    r: "靡"
+    v: "羸"
+    p: "[[Wang Huaping 2020]] p.423"
+  - s: mw-mh
+    r: "靡"
+    v: "羸"
+    p: "[[Wang Huaping 2020]] p.423"
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "靡"
+    v: "縻"
+    p: "[[Wang Huaping 2020]] p.423"
+  - s: jd
+    e: "京"
+    et: "edição de Jing Fang (京)"
+    r: "靡"
+    v: "劘"
+    p: "[[Wang Huaping 2020]] p.423"
+  - s: yin
+    e: "朱震《漢上易傳》（子夏傳、陸績）"
+    et: "Zhu Zhen, Hanshang Yizhuan, citando o Zixia zhuan e Lu Ji"
+    r: "靡"
+    v: "縻"
+    p: "[[Wang Huaping 2020]] p.423"
 tuanzhuan: # commentary
   sources:
     re: |

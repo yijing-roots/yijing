@@ -16,6 +16,7 @@ name:
     ma: 未濟
     sh: …
     xp: 未濟
+    mw-zh: "齎"
 
 zhouyi: # judgement
   sources:
@@ -24,6 +25,21 @@ zhouyi: # judgement
     mw: 未濟亨小[[𧲲-mw]]气涉濡亓尾无攸利
     sh: …
     xp: ䷿未濟亨小狐汔濟濡其尾无攸…
+variants:
+  - s: mw-ezw
+    r: "小狐汔濟，濡其尾"
+    v: "小狐涉川幾濟濡其尾"
+    p: "[[Wang Huaping 2020]] p.440"
+  - s: yin
+    e: "史記〈春申君傳〉、新序〈善謀〉"
+    et: "Shiji, biografia do senhor de Chunshen; Xinxu"
+    r: "小狐汔濟，濡其尾"
+    v: "狐涉水，濡其尾"
+    p: "[[Wang Huaping 2020]] p.440"
+  - s: mw-ezw
+    r: "攸"
+    v: "逌"
+    p: "[[Wang Huaping 2020]] p.440"
 tuanzhuan: # commentary
   sources:
     re: |

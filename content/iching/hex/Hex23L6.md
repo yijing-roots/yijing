@@ -24,7 +24,7 @@ variants:
     p: "[[Wang Huaping 2020]] p.172"
   - s: jd
     e: "董"
-    et: "edição de Dong Yu (董)"
+    et: "edição de Dong Yu (董遇)"
     r: "得輿"
     v: "德車"
     p: "[[Wang Huaping 2020]] p.172"

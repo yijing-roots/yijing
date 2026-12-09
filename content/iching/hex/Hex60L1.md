@@ -9,6 +9,11 @@ zhouyi: # judgement
       初九：不出戶庭，无咎。
     mw: 初九不出戶牖无咎乚
     sh: …
+variants:
+  - s: mw-xc
+    r: "庭"
+    v: "牖"
+    p: "[[Wang Huaping 2020]] p.416"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -14,6 +14,7 @@ name:
     wj: 䖭
     sh: …
     xp: 既濟
+    mw-zh: "既齎"
 
 zhouyi: # judgement
   sources:
@@ -22,6 +23,13 @@ zhouyi: # judgement
     mw: 既濟亨小利貞初吉冬乳乚
     sh: …
     xp: ䷾既濟亨小利貞初吉終亂
+variants:
+  - s: yin
+    e: "敦煌 伯3872B"
+    et: "manuscrito de Dunhuang P.3872B (伯3872B)"
+    r: "初吉終亂"
+    v: "初吉亂"
+    p: "[[Wang Huaping 2020]] p.432"
 tuanzhuan: # commentary
   sources:
     re: |

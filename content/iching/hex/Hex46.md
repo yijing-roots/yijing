@@ -17,6 +17,8 @@ name:
     wj: 升
     ma: 稱
     sh: …
+    mw-zh: "登"
+    jd: "昇（鄭本）"
 
 zhouyi: # judgement
   sources:
@@ -25,6 +27,13 @@ zhouyi: # judgement
     mw: 登元亨利見大人勿血南正吉乚
     sh: …
     xp: …見大人勿恤南征吉
+variants:
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "用見"
+    v: "利見"
+    p: "[[Wang Huaping 2020]] p.323"
 tuanzhuan: # commentary
   sources:
     re: |

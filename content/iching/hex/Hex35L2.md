@@ -11,6 +11,27 @@ zhouyi: # judgement
       …福于其王母…
     mw: 六二溍如�如貞吉受…亓王母乚
     sh: …
+variants:
+  - s: mw-zh
+    r: "晉"
+    v: "榗"
+    p: "[[Wang Huaping 2020]] p.253"
+  - s: mw-zh
+    r: "愁"
+    v: "秋"
+    p: "[[Wang Huaping 2020]] p.253"
+  - s: yin
+    e: "修華嶽廟碑、劉脩碑"
+    et: "estelas Han de Huashan e de Liu Xiu (修華嶽廟碑、劉脩碑)"
+    r: "介福"
+    v: "⿱大介福"
+    p: "[[Wang Huaping 2020]] p.253"
+  - s: yin
+    e: "漢官典職儀式選用"
+    et: "Hanguan dianzhi yishi xuanyong (Han)"
+    r: "介福"
+    v: "介祉"
+    p: "[[Wang Huaping 2020]] p.253"
 tuanzhuan: # commentary
   sources:
     re: |

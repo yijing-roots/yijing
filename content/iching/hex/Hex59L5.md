@@ -10,6 +10,11 @@ zhouyi: # judgement
     mw: 九五渙亓肝大號渙王居无咎乚
     sh: 九五[[⿰睿爰-sh]]丌大[[𫊝-sh]][[⿰睿爰-sh]]丌尻亡咎
     xp: …无咎
+variants:
+  - s: mw-ezw
+    r: "渙汗其大號"
+    v: "渙丌肝"
+    p: "[[Wang Huaping 2020]] p.413"
 tuanzhuan: # commentary
   sources:
     re: |

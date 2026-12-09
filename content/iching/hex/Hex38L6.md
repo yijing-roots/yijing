@@ -12,6 +12,21 @@ zhouyi: # judgement
     mw: 尚九乖苽見豨負塗載鬼一車先張之柧後說之壺非寇[[⿵門夢-mw]]厚往愚雨即吉
     sh: 上九楑[[𠇗-sh]]見豕[[⿰亻⿱不貝-sh]][[𡌆-sh]]載…[[⿱宀⿺元戈-sh]]昏佝[[𨓏-sh]]遇雨則吉[[sh-outer-black]]
     xp: 上九睽孤見豕負塗載…
+variants:
+  - s: mw-mh
+    r: "先張之弧"
+    v: "先張之柧"
+    p: "[[Wang Huaping 2020]] p.276"
+  - s: mw-mh
+    r: "後說之弧"
+    v: "後說之壺"
+    p: "[[Wang Huaping 2020]] p.276"
+  - s: jd
+    e: "本、京、馬、鄭、王肅、翟子玄"
+    et: "outra edição, e as de Jing Fang, Ma Rong, Zheng Xuan, Wang Su e Zhai Zixuan"
+    r: "後說之弧"
+    v: "後說之壺"
+    p: "[[Wang Huaping 2020]] p.276"
 tuanzhuan: # commentary
   sources:
     re: |

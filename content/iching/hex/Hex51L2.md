@@ -10,6 +10,19 @@ zhouyi: # judgement
     mw: 六二辰來[[𭙿-mw]]意亡貝齍于九陵勿遂七日得乚
     sh: …
     xp: …齊九陵勿逐七日得
+variants:
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "億"
+    v: "噫"
+    p: "[[Wang Huaping 2020]] p.359"
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "躋"
+    v: "隮"
+    p: "[[Wang Huaping 2020]] p.359"
 tuanzhuan: # commentary
   sources:
     re: |

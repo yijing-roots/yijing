@@ -9,6 +9,17 @@ zhouyi: # judgement
       初六：浚恆，貞凶，无攸利。
     mw: 初六夐恆貞凶无攸利乚
     sh: 初六㪫[[𠄨-sh]]貞凶亡卣利
+variants:
+  - s: jd
+    e: "鄭"
+    et: "edição de Zheng Xuan (鄭)"
+    r: "浚"
+    v: "濬"
+    p: "[[Wang Huaping 2020]] p.232"
+  - s: mw-mh
+    r: "浚"
+    v: "夐"
+    p: "[[Wang Huaping 2020]] p.232"
 tuanzhuan: # commentary
   sources:
     re: |

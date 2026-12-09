@@ -10,6 +10,13 @@ zhouyi: # judgement
     mw: …或[[鼔-mw]]或皮乚或汲乚或歌乚
     sh: …
     xp: 六三得敵或鼓或罷或泣或歌
+variants:
+  - s: yin
+    e: "敦煌 伯3872B"
+    et: "manuscrito de Dunhuang P.3872B (伯3872B)"
+    r: "歌"
+    v: "哥"
+    p: "[[Wang Huaping 2020]] p.423"
 tuanzhuan: # commentary
   sources:
     re: |

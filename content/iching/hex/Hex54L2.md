@@ -11,6 +11,11 @@ zhouyi: # judgement
       …幽人之貞…
     mw: 九二眇能視利幽人貞乚
     sh: …
+variants:
+  - s: jj
+    r: "能"
+    v: "而"
+    p: "[[Wang Huaping 2020]] p.378"
 tuanzhuan: # commentary
   sources:
     re: |

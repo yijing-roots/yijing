@@ -22,6 +22,11 @@ zhouyi: # judgement
     mw: 眀夷利根貞乚
     sh: …
     xp: …艱貞
+variants:
+  - s: mw-mh
+    r: "明"
+    v: "眀"
+    p: "[[Wang Huaping 2020]] p.257"
 tuanzhuan: # commentary
   sources:
     re: |

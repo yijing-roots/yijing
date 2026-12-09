@@ -10,6 +10,13 @@ zhouyi: # judgement
     mw: 初六根亓止无咎利光貞乚
     sh: …丌止亡咎利羕貞
     xp: …六艮其止无咎利永貞
+variants:
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "趾"
+    v: "止"
+    p: "[[Wang Huaping 2020]] p.364"
 tuanzhuan: # commentary
   sources:
     re: |

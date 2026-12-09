@@ -11,6 +11,13 @@ zhouyi: # judgement
       …厲不得
     mw: 九二无咎乚九二愚主于巷无咎乚
     sh: 九二遇宔于衖亡咎
+variants:
+  - s: jd
+    e: "字書"
+    et: "um dicionário (字書)"
+    r: "巷"
+    v: "衖"
+    p: "[[Wang Huaping 2020]] p.271"
 tuanzhuan: # commentary
   sources:
     re: |

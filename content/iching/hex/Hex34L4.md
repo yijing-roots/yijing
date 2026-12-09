@@ -9,6 +9,21 @@ zhouyi: # judgement
       九四：貞吉悔亡，藩決不羸，壯于大輿之輹。
     mw: 九四貞吉[[悔-mw]]亡乚[[⿱艹播-mw]]块不羸壯于泰車之緮乚
     sh: …
+variants:
+  - s: jj
+    r: "輿"
+    v: "轝"
+    p: "[[Wang Huaping 2020]] p.247"
+  - s: jj
+    r: "輹"
+    v: "腹"
+    p: "[[Wang Huaping 2020]] p.247"
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "輹"
+    v: "輻"
+    p: "[[Wang Huaping 2020]] p.247"
 tuanzhuan: # commentary
   sources:
     re: |

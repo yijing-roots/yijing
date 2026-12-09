@@ -10,6 +10,37 @@ zhouyi: # judgement
     mw: 九三家人[[⿱⿲幺火幺大-mw]]＝[[悔-mw]][[𭙿-mw]]吉婦子裏＝終閵乚
     sh: …
     xp: …悔厲吉婦子嘻嘻終吝
+variants:
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "嗃嗃"
+    v: "確確"
+    p: "[[Wang Huaping 2020]] p.265"
+  - s: jd
+    e: "劉"
+    et: "edição de Liu Biao (劉)"
+    r: "嗃嗃"
+    v: "熇熇"
+    p: "[[Wang Huaping 2020]] p.265"
+  - s: yin
+    e: "晁氏易（鄭）"
+    et: "Yi de Chao: Zheng Xuan (晁氏易)"
+    r: "嗃嗃"
+    v: "熇熇"
+    p: "[[Wang Huaping 2020]] p.266"
+  - s: jd
+    e: "張"
+    et: "edição de Zhang (張)"
+    r: "嘻嘻"
+    v: "嬉嬉"
+    p: "[[Wang Huaping 2020]] p.266"
+  - s: jd
+    e: "陸"
+    et: "edição de Lu Ji (陸)"
+    r: "嘻嘻"
+    v: "喜喜"
+    p: "[[Wang Huaping 2020]] p.266"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,6 +10,19 @@ zhouyi: # judgement
     mw: 九二枹有魚无咎不利賓乚
     sh: 九二橐又魚亡咎不利[[㝑-sh]]
     xp: …二包有魚无咎不利賓
+variants:
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "包"
+    v: "庖"
+    p: "[[Wang Huaping 2020]] p.312"
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "包"
+    v: "胞"
+    p: "[[Wang Huaping 2020]] p.312"
 tuanzhuan: # commentary
   sources:
     re: |

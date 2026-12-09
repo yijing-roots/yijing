@@ -11,6 +11,11 @@ zhouyi: # judgement
     mw: 六四中行告公從利用爲家遷國乚
     sh: …
     dh: 六四中行告公從利用依遷國
+variants:
+  - s: jj
+    r: "國"
+    v: "邦"
+    p: "[[Wang Huaping 2020]] p.299"
 tuanzhuan: # commentary
   sources:
     re: |

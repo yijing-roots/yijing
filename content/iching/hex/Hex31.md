@@ -23,6 +23,19 @@ zhouyi: # judgement
       咸，亨，利貞，取女吉。
     mw: 欽亨利貞取女吉乚
     sh: 欽[[sh-hollow-black]]卿利貞取女吉
+variants:
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "取"
+    v: "娶"
+    p: "[[Wang Huaping 2020]] p.224"
+  - s: yin
+    e: "敦煌 斯6162"
+    et: "manuscrito de Dunhuang S.6162 (斯6162)"
+    r: "取"
+    v: "娶"
+    p: "[[Wang Huaping 2020]] p.224"
 tuanzhuan: # commentary
   sources:
     re: |

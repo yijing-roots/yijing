@@ -11,6 +11,25 @@ zhouyi: # judgement
       …密雲不雨自我西…
     mw: 六五密雲不雨自我西茭公射取皮在穴乚
     sh: …取皮才坹
+variants:
+  - s: yin
+    e: "敦煌 伯3872B"
+    et: "manuscrito de Dunhuang P.3872B (伯3872B)"
+    r: "密"
+    v: "蜜"
+    p: "[[Wang Huaping 2020]] p.430"
+  - s: mw-ezw
+    r: "郊"
+    v: "茭"
+    p: "[[Wang Huaping 2020]] p.430"
+  - s: mw-ezw
+    r: "弋"
+    v: "射"
+    p: "[[Wang Huaping 2020]] p.430"
+  - s: mw-ezw
+    r: "彼"
+    v: "皮"
+    p: "[[Wang Huaping 2020]] p.430"
 tuanzhuan: # commentary
   sources:
     re: |

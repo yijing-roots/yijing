@@ -10,6 +10,19 @@ zhouyi: # judgement
     mw: 六二引吉无咎復乃利用濯乚
     sh: …
     xp: 六二引吉无咎孚乃利…
+variants:
+  - s: jd
+    e: "蜀才"
+    et: "edição de Shucai (蜀才)"
+    r: "禴"
+    v: "躍"
+    p: "[[Wang Huaping 2020]] p.319"
+  - s: jd
+    e: "劉"
+    et: "edição de Liu Biao (劉)"
+    r: "禴"
+    v: "爚"
+    p: "[[Wang Huaping 2020]] p.319"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,6 +10,25 @@ zhouyi: # judgement
     mw: 尚六丼收勿幕有復元吉
     sh: 上六汬朻勿寞又孚元吉[[sh-outer-red]]
     xp: 上六井收勿幕…
+variants:
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "收"
+    v: "甃"
+    p: "[[Wang Huaping 2020]] p.340"
+  - s: jd
+    e: "干本"
+    et: "edição de Gan Bao (干本)"
+    r: "勿"
+    v: "网"
+    p: "[[Wang Huaping 2020]] p.340"
+  - s: yin
+    e: "朱震《漢上易傳》（干寶）"
+    et: "Zhu Zhen, Hanshang Yizhuan, citando Gan Bao (干寶)"
+    r: "幕"
+    v: "冂"
+    p: "[[Wang Huaping 2020]] p.340"
 tuanzhuan: # commentary
   sources:
     re: |

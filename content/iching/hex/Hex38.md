@@ -17,6 +17,7 @@ name:
     ma: 瞿
     sh: 楑
     xp: 睽
+    mw-xc: "⿰言乖"
 
 zhouyi: # judgement
   sources:

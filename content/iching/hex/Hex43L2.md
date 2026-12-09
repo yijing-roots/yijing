@@ -9,6 +9,19 @@ zhouyi: # judgement
       九二：惕號，莫夜有戎，勿恤。
     mw: 九二傷號夢夜有戎勿血
     sh: …啻[[𫊝-sh]]莫譽又戎勿卹
+variants:
+  - s: jd
+    e: "荀、翟"
+    et: "edições de Xun Shuang e Zhai Zixuan (荀、翟)"
+    r: "惕"
+    v: "錫"
+    p: "[[Wang Huaping 2020]] p.304"
+  - s: sw
+    e: "目部"
+    et: "seção 目部"
+    r: "恤"
+    v: "卹"
+    p: "[[Wang Huaping 2020]] p.304"
 tuanzhuan: # commentary
   sources:
     re: |

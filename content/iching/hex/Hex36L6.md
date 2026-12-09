@@ -9,6 +9,11 @@ zhouyi: # judgement
       上六：不明晦，初登于天，後入于地。
     mw: 尚六不眀海初登于天後人于地
     sh: …
+variants:
+  - s: mw-mh
+    r: "明"
+    v: "眀"
+    p: "[[Wang Huaping 2020]] p.262"
 tuanzhuan: # commentary
   sources:
     re: |

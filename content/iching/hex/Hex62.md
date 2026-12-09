@@ -15,6 +15,7 @@ name:
     ma: 小過
     sh: …
     xp: …過
+    mw-xc: "少過"
 
 zhouyi: # judgement
   sources:

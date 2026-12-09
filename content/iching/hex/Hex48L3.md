@@ -10,6 +10,19 @@ zhouyi: # judgement
     mw: 九三丼[[⿱丗止-mw]]不食爲我心塞可用汲王眀並受亓福乚
     sh: 九晶汬朻不飤為我心㥶可㠯汲王明並受丌福
     xp: …其福
+variants:
+  - s: yin
+    e: "史記〈屈原列傳〉"
+    et: "Shiji, biografia de Qu Yuan (史記 屈原列傳)"
+    r: "井渫"
+    v: "井泄"
+    p: "[[Wang Huaping 2020]] p.339"
+  - s: yin
+    e: "史記〈屈原列傳〉"
+    et: "Shiji, biografia de Qu Yuan (史記 屈原列傳)"
+    r: "可用汲"
+    v: "可以汲"
+    p: "[[Wang Huaping 2020]] p.339"
 tuanzhuan: # commentary
   sources:
     re: |

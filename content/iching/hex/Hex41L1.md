@@ -11,6 +11,35 @@ zhouyi: # judgement
     sh: …
     xp: …无咎酌損之
     dh: 初九巳事遄往無咎酌損之
+variants:
+  - s: sw
+    e: "辵部"
+    et: "seção 辵部"
+    r: "巳"
+    v: "㠯"
+    p: "[[Wang Huaping 2020]] p.291"
+  - s: jj
+    r: "巳"
+    v: "祀"
+    p: "[[Wang Huaping 2020]] p.291"
+  - s: jd
+    e: "本"
+    et: "outra edição (本)"
+    r: "巳"
+    v: "以"
+    p: "[[Wang Huaping 2020]] p.291"
+  - s: jd
+    e: "虞"
+    et: "edição de Yu Fan (虞)"
+    r: "巳"
+    v: "祀"
+    p: "[[Wang Huaping 2020]] p.291"
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "遄"
+    v: "顓"
+    p: "[[Wang Huaping 2020]] p.291"
 tuanzhuan: # commentary
   sources:
     re: |

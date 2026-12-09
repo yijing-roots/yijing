@@ -24,6 +24,13 @@ zhouyi: # judgement
     mw: 夬陽于王廷復號有[[𭙿-mw]]告自邑乚不利節戎利有攸往乚
     sh: …
     xp: ䷪夬揚于…
+variants:
+  - s: yin
+    e: "敦煌 伯3640"
+    et: "manuscrito de Dunhuang P.3640 (伯3640)"
+    r: "揚"
+    v: "楊"
+    p: "[[Wang Huaping 2020]] p.302"
 tuanzhuan: # commentary
   sources:
     re: |

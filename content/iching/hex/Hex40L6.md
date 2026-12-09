@@ -11,6 +11,11 @@ zhouyi: # judgement
     sh: …
     xp: 上六…
     dh: 上六公用射隼于高墉之上獲之無不利
+variants:
+  - s: mw-ezw
+    r: "墉"
+    v: "庸"
+    p: "[[Wang Huaping 2020]] p.288"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -17,6 +17,8 @@ name:
       [[unk-char-jin-2]]
     ma: 晉
     sh: …
+    sw: "⿱臸日（日部）"
+    jd: "齊（孟）"
 
 zhouyi: # judgement
   sources:
@@ -24,6 +26,15 @@ zhouyi: # judgement
       晉：康侯用錫馬蕃庶，晝日三接。
     mw: 溍康矦用[[𨲎-mw]]馬蕃庶晝日三緁乚
     sh: …
+variants:
+  - s: mw-ezw
+    r: "侯"
+    v: "矦"
+    p: "[[Wang Huaping 2020]] p.250"
+  - s: mw-ezw
+    r: "蕃"
+    v: "番"
+    p: "[[Wang Huaping 2020]] p.250"
 tuanzhuan: # commentary
   sources:
     re: |

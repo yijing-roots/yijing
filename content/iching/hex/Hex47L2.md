@@ -12,6 +12,13 @@ zhouyi: # judgement
     mw: 九二困于酒食絑發方來利用芳祀正凶无咎乚
     sh: …
     xp: 九二困于酒食朱紱方來利用亨祀征…
+variants:
+  - s: yin
+    e: "鄭玄"
+    et: "Zheng Xuan (鄭玄), sem dizer onde"
+    r: "紱"
+    v: "韍"
+    p: "[[Wang Huaping 2020]] p.330"
 tuanzhuan: # commentary
   sources:
     re: |

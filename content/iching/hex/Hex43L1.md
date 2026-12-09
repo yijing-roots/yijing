@@ -11,6 +11,13 @@ zhouyi: # judgement
       …勝為咎…
     mw: 初九牀于前止往不勝乚爲咎乚
     sh: …
+variants:
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "趾"
+    v: "止"
+    p: "[[Wang Huaping 2020]] p.303"
 tuanzhuan: # commentary
   sources:
     re: |

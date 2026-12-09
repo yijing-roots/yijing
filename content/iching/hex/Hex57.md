@@ -13,6 +13,7 @@ name:
     mw: �
     ma: 巽
     sh: …
+    sw: "顨"
 
 zhouyi: # judgement
   sources:

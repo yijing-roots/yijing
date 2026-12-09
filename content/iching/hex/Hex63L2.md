@@ -10,6 +10,29 @@ zhouyi: # judgement
     mw: 六二婦亡亓發勿遂七日得
     sh: …
     xp: …逐七日得
+variants:
+  - s: jj
+    r: "茀"
+    v: "髴"
+    p: "[[Wang Huaping 2020]] p.434"
+  - s: jd
+    e: "子夏"
+    et: "Zixia zhuan (子夏)"
+    r: "茀"
+    v: "髴"
+    p: "[[Wang Huaping 2020]] p.434"
+  - s: jd
+    e: "荀"
+    et: "edição de Xun Shuang (荀)"
+    r: "茀"
+    v: "紱"
+    p: "[[Wang Huaping 2020]] p.434"
+  - s: jd
+    e: "董"
+    et: "edição de Dong Yu (董遇)"
+    r: "茀"
+    v: "髢"
+    p: "[[Wang Huaping 2020]] p.434"
 tuanzhuan: # commentary
   sources:
     re: |

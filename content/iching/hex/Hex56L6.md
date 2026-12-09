@@ -10,6 +10,13 @@ zhouyi: # judgement
       喪牛于易，凶。
     mw: 尚九歍棼亓巢旅人先芺後[[𢮎-mw]]桃亡牛于易兇
     sh: …
+variants:
+  - s: yin
+    e: "漢書〈孝成許皇后傳〉"
+    et: "Hanshu, biografia da imperatriz Xu (漢書 孝成許皇后傳)"
+    r: "笑"
+    v: "咲"
+    p: "[[Wang Huaping 2020]] p.396"
 tuanzhuan: # commentary
   sources:
     re: |

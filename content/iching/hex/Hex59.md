@@ -17,6 +17,7 @@ name:
     ma: 奐
     sh: |
       [[⿱⿰睿爰廾-sh]]
+    mw-xc: "奐"
 
 zhouyi: # judgement
   sources:
@@ -26,6 +27,13 @@ zhouyi: # judgement
     mw: 渙亨王叚于廟利涉大川乚利貞乚
     sh: |
       [[⿱⿰睿爰廾-sh]][[sh-solid-red-inner-black]]卿王叚于[[𫳝-sh]]利見大人利涉大川
+variants:
+  - s: yin
+    e: "敦煌 伯2619"
+    et: "manuscrito de Dunhuang P.2619 (伯2619)"
+    r: "涉"
+    v: "沺"
+    p: "[[Wang Huaping 2020]] p.409"
 tuanzhuan: # commentary
   sources:
     re: |

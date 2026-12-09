@@ -10,6 +10,13 @@ zhouyi: # judgement
     mw: 九二不出門廷凶乚
     sh: …
     xp: …出門庭凶
+variants:
+  - s: jk
+    e: "古本"
+    et: "edição antiga guardada no Japão (古本)"
+    r: "凶"
+    v: "之凶"
+    p: "[[Wang Huaping 2020]] p.416"
 tuanzhuan: # commentary
   sources:
     re: |

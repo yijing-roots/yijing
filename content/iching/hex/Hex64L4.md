@@ -11,6 +11,11 @@ zhouyi: # judgement
       …大國…
     mw: 九四貞吉[[悔-mw]]亡…鬼方三年有商于大國乚
     sh: 九四貞吉…
+variants:
+  - s: jj
+    r: "國"
+    v: "邦"
+    p: "[[Wang Huaping 2020]] p.443"
 tuanzhuan: # commentary
   sources:
     re: |
