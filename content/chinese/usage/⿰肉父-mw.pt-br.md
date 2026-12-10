@@ -87,9 +87,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.2 do PDF].
+* [[Hou Naifeng 2009]] (pp.281-283): transcreve a mesma forma. Cita 徐在國 (2004, 〈上博竹書（三）周易釋文補正〉): a forma da seda se lê 脯, usado por 輔 ("as maçãs do rosto"); 黃人二 (2005): 父 e 甫 trocam-se; e 何琳儀 (2006).
 
 ## Interpretações
 * (Jicheng) Usado por 輔, pelo som (父 dá o som de 甫 e de 輔).
 * ([[CUHK Lexis]]) O 輔 do texto recebido era originalmente uma peça do carro (as varas que reforçam as rodas); o sentido "maxilar" vem da imagem do que sustenta.
 * *(Interpretação nossa, a verificar)* Os dois manuscritos escolhem um classificador do corpo: 肉 (carne) em Mawangdui, 頁 (cabeça) em Xangai, enquanto o texto recebido usa 輔, com 車 (carro). Nos manuscritos, a palavra fica escrita com o corpo, o que combina com as duas linhas: o [[Hex31]] e o [[Hex52]] sobem pelo corpo, linha a linha (do pé até a boca).
 * *(Interpretação nossa, do autor do projeto)* O [[Shuowen Jiezi]] explica 父 assim: "矩也。家長率教者。从又舉杖" ("é a regra: o chefe da família, que conduz e ensina; vem da mão (又) que ergue um bastão"). Lido assim, o 父 do maxilar seria a parte do corpo que conduz e ensina: a boca que fala, sustentada pelo maxilar.
+* (徐在國, citado por [[Hou Naifeng 2009]]) ⿰肉父 = 脯, usado por 輔.

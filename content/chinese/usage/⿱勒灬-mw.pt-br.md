@@ -43,9 +43,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.10 do PDF].
+* [[Hou Naifeng 2009]] (pp.353, 355): transcreve a mesma forma. Cita 何琳儀 (2006): o caractere seria 剌 com 灬, uma variante de 烈, e não teria 勒 em cima (o lado direito não tem 力 e o esquerdo difere de 革). No 案, Hou compara as formas de 勒 do 文字編 (p.110) com outros caracteres com 革 da seda e acha 「很有可能」 que a forma tenha 勒; 勒 (來紐職部) também é mais perto de 陸 (來紐覺部) pelo som do que 剌.
 
 ## Interpretações
 * (Zhang Zhenglang) De 火, com o som de 勒; usado por 陸.
 * (Jicheng) A parte de cima seria o desenho das algemas (梏), que dá o som; usado por 陸.
 * (Editores de Xangai, sobre [[𦬩-sh]]) 陸 é 𡴆, um cogumelo; com o 莧 (amaranto), são plantas tenras.
 * *(Interpretação nossa, a verificar)* Nenhuma das leituras explica o fogo (灬) de baixo além do som. Se o 莧陸 são plantas que se arrancam (夬夬), o fogo pode lembrar a queimada do campo, que vem depois de arrancar as ervas; mas o mais provável é que o copista tenha usado um caractere só pelo som.
+* (何琳儀, citado por [[Hou Naifeng 2009]]) O caractere é 剌 com 灬, variante de 烈, e não 勒 com 灬.

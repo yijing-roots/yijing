@@ -36,6 +36,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.11 do PDF].
+* [[Hou Naifeng 2009]] (p.272): no 案 segue 于豪亮 (《文物》 1984, p.19): o caractere é usado por 魗 (詩 遵大路: 無我魗兮; o comentário diz que 魗 e 醜 são o mesmo caractere, antigo e moderno), lido 醜. 「此說可從」 ("pode-se seguir").
 
 ## Interpretações
 * (Zhang Zhenglang) É 𣀓 escrito com 戈, usado por 醜 ("grupo, multidão; feio") pelo som.

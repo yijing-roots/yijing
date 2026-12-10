@@ -57,6 +57,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
+* [[Hou Naifeng 2009]] (p.10): transcreve a mesma forma. No 案: o 易之義 da seda escreve ⿰魚翟; 躍 e ⿰魚龠 tinham o mesmo som antigo (喻紐藥部), por isso as três formas se trocam.
 
 ## Interpretações
 * **Empréstimo fonético** (a visão mais comum): o escriba apenas usou 龠 pela pronúncia, e o componente 魚 não teria significado especial.

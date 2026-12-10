@@ -41,6 +41,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.6 do PDF].
 * [[Zhang Zhenglang]], 《六十四卦》校勘記 (sobre o [[Hex48L3]]; p.76 do livro; escrita à mão; nossa leitura): "⿱丗止，王弼本作渫。⿱丗止从止，世聲，即迣之異體" — "o texto de 王弼 tem 渫. O caractere tem 止 (o pé) e o som de 世: é uma variante de 迣 (com 辶, 'andar', no lugar de 止)". Daí a leitura 渫 pelo som.
+* [[Hou Naifeng 2009]] (p.393): transcreve a mesma forma (井⿱丗止不食); não a comenta.
 
 ## Interpretações
 * (張政烺) Variante de 迣 (止 por 辶, com 世 dando o som), usada por 渫.

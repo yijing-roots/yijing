@@ -36,7 +36,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve o que parece a mesma forma (a impressão é pequena) \[p.12 do PDF].
+* [[Hou Naifeng 2009]] (pp.322, 326): transcreve a mesma forma (亓牛⿰言⿱世止). Cita 饒宗頤 (1997, 〈在開拓中的訓詁學〉): ⿰言⿱世止 e 恝 estariam trocados de lugar na seda: ⿰言⿱世止 = 抴, que se troca com 曳 ("arrastar"); 恝 seria o 㓞 do 說文. Hou: 「校以阜本，此說是也」 ("comparando com Fuyang, isto está certo"), e 韓自強 diz o mesmo.
 
 ## Interpretações
 * (Zhang Zhenglang) Usado por 曳, "arrastar"; posição trocada com 掣.
 * *(Interpretação nossa, a verificar)* Lido na ordem do manuscrito, "vê o carro detido (恝/掣), o seu boi arrastado (曳)" também faz sentido: a cena é a mesma, um carro parado e um boi puxado à força. Os desenhos ajudam: 恝 tem o coração (心) e uma faca (刀/力), a coisa cortada, interrompida; o outro tem a palavra (言) e um pé (止), como quem é levado aos gritos.
+* (饒宗頤, apoiado por [[Hou Naifeng 2009]] e por 韓自強) ⿰言⿱世止 e 恝 trocaram de lugar: ⿰言⿱世止 = 抴/曳 corresponde ao 曳 do texto recebido (o carro), e 恝 ao 掣 (o boi).

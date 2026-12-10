@@ -39,8 +39,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve o lado esquerdo como 禾 (o cereal), o que daria 稷, e não 衤 \[p.11 do PDF]:
 
   ![Liao Mingchun](/chinese/pict/⿰衤畟-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.11 do PDF]
+* [[Hou Naifeng 2009]] (pp.266, 269): transcreve a mesma forma. No 案: 昃 (莊紐職部) e 稷 (精紐職部) soam perto; 「帛本⿰衤畟實為禝字之隸變」 ("o ⿰衤畟 da seda é na verdade a escrita clerical de 禝"), citando o 《秦漢魏晉篆隸字形表》 (pp.476, 485); o manuscrito P.2530 escreve 昊, uma forma popular errada.
 
 ## Interpretações
 * ([[CUHK Lexis]]) O 昃 dos ossos já desenhava a tarde: a pessoa com a sombra inclinada sob o sol.
 * (Zhang Zhenglang) Uma variante de 稷, que nos textos Han se lê 昃, "o sol que declina".
 * *(Interpretação nossa, a verificar)* 稷 é o painço, o cereal do sacrifício ao deus da colheita (社稷). A escrita com 稷 pode ser só pelo som; mas, se o lado esquerdo for mesmo 示 (altar), o caractere junta a tarde, o fim do brilho, a um contexto ritual, e a linha fala da velhice (大耋) e da hora de "bater no pote e cantar".
+* (侯乃峰, [[Hou Naifeng 2009]]) ⿰衤畟 é 禝 (稷 com 示) na escrita clerical, usado por 昃 pelo som.

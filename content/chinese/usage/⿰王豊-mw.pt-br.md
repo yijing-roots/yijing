@@ -39,6 +39,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 146 (sobre o [[Hex21L4]]; p.90 do livro; escrita à mão; nossa leitura): é a fonte da nota do [[Jicheng III]] acima. Ele acrescenta que o caractere "字書所無", **não está em nenhum dicionário**.
 * [[Ding Sixin 2011]], p.457 e nota 2 (sobre o [[Hex21L4]]): "璭從豊聲，豊、胏均屬脂部，來莊鄰紐，故璭可讀作胏" — o caractere tem o som de 豊, e 豊 e 胏 tinham rima igual e iniciais próximas; lê-se 胏 (seguindo 王輝,《古文字通假字典》, p.531). Sobre a leitura 體 de 張政烺: "《〈六十四卦〉校勘記》說誤，不可從" ("a explicação do 校勘記 está errada"). O sentido seria o do 玉篇: 胏 = "carne seca com osso".
+* [[Hou Naifeng 2009]] (pp.176-178): transcreve a mesma forma. No 案: tem 豊 como som, e 胏 tem 𠂔; 豊 e 𠂔 tinham a mesma rima (脂部).
 
 ## Interpretações
 * (Zhang Zhenglang) O caractere é composto de 玉 com o som de 豊, e seria um empréstimo para 體 ("partes do corpo" de um animal sacrificado, como espinha, costelas, ombro: 《周禮·內饔》, "辨體名肉物"). 乾體 e 乾胏 teriam sentido próximo.

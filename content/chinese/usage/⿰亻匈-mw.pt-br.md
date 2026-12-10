@@ -37,9 +37,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.5 do PDF].
+* [[Hou Naifeng 2009]] (pp.334-335): transcreve a mesma forma (大蹇⿰亻匈來). Cita 李零 (2006): o caractere de Mawangdui tem 人 e 匈 (som), e o recebido 朋 troca-se com o 不 de Xangai; e 何琳儀 (2006): ⿰亻匈 seria 倗 mal escrito. No 案, Hou aceita (「可信」) e compara a forma com o 朋 de 西南得朋 na mesma seda: 「朋和匈很有可能字形訛混」 ("朋 e 匈 podem muito bem ter sido confundidos pela forma"); o 讀本 (季旭昇) concorda.
 
 ## Interpretações
 * (Zhang Zhenglang) Usado por 朋, pelo som.
 * (Jicheng, 何琳儀) Erro de escrita por 倗 = 朋.
 * ([[CUHK Lexis]]) Nos bronzes, o 倗 "amigo" é às vezes escrito com 勹 (uma pessoa curvada) envolvendo os fios de conchas: o 勹 de 匈 pode vir daí, e o 凶 de dentro seria o 朋 deformado. Isso apoia a leitura de 何琳儀 e do Jicheng.
 * *(Interpretação nossa, a verificar)* 匈 é o peito (胸). Se o copista escreveu mesmo "a pessoa e o peito", o desenho seria o companheiro de peito, o amigo próximo; mas o mais provável, pelo que mostram 何琳儀 e o Jicheng, é um 朋 mal desenhado, com os dois "colares de conchas" de 朋 virando o 凶 dentro de 勹.
+* (何琳儀, aceito por [[Hou Naifeng 2009]]) ⿰亻匈 é 倗 ("companheiro", = 朋) mal escrito: na seda, 朋 e 匈 se parecem.
