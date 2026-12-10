@@ -2092,3 +2092,15 @@ c: {周主亡玉簪，令吏求之，三日不能得也 @韓 內儲說上七術}
 
 ## 莧
 c: {葉下於𩏴，𩏴下於莧，莧下於蒲 @管 第58篇地員}: a ordem das plantas, da terra mais alta para a mais úmida: "o 葉 fica abaixo do 𩏴, o 𩏴 abaixo do 莧, o 莧 abaixo do 蒲 (a taboa)".
+
+## 桷
+b: {松桷有梴 @詩 商頌 殷武}: o templo de 殷: "os caibros de pinho são longos" (as madeiras cortadas no monte 景山); {刻桓宮桷 @左 莊公}: "entalharam os caibros do templo de 桓" (o duque 莊 de 魯; o 左傳 diz que era "contra os ritos").
+c: {天子之桷，斲之礱之，加密石焉 @穀 莊公}: "os caibros do Filho do Céu são talhados, polidos e ainda passados na pedra fina" (os dos senhores só talhados e polidos; os dos oficiais só talhados).
+
+## 樽
+b: {樽以魯壺 @左 昭公}: no banquete do rei de Zhou para o enviado de 晉, "o jarro de vinho foi o vaso de 魯" (e o rei pergunta por que 晉 não lhe deu presentes).
+c: {今子有五石之瓠，何不慮以爲大樽，而浮乎江湖 @莊 逍遙遊}: 莊子 a 惠子: "você tem uma cabaça de cinco 石: por que não pensou em fazer dela um grande 樽 (uma boia) e flutuar pelos rios e lagos?"; {百年之木，破爲犧樽 @莊 天地}: "uma árvore de cem anos é cortada e vira um jarro de sacrifício" (pintado de azul e amarelo; as sobras ficam na vala).
+
+## 斗
+a: {維北有斗，不可以挹酒漿 @詩 小雅 大東}: "ao norte há a Concha (a Ursa Maior), mas não serve para tirar vinho"; {酌以大斗，以祈黃耇 @詩 大雅 行葦}: "servem (o vinho) com a concha grande, pedindo vida longa".
+b: {斗筲之人，何足算也 @論 子路}: 孔子 sobre os governantes do seu tempo: "gente de 斗 e de cesto (de pouca medida): nem vale a pena contar".

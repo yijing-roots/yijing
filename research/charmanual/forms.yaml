@@ -451,3 +451,8 @@
 衢: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['184_7_0', '汗簡, dinastia Song']]}}
 簪: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 莧: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+桷: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {角: {jiaguwen: [0, 1], jinwen: [1], chuwenzi: [0], qinwenzi: [0]}}}
+樽: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {尊: {jiaguwen: [0, 5], jinwen: [0, 9], chuwenzi: [0], qinwenzi: [0]}}}
+鼫: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {鼠: {jiaguwen: [0, 1], jinwen: [], chuwenzi: [0], qinwenzi: [1]}}}
+斗: {jiaguwen: [0, 2, 7], jinwen: [0, 3], chuwenzi: [], qinwenzi: [0]}
+蔀: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {部: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}}}
