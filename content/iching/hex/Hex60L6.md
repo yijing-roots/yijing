@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 尚六枯節貞凶[[悔-mw]]亡
     sh: …
     xp: 上六…
+    dh: 上六苦節貞凶悔亡
 tuanzhuan: # commentary
   sources:
     re: |

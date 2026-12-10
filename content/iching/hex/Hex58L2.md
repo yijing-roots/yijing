@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 九二蜉吉[[悔-mw]]亡乚
     sh: …
     xp: 九二孚兌吉悔…
+    dh: 九二孚兌吉悔亡
 variants:
   - s: jk
     e: "古本"

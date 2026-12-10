@@ -9,6 +9,7 @@ zhouyi: # judgement
       六三：來兌，凶。
     mw: 九三來奪兇乚
     sh: …
+    dh: 六三來兌凶
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,14 +10,8 @@ zhouyi: # judgement
     fu: …密雲不雨自我西…
     mw: 六五密雲不雨自我西茭公射取皮在穴乚
     sh: …取皮才坹
+    dh: 六五蜜雲不雨自我西郊公弋取彼在穴
 variants:
-  - s: yin
-    e: "敦煌 伯3872B"
-    et: "manuscrito de Dunhuang P.3872B (伯3872B)"
-    d: "manuscrito Tang (séc. VII-X)"
-    r: "密"
-    v: "蜜"
-    p: "[[Wang Huaping 2020]] p.430"
   - s: mw-ezw
     r: "郊"
     v: "茭"

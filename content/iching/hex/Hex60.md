@@ -22,6 +22,7 @@ zhouyi: # judgement
       節：亨。苦節，不可貞。
     mw: 節亨枯節不可貞乚
     sh: …
+    dh: ䷻節亨苦節不可貞
 tuanzhuan: # commentary
   sources:
     re: |

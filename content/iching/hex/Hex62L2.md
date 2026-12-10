@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 六二過亓祖愚亓比不及亓君愚亓僕无咎乚
     sh: …
     xp: …其祖遇其妣不及其君遇其臣无咎
+    dh: 六二過其祖遇其妣不及其君遇其臣无咎
 tuanzhuan: # commentary
   sources:
     re: |

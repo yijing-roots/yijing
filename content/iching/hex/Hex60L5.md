@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: …吉往得尚乚
     sh: …
     xp: …節吉往有尚
+    dh: 九五甘節吉往有尚
 tuanzhuan: # commentary
   sources:
     re: |

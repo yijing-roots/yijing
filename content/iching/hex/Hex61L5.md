@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 九五有復論如无咎乚
     sh: …
     xp: …孿…
+    dh: 九五有孚攣如无咎
 tuanzhuan: # commentary
   sources:
     re: |

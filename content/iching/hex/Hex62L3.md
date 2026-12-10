@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 九三弗過仿之從或臧之凶乚
     sh: …
     xp: 九三弗…
+    dh: 九三弗過防之從或戕之凶
 tuanzhuan: # commentary
   sources:
     re: |

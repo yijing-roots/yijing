@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …我有好爵吾與…
     mw: 九二鳴鶴在陰亓子和之…好爵吾…羸�
     sh: …
+    dh: 九二鳴鶴在陰其子和之我有好爵吾與爾靡之
 variants:
   - s: mw-xc
     r: "爾"

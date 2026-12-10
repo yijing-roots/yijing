@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 六三不節若乚則…无咎乚
     sh: …
     xp: 六三不節若則嗟若无咎
+    dh: 六三不節若則嗟若无咎
 variants:
   - s: jj
     r: "嗟"

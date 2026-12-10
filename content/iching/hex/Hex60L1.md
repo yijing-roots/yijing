@@ -9,6 +9,7 @@ zhouyi: # judgement
       初九：不出戶庭，无咎。
     mw: 初九不出戶牖无咎乚
     sh: …
+    dh: 初九不出戶庭无咎
 variants:
   - s: mw-xc
     r: "庭"

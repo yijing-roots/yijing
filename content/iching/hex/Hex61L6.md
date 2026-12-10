@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: ・上九翰音…
     mw: 尚九騿音登于天貞凶
     sh: …
+    dh: 上九翰音登于天貞凶
 tuanzhuan: # commentary
   sources:
     re: |

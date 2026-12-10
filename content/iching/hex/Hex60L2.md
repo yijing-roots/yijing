@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 九二不出門廷凶乚
     sh: …
     xp: …出門庭凶
+    dh: 九二不出門庭凶
 variants:
   - s: jk
     e: "古本"

@@ -9,6 +9,7 @@ zhouyi: # judgement
       上六：引兌。
     mw: 尚六景奪
     sh: …
+    dh: 上六引兌
 tuanzhuan: # commentary
   sources:
     re: |

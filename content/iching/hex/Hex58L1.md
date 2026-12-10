@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 初九休奪吉乚
     sh: …
     xp: …吉
+    dh: 初九和兌吉
 tuanzhuan: # commentary
   sources:
     re: |

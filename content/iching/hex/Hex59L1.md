@@ -10,14 +10,8 @@ zhouyi: # judgement
     mw: 初六撜馬吉[[悔-mw]]亡
     sh: 初六[[⿰升攵-sh]]馬藏吉[[𢘓-sh]]亡
     xp: …馬壯吉
+    dh: 初六拯馬壯�
 variants:
-  - s: yin
-    e: "敦煌 伯2619"
-    et: "manuscrito de Dunhuang P.2619 (伯2619)"
-    d: "manuscrito Tang (séc. VII-X)"
-    r: "用拯馬壯"
-    v: "拯馬壯"
-    p: "[[Wang Huaping 2020]] p.410"
   - s: jd
     e: "子夏"
     et: "Zixia zhuan (子夏)"

@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 六四月既朢馬必亡无咎乚
     sh: …
     xp: 六四月幾…咎
+    dh: 六四月幾望馬匹亡无咎
 variants:
   - s: jd
     e: "京"

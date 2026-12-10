@@ -9,6 +9,7 @@ zhouyi: # judgement
       九三：高宗伐鬼方，三年克之，小人勿用。
     mw: …高宗伐鬼…年克之小人勿用
     sh: …勿用
+    dh: 九三高宗伐鬼方三年克之小人勿用
 tuanzhuan: # commentary
   sources:
     re: |

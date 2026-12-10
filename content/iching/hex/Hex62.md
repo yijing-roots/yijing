@@ -26,6 +26,7 @@ zhouyi: # judgement
     mw: 少過亨利貞可小事不可大事翡鳥遺之音不宜上宜下泰吉乚
     sh: …
     xp: …過亨…
+    dh: ䷽小過亨利貞可小事不可大事飛鳥遺之音不宜上宜下大吉
 tuanzhuan: # commentary
   sources:
     re: |

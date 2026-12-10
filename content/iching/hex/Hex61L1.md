@@ -10,14 +10,7 @@ zhouyi: # judgement
     fu: ・初九吳…
     mw: 初九杅吉有它不寧乚
     sh: …
-variants:
-  - s: yin
-    e: "敦煌 伯2619"
-    et: "manuscrito de Dunhuang P.2619 (伯2619)"
-    d: "manuscrito Tang (séc. VII-X)"
-    r: "它"
-    v: "他"
-    p: "[[Wang Huaping 2020]] p.420"
+    dh: 初九虞吉有他不燕
 tuanzhuan: # commentary
   sources:
     re: |

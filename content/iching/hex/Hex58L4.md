@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 九四章奪未寧�疾有喜乚
     sh: …
     xp: …疾有憙
+    dh: 九四商兌未寧介疾有喜
 tuanzhuan: # commentary
   sources:
     re: |

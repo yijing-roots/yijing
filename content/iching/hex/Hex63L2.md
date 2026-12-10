@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 六二婦亡亓發勿遂七日得
     sh: …
     xp: …逐七日得
+    dh: 六二婦喪其茀勿逐七日得
 variants:
   - s: jj
     r: "茀"
