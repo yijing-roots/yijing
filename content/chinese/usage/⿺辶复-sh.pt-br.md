@@ -15,7 +15,14 @@ O Manuscrito de Xangai escreve 復 ("voltar") com 辶 (andar) em volta de 复, e
 [[Shangbo III]] \[p.21 do PDF, tira 5, 4º pedaço, no [[Hex06L4]], após 不克訟]
 :::
 
+![Manuscrito, Hex53L3](/chinese/pict/⿺辶复-sh-original-3.png)
+
+::: figcaption
+[[Shangbo III]] \[p.66 do PDF, tira 50, 6º pedaço, no [[Hex53L3]], em 夫征不復]
+:::
+
 ## Fatos
+* No [[Hex53L3]] (texto recebido 夫征不復) a nossa transcrição tinha 遉 (辶 com 貞) até 2026-12-10. A foto (tira 50) tem a mesma forma das outras ocorrências (a parte de cima de 复 e o pé 夂, não 貞), e os editores imprimem ali 辶 com 复, como aqui; [[Unearthing the Changes]] também. Foi corrigido para esta página.
 * Os editores do [[Shangbo III]] imprimem o caractere assim e leem 復:
 
   ![Transcrito](/chinese/pict/⿺辶复-sh-transcr-wbg.png) — [[Shangbo III]]

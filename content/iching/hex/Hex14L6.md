@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：自天祐之，吉无不利。
     mw: 尚九自天右之吉无不利
-    sh: 上九自天右之吉亡不[[𥝢-sh]][[sh-solid-red]]
+    sh: 上九自天右之吉亡不[[𥝢-sh]][[sh-solid-black]]
 variants:
   - s: mw-xc
     r: "祐"

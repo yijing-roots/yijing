@@ -80,8 +80,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 㥁 → 悳
 * [[Hex06L4]]
     * Shaughnessy: 九四不克訟即令愈安貞吉
-    * Nosso: 九四不克訟[[⿺辶复-sh]]即命愈安貞吉
-    * Diferenças:  → [[⿺辶复-sh]]; 令 → 命
+    * Nosso: 九四不克訟[[⿺辶复-sh]]即[[令-sh]]愈安貞吉
+    * Diferenças:  → [[⿺辶复-sh]]
 * [[Hex06L5]]
     * Shaughnessy: 九五訟元吉
     * Nosso: 九五訟元吉
@@ -173,8 +173,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 厥 → 氒; 如愇如 → 女[[𭞈-sh]]女
 * [[Hex14L6]]
     * Shaughnessy: 上九自天右之吉亡不𥝢
-    * Nosso: 上九自天右之吉亡不[[𥝢-sh]][[sh-solid-red]]
-    * Diferenças: — → [[sh-solid-red]]
+    * Nosso: 上九自天右之吉亡不[[𥝢-sh]][[sh-solid-black]]
+    * Diferenças: — → [[sh-solid-black]]
 
 ## [[Hex15]]
 
@@ -358,8 +358,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: [[unk-char-zhu]] → [[⿱竺土-sh]]
 * [[Hex26]] (texto)
     * Shaughnessy: 大[[sh-solid-black]]𥝢貞不[[⿱⺈豕-sh]]而飤吉𥝢涉大川
-    * Nosso: 大[[⿱竺土-sh]][[sh-solid-black]][[𥝢-sh]]貞不豙而飤吉[[𥝢-sh]]涉大川
-    * Diferenças: [[⿱⺈豕-sh]] → 豙
+    * Nosso: 大[[⿱竺土-sh]][[sh-solid-black]][[𥝢-sh]]貞不[[⿱⺈豕-sh]]而飤吉[[𥝢-sh]]涉大川
+    * Sem diferenças.
 * [[Hex26L1]]
     * Shaughnessy: 初九又[[⿰石⿱萬土-sh]]𥝢已
     * Nosso: 初九又[[⿰石⿱萬土-sh]][[𥝢-sh]]巳
@@ -568,8 +568,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex39]] (texto)
     * Shaughnessy: 訐[[sh-outer-red]]𥝢西南不𥝢東北𥝢見大人
-    * Nosso: 訐[[sh-outer-black]][[𥝢-sh]]西南不[[𥝢-sh]]東北[[𥝢-sh]]見大人
-    * Diferenças: [[sh-outer-red]] → [[sh-outer-black]]
+    * Nosso: 訐[[sh-outer-red]][[𥝢-sh]]西南不[[𥝢-sh]]東北[[𥝢-sh]]見大人
+    * Sem diferenças.
 * [[Hex39L1]]
     * Shaughnessy: 初六[[𨓏-sh]]訐[[⿱來土-sh]]譽
     * Nosso: 初六[[𨓏-sh]]訐[[⿱來土-sh]]譽
@@ -592,8 +592,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex39L6]]
     * Shaughnessy: 上六[[𨓏-sh]]訐[[⿱來土-sh]]碩吉𥝢見大人[[sh-outer-red]]
-    * Nosso: 上六[[𨓏-sh]]訐[[⿱來土-sh]]碩吉[[𥝢-sh]]見大人[[sh-outer-black]]
-    * Diferenças: [[sh-outer-red]] → [[sh-outer-black]]
+    * Nosso: 上六[[𨓏-sh]]訐[[⿱來土-sh]]碩吉[[𥝢-sh]]見大人[[sh-outer-red]]
+    * Sem diferenças.
 
 ## [[Hex40]]
 
@@ -603,8 +603,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex40]] (texto)
     * Shaughnessy: 繲[[sh-outer-red]]𥝢西南亡所[[𨓏-sh]]其[[⿱來土-sh]][[⿺辶复-sh]]吉又卣[[𨓏-sh]]𠈇吉
-    * Nosso: 繲[[sh-outer-black]][[𥝢-sh]]西南亡所[[𨓏-sh]]丌[[⿱來土-sh]][[⿺辶复-sh]]吉又卣[[𨓏-sh]][[𠈇-sh]]吉
-    * Diferenças: [[sh-outer-red]] → [[sh-outer-black]]; 其 → 丌
+    * Nosso: 繲[[sh-outer-red]][[𥝢-sh]]西南亡所[[𨓏-sh]]丌[[⿱來土-sh]][[⿺辶复-sh]]吉又卣[[𨓏-sh]][[𠈇-sh]]吉
+    * Diferenças: 其 → 丌
 * [[Hex40L1]]
     * Shaughnessy: 初六亡咎
     * Nosso: 初六亡咎
@@ -615,8 +615,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 蒦 → [[⿱隹𠬪-sh]]; 𠭁 → [[⿱目又-sh]]
 * [[Hex40L3]]
     * Shaughnessy: 六晶[[⿰亻⿱不貝-sh]][[⿸虍⿱目夂-sh]]𨍱至[[⿱宀⿺元戈-sh]]至
-    * Nosso: 六晶[[⿰亻⿱不貝-sh]][[⿸虍⿱目夂-sh]]輮至[[⿱宀⿺元戈-sh]]至
-    * Diferenças: 𨍱 → 輮
+    * Nosso: 六晶[[⿰亻⿱不貝-sh]][[⿸虍⿱目夂-sh]][[𨍱-sh]]至[[⿱宀⿺元戈-sh]]至
+    * Sem diferenças.
 * [[Hex40L4]]
     * Shaughnessy: 九四繲其拇
     * Nosso: 九四繲丌拇…
@@ -730,8 +730,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex48L2]]
     * Shaughnessy: 九二汬浴矤[[⿰豕丰-sh]]隹襒縷
-    * Nosso: 九二汬浴矤[[⿰豕丰-sh]]佳䘷縷
-    * Diferenças: 隹襒 → 佳䘷
+    * Nosso: 九二汬浴矤[[⿰豕丰-sh]][[隹-sh]]䘷縷
+    * Diferenças: 襒 → 䘷
 * [[Hex48L3]]
     * Shaughnessy: 九晶汬朻不飤為我心可以汲王明並受其福
     * Nosso: 九晶汬朻不飤為我心㥶可㠯汲王明並受丌福
@@ -819,16 +819,16 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex53L1]]
     * Shaughnessy: 初六䲨漸于少子礪有言不冬
-    * Nosso: 初六鳿漸于[[⿲𠂤水𠂤-sh]]少子[[𥖣-sh]]又言不冬
-    * Diferenças: 䲨 → 鳿;  → [[⿲𠂤水𠂤-sh]]; 礪有 → [[𥖣-sh]]又
+    * Nosso: 初六[[䲨-sh]]漸于[[⿲𠂤水𠂤-sh]]少子[[𥖣-sh]]又言不冬
+    * Diferenças:  → [[⿲𠂤水𠂤-sh]]; 礪有 → [[𥖣-sh]]又
 * [[Hex53L2]]
     * Shaughnessy: 六二䲨漸于[[𡋴-sh]]酓飤吉
-    * Nosso: 六二鳿漸于[[𡋴-sh]]酓飤[[⿱侃䖵-sh]]＝吉
-    * Diferenças: 䲨 → 鳿;  → ＝
+    * Nosso: 六二[[䲨-sh]]漸于[[𡋴-sh]]酓飤[[⿱侃䖵-sh]]＝吉
+    * Diferenças:  → ＝
 * [[Hex53L3]]
     * Shaughnessy: 九晶䲨漸于陸夫征不[[⿺辶复-sh]]婦孕而
-    * Nosso: 九晶鳿漸于陸夫征不遉婦孕而…
-    * Diferenças: 䲨 → 鳿; [[⿺辶复-sh]] → 遉; — → …
+    * Nosso: 九晶[[䲨-sh]]漸于陸夫征不[[⿺辶复-sh]]婦孕而…
+    * Diferenças: — → …
 
 ## [[Hex55]]
 
@@ -896,8 +896,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças:  → [[⿰升攵-sh]]
 * [[Hex59L2]]
     * Shaughnessy: 九二[[⿰睿爰-sh]]走其凥𢘓亡
-    * Nosso: 九二[[⿰睿爰-sh]]走丌尻[[𢘓-sh]]亡
-    * Diferenças: 其凥 → 丌尻
+    * Nosso: 九二[[⿰睿爰-sh]]走丌凥[[𢘓-sh]]亡
+    * Diferenças: 其 → 丌
 * [[Hex59L3]]
     * Shaughnessy: 六晶[[⿰睿爰-sh]]其躳亡咎
     * Nosso: 六晶[[⿰睿爰-sh]]丌躳亡咎
@@ -908,8 +908,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 其群 → 丌羣; 其 → 丌
 * [[Hex59L5]]
     * Shaughnessy: 九五[[⿰睿爰-sh]]其大[[𫊝-sh]][[⿰睿爰-sh]]其凥亡咎
-    * Nosso: 九五[[⿰睿爰-sh]]丌大[[𫊝-sh]][[⿰睿爰-sh]]丌尻亡咎
-    * Diferenças: 其 → 丌; 其凥 → 丌尻
+    * Nosso: 九五[[⿰睿爰-sh]]丌大[[𫊝-sh]][[⿰睿爰-sh]]丌凥亡咎
+    * Diferenças: 其 → 丌; 其 → 丌
 * [[Hex59L6]]
     * Shaughnessy: 上九[[⿰睿爰-sh]]其血㰦易出[[sh-solid-red-inner-black]]
     * Nosso: 上九[[⿰睿爰-sh]]丌血[[㰦-sh]]易出[[sh-solid-red-inner-black]]

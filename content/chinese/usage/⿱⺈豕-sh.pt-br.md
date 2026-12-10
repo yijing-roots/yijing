@@ -9,6 +9,12 @@ No [[Hex55L6]] (蔀其家, "cobre a sua casa"), onde o texto recebido e o Manusc
 [[Shangbo III]] \[p.68 do PDF, tira 52, 1º pedaço, no [[Hex55L6]], após 坿丌]
 :::
 
+![Manuscrito, Hex26](/chinese/pict/⿱⺈豕-sh-original-2.png)
+
+::: figcaption
+[[Shangbo III]] \[p.38 do PDF, tira 22, 1º pedaço, no [[Hex26]], após 貞不]
+:::
+
 ## Fatos
 * Os editores do [[Shangbo III]] imprimem esta forma e a leem como 家 ([[Shangbo III]], p.211 do PDF):
 
@@ -18,7 +24,8 @@ No [[Hex55L6]] (蔀其家, "cobre a sua casa"), onde o texto recebido e o Manusc
     * ⺈: um traço em ângulo, no lugar onde o 家 comum tem 宀 (o teto). Os editores e o [[Shangbo Duben III]] dizem só que é a forma de 家 própria de Chu.
     * 豕: o porco, de lado, com a barriga, as patas e o rabo.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA55 ([[]]).
-* O nome ⿱⺈豕 só descreve a forma impressa; não a encontramos no Unicode.
+* O Unicode tem esta forma: é o caractere 豙 (U+8C59, ⺈ sobre 豕), que os editores imprimem no [[Hex26]] (veja abaixo). A fonte do site não o tem, por isso a página usa uma imagem; o nome ⿱⺈豕 foi mantido.
+* Também no [[Hex26]] (texto recebido 不家食), por 家: 不⿱⺈豕而飤 ([[Shangbo III]], p.38 do PDF, tira 22, 1º pedaço). A foto tem a mesma forma do [[Hex55L6]]; os editores imprimem 豙. Até 2026-12-10 a nossa transcrição tinha ali 豙 sem link; agora liga a esta página (a mesma forma, a mesma leitura). A foto está no alto da página.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
