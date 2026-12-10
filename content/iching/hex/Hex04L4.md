@@ -8,7 +8,8 @@ zhouyi: # judgement
     re: |
       六四：困蒙，吝。
     mw: …蒙閵
-    sh: 六四困尨吝
+    sh: |
+      六四困[[尨-sh]]吝
     xp: …蒙吝
 variants:
   - s: jk
