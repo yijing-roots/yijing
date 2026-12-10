@@ -295,3 +295,7 @@
 或: {jiaguwen: [], jinwen: [0, 6, 12, 23], chuwenzi: [0, 4], qinwenzi: [0]}
 則: {jiaguwen: [], jinwen: [0, 7, 9, 23], chuwenzi: [0, 5], qinwenzi: [0]}
 斯: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [0, 6], qinwenzi: []}
+剛: {jiaguwen: [0, 2], jinwen: [0, 1], chuwenzi: [0, 2], qinwenzi: [0]}
+柔: {jiaguwen: [], jinwen: [], chuwenzi: [0, 2], qinwenzi: [0]}
+健: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+順: {jiaguwen: [0], jinwen: [0, 1, 3], chuwenzi: [0], qinwenzi: [0]}

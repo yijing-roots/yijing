@@ -1546,3 +1546,20 @@ c: {不直則道不見，我且直之 @孟 滕文公上}: "se não se fala direi
 ## 斯
 a: {於萬斯年，受天之祜 @詩 大雅 下武}: "por dez mil anos (斯, partícula) receber a bênção do céu"; {弓矢斯張，干戈戚揚 @詩 大雅 公劉}: "os arcos e flechas então (斯) se estendem, os escudos e lanças se erguem".
 b: {墓門有棘，斧以斯之 @詩 國風 墓門}: "na porta do túmulo há espinheiros: com o machado se racham (斯)" (o verso que o 說文 cita); {子在川上曰：逝者如斯夫 @論 子罕}: 孔子 na beira do rio: "o que passa é assim (如斯), como isto".
+
+## 剛
+a: {人亦有言：柔則茹之，剛則吐之 @詩 大雅 烝民}: "diz o povo: o mole, engole-se; o duro, cospe-se" (mas 仲山甫 não engole o mole nem cospe o duro); {采薇采薇，薇亦剛止 @詩 小雅 采薇}: "colho a ervilhaca, colho a ervilhaca: a ervilhaca já endureceu" (o tempo passa longe de casa); {旅力方剛，經營四方 @詩 小雅 北山}: "as forças ainda são firmes (剛), para cuidar dos quatro cantos".
+b: {一曰正直，二曰剛克，三曰柔克 @書 洪範}: as três virtudes: "a primeira, o reto e direito (正直); a segunda, vencer pela firmeza (剛克); a terceira, vencer pela brandura (柔克)"; {不競不絿，不剛不柔 @詩 商頌 長發}: sobre 湯: "não disputava, não se apressava; nem duro, nem mole".
+c: {寬而栗，柔而立，愿而恭，亂而敬，擾而毅，直而溫，簡而廉，剛而塞，彊而義 @書 皐陶謨}: as nove virtudes de 皋陶: "largo e firme, brando e de pé…, reto e afável…, duro e cheio (剛而塞), forte e justo": cada qualidade com o seu contrário.
+
+## 柔
+a: {荏染柔木，君子樹之 @詩 小雅 巧言}: "a árvore flexível (柔木), macia, o senhor a planta"; {柔遠能邇，以定我王 @詩 大雅 民勞}: "abrandar os de longe, tratar bem os de perto, para firmar o nosso rei"; {維仲山甫，柔亦不茹，剛亦不吐 @詩 大雅 烝民}: "仲山甫: o mole, não o engole; o duro, não o cospe".
+b: {一曰正直，二曰剛克，三曰柔克 @書 洪範}: "a terceira (virtude): vencer pela brandura (柔克)"; {柔而不屈，彊而不剛 @國 越語下}: "brando sem se dobrar, forte sem ser duro".
+
+## 健
+c: {無取健，無取詌，無取口啍。健，貪也 @荀 哀公篇}: 孔子 sobre quem escolher: "não escolhais o 健 (o forte), nem o 詌, nem o de boca solta: o 健 é o cobiçoso" (aqui 健 tem um sentido ruim).
+d: {貴壯健，賤老弱 @史 卷110}: sobre os 匈奴: "honram os fortes (壯健) e desprezam os velhos e fracos".
+
+## 順
+a: {不識不知，順帝之則 @詩 大雅 皇矣}: o Senhor do Alto ao rei 文: "sem saber, sem conhecer, segue a regra do Senhor"; {篤公劉，于胥斯原，既庶既繁，既順迺宣 @詩 大雅 公劉}: no lugar da nova terra: "o povo já é numeroso, já está em ordem (順) e à vontade".
+b: {知子之順之，雜佩以問之 @詩 國風 女曰鷄鳴}: "sei que és atencioso (順) com eles (os amigos), e te dou as pedras do meu cinto para lhes dar"; {名不正，則言不順 @論 子路}: "se os nomes não estão certos, as palavras não seguem (順)".
