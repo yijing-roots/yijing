@@ -37,6 +37,12 @@ Imagens do [[Zi Tools]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
 * Para comparar com a parte direita da seda:
     * 尼 (a parte de 泥), tiras de Han (張家山): ![tiras de Han](/chinese/pict/hist/尼-239_1_0-wbg.png) — [[Zi Tools]] 239_1_0.
     * 尺 (a leitura de [[Hou Naifeng 2009]]), tiras de Han (張家山): ![tiras de Han](/chinese/pict/hist/尺-239_6_0-wbg.png) — [[Zi Tools]] 239_6_0.
+* Em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]; os números são as linhas das fotos desses textos:
+    * 斤, 老子 A, linha 73: ![seda de Mawangdui](/chinese/pict/hist/斤-wgy-p288-wbg.png) — [[Wang Guiyuan 1999]] p.288. Um traço vertical, com dois traços curtos à esquerda e um traço que o atravessa.
+    * 所 (com 斤 à direita), 老子 A, linha 261: ![seda de Mawangdui](/chinese/pict/hist/所-wgy-p288-wbg.png) — [[Wang Guiyuan 1999]] p.288.
+    * 尺, 老子 A, linha 72, e 老子 B, linha 5上: ![seda de Mawangdui](/chinese/pict/hist/尺-wgy-p222a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/尺-wgy-p222b-wbg.png) — [[Wang Guiyuan 1999]] p.222. Em cima um gancho aberto; embaixo um traço longo que desce para a direita.
+    * 尸, 老子 A, linha 184: ![seda de Mawangdui](/chinese/pict/hist/尸-wgy-p222-wbg.png) — [[Wang Guiyuan 1999]] p.222.
+    * 尼, 泥 e 沂 não estão na tabela.
 
 ### Na literatura
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 1 (p.69 do livro; escrita à mão; nossa leitura): o texto que o [[Jicheng III]] cita (acima). Na folha, ele tinha escrito 沂 e corrigiu para 泥, nas duas vezes. Uma passagem acrescentada na margem compara o 湯 que a seda escreve por 惕 no [[Hex09L4]] e parece dizer que 沂 seria uma variante de 湯; a letra é difícil e não temos certeza dessa leitura.
@@ -45,6 +51,7 @@ Imagens do [[Zi Tools]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
 * [[Ding Sixin 2011]], p.191: imprime 夕泥若 no texto da seda e diz que o 二三子問 e o 衷 citam 沂. Segue 張政烺: 泥 (som 泥紐脂部) e 惕 (透紐錫部) têm sons próximos; 沂 (疑紐微部) também se lê 泥, pelo som.
 * [[Hou Naifeng 2009]], pp.9-10 (o seu 案): na foto, o caractere não parece danificado. O 二三子問 escreve o 惕 desta frase com a mesma forma do 泥 de 辰遂泥 ([[Hex51L4]]), que o texto recebido confirma; por isso os editores leem 泥, com bom fundamento. 于豪亮 (《文物》 1984, n.3) transcreveu 沂 o caractere do 二三子問, e 鄧球柏 e 廖名春, seguindo-o, transcrevem 沂 também este; o 《馬王堆簡帛文字編》 de 陳松長 (2001) põe sob 沂 a forma do 二三子問 e a do [[Hex51L4]]. Hou prefere 泥, porque 沂 fica longe de 惕 no som, e a parte direita não se parece com o 斤 comum da seda. Mas, se a forma está mesmo assim (sem erro nem dano), propõe ler ⿰氵尺 (沢): 尺 (透紐鐸部) tem o mesmo som inicial de 惕 (透紐錫部), mais perto que 泥, e as formas de 尺 na seda se parecem com a parte direita. Se o canto de baixo estiver danificado, lê 泥.
 * [[Zhao Jianwei 2000]], p.10: transcreve a forma da seda como 氵 ao lado de 𡰥 (尸 com 二), e diz que 𡰥 é uma forma abreviada do antigo 夷 (o 顏師古 do 漢書: "𡰥，古夷字"), com o mesmo som de 易, a parte fonética de 惕; por isso a seda o empresta por 惕.
+* [[Wang Guiyuan 1999]] (pp.222, 288): a tabela das formas de quatro outros textos de seda de Mawangdui (não do Zhouyi) tem 斤, 所, 尺 e 尸 (veja as formas acima), mas não 尼, 泥 nem 沂. O livro não fala deste caractere.
 
 ## Interpretações
 * (張政烺, [[Jicheng III]], [[Ding Sixin 2011]]) A seda escreve 泥, numa forma parecida com 沂 (ou trocada com 沂), e 泥 está pelo 惕 do texto recebido, pelo som.
@@ -52,3 +59,4 @@ Imagens do [[Zi Tools]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
 * ([[Zhao Jianwei 2000]]) ⿰氵𡰥, com o som de 夷 / 易, emprestado por 惕.
 * (于豪亮, 鄧球柏, 廖名春) 沂, como está escrito.
 * *(Interpretação nossa, a verificar)* Se a palavra da seda é mesmo 泥, "a lama", a frase pode ser lida como está: o nobre passa o dia inteiro em 鍵鍵, e à tarde fica "como na lama", atolado, parado. É o mesmo caractere do [[Hex05L3]] (esperar na lama) e do [[Hex51L4]] (o trovão, e depois a lama). O 《詩經》 junta o declínio e a lama: "式微式微，胡不歸？… 胡為乎泥中？" ("declina, declina: por que não voltas? … por que estás na lama?", 式微; o 式微 é muitas vezes entendido como o cair do dia, leitura citada de memória, a conferir); e o 論語 usa 泥 por "ficar preso": "致遠恐泥" ("indo longe, receia ficar atolado", 子張). O 惕 ("cautela") do texto recebido seria então uma outra leitura do mesmo som.
+* *(Comparação com a foto, interpretação nossa, a verificar)* Comparada com as formas de [[Wang Guiyuan 1999]]: a parte direita da seda tem um traço em cima e um traço que desce do lado esquerdo e se abre para a direita. Não se vê o traço vertical do lado direito, com os dois traços curtos à esquerda, que o 斤 tem nas outras sedas (斤 e 所, no 老子 A). A forma lembra mais o 尺 e o 尸 dessas sedas. Isso favorece uma parte direita 尺 ou 尼 (尸 com 匕, como em 泥), e não 斤. Mas a foto é uma retícula pequena, o Zhouyi foi copiado por outro escriba, e a tabela não tem nenhum 尼 para comparar.

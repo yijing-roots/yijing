@@ -36,14 +36,20 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 股:
     * Tiras de bambu de Han (張家山, túmulo de c. 186 AEC), 月 com 殳 (几 sobre 又): ![tiras de Han](/chinese/pict/hist/股-112_4_0-wbg.png) — [[Zi Tools]] 112_4_0.
 * Segundo o [[CUHK Lexis]], 服 é a forma tardia de 𠬝 ("submeter, subjugar": a mão sobre uma pessoa ajoelhada), com 凡 acrescentado; nos bronzes o 凡 virou 舟, e nas tiras e na seda de Qin e Han 服 ainda é escrito com 舟, que depois virou 月. 說文: "服，用也 … 从舟𠬝聲".
+* Em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]; os números são as linhas das fotos desses textos:
+    * 服, 戰國縱橫家書, linhas 233 e 219: ![seda de Mawangdui](/chinese/pict/hist/服-wgy-p223a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/服-wgy-p223b-wbg.png) — [[Wang Guiyuan 1999]] p.223. 月 e, à direita, 卩 (um gancho, com o traço da esquerda descendo longo) sobre 又.
+    * 殳, em 役 (老子 A, linha 317) e 殺 (春秋事語, linha 82): ![seda de Mawangdui](/chinese/pict/hist/役-wgy-p148-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/殺-wgy-p148-wbg.png) — [[Wang Guiyuan 1999]] p.148. O 几 de cima é um gancho pequeno, às vezes fechado, apoiado sobre o 又.
+    * 股, 戰國縱橫家書, linha 275 (a única forma de 股 na tabela): ![seda de Mawangdui](/chinese/pict/hist/股-wgy-p161-wbg.png) — [[Wang Guiyuan 1999]] p.161.
 
 ### Na literatura
 * [[Ding Sixin 2011]], p.406: "股，《〈六十四卦〉校勘記》云：帛書誤。何琳儀說：帛本股疑服之形訛，……拇、服、脢聲母同屬邦組，韻母同屬之部。何說可從。股即服字之譌，服、拇均通脢" — cita 何琳儀 (〈帛書《周易》校記〉, 《周易研究》 2007, n.1, p.4): **o 股 da seda seria uma deformação de 服**; 拇 (Xangai), 服 e 脢 tinham iniciais e rimas iguais. 丁四新 concorda: 股 é 服 escrito errado, e 服 e 拇 se leem 脢.
 * [[Hou Naifeng 2009]] (pp.279-281): transcreve 股 (欽亓股). Cita 何琳儀 (2006): 股 seria um erro de forma por 服 (文字編 pp.160, 359). No 案: a leitura de 廖名春 (股 = 脫) é forçada; 服 é possível pela forma, mas 欽其服 quase não faz sentido; a de 張立文 (股 = corrupção de 脢) é 「極有可能」 ("muito provável"); 趙平安 (〈關於夃的形義來源〉, 簡帛網, 2007-01-23): 夃 é o 股 original, e o ⿰氵夃 de Chu do [[Hex08L1]] mostra que 股 podia confundir-se com 脢.
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
+* [[Wang Guiyuan 1999]] (pp.148, 161, 223): formas de 服, 殳 e 股 em quatro outros textos de seda de Mawangdui (acima). Na p.40, o livro dá um exemplo de como as partes parecidas se juntavam nessa escrita: 叟, parecido com 殳, foi reescrito como 殳, e as duas partes ficaram iguais.
 
 ## Interpretações
 * (張政烺) Erro do copista: a seda deveria ter 脢.
 * (何琳儀; [[Ding Sixin 2011]]) A forma é 服, deformado em 股; 服 se lê 脢 pelo som (como o 拇 de Xangai).
 * *(Interpretação nossa, a verificar)* A foto apoia 何琳儀, e vai além dele: o caractere da seda não parece um 股 deformado, mas um 服 bem escrito, igual ao do [[Hex13L3]]. Se for assim, o escriba escreveu 服 pelo som de 脢, e o 股 vem só da leitura dos editores.
 * (張立文, 趙平安, preferidos por [[Hou Naifeng 2009]]) 股 é uma corrupção de 脢 ("as costas"), pela forma.
+* *(Comparação com a foto, interpretação nossa, a verificar)* Lado a lado com as formas de [[Wang Guiyuan 1999]]: a parte direita do caractere do [[Hex31L5]] (o gancho com o traço da esquerda longo, e 又 embaixo) é igual à do 服 do 戰國縱橫家書, e à do 服 do [[Hex13L3]]. No 殳 desses textos, o 几 é menor e fica apoiado sobre o 又. Isso reforça a leitura 服. Mas o 殳 dessas sedas às vezes também tem o alto fechado (役, 老子 A 317), e a diferença é pequena.

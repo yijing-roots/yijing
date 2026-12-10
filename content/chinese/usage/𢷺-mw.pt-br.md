@@ -52,6 +52,9 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; par
     * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/𢷺-347_0_0-wbg.png) — [[Zi Tools]] 347_0_0. O mesmo caractere, com a mão (扌) ao lado, já era escrito em Qin, algumas décadas antes da seda de Mawangdui (túmulo fechado em 168 AEC).
 * 覿:
     * Pedras de Han (熹平石經, 175-183 EC): ![pedra de Han](/chinese/pict/hist/覿-35_23-wbg.png) — [[Zi Tools]] 35_23. O [[Zi Tools]] não diz de que trecho vem; no Yijing, 覿 só aparece em 三歲不覿 ([[Hex47L1]] e [[Hex55L6]]), e 羅振玉 registra o do [[Hex47L1]] (veja acima). 覿 também aparece em outros clássicos das pedras, então não sabemos se a imagem é deste trecho.
+* 彳 e 扌 em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]; os números são as linhas das fotos desses textos:
+    * 彳, em 往 (linha 39), 循 (29) e 徐 (35), todos do 戰國縱橫家書: ![seda de Mawangdui](/chinese/pict/hist/往-wgy-p131-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/循-wgy-p131-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/徐-wgy-p131-wbg.png) — [[Wang Guiyuan 1999]] p.131. Dois traços curtos inclinados à esquerda do traço vertical, sem atravessá-lo.
+    * 扌, em 持 (戰國縱橫家書, linhas 200 e 189) e 挾 (老子 B, linha 142上): ![seda de Mawangdui](/chinese/pict/hist/持-wgy-p262a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/持-wgy-p262b-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/挾-wgy-p262-wbg.png) — [[Wang Guiyuan 1999]] p.262. Um ou dois traços horizontais que atravessam o vertical, que termina num gancho.
 
 ### Na literatura
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 34 (sobre o [[Hex04]]; p.72 do livro; escrita à mão; nossa leitura): "𢷺，王弼本作瀆。《說文》『黷，握持垢也』，則𢷺當是黷之異體" — "o texto de 王弼 tem 瀆. O 《說文》 diz: '黷 é segurar a sujeira'; então 𢷺 deve ser uma variante de 黷". 黷 (dú) é "sujar, profanar", a mesma palavra que o 瀆 do texto recebido ("profanação" pela repetição da consulta). Na mesma nota ele discute o 吉 da seda, onde o texto de 王弼 tem 告: 吉 e 告 às vezes se trocam na seda, e aqui o sentido pede 告; mas as pedras de Han também têm 不吉.
@@ -62,6 +65,7 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; par
   Na foto da seda do [[Hex47L1]] (acima), o lado esquerdo também parece 彳: dois traços curtos inclinados e um vertical (nossa observação, 2026-12-08). **A conferir:** 扌 ou 彳 no [[Hex47L1]].
 * [[Hou Naifeng 2009]] (pp.29, 31, 374): transcreve ⿰扌賣 no [[Hex04]] e (na impressão pequena, aparentemente a mesma forma) no [[Hex47L1]]. No 案 do [[Hex04]] só observa que o 繆和 da seda escreve 讀 no lugar de 瀆.
 * [[Zhao Jianwei 2000]] não comenta a forma: no [[Hex04]] (pp.15-16) trata só do 瀆 do texto recebido (repetir a consulta é profanar); no [[Hex47L1]] (p.96) diz apenas que a seda usa caracteres emprestados (借字) para 臀, 幽谷 e 覿, sem dizer quais, e que tem 凶 depois deles.
+* [[Wang Guiyuan 1999]] (pp.71-72): nas sedas, 亻 e 彳 "se trocam com frequência", por serem parecidos (exemplos do 老子 A e do 戰國縱橫家書). O livro não fala de 扌 e 彳. As formas de 彳 e 扌 estão nas pp.131 e 262 (veja as formas acima).
 
 ## Interpretações
 * (張政烺) 𢷺 é uma variante de 黷, "segurar a sujeira", "profanar".
@@ -71,6 +75,7 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; par
 * *(Interpretação nossa, a verificar)* 𧶠 tem o olho (目), e 覿 é "ver, encontrar-se com alguém"; 瀆 é "profanar, tratar o sagrado sem respeito". 𢷺 põe a mão (扌) ao lado: tocar ou mexer no que só se deveria olhar. No [[Hex04]], perguntar de novo à divinação é como pôr a mão no que é sagrado.
 * *(Interpretação nossa, a verificar)* O olho de 𡍬 é o de 睦, "olhos em harmonia". O 六書故 (dicionário do séc. XIII, citado pelo 康熙字典 em 睦) explica: "凡人喜慍，必形于面目，故和爲睦，乖爲睽" ("a alegria e a raiva aparecem no rosto e nos olhos: a harmonia é 睦, a discórdia é 睽"). 睽 é o nome do [[Hex38]]. No [[Hex47L1]], "três anos sem 覿" seria também três anos sem esse encontro de olhares.
 * *(Interpretação nossa, a verificar)* O [[集韻]] lê 𢷺 como "puxar, extrair". No [[Hex04]], 再三𢷺 poderia ser "na segunda e na terceira vez, é puxar (arrancar) a resposta": forçar a divinação.
+* *(Comparação com a foto, interpretação nossa, a verificar)* Comparada com as formas de [[Wang Guiyuan 1999]]: no [[Hex04]], o lado esquerdo tem um traço horizontal que atravessa o vertical, como o 扌 de 持; no [[Hex47L1]], dois traços curtos ficam à esquerda do vertical, sem atravessá-lo, como o 彳 de 往, 循 e 徐. Isso apoia 彳 no [[Hex47L1]] (como transcreve [[Liao Mingchun Mawangdui]]), uma forma diferente da do [[Hex04]]. Como as sedas trocam 彳 e 亻 (veja acima), o lado esquerdo também poderia estar por 亻.
 
 ![evolução do caractere](/chinese/pict/賓-evolution-source-dong-chinese-wbg.png)
 

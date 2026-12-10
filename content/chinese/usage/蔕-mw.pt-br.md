@@ -37,6 +37,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * **蔑, nos ossos, é 戈 (a alabarda) com a pessoa de sobrancelhas grandes: a arma que corta as pernas da pessoa** (伐, ao contrário, é cortar a cabeça; segue 唐蘭 e 謝明文); "destruir", depois "pequeno, desprezar". Nos bronzes, "蔑曆" é uma fórmula de elogio do superior ao inferior.
     * 帶 desenha o cinto, com as franjas em cima e embaixo e os fios trançados no meio; "o cinto", depois "levar consigo". Nas tiras, ganha 糸.
+* Em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]:
+    * 帶, 戰國縱橫家書 (linha 276) e 老子 B (189上): ![seda de Mawangdui](/chinese/pict/hist/帶-wgy-p209a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/帶-wgy-p209b-wbg.png) — [[Wang Guiyuan 1999]] p.209.
+    * 蔽, escrito com 巾 embaixo (艹 sobre 幣), 老子 A, linhas 353 e 393: ![seda de Mawangdui](/chinese/pict/hist/蔽-wgy-p115a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/蔽-wgy-p115b-wbg.png) — [[Wang Guiyuan 1999]] p.115.
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] transcreve, no [[Hex23L1]], 戴 (十 sobre 異, com 戈 à direita), sem colchetes; o texto recebido tem 蔑:
@@ -51,8 +54,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
   e anota: "[este caractere], 阜本作[outro], 今本作蔑 … 案：[os dois] 均從蔑聲，與蔑通。侯乃峰說前二字均為蔑字之變體" — "Fuyang tem outra forma, o texto recebido tem 蔑 … as duas formas têm o som de 蔑 e se leem 蔑; 侯乃峰 diz que ambas são variantes de 蔑". Ou seja, para ele a parte de baixo é o 蔑 deformado, e não o 帶 de 蔕.
 * [[Hou Naifeng 2009]] (p.185): imprime uma forma com 艹 em cima, 巾 e 戈 (como a de [[Ding Sixin 2011]]), e diz no 案 que as formas da seda e de Fuyang 「皆蔑之變體」 ("são variantes de 蔑").
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
+* [[Wang Guiyuan 1999]] (p.115 e notas 11-12, p.299): no 老子 A, 蔽 é escrito duas vezes com 艹 sobre 幣 (敝 com 巾 embaixo; 幣 dá o som), na frase 「X下蔽上」. Ou seja, nas sedas, uma forma com 艹 em cima e 巾 embaixo nem sempre é 蔕. O livro não fala do Zhouyi.
 
 ## Interpretações
 * (張政烺, 廖名春) 戴, variante ou erro de escrita de 蔑, usado por 蔑.
 * (Jicheng) 蔕, usado por 幭 e por 蔑.
 * *(Interpretação nossa, a verificar)* Na foto, a forma (um pente em cima, uma tampa no meio, 巾 embaixo) se parece com o 帶 de Qin acima, o que apoia o 蔕 do [[Jicheng III]]. O 戈 da direita, que aparece na forma ⿰苜戈, não está claro na foto.
+* *(Comparação com a foto, interpretação nossa, a verificar)* Lado a lado com as formas de [[Wang Guiyuan 1999]], a forma do [[Hex23L1]] (um pente em cima, uma tampa no meio, 巾 embaixo) se parece com o 帶 do 戰國縱橫家書, o que apoia o 蔕 do [[Jicheng III]]. O 蔽 com 巾 do 老子 A mostra que os escribas de Mawangdui também punham 巾 embaixo de outros caracteres, por causa do som; a parte de baixo, sozinha, não prova 帶.

@@ -43,11 +43,17 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 哀 é 口 (a boca: o lamento) com 衣 dando o som; "tristeza", "ter pena". Nos bronzes e nas tiras, às vezes 心 no lugar de 口 (segue 朱德熙 e 裘錫圭).
     * 克: uma pessoa que leva um peso nos ombros; o sentido original seria "carregar", e daí "dar conta, conseguir, vencer" (segue 林義光 e 李孝定). Nos ossos: "其克翦周", "conseguirá destruir Zhou?" (合集 20508); nos bronzes: "武王既克大邑商", "o rei Wu venceu a grande cidade de Shang" (何尊).
+* Em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]; os números são as linhas das fotos desses textos:
+    * 克, 春秋事語, linhas 80 e 3: ![seda de Mawangdui](/chinese/pict/hist/克-wgy-p199a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/克-wgy-p199b-wbg.png) — [[Wang Guiyuan 1999]] p.199. Escrito como 衣 com uma caixa dentro: quase igual ao 哀 abaixo.
+    * 哀, 老子 A, linhas 399 e 227, e 春秋事語, linha 86: ![seda de Mawangdui](/chinese/pict/hist/哀-wgy-p123a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/哀-wgy-p123b-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/哀-wgy-p123c-wbg.png) — [[Wang Guiyuan 1999]] p.123.
+    * 充, 老子 A (no 明君), linha 417: ![seda de Mawangdui](/chinese/pict/hist/充-wgy-p223a-wbg.png) — [[Wang Guiyuan 1999]] p.223. É o 充 escrito da forma normal, com que o [[Jicheng III]] compara este caractere.
+    * 衷 não está na tabela.
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 克 nos três lugares ([[Hex06]], [[Hex14L3]], [[Hex24L6]]) \[pp.1, 9, 11 do PDF].
 * [[Hou Naifeng 2009]] (pp.58, 61-62): **imprime 衷吉**, não 哀 nem 克. Cita 何琳儀 (2006, 〈帛書《周易》校記〉): 「帛本衷从衣从中，至為明晰」 ("na seda, 衷 tem 衣 e 中, bem claro"), com as formas de 衷 do 文字編 (p.350); o 克 do primeiro 釋文 (《文物》 1984) seria um erro grave. No 案, Hou acrescenta que 李學勤 (《周易溯源》, 2006, p.286) diz o mesmo. No [[Hex14L3]] e no [[Hex24L6]] Hou imprime 克 (p.122, p.195). **A conferir** na foto: 衷 (中 dentro de 衣) ou 哀 (口 dentro de 衣).
 * [[Zhao Jianwei 2000]] (p.21): sobre o [[Hex06]], diz que a seda tem 克 no lugar de 中 (克吉) e que é um erro de cópia: no 說文, a forma antiga (古文) de 克 parece com 中; o 象傳 (中吉，剛來而得中也) tem 中. Não comenta o [[Hex14L3]] nem o [[Hex24L6]].
+* [[Wang Guiyuan 1999]] (pp.123, 199): a tabela põe sob 克 duas formas do 春秋事語 (linhas 80 e 3) que têm o desenho de 哀 (衣 com uma caixa dentro). Segundo o mesmo livro (p.41), o 老子 A e o 春秋事語 foram copiados pelo mesmo escriba, que escreve 哀 quase igual (veja as formas acima). 衷 não aparece na tabela. Isso confirma, em outros textos, o que diz a nota do [[Jicheng III]]: nas sedas de Mawangdui, 克 é muitas vezes escrito com a forma de 哀.
 
 ## Interpretações
 * (張政烺, Jicheng) 充 escrito errado, lido como 中 pelo som.
@@ -56,3 +62,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * *(Interpretação nossa, a verificar)* As três leituras não são tão distantes no desenho: 衷 (o que está por dentro da roupa, o íntimo) é 衣 (roupa) com 中 (meio) dentro; 哀 é 衣 com 口 (boca) dentro. Um copista que via 衷 podia facilmente escrever 哀 — o "meio" que ficou "boca". Se a palavra pretendida é 衷, ela reforça o sentido de 中: o centro guardado por dentro, a sinceridade íntima.
 * (何琳儀, 李學勤, citados por [[Hou Naifeng 2009]]) A seda escreve 衷 (中 dentro de 衣), lido como 中: 衷吉 = 中吉. Não é 克.
 * (趙建偉, [[Zhao Jianwei 2000]]) No [[Hex06]], a seda escreve 克 por engano: o copista confundiu 中 com a forma antiga de 克, que se parecia com ele.
+* *(Comparação com a foto, interpretação nossa, a verificar)* A forma do [[Hex06]] (um traço em cima, uma caixa, embaixo a parte de baixo de 衣) é a mesma do 克 do 春秋事語 e também a do 哀, nas formas de [[Wang Guiyuan 1999]]. A tinta da foto é escura demais para ver se a caixa é atravessada por um traço vertical (o 中 de 衷). Pela forma, o caractere pode ser o 克 das sedas, como no [[Hex14L3]] e no [[Hex24L6]]; o 衷 de 何琳儀 e 李學勤 não pode ser confirmado nem excluído por esta foto.

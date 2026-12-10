@@ -32,6 +32,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos, 允 é uma pessoa com a cabeça em destaque: quem acena com a cabeça, "consentir". Nos bronzes tardios, a cabeça virou 㠯 (以), que dá o som; embaixo, alguns bronzes acrescentam um pé (止, depois deformado em 女), forma da qual veio 夋.
     * Nos ossos, 允 é "de fato, como previsto", nas anotações do resultado: "今夕雨。允雨", "vai chover esta noite. De fato, choveu" (合集 29955). Nos bronzes, "sincero, verdadeiro" ("允哉若言", "verdadeiras são essas palavras", 中山王方壺), e às vezes por 以.
+* 允 em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]: 老子 B, linhas 79上 e 224上: ![seda de Mawangdui](/chinese/pict/hist/允-wgy-p223a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/允-wgy-p223b-wbg.png) — [[Wang Guiyuan 1999]] p.223. Em cima uma pequena caixa (厶); embaixo, as pernas (儿), com um traço longo que se curva para a direita.
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 允 seguido, entre 〈 〉, de um caractere pequeno \[p.6 do PDF]. Na transcrição dele, 〈 〉 marca a correção de um erro do copista (como 人〈入〉 no [[Hex03L3]]), então para ele 允 é um erro. O caractere da correção parece 冘 (yóu, "ir devagar, hesitar", que soa como o 由 do texto recebido) ou 宂 (a correção de 張政烺, acima); nesta impressão pequena não se distingue:
@@ -40,6 +41,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Ding Sixin 2011]], p.319 e nota 1 (sobre o [[Hex16L4]]): cita o 校勘記 de 張政烺 ("允餘即冘豫…": 允餘 é 冘豫, "hesitar") e responde: "案：據圖版，帛本仍當隸作允，不作冘" — **"pela fotografia, o caractere da seda deve ser transcrito 允, e não 冘"**. Ele lê 允 como 由 (o 由豫 do texto recebido), pelo som: 允 tem o som de 以, próximo de 由.
 * [[Hou Naifeng 2009]] (pp.138, 141-142): transcreve 允. Cita 廖名春 (2004, 〈楚簡《周易》豫卦再釋〉): o 整理小組 (《文物》 1984) tomou 允 por um erro de 冘, e ele concorda; 冘 seria como 由/猶 (朱駿聲), e tudo isso = 尤豫, "censurar a arrogância". 黃人二 (2005) e 何琳儀 (2006) explicam 允 ~ 由 pelo som.
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
+* [[Wang Guiyuan 1999]] (p.223): formas de 允 no 老子 B (acima). 宂 e 冘 não estão na tabela. O livro não fala do Zhouyi.
 
 ## Interpretações
 * (Jicheng e a maioria) 允 = 由 pelo som: "a alegria vinda de [si]", ou 猶豫 "hesitação".
