@@ -841,3 +841,28 @@ d: {後世聖人易之以書契，百官以治，萬民以察，蓋取諸夬 @�
 
 ## 姤
 b: {在《乾》之《姤》，曰：『潛龍勿用 @左 昭公 29}: o mesmo 蔡墨: "no 乾 que vai para o 姤 se diz: 'o dragão escondido: não agir'" (a linha 1 do [[Hex01]], que muda em [[Hex44]]).
+
+## 萃
+b: {楚師方壯，若萃於我，吾師必盡 @左 宣公 12}: "o exército de 楚 está forte: se se juntar (萃) contra nós, o nosso exército acaba".
+c: {三王失之也，非一朝之萃 @管 第19篇中匡}: "os três reis o perderam, não por algo juntado numa só manhã".
+d: {晉國其萃於三家乎 @史 卷31}: "o país de 晉 vai se reunir nas três casas" (季札, prevendo a divisão de 晉).
+
+## 升
+a: {升彼大阜，從其羣醜 @詩 小雅 吉日}: na caçada: "subimos a grande colina, atrás das manadas".
+b: {由也升堂矣，未入於室也 @論 先進第十一}: "(子路) já subiu ao salão, mas não entrou no quarto" (já avançou, mas não chegou ao fundo).
+c: {宰右执镫，左执盖，由门入，升自阼阶 @儀 公食大夫禮}: "o mordomo, com a tigela na direita e a tampa na esquerda, entra pela porta e sobe pela escada do leste" (subir ao salão, nos ritos).
+d: {升天，神之效也 @衡 22}: "subir ao céu: a prova de ser espírito".
+
+## 革
+a: {如鳥斯革，如翬斯飛 @詩 小雅 斯干}: o salão novo: "como um pássaro que abre as asas, como um faisão que voa"; {惟殷先人有冊有典，殷革夏命 @書 多士}: "os antepassados de 殷 tinham registros e documentos: 殷 mudou (革) o mandato de 夏"; {既見君子，鞗革忡忡 @詩 小雅 蓼蕭}: "já vimos o senhor: as rédeas de couro (鞗革) com enfeites que balançam".
+c: {城非不高也，池非不深也，兵革非不堅利也 @孟 公孫丑下}: "as muralhas são altas, os fossos fundos, as armas e as couraças (兵革) duras e afiadas" (mas a harmonia dos homens vale mais).
+d: {兵革並起 @淮 時則訓}: "as armas e couraças se levantam juntas" (a guerra, se se faz no outono o que é da primavera).
+
+## 震
+a: {徐方繹騷，震驚徐方 @詩 大雅 常武}: "o país de 徐 se agita: o trovão assusta o país de 徐" (a campanha do rei).
+b: {陰陽分布，震雷出滯 @國 周語上}: no começo da lavoura: "o yin e o yang se separam, o trovão (震雷) faz sair o que estava parado"; {主震雷，長也，故曰元 @國 晉語四}: na consulta de 重耳 (o [[Hex03]]), "o trovão manda: é o mais velho, por isso se diz 元".
+d: {雷震之聲，可以鼓鐘寫也 @淮 本經訓}: "o som do trovão pode ser imitado pelo tambor e pelo sino".
+
+## 艮
+b: {遇艮之八 @左 襄公 9}: na consulta de 穆姜, que o adivinho leu como [[Hex17]] (隨).
+d: {《易》曰：「艮其限，列其 @外傳 卷第2}: o [[Hex52L3]] citado depois de uma fala de 孔子 sobre como conter (educar) os desejos da boca, do coração, dos olhos e dos ouvidos: 艮 lido como "parar, conter".

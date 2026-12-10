@@ -153,3 +153,10 @@
 夬: {jiaguwen: all, jinwen: [], chuwenzi: [0, 1, 2, 3], qinwenzi: all}
 姤: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 后: {jiaguwen: all, jinwen: all, chuwenzi: all, qinwenzi: []}
+萃: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+卒: {jiaguwen: [0, 1, 2, 3], jinwen: [0, 1, 2], chuwenzi: [0, 1], qinwenzi: [0]}
+升: {jiaguwen: [0, 3, 5, 7, 11, 16], jinwen: [0, 2, 3, 4], chuwenzi: [0], qinwenzi: [0, 3]}
+革: {jiaguwen: all, jinwen: all, chuwenzi: [0, 5, 10, 20], qinwenzi: [0]}
+震: {jiaguwen: [0, 3, 5, 9, 13], jinwen: [], chuwenzi: [], qinwenzi: all}
+辰: {jiaguwen: [0, 1, 2, 3, 4], jinwen: [0, 1, 2, 3], chuwenzi: [0], qinwenzi: [0]}
+艮: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
