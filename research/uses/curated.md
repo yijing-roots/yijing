@@ -1733,7 +1733,7 @@ b: {誰能亨魚，溉之釜鬵 @詩 國風 匪風}: "quem (誰) sabe cozinhar (
 
 ## 茹
 a: {柔則茹之，剛則吐之 @詩 大雅 烝民}: um dito que o poema cita: "o mole, come-se; o duro, cospe-se" (e diz que 仲山甫 não faz assim: 柔亦不茹，剛亦不吐); {來咨來茹 @詩 周頌 臣工}: "venham consultar, venham ponderar" (茹 = 度, "medir, avaliar", como no [[Erya]]).
-b: {縞衣茹藘 @詩 國風 出其東門}: "a roupa branca e o (lenço tingido de) 茹藘", a garança, que tinge de vermelho.
+b: {我心匪鑒，不可以茹 @詩 國風 柏舟}: "meu coração não é um espelho: não pode 茹" (o 毛傳: 茹 = 度, "medir"; o espelho só mostra as formas); {縞衣茹藘 @詩 國風 出其東門}: "a roupa branca e o (lenço tingido de) 茹藘", a garança, que tinge de vermelho.
 c: {舜之飯糗茹草也，若將終身焉 @孟 盡心下}: "quando 舜 comia grão seco e ervas, era como se fosse viver assim a vida toda"; {飲其血，茹其毛 @禮 禮運}: antes do fogo, as pessoas "bebiam o sangue (dos animais) e comiam os pelos".
 
 ## 袂
@@ -1928,3 +1928,6 @@ o: 繫, a outra escrita: {繫之絲木 @國 周語下}: "prende-se (o som) à se
 
 ## 簪
 c: {周主亡玉簪，令吏求之，三日不能得也 @韓 內儲說上七術}: "o senhor de 周 perdeu o grampo de jade; mandou os funcionários procurarem, e em três dias não acharam" (ele o achou num dia, e os funcionários passaram a temê-lo); {簪以爲父，管以爲母 @荀 賦篇}: o enigma da agulha: "o grampo é o seu pai, o estojo a sua mãe".
+
+## 莧
+c: {葉下於𩏴，𩏴下於莧，莧下於蒲 @管 第58篇地員}: a ordem das plantas, da terra mais alta para a mais úmida: "o 葉 fica abaixo do 𩏴, o 𩏴 abaixo do 莧, o 莧 abaixo do 蒲 (a taboa)".
