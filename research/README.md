@@ -21,7 +21,22 @@ the site content: the pages cite the source pages in `content/sources`.
   html tags, so its 易曰 had become 曰); coloured or quoted passages (`{{blue|…}}`, `{{quote|…}}`…) are kept; and the
   commentary that leaked into the plain texts (nested `{{*|…}}` notes of the 史記 三家注 and the 漢書 顏師古) is gone.
   Downloaded again with these fixes: 春秋左氏傳 (except 全覽, the index), 國語, 尚書, 禮記, 詩經, 韓詩外傳, 史記, 漢書.
-  The other books were not downloaded again and may have the same losses.
+  Second pass, same day: every other book downloaded again (後漢書, 說苑, 新序, 淮南子, 管子, 墨子, 荀子, 孟子, 莊子,
+  韓非子, 呂氏春秋, 列子, 晏子春秋, 周禮, 儀禮, 公羊傳, 穀梁傳, 論語, 爾雅, 說文解字, 法言, 鹽鐵論, 白虎通, 論衡,
+  潛夫論, 春秋繁露 (維基文庫點校本), 孔子家語, 戰國策 (士禮居叢書本), 釋名 (維基文庫點校本)); the commentary editions
+  were kept. Found and fixed: the 公羊傳 and 穀梁傳 had only the 春秋 entries, without the 傳 (Wikisource puts each 傳
+  in `{{*|…}}`: now `wsget.py --star`); 呂氏春秋 卷一 and 卷二 were redirects (now followed: 孟春紀, 仲春紀); 爾雅
+  is one page (now saved as it is); 潛夫論's links have a space (/ 卷一); 韓非子 08, 17, 20 were empty index pages
+  (the chapters are complete; the 卷 pages 01-20, which repeat them, are not kept); `{{PUA|…}}` characters are kept;
+  the 後漢書 had the notes of 李賢 and 劉昭 in its text (`{{*|…}}`, and `注[N]` paragraphs in 卷19-96: removed, with
+  the [N] markers); the 論語 lost its audio-link boxes and the "六之二六" section numbers (they counted as text).
+  Not kept: the 全覽 pages (the whole book again on one page) and the 潛夫論 附錄 (later biographies and prefaces).
+  The 論語 page shows three conjectural readings as its text (`{{另|德|直}}` …, from modern papers): we put back the
+  received 吾黨有直躬者, 以直報怨 and 詩、書、執禮. `wsget.py` now lists the `{{另}}` templates it meets.
+  Known slips of the Wikisource texts (left as they are): 左傳 僖公 24 二叔之不鹹 (for 咸), 爾雅 大陵詓阿 (for 曰),
+  釋名 就巳 (for 己), 經典釋文 辯則曰訟 (for 財), parts of 後漢書 卷78 in simplified characters.
+  Checks: `tools/textcheck.py` (short files, leftover markup); `tools/quotecheck.py` (the Chinese quotations of the
+  content pages against these texts, output `quotes/quotecheck.tsv`).
 - `oldcomm/`: our drafts of the "Comentários antigos" sections of the context pages (one file per hexagram, blocks `@HexNNLk`) and `apply.py`, which writes them into `content/yijing/contexto`; `tools/oldcomm.py NN` prints the 集解, 王弼/孔穎達 and 釋文 for each line, to write them.
 - `variants/`: our reading of the variant lists of 王化平《周易卦爻辭校釋》 (`variants.tsv`, `dates.tsv`,
   `glossary.tsv`, `pages.tsv`, `doubts.txt`) and `insert.py`, which writes them into the hexagram files.

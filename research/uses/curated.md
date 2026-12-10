@@ -522,7 +522,7 @@ d: {坤作成物 @漢 卷21}: "坤 faz e completa as coisas" (citando o 繫辭).
 ## 蒙
 b: {葛生蒙楚 @詩 國風 葛生}: "a trepadeira (葛) cresce e cobre o espinheiro"; {間蒙甲冑 @左 成公 16}: "coberto de couraça e elmo"; {二人蒙衣而乘 @左 哀公 15}: "os dois, cobertos (disfarçados) com roupas, sobem ao carro".
 c: {西子蒙不潔 @孟 離婁下}: "se a bela 西施 se cobre de sujeira (todos tapam o nariz ao passar)"; {子孫蒙其禍 @管 第64篇形勢解}: "os filhos e netos recebem (sobre si) a desgraça".
-d: {古者，民童蒙不知東西 @淮 齊俗訓}: 童蒙, "na antiguidade, o povo era 童蒙 (como crianças, sem saber), não distinguia o leste do oeste" (dito como elogio da simplicidade); {智而教愚，則童蒙者弗惡也 @外傳 卷第8}: "se o sábio ensina o ignorante, os 童蒙 não o detestam"; {匪我求童蒙，童蒙求我 @白 卷四}: o [[Hex04]] citado para dizer que o aluno vai ao mestre, e não o mestre ao aluno.
+d: {古者，民童蒙不知東西 @淮 齊俗訓}: 童蒙, "na antiguidade, o povo era 童蒙 (como crianças, sem saber), não distinguia o leste do oeste" (dito como elogio da simplicidade); {智而教愚，則童蒙者弗惡也 @外傳 卷第8}: "se o sábio ensina o ignorante, os 童蒙 não o detestam"; {匪我求童蒙，童蒙求我 @白 卷4}: o [[Hex04]] citado para dizer que o aluno vai ao mestre, e não o mestre ao aluno.
 
 ## 需
 b: {需，事之下也 @左 哀公 6}: "hesitar (ficar esperando) é o pior nas coisas"; {遇泰之需 @左 哀公 9}: uma consulta ao Yi (o [[Hex11]] que muda em [[Hex05]]).
@@ -817,7 +817,7 @@ c: {叱之必噬人 @策 韓 二}: "(o cão é bravo:) se gritam com ele, morde"
 d: {無有攫噬之心 @淮 覽冥訓}: "(no tempo da paz perfeita, os bichos) não tinham vontade de agarrar e morder"; {噬嗑之卦，下動上明 @潛 卷四}: "o hexagrama 噬嗑: movimento embaixo, claridade em cima", lido como o hexagrama das penas e das leis.
 
 ## 嗑
-c: {皇則嗑然而笑 @莊 天地}: 嗑然, "rir às gargalhadas (de boca aberta)" (o povo ri das canções vulgares).
+c: {皇華則嗑然而笑 @莊 天地}: 嗑然, "rir às gargalhadas (de boca aberta)" (o povo ri das canções vulgares).
 d: {噬嗑之卦 @潛 卷四}: o nome do [[Hex21]].
 
 ## 賁
@@ -1172,7 +1172,7 @@ d: {水生木，木生火 @淮 天文訓}: as cinco fases: "a água gera a madei
 a: {節彼南山，維石巖巖 @詩 小雅 節南山}: "alta é a montanha do sul, as pedras empilhadas"; {有扁斯石，履之卑兮 @詩 小雅 白華}: "há uma pedra chata: quem pisa nela fica baixo"; {它山之石，可以攻玉 @詩 小雅 鶴鳴}: "a pedra de outro monte serve para lavrar o jade".
 b: {木石之怪曰夔、蝄蜽 @國 魯語下}: 孔子: "os seres estranhos da madeira e da pedra se chamam 夔 e 蝄蜽".
 c: {以其所書於竹帛，鏤於金石 @墨 兼愛下}: "pelo que escreveram no bambu e na seda e gravaram no bronze e na pedra" (para passar aos descendentes).
-d: {易曰：介如石，不終日，貞吉 @白 卷四}: o [[Hex16L2]] citado com 如 ("como a pedra"), junto da frase do Lunyu em que 孔子 parte quando o senhor não vem à corte por três dias (o 不終日: não esperar o dia acabar).
+d: {易曰：介如石，不終日，貞吉 @白 卷4}: o [[Hex16L2]] citado com 如 ("como a pedra"), junto da frase do Lunyu em que 孔子 parte quando o senhor não vem à corte por três dias (o 不終日: não esperar o dia acabar).
 
 ## 楊
 a: {昔我往矣，楊柳依依 @詩 小雅 采薇}: "quando eu parti, os salgueiros balançavam" (e na volta caía a neve); {汎汎楊舟，載沈載浮 @詩 小雅 菁菁者莪}: "flutua o barco de choupo, ora afunda, ora boia".
@@ -1375,7 +1375,7 @@ c: {求則得之，舍則失之 @孟 告子上}: "quem procura, obtém; quem lar
 ## 方
 a: {受天之祜，四方來賀 @詩 大雅 下武}: "recebeu as bênçãos do céu: as quatro direções (四方, todas as terras) vêm felicitá-lo"; {四方既平，徐方來庭 @詩 大雅 常武}: "as quatro direções em paz, a gente de 徐 (徐方) vem à corte" (方 = uma terra, um povo); {內奰于中國，覃及鬼方 @詩 大雅 蕩}: "a ira dentro do país do centro se estende até 鬼方"; {天之方難 @詩 大雅 板}: "o céu agora (方) traz dificuldades".
 b: {定之方中，作于楚宮 @詩 國風 定之方中}: "quando a estrela 定 está bem (方) no meio do céu, constrói-se o palácio de 楚丘"; {方舟設泭，乘桴濟河 @國 齊語}: "barcos emparelhados (方舟) e jangadas: atravessaram o rio".
-c: {方舟而濟於河，有虛船來觸舟，雖有心之人，不怒 @莊 山木}: "atravessando o rio em barcos emparelhados, um barco vazio vem bater neles: mesmo o homem de mau gênio não se zanga"; {方寸之木可使高於岑樓 @孟 告子下}: "um pedaço de madeira de uma polegada quadrada (方寸) pode ficar mais alto que uma torre" (se não se nivela a base).
+c: {方舟而濟於河，有虛船來觸舟，雖有褊心之人，不怒 @莊 山木}: "atravessando o rio em barcos emparelhados, um barco vazio vem bater neles: mesmo o homem de mau gênio não se zanga"; {方寸之木可使高於岑樓 @孟 告子下}: "um pedaço de madeira de uma polegada quadrada (方寸) pode ficar mais alto que uma torre" (se não se nivela a base).
 d: {天圓地方，道在中央 @淮 天文訓}: "o céu é redondo, a terra é quadrada; o caminho (道) está no centro".
 
 ## 安
@@ -1400,7 +1400,7 @@ c: {天地與我並生，萬物與我爲一 @莊 齊物論}: "o céu e a terra n
 
 ## 左
 a: {廼慰廼止，廼左廼右 @詩 大雅 緜}: os Zhou chegam à planície de 周原: "então se assentaram, então ficaram; então (dividiram) à esquerda e à direita"; {先輅在左塾之前，次輅在右塾之前 @書 顧命}: no funeral do rei 成, "o primeiro carro diante do pavilhão da esquerda, o segundo diante do da direita".
-b: {參差荇菜，左右之 @詩 國風 關雎}: "as plantas aquáticas desiguais: à esquerda e à direita (se colhem)"; {左史倚相趨過 @左 昭公 12}: 左史, "o escriba da esquerda", um cargo.
+b: {參差荇菜，左右流之 @詩 國風 關雎}: "as plantas aquáticas desiguais: à esquerda e à direita (se colhem)"; {左史倚相趨過 @左 昭公 12}: 左史, "o escriba da esquerda", um cargo.
 c: {軍尚左，卒尚右 @禮 少儀}: "o exército honra a esquerda; os soldados a pé, a direita"; {二三子皆尚左 @禮 檀弓上}: 孔子, de luto pela irmã, cruza as mãos com a direita por cima, e os discípulos o imitam; ele explica que é por causa do luto, e "os discípulos todos puseram a esquerda por cima".
 
 ## 右
