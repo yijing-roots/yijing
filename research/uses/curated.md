@@ -278,6 +278,11 @@ a: {民之未戾，職盜為寇 @詩 大雅 桑柔}: "os ladrões se tornam band
 b: {六曰司寇 @書 洪範}: 司寇, um dos oito cargos do governo; {墮軍實而長寇讎 @左 僖公 33}: 寇讎, "o inimigo" (também em 哀公 1); {孔子之為司寇也 @左 定公 1}: Confúcio foi 司寇 de 魯.
 c: {寇賊姦宄 @書 舜典}: "bandidos, assassinos, traidores" (舜典 é a segunda metade do 堯典); {寇至，盍去諸 @孟 離婁下}: "os invasores chegam".
 
+## 尚
+a: {爾乃尚有爾土，爾乃尚寧幹止 @書 多士}: o rei aos de 殷: "vós ainda (尚) tendes a vossa terra, ainda podeis viver em paz" ; {維今之人，不尚有舊 @詩 大雅 召旻}: "os homens de hoje não prezam (尚) mais o antigo" (ou "não têm mais").
+b: {我生之初，尚無為 @詩 國風 兔爰}: "quando nasci, ainda (尚) não havia nada a fazer (nada de penoso)".
+c: {王子墊問曰：士何事？孟子曰：尚志 @孟 盡心上}: "o príncipe 墊 perguntou: o que faz um 士? 孟子 disse: eleva (尚) a sua vontade".
+
 ## 年
 a: {綏萬邦，婁豐年 @詩 周頌 桓}: "colheitas fartas", o sentido antigo de 年, a colheita (como nos ossos, 受年); {自古有年 @詩 小雅 甫田}: 有年, "ter boa colheita"; {於萬斯年，受天之祜 @詩 大雅 下武}: "por dez mil anos, receber a bênção do céu"; {命歷年 @書 召誥}: "(o céu) decide quantos anos (dura o reinado)".
 b: {自我不見，于今三年 @詩 國風 東山}: "desde que não te vejo, já são três anos".
@@ -437,6 +442,11 @@ d: {古者，民童蒙不知東西 @淮 齊俗訓}: 童蒙, "ingênuo, sem saber
 
 ## 繲
 c: {挫鍼治繲，足以餬口 @莊 人間世}: o aleijado 支離疏 ganha a vida "costurando e cuidando de roupas" (繲, a roupa velha ou o lavá-la; o sentido exato é discutido). É o único uso nos textos que temos.
+
+## 而
+a: {彼月而微，此日而微 @詩 小雅 十月之交}: no eclipse do décimo mês: "aquela lua escureceu, este sol escureceu" (而 só liga, sem sentido próprio).
+b: {溫故而知新，可以爲師矣 @論 爲政}: "rever o antigo e (而) conhecer o novo: assim se pode ser mestre".
+c: {怒而飛，其翼若垂天之雲 @莊 逍遙遊}: o pássaro 鵬 "se agita e (而) voa; as suas asas são como nuvens penduradas no céu".
 
 ## 肫
 c: {羹飪，升左肩、臂、臑、肫、胳 @儀 士虞禮}: um dos cortes da perna do animal do sacrifício (acima); {繆繆肫肫，其事不可循 @荀 哀公篇}: 肫肫, "profundo, insondável", dito do grande sábio (perto do 肫肫其仁 do 中庸).
