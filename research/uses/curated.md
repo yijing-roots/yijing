@@ -2116,3 +2116,19 @@ b: {出其東門，有女如雲 @詩 國風 出其東門}: "saio pela porta do l
 b: {君子坦蕩蕩，小人長戚戚 @論 述而}: "o nobre é plano e largo; o pequeno vive sempre aflito".
 c: {明乎坦塗，故生而不悅，死而不禍 @莊 秋水}: "quem entende o caminho plano não se alegra com a vida, nem vê desgraça na morte".
 d: {大道坦坦，去身不遠 @淮 原道訓}: "o grande caminho é plano, plano, e não está longe de nós".
+
+## 眇
+a: {眇眇予末小子，其能而亂四方 @書 顧命}: "eu, tão pequeno, o último dos filhos, poderei pôr em ordem as quatro direções?" (o rei 康, ao receber o reino).
+c: {之馬之目眇，則爲之馬眇；之馬之目大，而不謂之馬大 @墨 小取}: "se os olhos deste cavalo são 眇 (falhos), dizemos que o cavalo é 眇; se os olhos são grandes, não dizemos que o cavalo é grande".
+
+## 跛
+b: {立無跛，視無還 @國 周語下}: "de pé, não se apoiava numa perna só; olhando, não virava os olhos para os lados" (o jovem bem-educado).
+c: {故蹞步而不休，跛鼈千里 @荀 修身篇}: "por isso, de meio passo em meio passo, sem parar, a tartaruga manca anda mil 里".
+d: {近塞之人，死者十九，此獨以跛之故，父子相保 @淮 人間訓}: "da gente da fronteira, morreram nove em dez; só ele, por ser manco, ficou, e pai e filho se salvaram" (o velho da fronteira, cujo filho caiu do cavalo).
+
+## 咥
+b: {兄弟不知，咥其笑矣 @詩 國風 氓}: "os irmãos não sabem, e riem às gargalhadas (de mim)" (a mulher abandonada).
+
+## 愬
+b: {薄言往愬，逢彼之怒 @詩 國風 柏舟}: "fui me queixar, e encontrei a sua raiva"; {浸潤之譖，膚受之愬，不行焉，可謂明也已矣 @論 顏淵}: "a calúnia que se infiltra como água, a queixa que fere a pele: se não pegam em ti, podes ser chamado lúcido".
+c: {故易曰：愬愬履虎尾，終吉 @呂 卷十五}: "por isso o 易 diz: 愬愬履虎尾，終吉" (o [[Hex10L4]], com a ordem trocada; o rei 武, depois de vencer 殷, com medo e cuidado).

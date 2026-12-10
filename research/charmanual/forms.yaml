@@ -458,3 +458,7 @@
 密: {jiaguwen: [], jinwen: [0, 4], chuwenzi: [], qinwenzi: [0], zt: {jinwen: [['1340_2_0', 'Zhou do Oeste médio, c. 950-850 AEC']], qinjian: [['277_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
 雲: {jiaguwen: [0, 3, 9, 13], jinwen: [0], chuwenzi: all, qinwenzi: [0], zt: {chujian: [['961_6_0', '天星觀, túmulo do séc. IV AEC']], qinjian: [['328_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
 坦: {jiaguwen: [], jinwen: [], chuwenzi: [0, 2], qinwenzi: [], zt: {chujian: [['1133_4_0', '包山, túmulo de c. 316 AEC']]}}
+眇: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+跛: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: [], zt: {chujian: [['195_8_0', '上博, c. 300 AEC']]}}
+咥: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['249_6_0', '集篆古文韻海, dinastia Song, forma de 𧩼']]}}
+愬: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}

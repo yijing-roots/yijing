@@ -1,0 +1,4 @@
+===== 咥  a:0  b:1  c:0  d:0  x:0
+-- b Primaveras e Outonos (770-c. 450 AEC): 1 occurrences, 1 clusters
+  [咥其] x1
+     詩經 國風 氓 #0: 咥其笑矣  ‖ 兄弟不知，咥其笑矣。
