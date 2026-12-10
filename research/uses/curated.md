@@ -1439,3 +1439,12 @@ c: {吾聞出於幽谷、遷于喬木者，未聞下喬木而入於幽谷者 @�
 ## 廟
 a: {於穆清廟，肅雝顯相 @詩 周頌 清廟}: "oh, o templo puro e profundo; solenes e em harmonia, os ilustres que ajudam (no rito)"; {雝雝在宮，肅肅在廟 @詩 大雅 思齊}: "harmoniosos na casa, reverentes no templo"; {奕奕寢廟，君子作之 @詩 小雅 巧言}: "grandes os aposentos e o templo, o senhor os construiu".
 b: {子入太廟，每事問 @論 八佾}: "o mestre entrou no grande templo e perguntou sobre cada coisa" (e disse: "isso é o rito").
+
+## 執
+a: {執訊獲醜，薄言還歸 @詩 小雅 出車}: "pegaram os que interrogar, tomaram os inimigos, e voltaram para casa"; {執競武王 @詩 周頌 執競}: "firme e forte, o rei 武".
+b: {執子之手，與子偕老 @詩 國風 擊鼓}: "segurar a tua mão, e envelhecer contigo"; {執轡如組 @詩 國風 大叔于田}: "segura as rédeas como fios de um tecido" (o cocheiro hábil); {上入執宮功 @詩 國風 七月}: "subi e fazei os trabalhos da casa" (執 como "pôr as mãos em, cuidar de").
+c: {執其兩端，用其中於民 @禮 中庸}: "segurava as duas pontas, e usava para o povo o meio" (sobre 舜).
+
+## 取
+a: {我取其陳，食我農人 @詩 小雅 甫田}: "tomo o grão velho (do celeiro) e dou de comer aos nossos lavradores".
+b: {取妻如之何？必告父母 @詩 國風 南山}: "como se toma uma esposa? é preciso avisar os pais"; {取妻如之何？匪媒不得 @詩 國風 南山}: "como se toma uma esposa? sem casamenteiro, não se consegue"; {不稼不穡，胡取禾三百廛兮 @詩 國風 伐檀}: "não semeias nem colhes: como tomas o grão de trezentas casas?"
