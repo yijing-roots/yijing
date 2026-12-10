@@ -561,6 +561,10 @@ d: {吾馬之失，安得不食子之苗 @淮 人間訓}: "o meu cavalo escapou:
 c: {凡國大貞，卜立君，卜大封 @周禮 春官宗伯}: 大貞, "a grande consulta" do país (a escolha do soberano, as grandes concessões de terra): 貞 ainda é "consultar"; {貞而不撓，說在勝 @墨 經下}: "firme e sem se curvar": no 墨子, 貞 é a viga que aguenta o peso sem vergar ({貞，衡木如重焉而不撓 @墨 經說下}), um uso concreto de 貞 = "firme".
 d: {束縛桎梏，不諱其恥，不可謂貞 @淮 氾論訓}: 貞, "a integridade" (de quem não aceita a vergonha); {守節貞理，守死不往 @外傳 卷第1}: a moça que recusa ir ao casamento mal preparado: 貞 já é a firmeza da mulher, o sentido mais comum depois.
 
+## 高
+a: {天作高山，大王荒之 @詩 周頌 天作}: "o céu fez a montanha alta (高), o grande rei a abriu (para o cultivo)"; {高岸為谷，深谷為陵 @詩 小雅 十月之交}: no terremoto, "as margens altas (高) viram vales, os vales fundos viram colinas".
+c: {譬如行遠必自邇，譬如登高必自卑 @禮 中庸}: "como quem vai longe começa do perto, como quem sobe ao alto (高) começa do baixo".
+
 ## 黃
 a: {何草不黃？何日不行 @詩 小雅 何草不黃}: "que erva não está amarela (黃)? que dia não se marcha?" (e logo depois: 何草不玄, "que erva não está escura?": 玄 e 黃 juntos, como no [[Hex02L6]]); {彼都人士，狐裘黃黃 @詩 小雅 都人士}: "aquele senhor da capital, com o seu casaco de raposa amarelo".
 b: {八月載績，載玄載黃 @詩 國風 七月}: "no oitavo mês fiamos, tingimos de escuro (玄) e de amarelo (黃)" (o par 玄黃 do [[Hex02L6]], aqui como cores do tecido); {綠兮衣兮，綠衣黃裏 @詩 國風 綠衣}: "verde a roupa, verde por fora e amarela (黃) por dentro"; e na estrofe seguinte, 綠衣黃裳, "a saia (裳) amarela", como 黃裳 no [[Hex02L5]].
