@@ -1448,3 +1448,18 @@ c: {執其兩端，用其中於民 @禮 中庸}: "segurava as duas pontas, e usa
 ## 取
 a: {我取其陳，食我農人 @詩 小雅 甫田}: "tomo o grão velho (do celeiro) e dou de comer aos nossos lavradores".
 b: {取妻如之何？必告父母 @詩 國風 南山}: "como se toma uma esposa? é preciso avisar os pais"; {取妻如之何？匪媒不得 @詩 國風 南山}: "como se toma uma esposa? sem casamenteiro, não se consegue"; {不稼不穡，胡取禾三百廛兮 @詩 國風 伐檀}: "não semeias nem colhes: como tomas o grão de trezentas casas?"
+
+## 祭
+a: {祭以清酒，從以騂牡，享于祖考 @詩 小雅 信南山}: "oferece-se o vinho claro, depois o touro vermelho, para os antepassados"; {王在新邑烝祭，歲文王騂牛一，武王騂牛一 @書 洛誥}: "o rei, na cidade nova, fez a oferenda do inverno: um touro vermelho ao rei 文, um touro vermelho ao rei 武".
+b: {祭如在，祭神如神在 @論 八佾}: "oferecer como se estivessem presentes; oferecer aos espíritos como se os espíritos estivessem presentes".
+d: {東鄰殺牛，不如西鄰之禴祭 @說苑 卷20}: citado como palavra do Yi ([[Hex63L5]]; veja "No Zhouyi", abaixo).
+
+## 泣
+a: {其泣喤喤 @詩 小雅 斯干}: "o choro (do menino recém-nascido) é forte"; {鼠思泣血 @詩 小雅 雨無正}: "aflito, choro sangue".
+b: {不見復關，泣涕漣漣 @詩 國風 氓}: "não vejo 復關 (onde ele mora), e as lágrimas correm sem parar" (logo depois: 爾卜爾筮，體無咎言, "consultaste a tartaruga e as varetas, e o sinal não disse nada de mal"); {瞻望弗及，泣涕如雨 @詩 國風 燕燕}: "olho, e já não alcanço (a ver); as lágrimas caem como chuva".
+c: {泣血三年，未嘗見齒 @禮 檀弓上}: "chorou sangue (no luto) três anos, sem nunca mostrar os dentes" (sem sorrir).
+
+## 嗟
+a: {嗟嗟臣工，敬爾在公 @詩 周頌 臣工}: "ó, ó, oficiais: sede respeitosos no vosso serviço"; {嗟爾君子，無恆安處 @詩 小雅 小明}: "ó, senhores, não fiqueis sempre no descanso".
+b: {嗟我農夫，我稼既同 @詩 國風 七月}: "ó, nossos lavradores, a colheita já está reunida".
+c: {予唯不食嗟來之食，以至於斯也 @禮 檀弓下}: "foi por não comer a comida do 'ei, vem comer!' que cheguei a este ponto" (o faminto que recusa a esmola dada com desprezo).

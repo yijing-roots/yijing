@@ -278,3 +278,8 @@
 廟: {jiaguwen: [], jinwen: [0, 6, 7, 10, 14, 15, 21, 22, 31, 32], chuwenzi: [0, 2, 6], qinwenzi: []}
 執: {jiaguwen: [0, 1, 4, 9, 14, 21, 24], jinwen: [1, 5, 9, 12], chuwenzi: [0, 3], qinwenzi: [0]}
 取: {jiaguwen: [0, 4, 9, 13, 17, 21, 26, 38], jinwen: [0, 2, 4, 9, 11, 14, 22], chuwenzi: [0, 8], qinwenzi: [0]}
+祭: {jiaguwen: [0, 1, 7, 8, 13, 16, 20, 23], jinwen: [0, 1, 2, 4], chuwenzi: [0, 4], qinwenzi: [0]}
+立: {jiaguwen: [0, 5, 9, 21], jinwen: [2, 6, 10], chuwenzi: [0], qinwenzi: []}
+泣: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: []}
+差: {jiaguwen: [], jinwen: [0, 1, 6, 7], chuwenzi: [0, 2], qinwenzi: []}
+嗟: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
