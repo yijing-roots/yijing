@@ -99,9 +99,9 @@
    variant Hex50L4: 渥 -> 剭
 237	齊九陵勿逐七日得六三震蘇蘇震行无眚九	于九陵勿逐七日得六三震蘇蘇震行无眚九	Hex51L2..Hex51L4	score=49	start=3915
    variant Hex51L2: 于 -> 齊
-237	六艮其止无咎利永貞六二艮其腓不拼其	六艮其趾无咎利永貞六二艮其腓不拯其	Hex52L1..Hex52L2	score=41	start=3991
+237	六艮其止无咎利永貞六二艮其腓不抍其	六艮其趾无咎利永貞六二艮其腓不拯其	Hex52L1..Hex52L2	score=41	start=3991
    variant Hex52L1: 趾 -> 止
-   variant Hex52L2: 拯 -> 拼
+   variant Hex52L2: 拯 -> 抍
 237	咎六二鳿漸于般飲食衎衎吉九三鳿漸	咎六二鴻漸于磐飲食衎衎吉九三鴻漸	Hex53L1..Hex53L3	score=33	start=4065
    variant Hex53L2: 鴻 -> 鳿
    variant Hex53L2: 磐 -> 般
