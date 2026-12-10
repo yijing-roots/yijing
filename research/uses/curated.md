@@ -2102,3 +2102,17 @@ b: {逝將去女，適彼樂土 @詩 國風 碩鼠}: "vou-me embora, deixar-te, 
 ## 攣
 c: {且古者嘗有紩衣攣領而王天下者 @晏 卷二}: "na antiguidade houve quem reinasse sob o céu com a roupa cosida e a gola amarrada" (com roupa simples).
 d: {膝攣 @史 卷79}: "os joelhos encolhidos" (a cara feia de 蔡澤, descrita pelo fisionomista); {上所以攣攣顧念我者，乃以平生容貌也 @漢 卷97上}: "se o imperador se prende tanto a mim, é pela minha aparência de sempre" (a dama 李, que não quis ser vista doente).
+
+## 密
+a: {遡其過澗，止旅乃密 @詩 大雅 公劉}: "subindo o vale do 過, os que pararam ali se assentaram, juntos" (o povo de 公劉); {成王不敢康，夙夜基命宥密 @詩 周頌 昊天有成命}: "o rei 成 não ousava descansar: dia e noite firmava o mandato, generoso e cuidadoso".
+b: {以魯之密邇於齊，而又小國也 @國 魯語下}: "porque 魯 fica bem junto de 齊, e é um país pequeno".
+c: {二十有八載，放勛乃殂落，百姓如喪考妣，三載，四海遏密八音 @書 堯典}: "no vigésimo oitavo ano, 放勛 (堯) morreu; o povo ficou como quem perde o pai e a mãe, e por três anos, entre os quatro mares, os oito sons ficaram fechados, em silêncio".
+
+## 雲
+a: {倬彼雲漢，為章于天 @詩 大雅 棫樸}: "brilhante é aquele rio de nuvens (a Via Láctea), que faz um desenho no céu"; {上天同雲，雨雪雰雰 @詩 小雅 信南山}: "o céu, todo de uma nuvem só; cai a neve em flocos"; {英英白雲，露彼菅茅 @詩 小雅 白華}: "brancas, leves, as nuvens molham de orvalho o capim".
+b: {出其東門，有女如雲 @詩 國風 出其東門}: "saio pela porta do leste: há moças como nuvens"; {凡分、至、啟、閉，必書雲物，為備故也 @左 僖公 5}: "nos equinócios, nos solstícios, no começo e no fim (das estações), sempre se anotam as nuvens e as cores do céu, para estar preparado".
+
+## 坦
+b: {君子坦蕩蕩，小人長戚戚 @論 述而}: "o nobre é plano e largo; o pequeno vive sempre aflito".
+c: {明乎坦塗，故生而不悅，死而不禍 @莊 秋水}: "quem entende o caminho plano não se alegra com a vida, nem vê desgraça na morte".
+d: {大道坦坦，去身不遠 @淮 原道訓}: "o grande caminho é plano, plano, e não está longe de nós".
