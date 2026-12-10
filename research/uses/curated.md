@@ -1512,3 +1512,18 @@ c: {期三百有六旬有六日 @書 堯典}: "o ano tem trezentos e seis 旬 e 
 a: {每懷靡及，四牡彭彭，八鸞鏘鏘 @詩 大雅 烝民}: "quatro cavalos a galope, oito guizos (鸞) tilintando"; {於粲洒埽，陳饋八簋 @詩 小雅 伐木}: "a casa varrida e brilhante: servem-se oito tigelas (簋)".
 b: {七月流火，八月萑葦 @詩 國風 七月}: "no sétimo mês a estrela do Fogo desce; no oitavo, (corta-se) o junco"; {遇艮之八 @左 襄公 9}: 穆姜 consulta o milefólio e "encontra o oito de 艮" (veja [[Linhas que mudam]]); {臣筮之，得泰之八 @國 晉語四}: "consultei o milefólio e obtive o oito de 泰".
 c: {百畝之糞，上農夫食九人，上次食八人 @孟 萬章下}: "cem 畝 adubados: o melhor lavrador alimenta nove pessoas, o seguinte oito"; {武王八年征伐耆 @書 耆夜}: "no oitavo ano, o rei 武 atacou 耆" (tiras de 清華, c. 305 AEC).
+
+## 前
+a: {在今予小子旦，非克有正，迪惟前人光 @書 君奭}: 周公: "eu, o pequeno 旦, não sei corrigir; sigo só a luz dos de antes (前人)"; {先輅在左塾之前 @書 顧命}: "o primeiro carro está diante do pavilhão da esquerda".
+b: {伯也執殳，爲王前驅 @詩 國風 伯兮}: "o meu senhor, com a lança, vai à frente (前驅) do rei"; {簡兮簡兮，方將萬舞，日之方中，在前上處 @詩 國風 簡兮}: "a grande dança vai começar; o sol está no meio do céu; ele está na frente, no alto".
+c: {便嬖不足使令於前與 @孟 梁惠王上}: "os favoritos não bastam para servir diante (前) de vós?"; {與升射者相左，交于階前，相揖 @儀 大射}: no rito do tiro, os arqueiros "se cruzam diante dos degraus (階前) e se saúdam".
+
+## 北
+a: {陟彼北山，言采其杞 @詩 小雅 北山}: "subo a montanha do norte para colher o goji (杞)"; {維北有斗，不可以挹酒漿 @詩 小雅 大東}: "ao norte há a Concha (斗, a Ursa Maior), mas não serve para tirar vinho"; {豺虎不食，投畀有北 @詩 小雅 巷伯}: sobre o caluniador: "se os chacais e os tigres não o comerem, jogai-o ao norte (o país frio do norte)".
+b: {出自北門，憂心殷殷 @詩 國風 北門}: "saio pela porta do norte, o coração aflito"; {三戰三北，乃至於吳 @國 吳語}: o exército de 越 vence 吳 "três vezes, e três vezes (吳) foge (北)", e chega à capital de 吳.
+c: {魯人從君戰，三戰三北 @韓 五蠹}: "um homem de 魯 foi à guerra com o seu senhor, e três vezes fugiu (北)": tinha um pai velho para sustentar.
+
+## 正
+a: {維龜正之，武王成之 @詩 大雅 文王有聲}: sobre a nova capital: "a tartaruga (o oráculo) a confirmou (正), o rei 武 a construiu"; {正月繁霜，我心憂傷 @詩 小雅 正月}: "no primeiro mês (正月; para o 毛傳, "o quarto mês de Xia", 夏之四月, quando a geada é um mau sinal), muita geada: o meu coração está aflito".
+b: {名不正，則言不順 @論 子路}: "se os nomes não estão certos (正), as palavras não seguem"; {禮以行義，信以守禮，刑以正邪 @左 僖公 28}: "o rito para pôr em prática o justo, a confiança para guardar o rito, a punição para endireitar (正) o torto".
+c: {征之為言正也，各欲正己也，焉用戰 @孟 盡心下}: "征 (marchar contra) quer dizer 正 (corrigir): cada um quer ser corrigido; para que a guerra?" (o 孟子 liga as duas palavras); {夏氏有罪，予畏上帝，不敢不正 @書 湯誓}: 湯 contra 夏: "夏 tem culpa; temo o Senhor do Alto, não ouso deixar de corrigi-lo (正)".
