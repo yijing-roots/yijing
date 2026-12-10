@@ -1896,3 +1896,12 @@ b: {出宿于泲，飲餞于禰 @詩 國風 泉水}: "(ao partir para casar) per
 ## 處
 a: {西南其戶，爰居爰處，爰笑爰語 @詩 小雅 斯干}: "as portas voltadas para o sudoeste: ali se mora, ali se fica, ali se ri, ali se conversa" (a casa nova); {自西徂東，靡所定處 @詩 大雅 桑柔}: "do oeste ao leste, nenhum lugar onde ficar"; {王事靡盬，不遑啟處 @詩 小雅 四牡}: "o serviço do rei não tem fim: não há tempo de sentar-se".
 b: {居處恭，執事敬，與人忠 @論 子路}: "em casa, respeitoso; no serviço, atento; com os outros, leal".
+
+## 盥
+a: {太保受同，降，盥 @書 顧命}: "o 太保 recebeu a taça, desceu, e lavou as mãos".
+b: {奉匜沃盥，既而揮之 @左 僖公 23}: "(懷嬴) segurava o jarro e derramava a água para ele lavar as mãos; e ele sacudiu as mãos (molhando-a)" (o príncipe 重耳, em 秦).
+d: {盥去手垢 @衡 70}: "o 盥 tira a sujeira das mãos".
+
+## 薦
+a: {於薦廣牡，相予肆祀 @詩 周頌 雝}: "oferece-se o macho grande, e ajudam-me a dispor o sacrifício"; {醓醢以薦，或燔或炙 @詩 大雅 行葦}: "o molho de carne é oferecido, uns assam, outros grelham".
+b: {君賜腥，必熟而薦之 @論 鄉黨}: "se o senhor lhe dava carne crua, cozinhava-a e a oferecia (aos antepassados)".
