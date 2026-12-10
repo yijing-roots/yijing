@@ -2042,3 +2042,13 @@ d: {方居則若磐石之不可拔也 @外傳 卷第3}: "parado, (o exército) �
 a: {質爾民人，謹爾侯度，用戒不虞 @詩 大雅 抑}: "endireita o teu povo, cuida das tuas regras de senhor, para te guardares do imprevisto" (不虞, "o que não se previu").
 b: {於虞人之箴曰：芒芒禹跡 @左 襄公 4}: "na advertência do 虞人 (o guarda das matas e da caça) se diz: 'vastos são os rastros de 禹'" (e segue: "os bichos têm o seu capim alto, cada um tem o seu lugar"); {于嗟乎騶虞 @詩 國風 騶虞}: "ah, o 騶虞!" (o animal do 說文, ou o guarda da caça real).
 c: {昔齊景公田，招虞人以旌，不至，將殺之 @孟 滕文公下}: "o duque 景 de 齊 foi caçar e chamou o 虞人 com uma bandeira; ele não veio, e o duque quis matá-lo" (porque o 虞人 se chama com o chapéu de pele, não com a bandeira); {有不虞之譽，有求全之毀 @孟 離婁上}: "há elogios que não se esperavam, e censuras para quem buscou ser perfeito".
+
+## 發
+a: {發彼小豝，殪此大兕 @詩 小雅 吉日}: "disparo contra aquele porquinho, abato aquele grande búfalo"; {實發實秀 @詩 大雅 生民}: "(o grão) brotou e espigou".
+b: {不憤不啟，不悱不發 @論 述而}: "a quem não se esforça, não abro; a quem não luta para dizer, não faço sair (a palavra)".
+c: {塗有餓莩而不知發 @孟 梁惠王上}: "nas estradas há mortos de fome, e (o rei) não sabe abrir (os celeiros)"; {君子引而不發，躍如也 @孟 盡心上}: "o nobre puxa (o arco) e não dispara: fica como quem vai saltar".
+
+## 納
+a: {出納王命，王之喉舌 @詩 大雅 烝民}: "leva para fora e traz para dentro as ordens do rei: é a garganta e a língua do rei" (o ministro 仲山甫).
+b: {乃歸女而納幣 @國 晉語四}: "devolveu a moça (à casa dela) e entregou os presentes (do noivado)" (納幣, um passo do casamento); {君實不察其罪，被此名也以出，人誰納我 @左 僖公 4}: "o senhor não examinou a culpa; saindo com essa fama, quem me receberá?".
+c: {泄柳閉門而不納 @孟 滕文公下}: "泄柳 fechou a porta e não (o) deixou entrar" (o príncipe que vinha visitá-lo).
