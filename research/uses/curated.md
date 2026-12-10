@@ -955,3 +955,35 @@ d: {輪轉而無窮，象日月之運行 @淮 兵略訓}: "a roda gira sem fim, 
 ## 弧
 b: {歸妹睽孤，寇張之弧 @左 僖公 15}: o duque 獻 de 晉 consulta o Yi sobre o casamento da filha 伯姬 com 秦 e obtém 歸妹 que muda para 睽 ([[Hex54]] → [[Hex38]]); o adivinho 史蘇 responde em versos que trazem 睽孤 e 寇張之弧, as palavras do [[Hex38L6]] (e também 車說其輹, como no [[Hex26L2]]); {其出之也，桃弧棘矢，以除其災 @左 昭公 4}: quando se tira o gelo guardado, "com o arco de pessegueiro e as flechas de espinheiro, afastam-se as desgraças".
 c: {子生，男子設弧於門左，女子設帨於門右 @禮 內則}: "quando nasce a criança, se é menino, pendura-se um arco à esquerda da porta; se é menina, um lenço à direita".
+
+## 腓
+a: {牛羊腓字之 @詩 大雅 生民}: o menino 后稷, abandonado no beco, é "abrigado e amamentado pelos bois e carneiros" (腓 lido "abrigar", de memória); {百卉具腓 @詩 小雅 四月}: no outono frio, "todas as plantas murcham" (腓 lido "murchar", de memória).
+c: {腓无胈，脛无毛 @莊 天下}: 禹 trabalhou tanto abrindo os rios que "a barriga da perna ficou sem carne (胈), a canela sem pelos"; {腓大於股，難以趣走 @韓 揚權}: "se a barriga da perna for maior que a coxa, é difícil correr".
+
+## 輔
+a: {其車既載，乃棄爾輔 @詩 小雅 正月}: "o carro já está carregado, e tu jogas fora os teus 輔" (as varas que seguram a carga; veja o [[CUHK Lexis]], acima).
+b: {輔車相依，脣亡齒寒 @左 僖公 5}: o provérbio que o ministro 宮之奇 lembra ao duque de 虞, para que não deixe o exército de 晉 passar para atacar o vizinho 虢: "o 輔 e o 車 dependem um do outro; perdidos os lábios, os dentes passam frio" (de memória, a nota de 杜預: 輔 é o osso da bochecha, 車 o maxilar que leva os dentes); {以夾輔周室 @左 僖公 4}: "para amparar dos dois lados (夾輔) a casa de Zhou".
+c: {輔之翼之 @孟 滕文公上}: "ajudá-los, dar-lhes asas" (as palavras do sábio 堯 sobre o povo).
+
+## 頰
+c: {麻朝相頰 @呂 卷二十}: entre os bons avaliadores de cavalos de antigamente, "麻朝 olhava as bochechas" (outros olhavam a boca e os dentes, os olhos, o peito…).
+d: {曼頰皓齒 @淮 脩務訓}: "as bochechas delicadas e os dentes brancos" das belas 西施 e 陽文, que não precisam de pó nem de perfume.
+
+## 舌
+a: {出納王命，王之喉舌 @詩 大雅 烝民}: o ministro 仲山甫 "recebe e transmite as ordens do rei: é a garganta e a língua do rei"; {莫捫朕舌，言不可逝矣 @詩 大雅 抑}: "ninguém segura a minha língua; (mas) a palavra dita não pode ser retirada"; {維南有箕，載翕其舌 @詩 小雅 大東}: "ao sul está a constelação 箕 (a Peneira), que recolhe a língua" (a forma das estrelas; a Peneira que não peneira).
+b: {而使舌人體委與之 @國 周語中}: os povos de fora, que trazem tributo, ficam do lado de fora da porta, "e se manda o 舌人 (o intérprete, 'o homem-língua') entregar-lhes" as carnes (體).
+c: {反舌無聲 @呂 卷五}: no quinto mês, "o 反舌 (um pássaro, 'a língua virada', que imita outros cantos) fica em silêncio".
+
+## 背
+a: {黃耇台背，以引以翼 @詩 大雅 行葦}: "os velhos de cabelo amarelado e costas de 台 (manchadas, como o peixe 鮐; veja o [[Erya]], acima), que são conduzidos e amparados" (o banquete dos anciãos).
+b: {焉得諼草？言樹之背 @詩 國風 伯兮}: a mulher cujo marido foi para a guerra: "onde achar a erva do esquecimento? Vou plantá-la atrás (da casa)" (de memória, os comentadores leem 背 como 北堂, a sala do lado norte); {背盟不祥 @左 成公 1}: "romper um juramento (virar-lhe as costas) traz desgraça".
+c: {睟然見於面、盎於背 @孟 盡心上}: a bondade do homem nobre "aparece clara no rosto, e cheia nas costas".
+
+## 腹
+a: {顧我、復我、出入腹我 @詩 小雅 蓼莪}: o filho que chora os pais: "olhavam por mim, voltavam para mim, entrando e saindo me levavam junto ao ventre (腹)".
+b: {赳赳武夫，公侯腹心 @詩 國風 兔罝}: "o guerreiro valente, barriga e coração do senhor" (o homem de confiança); {今予其敷心腹腎腸 @書 盤庚下}: o rei 盤庚 ao povo: "agora abro o coração, a barriga, os rins e as tripas" (digo tudo o que penso).
+c: {量腹而食，度身而衣 @墨 魯問}: "comer medindo a barriga, vestir medindo o corpo" (só o necessário).
+
+## 鼻
+c: {鼻之於臭也 @孟 盡心下}: os sentidos: "a boca para os sabores, os olhos para as cores, os ouvidos para os sons, o nariz para os cheiros"; {郢人堊漫其鼻端若蠅翼，使匠石斲之 @莊 徐無鬼}: "o homem de 郢 sujava a ponta do nariz com um pouco de cal, fino como a asa de uma mosca, e mandava o carpinteiro 石 tirá-lo com o machado" (e o machado tirava a cal sem ferir o nariz: 莊子 conta isso no túmulo do amigo 惠子, porque perdeu com quem falar).
+d: {若指之桑條以貫其鼻 @淮 主術訓}: com um ramo de amoreira passado pelo nariz, "uma criança pequena leva o boi pelos quatro mares": porque segue a natureza dele.
