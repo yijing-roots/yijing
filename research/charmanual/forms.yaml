@@ -462,3 +462,7 @@
 跛: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: [], zt: {chujian: [['195_8_0', '上博, c. 300 AEC']]}}
 咥: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['249_6_0', '集篆古文韻海, dinastia Song, forma de 𧩼']]}}
 愬: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+武: {jiaguwen: [0, 23], jinwen: [0, 5, 9], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['742_0_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1723_1_0', 商]], chujian: [['1055_3_0', '郭店, túmulo de c. 300 AEC']], qinjian: [['356_5_1', '睡虎地, túmulo de c. 217 AEC']]}}
+考: {jiaguwen: [0, 3, 7], jinwen: [0, 4, 12], chuwenzi: [], qinwenzi: [], zt: {jinwen: [['1170_5_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['776_8_0', '上博, c. 300 AEC']], qinjian: [['258_1_0', '睡虎地, túmulo de c. 217 AEC']]}}
+拔: {jiaguwen: [], jinwen: [], chuwenzi: [0, 3], qinwenzi: [0], zt: {qinjian: [['345_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+彙: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['1340_4_0', '集篆古文韻海, dinastia Song, forma de 蝟']]}}

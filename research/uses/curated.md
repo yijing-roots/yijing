@@ -2132,3 +2132,19 @@ b: {兄弟不知，咥其笑矣 @詩 國風 氓}: "os irmãos não sabem, e riem
 ## 愬
 b: {薄言往愬，逢彼之怒 @詩 國風 柏舟}: "fui me queixar, e encontrei a sua raiva"; {浸潤之譖，膚受之愬，不行焉，可謂明也已矣 @論 顏淵}: "a calúnia que se infiltra como água, a queixa que fere a pele: se não pegam em ti, podes ser chamado lúcido".
 c: {故易曰：愬愬履虎尾，終吉 @呂 卷十五}: "por isso o 易 diz: 愬愬履虎尾，終吉" (o [[Hex10L4]], com a ordem trocada; o rei 武, depois de vencer 殷, com medo e cuidado).
+
+## 武
+a: {履帝武敏歆 @詩 大雅 生民}: "pisou no dedão da pegada (武) do Senhor do Alto, e se comoveu" (姜嫄, que assim concebeu 后稷; 武 = "pegada", como no 爾雅); {武人東征，不皇朝矣 @詩 小雅 漸漸之石}: "os 武人 vão para o leste, nem têm tempo de ver a manhã".
+b: {夫文，止戈為武 @左 宣公 12}: "na escrita, 止 (parar) e 戈 (a alabarda) fazem 武" (o rei 莊 de 楚, que se recusa a erguer um monumento à vitória).
+
+## 考
+a: {畀我尸賓，壽考萬年 @詩 小雅 信南山}: "dai (a bênção) ao nosso 尸 e aos hóspedes: vida longa, até a velhice, por dez mil anos"; {乃穆考文王，肇國在西土 @書 酒誥}: "o teu respeitável pai, o rei 文, fundou o país na terra do oeste"; {考卜維王，宅是鎬京 @詩 大雅 文王有聲}: "examinou a tartaruga, o rei, e se instalou em 鎬京".
+b: {考槃在澗，碩人之寬 @詩 國風 考槃}: "completou a cabana no vale: o homem grande está à vontade".
+
+## 拔
+a: {帝省其山，柞棫斯拔，松柏斯兌 @詩 大雅 皇矣}: "o Senhor do Alto olhou aquele monte: os carvalhos foram arrancados, os pinheiros e os ciprestes abriram caminho".
+b: {天大雷電以風，禾盡偃，大木斯拔 @書 金縢}: "o céu deu grandes trovões e raios, com vento; o grão deitou todo, as grandes árvores foram arrancadas"; {拔本塞原 @左 昭公 9}: "arrancar a raiz, tapar a fonte".
+
+## 彙
+* Não aparece nos textos que temos antes dos Han, a não ser citando o Zhouyi.
+d: {在下位，則思與其類俱進，易曰：拔茅茹以其彙，征吉 @漢 卷36}: "estando embaixo, pensa em avançar junto com os da sua espécie; o 易 diz: 拔茅茹以其彙，征吉" (劉向, num memorial ao imperador: 彙 lido como 類, "a espécie, os semelhantes").
