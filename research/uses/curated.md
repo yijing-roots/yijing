@@ -473,3 +473,31 @@ a: {儀刑文王，萬邦作孚 @詩 大雅 文王}: "tomai 文王 como modelo, 
 b: {小信未孚，神弗福也 @左 莊公 10}: antes de uma batalha, o duque diz que nunca aumenta as vítimas e o jade das oferendas, "sempre com sinceridade"; a resposta: "uma sinceridade pequena ainda não inspira confiança (孚): os espíritos não abençoam"; {獄成而孚 @書 呂刑}: "o processo concluído, e digno de fé".
 c: {孚尹旁達，信也 @禮 聘義}: o brilho do jade que aparece por fora (孚尹), comparado à confiança; {天既孚命正厥德 @書 高宗肜日}: "o Céu já deu (ou confirmou) o mandato, para corrigir a virtude".
 d: {夫鴻鵠之未孚於卵也 @淮 人間訓}: "quando o cisne ainda não saiu do ovo" (孚 = chocar, eclodir, o sentido do 說文); {不得良雞覆伏孚育 @外傳 卷第5}: "sem uma boa galinha que cubra e choque (o ovo)".
+
+## 龍
+a: {龍旂陽陽 @詩 周頌 載見}: "os estandartes de dragão tremulam" (os senhores vêm ao rei); {既見君子，為龍為光 @詩 小雅 蓼蕭}: 龍 lido 寵, "favor, honra" (os comentários; também {我龍受之 @詩 周頌 酌}).
+b: {凡祀，啟蟄而郊，龍見而雩 @左 桓公 5}: "quando o Dragão (a constelação) aparece, faz-se o sacrifício da chuva"; {龍，水物也 @左 昭公 29}: "o dragão é coisa da água" (蔡墨, que cita em seguida as linhas do [[Hex01]] e do [[Hex02L6]]); {龍鬥于時門之外洧淵 @左 昭公 19}: "dragões lutaram fora do portão 時, no abismo do rio 洧" (compare o [[Hex02L6]]).
+c: {川淵者，魚龍之居也 @荀 致士篇}: "os rios e abismos são a morada dos peixes e dragões"; {夫龍之爲虫也，柔可狎而騎也 @韓 說難}: "o dragão é um bicho manso, que se pode montar; mas tem sob a garganta uma escama ao contrário": quem a toca, morre (a escama do soberano).
+d: {土龍致雨 @淮 墜形訓}: "o dragão de barro traz a chuva" (no rito da chuva).
+
+## 鼎
+a: {鼐鼎及鼒 @詩 周頌 絲衣}: "o caldeirão grande, o caldeirão, o caldeirão pequeno" (no sacrifício).
+b: {鼎之輕重，未可問也 @左 宣公 3}: o rei de 楚 pergunta o peso dos nove caldeirões dos Zhou; a resposta: "o peso dos caldeirões ainda não se pode perguntar" (o mandato está na virtude, não nos vasos); {以鑄刑鼎 @左 昭公 29}: "fundir as leis num caldeirão", que 孔子 condena.
+c: {九鼎既成，遷於三國 @墨 耕柱}: "os nove caldeirões, feitos, passaram por três dinastias".
+d: {若鼎足 @史 卷129}: "como os pés de um caldeirão" (três regiões que sustentam o país); {獲寶鼎 @史 卷1}: o "caldeirão precioso" achado por 黃帝, sinal do céu.
+
+## 井
+b: {目于眢井而拯之 @左 宣公 12}: "olhe para o poço seco e eu te tiro de lá" (o aviso secreto a um amigo antes de a cidade cair; compare 拯); {塞井夷灶 @左 成公 16}: "tapar os poços e aplainar os fogões" (para dar lugar à batalha); {季桓子穿井，獲如土缶 @國 魯語下}: "cavou um poço e achou algo como um jarro de barro" (dentro, um carneiro).
+c: {赤子匍匐將入井 @孟 滕文公上}: "a criança engatinhando que vai cair no poço"; {方里而井；井九百畝 @孟 滕文公上}: o 井田, o campo de nove lotes; {齊人之井飲者，相捽也 @莊 列禦寇}: "os de 齊 que bebem do poço brigam (por ele)".
+d: {鑿井而飲，耕田而食 @淮 齊俗訓}: "cavam poços para beber, aram os campos para comer" (a vida simples).
+
+## 首
+a: {拜手稽首 @書 召誥}: "curvar-se até as mãos e até o chão com a cabeça" (a reverência); {魚在在藻，有頒其首 @詩 小雅 魚藻}: "o peixe nas algas, de cabeça grande"; {牂羊墳首 @詩 小雅 苕之華}: "a ovelha de cabeça enorme" (no corpo magro: a fome).
+b: {有首領股肱，至于手拇毛脈 @國 楚語上}: a cidade como um corpo, "com cabeça e pescoço, pernas e braços, até os dedos, os pelos e as veias"; {曹其首也 @左 僖公 23}: "曹 será o primeiro (a ser punido)".
+c: {四海之內皆舉首而望之 @孟 滕文公下}: "dentro dos quatro mares todos levantariam a cabeça para olhar para ele"; {行者踐其首脊 @莊 天運}: o cão de palha do sacrifício, depois do rito: "os passantes pisam a cabeça e as costas dele".
+d: {斬首拜爵 @淮 氾論訓}: "cortar cabeças (de inimigos) e receber títulos".
+
+## 趾
+b: {三之日于耜，四之日舉趾 @詩 國風 七月}: "no terceiro mês, os arados; no quarto, levantam os pés" (vão arar); {莫敖必敗。舉趾高，心不固矣 @左 桓公 13}: "o general vai perder: levanta muito o pé, o coração não está firme"; {麟之趾 @詩 國風 麟之趾}: "os pés do 麟" (o unicórnio, que não pisa nos seres vivos).
+c: {叔山无趾，踵見仲尼 @莊 德充符}: "叔山 Sem-Dedos foi ver 孔子 andando sobre os calcanhares" (perdeu os dedos do pé num castigo e vem aprender); {請衽何趾 @禮 曲禮上}: "ao estender a esteira de dormir, perguntar para que lado (ficam) os pés".
+d: {敢私鑄鐵器煮鹽者，釱左趾 @史 卷30}: "quem fundir ferro ou fizer sal por conta própria terá o pé esquerdo preso numa argola de ferro".
