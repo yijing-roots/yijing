@@ -10,6 +10,10 @@
 ## 丌
 * Não aparece nos textos transmitidos que temos, que escrevem [[其]].
 
+## 事
+a: {偕偕士子，朝夕從事。王事靡盬，憂我父母 @詩 小雅 北山}: "o oficial, forte, de manhã à noite cumpre o serviço (從事); o serviço do rei (王事) não tem fim, e preocupa os meus pais" (王事, como em [[Hex02L3]] e [[Hex06L3]]).
+b: {國之大事，在祀與戎 @左 成公 13}: "os grandes assuntos (大事) do estado são os sacrifícios e a guerra"; {事父母，能竭其力 @論 學而}: "servir (事) o pai e a mãe, com todas as forças".
+
 ## 于
 a: {鳳皇于飛 @詩 大雅 卷阿}: "a fênix vai voando" (于 antes do verbo: "ir, pôr-se a"); {侵鎬及方，至于涇陽 @詩 小雅 六月}: os 玁狁 "invadiram 鎬 e 方, chegaram até (至于) 涇陽"; {王朝步自周，則至于豐 @書 召誥}: "o rei partiu de manhã de 周 e chegou a 豐".
 b: {燕燕于飛，差池其羽。之子于歸，遠送于野 @詩 國風 燕燕}: "as andorinhas vão voando, as asas desiguais; esta moça vai para a casa do marido (于歸); fui levá-la longe, até (于) o campo" (os dois sentidos juntos); {盟于犖 @左 僖公 1}: "fizeram um pacto em (于) 犖" (o uso mais comum nas crônicas: o lugar onde algo acontece); {吾十有五而志于學 @論 爲政}: "aos quinze anos pus o coração no (于) estudo".
@@ -173,6 +177,11 @@ d: {賞賜甚厚 @史 卷85}: "generosos" (os presentes).
 a: {天命不又 @詩 小雅 小宛}: "o mandato do céu não vem de novo" (毛傳: 又，復也, 又 = 復, "de novo"; 毛詩正義, 卷十二; a leitura 佑, "ajudar", não foi conferida); {彼有旨酒，又有嘉殽 @詩 小雅 正月}: "e também".
 b: {又何求 @左 定公 5}: "e ainda (o que mais pedir?)".
 c: {我得天下而不義，不爲也，又況於楚國乎 @墨 魯問}: 又況, "quanto mais".
+
+## 可
+a: {民亦勞止，汔可小康 @詩 大雅 民勞}: "o povo está cansado: que possa (可) ter um pouco de sossego"; {天不可信 @書 君奭}: "não se pode confiar (só) no céu".
+b: {東門之池，可以漚麻。彼美淑姬，可與晤歌 @詩 國風 東門之池}: "o lago da porta do leste serve para (可以) pôr o cânhamo de molho; aquela bela moça, com ela se pode conversar e cantar".
+c: {五畝之宅，樹之以桑，五十者可以衣帛矣 @孟 梁惠王上}: "uma casa de cinco 畝, com amoreiras plantadas: os de cinquenta anos poderão vestir seda".
 
 ## 吉
 a: {吉日維戊 @詩 小雅 吉日}: o dia auspicioso (para a caça); {藹藹王多吉士 @詩 大雅 卷阿}: 吉士, "homens bons"; {二月初吉 @詩 小雅 小明}: 初吉, o dia do começo do mês, como nos bronzes.
@@ -411,6 +420,11 @@ c: {羹飪，升左肩、臂、臑、肫、胳 @儀 士虞禮}: um dos cortes da
 b: {疾不可為也，在肓之上，膏之下 @左 成公 10}: 膏, a gordura junto ao coração; a doença do duque se esconde "acima do 肓, abaixo do 膏", onde nenhum remédio chega (daí 病入膏肓); {如百穀之仰膏雨焉 @左 襄公 19}: 膏雨, "a chuva que nutre os grãos".
 c: {膏腴之地也 @策 秦 四}: 膏腴, "terra gorda, fértil".
 d: {甘雨膏露以時降 @淮 時則訓}: "a chuva doce e o orvalho que nutre".
+
+## 自
+a: {伐木丁丁，鳥鳴嚶嚶。出自幽谷，遷于喬木 @詩 小雅 伐木}: "cortam árvores, tóc tóc; os pássaros cantam: saem do (自) vale escuro e mudam para as árvores altas"; {保右命之，自天申之 @詩 大雅 假樂}: "(o céu) o protege, o ajuda, o nomeia; desde (自) o céu, renova (a ordem)".
+b: {有朋自遠方來，不亦樂乎 @論 學而}: "ter amigos que vêm de (自) longe: não é uma alegria?".
+c: {夫人必自侮，然後人侮之 @孟 離婁上}: "a pessoa primeiro se despreza a si mesma (自), e depois os outros a desprezam".
 
 ## 般
 b: {宋人使門尹般如晉師告急 @左 僖公 28}: só em nomes de pessoa (門尹般, 子般, 蔡侯般).
