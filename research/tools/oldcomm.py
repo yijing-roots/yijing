@@ -20,18 +20,18 @@ def hexname(n):
 ALT = {'无妄': ['無妄', '无妄'], '恆': ['恒', '恆'], '既濟': ['既濟', '旣濟'], '兌': ['兌', '兊'],
        '遯': ['遯', '遁'], '噬嗑': ['噬嗑'], '大過': ['大過'], '頤': ['頤']}
 def alts(n): return ALT.get(n, [n])
-LINE = re.compile(r'^(初[六九]|[六九][二三四五]|上[六九]|用[六九])[：:]')
+LINE = re.compile(r'^(初[六九]|[六九][二三四五]|上[六九]|用[六九])[：:，,]')
 CAP = 9999 if FULL else 300
 
 def jijie(name):
     for f in sorted(glob.glob(os.path.join(T, '周易集解', '*.txt'))):
         ps = [p.strip() for p in open(f).read().split('\n') if p.strip()]
         for i, p in enumerate(ps):
-            if re.match(r'^\(.{1,3}下.{1,3}上\)。(%s)' % '|'.join(alts(name)), p) or \
+            if re.match(r'^\(.{1,3}[下上].{1,3}上\)。(%s)' % '|'.join(alts(name)), p) or \
                (name == '乾' and p.startswith('(乾下乾上)')):
                 out = []
                 for q in ps[i:]:
-                    if out and re.match(r'^\(.{1,3}下.{1,3}上\)', q): break
+                    if out and re.match(r'^\(.{1,3}[下上].{1,3}上\)', q): break
                     if out and name in ('乾', '坤') and q.startswith('《文言》'): break
                     out.append(q)
                 return out

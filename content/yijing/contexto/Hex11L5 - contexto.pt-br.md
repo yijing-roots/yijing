@@ -14,6 +14,11 @@ title: Hex11L5 - contexto
 ## Ecos
 * [[Zuozhuan]], 哀公 9 (486 AEC): 陽虎 obtém 泰之需, e a resposta fala de 帝乙之元子, 歸妹 e 祉, as palavras desta linha (ver [[Citações antigas do Zhouyi]]).
 
+## Comentários antigos
+* **九家易** (via [[Zhouyi Jijie]], 卷4): 婦人謂嫁曰歸, "a mulher chama o casar-se de 歸 (voltar)"; a linha 5 é a irmã do soberano, casada com a linha 2.
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 帝乙，紂父, "帝乙 é o pai de 紂"; 祉，福也, "bênção"; 離 é a barriga grande: "a irmã casa e engravida".
+* **王弼** ([[Zhouyi Zhengyi]]): também 婦人謂嫁曰歸: a mulher em lugar nobre se rebaixa para responder à linha 2, sem faltar ao rito.
+
 ## História e costumes
 * Um osso oracular de Zhou, achado ao pé do monte 岐, registra um rito no templo de 帝乙 (彝文武帝乙宗) ([[Origin and Early Development of the Zhou Changes]], p.98).
 * 顧頡剛 e 李鏡池 leram a linha como o casamento do rei 文 do poema 大明 ([[Rutt]], pp.29, 347). O [[Baihutong]] (卷8) diz que o 帝乙 do Yi é 成湯. Ver [[História e costumes no Zhouyi]].

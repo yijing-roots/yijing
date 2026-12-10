@@ -17,6 +17,10 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 70上-71下; [[Jicheng III]] p.149 do PDF): 趙簡子 quer atacar 衛 e manda o adivinho 史墨 ver; 史墨 volta atrasado e diz: em 衛 estão 蘧伯玉, 子路, 孔子, 子貢…, homens capazes de governar o mundo: como atacar? Cita 觀國之光，利用賓于王 (com 利, onde o nosso mw perdeu um caractere).
 * **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 觀國之光 mostra "a clareza (明) que alcança".
 
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷5): 坤 é o país; a linha 4 está na corte do rei e o serve como hóspede, e cita o [[Shijing]]: 莫敢不來享，莫敢不來王 (商頌 殷武; ele cita 莫敢不來賓).
+* **王弼** ([[Zhouyi Zhengyi]]): a linha mais perto do soberano: "conhece e pratica os ritos do país", por isso convém ser hóspede do rei.
+
 ## História e costumes
 * 以賓禮親邦國：春見曰朝…秋見曰覲 ([[Zhouli]], 春官, 大宗伯): as visitas dos senhores ao rei são o "rito dos hóspedes" (賓禮); no 覲禮 ([[Yili]]) o senhor traz os presentes da sua terra (庭實唯國所有). Nos ossos oraculares, 賓 é o rito de "receber como hóspede" o sol ou um ancestral ([[Allan 1991]], p.56).
 * 觀: 請觀於周樂, o príncipe 季札 de 吳 pede para ver a música de Zhou em 魯 ([[Zuozhuan]], 襄公 29).
