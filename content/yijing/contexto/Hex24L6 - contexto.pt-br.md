@@ -6,8 +6,7 @@ title: Hex24L6 - contexto
 ## As palavras no seu tempo
 * **迷**
     * 威儀卒迷，善人載尸 ([[Shijing]], 大雅 板): "a conduta perdeu o rumo, os bons ficam parados como estátuas".
-* **眚**
-    * 乃有大罪，非終，乃惟眚災……時乃不可殺 ([[Shangshu]], 康誥): "quem cometeu um grande crime, mas não por persistência, só por desgraça (眚災), não deve ser morto".
+* **眚** (a falha sem intenção, a desgraça): 乃惟眚災 ([[Shangshu]], 康誥).
 * **十年**
     * 或十年，或七八年，或五六年 ([[Shangshu]], 無逸): os reis que só buscavam o prazer reinaram "dez anos, ou sete, oito, ou cinco, seis".
 
