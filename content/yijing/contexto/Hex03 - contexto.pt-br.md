@@ -11,3 +11,8 @@ title: Hex03 - contexto
 ## Ecos
 * [[Guoyu]], 晉語四 (c. 637 AEC): 重耳 obtém 屯 e 豫; 司空季子 cita 元亨利貞，勿用有攸往，利建侯 e explica cada palavra: 我命筮曰「尚有晉國」，筮告我曰「利建侯」, "pedi ao milefólio: 'que eu tenha o país de 晉'; ele me respondeu: 'favorável estabelecer senhores'".
 * [[Zuozhuan]], 昭公 7 (535 AEC): consulta sobre o herdeiro de 衛: 其繇曰「利建侯」, e o adivinho discute se 建 ("estabelecer") é o mesmo que suceder.
+
+## Comentários antigos
+* [[Jingdian Shiwen]]: 屯 é 難, "dificuldade", e também 盈, "encher".
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 震 (o trigrama de baixo) é "senhor feudal" (侯); a linha 1, firme, é difícil de arrancar: por isso "estabelecer senhores", e cita o 老子: "quem estabelece bem não é arrancado" (善建者不拔).
+* **王弼** ([[Zhouyi Zhengyi]]): 屯 é o primeiro encontro do firme e do flexível, quando nasce a dificuldade; 得王則定, "achando um rei, tudo se firma".

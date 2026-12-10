@@ -20,3 +20,8 @@ title: Hex03L6 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **衷** ([[Yi zhi yi]], col. 22下-23上; [[Jicheng III]] p.101 do PDF): o 泣血 de 肫 é um dos "cinco textos" da falha do yin (quieto sem conseguir se mover). O 衷 escreve 泣血, como o texto recebido; o nosso mw tem 汲血.
+
+## Comentários antigos
+* **九家易** (via [[Zhouyi Jijie]], 卷2): o trigrama 坎 é o sangue, o 離 escondido é o olho, o 艮 é a mão: "tapar os olhos e verter sangue, a imagem do choro".
+* [[Jingdian Shiwen]]: o 說文 diz que 漣 é "lágrimas caindo".
+* **王弼** ([[Zhouyi Zhengyi]]): no extremo do perigo, sem par embaixo e sem para onde ir, "não tem em quem se apoiar".

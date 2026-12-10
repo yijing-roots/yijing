@@ -20,5 +20,10 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 55下-56下; [[Jicheng III]] p.143 do PDF): cita 直方大，不習，无不利, como o nosso mw. 直方 é "a sabedoria"; 不習 é (lacuna) "…quem não está em paz"; 无不利 é "não ter faltas". Quem trata os outros com virtude fraca perde a harmonia com eles.
 * **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和, numa lista de oito citações: 直方大，不習 mostra "a justiça (義) que alcança".
 
+## Comentários antigos
+* **荀爽** (via [[Zhouyi Jijie]], 卷2): 大 é o yang; 不習: só responde quando o outro canta, "não ousa ensaiar antes".
+* **干寶** (via [[Zhouyi Jijie]], 卷2): 直 é a virtude do súdito, 方 a da justiça, 大 o corpo da terra; 不習: o letrado que já tem as virtudes pode servir ao rei sem ter estudado para o cargo, e a moça pode se casar sem ter estudado para esposa.
+* **王弼** ([[Zhouyi Zhengyi]]): segue a sua natureza e as coisas nascem sozinhas, sem cultivo: por isso "não pratica, e nada deixa de ser favorável".
+
 ## Leituras
 * [[Wang Huaping 2020]] (p.18) suspeita que 直方大 descreva as rachaduras do casco na adivinhação pelo fogo: "reta, paralela, grossa"; e lê 不習 como 不襲, "não repetir a consulta" (朱駿聲; o 左傳 diz 卜不襲吉).

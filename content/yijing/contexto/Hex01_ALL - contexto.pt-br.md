@@ -19,3 +19,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 2上-2下; [[Jicheng III]] p.91 do PDF): "o 用九 é cheio (盈)"; e, "por não praticar e mesmo assim estar pronto" (因不習而備), o Yi diz 見羣蠪无首吉 (蠪 por 龍).
 * **衷** ([[Yi zhi yi]], col. 26上; [[Jicheng III]] p.102 do PDF): 羣龍无首 é "refinado (文) e sábio".
 * **衷** ([[Yi zhi yi]], col. 34下-35上; [[Jicheng III]] p.105 do PDF): cita 見羣蠪无首. Confúcio: é "ceder o bem": o senhor que vive entre os pares não ousa ser o primeiro no bem; o dragão se move sem esperar a luz e sobe sem degraus.
+
+## Comentários antigos
+* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]], 卷1): 九 é "a virtude do céu"; quem, firme e forte, se põe à frente dos outros não é aceito por eles: por isso o bom de 乾 está em "não ter cabeça" (无首), como o de 坤 em 永貞.
+* **宋衷** (via [[Zhouyi Jijie]], 卷1): as seis posições são todas 九, e isso é "ver o bando de dragões"; ninguém pode ir à frente do começo das coisas: 先之者凶，隨之者吉, "quem vai à frente tem desgraça, quem segue tem sorte".

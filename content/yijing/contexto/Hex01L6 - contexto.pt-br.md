@@ -24,3 +24,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 22上; [[Jicheng III]] p.101 do PDF): o 炕龍 de 鍵 é o primeiro dos "cinco textos" que mostram a falha do firme: mover-se sem saber ficar quieto.
 * **衷** ([[Yi zhi yi]], col. 26上; [[Jicheng III]] p.102 do PDF): 炕龍有悔 é "alto e briguento" (高而爭).
 * **衷** ([[Yi zhi yi]], col. 31上-31下; [[Jicheng III]] p.104 do PDF): quem sobe e corta os laços com os de baixo não fica muito tempo no lugar e acumula culpas.
+
+## Comentários antigos
+* **子夏傳** (via [[Jingdian Shiwen]]): 亢 é 極, "o extremo"; o 廣雅: 高, "alto".
+* **王肅** (via [[Zhouyi Jijie]], 卷1): 窮高曰亢, "subir até o fim é 亢": sabe avançar e esquece de recuar, por isso o arrependimento.
+* **干寶** (via [[Zhouyi Jijie]], 卷1): 亢 é 過, "passar da medida": a vitória militar já feita, o sentido das armas é parar.
+* **孔穎達** ([[Zhouyi Zhengyi]]): conta que 鄭玄 dava como exemplo os últimos anos de 堯, com os "quatro malvados" (四凶) na corte: arrependimento, mas sem grande desgraça.
