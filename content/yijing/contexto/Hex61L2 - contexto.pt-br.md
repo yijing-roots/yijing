@@ -21,3 +21,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 28下-29下; [[Jicheng III]] p.56 do PDF): cita 鳴鶴在陰，亓子和之。我有好爵，與璽贏之. Confúcio: os filhotes seguem: é a ligação; um canta, o outro responde: é a harmonia; "好爵 é o bom vinho": quem tem uma taça e a divide com todos.
 * **繫辭** ([[Mawangdui Xici]], col. 12上-13下; [[Jicheng III]] p.69 do PDF): cita a linha com 吾與璽羸之, como o nosso mw (…好爵吾…羸�). Confúcio: o senhor diz uma boa palavra em casa e mil 里 adiante lhe respondem; as palavras e os atos são a dobradiça do senhor, com que move céu e terra. É o texto do 繫辭 recebido.
 * **繆和** ([[Miao He]], col. 29下-32下; [[Jicheng III]] p.133-134 do PDF): o discípulo 吳孟 pergunta pela linha. Resposta: o governante é o pai e a mãe do povo e o povo é o seu filho; quando ele dá uma ordem, o povo responde até a morte: 亓子和之. Os cargos e salários estão nas mãos do governante, e ele não os dá à toa.
+
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): 靡，共也, "partilhar"; o 震 é cantar, o 離 a garça; o 坎 é a sombra e a noite: "a garça conhece a meia-noite" (canta à meia-noite); o 離 é a taça (爵), "a taça é a posição".
+* [[Jingdian Shiwen]]: 靡 é 散, "espalhar" (assim **干寶**); o 韓詩: 共, "partilhar" (assim **孟喜**); **陸績** escreve 䌕, **京房** 劘. 好: **孟喜**: 好 é 小, "pequeno".
+* **王弼** ([[Zhouyi Zhengyi]]): embaixo de dois yin, mas no meio, "segue a sua verdade": "a sinceridade ao extremo, mesmo no escuro, recebe resposta"; não guarda o poder para si: "eu tenho uma boa taça e a reparto com as coisas".
