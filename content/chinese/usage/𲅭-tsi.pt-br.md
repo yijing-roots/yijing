@@ -20,11 +20,13 @@ O nome do [[Hex56]] (旅) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex56]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 旅:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/旅-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲929 合26735 出組 (36 formas no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/旅-867_1_1-wbg.png) — [[Zi Tools]] 867_1_1.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/旅-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 曾119 (6 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/旅-201_5_0-wbg.png) — [[Zi Tools]] 201_5_0.
     * 《說文》：“旅，軍之五百人為旅。从㫃，从从；从，俱也。𣥏，古文旅。古文以為魯、衛之魯。”
 
 ### Na literatura

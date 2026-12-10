@@ -26,10 +26,12 @@ O nome do [[Hex59]] (渙) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex59]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
-* 睿: o [[Xiaoxuetang]] não dá formas antigas com este caractere (podem estar sob outro).
-* 渙: o [[Xiaoxuetang]] não dá formas antigas com este caractere (podem estar sob outro).
+* 睿:
+    * Forma transmitida (說文解字, Han do Leste, forma de 叡): ![forma transmitida](/chinese/pict/hist/睿-391_0_1-wbg.png) — [[Zi Tools]] 391_0_1.
+    * O [[Xiaoxuetang]] não tem formas antigas deste caractere.
+* 渙: nem o [[Xiaoxuetang]] nem o [[Zi Tools]] dão formas antigas deste caractere (nem de 奐, no [[Zi Tools]]).
 
 ### Na literatura
 * [[Tsinghua IV]], nota 37: 睿 dá o som; está por 渙. Ainda não lemos outros estudos sobre esta forma.

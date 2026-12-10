@@ -27,14 +27,18 @@ O nome do [[Hex36]] (明夷) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de
 * Os outros textos: veja o [[Hex36]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 夷:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/夷-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 合17027 賓組 (1 forma no total).
+    * Bronze (Zhou do Oeste, período final, c. 850-771 AEC): ![bronze](/chinese/pict/hist/夷-1443_5_0-wbg.png) — [[Zi Tools]] 1443_5_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/夷-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 曾131 (3 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/夷-304_3_0-wbg.png) — [[Zi Tools]] 304_3_0.
     * 《說文》：“夷，平也。从大，从弓。東方之人也。”
 * 尸:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/尸-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 鐵35.2 合20643 (16 formas no total).
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/尸-1197_5_0-wbg.png) — [[Zi Tools]] 1197_5_0.
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/尸-258_5_0-wbg.png) — [[Zi Tools]] 258_5_0.
     * 《說文》：“尸，陳也。象卧之形。”
 
 ### Na literatura

@@ -20,11 +20,13 @@ O nome do [[Hex45]] (萃) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex45]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 卒:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/卒-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲337 合35428 黃組 (27 formas no total).
+    * Bronze (Primaveras e Outonos, período médio, c. 670-570 AEC): ![bronze](/chinese/pict/hist/卒-1145_3_0-wbg.png) — [[Zi Tools]] 1145_3_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/卒-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 仰25.2 (33 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/卒-255_7_0-wbg.png) — [[Zi Tools]] 255_7_0.
     * 《說文》：“卒，隸人給事者衣為卒。卒，衣有題識者。”
 
 ### Na literatura

@@ -26,15 +26,18 @@ O nome do [[Hex41]] (損) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex41]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 鼎:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/鼎-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲1180 合30288 何組 (26 formas no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/鼎-918_5_0-wbg.png) — [[Zi Tools]] 918_5_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/鼎-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 上(1).性.1 (21 formas no total).
     * 《說文》：“鼎，三足兩耳，和五味之寶器也。昔禹收九牧之金，鑄鼎荊山之下。入山林川澤，螭魅蝄蜽，莫能逢之，以協承天休。《易》卦，巽木於（火）下者為鼎，象析木以炊也。籀文以鼎為貞字。”
 * 員:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/員-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 後2.1.11 (7 formas no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/員-797_3_1-wbg.png) — [[Zi Tools]] 797_3_1.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/員-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 秦1.2 (61 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/員-183_1_0-wbg.png) — [[Zi Tools]] 183_1_0.
     * 《說文》：“員，物數也。从貝，口聲。鼎，籀文从鼎。”
 
 ### Na literatura

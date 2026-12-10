@@ -19,11 +19,13 @@ O nome do [[Hex35]] (晉) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex35]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 晉:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/晉-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 拾13.1 合19568 賓組 (2 formas no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/晉-854_0_0-wbg.png) — [[Zi Tools]] 854_0_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/晉-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 曾14 (19 formas no total).
+    * Tiras de Qin (關沮, c. 209 AEC): ![tiras de Qin](/chinese/pict/hist/晉-198_4_0-wbg.png) — [[Zi Tools]] 198_4_0.
     * 《說文》：“㬜，進也，日出萬物進。从日，从臸。”
 
 ### Na literatura

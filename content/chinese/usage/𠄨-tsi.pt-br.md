@@ -20,11 +20,13 @@ O nome do [[Hex32]] (恆) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex32]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 恆:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/恆-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 鐵199.3 合14764 (11 formas no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC, forma de 恒): ![bronze](/chinese/pict/hist/恒-1864_4_0-wbg.png) — [[Zi Tools]] 1864_4_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/恆-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.137反 (69 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC, forma de 恒): ![tiras de Qin](/chinese/pict/hist/恒-376_2_0-wbg.png) — [[Zi Tools]] 376_2_0.
     * 《說文》：“恆，常也。从心，从舟，在二之閒上下，心以舟施恆也。𠄨，古文恆从月。《詩》曰：‘如月之恆。’”
 
 ### Na literatura

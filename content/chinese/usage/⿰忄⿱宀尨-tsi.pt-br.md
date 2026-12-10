@@ -28,15 +28,17 @@ O nome do [[Hex04]] (蒙) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex04]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 尨:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/尨-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 前4.52.3 合4652 賓組 (3 formas no total).
+    * Ossos oraculares (grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/尨-597_7_0-wbg.png) — [[Zi Tools]] 597_7_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/尨-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 曾170 (7 formas no total).
     * 《說文》：“尨，犬之多毛者。从犬，从彡。”
 * 寵:
     * Bronze (dinastia Zhou): ![bronze](/chinese/pict/hist/寵-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 其鐘 西周晚期 集成187 (4 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/寵-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.135 (1 forma no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/寵-222_6_0-wbg.png) — [[Zi Tools]] 222_6_0.
     * 《說文》：“寵，尊居也。从宀，龍聲。”
 
 ### Na literatura

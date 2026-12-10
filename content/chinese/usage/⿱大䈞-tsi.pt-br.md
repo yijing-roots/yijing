@@ -27,15 +27,19 @@ O nome do [[Hex26]] (大畜) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de
 * Os outros textos: veja o [[Hex26]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 大:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/大-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲387 合22421 𠂤歷間 (47 formas no total).
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/大-1431_5_0-wbg.png) — [[Zi Tools]] 1431_5_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/大-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 仰25.8 (100 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/大-303_0_0-wbg.png) — [[Zi Tools]] 303_0_0.
     * 《說文》：“大，天大、地大、人亦大，故大象人形。”
 * 竹:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/竹-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 乙4508 合22067 午組 (12 formas no total).
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/竹-503_2_0-wbg.png) — [[Zi Tools]] 503_2_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/竹-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.150 (4 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/竹-129_2_0-wbg.png) — [[Zi Tools]] 129_2_0.
     * 《說文》：“竹，冬生艸也。象形。下垂者，箁箬也。”
 
 ### Na literatura

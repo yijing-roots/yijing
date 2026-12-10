@@ -25,12 +25,16 @@ O nome do [[Hex27]] (頤) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex27]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
-* 頤: o [[Xiaoxuetang]] não dá formas antigas com este caractere (podem estar sob outro).
+* 頤:
+    * Tiras de Han (張家山, túmulo de c. 186 AEC): ![tiras de Han](/chinese/pict/hist/頤-249_6_0-wbg.png) — [[Zi Tools]] 249_6_0.
+    * O [[Xiaoxuetang]] não tem formas antigas deste caractere.
 * 齒:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/齒-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲2319 合21406 (28 formas no total).
+    * Bronze (Reinos Combatentes, período final, c. 300-221 AEC): ![bronze](/chinese/pict/hist/齒-224_2_1-wbg.png) — [[Zi Tools]] 224_2_1.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/齒-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 仰25.25 (24 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/齒-53_2_1-wbg.png) — [[Zi Tools]] 53_2_1.
     * 《說文》：“齒，口齗骨也。象口齒之形。止聲。𠚒，古文齒字。”
 
 ### Na literatura

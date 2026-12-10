@@ -26,15 +26,19 @@ O nome do [[Hex19]] (臨) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex19]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 林:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/林-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 河621 (13 formas no total).
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/林-745_4_0-wbg.png) — [[Zi Tools]] 745_4_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/林-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 上(2).容.31-32 (3 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/林-174_6_1-wbg.png) — [[Zi Tools]] 174_6_1.
     * 《說文》：“林，平土有叢木曰林。从二木。”
 * 臨:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/臨-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 合36418 黃組 (1 forma no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/臨-1135_2_0-wbg.png) — [[Zi Tools]] 1135_2_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/臨-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.33 (8 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/臨-252_2_0-wbg.png) — [[Zi Tools]] 252_2_0.
     * 《說文》：“臨，監臨也。从臥，品聲。”
 
 ### Na literatura
