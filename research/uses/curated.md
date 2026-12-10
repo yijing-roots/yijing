@@ -2242,3 +2242,23 @@ c: {殷人尚白，大事斂用日中，戎事乘翰，牲用白 @禮 檀弓上}
 a: {帝謂文王：無然畔援，無然歆羨 @詩 大雅 皇矣}: "帝 disse ao rei 文: não sejas inconstante, não sejas cobiçoso" (帝 fala ao rei, como uma pessoa).
 b: {帝命不違，至于湯齊 @詩 商頌 長發}: no hino dos descendentes de Shang, "a ordem de 帝 não foi desobedecida, até 湯 (o fundador)".
 c: {其日甲乙。其帝大皡，其神句芒 @禮 月令}: no primeiro mês da primavera (孟春), "os seus dias são 甲 e 乙; o seu 帝 é 大皡, o seu espírito é 句芒": um 帝 para cada estação e direção.
+
+## 幽
+a: {伐木丁丁，鳥鳴嚶嚶。出自幽谷，遷于喬木 @詩 小雅 伐木}: "cortam árvores, tóc tóc; o pássaro canta, ying ying; sai do vale escuro (幽谷) e muda para a árvore alta" (o 幽谷 do [[Hex47L1]]); {秩秩斯干，幽幽南山 @詩 小雅 斯干}: "corre o riacho, fundo (幽幽) é o monte do sul".
+b: {幽王二年，西周三川皆震 @國 周語上}: "no segundo ano do rei 幽 (c. 780 AEC), os três rios de Zhou do Oeste tremeram" (um terremoto: 幽 como nome do rei).
+c: {吾聞出於幽谷遷于喬木者，未聞下喬木而入於幽谷者 @孟 滕文公上}: "ouvi falar de quem sai do vale escuro (幽谷) para a árvore alta; nunca de quem desce da árvore alta para entrar no vale escuro" (citando o poema; o "entrar no vale escuro" é o do [[Hex47L1]]).
+
+## 望
+a: {惟二月既望，越六日乙未，王朝步自周，則至于豐 @書 召誥}: "no segundo mês, passada a lua cheia (既望), seis dias depois, no dia 乙未, o rei partiu de manhã de 周 e chegou a 豐" (既望 como data, como no [[Hex54L5]] de Mawangdui).
+b: {燕燕于飛，差池其羽。之子于歸，遠送于野。瞻望弗及，泣涕如雨 @詩 國風 燕燕}: "as andorinhas vão voando… esta moça vai para a casa do marido; fui levá-la longe, até o campo; olho ao longe (瞻望) e não a alcanço, e choro como chuva".
+c: {民望之，若大旱之望雲霓也 @孟 梁惠王下}: "o povo o esperava (望) como, na grande seca, se espera (望) as nuvens e o arco-íris".
+
+## 習
+a: {習習谷風，維風及雨 @詩 小雅 谷風}: "sopra e sopra (習習) o vento do vale, vento e depois chuva" (習習, o vento que volta e volta).
+b: {乃卜三龜，一習吉 @書 金縢}: "então consultaram três cascos de tartaruga, e todos repetiram (一習) 'fortuna'" (習 como nos ossos: a consulta que dá o mesmo resultado de novo); {學而時習之，不亦說乎 @論 學而}: "aprender e, no tempo certo, praticar (習) o que se aprendeu: não é uma alegria?".
+c: {左右近習 @韓 八姦}: "os da direita e da esquerda, os íntimos (近習)": os que estão sempre perto do senhor.
+
+## 章
+a: {倬彼雲漢，為章于天 @詩 大雅 棫樸}: "vasta, a Via Láctea faz um desenho (章) no céu"; e, logo depois, {追琢其章，金玉其相 @詩 大雅 棫樸}: "gravado e polido o seu padrão (章), de ouro e jade a sua forma".
+b: {吾黨之小子狂簡，斐然成章，不知所以裁之 @論 公冶長}: "os jovens da minha terra são ousados e simples; têm um brilho que já forma um padrão (成章), mas não sabem como cortá-lo (como um tecido)".
+c: {非以刻鏤華文章之色以爲不美也 @墨 非樂上}: "não é que (o mestre 墨) achasse feias as cores das gravuras e dos padrões (文章)".
