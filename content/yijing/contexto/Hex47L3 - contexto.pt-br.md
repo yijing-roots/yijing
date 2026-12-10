@@ -9,7 +9,7 @@ title: Hex47L3 - contexto
     * 吾見師之出，而不見其入也 ([[Zuozhuan]], 僖公 32, 628 AEC): 蹇叔 chora diante do exército de 秦: "vejo o exército sair, não o verei entrar".
 
 ## Ecos
-* [[Zuozhuan]], 襄公 25 (548 AEC): 崔杼 quer casar com a viúva 棠姜, consulta e obtém 困之大過; 陳文子 cita esta linha para dizer que o casamento traz desgraça (de memória: este ano falta no nosso texto do Zuozhuan, não foi conferido).
+* [[Zuozhuan]], 襄公 25 (548 AEC): 崔杼 quer casar com a viúva 棠姜, consulta e obtém 困之大過 (esta linha muda). Os adivinhos dizem que é favorável; 陳文子 discorda e cita a linha como o 繇 (as palavras do oráculo): 困于石，據于蒺梨，入于其宮，不見其妻，凶 (蒺梨 no Wikisource; 蒺藜 no 春秋左傳正義 de 阮元), e a explica parte por parte: 困于石，往不濟也 ("não se chega ao outro lado"); 據于蒺梨，所恃傷也 ("aquilo em que se apoia fere"; 可恃 no Wikisource); 入于其宮，不見其妻，凶，無所歸也 ("não há para onde voltar"). 崔杼 casa assim mesmo; no mesmo ano o duque 莊公 de 齊 se envolve com 棠姜, e 崔杼 o mata (ver [[Citações antigas do Zhouyi]]).
 * [[Hanshi Waizhuan]], 卷6: 易曰：「困于石，據于蒺藜，入于其宮，不見其妻，凶。」此言困而不見據賢者也, "isto diz: em apuro, não se apoiar nos sábios"; e dá exemplos de reis que, em apuro, se apoiaram em bons conselheiros (秦繆公, 晉文公, 句踐, 齊桓公) (ver [[Citações antigas do Zhouyi]]).
 
 ## Nos comentários de Mawangdui
