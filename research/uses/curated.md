@@ -194,6 +194,11 @@ b: {非予有咎 @書 盤庚上}: "a culpa não é minha"; {必受其咎 @左 �
 c: {括囊，無咎無譽 @荀 非相}: a citação de [[Hex02L4]].
 d: {貌之不恭，是謂不肅，厥咎狂 @漢 卷27}: 咎, "a falha" (do governante) que os presságios revelam, na doutrina do 洪範五行傳.
 
+## 在
+a: {王在靈囿，麀鹿攸伏 @詩 大雅 靈臺}: "o rei está (在) no parque de 靈; as corças estão deitadas"; {魚在在藻，有頒其首 @詩 小雅 魚藻}: "o peixe está, está (在在) entre as algas, de cabeça grande".
+b: {子在川上曰：逝者如斯夫 @論 子罕}: "o mestre estava (在) à beira do rio e disse: o que passa é assim!".
+c: {道在邇，而求諸遠 @孟 離婁上}: "o caminho está (在) perto, e o procuram longe".
+
 ## 壇
 b: {大適小，則為壇 @左 襄公 28}: "quando um grande Estado visita um pequeno, ergue-se um altar de terra" (子產 sobre o rito das visitas).
 c: {去祧爲壇，去壇爲墠 @禮 祭法}: 壇, o altar de terra elevado, e 墠, o terreiro aplainado; {壇高八尺 @墨 迎敵祠}: os altares para receber o inimigo, um em cada direção.
@@ -298,6 +303,11 @@ c: {作之君，作之師 @孟 梁惠王下}: "(o céu) fez para o povo um senho
 b: {初，畢萬筮仕於晉，遇屯之比 @左 閔公 1}: o hexagrama, numa consulta (veja [[Citações antigas do Zhouyi]]); {夫屯，晝夜九日 @左 哀公 1}: "os soldados ficaram acampados, dia e noite, nove dias" (o cerco de 蔡).
 c: {心若縣於天地之間，慰暋沈屯 @莊 外物}: 沈屯, "abatido, apertado" (o coração suspenso entre o céu e a terra, angustiado e abatido; o sentido exato é discutido): perto do "dificuldade" do 說文; {置屯道 @墨 號令}: "postos de guarda".
 d: {則守屯田 @漢 卷64下}: 屯田, as colônias agrícolas dos soldados na fronteira.
+
+## 弗
+a: {厥父菑，厥子乃弗肯播，矧肯穫 @書 大誥}: "o pai abriu o campo (菑), e o filho não quer (弗肯) semear: quanto mais colher!" (菑, o campo novo, como em [[Hex25L2]]); {南山律律，飄風弗弗 @詩 小雅 蓼莪}: "o monte do sul é alto, o vento forte sopra, 弗弗" (aqui só o som do vento).
+b: {吾與女，弗如也 @論 公冶長}: o mestre a 子貢: "eu e tu não chegamos (弗如) a ele" (a 顏回).
+c: {雖有嘉肴，弗食，不知其旨也 @禮 學記}: "mesmo havendo um bom prato, quem não (弗) come não conhece o seu sabor".
 
 ## 往
 a: {王命南仲，往城于方 @詩 小雅 出車}: "o rei ordenou a 南仲 que fosse fortificar 方"; {昔我往矣 @詩 小雅 出車}: "quando parti"; {既往既來 @詩 小雅 大東}: "foi e voltou"; {靡所止疑，云徂何往 @詩 大雅 桑柔}: "sem onde parar: para onde ir?"; {予惟往求朕攸濟 @書 大誥}: "eu vou buscar por onde atravessar" (com 攸, como o 有攸往 do Zhouyi).
