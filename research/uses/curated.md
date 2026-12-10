@@ -2179,3 +2179,19 @@ b: {衡門之下，可以棲遲 @詩 國風 衡門}: "debaixo da porta de uma tr
 ## 由
 a: {不愆不忘，率由舊章 @詩 大雅 假樂}: "não erra, não esquece: segue, por inteiro, as regras antigas" (由, "seguir, ir por"); {王麻冕黼裳，由賓階隮 @書 顧命}: "o rei, de chapéu de cânhamo e saia bordada, subiu pela escada dos hóspedes".
 b: {由是得罪 @左 哀公 11}: "por isso, ofendeu (o senhor)" (由, "a partir de, por causa de").
+
+## 冥
+a: {無將大車，維塵冥冥 @詩 小雅 無將大車}: "não empurres o carro grande: só há poeira, escura, escura".
+b: {冥勤其官而水死 @國 魯語上}: "冥 trabalhou no seu cargo e morreu na água" (冥, um antepassado dos 商, cuidando das águas; por isso recebia sacrifício).
+c: {至道之精，窈窈冥冥 @莊 在宥}: "a essência do caminho perfeito é funda, funda, escura, escura".
+
+## 裕
+a: {此令兄弟，綽綽有裕 @詩 小雅 角弓}: "estes bons irmãos são largos, generosos, têm folga"; {若德裕乃身，不廢在王命 @書 康誥}: "como a virtude, alarga a tua pessoa, e não falharás no mandato do rei".
+b: {叔父若能光裕大德 @國 周語中}: "se tu, tio, puderes tornar clara e larga a grande virtude".
+
+## 闚
+b: {譬之宮牆，賜之牆也及肩，闚見室家之好 @論 子張}: "compara com o muro de uma casa: o meu muro chega ao ombro, e espiando se vê o que há de bom na casa" (子貢 falando de si, diante do muro alto de 孔子).
+c: {鳥鵲之巢可攀援而闚 @莊 馬蹄}: "(no tempo antigo) podia-se subir e espiar os ninhos das pegas"; {宋元君夜夢丈夫被髮闚阿門 @莊 外物}: "o senhor 元 de 宋 sonhou de noite com um homem de cabelos soltos, que espiava pela porta lateral" (a tartaruga sagrada).
+
+## 厥
+a: {噫嘻成王，既昭假爾，率時農夫，播厥百穀 @詩 周頌 噫嘻}: "ah, o rei 成 já chegou (ao céu); conduz os lavradores a semear os seus cem grãos" (厥, "o seu"); {厥德不回，以受方國 @詩 大雅 大明}: "a sua virtude não se desviou, e assim recebeu os países das quatro direções".
