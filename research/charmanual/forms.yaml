@@ -154,3 +154,5 @@
 鼠: {jiaguwen: [0, 1, 2, 5], jinwen: [], chuwenzi: [0, 1], qinwenzi: [1, 3]}
 目: {jiaguwen: [0, 2, 4, 7, 14, 16], jinwen: [0, 2, 3], chuwenzi: [0, 3, 6], qinwenzi: [0]}
 口: {jiaguwen: [0, 1, 5, 8, 11], jinwen: [0, 1, 3], chuwenzi: [0, 2, 6], qinwenzi: [0]}
+輪: {jiaguwen: [], jinwen: [], chuwenzi: [0, 5], qinwenzi: [0]}
+弧: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: []}

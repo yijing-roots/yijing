@@ -938,3 +938,12 @@ a: {誕實匍匐，克岐克嶷，以就口食 @詩 大雅 生民}: o menino 后
 b: {防民之口，甚於防川 @國 周語上}: "represar a boca do povo é pior do que represar um rio"; {若不恤其患，而以為口實 @左 襄公 22}: "se não cuidar dos males (do país pequeno) e fizer disso 口實 (o assunto da boca, o pretexto)…".
 c: {臣君者，豈為其口實 @晏 卷五}: 晏子: "quem serve o senhor, é para o 口實 (o sustento da boca)?".
 d: {貨財曰賻，水被曰襚，口實曰唅 @說苑 卷19}: nos presentes para os mortos, "o que se põe na boca (口實) se chama 唅".
+
+## 輪
+b: {坎坎伐輪兮，寘之河之漘兮 @詩 國風 伐檀}: "toc, toc, corta-se madeira para as rodas, e põe-se na beira do rio".
+c: {今輪人以規，匠人以矩 @墨 天志下}: "o fazedor de rodas usa o compasso, o carpinteiro, o esquadro"; {桓公讀書於堂上，輪扁斲輪於堂下 @莊 天道}: "o duque 桓 lia no salão; o fazedor de rodas 扁 lavrava uma roda embaixo" (e lhe diz que o livro é só o resto dos sábios: o jeito de fazer a roda não se põe em palavras).
+d: {輪轉而無窮，象日月之運行 @淮 兵略訓}: "a roda gira sem fim, como o caminho do sol e da lua" (o que acaba e recomeça).
+
+## 弧
+b: {歸妹睽孤，寇張之弧 @左 僖公 15}: o duque 獻 de 晉 consulta o Yi sobre o casamento da filha 伯姬 com 秦 e obtém 歸妹 que muda para 睽 ([[Hex54]] → [[Hex38]]); o adivinho 史蘇 responde em versos que trazem 睽孤 e 寇張之弧, as palavras do [[Hex38L6]] (e também 車說其輹, como no [[Hex26L2]]); {其出之也，桃弧棘矢，以除其災 @左 昭公 4}: quando se tira o gelo guardado, "com o arco de pessegueiro e as flechas de espinheiro, afastam-se as desgraças".
+c: {子生，男子設弧於門左，女子設帨於門右 @禮 內則}: "quando nasce a criança, se é menino, pendura-se um arco à esquerda da porta; se é menina, um lenço à direita".
