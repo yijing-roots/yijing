@@ -17,7 +17,7 @@ for f in glob.glob(R + '/content/yijing/hex/Hex*.md'):
         t = ((d.get(fld) or {}).get('sources') or {}).get('re')
         if t: segs.append((k, fld, strip(t)))
 books = sys.argv[1:] or sorted(os.listdir(R + '/research/texts'))
-skip = ('說文解字', '爾雅', '釋名') + ('毛詩正義', '周易正義', '周禮注疏', '春秋左傳正義', '禮記正義', '論語注疏', '儀禮注疏')  # + the commentary editions
+skip = ('說文解字', '爾雅', '釋名') + ('毛詩正義', '周易正義', '周易集解', '經典釋文', '周禮注疏', '春秋左傳正義', '禮記正義', '論語注疏', '儀禮注疏')  # + the commentary editions
 Q = re.compile(r'(?:周易|易)》?(?:曰|云|稱|有之曰)[:：]?\s*([「『“‘]?)')
 CLOSE = {'「': '」', '『': '』', '“': '”', '‘': '’'}
 for b in books:

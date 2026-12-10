@@ -9,5 +9,5 @@ title: Hex53 - contexto
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 漸 é "ir para a frente", "o caminho dos degraus" (aos poucos).
-* **虞翻** (via [[Zhouyi Jijie]], 卷10): 歸，嫁也, "casar-se (a mulher)"; a mulher é a linha 4.
+* **虞翻** (via [[Zhouyi Jijie]], 卷11): 歸，嫁也, "casar-se (a mulher)"; a mulher é a linha 4.
 * **王弼** ([[Zhouyi Zhengyi]]): é o hexagrama de avançar aos poucos: "parar (艮) e ser dócil (巽)" é avançar aos poucos: daí o 女歸吉.

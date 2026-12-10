@@ -8,6 +8,9 @@ title: Hex08L1 - contexto
     * 坎其擊缶，宛丘之道 ([[Shijing]], 國風 宛丘): "tum, batem no pote de barro, no caminho de 宛丘" (o pote como tambor, na dança).
     * 具綆缶，備水器 ([[Zuozhuan]], 襄公 9, 564 AEC): contra o incêndio de 宋, "preparar as cordas e os potes, os vasos de água".
 
+## Ecos
+* [[Hou Hanshu]], 卷25: 魯恭 cita a linha (易曰), em 89 EC, contra uma guerra aos 匈奴: a chuva boa enche o pote, e os povos de fora vêm pela sinceridade (誠). O nosso texto do Wikisource tem 孕 por 孚, provavelmente um erro da cópia; ver [[Citações antigas do Zhouyi]].
+
 ## Comentários antigos
 * **鄭玄** (via [[Jingdian Shiwen]]): o 缶 é 汲器, "o vaso de tirar água"; o [[Jingdian Shiwen]] diz que é de barro (瓦器), e o 爾雅: 盎謂之缶.
 * **荀爽** (via [[Zhouyi Jijie]], 卷3): a linha está fora do par: são os povos de costumes estranhos, que vêm se juntar pela confiança do rei sábio.

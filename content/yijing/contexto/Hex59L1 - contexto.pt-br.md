@@ -10,5 +10,5 @@ title: Hex59L1 - contexto
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: **馬融**: 拯 é 舉, "erguer"; **伏曼容**: 濟, "socorrer"; **王肅**: 拔, "puxar para fora"; o **子夏傳** escreve 抍: "tomar".
-* **虞翻** (via [[Zhouyi Jijie]], 卷11): o 坎 é o cavalo.
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): o 坎 é o cavalo.
 * **王弼** ([[Zhouyi Zhengyi]]): 渙，散也: no começo da dispersão, ainda pouca, pode-se partir e escapar das dificuldades, sem esperar o perigo extremo para fugir.

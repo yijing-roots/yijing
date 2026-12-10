@@ -1,11 +1,4 @@
-{{header
-| title    = ../
-| section  = 卷五
-| author   = 班固
-| previous = -{A|卷}-四
-| next     = 卷六
-| notes    
-}}
+
 
  封禪 == 
 
