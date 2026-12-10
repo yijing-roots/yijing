@@ -28,6 +28,8 @@ zhouyi: # judgement
     sh: 楑[[sh-outer-black]]少事吉
     xp: ䷥睽小事…
     dh: ䷥睽小事吉
+  source_notes:
+    dh: P.3683
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 尚九王出正有嘉折首獾不[[⿰壽戈-mw]]无咎
     sh: …
     dh: 上九王用出征有嘉折首獲匪其醜无咎
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

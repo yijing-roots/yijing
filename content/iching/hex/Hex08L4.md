@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: 六四外[[𢻹-sh]]之亡不利
     xp: …之貞吉
     dh: 六四外比之貞吉
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

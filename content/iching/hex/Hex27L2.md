@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六二曰顛頤柫經于北頤正凶乚
     sh: 六二曰[[⿺辶真-sh]]頤[[⿱弜⿱隹心-sh]]經于北洍征凶
     dh: 六二顛頤拂經于丘頤征凶
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "子夏傳"

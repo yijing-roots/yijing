@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: 六三不節若則嗟若无咎
     dh: 六三不節若則嗟若无咎
+  source_notes:
+    dh: P.2619
 variants:
   - s: jj
     r: "嗟"

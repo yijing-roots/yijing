@@ -25,6 +25,8 @@ zhouyi: # judgement
     mw: 泰過棟龔利有攸往亨乚
     sh: …
     dh: ䷛大過棟橈利有攸往亨
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

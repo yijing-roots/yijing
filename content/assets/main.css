@@ -1296,3 +1296,19 @@ p.tr-by {
 .hexfig .corr { color: #5b616b; }
 .hexfig .cur { color: var(--strong-color); }
 .hexfig a.hexline:hover, .hexfig a.hexline:focus-visible { color: var(--muted); }
+
+/* a note after a source's alias (which manuscript, fragment…): quiet, and never split */
+.sources dt .src-note {
+  white-space: nowrap;
+}
+
+/* on phones the note goes under the alias, so the text column stays wide */
+@media (max-width: 699px) {
+  .sources dt .src-note { display: block; font-size: 0.9em; }
+  .sources dt .src-note .sep { display: none; }
+}
+
+.sources dt .src-note a {
+  color: inherit;
+  text-decoration-color: var(--half-color);
+}

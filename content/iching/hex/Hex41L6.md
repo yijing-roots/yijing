@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 尚九弗損益之无�貞吉有攸往得僕无家
     sh: …
     dh: 上九弗損益之無咎貞吉利有攸往得臣無家
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

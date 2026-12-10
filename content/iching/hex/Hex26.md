@@ -22,6 +22,8 @@ zhouyi: # judgement
     mw: 泰蓄利貞不家食吉利涉大川乚
     sh: 大[[⿱竺土-sh]][[sh-solid-black]]利貞不豙而飤吉利涉大川
     dh: 大畜利貞不家食吉利涉大川
+  source_notes:
+    dh: P.2530
 variants:
   - s: mw-zh
     r: "畜"

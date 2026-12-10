@@ -13,6 +13,8 @@ zhouyi: # judgement
     sh: …
     xp: …九既雨既…貞…近望君…
     dh: 上九既雨既處尚德載婦貞厲月幾望君子征凶
+  source_notes:
+    dh: P.2616
 variants:
   - s: jd
     e: "子夏傳"

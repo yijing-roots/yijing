@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: 六三三人行則損一人一人行則得其友
     dh: 六三三人行則損一人一人行則得其友
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

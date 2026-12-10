@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六三柫頤貞凶十年勿用无攸利乚
     sh: 六晶[[⿱弜⿱隹心-sh]]頤貞凶十年勿用亡卣利
     dh: 六三拂頤貞凶十年勿用无攸利
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九四出如來如乚紛如死如棄如乚
     sh: …
     dh: 九四突如其來如焚如死如棄如
+  source_notes:
+    dh: P.2530
 variants:
   - s: jj
     r: "突"

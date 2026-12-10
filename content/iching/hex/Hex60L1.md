@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 初九不出戶牖无咎乚
     sh: …
     dh: 初九不出戶庭无咎
+  source_notes:
+    dh: P.2619
 variants:
   - s: mw-xc
     r: "庭"

@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: …節吉往有尚
     dh: 九五甘節吉往有尚
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

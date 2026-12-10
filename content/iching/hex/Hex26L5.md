@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 六五[[哭-mw]]豨之牙吉乚
     sh: 六五芬豕之[[𤘈-sh]]吉
     dh: 六五豶豕之牙吉
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

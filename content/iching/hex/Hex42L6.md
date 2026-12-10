@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 上九莫益之或擊之立心勿恆凶
     dh: 上九莫益之或擊之立心勿恒凶
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

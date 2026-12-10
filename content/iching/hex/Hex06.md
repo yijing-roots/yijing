@@ -29,6 +29,8 @@ zhouyi: # judgement
     sh: 訟[[sh-solid-red]]又孚[[懥-sh]][[⿱啇心-sh]]中吉冬凶利用見大人不利涉大川
     xp: …孚懫惕中吉終凶…不…
     dh: ䷅訟有孚窒惕中吉終凶利見大人不利涉大川
+  source_notes:
+    dh: P.2616
 variants:
   - s: jd
     e: "馬融、鄭玄"

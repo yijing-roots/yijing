@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: …貞凶
     dh: 六二剝牀以辯蔑貞凶
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

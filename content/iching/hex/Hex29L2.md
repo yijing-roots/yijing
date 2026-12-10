@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九二贛有訦求少得乚
     sh: …
     dh: 九二坎有險求小得
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

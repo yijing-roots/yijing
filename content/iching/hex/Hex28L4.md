@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九四棟龔吉有它閵乚
     sh: …
     dh: 九四棟隆吉有它吝
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

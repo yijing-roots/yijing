@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 九二田獲三[[𧲲-mw]]得…
     sh: 九二畋[[⿱隹𠬪-sh]]晶[[⿰鼠瓜-sh]][[⿱目又-sh]]黃矢貞吉
     dh: 九二田獲三狐得黃矢貞吉
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

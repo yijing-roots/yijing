@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初九杅吉有它不寧乚
     sh: …
     dh: 初九虞吉有他不燕
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

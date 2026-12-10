@@ -24,6 +24,8 @@ zhouyi: # judgement
     sh: …
     xp: …涉大川利…
     dh: ䷼中孚腞魚吉利泏大川利貞
+  source_notes:
+    dh: P.2619
 variants:
   - s: jd
     e: "黃"

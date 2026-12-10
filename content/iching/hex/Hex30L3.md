@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九三日[[⿰衤畟-mw]]之羅不[[鼔-mw]][[𭎘-mw]]而歌即大絰之䦈凶乚
     sh: …
     dh: 九三日昃之離不鼓缶而歌則大耋之嗟凶
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "王嗣宗本"

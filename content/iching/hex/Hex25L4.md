@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九四可貞无咎乚
     sh: 九四可貞亡咎
     dh: 九四可貞无咎
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

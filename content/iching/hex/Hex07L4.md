@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 六四帀左[[⿱宀朿-sh]]亡咎
     xp: …左次无咎
     dh: 六四師左次无咎
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

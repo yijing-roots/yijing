@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 九五…
     dh: 九五孚于剝有厲
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

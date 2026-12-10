@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: 六晶見車遏丌牛佊丌人天[[⿸虍⿱目夂-sh]]劓亡初又冬
     xp: …初有終
     dh: 六三見輿曳其牛掣其人天且劓…終
+  source_notes:
+    dh: P.3683
 variants:
   - s: jj
     r: "掣"

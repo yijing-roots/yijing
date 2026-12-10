@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 尚六景奪
     sh: …
     dh: 上六引兌
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

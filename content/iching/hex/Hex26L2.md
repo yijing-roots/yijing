@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九二車說緮乚
     sh: 九二車敓复
     dh: 九二輿說輹
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "本"

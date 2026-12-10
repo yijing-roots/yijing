@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: …孿…
     dh: 九五有孚攣如无咎
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

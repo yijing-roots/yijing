@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 六五貫魚食宮人籠无不利乚
     sh: …
     dh: 六五貫魚以宮人寵无不利
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

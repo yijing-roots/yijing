@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 初六習贛人贛閻凶乚
     sh: …
     dh: 初六習坎入于坎窞凶
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

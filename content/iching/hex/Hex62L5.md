@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六五密雲不雨自我西茭公射取皮在穴乚
     sh: …取皮才坹
     dh: 六五蜜雲不雨自我西郊公弋取彼在穴
+  source_notes:
+    dh: P.3872 B
 variants:
   - s: mw-ezw
     r: "郊"

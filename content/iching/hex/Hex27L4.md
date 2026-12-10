@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六四顛頤吉虎視��亓容笛＝无咎
     sh: 六四[[⿺辶真-sh]]頤吉虎[[視-sh]][[⿰𦎫⿱虫虫-sh]]＝丌猷攸＝亡咎
     dh: 六四顛頤吉虎視眈眈其欲逐逐无咎
+  source_notes:
+    dh: P.2530
 variants:
   - s: jj
     r: "視"

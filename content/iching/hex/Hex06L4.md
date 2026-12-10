@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 九四不克訟[[⿺辶复-sh]]即命愈安貞吉
     xp: 九…
     dh: 九四不克訟復即命渝安貞吉
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

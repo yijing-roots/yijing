@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 六五君子維有解吉有孚于小人
     dh: 六五君子維有解吉有孚于小人
+  source_notes:
+    dh: P.2532
 variants:
   - s: jj
     e: "虞"

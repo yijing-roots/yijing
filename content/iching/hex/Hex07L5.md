@@ -13,6 +13,8 @@ zhouyi: # judgement
     sh: 六五畋又[[⿱今凶-sh]]利[[𡠦-sh]]言亡咎長子[[𰳭-sh]]帀弟子[[𪴿-sh]][[⿰歹𫵖-sh]]貞凶
     xp: 六五…師弟子輿尸�凶
     dh: 六五田有禽利執…帥師弟子輿尸貞…
+  source_notes:
+    dh: P.2616
 variants:
   - s: jd
     e: "徐"

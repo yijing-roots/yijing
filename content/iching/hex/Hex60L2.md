@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: …出門庭凶
     dh: 九二不出門庭凶
+  source_notes:
+    dh: P.2619
 variants:
   - s: jk
     e: "古本"

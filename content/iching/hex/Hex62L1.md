@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初六[[𫅪-mw]]鳥以凶乚
     sh: …
     dh: 初六飛鳥以凶
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: 六四[[⿰睿爰-sh]]丌羣元吉[[⿰睿爰-sh]]丌丘非台所思
     xp: …其羣元吉渙有丘…
     dh: 六四渙其羣元吉渙有丘匪夷所思
+  source_notes:
+    dh: P.2619
 variants:
   - s: jd
     e: "姚"

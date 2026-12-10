@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 九三弗…
     dh: 九三弗過防之從或戕之凶
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

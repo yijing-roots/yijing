@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六四[[𢍜-mw]]酒巧訹用缶人葯自牖終无咎
     sh: …
     dh: 六四樽酒簋貳用缶納約自牖終无咎
+  source_notes:
+    dh: P.2530
 variants:
   - s: yin
     e: "晁氏易（京、一行）"

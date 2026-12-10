@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 初九錯禮往无咎乚
     sh: …
     dh: 初九素履往无咎
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

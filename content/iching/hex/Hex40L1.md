@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 初六无咎乚
     sh: 初六亡咎
     dh: 初六無咎
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

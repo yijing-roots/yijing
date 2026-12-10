@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 九二在師中吉无咎王三湯命乚
     sh: 九二才帀[[𫲹-sh]]吉亡咎王晶賜命
     dh: 九二在師中吉无咎王三錫命也
+  source_notes:
+    dh: P.2616
 variants:
   - s: mw-zl
     r: "錫"

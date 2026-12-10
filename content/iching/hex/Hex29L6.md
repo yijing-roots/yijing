@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 尚六系用諱纆[[⿰⿱示土見-mw]]之于繱勒三歲弗得兇
     sh: …
     dh: 上六係用徽纆寘于叢棘三歲不得凶
+  source_notes:
+    dh: P.2530
 variants:
   - s: yin
     e: "穀梁傳（范甯集解）"

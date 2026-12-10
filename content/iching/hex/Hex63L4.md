@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 六四襦有衣茹冬日戒乚
     sh: 六四需又衣[[䋈-sh]]冬日戒
     dh: 六四繻有衣袽終日戒
+  source_notes:
+    dh: P.3872 B
 variants:
   - s: yin
     e: "周禮〈夏官·羅氏〉鄭玄注（鄭司農）"

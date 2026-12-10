@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六四蘩茹蕃茹白馬榦茹非寇閩詬乚
     sh: …
     dh: 六四賁如皤如白馬翰如匪寇婚媾
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "鄭、陸"

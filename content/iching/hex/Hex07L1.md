@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初六師出以律不臧兇乚
     sh: 初六帀出以聿不[[𪺞-sh]]凶
     dh: 初六師出以律否臧凶
+  source_notes:
+    dh: P.2616
 variants:
   - s: yin
     e: "呂祖謙《古易音訓》引《晁氏易》（劉、荀、陸、一行）"

@@ -25,6 +25,8 @@ zhouyi: # judgement
     mw: 少[[蓺-mw]]亨密雲不雨自我西茭乚
     sh: …
     dh: ䷈小畜亨…郊
+  source_notes:
+    dh: P.2616
 variants:
   - s: mw-zh
     r: "畜"

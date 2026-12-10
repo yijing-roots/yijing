@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: …考…旋元吉
     dh: 上九視履考祥其旋元吉
+  source_notes:
+    dh: P.2616
 variants:
   - s: jj
     r: "祥"

@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 六晶[[⿰亻⿱不貝-sh]][[⿸虍⿱目夂-sh]]輮至[[⿱宀⿺元戈-sh]]至
     xp: …負且乘致寇至貞吝
     dh: 六三負且乘致寇至貞吝
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

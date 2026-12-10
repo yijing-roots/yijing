@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 九五東鄰殺牛以祭不若西鄰之濯祭實受亓福吉乚
     sh: 九五東[[⿱𥫗吝-sh]]殺牛不女西[[⿱𥫗吝-sh]]之酌祭是受福吉
     dh: 九五東隣殺牛不如西隣之禴祭實受其福
+  source_notes:
+    dh: P.3872 B
 variants:
   - s: yin
     e: "禮記〈坊記〉"

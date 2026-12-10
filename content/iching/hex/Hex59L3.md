@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 六晶[[⿰睿爰-sh]]丌躳亡咎
     xp: 六三渙其…
     dh: 六三渙其躬无悔
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

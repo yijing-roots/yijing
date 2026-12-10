@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六二黃羅元吉乚
     sh: …
     dh: 六二黃離元吉
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

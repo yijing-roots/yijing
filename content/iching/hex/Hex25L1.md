@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初九无孟往吉乚
     sh: 初九亡忘吉
     dh: 初九无妄往吉
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

@@ -26,6 +26,8 @@ zhouyi: # judgement
     mw: 復亨出人无疾堋來无咎反復亓道七日來復利有攸往乚
     sh: …
     dh: 復亨出入无疾朋來无咎反復其道七日來復利有攸往
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "京"

@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: …逐七日得
     dh: 六二婦喪其茀勿逐七日得
+  source_notes:
+    dh: P.3872 B
 variants:
   - s: jj
     r: "茀"

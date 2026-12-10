@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 六三剝无咎
     dh: 六三剝无咎
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     r: "剝之无咎"

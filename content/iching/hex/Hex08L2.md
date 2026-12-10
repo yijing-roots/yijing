@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 六二比之自內吉
     xp: …二比之自內貞…
     dh: 六二比之自內貞吉
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

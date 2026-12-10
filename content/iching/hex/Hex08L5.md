@@ -13,6 +13,8 @@ zhouyi: # judgement
     sh: 九五顯比王晶驅[[𰻔-sh]]前[[⿱今凶-sh]]邑人不戒吉
     xp: 九五…三驅失…
     dh: 九五顯比王用三驅失前…
+  source_notes:
+    dh: P.2616
 variants:
   - s: mw-zl
     r: "三"

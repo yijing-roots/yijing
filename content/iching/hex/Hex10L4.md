@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: …履虎尾…
     dh: 九四履虎尾愬＝終吉
+  source_notes:
+    dh: P.2616
 variants:
   - s: sw
     e: "虎部"

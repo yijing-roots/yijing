@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: 六四中…
     dh: 六四中行獨復
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

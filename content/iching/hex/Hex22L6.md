@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: …无咎
     sh: …
     dh: 上九白賁无咎
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

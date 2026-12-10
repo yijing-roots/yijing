@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 九二利貞征凶弗損益之
     dh: 九二利貞征凶弗損益之
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 九五王假有家勿恤吉
     dh: …勿恤吉
+  source_notes:
+    dh: P.3683
 tuanzhuan: # commentary
   sources:
     re: |

@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: …惠心勿問元吉有孚惠我德
     dh: 九五有孚惠心勿問元吉有孚惠我德
+  source_notes:
+    dh: P.2532
 variants:
   - s: mw-mh
     r: "有孚惠心"

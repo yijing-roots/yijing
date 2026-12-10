@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九二楛楊生荑老夫得亓女妻无不利乚
     sh: …
     dh: 九二枯楊生梯老夫得其女妻无不利
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "鄭"

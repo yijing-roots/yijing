@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 九三賁如濡如…
     dh: 九三賁如濡如永貞吉
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

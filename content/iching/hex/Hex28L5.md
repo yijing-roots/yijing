@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 六五楛楊生華老婦得亓士夫无咎无譽乚
     sh: …
     dh: 九五枯楊生華老婦得其士夫无咎无譽
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

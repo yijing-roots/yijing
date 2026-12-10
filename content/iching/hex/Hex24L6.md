@@ -12,6 +12,8 @@ zhouyi: # judgement
     mw: 尚六迷復兇有茲省用行師終有大敗以亓國君凶乚至十年弗[[哀-mw]]正
     sh: 上六迷…
     dh: 上六迷復凶有灾眚用行師終有大敗以其國君凶至于十年不克征
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     r: "災"

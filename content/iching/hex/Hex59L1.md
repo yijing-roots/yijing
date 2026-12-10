@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 初六[[⿰升攵-sh]]馬藏吉[[𢘓-sh]]亡
     xp: …馬壯吉
     dh: 初六拯馬壯�
+  source_notes:
+    dh: P.2619
 variants:
   - s: jd
     e: "子夏"

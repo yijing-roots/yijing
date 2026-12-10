@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六四有復血去湯�无咎乚
     sh: …
     dh: 六四有孚血去惕出无咎也
+  source_notes:
+    dh: P.2616
 variants:
   - s: jd
     e: "馬"

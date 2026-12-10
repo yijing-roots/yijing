@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: …吉
     dh: 初九和兌吉
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

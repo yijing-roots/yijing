@@ -24,6 +24,8 @@ zhouyi: # judgement
     sh: …
     xp: ䷾既濟亨小利貞初吉終亂
     dh: ䷾既濟亨小利貞初吉亂
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

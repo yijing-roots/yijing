@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 六三來之贛＝噞且訦人�贛閻…乚
     sh: …
     dh: 六三來之坎坎險且枕入于坎窞勿用
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "古文、鄭、向"

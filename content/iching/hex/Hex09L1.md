@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初九復自道何亓咎吉乚
     sh: …
     dh: 初九復自道何其咎吉
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

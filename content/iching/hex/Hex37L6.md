@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: 上九有孚威如終吉
     dh: …如終吉
+  source_notes:
+    dh: P.3683
 tuanzhuan: # commentary
   sources:
     re: |

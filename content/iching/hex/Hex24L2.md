@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六二休復�
     sh: …
     dh: 六二休復吉
+  source_notes:
+    dh: P.2530
 variants:
   - s: mw-mh
     r: "復"

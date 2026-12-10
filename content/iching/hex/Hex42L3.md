@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六三益之用工事无咎有復中行告公用閨乚
     sh: …
     dh: 六三益之用凶事無咎有孚中行告公用珪
+  source_notes:
+    dh: P.2532
 variants:
   - s: jd
     e: "王肅"

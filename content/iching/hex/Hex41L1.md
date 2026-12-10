@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: …无咎酌損之
     dh: 初九巳事遄往無咎酌損之
+  source_notes:
+    dh: P.2532
 variants:
   - s: sw
     e: "辵部"

@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 九三棟橈凶乚
     sh: …
     dh: 九三棟橈凶
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

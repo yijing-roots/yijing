@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 六三得敵或鼓或罷或泣或歌
     dh: 六三得敵或鼓或罷或泣或哥
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

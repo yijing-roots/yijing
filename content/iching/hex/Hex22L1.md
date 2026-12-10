@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: …轝而徒
     dh: 初九賁其趾舍車而徒
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "一本"

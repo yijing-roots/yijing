@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九二禮道亶＝幽人貞吉乚
     sh: …
     dh: 九二履道坦＝幽人貞吉
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

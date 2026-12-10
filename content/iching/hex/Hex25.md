@@ -29,6 +29,8 @@ zhouyi: # judgement
     sh: 亡忘元卿利貞丌非[[⿺辶复-sh]]又[[⿱青示-sh]]不利又卣[[𨓏-sh]]
     xp: …有…
     dh: 无妄元亨利貞其匪正有眚不利有攸往
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

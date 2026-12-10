@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: 上六比亡首凶[[sh-solid-red]]
     xp: …六比无…
     dh: 上六比之无首凶
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

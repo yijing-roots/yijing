@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 尚九荷校滅耳兇
     sh: …
     dh: 上九何校滅耳凶
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "本"

@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九五贛不盈塭既平无咎乚
     sh: …
     dh: 九五坎不盈祇既平无咎
+  source_notes:
+    dh: P.2530
 variants:
   - s: sw
     r: "祗"

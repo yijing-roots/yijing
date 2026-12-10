@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初九禮昔然敬之无咎乚
     sh: …
     dh: 初九履錯然敬之无咎
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

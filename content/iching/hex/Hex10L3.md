@@ -12,6 +12,8 @@ zhouyi: # judgement
     mw: 六三[[⿰目小-mw]]能視跛能利乚禮虎尾真人兇武人迵于大君乚
     sh: …
     dh: 六三眇能視跛能履＝虎尾咥人凶武人為于大君
+  source_notes:
+    dh: P.2616
 variants:
   - s: jj
     r: "能"

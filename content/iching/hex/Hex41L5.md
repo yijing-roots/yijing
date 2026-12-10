@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 六五益之十傰之龜弗克回元吉乚
     sh: …
     dh: 六五或益之十朋之龜弗剋違元吉
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

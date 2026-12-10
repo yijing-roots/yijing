@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 九二[[⿰睿爰-sh]]走丌尻[[𢘓-sh]]亡
     xp: 九二渙奔其机悔亡
     dh: 九二渙犇其几悔亡
+  source_notes:
+    dh: P.2619
 variants:
   - s: mw-mh
     r: "奔"

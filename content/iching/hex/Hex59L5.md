@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 九五[[⿰睿爰-sh]]丌大[[𫊝-sh]][[⿰睿爰-sh]]丌尻亡咎
     xp: …无咎
     dh: 九五渙汗其大號渙王居无咎
+  source_notes:
+    dh: P.2619
 variants:
   - s: mw-ezw
     r: "渙汗其大號"

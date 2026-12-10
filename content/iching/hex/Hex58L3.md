@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 九三來奪兇乚
     sh: …
     dh: 六三來兌凶
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

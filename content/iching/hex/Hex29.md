@@ -25,6 +25,8 @@ zhouyi: # judgement
     mw: 習贛有復[[巂-mw]]心亨行有尚乚
     sh: …
     dh: ䷜習坎有孚維心亨行有尚
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

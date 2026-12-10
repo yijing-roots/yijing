@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 九四繲丌拇…
     xp: 九四解而拇朋至斯孚
     dh: 九四解而栂朋至斯孚
+  source_notes:
+    dh: P.2532
 variants:
   - s: jd
     e: "荀"

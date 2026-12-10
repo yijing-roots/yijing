@@ -42,6 +42,28 @@ fn source_cite(ctx: &Ctx, source: HexSource) -> Markup
   }
 }
 
+/**
+ * the note after a source's alias (e.g. the Dunhuang manuscript), linked to the section of the source's page
+ * whose heading contains it, when there is one
+ */
+fn source_note(ctx: &Ctx, source: HexSource, note: &str) -> Markup
+{
+  let anchor = source.page().and_then(|page| {
+    let dir = std::path::Path::new("../content/sources");
+    let text = std::fs::read_to_string(dir.join(format!("{}.{}.md", page, ctx.t.lang.as_str())))
+      .or_else(|_| std::fs::read_to_string(dir.join(format!("{}.md", page)))).ok()?;
+    let heading = text.lines().filter(|l| l.starts_with('#')).map(|l| l.trim_start_matches('#').trim()).find(|h| h.contains(note))?;
+    Some(format!("/{}/sources/{}.html#{}", ctx.t.lang.as_str(), page.replace(' ', "%20"), heading.replace(' ', "%20")))
+  });
+  html!
+  {
+    span.src-note {
+      span.sep { " · " }
+      @if let Some(href) = anchor { a href=(href) { (note) } } @else { (note) }
+    }
+  }
+}
+
 fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str) -> Markup
 {
   html!
@@ -53,7 +75,10 @@ fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path:
         {
           @if source != HexSource::Simplified // simplified is not very useful for our work here
           {
-            dt { (source_cite(ctx, source)) }
+            dt {
+              (source_cite(ctx, source))
+              @if let Some(note) = msl.source_notes.get(&source) { (source_note(ctx, source, note)) }
+            }
             dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
           }
         }

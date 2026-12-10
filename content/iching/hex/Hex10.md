@@ -25,6 +25,8 @@ zhouyi: # judgement
     mw: 禮虎尾不真人亨乚
     sh: …
     dh: ䷉履虎尾不咥人亨
+  source_notes:
+    dh: P.2616
 variants:
   - s: yin
     e: "文選〈西征賦〉注引鄭玄"

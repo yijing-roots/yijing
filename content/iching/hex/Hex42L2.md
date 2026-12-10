@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: 六二或益之十朋之龜…
     dh: 六二或益之十朋之龜弗克違永貞吉王用享于帝吉
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

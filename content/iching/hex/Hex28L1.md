@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初六籍用白茅无咎乚
     sh: …
     dh: 初六藉用白茅无咎
+  source_notes:
+    dh: P.2530
 variants:
   - s: mw-xc
     r: "藉"

@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 初九曳其輪濡其尾…
     dh: 初九曳其輪義无咎
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

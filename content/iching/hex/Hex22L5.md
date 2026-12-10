@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六五蘩于…白戔＝閵終…
     sh: …
     dh: 六五賁于丘園束帛戔戔吝終吉
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "黃本"

@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: 六四剝牀以簠凶
     dh: 六四剝牀以膚凶
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "京"

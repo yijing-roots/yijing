@@ -297,6 +297,9 @@ fn one_or_many<'de, D: serde::Deserializer<'de>>(d: D) -> Result<Vec<String>, D:
 pub struct MultiSourceLang
 {
   pub sources: MultiSource,
+  /** a short note shown after a source's alias, e.g. which manuscript: `source_notes: {dh: P.2530}` */
+  #[serde(default)]
+  pub source_notes: HashMap<HexSource, String>,
   /** for each language, one or more translations */
   #[serde(default)]
   pub translations: HashMap<Language, Vec<TranslationEntry>>,

@@ -17,6 +17,8 @@ name:
     sh: …
     xp: 益
     dh: 益
+  source_notes:
+    dh: P.2532
 
 zhouyi: # judgement
   sources:
@@ -26,6 +28,8 @@ zhouyi: # judgement
     sh: …
     xp: …益利用攸往利涉大川
     dh: ䷩益利有攸往利涉大川
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

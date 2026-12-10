@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六五出涕沱若卒䦈若吉乚
     sh: …
     dh: 六五出涕沱若慼嗟若吉
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "荀"

@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 九二堅復吉
     sh: …
     dh: …
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六…居貞吉…川乚
     sh: 六五[[⿱弜⿱隹心-sh]]經凥貞吉不可涉大川
     dh: 六五拂經居貞吉不可涉大川
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

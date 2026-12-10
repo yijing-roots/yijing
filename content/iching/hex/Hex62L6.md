@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 尚六弗愚過之[[𫅪-mw]]鳥羅之凶是謂茲省
     sh: 上六弗遇[[⿱化止-sh]]之飛鳥羅之凶是胃亦[[⿱才火-sh]][[⿱青示-sh]][[sh-outer-black]]
     dh: 上六弗遇過之飛鳥離之凶是謂灾眚
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 九五訟元吉
     xp: 九五訟元吉
     dh: 九五訟元吉
+  source_notes:
+    dh: P.2616
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 六三无…或擊…之得邑人之茲乚
     sh: …人之[[⿱目又-sh]]邑人之[[⿱才火-sh]]
     dh: 六三无妄之灾或繫之牛行人之得邑人之灾
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re:

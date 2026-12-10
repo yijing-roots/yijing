@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初九不遠復无提[[悔-mw]]元吉乚
     sh: …
     dh: 初九不遠復无祇悔元吉
+  source_notes:
+    dh: P.2530
 variants:
   - s: mw-yao
     r: "祗"

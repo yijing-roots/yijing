@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: …疾有憙
     dh: 九四商兌未寧介疾有喜
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

@@ -27,6 +27,8 @@ zhouyi: # judgement
     sh: …
     xp: …過亨…
     dh: ䷽小過亨利貞可小事不可大事飛鳥遺之音不宜上宜下大吉
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

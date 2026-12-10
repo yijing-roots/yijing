@@ -13,6 +13,8 @@ zhouyi: # judgement
     sh: …
     xp: …无咎弗…
     dh: 九四无咎弗過之往厲必戒勿用永貞
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

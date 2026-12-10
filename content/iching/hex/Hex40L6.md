@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 上六…
     dh: 上六公用射隼于高墉之上獲之無不利
+  source_notes:
+    dh: P.2532
 variants:
   - s: mw-ezw
     r: "墉"

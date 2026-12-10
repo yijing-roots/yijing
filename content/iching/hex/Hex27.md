@@ -26,6 +26,8 @@ zhouyi: # judgement
     mw: …口實乚
     sh: 頤[[sh-outer-red]]貞吉觀頤自求口實
     dh: 頤貞吉觀頤自求口實
+  source_notes:
+    dh: P.2530
 variants:
   - s: jk
     e: "閩本、明監本、毛本"

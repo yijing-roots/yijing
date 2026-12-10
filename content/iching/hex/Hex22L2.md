@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: 六二賁其須
     dh: 六二賁其須
+  source_notes:
+    dh: P.2530
 variants:
   - s: yin
     e: "呂祖謙引《晁氏易》（今文）"

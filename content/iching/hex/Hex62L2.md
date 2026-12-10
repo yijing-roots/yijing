@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: …其祖遇其妣不及其君遇其臣无咎
     dh: 六二過其祖遇其妣不及其君遇其臣无咎
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

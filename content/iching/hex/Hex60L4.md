@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 六四…
     dh: 六四安節亨
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

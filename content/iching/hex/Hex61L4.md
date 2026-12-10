@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: 六四月幾…咎
     dh: 六四月幾望馬匹亡无咎
+  source_notes:
+    dh: P.3872 B
 variants:
   - s: jd
     e: "京"

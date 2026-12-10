@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 九二无咎乚九二愚主于巷无咎乚
     sh: 九二遇宔于衖亡咎
     dh: 九二遇主于巷无咎
+  source_notes:
+    dh: P.3683
 variants:
   - s: jd
     e: "字書"

@@ -12,6 +12,8 @@ zhouyi: # judgement
     mw: 九三良馬遂乚利根貞曰闌車[[⿲彳帀亍-mw]]利有攸往乚
     sh: 九晶良馬由利堇貞曰班車[[⿰爻戈-sh]]利又卣[[𨓏-sh]]
     dh: 九三良馬逐利艱貞曰閑輿衛利有攸往
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "鄭"

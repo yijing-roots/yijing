@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初六[[剶-mw]]臧以足[[蔕-mw]]貞兇乚
     sh: …
     dh: 初六剝牀以足蔑貞凶
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "荀"

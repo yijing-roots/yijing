@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: …
     xp: …復厲无咎
     dh: 六三頻復厲无咎
+  source_notes:
+    dh: P.2530
 variants:
   - s: jd
     e: "本"

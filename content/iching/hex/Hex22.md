@@ -25,6 +25,8 @@ zhouyi: # judgement
     mw: …有攸往
     sh: …
     dh: 賁亨小利有攸往
+  source_notes:
+    dh: P.2530
 variants:
   - s: yin
     e: "一切經音義"

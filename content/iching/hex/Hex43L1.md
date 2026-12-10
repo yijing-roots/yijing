@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 初九牀于前止往不勝乚爲咎乚
     sh: …
     dh: 初九壯于…勝為咎
+  source_notes:
+    dh: P.3640
 variants:
   - s: jd
     e: "荀"

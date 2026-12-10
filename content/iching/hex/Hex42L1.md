@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 初九利用為大作元吉无咎
     dh: 初九利用為大作元吉無咎
+  source_notes:
+    dh: P.2532
 tuanzhuan: # commentary
   sources:
     re: |

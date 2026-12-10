@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 上六…
     dh: 上六苦節貞凶悔亡
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

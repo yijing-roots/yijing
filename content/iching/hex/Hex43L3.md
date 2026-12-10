@@ -12,6 +12,8 @@ zhouyi: # judgement
     sh: 九晶藏于[[⿱𦣻九-sh]]又凶君子夬＝蜀行遇雨女雺又[[𥖣-sh]]亡咎
     xp: …子夬夬獨行遇雨若濡有慍无咎
     dh: 九三壯于頄有凶也君子夬＝獨行遇雨若濡有慍无咎
+  source_notes:
+    dh: P.3640
 variants:
   - s: jd
     e: "鄭"

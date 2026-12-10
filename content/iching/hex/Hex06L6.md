@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: 上九或賜[[⿰糸⿱半田-sh]]𦄂冬朝晶[[𪊬-sh]]之[[sh-solid-red]]
     xp: 上九或錫…
     dh: 上九或錫之鞶帶終朝三褫之
+  source_notes:
+    dh: P.2616
 variants:
   - s: jd
     e: "王肅"

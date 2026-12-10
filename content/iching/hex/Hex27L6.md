@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: …涉大川
     sh: 上九繇頤[[𥖣-sh]]吉利涉大川[[sh-solid-black]]
     dh: 上九由頤厲吉利涉大川
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

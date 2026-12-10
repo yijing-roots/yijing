@@ -23,6 +23,8 @@ zhouyi: # judgement
     mw: 節亨枯節不可貞乚
     sh: …
     dh: ䷻節亨苦節不可貞
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |

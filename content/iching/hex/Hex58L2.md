@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 九二孚兌吉悔…
     dh: 九二孚兌吉悔亡
+  source_notes:
+    dh: P.2619
 variants:
   - s: jk
     e: "古本"

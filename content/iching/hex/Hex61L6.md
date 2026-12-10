@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 尚九騿音登于天貞凶
     sh: …
     dh: 上九翰音登于天貞凶
+  source_notes:
+    dh: P.3872 B
 tuanzhuan: # commentary
   sources:
     re: |

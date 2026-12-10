@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …吉[[sh-solid-red]]
     xp: 上六入于穴…
     dh: 上…之客三人來敬之終吉
+  source_notes:
+    dh: P.2616
 variants:
   - s: mw-zh
     r: "速"

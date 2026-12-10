@@ -27,6 +27,8 @@ zhouyi: # judgement
     mw: 羅利貞亨畜牝牛吉
     sh: …
     dh: ䷝離利貞亨畜牝牛吉
+  source_notes:
+    dh: P.2530
 tuanzhuan: # commentary
   sources:
     re: |

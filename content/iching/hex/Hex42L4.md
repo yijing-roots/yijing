@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六四中行告公從利用爲家遷國乚
     sh: …
     dh: 六四中行告公從利用依遷國
+  source_notes:
+    dh: P.2532
 variants:
   - s: jj
     r: "國"

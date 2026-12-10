@@ -11,6 +11,8 @@ zhouyi: # judgement
     sh: …
     xp: 六四富家大吉
     dh: 六四富家…
+  source_notes:
+    dh: P.3683
 tuanzhuan: # commentary
   sources:
     re: |

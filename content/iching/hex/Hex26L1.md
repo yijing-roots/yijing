@@ -10,6 +10,8 @@ zhouyi: # judgement
     mw: 初九有[[𭙿-mw]]利巳乚
     sh: 初九又[[⿰石⿱萬土-sh]]利巳
     dh: 初九有厲利巳
+  source_notes:
+    dh: P.2530
 
 tuanzhuan: # commentary
   sources:

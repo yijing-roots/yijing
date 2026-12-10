@@ -11,6 +11,8 @@ zhouyi: # judgement
     mw: 六二不耕穫不菑餘乚利有�往乚
     sh: 六二不[[⿰井爭-sh]]而[[⿰禾隻-sh]]不畜之…
     dh: 六二不耕穫不菑畬則利有攸往
+  source_notes:
+    dh: P.2530
 variants:
   - s: yin
     e: "禮記〈坊記〉"

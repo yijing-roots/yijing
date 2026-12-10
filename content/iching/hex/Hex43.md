@@ -25,6 +25,8 @@ zhouyi: # judgement
     sh: …
     xp: ䷪夬揚于…
     dh: ䷪夬楊于王庭孚號有厲告自邑不利即戎利有攸往
+  source_notes:
+    dh: P.3640
 tuanzhuan: # commentary
   sources:
     re: |

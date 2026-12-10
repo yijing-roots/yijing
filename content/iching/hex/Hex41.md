@@ -18,6 +18,8 @@ name:
     ma: 員
     sh: …
     dh: 損
+  source_notes:
+    dh: P.2532
 
 zhouyi: # judgement
   sources:
@@ -27,6 +29,8 @@ zhouyi: # judgement
     mw: 損有復元吉無咎可貞�有攸往[[⿱夂禸-mw]]之用二[[巧-mw]]可用芳乚
     sh: …
     dh: ䷨損有孚元吉無咎可貞利有攸往曷之用二簋可用享
+  source_notes:
+    dh: P.2532
 variants:
   - s: jd
     e: "蜀才"

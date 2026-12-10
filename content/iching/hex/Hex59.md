@@ -28,6 +28,8 @@ zhouyi: # judgement
     sh: |
       [[⿱⿰睿爰廾-sh]][[sh-solid-red-inner-black]]卿王叚于[[𫳝-sh]]利見大人利涉大川
     dh: ䷺渙亨王假有廟利泏大川利貞
+  source_notes:
+    dh: P.2619
 tuanzhuan: # commentary
   sources:
     re: |
