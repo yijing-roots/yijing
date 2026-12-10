@@ -50,7 +50,7 @@ pub fn body(ctx: &mut Ctx) -> Markup
   let signs: Vec<(Markup, &str)> = vec![
     (html! { "�" }, t("um caractere perdido no manuscrito", "one character lost on the manuscript")),
     (html! { "…" }, t("mais de um caractere perdido, ou um número que não se sabe", "more than one character lost, or an unknown number")),
-    (html! { "〔 〕" }, t("perdido no manuscrito e restituído", "lost on the manuscript and restored")),
+    (html! { "〔 〕" }, t("perdido no manuscrito; restituído a partir do próprio manuscrito", "lost on the manuscript; restored from the manuscript itself")),
     (html! { "＝" }, t("sinal de repetição escrito no manuscrito: repete o caractere anterior (童＝蒙＝ se lê 童蒙童蒙)", "a repetition mark written on the manuscript: repeat the character before it (童＝蒙＝ reads 童蒙童蒙)")),
     (html! { "乚" }, t("marca em forma de gancho escrita no manuscrito (uma pausa)", "a hook-shaped mark written on the manuscript (a pause)")),
     (html! { "・" }, t("ponto escrito no manuscrito", "a dot written on the manuscript")),

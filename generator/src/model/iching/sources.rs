@@ -68,7 +68,7 @@ pub enum HexSource
   /** 南宋初刻本《周易注疏》 (12th c.) */
   #[serde(alias = "sn")]
   SongPrint,
-  /** 阮元《周易注疏校勘記》 (1806), the variants of the old editions */
+  /** 阮元《周易注疏校勘記》 (c. 1808; impresso 1815-16), the variants of the old editions */
   #[serde(alias = "jk")]
   Jiaokanji,
   /** quotations of the Yi in other texts (which one is said in the variant's `e`) */
@@ -209,7 +209,7 @@ impl HexSource
       Self::Jijie => if pt { "李鼎祚, 周易集解 (Zhouyi jijie, Tang): os comentadores Han e Wei" } else { "李鼎祚, 周易集解 (Zhouyi jijie, Tang): the Han and Wei commentators" },
       Self::TangStone => if pt { "Estelas de pedra Tang de 開成 (唐開成石經, 837 EC)" } else { "Tang stone classics of 開成 (唐開成石經, 837 CE)" },
       Self::SongPrint => if pt { "Edição impressa do início dos Song do Sul (南宋初刻本, séc. XII)" } else { "Early Southern Song printed edition (南宋初刻本, 12th c.)" },
-      Self::Jiaokanji => if pt { "阮元, 周易注疏校勘記 (1806): as variantes das edições antigas (segue qual)" } else { "阮元, 周易注疏校勘記 (1806): the variants of the old editions (which one follows)" },
+      Self::Jiaokanji => if pt { "阮元, 周易注疏校勘記 (c. 1808, impresso em 1815-16): as variantes das edições antigas (segue qual)" } else { "阮元, 周易注疏校勘記 (c. 1808, printed 1815-16): the variants of the old editions (which one follows)" },
       Self::Quote => if pt { "Citação do Yi em outro texto (segue qual)" } else { "A quotation of the Yi in another text (which one follows)" },
       _ => "",
     }
