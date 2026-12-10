@@ -389,3 +389,10 @@
 吝: {jiaguwen: [0, 1], jinwen: [], chuwenzi: [0, 3, 5, 6], qinwenzi: [0], zt: {jiaguwen: [['79_3_1', 'grupo 出, reinados de 祖庚 e 祖甲, c. 1190-1150 AEC']], jinwen: [['127_5_0', 'Primaveras e Outonos final, c. 570-476 AEC']], chujian: [['118_2_0', '上博, c. 300 AEC']]}}
 眚: {jiaguwen: [1, 6, 13, 19, 21, 24, 28], jinwen: [0, 1, 5, 8, 12, 16], chuwenzi: [0, 3], qinwenzi: [0], zt: {jinwen: [['413_5_0', '商, forma de 省']], chujian: [['332_10_0', '郭店, túmulo de c. 300 AEC']]}}
 災: {jiaguwen: [0, 1, 2], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['665_0_0', 'grupo 歷, c. 1200-1150 AEC']]}}
+羞: {jiaguwen: [0, 1, 4, 8, 11], jinwen: [0, 2, 5, 8, 17], chuwenzi: [], qinwenzi: [0], zt: {jiaguwen: [['845_3_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}}
+疑: {jiaguwen: [0, 2, 5, 9, 14, 18, 19], jinwen: [0, 1, 2], chuwenzi: [0, 4], qinwenzi: [0]}
+福: {jiaguwen: [], jinwen: [0, 3, 4, 10, 14, 28, 33, 58], chuwenzi: [0, 6], qinwenzi: [0], zt: {jinwen: [['21_1_0', 'Primaveras e Outonos final, c. 570-476 AEC']]}}
+祉: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+休: {jiaguwen: [0, 2, 9, 11, 16, 19], jinwen: [1, 3, 7, 10, 34, 48, 63], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['385_0_3', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['740_3_1', 'Zhou do Oeste médio ou final, c. 950-771 AEC']], chujian: [['754_9_0', '新蔡葛陵, túmulo de c. 340 AEC']]}}
+譽: {jiaguwen: [], jinwen: [], chuwenzi: [0, 1], qinwenzi: [0], zt: {chujian: [['221_2_0', '郭店, túmulo de c. 300 AEC']]}}
+險: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0]}
