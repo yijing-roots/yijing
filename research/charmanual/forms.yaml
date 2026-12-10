@@ -470,3 +470,7 @@
 平: {jiaguwen: [], jinwen: [0, 7, 13], chuwenzi: [0, 1], qinwenzi: [0], zt: {jiaguwen: [['314_0_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['556_2_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], qinjian: [['138_5_2', '睡虎地, túmulo de c. 217 AEC']]}}
 翩: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 乙: {jiaguwen: [0, 5], jinwen: [0, 8], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['824_6_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['2058_1_0', 商]], chujian: [['1210_3_0', '上博, c. 300 AEC']], qinjian: [['410_0_1', '睡虎地, túmulo de c. 217 AEC']]}}
+咷: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['103_7_0', '古文四聲韻, dinastia Song']]}}
+威: {jiaguwen: [], jinwen: [0, 4, 9], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['1656_2_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['1011_10_0', '上博, c. 300 AEC']], qinjian: [['349_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+遲: {jiaguwen: [], jinwen: [0, 2, 6], chuwenzi: [0, 11], qinwenzi: [], zt: {jinwen: [['185_4_0', 'Zhou do Oeste médio, c. 950-850 AEC']]}}
+由: {jiaguwen: [0, 6, 12], jinwen: [1, 5], chuwenzi: [0, 2], qinwenzi: [], zt: {jiaguwen: [['82_7_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1050_4_0', 商]], chujian: [['717_0_0', '郭店, túmulo de c. 300 AEC']]}}

@@ -2163,3 +2163,19 @@ b: {翩彼飛鴞，集于泮林 @詩 魯頌 泮水}: "esvoaça aquela coruja, e 
 ## 乙
 a: {以至于帝乙，罔不明德慎罰 @書 多方}: "(de 成湯) até 帝乙, nenhum deixou de tornar clara a virtude e de ser cuidadoso nos castigos"; {予惟乙卯，朝至于洛師 @書 洛誥}: "no dia 乙卯, de manhã, cheguei a 洛" (周公).
 b: {冬，十有二月，乙亥，齊侯小白卒 @左 僖公 17}: "no inverno, no décimo segundo mês, no dia 乙亥, morreu 小白, o senhor de 齊" (os dias contados pelo ciclo de sessenta).
+
+## 咷
+c: {庶舊鰥寡，號咷無告也 @墨 明鬼下}: "os velhos, os viúvos e as viúvas gritavam e choravam, e não tinham a quem se queixar" (no tempo do rei 紂).
+d: {故易稱：先號咷而後笑 @漢 卷99下}: "por isso o 易 diz: 先號咷而後笑" (citando o [[Hex13L5]]).
+
+## 威
+a: {威儀抑抑，德音秩秩 @詩 大雅 假樂}: "a sua dignidade é grave, a sua fala virtuosa é ordenada"; {死喪之威，兄弟孔懷 @詩 小雅 常棣}: "no terror da morte e do luto, os irmãos pensam muito uns nos outros"; {旻天疾威，天篤降喪 @詩 大雅 召旻}: "o céu de outono é duro e terrível, o céu manda a desgraça".
+b: {威儀棣棣，不可選也 @詩 國風 柏舟}: "a minha dignidade é inteira, não se pode escolher (o que dela tirar)".
+
+## 遲
+a: {春日遲遲，卉木萋萋 @詩 小雅 出車}: "os dias de primavera são lentos, longos; a erva e as árvores, viçosas"; {或棲遲偃仰，或王事鞅掌 @詩 小雅 北山}: "uns descansam à vontade, deitados ou de pé; outros se matam no serviço do rei".
+b: {衡門之下，可以棲遲 @詩 國風 衡門}: "debaixo da porta de uma trave só, pode-se descansar"; {子若欲戰，則吾退舍，子濟而陳，遲速唯命 @左 僖公 33}: "se queres combater, recuo um dia de marcha; atravessa o rio e forma (as tropas): devagar ou depressa, como mandares".
+
+## 由
+a: {不愆不忘，率由舊章 @詩 大雅 假樂}: "não erra, não esquece: segue, por inteiro, as regras antigas" (由, "seguir, ir por"); {王麻冕黼裳，由賓階隮 @書 顧命}: "o rei, de chapéu de cânhamo e saia bordada, subiu pela escada dos hóspedes".
+b: {由是得罪 @左 哀公 11}: "por isso, ofendeu (o senhor)" (由, "a partir de, por causa de").
