@@ -2262,3 +2262,29 @@ c: {左右近習 @韓 八姦}: "os da direita e da esquerda, os íntimos (近習
 a: {倬彼雲漢，為章于天 @詩 大雅 棫樸}: "vasta, a Via Láctea faz um desenho (章) no céu"; e, logo depois, {追琢其章，金玉其相 @詩 大雅 棫樸}: "gravado e polido o seu padrão (章), de ouro e jade a sua forma".
 b: {吾黨之小子狂簡，斐然成章，不知所以裁之 @論 公冶長}: "os jovens da minha terra são ousados e simples; têm um brilho que já forma um padrão (成章), mas não sabem como cortá-lo (como um tecido)".
 c: {非以刻鏤華文章之色以爲不美也 @墨 非樂上}: "não é que (o mestre 墨) achasse feias as cores das gravuras e dos padrões (文章)".
+
+## 虩
+* Não aparece nos textos transmitidos que temos (edições do Wikisource), fora o Zhouyi e os seus comentários. O [[Shuowen Jiezi]] e o [[Jingdian Shiwen]] (acima) são os mais antigos que o explicam.
+
+## 啞
+c: {又吞炭為啞，變其音 @策 趙 一}: 豫讓, para não ser reconhecido, "engoliu carvão para ficar rouco (啞), mudou a voz": 啞 "mudo, rouco".
+d: {故夫烏之啞啞，鵲之唶唶，豈嘗為寒暑燥溼變其聲哉 @淮 原道訓}: "o corvo faz 啞啞, a pega faz 唶唶: por acaso mudam o canto com o frio ou o calor, a seca ou a chuva?"; {或人啞爾笑曰 @法 01}: "alguém riu, 啞 (às gargalhadas), e disse".
+
+## 鬼
+a: {內奰于中國，覃及鬼方 @詩 大雅 蕩}: "a ira dentro do país do meio chega até os 鬼方" (o 鬼方 do [[Hex63L3]] e do [[Hex64L4]]); {為鬼為蜮，則不可得 @詩 小雅 何人斯}: "se fosses um 鬼 ou um 蜮 (um bicho da água que ataca sem ser visto, segundo a tradição; de memória), não te poderia ver".
+b: {鬼猶求食，若敖氏之鬼，不其餒而 @左 宣公 4}: "os mortos (鬼) ainda pedem comida: os 鬼 do clã 若敖 não vão passar fome?" (quem chora sabe que a família vai acabar, e com ela as oferendas); {鬼有所歸，乃不為厲 @左 昭公 7}: "o 鬼 que tem para onde voltar (歸) não se torna um espírito mau"; {非其鬼而祭之，諂也 @論 爲政}: "fazer oferendas a um 鬼 que não é o seu é bajulação".
+
+## 禴
+a: {禴祠烝嘗，于公先王 @詩 小雅 天保}: as quatro oferendas das estações, 禴, 祠, 烝 e 嘗, "aos senhores e aos reis passados".
+c: {易曰：『東鄰殺牛，不如西鄰之禴祭，寔受其福。』 @禮 坊記}: o 坊記 cita a [[Hex63L5]] (com 寔 por 實) para ensinar que a pobreza não dispensa o rito.
+d: {春祭曰祠，夏祭曰禴，秋祭曰嘗，冬祭曰烝 @說苑 卷19}: "a oferenda da primavera se chama 祠, a do verão 禴, a do outono 嘗, a do inverno 烝".
+
+## 渝
+a: {敬天之渝，無敢馳驅 @詩 大雅 板}: "respeita as mudanças (渝) do céu, não ouses correr à solta".
+b: {有渝此盟，明神殛之 @左 僖公 28}: "quem mudar (渝) este pacto, que os espíritos brilhantes o castiguem"; {專之渝，攘公之羭 @左 僖公 4}: num oráculo da tartaruga (繇), versos rimados: "o favor exclusivo se corrompe (渝), e rouba o carneiro do senhor" (o sentido exato é discutido; 渝 rima com 羭).
+c: {世不渝而民不易 @墨 非命下}: "o mundo não mudou (不渝) e o povo não mudou".
+
+## 錫
+a: {錫爾介圭，以作爾寶 @詩 大雅 崧高}: o rei ao senhor de 申: "dou-te (錫) o grande 圭 de jade, para ser o teu tesouro".
+b: {天王使毛伯來錫公命 @左 文公 1}: "o rei do céu (o rei de Zhou) mandou o senhor 毛 vir dar (錫) ao duque a nomeação (命)" (o 錫命 do [[Hex07L2]]).
+c: {六分其金而錫居一，謂之鐘鼎之齊 @周禮 冬官考工記}: "dividido o metal em seis partes, o estanho (錫) sendo uma, é a liga dos sinos e dos caldeirões" (o bronze; 錫 no sentido de "estanho").
