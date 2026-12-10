@@ -1813,3 +1813,7 @@ b: {如金如錫，如圭如璧 @詩 國風 淇奧}: o homem nobre, "como o ouro
 ## 帶
 a: {彼都人士，垂帶而厲 @詩 小雅 都人士}: "os senhores da capital, com o cinto pendente e as pontas soltas".
 b: {心之憂矣，之子無帶 @詩 國風 有狐}: "meu coração está aflito: esse homem não tem cinto" (a mulher que pensa no homem sozinho, como a raposa na beira do rio); {容兮遂兮，垂帶悸兮 @詩 國風 芄蘭}: o rapaz que já usa os enfeites de adulto: "todo cheio de pose, com o cinto pendente balançando".
+
+## 茀
+a: {誕后稷之穡，有相之道。茀厥豐草，種之黃茂 @詩 大雅 生民}: a lavoura de 后稷: "tinha o modo de ajudar (a terra): limpava o mato espesso e plantava o (grão) amarelo e viçoso"; {路車有奭，簟茀魚服 @詩 小雅 采芑}: o carro do general 方叔: "o carro é vermelho, com a cortina de esteira e a aljava de pele de peixe".
+b: {四牡有驕，朱幩鑣鑣，翟茀以朝 @詩 國風 碩人}: a chegada da noiva: "os quatro cavalos altivos, os enfeites vermelhos nos freios, e a cortina de penas de faisão, para ir à corte"; {載驅薄薄，簟茀朱鞹 @詩 國風 載驅}: "o carro corre, batendo; a cortina de esteira, o couro vermelho".
