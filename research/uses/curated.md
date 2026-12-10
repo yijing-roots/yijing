@@ -1833,3 +1833,72 @@ b: {退食自公，委蛇委蛇 @詩 國風 羔羊}: "retiram-se da corte para c
 ## 係
 b: {以朱絲係玉二榖而禱 @左 襄公 18}: "amarrou com fio vermelho dois pares de jade, e rezou" (antes de atravessar o rio com o exército); {係馬舌 @國 吳語}: "amarraram a língua dos cavalos" (para marchar de noite em silêncio).
 o: 繫, a outra escrita: {繫之絲木 @國 周語下}: "prende-se (o som) à seda e à madeira", as cordas dos instrumentos; {桓公與之繫馬三百 @國 齊語}: "o duque 桓 deu-lhes trezentos cavalos de amarrar" (cavalos de estábulo, a quem perdera tudo).
+
+## 悔
+a: {聽用我謀，庶無大悔 @詩 大雅 抑}: "se ouvires o meu conselho, quase não terás grande arrependimento"; {比于文王，其德靡悔 @詩 大雅 皇矣}: "comparado ao rei 文, a sua virtude não tem do que se arrepender".
+b: {罰及爾身，弗可悔 @書 盤庚上}: "o castigo cairá sobre vós, e não haverá como voltar atrás"; {其悔，山也 @左 僖公 15}: 悔 como o trigrama de cima, o "de fora" (veja [[貞]]); {困往多悔 @國 晉語二}: "ir na aflição traz muito arrependimento".
+c: {其舉事無悔 @荀 儒效}: "nas suas ações, nada de que se arrepender" (o grande letrado).
+d: {今釋弗取，後必悔之 @史 卷7}: "se agora o soltares sem o tomar, depois te arrependerás" (范增 sobre o futuro rei Han).
+
+## 厲
+a: {取厲取鍛 @詩 大雅 公劉}: "pegaram pedras de amolar e pedras de forja" (a fundação de 豳); {降此大厲 @詩 大雅 瞻卬}: "(o céu) mandou esta grande desgraça"; {胡然厲矣 @詩 小雅 正月}: "por que tão cruel?".
+b: {深則厲，淺則揭 @詩 國風 匏有苦葉}: "onde é fundo, atravessa-se com a roupa; onde é raso, levanta-se a roupa" (o 爾雅 explica: 以衣涉水爲厲); {晉侯夢大厲，被髮及地 @左 成公 10}: 厲, o espírito mau de um morto sem descendência, "de cabelos soltos até o chão", que vem vingar os seus.
+c: {堅甲厲兵以備難 @韓 五蠹}: "couraças firmes e armas afiadas para se prevenir das dificuldades".
+
+## 吝
+b: {如有周公之才之美，使驕且吝，其餘不足觀也已 @論 泰伯}: "mesmo com os dons do duque de 周, se fosse orgulhoso e mesquinho, o resto não valeria a pena olhar".
+c: {時年歲凶，則民吝且惡 @墨 七患}: "quando o ano é ruim, o povo fica mesquinho e mau"; {積多不能分人，而厚自養，謂之吝 @晏 卷四}: "acumular muito, não poder dividir com os outros e cuidar bem de si: isso se chama 吝".
+d: {君子幾不如舍，往吝 @淮 繆稱訓}: a citação de [[Hex03L3]].
+* Nos textos transmitidos, 吝 é raro (nenhuma vez nos textos de Zhou do Oeste que temos) e quase sempre "mesquinho, avarento"; o sentido do Zhouyi ("pesar, lástima") fica nas citações e nos comentários do Yi.
+
+## 眚
+a: {人有小罪，非眚 @書 康誥}: "se alguém tem um crime pequeno, que não é um erro (sem querer)"; {乃有大罪，非終，乃惟眚災 @書 康誥}: "se tem um crime grande, mas não por obstinação, e foi um erro, uma desgraça" (眚 = a falta sem intenção, em oposição a 終, a falta repetida).
+b: {且吾不以一眚掩大德 @左 僖公 33}: "não deixo que um único erro cubra uma grande virtude"; {非日月之眚，不鼓 @左 莊公 25}: "se não é uma desgraça do sol ou da lua (um eclipse), não se toca o tambor"; {夫誰無疾眚 @國 楚語下}: "quem não tem doenças e males?".
+c: {眚，災也 @穀 莊公}: "眚 é desgraça".
+d: {故有赤眚赤祥 @漢 卷27}: 眚, o presságio mau (de cada cor, pelos cinco elementos).
+
+## 災
+a: {乃有大罪，非終，乃惟眚災 @書 康誥}: "um erro, uma desgraça" (veja [[眚]]).
+b: {秋，大雨雹，為災也 @左 僖公 29}: "no outono, grande chuva de granizo: foi uma calamidade"; {服之不衷，身之災也 @左 僖公 24}: "vestir-se de modo impróprio traz desgraça sobre si".
+c: {城郭不完，兵甲不多，非國之災也 @孟 離婁上}: "muralhas incompletas, poucas armas: isso não é a desgraça de um país"; {禍福无有，惡有人災也 @莊 庚桑楚}: "nem desgraça nem fortuna: como haveria calamidade humana?".
+d: {凡災異之本，盡生於國家之失 @繁露 卷8}: "a raiz de todas as calamidades e prodígios está nas falhas do governo" (a doutrina Han dos presságios).
+
+## 譽
+a: {庶幾夙夜，以永終譽 @詩 周頌 振鷺}: "de manhã e de noite (no serviço), para guardar para sempre o bom nome"; {燕笑語兮，是以有譽處兮 @詩 小雅 蓼蕭}: "no banquete, risos e conversa: por isso há alegria e repouso" (aqui 譽 é lido 豫, "alegria", pelos comentadores; não conferimos qual leitura é a mais antiga).
+b: {皆民譽也 @左 成公 18}: "todos (estes) eram estimados pelo povo".
+c: {括囊，無咎無譽 @荀 非相}: a citação de [[Hex02L4]]; {有不虞之譽，有求全之毀 @孟 離婁上}: "há o elogio que não se esperava, e a censura de quem busca a perfeição".
+d: {毀譽之於己，猶蚊虻之一過也 @淮 俶真訓}: "a censura e o elogio, para si, são como um mosquito que passa".
+
+## 福
+a: {報以介福，萬壽無疆 @詩 小雅 信南山}: "(os ancestrais) respondem com grande bênção, dez mil anos sem fim" (o mesmo 介福 do [[Hex35L2]]); {降福穰穰 @詩 周頌 執競}: "descem bênçãos em abundância"; {昭事上帝，聿懷多福 @詩 大雅 大明}: "serve com brilho ao Senhor do Alto, e assim recebe muitas bênçãos".
+b: {汝則錫之福 @書 洪範}: "então tu lhe darás a bênção"; {不優，神弗福也 @國 魯語上}: "(se o sacrifício) não é farto, os espíritos não abençoam".
+c: {上以交鬼之福 @墨 明鬼下}: "(os sacrifícios servem) em cima, para receber a bênção dos espíritos"; {禍福無不自己求之者 @孟 公孫丑上}: "desgraça e fortuna, não há nenhuma que não se busque por si mesmo".
+d: {禍福，非我也 @淮 繆稱訓}.
+
+## 祉
+a: {既受帝祉，施于孫子 @詩 大雅 皇矣}: "recebeu a bênção do Senhor (do Alto), e ela passou aos filhos e netos"; {錫茲祉福 @詩 周頌 烈文}: "concede esta bênção" (祉 e 福 juntos); {吉甫燕喜，既多受祉 @詩 小雅 六月}: "吉甫 festeja, recebeu muitas bênçãos".
+b: {君子如祉，亂庶遄已 @左 宣公 17}: a citação de um poema (巧言): "se o senhor (agisse) com bênção, a desordem logo pararia".
+d: {天降祉福 @史 卷33}: "o céu mandou a bênção" (o grão de 唐叔, de duas espigas numa haste).
+
+## 休
+a: {虎拜稽首，對揚王休 @詩 大雅 江漢}: "(召)虎se prostrou, a testa no chão, e respondeu exaltando a graça do rei" (a mesma fórmula das inscrições de bronze); {來視予卜，休，恒吉，我二人共貞 @書 洛誥}: "veio ver a minha adivinhação: é boa, sempre auspiciosa; nós dois juntos 貞" (休 como veredito; veja [[貞]]); {惟王受命，無疆惟休，亦無疆惟恤 @書 召誥}: "o rei recebeu o mandato: sem limite é a graça, e sem limite é a preocupação".
+b: {好樂無荒，良士休休 @詩 國風 蟋蟀}: "gostar da alegria sem se perder: o bom homem está à vontade".
+c: {吾王不游，吾何以休 @孟 梁惠王下}: "se o nosso rei não passeia, como teremos descanso?" (um ditado dos 夏).
+d: {勞農夫，以休息之 @淮 時則訓}: "recompensar os lavradores e deixá-los descansar".
+
+## 羞
+a: {爾尚克羞饋祀 @書 酒誥}: "possas oferecer (comida) nos sacrifícios" (羞 = "oferecer comida", o desenho da mão com o carneiro); {無遺鞠子羞 @書 康王之誥}: "não deixeis vergonha para mim, o jovem filho".
+b: {不恆其德，或承之羞 @論 子路}: a citação do [[Hex32L3]], com o comentário de 孔子, 不占而已矣, "basta não fazer a consulta"; {恐隕越于下，以遺天子羞 @左 僖公 9}: "receio cair (do meu lugar) e deixar vergonha ao Filho do Céu".
+c: {齊大羹而飽庶羞 @荀 禮論}: 庶羞, "os pratos variados" do sacrifício; {柳下惠，不羞污君 @孟 公孫丑上}: "柳下惠 não tinha vergonha (de servir) um senhor indigno".
+
+## 疑
+a: {靡所止疑，云徂何往 @詩 大雅 桑柔}: "não há onde parar e ficar; para onde ir?" (疑 aqui é lido 凝, "parar, firmar-se", pelos comentadores; não conferido).
+b: {卜以決疑，不疑何卜 @左 桓公 11}: "consulta-se (a tartaruga) para decidir a dúvida; sem dúvida, por que consultar?".
+c: {何獨至於人而疑之 @孟 告子上}: "por que, só quando se chega ao homem, duvidar disso?".
+d: {具其形，則不疑矣 @淮 要略}: "mostrando a forma inteira, já não há dúvida".
+
+## 險
+a: {終踰絕險，曾是不意 @詩 小雅 正月}: "no fim se passa o abismo, e nem se pensava nisso".
+b: {恃險與馬 @左 昭公 4}: "confiar nos lugares difíceis (as defesas naturais) e nos cavalos"; {入險而脫，能無敗乎 @國 周語中}: "entrar num lugar perigoso e descuidar-se: como não ser derrotado?".
+c: {固國不以山溪之險 @孟 公孫丑下}: "não se firma um país pelos perigos das montanhas e dos rios".
+d: {林叢險阻 @淮 兵略訓}: "bosques, matas, passagens difíceis" (onde se pode esconder).
