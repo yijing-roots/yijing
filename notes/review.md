@@ -56,8 +56,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
     * 快-mw: clear on both photos (忄, not 衤); a crack in the silk runs under it. The mwhn.py column keys 37上 and 38上 point to the same column on p.18 (38上 is about x=0.597 of the page): worth fixing in mwhn_cols.json.
     * 唯-mw: Wang Huaping 2020 (p.338) and 何琳儀/李零 think the received 甕 is an error for 唯; 丁四新 (p.300-301) reads 唯 and Shanghai 佳/隹 as 甕, and says the Shanghai form "comes from a shortened 雝" (從雝省), close to our hypothesis on 甕.
     * 䔞-sh: the 集韻 quote in the editors' note (䔞，《博雅》：始也，一曰艸孚甲出也) was read on a small, skewed page image; the "艸孚甲出" wording to check.
-    * 桷: Mawangdui has two characters, 寇㱿, for 桷 (Hex53L4); not checked on the photo; a candidate for a usage page.
-    * 鼫: Mawangdui 炙鼠 (Hex35L4), not checked on the photo; 蔀: Mawangdui 剖, Shanghai 坿 (Hex55L4, L6), not checked on the photos.
+    * 桷, 鼫, 蔀: the photos were checked on 2026-12-10 (branch ws/followups, see below).
     * (interpretação nossa) on the pages: 快 as "alegre" (if not only the sound); 桷 as a flat perch for the web-footed goose; 斗 at midday as perhaps an eclipse; 䔞 as "the rope" among plant (葛), cloth (褐) and rope.
 * (2026-12-10) Character pages, received-text frequency band (branch ws/words6): 含 迷 磐 虞 發 納 筮 瀆 擊 禦 敬 舊 尸 寧 牽 去 攣 密 雲 坦 眇 跛 咥 愬 武 考 拔 彙 遺 平 翩 乙 咷 威 遲 由 冥 裕 闚 厥. Quotes checked with `apply.py --check`; 說文/爾雅/釋名 from dictlook.py; old commentators from oldcomm.py and the 經典釋文 text; forms chosen by eye on the 小學堂 review sheets, zi.tools forms added with `addforms.py charfill`. CUHK was down the whole session (timeouts): no CUHK references or 形義通解 on these pages; rebuild them with `charpage.py C` once `cuhk.py C` works.
     * **De memória:** 雲: that 云 receives offerings in the oracle bones; 密: 必 drawn as the handle of a weapon; 威: the reading "the woman before the weapon" (other than the 說文's mother-in-law); 筮: the oracle-bone 巫 as two crossed 工; 乙: the Shang naming of the dead after the day sign of their sacrifice; 冥: the oracle-bone reading of 冥 as 娩 "to give birth".
@@ -308,4 +307,11 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * 北 in Hex27L2: 何琳儀 (2006, quoted by Hou Naifeng 2009, p.259 of the PDF) says Fuyang also has 北; our `fu` value and the other scholars (廖名春, 黃人二) have 丘. To check on the Fuyang photo.
     * The Interpretações "(interpretação nossa)" on the five pages are proposals (e.g. 夐 "procurar com os olhos", 龔/隆 the beam that rises, 伓 "a pessoa que não…").
     * Not done: svg glyph for 䏦 (no fontTools on the machine; the stub uses the editors' printed png); no CUHK references (only zi.tools / 小學堂 forms); 偶-fu skipped as asked.
-
+* (2026-12-10) Follow-ups (branch ws/followups): 吝 and 悔 link [[閵-mw]] and [[呣-sh]]; no renderings of whole Zhouyi lines on the usage pages (about 190 removed in 156 pages; Portuguese kept only for single words, with a gloss added where the line rendering was the only explanation); new usage pages 寇彀-mw, 炙-mw, 剖-mw, 坿-sh, linked from the lines and from 桷 鼫 蔀 直.
+    * **Changed** Hex53L4 mw: 寇㱿 → 寇彀. Jicheng III (the note's author follows 侯乃峰), Hou Naifeng 2009 and Wang Huaping 2020 all print 彀 (with 弓, the bow, at the lower left); our 㱿 has no 弓. On the silk the lower left is worn: the Hunan photo shows one curved stroke below the three top strokes, which fits 彀 better than 㱿 but does not prove it. Two separate characters, clearly.
+    * **Changed** Hex55L2 mw: 豐其剖 → 豐亓剖. The photo has 亓 (as in L4 and L6); Jicheng prints 其 there.
+    * 剖-mw: on the silk the left part looks just like the silk's 言 (e.g. 有言, Hex53L1): could the character be 言 + 刂 rather than 咅 + 刂? Kept 剖 (Jicheng, and the 繆和 also has 剖). To review.
+    * 炙-mw: clear; the same form as the Qin 炙 of 睡虎地. Jicheng's note quotes the 廣雅: 炙鼠 = 螻姑 (mole cricket), so 炙鼠 is also an animal name.
+    * 坿-sh: clear on both strips; on the bamboo the 付 stands above the 土 (the editors print ⿰土付).
+    * Kept as attributed scholars' readings (not ours), each a rendering of a phrase: ⿰爻戈-sh (廖名春, 閑輿衛), ⿰矢介-sh (editors, 介于石), ⿱來土-sh (editors, 往蹇來譽), ⿱宀朿-sh (organizers, 旅既次), ⿰糸𠄨-sh (editors, 恆其德), 𡠦-sh (廖名春, 執其隨), 四-sh (三百戶). Remove them too if the rule is meant for every rendering.
+    * (interpretação nossa) on the new pages: 寇 in Hex53L4 as an echo of the 寇 that ends line 3; 炙 as a roasted rat; 剖 (opening) against 坿/蔀 (covering).

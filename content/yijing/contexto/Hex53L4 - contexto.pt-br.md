@@ -15,4 +15,4 @@ title: Hex53L4 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): "a ave que vai à árvore está no lugar certo"; achar a vara é "achar um poleiro seguro".
 
 ## Leituras
-* 于豪亮 (via [[Hou Naifeng 2009]] p.451): a seda tem 或直亓寇㱿: 直 = 值, "encontrar", 㱿 = "bater": "encontra os bandidos e bate neles". O texto recebido teria perdido 寇 e mudado 值 para 得; 侯乃峰 aceita, e a rima apoia.
+* 于豪亮 (via [[Hou Naifeng 2009]] p.451): a seda tem 或直亓寇 e um caractere que ele lê 㱿: 直 = 值, "encontrar", 㱿 = "bater": "encontra os bandidos e bate neles". O texto recebido teria perdido um caractere e mudado 值 para 得. 侯乃峰 lê o caractere como 彀 (o [[Jicheng III]] também), e a rima apoia (veja [[寇彀-mw]]).

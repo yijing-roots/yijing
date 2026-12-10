@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九四：晉如鼫鼠，貞厲。
-    mw: 九四溍如炙鼠貞[[𭙿-mw]]乚
+    mw: 九四溍如[[炙-mw]]鼠貞[[𭙿-mw]]乚
     sh: …
 variants:
   - s: jj
