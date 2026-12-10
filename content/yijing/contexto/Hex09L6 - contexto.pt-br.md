@@ -7,3 +7,6 @@ title: Hex09L6 - contexto
 * **既雨**
     * 靈雨既零，命彼倌人，星言夙駕，說于桑田 ([[Shijing]], 國風 定之方中): "a boa chuva já caiu; manda o cocheiro atrelar cedo, com as estrelas, e para (o carro) nos campos de amoreiras".
 * **月幾望**: ver [[月幾望]].
+
+## Leituras
+* [[Wang Huaping 2020]] (p.79), com 王輝 e 李零: 月既望, "a lua já passou da cheia", o termo dos bronzes Zhou: o acúmulo chegou ao extremo e começa a declinar. Ver [[月幾望]].

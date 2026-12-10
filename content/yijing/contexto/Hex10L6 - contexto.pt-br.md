@@ -9,3 +9,6 @@ title: Hex10L6 - contexto
     * 大人占之，維熊維羆，男子之祥 ([[Shijing]], 小雅 斯干): "o 大人 interpreta: ursos são presságio de menino".
 * **旋**
     * 言旋言歸，復我邦族 ([[Shijing]], 小雅 黃鳥): "dou a volta, volto para casa, para a minha gente".
+
+## Leituras
+* [[Wang Huaping 2020]] (pp.85-86) corta 視履，考祥其旋，元吉; 考祥 é o 巧翔 da seda (que escreve 巧[[⿱羽羊-mw]]): "girar com graça, os braços abertos como asas" (論語: 趨進，翼如也), a postura no rito; para 鄭張尚芳, uma dança para os espíritos.

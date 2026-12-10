@@ -9,3 +9,6 @@ title: Hex11L4 - contexto
 * **以其鄰**: ver [[Hex09L5 - contexto]].
 * **不戒**
     * 百官象物而動，軍政不戒而備 ([[Zuozhuan]], 宣公 12, 597 AEC): no exército de 楚, "cada oficial se move pelo seu estandarte; tudo está pronto sem precisar de aviso".
+
+## Leituras
+* [[Wang Huaping 2020]] (pp.92-93): 富 = 福; 不富 = "o céu manda desgraça", que chega também aos vizinhos. 翩翩 = "ir e vir", como o 无往不復 do [[Hex11L3]].
