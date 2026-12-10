@@ -7,9 +7,10 @@ COL: column number (1-93), HALF: 上 or 下 (or u / l).
 Y0 Y1: optional vertical fraction (0..1) of the page to keep (default whole strip).
 --wide N: include N neighbouring columns each side (default 0).
 
-Column x positions are found from the printed column labels under the strip
-(see columns_by_page in research/index.yaml).  Positions are cached in
-research/tools/silk_columns.json.
+Column positions: research/tools/mwhn_cols.json ([page, x at mid-height, slope]),
+the map checked by eye and by content on 2026-12-10 (see research/tools/mwcols/).
+The crop is a plain rectangle centred on the column's mid-height x: the columns lean
+a little, so a long crop can drift to the edge (use --wide 1 or mwhn.py).
 """
 import sys, os, json, argparse
 import pymupdf
@@ -18,7 +19,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PDF = os.path.join(os.path.join(os.path.dirname(HERE), '..', 'srcmat'), 'mawangdui-hi.pdf')
-CACHE = os.path.join(HERE, 'silk_columns.json')
+CACHE = os.path.join(HERE, 'mwhn_cols.json')
 
 # pdf page -> (first col, last col, half)
 PAGES = {14: (1, 16, 'u'), 15: (1, 16, 'l'), 16: (17, 31, 'u'), 17: (17, 31, 'l'),
@@ -115,7 +116,7 @@ def main():
     half = 'u' if a.half in ('上', 'u', 'upper') else 'l'
     cols = columns()
     key = f'{a.col}{half}'
-    pno, x = cols[key]
+    pno, x = cols[key][0], cols[key][1]
     # column pitch from neighbours
     same = sorted(v[1] for v in cols.values() if v[0] == pno)
     pitch = (same[-1] - same[0]) / max(1, len(same) - 1)

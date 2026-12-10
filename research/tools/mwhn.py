@@ -22,12 +22,11 @@ N              : also saves glyph N of that sheet (0 = top), tightly cropped, to
 How it works: each museum photo shows the same mounted half-panel as one page of
 mawangdui-hi.pdf (map in srcmat/web-found/mawangdui-hnmuseum/SOURCES.txt). A homography
 from the PDF page (page fractions) to the photo (pixels), found with SIFT, is cached in
-mwhn_hom.json; column positions on the PDF pages come from silk_columns.json (silk.py).
+mwhn_hom.json; column positions on the PDF pages come from mwhn_cols.json.
 The fit is good to about 10-20 px (a character is ~100-130 px), but the silk is not flat:
-confirm every crop by eye. Column positions (mwhn_cols.json = silk_columns.json with p.24
-corrected) are only approximate: on pp.14, 18-21 several neighbouring keys point to the same
-column (e.g. 6上/7上, 36-46下), so a strip may show the column next to the one asked for.
-Always confirm the column by its text (--side, or --wide 2).
+confirm every crop by eye. Column map: mwhn_cols.json, {key: [page, x at mid-height, slope]}
+(rebuilt 2026-12-10, see research/tools/mwcols/ and the README; the old one sent two keys to
+the same column in many places). Still confirm the column by its text (--side, or --wide 2).
 """
 import sys, os, json, argparse
 import numpy as np
@@ -62,13 +61,20 @@ def pitch_of(p):
     return (same[-1] - same[0]) / (len(same) - 1)
 
 
+def col_x(k, y):
+    """x (page fraction) of column k at height y: [page, x at y=0.5, slope dx/dy(, note)]."""
+    v = COLS[k]
+    return v[1] + (v[2] if len(v) > 2 else 0.0) * (y - 0.5)
+
+
 def column_strip(k, wide=0, y0=0.03, y1=0.97, scale=1.0):
     """Straightened colour strip of column k; returns (img, f, H, quad-transform)."""
-    p, x = COLS[k]
+    p = COLS[k][0]
     f, H = PAGE2F[p]
     pt = pitch_of(p)
     hw = pt * (0.55 + wide)
-    quad = tomus(H, [(x + hw, y0), (x - hw, y0), (x - hw, y1), (x + hw, y1)])
+    xa, xb = col_x(k, y0), col_x(k, y1)  # the columns lean a little: follow the slope
+    quad = tomus(H, [(xa + hw, y0), (xa - hw, y0), (xb - hw, y1), (xb + hw, y1)])
     quad = [(quad[1]), (quad[0]), (quad[3]), (quad[2])]  # tl, tr, br, bl
     w = int(np.linalg.norm(quad[1] - quad[0]) * scale)
     h = int(np.linalg.norm(quad[3] - quad[0]) * scale)
@@ -142,12 +148,13 @@ def find_old(old, colkey):
     """Locate an old mawangdui-hi crop; returns (file, cx, cy, size) in the museum photo."""
     import pymupdf
     k = colkey[:-1] + ('u' if colkey[-1] in '上u' else 'l')
-    p, x = COLS[k]
+    p, x = COLS[k][0], COLS[k][1]
     pix = pymupdf.open(os.path.join(SRC, 'mawangdui-hi.pdf'))[p - 1].get_pixmap(dpi=300, colorspace=pymupdf.csGRAY)
     z = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width)
     Hh, W = z.shape
     pt = pitch_of(p)
-    x0, x1 = int((x - pt) * W), int((x + pt) * W)
+    ext = pt + abs(COLS[k][2] if len(COLS[k]) > 2 else 0) * 0.45
+    x0, x1 = int((x - ext) * W), int((x + ext) * W)
     strip = z[:, x0:x1]
     t = cv2.imread(old, cv2.IMREAD_GRAYSCALE)
     best = (-1,)
