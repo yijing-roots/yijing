@@ -919,3 +919,18 @@ c: {上下交征利而國危矣 @孟 梁惠王上}: "se os de cima e os de baixo
 a: {明明在下，赫赫在上 @詩 大雅 大明}: "luminoso embaixo, resplandecente em cima"; {今此下民，亦孔之哀 @詩 小雅 十月之交}: "agora o povo de baixo (下民) é muito digno de pena".
 b: {九月在戶，十月蟋蟀入我牀下 @詩 國風 七月}: "no nono mês (o grilo) está à porta; no décimo, entra debaixo da nossa cama".
 c: {曾子寢疾，病，樂正子春坐於牀下 @禮 檀弓上}: "曾子 estava de cama, muito doente; 樂正子春 estava sentado ao pé da cama".
+
+## 二
+a: {二人從行，誰為此禍 @詩 小雅 何人斯}: "dois homens andavam juntos: quem fez este mal?".
+b: {二三子，以我爲隱乎？吾無隱乎爾 @論 述而}: 孔子 aos discípulos: "vós (二三子, 'dois ou três', os poucos que me seguem) pensais que vos escondo algo? Nada vos escondo".
+c: {一與言爲二，二與一爲三 @莊 齊物論}: "o um e a palavra (que o diz) fazem dois; o dois e o um fazem três".
+
+## 四
+a: {四牡騑騑，周道倭遲 @詩 小雅 四牡}: "os quatro cavalos correm sem parar, a estrada de Zhou é longa e sinuosa".
+b: {四月秀葽，五月鳴蜩 @詩 國風 七月}: "no quarto mês a erva 葽 espiga; no quinto canta a cigarra".
+c: {人之有是四端也，猶其有四體也 @孟 公孫丑上}: "o homem tem estes quatro brotos (da compaixão, da vergonha, da modéstia, do certo e errado) como tem os quatro membros".
+
+## 五
+a: {五日為期，六日不詹 @詩 小雅 采綠}: "cinco dias era o prazo; no sexto, (ele) ainda não aparece".
+b: {一曰水，二曰火，三曰木，四曰金，五曰土 @書 洪範}: as "cinco fases" (五行): "a primeira é a água, a segunda o fogo, a terceira a madeira, a quarta o metal, a quinta a terra".
+c: {一曰五色亂目，使目不明 @莊 天地}: as cinco maneiras de perder a natureza: "a primeira, as cinco cores perturbam os olhos e eles deixam de ver claro".
