@@ -10,4 +10,5 @@ title: Hex41L1 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): o texto dele tem 祀, "sacrifício" (e diz que "antes se escrevia 巳"); 遄，速, "depressa"; 酌，取也, "tomar (medindo)".
-* **王弼** ([[Zhouyi Zhengyi]]): lê 已事遄往, "acabado o trabalho, vai depressa": não ousa descansar; 遄，速也. [[Jingdian Shiwen]]: **荀爽** escreve 顓 por 遄.
+* **王弼** ([[Zhouyi Zhengyi]]): lê 已事遄往 como "acabado o trabalho, ir depressa": não ousa descansar; 遄，速也.
+* **荀爽** (via [[Jingdian Shiwen]]): escreve 顓 por 遄.

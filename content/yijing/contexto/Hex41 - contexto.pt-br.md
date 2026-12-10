@@ -16,5 +16,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷8): 艮 é a montanha, 兌 o pântano, e dentro há 坤, a terra: a montanha sobre a terra, o pântano embaixo: "o pântano diminui a si mesmo para aumentar a altura da montanha"; como os senhores que diminuem a riqueza do seu país para levar tributo ao Filho do Céu.
-* **崔覲** (via [[Zhouyi Jijie]], 卷8): 曷，何也: "para que usar? dois 簋 bastam para a oferenda": o que conta é o coração, não esgotar o pouco para encher o muito. [[Jingdian Shiwen]]: **蜀才** escreve 軌 por 簋.
+* **崔覲** (via [[Zhouyi Jijie]], 卷8): 曷，何也: lê 曷之用 como pergunta, e os dois 簋 como oferta que basta: o que conta é o coração, não esgotar o pouco para encher o muito.
+* **蜀才** (via [[Jingdian Shiwen]]): escreve 軌 por 簋.
 * [[Jingdian Shiwen]]: 損 é "diminuir"; também 失, "perder".

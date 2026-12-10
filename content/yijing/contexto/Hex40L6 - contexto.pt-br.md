@@ -21,4 +21,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * [[Jingdian Shiwen]]: 隼 é, no comentário de 毛詩 sobre plantas e bichos, o 鷂 (o gavião); **馬融**: 墉 é 城, "a muralha". O texto do [[Zhouyi Jijie]] tem 庸.
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): o 公 é a linha 3; 離 é o gavião.
 * **李鼎祚** ([[Zhouyi Jijie]], 卷8): 艮 é a montanha e o palácio; a 3, no meio da montanha, é o muro alto.
-* **王弼** ([[Zhouyi Zhengyi]]): o muro não é lugar de gavião, nem o alto é lugar da linha 3: no extremo do desatar, tira-se a desordem; "agir só no extremo, levantar-se só com tudo pronto": por isso pega.
+* **王弼** ([[Zhouyi Zhengyi]]): o muro não é lugar de gavião, nem o alto é lugar da linha 3: no extremo do desatar, tira-se a desordem; "agir só no extremo, levantar-se só com tudo pronto": daí o 獲之.

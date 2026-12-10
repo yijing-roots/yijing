@@ -10,7 +10,7 @@ title: Hex37 - contexto
 ## Comentários antigos
 * **馬融** (via [[Zhouyi Jijie]], 卷8): 家人以女為奧主, "na casa, a mulher é a senhora do canto de dentro (奧)": as duas filhas (巽 e 離) estão cada uma no seu lugar certo.
 * [[Jingdian Shiwen]]: o 說文: 家 é "morar"; "o lugar onde as pessoas moram se chama 家" (o 爾雅: "dentro da casa é o 家").
-* **王弼** ([[Zhouyi Zhengyi]]): cada um cuida do caminho da sua casa, sem saber dos assuntos de fora; a retidão aqui é só a da casa: por isso "convém a retidão da mulher".
+* **王弼** ([[Zhouyi Zhengyi]]): cada um cuida do caminho da sua casa, sem saber dos assuntos de fora; a retidão aqui é só a da casa: daí o 利女貞.
 
 ## Leituras
 * [[Wang Huaping 2020]] (pp.263-264): o 歸藏 chama 散家人, o de Qin só 散; para 李學勤, 散 é 家人, e o 別卦 de Tsinghua confirma. Fogo sob a madeira, como o fogão aceso: as mulheres em volta do fogo (禮記 禮器: o sacrifício ao fogão era das velhas, 老婦之祭).
