@@ -2,6 +2,9 @@
 title:
   en: "Ma Chengyuan (2003), Shangbo III"
   pt-br: "Ma Chengyuan (2003), Shangbo III"
+short:
+  en: "Shangbo III"
+  pt-br: "Shangbo III"
 ---
 馬承源 主編 (2003). 《上海博物館藏戰國楚竹書（三）》. 上海：上海古籍出版社.
 

@@ -50,7 +50,15 @@ impl<'a> Transformer<'a>
     let mut html_output = String::new();
     pulldown_cmark::html::push_html(&mut html_output, iter);
 
-    super::photos::gallery(&html_output)
+    let (db, lang) = (self.db, self.lang);
+    super::photos::gallery(&html_output, &|href: &str| {
+      let name = super::photos::url_page_name(href)?;
+      match db.query_page(&name)?
+      {
+        crate::db::PageOrRef::Page(p) => p.short.as_ref()?.get(lang).map(|s| s.to_owned()),
+        _ => None,
+      }
+    })
   }
 
 }

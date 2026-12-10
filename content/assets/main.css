@@ -963,11 +963,11 @@ figcaption {
   height: auto;
 }
 
-.photos .main figure { flex: 0 1 14rem; }
-.photos .main img { max-height: 10rem; }
+.photos .main figure { flex: 0 1 12rem; }
+.photos .main img { max-height: 11rem; }
 .photos .main figure:only-child { flex-basis: 20rem; }
-.photos .main figure:only-child img { max-height: 12rem; }
-.photos .older figure { flex: 0 1 8rem; }
+.photos .main figure:only-child img { max-height: 13rem; }
+.photos .older figure { flex: 0 1 6.5rem; }
 .photos .older img { max-height: 4.5rem; opacity: 0.8; }
 
 .photos figcaption {
@@ -980,6 +980,13 @@ figcaption {
   font-size: 0.72em;
   line-height: 1.3;
 }
+
+/* a short caption (source · column · line); the whole caption is the photo's tooltip */
+.photos .has-tip figcaption { color: var(--half-color); }
+.photos figcaption a.src { color: var(--muted); text-decoration: none; }
+.photos figcaption a.src:hover, .photos figcaption a.src:focus-visible { color: var(--color); text-decoration: underline; }
+.photos .has-tip { cursor: help; }
+.photos .has-tip figcaption > span { white-space: nowrap; }
 
 /* on a phone: two photos to a row, three older cards */
 @media (max-width: 699px) {

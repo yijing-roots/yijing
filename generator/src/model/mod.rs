@@ -116,6 +116,10 @@ pub struct BasePage
 
   pub inline_text: Option<String>,
 
+  /** a short label for the page, used where the title would be too long (e.g. a source named under a photo) */
+  #[serde(default)]
+  pub short: Option<MultiLang>,
+
   #[serde(default)]
   pub is_empty: bool,
 }
@@ -161,6 +165,16 @@ impl BasePage
       self.inline_img = Some(inline_img);
     }
 
+    if let Some(short) = added.short
+    {
+      // a language file adds its own label; the base file gives them all
+      match (&mut self.short, lang.and_then(|l| short.get(l).map(|t| (l, t.to_owned()))))
+      {
+        (Some(old), Some((l, t))) => old.add(l, t),
+        _ => self.short = Some(short),
+      }
+    }
+
     if let Some(inline_text) = added.inline_text
     {
       assert!(self.inline_text.is_none());
@@ -173,7 +187,7 @@ impl Default for BasePage
 {
   fn default() -> Self
   {
-    Self { path: Default::default(), inline_img: None, inline_text: None, title: MultiLang::Single(String::new()), pinyin: Default::default(), description: Default::default(), is_empty: false }
+    Self { path: Default::default(), inline_img: None, inline_text: None, title: MultiLang::Single(String::new()), pinyin: Default::default(), description: Default::default(), short: None, is_empty: false }
   }
 }
 

@@ -22,11 +22,122 @@ fn is_img_open(line: &str, next: Option<&&str>) -> bool
 const OLD_OPEN: &str = "<p><div class=\"older-photos\"></p>";
 const CLOSE: &str = "<p></div></p>";
 
-fn render(photos: &[Photo]) -> String
+/** the page name of a site url (`/pt-br/sources/Hunan%20Museum.html` → `Hunan Museum`) */
+pub fn url_page_name(href: &str) -> Option<String>
+{
+  let file = href.rsplit('/').next()?.strip_suffix(".html")?;
+  let bytes = file.as_bytes();
+  let mut out = Vec::with_capacity(bytes.len());
+  let mut i = 0;
+  while i < bytes.len()
+  {
+    if bytes[i] == b'%' && i + 2 < bytes.len()
+    {
+      if let Ok(b) = u8::from_str_radix(&file[i + 1..i + 3], 16) { out.push(b); i += 3; continue; }
+    }
+    out.push(bytes[i]);
+    i += 1;
+  }
+  String::from_utf8(out).ok()
+}
+
+fn strip_tags(html: &str) -> String
+{
+  let mut out = String::new();
+  let mut in_tag = false;
+  for c in html.chars()
+  {
+    match c { '<' => in_tag = true, '>' => in_tag = false, _ if !in_tag => out.push(c), _ => {} }
+  }
+  out.split_whitespace().collect::<Vec<_>>().join(" ")
+}
+
+/** the number right after `word ` in `text` (and what follows it without a space, e.g. `27下`) */
+fn after<'t>(text: &'t str, words: &[&str]) -> Option<&'t str>
+{
+  for w in words
+  {
+    if let Some(i) = text.find(&format!("{} ", w))
+    {
+      let rest = &text[i + w.len() + 1..];
+      if !rest.starts_with(|c: char| c.is_ascii_digit()) { continue; }
+      let end = rest.find(|c: char| c == ',' || c == ']' || c == ' ' || c == ';' || c == ')').unwrap_or(rest.len());
+      return Some(&rest[..end]);
+    }
+  }
+  None
+}
+
+fn number(text: &str) -> Option<u32>
+{
+  let d: String = text.chars().take_while(|c| c.is_ascii_digit()).collect();
+  d.parse().ok()
+}
+
+/** the place of the hexagram or line in a caption: `Hexagrama 45 Linha 6`, `Hex45L6`, `Hex41` → `Hex45L6` / `Hex41` */
+fn hex_place(text: &str) -> Option<String>
+{
+  for (h, l) in [("Hexagrama ", " Linha "), ("Hexagram ", " Line ")]
+  {
+    if let Some(i) = text.find(h)
+    {
+      let rest = &text[i + h.len()..];
+      if let Some(n) = number(rest)
+      {
+        let after_n = rest.trim_start_matches(|c: char| c.is_ascii_digit());
+        return Some(match after_n.strip_prefix(l).and_then(number)
+        {
+          Some(line) => format!("Hex{:02}L{}", n, line),
+          None => format!("Hex{:02}", n),
+        })
+      }
+    }
+  }
+  let i = text.find("Hex")?;
+  let rest = &text[i + 3..];
+  let n = number(rest)?;
+  let after_n = rest.trim_start_matches(|c: char| c.is_ascii_digit());
+  Some(match after_n.strip_prefix('L').and_then(number)
+  {
+    Some(line) => format!("Hex{:02}L{}", n, line),
+    None => format!("Hex{:02}", n),
+  })
+}
+
+/** a caption that starts with a link to a source with a short label: the short label, the column or strip and
+ * the line; the whole caption goes to the tooltip of the photo */
+fn short_caption(cap: &str, short: &dyn Fn(&str) -> Option<String>) -> Option<String>
+{
+  let rest = cap.strip_prefix("<a href=\"")?;
+  let href = &rest[..rest.find('"')?];
+  let label = short(href)?;
+  let close = cap.find("</a>")? + "</a>".len();
+  let open_end = cap.find('>')? + 1;
+  let text = strip_tags(&cap[close..]);
+  let mut parts = vec![format!("{}{}</a>", &cap[..open_end].replacen("<a ", "<a class=\"src\" ", 1), esc(&label))];
+  if let Some(c) = after(&text, &["coluna", "column", "colunas", "columns"]) { parts.push(esc(c)); }
+  else if let Some(t) = after(&text, &["tira", "strip", "tiras", "strips"]) { parts.push(format!("{} {}", if text.contains("tira") { "tira" } else { "strip" }, esc(t))); }
+  if text.contains("infraverm") { parts.push("infravermelho".into()); }
+  else if text.contains("infrared") { parts.push("infrared".into()); }
+  if let Some(h) = hex_place(&text) { parts.push(h); }
+  // each part kept whole on its line (a column such as 27下 must not break)
+  Some(parts.iter().map(|p| format!("<span>{}</span>", p)).collect::<Vec<_>>().join(" · "))
+}
+
+fn esc(s: &str) -> String
+{
+  s.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;").replace('"', "&quot;")
+}
+
+fn render(photos: &[Photo], short: &dyn Fn(&str) -> Option<String>) -> String
 {
   let figure = |p: &Photo| match &p.cap
   {
-    Some(c) => format!("<figure class=\"photo\">{}<figcaption>{}</figcaption></figure>\n", p.img, c),
+    Some(c) => match short_caption(c, short)
+    {
+      Some(sc) => format!("<figure class=\"photo has-tip\">{}<figcaption>{}</figcaption><span class=\"tip-body\">{}</span></figure>\n", p.img, sc, c),
+      None => format!("<figure class=\"photo\">{}<figcaption>{}</figcaption></figure>\n", p.img, c),
+    },
     None => format!("<figure class=\"photo\">{}</figure>\n", p.img),
   };
   let (older, main): (Vec<&Photo>, Vec<&Photo>) = photos.iter().partition(|p| p.older);
@@ -93,7 +204,8 @@ fn run(lines: &[&str], mut i: usize) -> Option<(Vec<Photo>, usize)>
   Some((photos, end))
 }
 
-pub fn gallery(html: &str) -> String
+/** `short` gives the short label of the page a link points to (a source), if it has one */
+pub fn gallery(html: &str, short: &dyn Fn(&str) -> Option<String>) -> String
 {
   if !html.contains("<p><img ") { return html.to_owned(); }
   let lines: Vec<&str> = html.split('\n').collect();
@@ -106,7 +218,7 @@ pub fn gallery(html: &str) -> String
     {
       if let Some((photos, next)) = run(&lines, i)
       {
-        out.push(render(&photos).trim_end().to_owned());
+        out.push(render(&photos, short).trim_end().to_owned());
         i = next;
         continue;
       }
@@ -124,7 +236,7 @@ mod tests
   fn two_photos()
   {
     let html = "<p>a</p>\n<p><img src=\"/a.png\" alt=\"A\" /></p>\n<p><figcaption>\nX\n</figcaption></p>\n<p><div class=\"older-photos\"></p>\n<p><img src=\"/b.png\" alt=\"B\" /></p>\n<p><figcaption>\nY\n</figcaption></p>\n<p></div></p>\n<p>b</p>";
-    let out = super::gallery(html);
+    let out = super::gallery(html, &|_| None);
     assert!(out.contains("<div class=\"photos\">"), "{}", out);
     assert!(out.contains("<div class=\"main\">\n<figure class=\"photo\"><img src=\"/a.png\" alt=\"A\" /><figcaption>X</figcaption></figure>"), "{}", out);
     assert!(out.contains("<div class=\"older\">\n<figure class=\"photo\"><img src=\"/b.png\" alt=\"B\" /><figcaption>Y</figcaption></figure>"), "{}", out);
@@ -136,15 +248,27 @@ mod tests
   fn caption_in_the_same_paragraph()
   {
     let html = "<p><img src=\"/a.png\" alt=\"A\" /></p>\n<p><figcaption>\nX\n</figcaption></p>\n<p><div class=\"older-photos\"></p>\n<p><img src=\"/b.png\" alt=\"B\" />\n<figcaption>\nY\n</figcaption></p>\n<p></div></p>";
-    let out = super::gallery(html);
+    let out = super::gallery(html, &|_| None);
     assert!(out.contains("<div class=\"older\">\n<figure class=\"photo\"><img src=\"/b.png\" alt=\"B\" /><figcaption>Y</figcaption></figure>"), "{}", out);
     assert!(!out.contains("older-photos"), "{}", out);
+  }
+
+  #[test]
+  fn short_caption()
+  {
+    let short = |h: &str| (super::url_page_name(h).as_deref() == Some("Hunan Museum")).then(|| "Museu de Hunan".to_owned());
+    let cap = "<a href=\"/pt-br/sources/Hunan%20Museum.html\" title=\"T\">Museu de Hunan, base</a> — foto de 2009, coluna 2<span class=\"zh-elt\">上</span>, Hexagrama 12 Linha 2";
+    assert_eq!(super::short_caption(cap, &short).unwrap(),
+      "<span><a class=\"src\" href=\"/pt-br/sources/Hunan%20Museum.html\" title=\"T\">Museu de Hunan</a></span> · <span>2上</span> · <span>Hex12L2</span>");
+    let cap = "<a href=\"/pt-br/sources/Hunan%20Museum.html\">X</a> [p.36 do PDF, tira 20, 2º pedaço, no julgamento do Hex25, após 亓]";
+    assert_eq!(super::short_caption(cap, &short).unwrap(), "<span><a class=\"src\" href=\"/pt-br/sources/Hunan%20Museum.html\">Museu de Hunan</a></span> · <span>tira 20</span> · <span>Hex25</span>");
+    assert!(super::short_caption("<a href=\"/pt-br/sources/Other.html\">X</a> y", &short).is_none());
   }
 
   #[test]
   fn one_photo_unchanged()
   {
     let html = "<p><img src=\"/a.png\" alt=\"A\" /></p>\n<p><figcaption>\nX\n</figcaption></p>\n<p>b</p>";
-    assert_eq!(super::gallery(html), html);
+    assert_eq!(super::gallery(html, &|_| None), html);
   }
 }
