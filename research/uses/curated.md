@@ -756,3 +756,37 @@ a: {或剝或亨 @詩 小雅 楚茨}: "uns esfolam (a vítima), outros cozinham"
 b: {八月剝棗 @詩 國風 七月}: "no oitavo mês, derrubam as jujubas (batendo na árvore)"; {君王命剝圭以為鏚柲 @左 昭公 12}: "o rei mandou cortar o jade (圭) para fazer o cabo do machado"; {《坤》之《剝》曰：『龍戰于野』 @左 昭公 29}: o [[Hex02L6]] chamado "o 坤 que vai para o 剝".
 c: {皆剝之，收其皮革 @墨 雜守}: "esfolam todos (os animais) e recolhem os couros".
 d: {其卦為剝，剝落萬物 @漢 卷27}: "o hexagrama (do nono mês) é o 剝: (o yin) faz cair as dez mil coisas".
+
+## 妄
+b: {彼好專利而妄 @左 哀公 25}: "ele gosta de tomar todo o lucro para si, e é desmedido (妄)"; {三桓亦患公之妄也 @左 哀公 27}: "as três famílias também temiam os desatinos do duque".
+c: {豈不妄哉 @韓 難三}: "não é um desatino?" (agir sobre o que não se conhece).
+d: {夫目妄視則淫，耳妄聽則惑，口妄言則亂 @淮 主術訓}: "se o olho olha sem medida, há excesso; se o ouvido ouve sem medida, confusão; se a boca fala sem medida, desordem"; {世有毋望之福，又有毋望之禍 @史 卷78}: 毋望, "o inesperado": "há no mundo a felicidade inesperada e a desgraça inesperada" (o 史記 escreve assim o nome do [[Hex25]]).
+
+## 頤
+b: {周易有之，在復之頤曰：迷復凶 @左 襄公 28}: 子大叔 cita o [[Hex24L6]] chamando-o "o 復 que vai para o 頤" (o [[Hex24]] que muda em [[Hex27]]).
+c: {左手據膝，右手持頤 @莊 漁父}: "a mão esquerda no joelho, a direita segurando o queixo" (o velho pescador que escuta Confúcio).
+d: {錣上貫頤 @淮 道應訓}: "a ponta (do bastão) lhe furou o queixo" (e ele, pensando, nem percebeu).
+
+## 過
+a: {遡其過澗 @詩 大雅 公劉}: "subiram ao longo do riacho que atravessaram" (o povo de 公劉 se instala).
+b: {過而不改，是謂過矣 @論 衞靈公}: "errar e não corrigir: isso é que é errar"; {能鬥不過 @左 僖公 9}: "sabe lutar, sem passar da medida".
+c: {周公之過，不亦宜乎 @孟 公孫丑下}: "o erro do duque de 周: não é compreensível?" (ele confiou no irmão).
+d: {好憎者，心之過也 @淮 原道訓}: "gostar e detestar são os excessos (erros) do coração".
+
+## 坎
+a: {坎坎鼓我，蹲蹲舞我 @詩 小雅 伐木}: 坎坎, o som do tambor: "tum-tum, toco o tambor; dançamos".
+b: {坎坎伐檀兮 @詩 國風 伐檀}: 坎坎, o som do machado: "toc-toc, cortam o sândalo".
+c: {掘坎 @儀禮 既夕禮}: "cavam a cova" (no funeral: um pé de largura, dois de comprimento, três de fundo).
+d: {坎井之蛙，不知江海之大 @鹽 卷1}: "a rã do poço-buraco não conhece o tamanho dos rios e mares".
+
+## 離
+a: {其桐其椅，其實離離 @詩 小雅 湛露}: 離離, "os frutos pendurados, em fila"; {亂離瘼矣 @詩 小雅 四月}: "desordem e separação: que sofrimento".
+b: {魚網之設，鴻則離之 @詩 國風 新臺}: "armaram a rede de peixes, e foi um ganso que caiu nela" (離 = 罹, "ser apanhado, cair em").
+c: {父母凍餓，兄弟妻子離散 @孟 梁惠王上}: "pai e mãe com frio e fome, irmãos, esposa e filhos separados e dispersos".
+d: {遷舍不離 @淮 兵略訓}: "ao mudar o acampamento, (as carroças) não se separam".
+
+## 咸
+a: {周邦咸喜 @詩 大雅 崧高}: "todo o país de 周 se alegra"; {萬邦咸休 @書 洛誥}: "os dez mil países, todos em paz".
+b: {窕則不咸 @左 昭公 21}: sobre a música: "(o som) fino demais não enche (tudo)".
+c: {咸池、九韶之樂 @莊 至樂}: 咸池, o nome de uma música antiga (de 黃帝); {極則復反，莫不咸當 @呂 卷五}: "chegando ao extremo, volta: tudo é como deve ser".
+d: {軒轅，咸池 @淮 天文訓}: 咸池, também o nome de uma constelação.

@@ -130,3 +130,12 @@
 卉: {jiaguwen: [], jinwen: [], chuwenzi: [0, 2], qinwenzi: []}
 剝: {jiaguwen: all, jinwen: [], chuwenzi: [], qinwenzi: []}
 彔: {jiaguwen: [0, 1, 2, 3], jinwen: [0, 1, 2, 3], chuwenzi: [0], qinwenzi: []}
+妄: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+頤: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+𦣞: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+過: {jiaguwen: [], jinwen: [0, 1, 3], chuwenzi: [0, 2], qinwenzi: [0]}
+坎: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+欠: {jiaguwen: [0, 1, 2, 3, 4], jinwen: [], chuwenzi: [], qinwenzi: []}
+離: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
+羅: {jiaguwen: all, jinwen: [], chuwenzi: [0, 1], qinwenzi: [0]}
+咸: {jiaguwen: [0, 1, 3, 6, 13, 17], jinwen: [0, 2, 5, 6, 9, 11, 14, 17, 22], chuwenzi: [0, 1], qinwenzi: [0]}
