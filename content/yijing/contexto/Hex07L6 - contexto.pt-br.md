@@ -10,6 +10,7 @@ title: Hex07L6 - contexto
 
 ## Ecos
 * [[Hanshu]], 卷100下 (敘傳): 開國承家, nas palavras de 班固.
+* [[Hou Hanshu]], 卷57 e 卷78: 開國承家 contra os títulos dados sem mérito (謝弼, 169 EC, com 小人勿用; o eunuco 呂強, c. 178 EC, com 小人是用). Ver [[Citações antigas do Zhouyi]].
 
 ## Comentários antigos
 * **荀爽** (via [[Zhouyi Jijie]], 卷3): acabada a guerra, premiam-se os que tiveram mérito: 開國，封諸侯。承家，立大夫, "abrir um país é enfeudar um senhor; receber uma casa é instituir um grande oficial".

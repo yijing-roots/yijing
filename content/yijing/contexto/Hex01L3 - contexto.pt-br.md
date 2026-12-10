@@ -18,6 +18,7 @@ title: Hex01L3 - contexto
 ## Ecos
 * [[Huainanzi]], 人間訓: cita a linha (易曰) e explica: 終日乾乾，以陽動也；夕惕若厲，以陰息也, "o dia todo 乾乾: mover-se com o yang; à noite, 惕: repousar com o yin".
 * [[Baihutong]], 卷8: 雖終日乾乾，亦不離其處也, "mesmo 終日乾乾, não sai do seu lugar" (o céu que gira).
+* [[Hou Hanshu]], 卷82上 (班固: 屍祿負乘，夕惕若厲) e 卷59 (張衡, 思玄賦: 夕惕若厲以省□兮). Ver [[Citações antigas do Zhouyi]].
 
 ## Nos comentários de Mawangdui
 

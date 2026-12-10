@@ -14,6 +14,7 @@ title: Hex02L1 - contexto
 * [[Huainanzi]], 齊俗訓: cita a linha (易曰): 聖人之見終始微言, "o sábio vê o começo e o fim nas palavras pequenas".
 * [[Yantielun]], 卷9: cita a linha: a geada do outono anuncia o tempo dos castigos.
 * [[Lunheng]], 42: 履霜以知堅冰必至，天之道也, "pisando a geada, sabe-se que o gelo duro virá: é o caminho do céu" (sem dizer que é do Yi).
+* [[Hou Hanshu]], 卷78: 范曄 (séc. V EC) cita a linha (易曰) sobre a ruína trazida pelos eunucos: "vem de longe". 卷25: 魯恭 cita o 象 desta linha (o yin nasce no 5º mês, o gelo duro chega no 11º). Ver [[Citações antigas do Zhouyi]].
 
 ## Nos comentários de Mawangdui
 
