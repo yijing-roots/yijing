@@ -44,6 +44,7 @@ Procuradas da mesma forma em [[Zhanguo Ce]], [[Shiji]], [[Hanshi Waizhuan]], [[C
 * [[Xinxu]], 雜事: "中孚處魚吉" ≈ [[Hex61]] (處 por 豚). Este texto do Wikisource tem erros de conversão (鹹 por 咸 na mesma frase), então o 處 pode ser erro da cópia: não foi posto nas variantes.
 * [[Yantielun]]: "焚如棄如" ([[Hex30L4]], sem o 死如 do meio) e "東鄰殺牛，不如西鄰之禴祭也" ([[Hex63L5]]); [[Lunheng]]: "東鄰殺牛，不如西鄰之祭" (sem 禴). São citações abreviadas, não variantes.
 * [[Chunqiu Fanlu]]: [[Hex09L1]] e [[Hex50L4]], iguais.
+* 潛夫論 (王符, séc. II EC): "其亡其亡，係於苞桑" ([[Hex12L5]]; 係於 por 繫于, só formas da escrita) e "鼎折足，覆公餗，其刑渥，凶" ([[Hex50L4]]; 刑 por 形, já nas variantes).
 * No [[Hou Hanshu]], várias citações estão nas notas de 李賢 (séc. VII EC), não no texto de 范曄 (por exemplo 以其匯徵吉, [[Hex11L1]]).
 
 ## Consultas sem citação do texto
@@ -62,7 +63,7 @@ Consultas em que o texto dito não é o do Zhouyi que conhecemos (vem de outro l
 * Os textos são os do Wikisource; não foram comparados com outra edição (ver a falta de 无 no 襄公九年).
 * As datas foram calculadas a partir do ano do duque (por exemplo, 莊公二十二年 = 672 AEC).
 * Os textos dos séc. IV-I AEC também são do Wikisource e não foram comparados com outra edição; foram procurados pelas frases exatas do texto recebido (frases de 4 caracteres ou mais) e pelas palavras 易曰, 周易, 易稱: uma citação com outras palavras pode ter escapado.
-* Também foram procurados, sem citações do Zhouyi: 法言, 儀禮, 周禮, 春秋公羊傳, 春秋穀梁傳, 列子, 墨子, 晏子春秋 (só frases comuns como 三日不食). O 潛夫論 não foi baixado (arquivos vazios). O 管子 traz um "易曰" que não é do Zhouyi.
+* Também foram procurados, sem citações do Zhouyi: 法言, 儀禮, 周禮, 春秋公羊傳, 春秋穀梁傳, 列子, 墨子, 晏子春秋 (só frases comuns como 三日不食). O 管子 traz um "易曰" que não é do Zhouyi.
 * Os textos escavados (por exemplo, os textos de Chu do 上博 e do 郭店) não estão no Wikisource: precisam dos livros com as fotos (ver a lista de livros a procurar).
 
 ## Interpretações
