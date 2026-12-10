@@ -843,3 +843,19 @@ c: {《詩》云：「我龜既厭，不我告猶。」 @禮 緇衣}: o mesmo ve
 
 ## 百
 a: {昔先王受命，有如召公，日辟國百里，今也日蹙國百里 @詩 大雅 召旻}: "outrora, (com ministros) como o duque de 召, o país crescia cem 里 por dia; hoje encolhe cem 里 por dia"; {羣黎百姓，徧為爾德 @詩 小雅 天保}: 百姓, "as cem famílias", todo o povo.
+
+## 方
+a: {受天之祜，四方來賀 @詩 大雅 下武}: "recebeu as bênçãos do céu: as quatro direções (四方, todas as terras) vêm felicitá-lo"; {四方既平，徐方來庭 @詩 大雅 常武}: "as quatro direções em paz, a gente de 徐 (徐方) vem à corte" (方 = uma terra, um povo); {內奰于中國，覃及鬼方 @詩 大雅 蕩}: "a ira dentro do país do centro se estende até 鬼方"; {天之方難 @詩 大雅 板}: "o céu agora (方) traz dificuldades".
+b: {定之方中，作于楚宮 @詩 國風 定之方中}: "quando a estrela 定 está bem (方) no meio do céu, constrói-se o palácio de 楚丘"; {方舟設泭，乘桴濟河 @國 齊語}: "barcos emparelhados (方舟) e jangadas: atravessaram o rio".
+c: {方舟而濟於河，有虛船來觸舟，雖有心之人，不怒 @莊 山木}: "atravessando o rio em barcos emparelhados, um barco vazio vem bater neles: mesmo o homem de mau gênio não se zanga"; {方寸之木可使高於岑樓 @孟 告子下}: "um pedaço de madeira de uma polegada quadrada (方寸) pode ficar mais alto que uma torre" (se não se nivela a base).
+d: {天圓地方，道在中央 @淮 天文訓}: "o céu é redondo, a terra é quadrada; o caminho (道) está no centro".
+
+## 安
+a: {下莞上簟，乃安斯寢 @詩 小雅 斯干}: na casa nova, "esteira de junco embaixo, esteira de bambu em cima: então dormir em paz"; {嗟爾君子，無恆安處 @詩 小雅 小明}: "ah, senhores, não fiqueis sempre sossegados".
+b: {公子安之，從者以為不可 @左 僖公 23}: o príncipe 重耳, exilado em 齊, casa-se ali e "fica contente (安) com isso; os que o seguiam acharam que não podia ser"; {皮之不存，毛將安傅 @左 僖公 14}: "se a pele não existe, onde (安) se prenderá o pelo?"; {君子食無求飽，居無求安 @論 學而}: "o 君子 não procura fartura no comer nem conforto (安) no morar".
+c: {然後知生於憂患，而死於安樂也 @孟 告子下}: "então se sabe que se vive da aflição e se morre do conforto (安樂)".
+
+## 光
+a: {樂只君子，邦家之光 @詩 小雅 南山有臺}: "alegria a esses senhores, o brilho (a glória) do país e das casas"; {維天有漢，監亦有光 @詩 小雅 大東}: "no céu há o Rio (a Via Láctea): olha-se nele, e há luz (mas não reflete nada)"; {用答揚文武之光訓 @書 顧命}: o rei moribundo pede ao filho que "responda e exalte o ensinamento brilhante dos reis 文 e 武".
+b: {是謂「觀國之光，利用賓于王。」代陳有國乎 @左 莊公 22}: uma consulta com o Zhouyi sobre o menino 陳敬仲 dá esta linha ([[Hex20L4]]), e o adivinho explica: {光，遠而自他有耀者也 @左 莊公 22}: "光 é o que vem de longe e brilha a partir de outro"; {匪東方則明，月出之光 @詩 國風 雞鳴}: "não é o leste que clareia: é a luz da lua que nasce".
+c: {明明上帝，臨下之光 @書 耆夜}: num brinde de 周公 (tiras de 清華, c. 305 AEC), "luminoso Senhor do Alto, a luz que olha para baixo".
