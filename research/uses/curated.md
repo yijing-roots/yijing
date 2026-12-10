@@ -2384,3 +2384,26 @@ c: {今子有五石之瓠，何不慮以爲大樽，而浮乎江湖 @莊 逍遙�
 ## 斗
 a: {維北有斗，不可以挹酒漿 @詩 小雅 大東}: "ao norte há a Concha (a Ursa Maior), mas não serve para tirar vinho"; {酌以大斗，以祈黃耇 @詩 大雅 行葦}: "servem (o vinho) com a concha grande, pedindo vida longa".
 b: {斗筲之人，何足算也 @論 子路}: 孔子 sobre os governantes do seu tempo: "gente de 斗 e de cesto (de pouca medida): nem vale a pena contar".
+
+## 鼓
+a: {坎坎鼓我，蹲蹲舞我 @詩 小雅 伐木}: "tum-tum, tocam o tambor para nós; dançam e dançam para nós"; {鼓鍾送尸 @詩 小雅 楚茨}: "tocam os sinos para levar o 尸" (o que representava o morto no sacrifício; veja [[尸]]).
+b: {子有鐘鼓，弗鼓弗考 @詩 國風 山有樞}: "tens sinos e tambores, e não os tocas, não os bates"; {凡師有鐘鼓曰伐 @左 莊公 29}: "quando o exército leva sinos e tambores, chama-se 伐 (o ataque aberto)"; {伐鼓于社 @左 文公 15}: no eclipse do sol, "bate-se o tambor no altar da terra"; {小子鳴鼓而攻之，可也 @論 先進}: 孔子 sobre o discípulo que enriquecia o senhor: "meninos, toquem o tambor e ataquem-no: pode-se".
+c: {填然鼓之，兵刃既接，棄甲曳兵而走 @孟 梁惠王上}: "rufam os tambores, as armas se cruzam, e (os soldados) largam as couraças e fogem arrastando as armas".
+
+## 歌
+a: {君子作歌，維以告哀 @詩 小雅 四月}: "o nobre faz uma canção, só para dizer a sua dor"; {式歌且舞 @詩 小雅 車舝}: "cantemos e dancemos".
+b: {夫也不良，歌以誶之 @詩 國風 墓門}: "o homem não é bom: faço uma canção para acusá-lo"; {子之武城，聞弦歌之聲 @論 陽貨}: "孔子 foi a 武城 e ouviu o som de cordas e de canto"; {公拊楹而歌 @左 襄公 25}: "o duque batia na coluna e cantava".
+c: {乃歌曰：股肱喜哉，元首起哉 @書 皐陶謨}: "e cantou: 'os braços e as pernas se alegram, a cabeça se levanta'" (舜 e os seus ministros).
+
+## 涕
+a: {潸焉出涕 @詩 小雅 大東}: "e as lágrimas correm" (olhando para o caminho de Zhou); {涕零如雨 @詩 小雅 小明}: "as lágrimas caem como chuva".
+b: {泣涕漣漣 @詩 國風 氓}: "chorei, as lágrimas não paravam"; {涕泗滂沱 @詩 國風 澤陂}: "lágrimas e muco em torrentes" (涕 dos olhos, 泗 do nariz).
+c: {則己垂涕泣而道之 @孟 告子下}: "(se fosse o irmão que atirasse com o arco) ele contaria isso chorando".
+
+## 思
+a: {今我來思，雨雪載塗 @詩 小雅 出車}: "agora que voltamos, a neve cobre o caminho" (思, uma partícula no fim do verso); {永言孝思 @詩 大雅 下武}: "sempre pensando na piedade filial".
+b: {豈不爾思，畏子不敢 @詩 國風 大車}: "como não pensar em ti? mas tenho medo de ti, não me atrevo"; {靜言思之，寤辟有摽 @詩 國風 柏舟}: "pensando nisso em silêncio, acordada, bato no peito"; {學而不思則罔，思而不學則殆 @論 爲政}: "aprender sem pensar é ficar perdido; pensar sem aprender é perigoso".
+
+## 憧
+c: {今王憧憧，乃輦建信以與強秦角逐 @策 趙 三}: "agora o rei, indeciso (憧憧), leva 建信 (o favorito) a disputar com o poderoso 秦".
+d: {心憧憧若涉大川 @鹽 卷2}: "o coração inquieto, como quem atravessa um grande rio".
