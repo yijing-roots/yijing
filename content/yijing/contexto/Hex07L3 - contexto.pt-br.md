@@ -11,3 +11,6 @@ title: Hex07L3 - contexto
 
 ## Ecos
 * [[Fayan]], 11: 輿尸、血刃，皆所不為也, "carregar mortos, ensanguentar as lâminas: (os grandes generais antigos) nada disso faziam".
+
+## Leituras
+* [[Wang Huaping 2020]] (pp.60-61): 輿尸 = "carregar os mortos" para casa: voltar com corpos é sinal de derrota (左傳, 文公 3 e 宣公 12). Outras leituras: muitos chefes (程頤); "recebe um supervisor" (俞樾).

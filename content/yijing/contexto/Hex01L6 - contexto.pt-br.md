@@ -6,7 +6,7 @@ title: Hex01L6 - contexto
 ## As palavras no seu tempo
 * **亢**
     * 背惠食言，以亢其讎 ([[Zuozhuan]], 僖公 28, 632 AEC): "trair o favor, faltar à palavra, para fazer frente ao seu inimigo": 亢 é "erguer-se contra, enfrentar".
-    * 為亢而已矣 ([[Zhuangzi]], 刻意): os eremitas das montanhas, que se afastam do mundo e o criticam, "só querem ser altivos".
+    * 爲亢而已矣 ([[Zhuangzi]], 刻意): os eremitas das montanhas, que se afastam do mundo e o criticam, "só querem ser altivos".
     * 中央曰鈞天，其星角、亢、氐 ([[Lushi Chunqiu]], 卷13): 亢 é também o nome de uma das constelações (宿), ao lado de 角, "o chifre".
 
 ## Ecos

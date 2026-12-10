@@ -10,3 +10,7 @@ title: Hex05L6 - contexto
 * **入于穴**: ver [[Hex05L4 - contexto]].
 * **敬之**
     * 敬之敬之，天維顯思 ([[Shijing]], 周頌 敬之): "respeitai, respeitai: o céu vê claramente".
+
+## Leituras
+* 李零 (via [[Shangbo Jishi III]] p.28): pelo espaço que falta na tira 3, o texto de Xangai seria mais curto, talvez 有不速客三人來, sem 之.
+* [[Wang Huaping 2020]] (pp.46-47): com 聞一多, 敬 = 警, "ficar alerta" diante dos três que chegam sem ser chamados.

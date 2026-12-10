@@ -1,0 +1,7 @@
+---
+title: Hex64L3 - contexto
+---
+[[Hex64L3]]
+
+## Leituras
+* [[Wang Huaping 2020]] (p.443): desde 朱熹 se pensa que caiu um 不 (未濟，征凶，[不]利涉大川), mas a seda e a tira também não o têm. No 別卦 de Tsinghua o nome é só 濟, e então não há contradição: o nome teria mudado quando o texto foi reeditado em pares (既濟 / 未濟), e a linha ficou como estava.
