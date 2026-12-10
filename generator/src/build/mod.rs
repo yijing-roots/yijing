@@ -1,0 +1,233 @@
+//! Building the site: read every page into the DB, then write the html of every page in every language,
+//! the generated pages (home, indexes) and a copy of the other files. The fonts are subset elsewhere
+//! (`fonts`), from the characters collected here, so that the html is ready first.
+
+pub mod fonts;
+pub mod check;
+
+use std::collections::HashSet;
+use std::ffi::OsStr;
+use std::fs;
+use std::path::{Path, PathBuf};
+
+use gray_matter::Matter;
+use gray_matter::engine::YAML;
+use maud::PreEscaped;
+
+use crate::config;
+use crate::ctx::Ctx;
+use crate::db::DB;
+use crate::input::markdown::{Document, Transformer};
+use crate::model::iching::hex::HexPage;
+use crate::model::{BasePage, ChinesePage, Language};
+use crate::utils::relative_adress_of_page;
+use crate::view::chinese;
+use crate::view::iching::{hex, nav};
+use crate::view::index;
+use crate::view::main::layout;
+use crate::{error, info, warn};
+
+/** the path of a content file, for messages: `content/chinese/X.md` */
+pub fn shown(path: &Path) -> String
+{
+  path.strip_prefix(config::content()).map(|p| format!("content/{}", p.display())).unwrap_or_else(|_| path.display().to_string())
+}
+
+/** reads a front matter into T; a problem is reported with the file and the field */
+fn front_matter<T: serde::de::DeserializeOwned>(path: &Path, json: serde_json::Value) -> Option<T>
+{
+  if json.is_null()
+  {
+    // gray_matter gives no data when the YAML cannot be parsed
+    error!("{}: the front matter is empty or is not valid YAML", shown(path));
+    return None;
+  }
+  match serde_path_to_error::deserialize(json) {
+    Ok(m) => Some(m),
+    Err(e) => { error!("{}: front matter, field `{}`: {}", shown(path), e.path(), e.inner()); None }
+  }
+}
+
+fn is_markdown(path: &Path) -> bool
+{
+  path.extension().map_or(false, |ext| ext == "md")
+}
+
+/** reads the front matter of every page (a page with a broken front matter is reported and left out) */
+pub fn build_db() -> anyhow::Result<DB>
+{
+  let mut db = DB::new();
+  // the characters our Chinese font lacks are drawn with their images (see DB::glyph_image)
+  let font = config::content().join("assets/LXGWWenKaiMonoTC-Regular.ttf");
+  if let Err(e) = db.load_font_chars(&font)
+  {
+    error!("{}: could not read the font's characters: {}", shown(&font), e);
+  }
+  let matter = Matter::<YAML>::new();
+  for entry in walkdir::WalkDir::new(config::content()).into_iter().filter_map(|e| e.ok())
+  {
+    if !is_markdown(entry.path()) { continue; }
+    info!("reading {}", shown(entry.path()));
+    let raw = fs::read_to_string(entry.path())?;
+    let parsed = matter.parse(&raw);
+    let Some(data) = parsed.data else {
+      warn!("{}: no front matter: the page is left out, and links to it show as plain text", shown(entry.path()));
+      continue;
+    };
+    let json: serde_json::Value = data.into();
+    let Some(meta) = front_matter::<BasePage>(entry.path(), json) else { continue };
+    let mut path = entry.path().strip_prefix(config::content())?.to_path_buf();
+    path.set_extension("");
+    let is_empty = parsed.content.trim().is_empty();
+    db.add_page(&mut path, meta, is_empty);
+  }
+
+  db.on_populated_pages();
+  Ok(db)
+}
+
+/** what a build produced, for the checks and the fonts */
+pub struct Built
+{
+  /** every character used in the pages (to subset the fonts) */
+  pub chars: HashSet<char>,
+  /** the fonts to subset */
+  pub ttfs: Vec<PathBuf>,
+  /** the html files written, with the content file each comes from */
+  pub pages: Vec<(PathBuf, PathBuf)>,
+}
+
+/** one page in one language: its html body and its css class, or None when it cannot be built */
+fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAML>, entry: &Path, page: &BasePage, title: &str, lang: Language) -> anyhow::Result<Option<(PreEscaped<String>, &'static str)>>
+{
+  // the translation of the page, if there is one
+  let mut path = entry.to_path_buf();
+  path.set_extension(format!("{}.md", lang.as_str()));
+  if !fs::exists(&path)? { path = entry.to_path_buf(); }
+  let raw = fs::read_to_string(&path)?;
+  let parsed = matter.parse(&raw);
+  ctx.file = shown(&path);
+  let json = || -> serde_json::Value { parsed.data.clone().map(|d| d.into()).unwrap_or_default() };
+  let offset = parsed.orig.len() - parsed.content.len();
+
+  if entry.iter().any(|v| v == OsStr::new("hex"))
+  {
+    let Some(meta) = front_matter::<HexPage>(&path, json()) else { return Ok(None) };
+    let stem = entry.file_name().and_then(|f| f.to_str()).unwrap_or("").split('.').next().unwrap_or("").to_owned();
+    let nav = nav::hex_nav(ctx, hexes, &stem);
+    let fig = nav::line_figure(ctx, hexes, &stem);
+    let body = hex::body(ctx, db, &meta);
+    return Ok(Some((maud::html! { (nav) (fig) (body) }, "hex")));
+  }
+
+  let mut transformer = Transformer::new(db, lang, &raw, shown(&path), offset);
+  let html_body = transformer.transform_markdown(&mut Document::new(), &mut ctx.all_chars, &parsed.content);
+
+  if entry.parent().and_then(|v| v.file_name()) == Some(OsStr::new("chinese"))
+  {
+    let Some(mut meta) = front_matter::<ChinesePage>(&path, json()) else { return Ok(None) };
+    meta.base = page.clone();
+    let mut name = entry.to_path_buf();
+    while name.extension().is_some() { name.set_extension(""); }
+    let name = name.file_name().and_then(|n| n.to_str()).unwrap_or("").to_owned();
+    return Ok(Some((chinese::body(ctx, db, &meta, &name, html_body), "dict")));
+  }
+
+  // the page title, unless the page writes its own
+  let body = if html_body.contains("<h1") { html_body } else {
+    format!("{}{}", maud::html! {
+      @if let Some(img) = &page.inline_img { img.title-glyph src=(img) alt=""; }
+      h1.page-title { (PreEscaped(db.text_with_glyphs(title, &mut ctx.all_chars))) }
+    }.into_string(), html_body)
+  };
+  Ok(Some((PreEscaped(body), "wiki")))
+}
+
+fn write(dest: &Path, contents: &str) -> anyhow::Result<()>
+{
+  if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
+  fs::write(dest, contents)?;
+  Ok(())
+}
+
+/** writes the whole site (without the fonts) */
+pub fn build_site(db: &DB) -> anyhow::Result<Built>
+{
+  println!("Rebuilding site...");
+  let dist = config::dist();
+  fs::create_dir_all(dist)?;
+
+  let matter = Matter::<YAML>::new();
+  let mut ctx = Ctx::new(Language::PtBr);
+  let mut built = Built { chars: HashSet::new(), ttfs: Vec::new(), pages: Vec::new() };
+  let hexes = nav::load_hexagrams(&config::content().join("iching/hex"))?;
+  for (li, &lang) in Language::ALL.iter().enumerate()
+  {
+    ctx = ctx.with_lang(lang);
+
+    for entry in walkdir::WalkDir::new(config::content()).into_iter().filter_map(|e| e.ok())
+    {
+      let path = entry.path();
+      if is_markdown(path)
+      {
+        let Some(page) = db.query_path(path, lang) else { continue };
+        let Some(title) = page.title.get(lang) else { continue };
+        info!("building {} ({})", shown(path), lang);
+        // the title is shown too (h1, tooltips, lists): keep its characters in the stripped font
+        ctx.all_chars.extend(title.chars());
+
+        let Some((body, cls)) = page_body(&mut ctx, db, &hexes, &matter, path, page, title, lang)? else { continue };
+        let alts: Vec<(Language, String)> = Language::ALL.iter().rev()
+          .filter(|l| page.title.get(**l).is_some())
+          .map(|l| (*l, crate::utils::absolute_adress_of_page(page, *l)))
+          .collect();
+        let html = layout(title, cls, body, &ctx, &alts);
+        let dest = dist.join(relative_adress_of_page(page, lang));
+        write(&dest, &html.into_string())?;
+        built.pages.push((dest, path.to_path_buf()));
+      } else if li == 0 && entry.file_type().is_file() {
+        // the other files are copied once; the fonts are subset later
+        if path.extension().map_or(false, |ext| ext == "ttf")
+        {
+          built.ttfs.push(path.to_path_buf());
+          continue;
+        }
+        let dest = dist.join(path.strip_prefix(config::content())?);
+        if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
+        info!("copy {} to {:?}", shown(path), dest);
+        fs::copy(path, dest)?;
+      }
+    }
+
+    // generated pages: home, the index of the hexagrams, the lists of the folders
+    let alts_for = |sub: &str| -> Vec<(Language, String)> {
+      Language::ALL.iter().rev().map(|l| (*l, format!("/{}/{}", l.as_str(), sub))).collect()
+    };
+    let mut write_page = |sub: &str, title: &str, cls: &str, body: maud::Markup, ctx: &Ctx| -> anyhow::Result<()> {
+      let html = layout(title, cls, body, ctx, &alts_for(sub));
+      let dest = dist.join(lang.as_str()).join(sub);
+      write(&dest, &html.into_string())?;
+      built.pages.push((dest, PathBuf::from(format!("(generated) {}/{}", lang.as_str(), sub))));
+      Ok(())
+    };
+    let body = index::home(&mut ctx, db, hexes.len());
+    write_page("index.html", ctx.t.home_title, "home", body, &ctx)?;
+    let body = nav::hex_index(&mut ctx, &hexes);
+    write_page("iching/hex/index.html", ctx.t.hex_index_title, "hexindex", body, &ctx)?;
+    for (folder, title, _) in index::sections(&ctx)
+    {
+      let body = index::folder_index(&mut ctx, db, title, folder);
+      write_page(&format!("{}/index.html", folder), title, "wiki", body, &ctx)?;
+    }
+  }
+
+  // the site root: go to the reader's language
+  fs::write(dist.join("index.html"), ROOT_INDEX)?;
+  println!("Done!");
+  built.chars = std::mem::take(&mut ctx.all_chars);
+  Ok(built)
+}
+
+const ROOT_INDEX: &str = r#"<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Yi Jing</title>
+<script>location.replace((navigator.languages || [navigator.language || ""]).some(l => /^pt/i.test(l)) ? "/pt-br/index.html" : "/en/index.html");</script>
+<link rel="stylesheet" href="/assets/main.css"></head><body><main><p><a href="/pt-br/index.html">Português</a> · <a href="/en/index.html">English</a></p></main></body></html>"#;

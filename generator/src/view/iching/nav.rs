@@ -49,7 +49,8 @@ pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
     let parsed = matter.parse(&raw);
     let Some(data) = parsed.data else { continue };
     let json: serde_json::Value = data.into();
-    let page: HexPage = serde_path_to_error::deserialize(json)?;
+    // a broken front matter is reported when the page itself is built
+    let Ok(page) = serde_path_to_error::deserialize::<_, HexPage>(json) else { continue };
     let (utf, num) = page.seq.as_ref().map(|s| (s.utf.clone(), s.kingwen)).unwrap_or_default();
     let name = page.name.as_ref().map(|n| n.sources.get_main().trim().to_owned()).unwrap_or_default();
     let mut lines = [false; 6];

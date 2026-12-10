@@ -7,6 +7,8 @@ pub struct Ctx
 {
   pub t: Translations,
   pub all_chars: HashSet<char>,
+  /** the content file being built, for the error messages */
+  pub file: String,
 }
 
 pub struct Translations
@@ -204,7 +206,7 @@ impl Ctx
 
   pub fn from_translation(t: Translations) -> Self
   {
-    Self { t, all_chars: HashSet::new() }
+    Self { t, all_chars: HashSet::new(), file: String::new() }
   }
 
   pub fn with_lang(mut self, lang: Language) -> Self

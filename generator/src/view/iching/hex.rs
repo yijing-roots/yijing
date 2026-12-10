@@ -14,14 +14,14 @@ fn add_or(first: &mut bool, ctx: &Ctx) -> &'static str
 
 fn mkdwn(ctx: &mut Ctx, db: &DB, docs: &mut Document, s: &str, path: &str) -> Markup
 {
-  let mut transformer = Transformer::new(db, ctx.t.lang, s, path.to_owned(), 0);
+  let mut transformer = Transformer::new(db, ctx.t.lang, s, format!("{}, field {}", ctx.file, path), 0);
   maud::PreEscaped(transformer.transform_markdown(docs, &mut ctx.all_chars, s))
 }
 
 /** markdown without the enclosing paragraph, for short inline values */
 fn mkdwn_inline(ctx: &mut Ctx, db: &DB, docs: &mut Document, s: &str, path: &str) -> Markup
 {
-  let mut transformer = Transformer::new(db, ctx.t.lang, s, path.to_owned(), 0);
+  let mut transformer = Transformer::new(db, ctx.t.lang, s, format!("{}, field {}", ctx.file, path), 0);
   let out = transformer.transform_markdown(docs, &mut ctx.all_chars, s);
   let out = out.trim();
   let out = out.strip_prefix("<p>").and_then(|o| o.strip_suffix("</p>")).unwrap_or(out);
@@ -49,7 +49,7 @@ fn source_cite(ctx: &Ctx, source: HexSource) -> Markup
 fn source_note(ctx: &Ctx, source: HexSource, note: &str) -> Markup
 {
   let anchor = source.page().and_then(|page| {
-    let dir = std::path::Path::new("../content/sources");
+    let dir = crate::config::content().join("sources");
     let text = std::fs::read_to_string(dir.join(format!("{}.{}.md", page, ctx.t.lang.as_str())))
       .or_else(|_| std::fs::read_to_string(dir.join(format!("{}.md", page)))).ok()?;
     let heading = text.lines().filter(|l| l.starts_with('#')).map(|l| l.trim_start_matches('#').trim()).find(|h| h.contains(note))?;

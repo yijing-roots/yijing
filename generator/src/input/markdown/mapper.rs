@@ -125,9 +125,9 @@ impl<'a> MarkdownMapper<'a>
           title,
           id
         }) => {
+          // wikilink() reports why a link is invalid
           if !self.wikilink(range.clone(), &dest_url, &title, &id, *has_pothole)
           {
-            error!("{}: invalid wikilink reference {}", self.transformer.mk_pos(range), dest_url);
             self.deque.push_back(Event::InlineHtml("<a class=\"broken\">".into()));
           }
         }
@@ -369,7 +369,7 @@ impl<'a> MarkdownMapper<'a>
       match v
       {
         PageOrRef::Index(index) => {
-          error!("{}: Ambiguous reference to {}: It can reference the following pages: {}", self.transformer.mk_pos(range), dest_url, index.join(", "));
+          error!("{}: invalid wikilink [[{}]]: ambiguous, it can be any of these pages: {}", self.transformer.mk_pos(range), dest_url, index.join(", "));
           return false; // did not handle
         }
         PageOrRef::Page(page) => {
@@ -379,7 +379,7 @@ impl<'a> MarkdownMapper<'a>
             if let Some(title) = page.title.get(self.transformer.lang) {
               (title.to_owned().into(), true)
             } else {
-              error!("{}: Page {} is not available in language {}", self.transformer.mk_pos(range), dest_url, self.transformer.lang);
+              error!("{}: invalid wikilink [[{}]]: the page has no version in {}", self.transformer.mk_pos(range), dest_url, self.transformer.lang);
               return false;
             }
           };
@@ -430,7 +430,7 @@ impl<'a> MarkdownMapper<'a>
         }
       }
     } else {
-      error!("{}: Could not find reference to {}", self.transformer.mk_pos(range), dest_url);
+      error!("{}: invalid wikilink [[{}]]: no such page", self.transformer.mk_pos(range), dest_url);
 
       return false;
     }

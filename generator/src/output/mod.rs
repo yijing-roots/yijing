@@ -1,10 +1,6 @@
 use std::cell::RefCell;
 use std::fmt::Formatter;
-use std::fs::File;
-use std::io::{BufReader, Read};
-use std::io;
 use std::ops::Range;
-use std::path::Path;
 
 thread_local! {
     pub static TEST_BUFFER: RefCell<Vec<u8>> = RefCell::new(Vec::new());
@@ -28,10 +24,11 @@ pub fn assert_errors()
   })
 }
 
+/** a progress line, printed only with --verbose */
 #[macro_export]
 #[cfg(not(test))]
 macro_rules! info {
-    ($($arg:tt)*) => (println!($($arg)*));
+    ($($arg:tt)*) => (if $crate::config::verbose() { println!($($arg)*) });
 }
 
 #[macro_export]
@@ -46,18 +43,24 @@ macro_rules! info {
     });
 }
 
+/** a problem that does not stop the build (kept for the summary of --check) */
 #[macro_export]
+#[cfg(not(test))]
 macro_rules! warn {
-  ($fmt:expr $(, $arg:tt)*) => {
-        // We concatenate "warning: " to the front of the format string literal
-        crate::error!(concat!("warning: ", $fmt) $(, $arg)*);
-    };
+    ($($arg:tt)*) => ($crate::report::warning(format!($($arg)*)));
 }
 
 #[macro_export]
+#[cfg(test)]
+macro_rules! warn {
+    ($($arg:tt)*) => (crate::error!("warning: {}", format!($($arg)*)));
+}
+
+/** an error in the content (kept for the summary of --check, which then fails) */
+#[macro_export]
 #[cfg(not(test))]
 macro_rules! error {
-    ($($arg:tt)*) => (eprintln!($($arg)*));
+    ($($arg:tt)*) => ($crate::report::error(format!($($arg)*)));
 }
 
 #[macro_export]
@@ -85,25 +88,6 @@ pub struct FilePositionData {
 }
 
 impl FilePositionData {
-  pub fn from_path(path: &Path) -> io::Result<FilePositionData>
-  {
-    let file = File::open(path)?;
-    let reader = BufReader::new(file);
-
-    // We store the offsets in a Vec
-    let mut lines = Vec::new();
-
-    // Iterate through bytes with their index
-    for (index, byte) in reader.bytes().enumerate() {
-        let b = byte?;
-        if b == b'\n' {
-            lines.push(index);
-        }
-    }
-
-    Ok(Self { lines })
-  }
-
   pub fn from_contents(contents: &str) -> FilePositionData
   {
     // We store the offsets in a Vec
@@ -137,10 +121,6 @@ impl FilePositionData {
 }
 
 impl<'a> Pos<'a> {
-  pub fn new(path: &'a str, start: (usize,usize), end: (usize,usize)) -> Self {
-    Self { path, start, end }
-  }
-
   pub fn from_range(path: &'a str, range: Range<usize>, lines: &FilePositionData) -> Self {
     Self { path, start: lines.query(range.start), end: lines.query(range.end) }
   }
