@@ -1,0 +1,20 @@
+---
+title: Hex01L3 - contexto
+---
+[[Hex01L3]]
+
+## As palavras no seu tempo
+* **終日**
+    * 跂彼織女，終日七襄 ([[Shijing]], 小雅 大東): a Tecelã (uma estrela) "o dia inteiro 七襄" (muda sete vezes de posição, na leitura comum; de memória), e não completa o tecido.
+    * 終日射侯，不出正兮 ([[Shijing]], 國風 猗嗟): "o dia inteiro atira no alvo, sem sair do centro".
+* **乾乾**
+    * 淳淳乎慎謹畏化，而不肯自足；乾乾乎取舍不悅 ([[Lushi Chunqiu]], 卷26 士容): o retrato do 君子: "cuidadoso, nunca satisfeito consigo; 乾乾 no que toma e no que larga" (tradução incerta). É o único 乾乾 que achamos fora das citações do Yi.
+* **夕** (a noite, em par com a manhã)
+    * 偕偕士子，朝夕從事。王事靡盬 ([[Shijing]], 小雅 北山): "os oficiais trabalham de manhã à noite; o serviço do rei não tem fim".
+* **惕**
+    * 誰侜予美，心焉惕惕 ([[Shijing]], 國風 防有鵲巢): "quem engana o meu amor? o coração em sobressalto".
+    * 其誰不惕惕以從命 ([[Guoyu]], 晉語四): "quem não obedeceria com temor?".
+
+## Ecos
+* [[Huainanzi]], 人間訓: cita a linha (易曰) e explica: 終日乾乾，以陽動也；夕惕若厲，以陰息也, "o dia todo 乾乾: mover-se com o yang; à noite, 惕: repousar com o yin".
+* [[Baihutong]], 卷8: 雖終日乾乾，亦不離其處也, "mesmo 終日乾乾, não sai do seu lugar" (o céu que gira).
