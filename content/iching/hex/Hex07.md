@@ -10,8 +10,7 @@ seq:
 name:
   sources:
     re: 師
-    tsi: |
-      [[unk-char-shi]]
+    tsi: 帀
     mw: 師
     fu: 帀
     wj: |

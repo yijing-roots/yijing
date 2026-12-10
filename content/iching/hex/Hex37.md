@@ -11,7 +11,7 @@ name:
   sources:
     re: 家人
     tsi: |
-      [[unk-char-san]]
+      [[unk-家-tsi]]
     mw: 家人
     wj: 散
     ma: 散家人

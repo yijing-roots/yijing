@@ -11,7 +11,7 @@ name:
   sources:
     re: 隨
     tsi: |
-      [[unk-char-sui]]
+      [[⿱覒心-tsi]]
     mw: 隋
     fu: 隋
     ma: 規

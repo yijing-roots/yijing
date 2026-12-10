@@ -11,7 +11,7 @@ name:
   sources:
     re: 夬
     tsi: |
-      [[unk-char-jie]]
+      [[⿰介殳-tsi]]
     mw: 夬
     wj: 罽
     sh: …

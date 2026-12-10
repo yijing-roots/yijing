@@ -11,7 +11,7 @@ name:
   sources:
     re: 未濟
     tsi: |
-      [[unk-char-qie]]
+      [[⿰氵⿱妻心-tsi]]
     mw: 未濟
     ma: 未濟
     sh: …

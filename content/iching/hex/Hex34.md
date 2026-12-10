@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 大壯
-    tsi: 大[[unk-char-cang]]
+    tsi: |
+      [[⿱大⿱宀臧-tsi]]＝
     mw: 泰壯
     wj: 大壯
     sh: …

@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 无妄
-    tsi: 亡孟
+    tsi: |
+      [[⿱亡孟-tsi]]＝
     mw: 无孟
     fu: 无亡
     wj: 毋亡

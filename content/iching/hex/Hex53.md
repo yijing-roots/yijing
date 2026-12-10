@@ -11,7 +11,7 @@ name:
   sources:
     re: 漸
     tsi: |
-      [[unk-char-4]]
+      [[⿱艹𨟻-tsi]]
     mw: 漸
     wj: 漸
     ma: 漸

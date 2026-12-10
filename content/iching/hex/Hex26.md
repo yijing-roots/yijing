@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 大畜
-    tsi: 大䈞
+    tsi: |
+      [[⿱大䈞-tsi]]＝
     mw: 泰蓄
     ma: 大毒畜
     sh: 大[[⿱竺土-sh]]

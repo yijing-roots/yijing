@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 恆
-    tsi: 恆
+    tsi: |
+      [[𠄨-tsi]]
     mw: 恆
     wj: 恒我
     ma: 恆

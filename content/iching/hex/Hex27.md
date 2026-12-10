@@ -11,7 +11,7 @@ name:
   sources:
     re: 頤
     tsi: |
-      [[unk-char-yi]]
+      [[⿰⿱𠚕巳頁-tsi]]
     mw: 頤
     fu: 頤
     wj: 亦

@@ -11,7 +11,7 @@ name:
   sources:
     re: 咸
     tsi: |
-      [[unk-char-qin]]
+      [[⿱鈙心-tsi]]
     mw: 欽
     wj: 咸
     ma: 欽

@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 復
-    tsi: 𰻇
+    tsi: |
+      [[𰻇-tsi]]
     mw: 復
     fu: 復
     wj: 復

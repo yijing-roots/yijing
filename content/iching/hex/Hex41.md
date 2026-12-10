@@ -11,7 +11,7 @@ name:
   sources:
     re: 損
     tsi: |
-      [[unk-char-2]]
+      [[𰕗-tsi]]
     mw: 損
     fu: 損
     wj: 損

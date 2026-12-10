@@ -5,8 +5,9 @@ title: Caractere desconhecido (mang)
 # ![caractere desconhecido](/chinese/pict/unk-char-mang-wbg.png)
 ## (mang)
 
-Composto por 忄 (coração) e um caractere não identificado ainda (pelo editor deste site). Utilizado no Tsinghua Bie Gua como o nome do [[Hex04]].
-Provavelmente se refere a 㤶 - sendo então formado por 忄 (coração) + 尨
+Forma impressa por [[Unearthing the Changes]] (a mesma dos editores do [[Tsinghua IV]]) para o nome do [[Hex04]] no [[Tsinghua Biegua]].
+
+Correção (2026-12-10, com a foto da tira e a nota dos editores): a forma não é ⿰忄尨 (㤶), como pensávamos: tem 宀 (o telhado) sobre 尨, e o coração (心). Os editores a analisam como 从心、寵聲 (寵 escrito com 尨 no lugar de 龍), lida 蒙. Veja [[⿰忄⿱宀尨-tsi]], com a foto. O texto abaixo é sobre 㤶, a leitura antiga.
 
 ## etimologia
 

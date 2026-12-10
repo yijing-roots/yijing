@@ -11,7 +11,7 @@ name:
   sources:
     re: 解
     tsi: |
-      [[unk-char]]
+      [[⿰糸廘-tsi]]
     mw: 解
     ma: 茘
     sh: 繲

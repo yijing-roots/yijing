@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 小過
-    tsi: 少[[unk-char-guo]]
+    tsi: |
+      [[⿱少𲅒-tsi]]＝
     mw: 少過
     ma: 小過
     sh: …

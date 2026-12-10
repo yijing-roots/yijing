@@ -16,6 +16,7 @@ name:
     ma: 觀
     sh: …
     xp: 觀
+    tsi: 觀
 
 zhouyi: # judgement
   sources:

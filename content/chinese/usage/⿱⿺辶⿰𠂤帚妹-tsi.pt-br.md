@@ -1,0 +1,38 @@
+---
+title: ⿱⿺辶⿰𠂤帚妹 por 歸妹 (manuscrito de Tsinghua)
+---
+O nome do [[Hex54]] (歸妹) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Tsinghua, c. 300 AEC): tira 4, 4º nome da tira.
+
+![Manuscrito](/chinese/pict/⿱⿺辶⿰𠂤帚妹-tsi-original.png)
+
+::: figcaption
+[[Tsinghua IV]] \[p.68 do PDF, fotos ampliadas, tira 4, 4º nome]
+:::
+
+## Fatos
+* Os editores do [[Tsinghua IV]] imprimem esta forma e a leem 歸妹:
+
+  ![Transcrito](/chinese/pict/⿱⿺辶⿰𠂤帚妹-tsi-transcr-wbg.png) — [[Tsinghua IV]] (p.142 do PDF)
+
+* **Composição:** ⿱⿺辶⿰𠂤帚妹, mais a marca ＝: um 合文 de 歸 (escrito com 辶) e 妹.
+    * 歸: 𠂤 (os montes, as tropas) e 帚 (a vassoura, a esposa); aqui com 辶 (andar) no lugar de 止.
+    * 妹: 女 (a mulher) e 未: "a irmã mais nova".
+* Na nota 15 dos editores ([[Tsinghua IV]], pp.142-146 do PDF): é o 合文 de 歸妹; o seu 歸 (com 辶) é uma variante de 歸. 王家臺, o 歸藏 de 馬國翰, Mawangdui e o texto recebido têm 歸妹.
+* Os outros textos: veja o [[Hex54]], onde os nomes estão lado a lado.
+
+### Formas antigas
+Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+
+* 歸:
+    * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/歸-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 後2.33.4 合28420 (27 formas no total).
+    * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/歸-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 天卜 (37 formas no total).
+    * 《說文》：“歸，女嫁也。从止，从婦省，𠂤聲。㱕，籀文，省。”
+* 妹:
+    * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/妹-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲209 合20348 賓組 (17 formas no total).
+    * 《說文》：“妹，女弟也。从女，未聲。”
+
+### Na literatura
+* [[Tsinghua IV]], nota 15: 歸妹. Ainda não lemos outros estudos sobre esta forma.
+
+## Interpretações
+* Nenhuma ainda.

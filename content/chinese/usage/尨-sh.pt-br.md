@@ -36,7 +36,9 @@ No [[Hex04]], onde o texto recebido tem 蒙 ("encoberto"), o Manuscrito de Xanga
   ![Cópia à mão](/chinese/pict/尨-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.313 do livro, p.321 do PDF]
 
   No mesmo livro, o texto perdido da primeira tira é completado com o texto recebido, com 蒙, numa caixa.
-* Os outros manuscritos: Mawangdui (o nome, o julgamento e as linhas 4 e 5; na linha 6 o caractere está perdido) e Fuyang (o nome e o julgamento) escrevem 蒙, como o texto recebido; a pedra de Xiping também (…蒙吝 no [[Hex04L4]]). As tiras de Tsinghua (別卦) escrevem o nome com 尨 e 忄, "coração", ao lado: [[unk-char-mang]] (forma tirada de [[Unearthing the Changes]]: não temos fotos das tiras de Tsinghua).
+* Os outros manuscritos: Mawangdui (o nome, o julgamento e as linhas 4 e 5; na linha 6 o caractere está perdido) e Fuyang (o nome e o julgamento) escrevem 蒙, como o texto recebido; a pedra de Xiping também (…蒙吝 no [[Hex04L4]]). As tiras de Tsinghua ([[Tsinghua Biegua]]) escrevem o nome com 尨 debaixo de 宀 (o telhado), e o coração (心): [[⿰忄⿱宀尨-tsi]]. Os editores ([[Tsinghua IV]], nota 8) analisam: 从心、寵聲, e o seu 寵 é 从宀、尨聲; 尨 e 蒙 soam igual (東部明母). A forma de [[Unearthing the Changes]] que tínhamos antes ([[unk-char-mang]], ⿰忄尨) é a mesma impressa pelos editores; nós a líamos como 㤶, sem o telhado, mas o telhado está lá, na foto e na impressão:
+
+  ![Manuscrito de Tsinghua](/chinese/pict/⿰忄⿱宀尨-tsi-original.png) — [[Tsinghua IV]] \[p.67 do PDF, tira 2, 4º nome]
 
 ### Usos antigos
 Textos conferidos na edição do Wikisource.
@@ -78,4 +80,4 @@ Imagens do [[Xiaoxuetang]]; ids do [[Zi Tools]] para as mesmas épocas. O [[CUHK
     * 僮尨 ([[Hex04L5]]): 僮 é também "o jovem servo"; ao lado do cão, o jovem que ainda não foi educado.
     * 毄尨 ([[Hex04L6]]): bater no cão, a disciplina; e a mesma linha avisa contra virar o agressor (不利為寇).
     * O cão que não deve latir, no 詩經: o cão de casa como o que precisa aprender quando se calar.
-    * O ⿰忄尨 de Tsinghua ([[unk-char-mang]]) põe o coração ao lado do cão: a confusão é da mente (o 集韻 tem 㤶 = "confuso, tolo", veja a página).
+    * O caractere de Tsinghua ([[⿰忄⿱宀尨-tsi]]) põe o coração junto ao cão debaixo do telhado (寵, "favorecer, mimar"): a confusão é da mente. Lido sem o telhado, como 㤶, o 集韻 o explica como "confuso, tolo" (veja [[unk-char-mang]]); mas a forma tem o telhado.

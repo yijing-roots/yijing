@@ -11,7 +11,7 @@ name:
   sources:
     re: 睽
     tsi: |
-      [[unk-char-kui]]
+      [[⿰亻⿱癸心-tsi]]
     mw: 乖
     wj: 䂂
     ma: 瞿

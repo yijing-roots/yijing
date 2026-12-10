@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 萃
-    tsi: 𰠄
+    tsi: |
+      [[𰠄-tsi]]
     mw: 卒
     wj: 卒
     ma: 萃

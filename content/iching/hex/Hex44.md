@@ -11,7 +11,7 @@ name:
   sources:
     re: 姤
     tsi: |
-      [[unk-char-xi]]
+      [[⿰叀系-tsi]]
     mw: 狗
     sh: 敂
     mw-zh: "坸; 句"

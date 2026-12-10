@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 小畜
-    tsi: 少䈞
+    tsi: |
+      [[⿱少䈞-tsi]]＝
     mw: 少[[蓺-mw]]
     wj: 少督
     ma: 小毒畜

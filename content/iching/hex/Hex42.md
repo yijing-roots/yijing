@@ -11,7 +11,7 @@ name:
   sources:
     re: 益
     tsi: |
-      [[unk-char-yi-3]]
+      [[𠍳-tsi]]
     mw: 益
     ma: 諴
     sh: …

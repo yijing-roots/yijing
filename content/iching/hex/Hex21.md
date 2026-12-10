@@ -11,7 +11,7 @@ name:
   sources:
     re: 噬嗑
     tsi: |
-      [[unk-char-shi-2]]
+      [[⿱⿰𠚕欠又-tsi]]
     mw: 筮嗑
     fu: 筮閘
     wj: 筮

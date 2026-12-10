@@ -11,7 +11,7 @@ name:
   sources:
     re: 旅
     tsi: |
-      [[unk-char-lü-2]]
+      [[𲅭-tsi]]
     mw: 旅
     fu: 旅
     wj: 旅

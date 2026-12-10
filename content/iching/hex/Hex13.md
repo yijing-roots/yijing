@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 同人
-    tsi: 同人
+    tsi: |
+      [[⿵冂⿱口人-tsi]]＝
     mw: 同人
     fu: 同人
     wj: 同人

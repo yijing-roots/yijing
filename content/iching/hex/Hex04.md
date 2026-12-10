@@ -11,7 +11,7 @@ name:
   sources:
     re: 蒙
     tsi: |
-      [[unk-char-mang]]
+      [[⿰忄⿱宀尨-tsi]]
     mw: 蒙
     fu: 蒙
     ma: 蒙

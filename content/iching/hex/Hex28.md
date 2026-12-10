@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 大過
-    tsi: 大[[unk-char-guo]]
+    tsi: |
+      [[⿱大𲅒-tsi]]＝
     mw: 泰過
     fu: 大過
     wj: 大過

@@ -11,7 +11,7 @@ name:
   sources:
     re: 履
     tsi: |
-      [[unk-char-lü]]
+      [[𩕎-tsi]]
     mw: 禮
     fu: 履
     wj: 履

@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 革
-    tsi: 悈
+    tsi: |
+      [[⿱戒心-tsi]]
     mw: 勒
     ma: 革
     sh: 革

@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 明夷
-    tsi: 亡[[unk-char-yi-2]]
+    tsi: |
+      [[𡰥-tsi]]＝
     mw: 眀夷
     ma: 明𡰥
     sh: …

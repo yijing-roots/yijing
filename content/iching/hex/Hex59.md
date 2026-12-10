@@ -11,7 +11,7 @@ name:
   sources:
     re: 渙
     tsi: |
-      [[unk-char-5]]
+      [[⿳⺊冖⿱八心-tsi]]
     mw: 渙
     wj: 渙
     ma: 奐

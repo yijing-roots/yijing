@@ -11,7 +11,7 @@ name:
   sources:
     re: 蠱
     tsi: |
-      [[unk-char-gu]]
+      [[⿰古夜-tsi]]
     mw: 箇
     wj: 夜
     ma: 夜

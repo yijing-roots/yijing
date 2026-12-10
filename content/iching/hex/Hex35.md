@@ -11,7 +11,7 @@ name:
   sources:
     re: 晉
     tsi: |
-      [[unk-char-jin]]
+      [[⿱⿰言晉心-tsi]]
     mw: 溍
     wj: |
       [[unk-char-jin-2]]

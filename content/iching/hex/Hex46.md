@@ -11,7 +11,7 @@ name:
   sources:
     re: 升
     tsi: |
-      [[unk-char-3]]
+      [[⿰扌㞷-tsi]]
     mw: 登
     fu: 登
     wj: 升

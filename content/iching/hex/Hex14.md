@@ -10,7 +10,8 @@ seq:
 name:
   sources:
     re: 大有
-    tsi: 少又
+    tsi: |
+      [[⿱少又-tsi]]＝
     mw: 大有
     fu: 大有
     wj: 右
