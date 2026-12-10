@@ -17,7 +17,7 @@ No [[Hex48L2]], o Manuscrito de Xangai tem aqui um pássaro, 隹; os editores im
 * **Composição:** 隹, o pássaro (de rabo curto), desenhado de lado: a cabeça, o traço vertical do corpo e os traços horizontais das penas.
 * Na foto há um só traço curvo (a cabeça) ligado a um traço vertical com três horizontais: o 隹 de Chu, como na parte de cima de [[⿱隹𠬪-sh]]. Não vemos um 亻 separado nem o 圭 de 佳.
 * O [[Shangbo Duben III]] transcreve 隹; [[Unearthing the Changes]] também.
-* Mawangdui tem 唯; o texto recebido tem aqui 甕 (甕敝漏).
+* Mawangdui tem [[唯-mw]]; o texto recebido tem aqui 甕 (甕敝漏).
 * Até 2026-12-10 a nossa transcrição tinha 佳, como os editores; foi corrigida para 隹 pela foto. **A conferir**: a foto é pequena e o lado esquerdo está um pouco apagado.
 
 ### Formas antigas
@@ -34,6 +34,9 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. O [[CUHK Lexis]] estava fora do ar
 ### Na literatura
 * [[Li Xueqin 2006]] (p.288, lido na imagem da página): no [[Hex48L2]], onde o texto recebido tem 甕敝漏, Xangai tem 隹 e a seda 唯: 「應該都是殘字致誤，只有今本與井卦本義貼切」 — "os dois devem ser erros vindos de um caractere danificado; só o texto recebido combina com o sentido do hexagrama 井". Entre os lugares em que as duas cópias são piores que o texto recebido.
 
+* [[Ding Sixin 2011]] (p.300-301): o 佳 de Xangai "vem de 雝 abreviado" (從雝省), e 唯 e 佳 se leem os dois 甕.
+* [[Wang Huaping 2020]] (p.338): segue 何琳儀 e 李零: o 甕 do texto recebido é um erro por 唯 (veja [[唯-mw]]).
+
 ## Interpretações
-* Os editores leem 唯, como Mawangdui.
+* Os editores leem 唯, como Mawangdui; para [[Ding Sixin 2011]], 甕.
 * (interpretação nossa) Também se pode ler o pássaro como pássaro: no poço do [[Hex48L2]] já há o peixe (鮒, ou o animal de [[⿰豕丰-sh]]); o pássaro seria mais um bicho junto da água.

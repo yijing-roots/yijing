@@ -20,7 +20,7 @@ No [[Hex47L6]] (困于葛藟, "preso nas trepadeiras"), onde o texto recebido te
     * 𤳳: quatro campos (田) juntos; em 壘 e 纍, os 田 desenham coisas empilhadas ou enroladas (os novelos, os muros de terra); dá o som (léi).
     * 土: a terra.
     * O 蘲 / 藟 é a trepadeira que se enrola.
-* O caractere anterior, 䔞, corresponde ao 葛 (kudzu) do texto recebido; os editores sugerem também lê-lo 葎, "erva trepadeira com espinhos" (《廣韻》).
+* O caractere anterior, [[䔞-sh]], corresponde ao 葛 (kudzu) do texto recebido; os editores sugerem também lê-lo 葎, "erva trepadeira com espinhos" (《廣韻》).
 * [[Unearthing the Changes]] transcreve 蘲. O Manuscrito de Mawangdui escreve 纍 (lido 藟).
 * O nome ⿳艹𤳳土 só descreve a forma impressa; não existe no Unicode.
 
