@@ -10,6 +10,11 @@
 ## 丌
 * Não aparece nos textos transmitidos que temos, que escrevem [[其]].
 
+## 于
+a: {鳳皇于飛 @詩 大雅 卷阿}: "a fênix vai voando" (于 antes do verbo: "ir, pôr-se a"); {侵鎬及方，至于涇陽 @詩 小雅 六月}: os 玁狁 "invadiram 鎬 e 方, chegaram até (至于) 涇陽"; {王朝步自周，則至于豐 @書 召誥}: "o rei partiu de manhã de 周 e chegou a 豐".
+b: {燕燕于飛，差池其羽。之子于歸，遠送于野 @詩 國風 燕燕}: "as andorinhas vão voando, as asas desiguais; esta moça vai para a casa do marido (于歸); fui levá-la longe, até (于) o campo" (os dois sentidos juntos); {盟于犖 @左 僖公 1}: "fizeram um pacto em (于) 犖" (o uso mais comum nas crônicas: o lugar onde algo acontece); {吾十有五而志于學 @論 爲政}: "aos quinze anos pus o coração no (于) estudo".
+o: nos textos mais antigos (Shijing, Shangshu) quase só se escreve 于; depois, cada vez mais, 於, com o mesmo sentido (nos textos que temos: Zhou do Oeste 370 于 e 38 於; Han 3161 于 e 16036 於).
+
 ## 亓
 * Não aparece nos textos transmitidos que temos, que escrevem [[其]].
 
@@ -60,6 +65,11 @@ d: {享國日淺 @史 卷6}: "reinar" (o tempo em que se desfruta o reino).
 
 ## 亯
 * Não aparece nos textos transmitidos que temos, que escrevem [[享]] ou [[亨]].
+
+## 以
+a: {有鱣有鮪，鰷鱨鰋鯉。以享以祀，以介景福 @詩 周頌 潛}: os peixes do rio "para oferecer, para sacrificar, para pedir (介) a grande felicidade" (以 = "para"); {肆朕誕以爾東征 @書 大誥}: o rei: "por isso levo-vos (以爾) na campanha para o leste" (以 = "levar consigo, conduzir", o sentido antigo).
+b: {無衣無褐，何以卒歲 @詩 國風 七月}: "sem roupa, sem manta de lã: com que (何以) terminar o ano?".
+c: {以五十步笑百步 @孟 梁惠王上}: o soldado que fugiu cinquenta passos "rir (por causa dos seus cinquenta passos) de quem fugiu cem".
 
 ## 偵
 c: {恆其德偵 @禮 緇衣}: a citação de [[Hex32L5]] no 緇衣, com 偵 por 貞 (veja [[Citações antigas do Zhouyi]]).
@@ -313,6 +323,11 @@ d: {厥罰恆雨 @漢 卷27}: 恆雨, "a chuva que não para", um dos castigos d
 a: {死喪之威，兄弟孔懷 @詩 小雅 常棣}: "pensar com afeto (uns nos outros)"; {懷柔百神 @詩 周頌 時邁}: "atrair e apaziguar (os espíritos)"; {聿懷多福 @詩 大雅 大明}: "trazer a si muitas bênçãos".
 b: {仲可懷也 @詩 國風 將仲子}: "amar, ter saudade".
 c: {安民則惠，黎民懷之 @書 皐陶謨}: "o povo se apega (a ele)".
+
+## 我
+a: {我其夙夜，畏天之威 @詩 周頌 我將}: "nós, de manhã e de noite, tememos o poder do céu"; {我有大事 @書 大誥}: o rei: "eu (ou nós) tenho uma grande empresa" (a campanha; 我 pode ser "eu" ou "nós", o reino).
+b: {我心匪石，不可轉也 @詩 國風 柏舟}: "o meu coração não é uma pedra: não se pode rolar".
+c: {今者吾喪我 @莊 齊物論}: 子綦: "agora eu (吾) perdi o meu eu (我)" (吾 é quem fala, 我 é o eu que se tem); {萬物皆備於我矣 @孟 盡心上}: "as dez mil coisas estão todas completas em mim".
 
 ## 所
 a: {靡所止疑，云徂何往 @詩 大雅 桑柔}: 靡所, "não há onde (parar)"; {所謂伊人 @詩 小雅 白駒}: 所謂, "aquele de quem se fala".
