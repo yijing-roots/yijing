@@ -835,3 +835,27 @@ c: {禹八年於外，三過其門而不入 @孟 滕文公上}: 禹, ocupado com
 ## 巳
 a: {越三日丁巳，用牲于郊，牛二 @書 召誥}: o dia 丁巳, na contagem do ciclo (o 4º dos dez e o 6º dos doze); {已！予惟小子，若涉淵水 @書 大誥}: a exclamação do começo da fala, escrita 已 no texto que temos (como o 巳 do 大盂鼎): "Ah! eu, pequeno, sou como quem atravessa águas profundas".
 b: {冬，十有一月，己巳，朔，宋公及楚人戰于泓 @左 僖公 22}: o dia 己巳.
+
+## 禽
+b: {男則玉、帛、禽、鳥，以章物也 @國 魯語上}: os presentes de visita: "os homens (levam) jade, seda, caça, aves, para mostrar a sua posição".
+c: {終日而不獲一禽 @孟 滕文公下}: "o dia inteiro sem apanhar uma só presa" (o cocheiro que conduzia segundo as regras; quando as quebrou, apanharam dez); {草木暢茂，禽獸繁殖 @孟 滕文公上}: "as plantas viçosas, os bichos se multiplicando" (o mundo antes de 禹); {執禽者左首 @禮 曲禮上}: "quem leva uma ave (de presente) segura a cabeça para a esquerda".
+d: {去禽獸害稼穡者，故以田言之 @說苑 卷19}: por que a caçada se chama 田 ("campo")? "Para tirar os bichos que fazem mal à plantação: por isso se diz com 田" (compare o 田有禽 do [[Hex07L5]]).
+
+## 床
+* Os textos antigos escrevem 牀 (com 爿) e 床 (com 广), conforme a edição; as duas formas são a mesma palavra.
+a: {或息偃在牀 @詩 小雅 北山}: "uns descansam deitados na cama" (e outros não param na estrada); {乃生男子，載寢之牀 @詩 小雅 斯干}: "nasce um menino: deitam-no na cama" (um sonho de bom agouro para a casa).
+b: {十月蟋蟀入我牀下 @詩 國風 七月}: "no décimo mês, o grilo entra debaixo da minha cama" (o frio que chega; compare o 床下 do [[Hex57L2]] e do [[Hex57L6]]); {床笫之言不踰閾 @左 襄公 27}: "as palavras da cama e da esteira não passam da soleira".
+c: {象往入舜宮，舜在床琴 @孟 萬章上}: 象 entra na casa de 舜 e o encontra "na cama, tocando a cítara".
+d: {匡床蒻席，非不寧也 @淮 主術訓}: "a cama quadrada e a esteira de junco não deixam de ser confortáveis" (mas o soberano sábio não descansa enquanto o povo sofre na fronteira).
+
+## 雉
+a: {雉之朝雊，尚求其雌 @詩 小雅 小弁}: "o faisão canta de manhã, ainda procurando a fêmea".
+b: {雄雉于飛，泄泄其羽 @詩 國風 雄雉}: "o faisão macho voa, batendo as asas devagar" (a mulher que pensa no marido longe); {有兔爰爰，雉離于羅 @詩 國風 兔爰}: "a lebre anda solta, o faisão cai na rede"; {山梁雌雉，時哉時哉 @論 鄉黨}: "a fêmea do faisão na ponte da montanha: que bom momento, que bom momento!" (palavras de 孔子; o pássaro levanta voo e pousa no tempo certo).
+c: {高宗肜日，越有雊雉 @書 高宗肜日}: "no dia do sacrifício 肜 de 高宗 (o rei 武丁), apareceu um faisão cantando" (o sinal que leva o ministro 祖己 a aconselhar o rei); {士執雉 @周禮 春官宗伯}: nas visitas, "o oficial (士) leva um faisão" (cada posição leva o seu presente).
+d: {有雉登鼎耳雊，武丁懼 @史 卷28}: "um faisão subiu na asa do caldeirão e cantou: 武丁 teve medo" (a mesma história do Shujing; compare o [[Hex50L3]], 鼎耳 e 雉膏).
+
+## 羽
+a: {鳳皇于飛，翽翽其羽 @詩 大雅 卷阿}: "a fênix voa, as asas zunindo"; {設業設虡，崇牙樹羽 @詩 周頌 有瞽}: na música do templo dos ancestrais, "armam as traves e os suportes (dos sinos e tambores), com os dentes altos e as penas espetadas" (as penas como enfeite do rito).
+b: {倉庚于飛，熠燿其羽 @詩 國風 東山}: "o papa-figos voa, as penas brilhando"; {蜉蝣之羽，衣裳楚楚 @詩 國風 蜉蝣}: "as asas do efêmero: as roupas bem-postas" (a beleza que dura um dia).
+c: {龠師：掌教國子舞羽吹龠 @周禮 春官宗伯}: o mestre da flauta "ensina os filhos da nobreza a dançar com as penas e a tocar a flauta 龠"; {白羽之白也，猶白雪之白 @孟 告子上}: "o branco da pena branca é como o branco da neve branca?".
+d: {皇十紀而鴻漸兮，有羽儀於上京 @漢 卷100上}: 班固, no capítulo sobre os seus antepassados: "como o ganso que avança, teve penas de rito (羽儀) na capital" (as palavras do [[Hex53L6]]).
