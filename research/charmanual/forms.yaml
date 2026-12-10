@@ -377,3 +377,5 @@
 戒: {jiaguwen: [0, 1, 2, 5], jinwen: [0, 1, 3, 4], chuwenzi: [0, 3], qinwenzi: [0]}
 遂: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
 顛: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+包: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+橐: {jiaguwen: all, jinwen: all, chuwenzi: [], qinwenzi: [0]}

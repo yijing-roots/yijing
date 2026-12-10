@@ -1869,3 +1869,7 @@ d: {百事乃遂 @淮 時則訓}: "e todas as coisas se cumprem".
 ## 顛
 a: {顛覆厥德，荒湛于酒 @詩 大雅 抑}: "virou de pernas para o ar a sua virtude, afogou-se no vinho".
 b: {東方未明，顛倒衣裳 @詩 國風 東方未明}: "o leste ainda escuro, (me visto) com a roupa às avessas" (chamado à corte antes da hora); {有車鄰鄰，有馬白顛 @詩 國風 車鄰}: "carros que rodam, cavalos de testa branca"; {危而不持，顚而不扶 @論 季氏}: "se não o seguras quando cambaleia, nem o amparas quando cai" (o texto que temos escreve 顚, a mesma palavra).
+
+## 包
+b: {野有死麕，白茅包之 @詩 國風 野有死麕}: "no campo, um cervo morto, embrulhado em capim branco"; {爾貢包茅不入 @左 僖公 4}: "o vosso tributo de feixes de capim não chegou" (o capim para coar o vinho do sacrifício); {唯地能包萬物以為一 @國 越語下}: "só a terra consegue envolver as dez mil coisas e fazer delas uma".
+c: {大道能包之而不能辯之 @莊 天下}: "o grande caminho pode envolver (as coisas), mas não distingui-las".
