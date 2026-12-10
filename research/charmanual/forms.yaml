@@ -177,3 +177,8 @@
 桑: {jiaguwen: all, jinwen: [], chuwenzi: [0, 3], qinwenzi: [0]}
 杞: {jiaguwen: [0, 1, 3], jinwen: [0, 1, 3, 9], chuwenzi: [], qinwenzi: []}
 瓜: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: all}
+冰: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+仌: {jiaguwen: all, jinwen: all, chuwenzi: all, qinwenzi: all}
+霜: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+貝: {jiaguwen: [0, 4, 9, 11], jinwen: [0, 13, 33, 41], chuwenzi: [0], qinwenzi: [0]}
+帛: {jiaguwen: [0], jinwen: [0, 3, 10], chuwenzi: [0, 6], qinwenzi: [0]}

@@ -1014,3 +1014,21 @@ b: {夏禮，吾能言之，杞不足徵也 @論 八佾}: 孔子: "os ritos dos 
 ## 瓜
 a: {麻麥幪幪，瓜瓞唪唪 @詩 大雅 生民}: as plantações de 后稷: "o cânhamo e o trigo espessos, os melões grandes e pequenos fartos"; {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo há uma cabana, na beira dos campos há melões".
 b: {七月食瓜，八月斷壺 @詩 國風 七月}: "no sétimo mês, comemos os melões; no oitavo, cortamos as cabaças"; {瓜時而往 @左 莊公 8}: os dois oficiais mandados guardar a fronteira "partem no tempo dos melões", com a promessa de serem trocados no tempo dos melões do ano seguinte; {吾豈匏瓜也哉？焉能繫而不食 @論 陽貨}: 孔子: "por acaso sou uma cabaça? Como posso ficar pendurado sem ser comido?".
+
+## 冰
+a: {戰戰兢兢，如履薄冰 @詩 小雅 小宛}: "tremendo, com cuidado, como quem pisa gelo fino"; {誕寘之寒冰，鳥覆翼之 @詩 大雅 生民}: o menino 后稷 é deixado "sobre o gelo frio, e um pássaro o cobre com as asas".
+b: {二之日鑿冰沖沖，三之日納于凌陰 @詩 國風 七月}: "no segundo mês, corta-se o gelo, 'chong chong'; no terceiro, guarda-se na casa de gelo"; {古者日在北陸．而藏冰 @左 昭公 4}: "antigamente, quando o sol estava no 北陸 (no inverno), guardava-se o gelo" (e se tirava na primavera, para os sacrifícios; veja o [[弧]] que afasta as desgraças nesse rito); {士如歸妻，迨冰未泮 @詩 國風 匏有苦葉}: "se o rapaz quer levar a esposa para casa, que seja antes de o gelo derreter".
+
+## 霜
+a: {正月繁霜，我心憂傷 @詩 小雅 正月}: "no mês 正, geada abundante (fora do tempo): o meu coração se aflige".
+b: {糾糾葛屨，可以履霜 @詩 國風 葛屨}: "sandálias trançadas de 葛: servem para pisar a geada?" (as palavras 履霜 do [[Hex02L1]]); {九月肅霜，十月滌場 @詩 國風 七月}: "no nono mês, a geada fria; no décimo, varre-se a eira"; {蒹葭蒼蒼，白露為霜 @詩 國風 蒹葭}: "os juncos verde-escuros; o orvalho branco virou geada".
+c: {天寒旣至，霜雪旣降，吾是以知松柏之茂也 @莊 讓王}: "quando chega o frio e caem a geada e a neve, é que vejo como o pinheiro e o cipreste são viçosos".
+
+## 貝
+a: {萋兮斐兮，成是貝錦 @詩 小雅 巷伯}: "colorido, enfeitado, faz-se este brocado de conchas" (o caluniador que tece as suas mentiras como um tecido com desenho de conchas); {胤之舞衣，大貝、鼖鼓，在西房 @書 顧命}: nos funerais do rei 成, os tesouros expostos: "as roupas de dança de 胤, a grande concha, o grande tambor, na sala do oeste".
+b: {兹予有亂政同位，具乃貝玉 @書 盤庚中}: o rei 盤庚: "tenho ministros no governo que só juntam as suas conchas e o seu jade"; {公徒三萬，貝冑朱綅 @詩 魯頌 閟宮}: "os soldados do duque, trinta mil, capacetes de conchas com fios vermelhos".
+c: {主人在扱米，實於右，三，實一貝 @儀 士喪禮}: no funeral, o filho põe arroz na boca do morto, do lado direito, três vezes, "e põe uma concha".
+
+## 帛
+b: {衛文公大布之衣、大帛之冠 @左 閔公 2}: o duque 文 de 衛, que reconstruiu o país, "vestia roupa de pano grosso e um gorro de seda simples"; {子女玉帛，則君有之 @左 僖公 23}: 重耳 ao rei de 楚: "mulheres, jade e seda, Vossa Alteza já tem".
+c: {主人酬賔，束帛、儷皮 @儀 士冠禮}: no rito do gorro (a maioridade), "o anfitrião retribui ao convidado com um feixe de seda e um par de peles de cervo"; {書於竹帛，鏤之金石 @墨 天志中}: "escrever no bambu e na seda, gravar no bronze e na pedra" (para que as gerações seguintes saibam).
