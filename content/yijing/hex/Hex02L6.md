@@ -32,5 +32,5 @@ variants:
     p: "[[Wang Huaping 2020]] p.21"
 tuanzhuan: # commentary
   sources:
-    re: 戰龍於野，其道窮也。
+    re: 龍戰於野，其道窮也。
 ---
