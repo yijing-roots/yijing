@@ -278,3 +278,8 @@
 四: {jiaguwen: [0, 2, 5], jinwen: [0, 5, 44, 58, 61, 69], chuwenzi: [0, 1], qinwenzi: [0]}
 五: {jiaguwen: [0, 1, 5, 10], jinwen: [3, 22, 60, 66], chuwenzi: [0, 4], qinwenzi: [0]}
 嘉: {jiaguwen: [], jinwen: [0, 1, 4, 6, 12, 17], chuwenzi: [0, 7], qinwenzi: []}
+直: {jiaguwen: [0, 5, 9], jinwen: all, chuwenzi: [0, 5], qinwenzi: [0]}
+盈: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [1, 3]}
+虛: {jiaguwen: [], jinwen: [], chuwenzi: [0, 3], qinwenzi: [0]}
+甘: {jiaguwen: [1, 3, 13, 14], jinwen: [], chuwenzi: [0, 8], qinwenzi: []}
+苦: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}

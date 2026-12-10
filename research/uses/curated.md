@@ -1467,3 +1467,28 @@ c: {一曰五色亂目，使目不明 @莊 天地}: as cinco maneiras de perder 
 a: {南有嘉魚，烝然罩罩 @詩 小雅 南有嘉魚}: "no sul há bons peixes (嘉魚), pegos aos montes nas cestas"; {君子有酒，嘉賓式燕以樂 @詩 小雅 南有嘉魚}: "o senhor tem vinho; os bons hóspedes (嘉賓) festejam com alegria"; {令終有俶，公尸嘉告 @詩 大雅 既醉}: "o representante do morto anuncia o bom (嘉) presságio".
 b: {皇天嘉之，祚以天下 @國 周語下}: sobre 禹: "o augusto céu o aprovou (嘉) e lhe deu o mundo".
 c: {嘉爵速飲，後爵乃從 @書 耆夜}: no brinde de 耆夜 (tiras de 清華, c. 305 AEC): "bebei depressa a boa taça (嘉爵), a seguinte virá depois"; {歌《南有嘉魚》，笙《崇丘》 @儀 燕禮}: no rito do banquete, "canta-se 南有嘉魚 e toca-se no 笙 o 崇丘".
+
+## 直
+a: {周道如砥，其直如矢 @詩 小雅 大東}: "o caminho de Zhou é liso como a pedra de amolar, reto (直) como uma flecha"; {俾立室家，其繩則直 @詩 大雅 緜}: os antepassados dos Zhou levantam as casas: "o fio (de marcar) está reto".
+b: {木曰曲直 @書 洪範}: nas cinco fases, "a madeira: o que se curva e o que é reto"; {師直為壯，曲為老 @左 僖公 28}: "um exército que tem razão (直, reto) é forte; o que não tem (曲, torto) é fraco"; {父爲子隱，子爲父隱，直在其中矣 @論 子路}: "o pai encobre o filho, o filho encobre o pai: a retidão está nisso" (o 直 de 孔子, que passa pelo afeto).
+c: {直而溫，寬而栗 @書 堯典}: "reto e afável, largo e firme" (as qualidades a ensinar).
+
+## 盈
+a: {我倉既盈，我庾維億 @詩 小雅 楚茨}: "os nossos celeiros já estão cheios, as nossas medas são incontáveis"; {百室盈止，婦子寧止 @詩 周頌 良耜}: depois da colheita, "as cem casas estão cheias, mulheres e crianças em paz".
+b: {采采卷耳，不盈頃筐 @詩 國風 卷耳}: "colho e colho a bardana, e não encho o cesto raso" (a moça que pensa no ausente); {日困而還，月盈而匡 @國 越語下}: "o sol, chegando ao extremo, volta; a lua, cheia, começa a minguar"; {盈而蕩，天之道也 @左 莊公}: "encher e depois esvaziar: é o caminho do céu".
+c: {流水之為物也，不盈科不行 @孟 盡心上}: "a água corrente não segue adiante sem encher os buracos"; {察乎盈虛，故得而不喜，失而不憂 @莊 秋水}: "quem conhece o cheio e o vazio, quando ganha não se alegra, quando perde não se aflige".
+
+## 虛
+b: {升彼虛矣，以望楚矣 @詩 國風 定之方中}: "subo àquele monte (虛), para olhar 楚 (o lugar da nova cidade)"; depois 卜云其吉, "consultado o oráculo, é 吉"; {而封於殷虛 @左 定公 4}: "e foi feito senhor nas ruínas de 殷 (殷虛)"; {亡而爲有，虛而爲盈 @論 述而}: "não ter e fingir ter, ser vazio e fingir cheio".
+c: {虛而往，實而歸 @莊 德充符}: os discípulos de 王駘 "vão vazios e voltam cheios"; {不信仁賢，則國空虛 @孟 盡心下}: "sem confiar nos bons e capazes, o país fica vazio".
+d: {雖有城郭，名曰虛邑 @繁露 卷6}: o país onde ninguém obedece: "mesmo tendo muralhas, chama-se cidade vazia (虛邑)".
+
+## 甘
+a: {以祈甘雨，以介我稷黍 @詩 小雅 甫田}: "para pedir a chuva doce (甘雨), para ajudar o nosso painço"; {盜言孔甘，亂是用餤 @詩 小雅 巧言}: "a fala dos ladrões é muito doce, e a desordem se alimenta dela".
+b: {誰謂荼苦，其甘如薺 @詩 國風 谷風}: "quem diz que a serralha é amarga? é doce como a bolsa-de-pastor" (a mulher repudiada: a dor dela é mais amarga); {蔽芾甘棠，勿翦勿伐 @詩 國風 甘棠}: "a pereira (甘棠) frondosa: não a podeis, não a corteis" (ali descansou o senhor de 召); {幣重而言甘，誘我也 @左 僖公 10}: "presentes pesados e palavras doces: é para nos atrair".
+c: {是以甘井近竭，招木近伐 @墨 親士}: "por isso o poço de água doce é o primeiro a secar, a árvore alta é a primeira a ser cortada".
+
+## 苦
+a: {心之憂矣，其毒大苦 @詩 小雅 小明}: "o meu coração está aflito: o veneno é muito amargo".
+b: {誰謂荼苦，其甘如薺 @詩 國風 谷風}: "quem diz que a serralha é amarga? é doce como a bolsa-de-pastor"; {匏有苦葉，濟有深涉 @詩 國風 匏有苦葉}: "a cabaça tem folhas amargas, o vau tem passagens fundas" (a cabaça seca servia de boia para atravessar o rio); {有子七人，母氏勞苦 @詩 國風 凱風}: "sete filhos, e a mãe trabalhou duro (勞苦)".
+c: {能少嘗之甘謂甘，多嘗謂苦 @墨 天志下}: "provar um pouco e chamar de doce, provar muito e chamar de amargo" (quem faz isso não sabe o que é doce e o que é amargo); {必先苦其心志，勞其筋骨 @孟 告子下}: "(o céu) primeiro amarga o coração e a vontade, cansa os músculos e os ossos" (de quem vai receber uma grande tarefa).
