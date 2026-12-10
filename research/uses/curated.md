@@ -583,3 +583,13 @@ a: {鴻鴈于飛，肅肅其羽 @詩 小雅 鴻鴈}: "os gansos voam, as asas ba
 b: {鴻飛遵渚，公歸無所 @詩 國風 九罭}: "o ganso voa ao longo da ilhota: o senhor parte e não tem onde ficar"; {魚網之設，鴻則離之 @詩 國風 新臺}: "armaram a rede de peixe, e foi um ganso que se prendeu nela" (離 = "prender-se", como no [[Hex62L6]]).
 c: {一心以為有鴻鵠將至，思援弓繳而射之 @孟 告子上}: o aluno distraído "pensa num ganso que vai chegar e em atirar nele com a flecha de corda"; {獺祭魚，鴻鴈來 @禮 月令}: "a lontra oferece os peixes, os gansos chegam" (o primeiro mês da primavera).
 d: {為鴻鵠者，則可以矰繳加也 @淮 兵略訓}: "o que é ganso pode ser apanhado com a flecha de corda".
+
+## 歸
+a: {曰歸曰歸，歲亦莫止 @詩 小雅 采薇}: o soldado longe de casa: "voltar, voltar! e o ano já acaba"; {以歸肇祀 @詩 大雅 生民}: "levar (o grão) para casa e começar o sacrifício".
+b: {之子于歸，遠送于野 @詩 國風 燕燕}: "esta moça vai (casar-se): acompanho-a longe, até os campos"; {伯姬歸於杞 @左 莊公 25}: "伯姬 casou-se em 杞": a fórmula da crônica para o casamento de uma filha do senhor (歸, "ir para a casa do marido"); {杞叔姬卒。來歸自杞 @左 成公 8}: 來歸, "voltar (para a casa dos pais)": a mulher repudiada, que volta.
+c: {民歸之，由水之就下 @孟 梁惠王上}: "o povo se volta para ele (o bom soberano) como a água desce".
+
+## 家
+a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: os antepassados dos Zhou "moravam em covas e grutas cavadas na terra: ainda não tinham casas"; {若作室家，既勤垣墉，惟其塗墍茨 @書 梓材}: "como quem faz uma casa: depois de erguer os muros, falta rebocar e cobrir com palha"; {保乂王家 @書 康王之誥}: 王家, "a casa do rei", a linhagem que governa.
+b: {宜其家室 @詩 國風 桃夭}: "(a moça vai casar-se:) que traga bem à sua casa" (veja [[歸]]); {牝雞之晨，惟家之索 @書 牧誓}: "a galinha que canta de manhã: é a ruína da casa" (um provérbio).
+c: {天下之本在國，國之本在家，家之本在身 @孟 離婁上}: "a base do mundo é o país; a do país, a casa; a da casa, a pessoa".
