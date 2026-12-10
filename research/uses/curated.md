@@ -835,3 +835,8 @@ c: {禹八年於外，三過其門而不入 @孟 滕文公上}: 禹, ocupado com
 ## 巳
 a: {越三日丁巳，用牲于郊，牛二 @書 召誥}: o dia 丁巳, na contagem do ciclo (o 4º dos dez e o 6º dos doze); {已！予惟小子，若涉淵水 @書 大誥}: a exclamação do começo da fala, escrita 已 no texto que temos (como o 巳 do 大盂鼎): "Ah! eu, pequeno, sou como quem atravessa águas profundas".
 b: {冬，十有一月，己巳，朔，宋公及楚人戰于泓 @左 僖公 22}: o dia 己巳.
+
+## 告
+a: {我龜既厭，不我告猶 @詩 小雅 小旻}: "a nossa tartaruga já se cansou: não nos diz (告) o plano" — a consulta repetida demais deixa de responder, como no [[Hex04]] (再三瀆，瀆則不告); {孝孫徂位，工祝致告 @詩 小雅 楚茨}: no sacrifício, "o neto vai ao seu lugar; o oficiante transmite a mensagem (dos espíritos)"; {令終有俶，公尸嘉告 @詩 大雅 既醉}: "o representante do morto (尸) anuncia o bom presságio".
+b: {閏月不告朔，非禮也 @左 文公 6}: 告朔, "anunciar (no templo) o primeiro dia do mês": deixar de fazê-lo no mês intercalar é contra o rito.
+c: {《詩》云：「我龜既厭，不我告猶。」 @禮 緇衣}: o mesmo verso, citado depois de "nem a tartaruga e as varetas podem saber (o que o homem inconstante fará)".
