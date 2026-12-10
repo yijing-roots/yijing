@@ -17,6 +17,8 @@ name:
     ma: 規
     sh: |
       [[陵-sh]]
+    mw-xc: "隋"
+    mw-zh: "隋"
 
 zhouyi: # judgement
   sources:

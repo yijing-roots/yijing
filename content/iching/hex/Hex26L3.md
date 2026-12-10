@@ -18,6 +18,20 @@ variants:
     r: "逐"
     v: "逐逐"
     p: "[[Wang Huaping 2020]] p.189"
+  - s: jj
+    r: "曰"
+    v: "日"
+    p: "[[Wang Huaping 2020]] p.190"
+  - s: jd
+    e: "劉"
+    et: "edição de Liu Biao (劉)"
+    r: "曰"
+    v: "日"
+    p: "[[Wang Huaping 2020]] p.190"
+  - s: mw-zl
+    r: "閑"
+    v: "闌"
+    p: "[[Wang Huaping 2020]] p.190"
 tuanzhuan: # commentary
   sources:
     re: |
