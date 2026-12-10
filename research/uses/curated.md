@@ -1730,3 +1730,31 @@ c: {天地有大美而不言 @莊 知北遊}: "o céu e a terra têm uma grande 
 ## 誰
 a: {彼何人斯，其心孔艱。胡逝我梁，不入我門。伊誰云從 @詩 小雅 何人斯}: "quem é esse? o seu coração é muito difícil… a quem ele segue (誰)?".
 b: {誰能亨魚，溉之釜鬵 @詩 國風 匪風}: "quem (誰) sabe cozinhar (亨) o peixe? eu lavo a panela para ele"; {以此眾戰，誰能禦之 @左 僖公 4}: "lutando com esta multidão, quem (誰) poderia resistir?".
+
+## 茹
+a: {柔則茹之，剛則吐之 @詩 大雅 烝民}: um dito que o poema cita: "o mole, come-se; o duro, cospe-se" (e diz que 仲山甫 não faz assim: 柔亦不茹，剛亦不吐); {來咨來茹 @詩 周頌 臣工}: "venham consultar, venham ponderar" (茹 = 度, "medir, avaliar", como no [[Erya]]).
+b: {縞衣茹藘 @詩 國風 出其東門}: "a roupa branca e o (lenço tingido de) 茹藘", a garança, que tinge de vermelho.
+c: {舜之飯糗茹草也，若將終身焉 @孟 盡心下}: "quando 舜 comia grão seco e ervas, era como se fosse viver assim a vida toda"; {飲其血，茹其毛 @禮 禮運}: antes do fogo, as pessoas "bebiam o sangue (dos animais) e comiam os pelos".
+
+## 袂
+b: {楚子聞之，投袂而起 @左 宣公 14}: "o senhor de 楚, ao saber (que o seu enviado fora morto), sacudiu as mangas e levantou-se" (e saiu sem esperar os sapatos, a espada e o carro); {褻裘長，短右袂 @論 鄉黨}: a roupa de pele de 孔子 em casa: "longa, com a manga direita curta" (para trabalhar).
+c: {張袂成陰，揮汗成雨 @晏 卷六}: 晏子 sobre a capital de 齊: "abrindo as mangas, (as pessoas) fazem sombra; sacudindo o suor, fazem chuva"; {衣侈袂 @儀 少牢饋食禮}: no sacrifício, a dona da casa "veste a roupa de mangas largas".
+
+## 苞
+a: {如竹苞矣，如松茂矣 @詩 小雅 斯干}: a casa nova: "como o bambu na sua base (苞; o 毛傳: 本, 'a raiz'), como o pinheiro frondoso"; {翩翩者鵻，載飛載下，集于苞栩 @詩 小雅 四牡}: "a pomba voa batendo as asas, sobe e desce, e pousa na moita de carvalhos".
+b: {洌彼下泉，浸彼苞稂 @詩 國風 下泉}: "a fonte fria que corre para baixo encharca a touceira de 稂" (uma erva); {苞有三蘖，莫遂莫達 @詩 商頌 長發}: "do tronco (苞) saíram três brotos, e nenhum cresceu, nenhum chegou" (os reinos vencidos por 湯).
+c: {不離苞苴、竿牘 @莊 列禦寇}: o saber do homem pequeno "não se afasta dos embrulhos (de presentes) e das cartas"; {恢然如天地之苞萬物 @荀 非十二子篇}: "vasto, como o céu e a terra que envolvem as dez mil coisas".
+
+## 稊
+c: {計中國之在海內，不似稊米之在大倉乎 @莊 秋水}: "o país do meio dentro dos quatro mares não é como um grão de 稊 num grande celeiro?"; {在稊稗 @莊 知北遊}: onde está o caminho (道)? "Nas ervas 稊 e 稗" (entre o cereal), responde 莊子: até no que é mais baixo.
+d: {夫養稊稗者傷禾稼 @潛 卷四}: "quem cria o 稊 e o 稗 prejudica a lavoura".
+
+## 枯
+b: {人皆集於苑，己獨集於枯 @國 晉語二}: a canção do ator 優施: "todos pousam no jardim viçoso; só tu pousas na (árvore) seca" (e explica: a mãe do príncipe morreu, e ele é caluniado: "seco, e ferido", 枯且有傷).
+c: {勞勌而容貌不枯 @荀 修身篇}: o homem nobre, "cansado do trabalho, não tem o rosto seco"; {川淵枯則魚龍去之 @荀 致士篇}: "quando os rios e as lagoas secam, os peixes e os dragões vão embora".
+d: {春伐枯槁 @淮 主術訓}: "na primavera, cortar o que está seco" (a lenha).
+
+## 華
+a: {常棣之華，鄂不韡韡。凡今之人，莫如兄弟 @詩 小雅 常棣}: "as flores do 常棣, os cálices não brilham? De todas as pessoas de hoje, nenhuma é como os irmãos"; {昔我往矣，黍稷方華 @詩 小雅 出車}: "quando parti, o painço estava em flor".
+b: {桃之夭夭，灼灼其華，之子于歸 @詩 國風 桃夭}: o canto de casamento: "o pessegueiro tão novo, as flores tão brilhantes: esta moça vai para a casa do marido"; {且華而不實，怨之所聚也 @左 文公 5}: "e (ser) flor sem fruto junta os rancores".
+c: {言順比滑澤，洋洋纚纚然，則見以爲華而不實 @韓 難言}: o conselheiro: se fala fluente e bonito, "é visto como flor sem fruto".

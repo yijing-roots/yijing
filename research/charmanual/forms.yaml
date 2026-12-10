@@ -341,3 +341,10 @@
 始: {jiaguwen: [], jinwen: [1, 3, 9], chuwenzi: [], qinwenzi: [0]}
 美: {jiaguwen: [0, 6, 14], jinwen: [1, 2], chuwenzi: [], qinwenzi: [0]}
 誰: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: all}
+茹: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+袂: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+苞: {jiaguwen: all, jinwen: [], chuwenzi: [], qinwenzi: all}
+稊: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+枯: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: all}
+華: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
+𠌶: {jiaguwen: [], jinwen: [0, 1, 7, 11, 13], chuwenzi: [], qinwenzi: []}

@@ -1,4 +1,4 @@
-===== 袂  a:0  b:3  c:27  d:14  x:6
+===== 袂  a:0  b:3  c:28  d:14  x:7
 -- b Primaveras e Outonos (770-c. 450 AEC): 3 occurrences, 3 clusters
   [以袂] x1
      春秋左氏傳 哀公 16 (479 AEC) #0: 子西以袂掩面而死  ‖ 子西以袂掩面而死．
@@ -6,7 +6,7 @@
      春秋左氏傳 宣公 14 (595 AEC) #0: 投袂而起  ‖ 楚子聞之，投袂而起，屨及于窒皇，劍及于寢門之外，車及于蒲胥之市。
   [右袂] x1
      論語 鄉黨第十 #0: 短右袂  ‖ 褻裘長，短右袂。
--- c Reinos Combatentes (c. 450-221 AEC): 27 occurrences, 19 clusters
+-- c Reinos Combatentes (c. 450-221 AEC): 28 occurrences, 20 clusters
   [以袂] x3
      儀禮? 大射 #0: 以袂順左右隈  ‖ 大射正執弓，以袂順左右隈，上再下壹，左執弣，右執簫，以授公。
   [侈袂] x3
