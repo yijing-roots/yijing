@@ -11,4 +11,4 @@ title: Hex58L4 - contexto
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 商 é 商量, "pesar, deliberar"; **鄭玄**: 隱度, "calcular em segredo"; 介 é "separar"; **馬融**: 大, "grande".
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): o 巽 é "perto do lucro, três vezes no mercado" (do 說卦): por isso 商 (o comércio); o 坎 é a doença.
-* **王弼** ([[Zhouyi Zhengyi]]): 商，商量裁制之謂也。介，隔也, "deliberar e cortar; separar": a linha 3, bajuladora, chega perto do soberano; a 4, firme, a corta e a separa: endireita dentro, contém fora: por isso não tem sossego; mas, guardando o soberano do torto, terá alegria.
+* **王弼** ([[Zhouyi Zhengyi]]): 商，商量裁制之謂也。介，隔也, "deliberar e cortar; separar": a linha 3, bajuladora, chega perto do soberano; a 4, firme, a corta e a separa: endireita dentro, contém fora: daí o 未寧; mas, guardando o soberano do torto, vem o 有喜.

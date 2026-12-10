@@ -12,4 +12,4 @@ title: Hex56L6 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): "morar no alto e perigoso é o ninho"; o viajante no alto é invejado; 牛者，稼穡之資, "o boi é o recurso de plantar e colher": perde-o sem perigo, e ninguém fica sabendo.
 
 ## História e costumes
-* 喪牛于易: 顧頡剛 leu 易 como 有易, o povo que matou 王亥, ancestral dos Shang, e tomou os seus bois: 王亥托于有易、河伯僕牛。有易殺王亥，取僕牛 (山海經, 大荒東經). Leitura discutida (ver [[Hex34L5]]). Ver [[História e costumes no Zhouyi]].
+* 喪牛于易: 顧頡剛 leu 易 como 有易, o povo que matou 王亥, ancestral dos Shang, e tomou os seus bois: 王亥托于有易、河伯僕牛。有易殺王亥，取僕牛 (山海經, 大荒東經). Leitura discutida (ver [[Hex34L5 - contexto]]). Ver [[História e costumes no Zhouyi]].
