@@ -1463,3 +1463,11 @@ c: {泣血三年，未嘗見齒 @禮 檀弓上}: "chorou sangue (no luto) três 
 a: {嗟嗟臣工，敬爾在公 @詩 周頌 臣工}: "ó, ó, oficiais: sede respeitosos no vosso serviço"; {嗟爾君子，無恆安處 @詩 小雅 小明}: "ó, senhores, não fiqueis sempre no descanso".
 b: {嗟我農夫，我稼既同 @詩 國風 七月}: "ó, nossos lavradores, a colheita já está reunida".
 c: {予唯不食嗟來之食，以至於斯也 @禮 檀弓下}: "foi por não comer a comida do 'ei, vem comer!' que cheguei a este ponto" (o faminto que recusa a esmola dada com desprezo).
+
+## 進
+a: {人亦有言：進退維谷 @詩 大雅 桑柔}: "as pessoas dizem: avançar e recuar, tudo é vale" (estar encurralado); {太保暨芮伯咸進，相揖 @書 康王之誥}: "o grande protetor e o senhor de 芮 avançaram juntos e se saudaram" (no rito de entronização).
+d: {知進而不知退 @史 卷104}: "saber avançar e não saber recuar" (o que leva à ruína).
+
+## 退
+a: {聽言則荅，譖言則退 @詩 小雅 雨無正}: "às palavras que agradam, respondem; às acusações, recuam"; {予小子其退即辟于周 @書 洛誥}: "eu, o pequeno, vou voltar e assumir o trono em 周".
+b: {退食自公，委蛇委蛇 @詩 國風 羔羊}: "retiram-se da corte para comer, devagar, à vontade"; {退而省其私 @論 爲政}: "(depois da conversa) retirava-se, e eu examinava o que fazia sozinho" (孔子 sobre 顏回).

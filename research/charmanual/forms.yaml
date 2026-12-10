@@ -283,3 +283,5 @@
 泣: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: []}
 差: {jiaguwen: [], jinwen: [0, 1, 6, 7], chuwenzi: [0, 2], qinwenzi: []}
 嗟: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+進: {jiaguwen: [0], jinwen: [2, 3, 4, 5], chuwenzi: [0, 1, 9], qinwenzi: []}
+退: {jiaguwen: all, jinwen: [0, 1, 2], chuwenzi: [0, 1, 6], qinwenzi: []}
