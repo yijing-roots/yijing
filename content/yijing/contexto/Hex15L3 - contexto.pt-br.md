@@ -13,4 +13,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **荀爽** (via [[Zhouyi Jijie]], 卷4): 坎 é o trabalho (勞).
-* **王弼** ([[Zhouyi Zhengyi]]): é a única linha yang, que todas as yin têm por chefe; mas, no tempo da humildade, não se acomoda na honra: serve os de cima e acolhe os de baixo, "trabalhando, humilde, sem afrouxar".
+* **王弼** ([[Zhouyi Zhengyi]]): é a única linha yang, que todas as yin têm por chefe; mas, no tempo da humildade, não se acomoda na honra: serve os de cima e acolhe os de baixo, "trabalhando, humilde, sem afrouxar" (勞謙匪懈).

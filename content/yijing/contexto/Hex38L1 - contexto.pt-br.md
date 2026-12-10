@@ -11,7 +11,7 @@ title: Hex38L1 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 坎 é o cavalo, 坤 o perder, 震 o perseguir, 艮 o parar; o "homem mau" é a linha 4.
-* **王弼** ([[Zhouyi Zhengyi]]): 馬者，必顯之物, "o cavalo é coisa que sempre aparece": perdido, ninguém fica com ele, e volta sozinho; embaixo, sem apoio, se mostrar a sua diferença os maus o feririam: recebendo o mau, escapa.
+* **王弼** ([[Zhouyi Zhengyi]]): 馬者，必顯之物, "o cavalo é coisa que sempre aparece": por isso o 勿逐自復; embaixo, sem apoio, se mostrar a sua diferença os maus o feririam: daí o 見惡人, que o faz escapar.
 
 ## Leituras
 * A tira escreve um só caractere com ＝, contado duas vezes: 亡 (悔亡) e 喪 (喪馬). Ver [[⿺尢乚-sh]].

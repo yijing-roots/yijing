@@ -9,7 +9,8 @@ title: Hex13L4 - contexto
     * 誰謂鼠無牙？何以穿我墉 ([[Shijing]], 國風 行露): "quem diz que o rato não tem dentes? como furou o meu muro?".
 
 ## Comentários antigos
-* **鄭玄** (via [[Jingdian Shiwen]]): escreve 庸 por 墉, como o texto do [[Zhouyi Jijie]]; **虞翻** (ibid., 卷4): 巽 é o 庸.
+* **鄭玄** (via [[Jingdian Shiwen]]): escreve 庸 por 墉, como o texto do [[Zhouyi Jijie]].
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 巽 é o 庸.
 * **王弼** ([[Zhouyi Zhengyi]]): tem força para subir no muro (墉), mas atacar quem não o ofendeu "vai contra o justo": não consegue, volta, e voltando tem sorte.
 
 ## Leituras

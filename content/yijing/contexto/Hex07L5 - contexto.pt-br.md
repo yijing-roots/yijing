@@ -15,6 +15,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 10上-11上; [[Jicheng III]] p.97 do PDF): fala do 長子 de 師; a explicação está perdida.
 
 ## Comentários antigos
-* **荀爽** (via [[Zhouyi Jijie]], 卷3): 田，獵也, "caçar": o general (linha 2) prende a presa; **虞翻** (ibid.): 陽稱禽, "o yang se chama presa".
+* **荀爽** (via [[Zhouyi Jijie]], 卷3): 田，獵也, "caçar": o general (linha 2) prende a presa.
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 陽稱禽, "o yang se chama presa".
 * **李鼎祚** ([[Zhouyi Jijie]], 卷3): é o rei 紂 preso por 武王 no 鹿臺: "quando o súdito ataca o soberano, fala-se de caçada".
-* **王弼** ([[Zhouyi Zhengyi]]): o yin não começa: só quando atacado responde, e por isso "tem razão" (執言). O fraco não comanda pessoalmente: entrega ao filho mais velho. **莊氏** (via 孔穎達): o 長子 é a linha 2, "mais velho em virtude".
+* **王弼** ([[Zhouyi Zhengyi]]): o yin não começa: só quando atacado responde, e por isso "tem razão" (執言). O fraco não comanda pessoalmente: entrega ao filho mais velho.
+* **莊氏** (via 孔穎達): o 長子 é a linha 2, "mais velho em virtude".

@@ -10,4 +10,4 @@ title: Hex41L2 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 征，行也.
-* **王弼** ([[Zhouyi Zhengyi]]): o brando pode ser todo aumentado, o firme não pode ser todo cortado: a linha 1 já se diminuiu; se a 2 também se diminuísse, seria o desgaste (剝): por isso "não diminui, aumenta".
+* **王弼** ([[Zhouyi Zhengyi]]): o brando pode ser todo aumentado, o firme não pode ser todo cortado: a linha 1 já se diminuiu; se a 2 também se diminuísse, seria o desgaste (剝): daí o 弗損益之.

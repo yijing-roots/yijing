@@ -23,7 +23,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * **荀爽** (via [[Zhouyi Jijie]], 卷2): 大 é o yang; 不習: só responde quando o outro canta, "não ousa ensaiar antes".
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 直 é a virtude do súdito, 方 a da justiça, 大 o corpo da terra; 不習: o letrado que já tem as virtudes pode servir ao rei sem ter estudado para o cargo, e a moça pode se casar sem ter estudado para esposa.
-* **王弼** ([[Zhouyi Zhengyi]]): segue a sua natureza e as coisas nascem sozinhas, sem cultivo: por isso "não pratica, e nada deixa de ser favorável".
+* **王弼** ([[Zhouyi Zhengyi]]): segue a sua natureza e as coisas nascem sozinhas, sem cultivo: é assim que lê 不習.
 
 ## Leituras
 * [[Wang Huaping 2020]] (p.18) suspeita que 直方大 descreva as rachaduras do casco na adivinhação pelo fogo: "reta, paralela, grossa"; e lê 不習 como 不襲, "não repetir a consulta" (朱駿聲; o 左傳 diz 卜不襲吉).

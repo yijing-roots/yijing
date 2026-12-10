@@ -19,4 +19,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 罔 é 羅, "a rede"; **馬融** e **王肅**: 無, "não ter". 羝: **張**: "o carneiro macho" (羖羊); o 廣雅: "a ovelha de Wu se chama 羝". 藩 é, para **馬融**, 籬落, "a cerca". 羸: **馬融**: 大索, "corda grossa"; **王肅** escreve 縲, **鄭玄** e **虞翻** 纍, "amarrar, prender".
 * **荀爽** (via [[Zhouyi Jijie]], 卷7): as linhas 3-5 formam 兌, a ovelha; a 3, yang do começo ao fim, é o carneiro macho; a cerca é a linha 4.
-* **王弼** ([[Zhouyi Zhengyi]]): no extremo da força, o pequeno a usa como força; o 君子 a vê como uma rede que o prende; o carneiro que bate na cerca fica preso pelos chifres.
+* **王弼** ([[Zhouyi Zhengyi]]): no extremo da força, o pequeno a usa como força; o 君子 a vê como uma rede que o prende; é o 羝羊觸藩，羸其角.

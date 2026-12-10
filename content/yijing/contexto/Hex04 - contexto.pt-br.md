@@ -18,7 +18,7 @@ title: Hex04 - contexto
 ## Ecos
 * [[Liji]], 表記: cita 初筮告，再三瀆，瀆則不告 (易曰), a propósito de não tratar os outros com familiaridade sem respeito.
 * [[Guoyu]], 晉語四: 筮告我曰「利建侯」, "o milefólio me respondeu (告)": o mesmo 告 da consulta (ver [[Hex03 - contexto]]).
-* [[Huainanzi]], 齊俗訓: 古者，民童蒙不知東西, "antigamente, o povo era 童蒙 e não distinguia leste e oeste": a inocência das origens, louvada (ver 童).
+* [[Huainanzi]], 齊俗訓: o povo das origens era 童蒙 (ver [[Hex04L5 - contexto]]).
 
 ## Nos comentários de Mawangdui
 
@@ -27,7 +27,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 24下-29下; [[Jicheng III]] p.132 do PDF): o discípulo 呂昌 cita o julgamento como 蒙，亯，非我求童蒙，童蒙求我。初筮吉，再參讀，讀則不吉。利貞: como o nosso mw, 吉 onde o texto recebido tem 告, e 讀 onde tem 瀆. A resposta está em boa parte perdida: fala dos cavalos e dos cervos de antes e de agora; 蒙 é "ser ignorante, jovem, ainda sem saber", e 初筮吉 é conhecer o fim pelo começo (resumo nosso de um trecho lacunar).
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 蒙 é 稚, "criança pequena, broto" (o 方言: 蒙，萌也, "broto"); **鄭玄** (ibid.): 童 é "quem ainda não recebeu o chapéu" (未冠, o rito da maioridade dos rapazes); 筮 é 問, "perguntar"; 瀆 é 褻, "desrespeitar".
+* [[Jingdian Shiwen]]: 蒙 é 稚, "criança pequena, broto" (o 方言: 蒙，萌也, "broto").
+* **鄭玄** (via [[Jingdian Shiwen]]): 童 é "quem ainda não recebeu o chapéu" (未冠, o rito da maioridade dos rapazes); 筮 é 問, "perguntar"; 瀆 é 褻, "desrespeitar".
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 屯 é a coisa que nasce, 蒙 a coisa ainda pequena; aplicado ao homem, é a criança. Vê o rei 成 menino diante de 周公.
-* **虞翻** (via [[Zhouyi Jijie]], 卷2): 禮有來學，無往教, "pelos ritos, o aluno vem aprender; o mestre não vai ensinar". **崔覲** (ibid.): 瀆，古黷字也, "瀆 é a forma antiga de 黷" (sujar, abusar).
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 禮有來學，無往教, "pelos ritos, o aluno vem aprender; o mestre não vai ensinar".
+* **崔覲** (via [[Zhouyi Jijie]], 卷2): 瀆，古黷字也, "瀆 é a forma antiga de 黷" (sujar, abusar).
 * **王弼** ([[Zhouyi Zhengyi]]): o 筮 serve para "decidir a dúvida"; se a resposta muda a cada vez, não se sabe o que seguir: por isso só a primeira consulta tem resposta; perguntar de novo é sujar.

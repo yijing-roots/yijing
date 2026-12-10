@@ -11,4 +11,5 @@ title: Hex40 - contexto
 ## Comentários antigos
 * [[Jingdian Shiwen]]: o 序卦: 解 é 緩, "afrouxar". No 彖 (甲坼): o 說文: 坼 é 裂, "rachar" (a casca das sementes); **馬融** e **陸績** escrevem 宅 e o explicam como 根, "raiz".
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 夙，早也, "cedo": o sol (離) nasce sobre 甲 (o leste).
-* **王弼** ([[Zhouyi Zhengyi]]): o sudoeste é a multidão; quem desfaz a dificuldade, se não há mais dificuldade, volta ao meio; se ainda há, ir depressa é a sorte. **褚氏** (via 孔穎達): é um aviso contra os que "buscam mérito sem que haja nada" e os que "esperam a derrota para socorrer".
+* **王弼** ([[Zhouyi Zhengyi]]): o sudoeste é a multidão; quem desfaz a dificuldade, se não há mais dificuldade, volta ao meio; se ainda há, daí o 夙吉.
+* **褚氏** (via 孔穎達): é um aviso contra os que "buscam mérito sem que haja nada" e os que "esperam a derrota para socorrer".

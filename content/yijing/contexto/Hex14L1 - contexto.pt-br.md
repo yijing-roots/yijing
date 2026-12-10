@@ -5,4 +5,4 @@ title: Hex14L1 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 害 é a linha 4 (fogo, "gente má"); 匪，非也; 艱，難, "dificuldade".
-* **王弼** ([[Zhouyi Zhengyi]]): no começo da abundância, quem está cheio sem transbordar se guarda; seguindo adiante, o dano viria: só com dificuldade (cuidado) não há falta.
+* **王弼** ([[Zhouyi Zhengyi]]): no começo da abundância, quem está cheio sem transbordar se guarda; seguindo adiante, o dano viria: daí o 艱則无咎.

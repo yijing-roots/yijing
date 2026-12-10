@@ -16,4 +16,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **干寶** (via [[Zhouyi Jijie]], 卷2): o yin encarna a docilidade, o súdito guarda a brandura; vê 周公, que regeu de frente para o sul e depois devolveu o governo ao rei: 利永貞.
-* **王弼** ([[Zhouyi Zhengyi]]): o proveito do 用六 está em "ser reto para sempre".
+* **王弼** ([[Zhouyi Zhengyi]]): o proveito do 用六 está no 永貞.

@@ -1,0 +1,7 @@
+===== 嗑  a:0  b:0  c:1  d:1  x:0
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [則嗑] x1
+     莊子 天地 #0: 皇則嗑然而笑  ‖ 大聲不入於里耳，折楊、皇則嗑然而笑，是故高言不止於衆人之心。
+-- d Han (206 AEC - 220 EC): 1 occurrences, 1 clusters
+  [噬嗑] x1
+     潛夫論 卷四 #0: 噬嗑之卦  ‖ 噬嗑之卦，下動上明，其象曰：「先王以明罰敕法。

@@ -1,0 +1,7 @@
+===== 姤  a:0  b:1  c:1  d:0  x:0
+-- b Primaveras e Outonos (770-c. 450 AEC): 1 occurrences, 1 clusters
+  [姤] x1
+     春秋左氏傳 昭公 29 (513 AEC) #0: 姤  ‖ 不然，《周易》有之，在《乾》之《姤》，曰：『潛龍勿用。
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [夷姤] x1
+     管子? 第58篇地員 #0: 其人夷姤  ‖ 其泉黃白，其人夷姤。

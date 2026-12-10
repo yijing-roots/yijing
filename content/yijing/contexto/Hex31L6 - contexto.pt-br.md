@@ -9,5 +9,7 @@ title: Hex31L6 - contexto
     * 維南有箕，載翕其舌 ([[Shijing]], 小雅 大東): "no sul está a constelação da Peneira, que recolhe a sua língua".
 
 ## Comentários antigos
-* **馬融** (via [[Zhouyi Zhengyi]] e [[Jingdian Shiwen]]): 輔，上頷也, "o maxilar de cima"; **虞翻** (via [[Zhouyi Jijie]], 卷7, e [[Jingdian Shiwen]]): 耳目之間稱輔頰, "entre a orelha e o olho é o 輔頰" (ele escreve 䩉); **孟喜** escreve 俠 por 頰.
-* **王弼** ([[Zhouyi Zhengyi]]): a comoção chega à ponta: "fica só na boca e na língua, nas palavras". No 象 (滕口說), **鄭玄** (via [[Jingdian Shiwen]]) lê 滕 como 送, "mandar", e **虞翻** escreve 媵.
+* **馬融** (via [[Zhouyi Zhengyi]] e [[Jingdian Shiwen]]): 輔，上頷也, "o maxilar de cima".
+* **虞翻** (via [[Zhouyi Jijie]], 卷7, e [[Jingdian Shiwen]]): 耳目之間稱輔頰, "entre a orelha e o olho é o 輔頰" (ele escreve 䩉); **孟喜** escreve 俠 por 頰.
+* **王弼** ([[Zhouyi Zhengyi]]): a comoção chega à ponta: "fica só na boca e na língua, nas palavras".
+* [[Jingdian Shiwen]]: no 象 (滕口說), **鄭玄** lê 滕 como 送, "mandar", e **虞翻** escreve 媵.

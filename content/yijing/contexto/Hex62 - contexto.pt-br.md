@@ -14,5 +14,5 @@ title: Hex62 - contexto
 
 ## Comentários antigos
 * **褚仲都** (via **孔穎達**, [[Zhouyi Zhengyi]]): o 小過 é "os pequenos com um pouco de erro, e o 君子 que faz um excesso de rigor para corrigi-los", "como o casaco de pele de raposa de 晏子" (que ele usou trinta anos, por economia); **孔穎達** critica quem lê 過 como "culpa".
-* **虞翻** (via [[Zhouyi Jijie]], 卷12): o 離 é a ave que voa, o 震 o som, o 艮 o parar: "a ave voa e o som fica"; e diz que é "um erro" ver na forma do hexagrama (dois yang dentro, quatro yin fora) uma ave de asas abertas; o pilão e o almofariz (do 繫辭) "foram tirados daqui".
-* **王弼** ([[Zhouyi Zhengyi]]): "a ave que voa deixa o seu canto, triste, procurando onde pousar": subir não tem para onde; descer, acha paz.
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): o 離 é a ave que voa, o 震 o som, o 艮 o parar: daí o 飛鳥遺之音; e diz que é "um erro" ver na forma do hexagrama (dois yang dentro, quatro yin fora) uma ave de asas abertas; o pilão e o almofariz (do 繫辭) "foram tirados daqui".
+* **王弼** ([[Zhouyi Zhengyi]]): o canto que a ave deixa é triste, de quem procura onde pousar: daí o 不宜上，宜下.

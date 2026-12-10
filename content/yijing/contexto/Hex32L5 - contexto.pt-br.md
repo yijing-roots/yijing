@@ -17,4 +17,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): a mulher é a linha 1 (巽): "fica com um só até o fim"; o 夫子 é o 震, filho do 乾, marido do 巽.
-* **王弼** ([[Zhouyi Zhengyi]]): no lugar do senhor, não sabe "decidir o justo" (制義): só segue quem canta primeiro (o par, linha 2); isso é sorte para a mulher e desgraça para o marido.
+* **王弼** ([[Zhouyi Zhengyi]]): no lugar do senhor, não sabe "decidir o justo" (制義): só segue quem canta primeiro (o par, linha 2); daí o 婦人吉，夫子凶.

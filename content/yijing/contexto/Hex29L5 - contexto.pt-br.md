@@ -12,4 +12,4 @@ title: Hex29L5 - contexto
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 盈，溢也, "transbordar"; o texto dele tem 禔: 禔，安也, "tranquilo".
 * [[Jingdian Shiwen]]: **鄭玄**: 祗 deve ser 坻, "pequena colina, ilhota"; **京房** escreve 禔 (como o 說文), "tranquilo".
-* **王弼** ([[Zhouyi Zhengyi]]): 祗，辭也, "palavra vazia"; o senhor do perigo sem ajuda não consegue encher o buraco: só quando tudo estiver plano não há falta.
+* **王弼** ([[Zhouyi Zhengyi]]): 祗，辭也, "palavra vazia"; o senhor do perigo sem ajuda não consegue encher o buraco: só quando tudo se aplanar (既平) não há 咎.

@@ -10,7 +10,8 @@ title: Hex53L4 - contexto
     * 溫溫恭人，如集于木 ([[Shijing]], 小雅 小宛): "o homem manso e respeitoso, como (o pássaro) pousado na árvore" (com medo de cair).
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷11): 桷，椽也。方者謂之桷, "a vara do telhado; a quadrada se chama 桷": madeira pequena (艮) presa à comprida (巽), amarrada com corda. [[Jingdian Shiwen]]: **翟玄**: 方曰桷; **馬融** e **陸績**: 榱; o 說文: "em 秦 se diz 榱, nos Zhou 椽, em 齊 e 魯 桷".
+* **虞翻** (via [[Zhouyi Jijie]], 卷11): 桷，椽也。方者謂之桷, "a vara do telhado; a quadrada se chama 桷": madeira pequena (艮) presa à comprida (巽), amarrada com corda.
+* [[Jingdian Shiwen]]: **翟玄**: 方曰桷; **馬融** e **陸績**: 榱; o 說文: "em 秦 se diz 榱, nos Zhou 椽, em 齊 e 魯 桷".
 * **王弼** ([[Zhouyi Zhengyi]]): "a ave que vai à árvore está no lugar certo"; achar a vara é "achar um poleiro seguro".
 
 ## Leituras

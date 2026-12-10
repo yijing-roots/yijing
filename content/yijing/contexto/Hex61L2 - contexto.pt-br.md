@@ -25,4 +25,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 靡，共也, "partilhar"; o 震 é cantar, o 離 a garça; o 坎 é a sombra e a noite: "a garça conhece a meia-noite" (canta à meia-noite); o 離 é a taça (爵), "a taça é a posição".
 * [[Jingdian Shiwen]]: 靡 é 散, "espalhar" (assim **干寶**); o 韓詩: 共, "partilhar" (assim **孟喜**); **陸績** escreve 䌕, **京房** 劘. 好: **孟喜**: 好 é 小, "pequeno".
-* **王弼** ([[Zhouyi Zhengyi]]): embaixo de dois yin, mas no meio, "segue a sua verdade": "a sinceridade ao extremo, mesmo no escuro, recebe resposta"; não guarda o poder para si: "eu tenho uma boa taça e a reparto com as coisas".
+* **王弼** ([[Zhouyi Zhengyi]]): embaixo de dois yin, mas no meio, "segue a sua verdade": "a sinceridade ao extremo, mesmo no escuro, recebe resposta"; não guarda o poder para si: daí o 我有好爵，吾與爾靡之.

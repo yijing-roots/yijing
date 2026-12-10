@@ -11,4 +11,4 @@ title: Hex63L6 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): o 乾 é a cabeça, dentro do 坎 (a água).
-* **王弼** ([[Zhouyi Zhengyi]]): no extremo, o 既濟 se esgota e vira 未濟: "a cabeça é a primeira a entrar"; a ponto de afundar.
+* **王弼** ([[Zhouyi Zhengyi]]): no extremo, o 既濟 se esgota e vira 未濟: daí o 濡其首; a ponto de afundar.

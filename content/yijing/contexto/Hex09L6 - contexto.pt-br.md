@@ -9,7 +9,8 @@ title: Hex09L6 - contexto
 * **月幾望**: ver [[月幾望]].
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷3): 既，已也, "já"; 坎 é a chuva e o carro (載, "carregar"); 幾，近也, "quase": a lua (坎) e o sol (離) se olham de frente, como em 歸妹 e 中孚 (ver [[月幾望]]). **子夏傳** (via [[Jingdian Shiwen]]) escreve 近 por 幾.
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 既，已也, "já"; 坎 é a chuva e o carro (載, "carregar"); 幾，近也, "quase": a lua (坎) e o sol (離) se olham de frente, como em 歸妹 e 中孚 (ver [[月幾望]]).
+* **子夏傳** (via [[Jingdian Shiwen]]): escreve 近 por 幾.
 * O texto do [[Zhouyi Jijie]] tem 尚得載; o de **王弼** ([[Zhouyi Zhengyi]]), 尚德載: "estima a virtude", o yin que acumulou a ponto de reter o forte; mas "a mulher que domina o marido, mesmo reta, está perto do perigo"; a lua quase cheia é o yin no auge.
 
 ## Leituras

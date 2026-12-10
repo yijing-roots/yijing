@@ -10,4 +10,4 @@ title: Hex41L4 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 坎 é a doença; o yang na linha 5 se chama alegria.
-* **王弼** ([[Zhouyi Zhengyi]]): branda, recebe o firme (o seu par, linha 1): diminui a sua doença; "como deixar a doença durar?": depressa, há alegria.
+* **王弼** ([[Zhouyi Zhengyi]]): branda, recebe o firme (o seu par, linha 1): diminui a sua doença; "como deixar a doença durar?": daí o 遄有喜.

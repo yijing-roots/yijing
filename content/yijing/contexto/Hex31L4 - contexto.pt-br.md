@@ -17,6 +17,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 童童往來 mostra "a bondade (仁) que não alcança".
 
 ## Comentários antigos
-* **馬融** (via [[Jingdian Shiwen]]): 憧憧 é "o jeito de andar"; **王肅**: "ir e vir sem parar"; o 廣雅: "ir e vir"; **劉**: "a intenção ainda não firme"; **京房** escreve 𢝆, "lento" (字林).
+* [[Jingdian Shiwen]]: **馬融**: 憧憧 é "o jeito de andar"; **王肅**: "ir e vir sem parar"; o 廣雅: "ir e vir"; **劉**: "a intenção ainda não firme"; **京房** escreve 𢝆, "lento" (字林).
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 憧憧，懷思慮也, "trazer pensamentos e cuidados"; 坎 é o coração, o pensar.
 * **王弼** ([[Zhouyi Zhengyi]]): acima da coxa, no meio do corpo: é onde "o coração e o espírito começam a sentir"; ainda não chegou a "não pensar", e por isso vai e vem.

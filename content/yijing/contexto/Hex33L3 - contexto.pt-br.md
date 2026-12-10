@@ -12,4 +12,4 @@ title: Hex33L3 - contexto
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 厲，危也; 坎 é a doença; 坤 é o servo, 兌 a concubina.
 * [[Jingdian Shiwen]]: **鄭玄**: 憊 (no 象) é 困, "esgotado".
-* **王弼** ([[Zhouyi Zhengyi]]): o yang ao lado de uma yin, devia fugir e fica preso: não se afasta do mal; preso ao seu lugar, serve para "criar servos e concubinas", não para coisas grandes.
+* **王弼** ([[Zhouyi Zhengyi]]): o yang ao lado de uma yin, devia fugir e fica preso: não se afasta do mal; preso ao seu lugar, serve para o 畜臣妾, não para coisas grandes.

@@ -10,4 +10,5 @@ title: Hex34L6 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 遂，進也, "avançar"; 巽 é avançar e recuar; 坎 é a dificuldade.
-* **王弼** ([[Zhouyi Zhengyi]]): tem par na linha 3: não pode recuar; teme os fortes que crescem: não pode avançar; hesita; se fixar a sua parte, as preocupações somem. [[Jingdian Shiwen]]: no 象 (不詳), 詳 é "examinar"; **鄭玄** e **王肅** escrevem 祥, "bom".
+* **王弼** ([[Zhouyi Zhengyi]]): tem par na linha 3: não pode recuar; teme os fortes que crescem: não pode avançar; hesita; se fixar a sua parte, as preocupações somem.
+* [[Jingdian Shiwen]]: no 象 (不詳), 詳 é "examinar"; **鄭玄** e **王肅** escrevem 祥, "bom".

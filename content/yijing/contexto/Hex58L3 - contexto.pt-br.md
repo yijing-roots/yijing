@@ -5,4 +5,4 @@ title: Hex58L3 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): vem do hexagrama 大壯, fora do lugar.
-* **王弼** ([[Zhouyi Zhengyi]]): fraca, fora do lugar, "vem procurar a alegria": quem busca a alegria sem retidão é "torto e bajulador".
+* **王弼** ([[Zhouyi Zhengyi]]): fraca, fora do lugar: daí o 來兌: quem busca a alegria sem retidão é "torto e bajulador".

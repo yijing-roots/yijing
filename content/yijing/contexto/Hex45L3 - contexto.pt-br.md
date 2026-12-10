@@ -12,4 +12,4 @@ title: Hex45L3 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷9): 坤 é o juntar, 巽 o grito (嗟).
-* **王弼** ([[Zhouyi Zhengyi]]): junta-se à 4, ambas fora do lugar: "a reunião torta faz nascer males"; melhor ir à 6, que também está só; mas duas yin juntas valem menos que um yin e um yang: por isso o pequeno pesar.
+* **王弼** ([[Zhouyi Zhengyi]]): junta-se à 4, ambas fora do lugar: "a reunião torta faz nascer males"; melhor ir à 6, que também está só; mas duas yin juntas valem menos que um yin e um yang: daí o 小吝.

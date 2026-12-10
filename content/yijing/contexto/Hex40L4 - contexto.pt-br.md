@@ -11,4 +11,4 @@ title: Hex40L4 - contexto
 ## Comentários antigos
 * [[Jingdian Shiwen]]: **陸績**: 拇 é "o dedão do pé"; **王肅**: "o polegar da mão"; **荀爽** escreve 母 (assim também o texto do [[Zhouyi Jijie]]).
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 艮 é o dedo, 坤 a mãe; 兌 o amigo, 坎 a confiança.
-* **王弼** ([[Zhouyi Zhengyi]]): fora do lugar, ao lado da linha 3, que se prende a ele como um dedo; prendendo-se a ela perde o seu par (a 1): desatando o dedo, os amigos vêm e confiam.
+* **王弼** ([[Zhouyi Zhengyi]]): fora do lugar, ao lado da linha 3, que se prende a ele como um dedo; prendendo-se a ela perde o seu par (a 1): desatar-se dela é o 解而拇, e então vêm os amigos (朋至斯孚).

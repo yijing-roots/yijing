@@ -4,7 +4,7 @@ title: Hex32L6 - contexto
 [[Hex32L6]]
 
 ## Comentários antigos
-* **馬融** (via [[Jingdian Shiwen]]): 振 é 動, "mexer"; **鄭玄**: 搖落, "sacudir e cair"; **張璠** escreve 震, como o [[Zhouyi Jijie]].
+* [[Jingdian Shiwen]]: **馬融**: 振 é 動, "mexer"; **鄭玄**: 搖落, "sacudir e cair"; **張璠** escreve 震, como o [[Zhouyi Jijie]].
 * **王弼** ([[Zhouyi Zhengyi]]): "a quietude é senhora da agitação": no alto, no extremo do movimento, fazer do agitar a sua constância não dá em nada.
 
 ## Leituras

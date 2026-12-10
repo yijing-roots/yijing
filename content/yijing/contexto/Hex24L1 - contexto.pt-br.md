@@ -15,5 +15,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 祗 é palavra vazia (辭), assim também **馬融**; **韓康伯**: 大, "grande"; **鄭玄**: 病, "doença"; **王肅** escreve 禔, e **陸績** explica 禔 como 安, "tranquilo"; o **九家易** escreve 㩼.
-* **崔覲** (via [[Zhouyi Jijie]], 卷6): do 坤 volta-se ao 震 mudando esta linha: "não longe, volta".
+* **崔覲** (via [[Zhouyi Jijie]], 卷6): do 坤 volta-se ao 震 mudando esta linha: daí o 不遠復.
 * **王弼** ([[Zhouyi Zhengyi]]): quem não volta depressa se perde; voltar logo, "perto do arrependimento, volta atrás": assim os males ficam longe.

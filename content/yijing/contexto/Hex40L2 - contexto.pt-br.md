@@ -9,5 +9,5 @@ title: Hex40L2 - contexto
 * **黃**: ver [[Hex02L5 - contexto]].
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷8): 田，獵也, "caçar"; 艮 é a raposa, 坎 o arco, 離 a flecha amarela que atravessa a raposa; da linha 2 à 5 passam três linhas: "três raposas".
+* **虞翻** (via [[Zhouyi Jijie]], 卷8): 田，獵也, "caçar"; 艮 é a raposa, 坎 o arco, 離 a flecha amarela que atravessa a raposa; da linha 2 à 5 passam três linhas: daí o 三狐.
 * **王弼** ([[Zhouyi Zhengyi]]): 狐者，隱伏之物也, "a raposa é bicho que se esconde": no meio do perigo, conhece o perigo e pega o escondido; 黃，理中之稱也。矢，直也, "o amarelo é o nome do meio; a flecha, do reto".
