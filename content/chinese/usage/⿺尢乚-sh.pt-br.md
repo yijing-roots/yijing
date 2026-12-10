@@ -61,6 +61,7 @@ Segundo o [[Shangbo Jishi III]], p.96-97 do livro (p.100-101 do PDF), sobre o [[
 * No [[Hex43L4]] (喪羊悔亡; o texto recebido tem 牽羊, "puxar o carneiro"), p.109-110 do livro (p.113-114 do PDF): os editores leem 喪. 李學勤 (2004-01): 喪羊 veio por engano do 喪羊于易 do [[Hex34L5]]. 黃錫全 (2004-04-29; 2006-01): 喪羊悔亡 = "o carneiro fugiu, o arrependimento não adianta". 劉大鈞 (2004-06): 牽 do texto recebido = o carneiro levado por outro. 范常喜 (2006-03-14): é 喪 abreviado; o caractere de Mawangdui é 桑, lido 喪; o 牽 recebido veio de alguém que leu 桑 como 牽. 李零 (2006-04): 牽 seria erro por 喪; os organizadores concordam. 何琳儀 (2007-11): lido 亡羊, como 牽羊. 禤健聰 (2009-08): forma simples de 喪. 陳龍東 (2011-05): 亡 e 桑 dão os dois o som.
 
 * No julgamento do [[Hex48]] (无喪无得), p.118-120 do livro (p.122-124 do PDF): os editores transcrevem 亾 (Mawangdui 亡, o texto recebido 喪). 李零 (2006-04): é 喪 abreviado. 陳龍東 (2011-05): 亡 e 桑 abreviado dão os dois o som; o 屮 em cima de 亡 é 桑 abreviado e deformado. 陳樹 (2015-12-15): de 又 e de 亡 (亾), "perder". Os organizadores: o mesmo caractere aparece na tira 53; é 喪 abreviado.
+* [[Li Xueqin 2006]] (p.287, lido na imagem da página): no [[Hex43L4]], o texto recebido e a seda têm 牽羊, e as tiras 「喪羊」, lido como erro: 「這可能是因大壯六五喪羊于易而誤」 — "talvez um erro trazido do 喪羊于易 do [[Hex34L5]]".
 
 ## Interpretações
 * (李零, 李守奎 e outros, os organizadores do [[Shangbo Jishi III]]) 喪 abreviado: a amoreira (桑) sobre 亡.

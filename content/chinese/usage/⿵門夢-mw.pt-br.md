@@ -48,9 +48,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve o que parece a mesma forma (a impressão é pequena) \[p.12 do PDF].
 * [[Hou Naifeng 2009]] (pp.330-331): imprime uma forma com 門 por fora (a impressão é pequena demais para ver o interior). Cita 黃人二 (2005): o caractere tem 門 como som (rima 文部, como 昏), e 厚 / 媾 têm o mesmo som; 「古娶必以夜，故曰昏」 ("antigamente se casava à noite, por isso 'anoitecer'").
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
+* [[Li Xueqin 2006]] (p.286, lido na imagem da página): onde o texto recebido tem 匪寇婚媾 e Xangai 昏, o caractere da seda, 「从門从夢」, 「現可證明係閽字誤寫」 — "agora se pode provar que é 閽 mal escrito" (閽, com 門 e 昏, empréstimo para 婚).
 
 ## Interpretações
 * (Jicheng) Usado por 婚.
 * *(Observação nossa, a verificar)* Não está claro qual parte dá o som: 門 é o fonético de 聞 e 問, de som próximo a 昏/婚, e 夢 também pode ser. O [[CUHK Lexis]] diz que, desde Zhou do Oeste, 婚 é escrito com 聞 (que tem 門), o que apoia 門 como a parte do som.
 * 昏 é o crepúsculo: o casamento antigo era feito ao entardecer (o comentário de 鄭玄 ao 《儀禮·士昏禮》, citado pelos editores do [[Shangbo III]] na nota do mesmo verso, p.186 do PDF: "o casamento do oficial tem o crepúsculo como hora marcada", 士娶妻之禮，以昏為期).
 * *(Interpretação nossa, a verificar)* O desenho do manuscrito junta a porta e o sonho, a hora em que se fecha a porta e se vai dormir: o crepúsculo do casamento visto de dentro da casa. No [[Hex38L6]], quem chega à porta ao entardecer parece um ladrão, mas é o cortejo da noiva.
+* ([[Li Xueqin 2006]]) O 夢 é um 昏 mal copiado dentro de 門: a seda queria escrever 閽, pelo som de 婚.

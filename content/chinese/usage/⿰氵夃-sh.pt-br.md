@@ -61,6 +61,7 @@ Segundo o [[Shangbo Jishi III]], p.40-42 do livro (p.44-46 do PDF):
 * 侯乃峰 (2006-11-29; 2009-01): concorda com 季旭昇; 夃 e 古 têm o mesmo som. Num livro de 2019 (《戰國楚簡文字研究二題》), acha que o caractere tem 盈 abreviado dando o som.
 * 趙平安 (2007-01-23): 夃, nos ossos oraculares, é a forma original de 股 ("coxa"), um caractere que aponta a perna; depois se acrescentou 月 (肉), e por fim veio a forma com som. 季旭昇 (2009-02; 2010-10) passa a seguir 趙平安: a esquerda é 夃 (a forma original de 股), e o caractere é 水 com 夃 dando o som, lido 盈.
 * Os organizadores do [[Shangbo Jishi III]]: aceitam a explicação de 趙平安 para 夃.
+* [[Li Xueqin 2006]] (p.287, lido na imagem da página): lê o caractere das tiras como 海, como a impressão dos editores, e o tem por um erro de forma por 滿: 「盈、滿同義，古書常常互用」 — "盈 e 滿 têm o mesmo sentido e se trocam muito nos textos antigos". Não discute a forma (o 夃 que vemos na foto).
 
 ## Interpretações
 * (Editores) 海, "o mar": a confiança tão grande quanto o mar, que acolhe tudo.

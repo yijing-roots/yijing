@@ -77,6 +77,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Hou Naifeng 2009]] (pp.279-281): transcreve 股 (欽亓股). Cita 何琳儀 (2006): 股 seria um erro de forma por 服 (文字編 pp.160, 359). No 案: a leitura de 廖名春 (股 = 脫) é forçada; 服 é possível pela forma, mas 欽其服 quase não faz sentido; a de 張立文 (股 = corrupção de 脢) é 「極有可能」 ("muito provável"); 趙平安 (〈關於夃的形義來源〉, 簡帛網, 2007-01-23): 夃 é o 股 original, e o ⿰氵夃 de Chu do [[Hex08L1]] mostra que 股 podia confundir-se com 脢.
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 * [[Wang Guiyuan 1999]] (pp.148, 161, 223): formas de 服, 殳 e 股 em quatro outros textos de seda de Mawangdui (acima). Na p.40, o livro dá um exemplo de como as partes parecidas se juntavam nessa escrita: 叟, parecido com 殳, foi reescrito como 殳, e as duas partes ficaram iguais.
+* [[Li Xueqin 2006]] (p.288, lido na imagem da página): entre os lugares em que as duas cópias são piores que o texto recebido: o recebido tem 咸其脢; Xangai 咸其拇, que repete o 初六 do mesmo hexagrama; a seda 咸其股, que repete o 九三. Ele lê 股, como os editores, e o explica como repetição de outra linha; não discute a forma (o 服 que vemos na foto).
 
 ## Interpretações
 * (張政烺) Erro do copista: a seda deveria ter 脢.

@@ -51,6 +51,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Os organizadores: na ordem 2-3, 3-4, 4-5, dois números vizinhos querem dizer "uns poucos", não uma multiplicação. Preferem ler 四 como erro por 百, com 林志鵬.
 * [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
     * Segue o texto recebido e Mawangdui (三百戶, "trezentas famílias") contra a leitura 四 dos editores, citando o 論語 (公冶長: "十室之邑", "uma cidade de dez casas") e o 穀梁傳 (莊公九年).
+* [[Li Xueqin 2006]] (p.287, lido na imagem da página): 三四戶 「好像是疑似之辭」, "parece uma expressão de dúvida (três ou quatro)"; mas, olhando bem, o 四 não é escrito com quatro traços empilhados, e sim como 四: 「實係百字形誤」, "é na verdade um erro de forma por 百".
 
 ## Interpretações
 * (季旭昇) 三四戶 = doze famílias, uma aldeia pequena. (Os organizadores do [[Shangbo Jishi III]], 李學勤, 廖名春, [[Lin Zhipeng 2007]]) 四 é erro por 百: trezentas famílias. (侯乃峰) As duas leituras podem coexistir.

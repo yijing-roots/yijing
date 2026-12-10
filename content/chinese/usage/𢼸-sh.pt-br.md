@@ -50,6 +50,7 @@ Segundo o [[Shangbo Jishi III]], p.78-79 do livro (p.82-83 do PDF), sobre o [[He
 * 李零 (2006-04): 攴 com 耑 dando o som, deformado.
 * [[Lin Zhipeng 2007]] (2007-10-30; 2009-02): 歂 = 揣; no sul de 閩 ainda se chama a minhoca 揣抗: o 朵頤 imita as bochechas que se mexem como um verme ao falar: "deixas a tartaruga e ficas olhando a minha boca que fala".
 * 張峰 (2012-06): o 耑 do caractere foi escrito errado como 岂.
+* [[Li Xueqin 2006]] (p.287, lido na imagem da página): 𢼸 「其實是一個錯字，本來應从耑聲，與短聲是一致的」 — "é na verdade um caractere errado; devia ter 耑 como som, o que concorda com o 短 da seda" (Mawangdui: 扌 com 短). Como 張峰, vê aqui um 耑 mal escrito.
 
 ## Interpretações
 * (廖名春, 陳偉, 林志鵬) 歂 / 揣, "mexer (as bochechas)".

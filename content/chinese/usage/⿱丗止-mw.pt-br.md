@@ -53,6 +53,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Zhang Zhenglang]], 《六十四卦》校勘記 (sobre o [[Hex48L3]]; p.76 do livro; escrita à mão; nossa leitura): "⿱丗止，王弼本作渫。⿱丗止从止，世聲，即迣之異體" — "o texto de 王弼 tem 渫. O caractere tem 止 (o pé) e o som de 世: é uma variante de 迣 (com 辶, 'andar', no lugar de 止)". Daí a leitura 渫 pelo som.
 * [[Hou Naifeng 2009]] (p.393): transcreve a mesma forma (井⿱丗止不食); não a comenta.
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
+* [[Li Xueqin 2006]] (p.287, lido na imagem da página): o segundo caractere de 井渫不食 é, na seda, 世 sobre 止, 「系通假字」, "um empréstimo" (pelo som de 渫). As tiras de Xangai têm 朻, que ele lê 收 (como no 井收 do 上六), 「文理不通，顯然有誤」: um erro trazido do 上六.
 
 ## Interpretações
 * (張政烺) Variante de 迣 (止 por 辶, com 世 dando o som), usada por 渫.

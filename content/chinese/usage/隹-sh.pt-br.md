@@ -28,6 +28,9 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] estava fora do ar (2026-12-10).
     * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/隹-365_10_0-wbg.png) — [[Zi Tools]] 365_10_0.
 * Nos textos antigos 隹 é muito usado pela palavra 唯 / 惟 ("só; que"), sem o 口 (citado de memória, a conferir).
 
+### Na literatura
+* [[Li Xueqin 2006]] (p.288, lido na imagem da página): no [[Hex48L2]], onde o texto recebido tem 甕敝漏, Xangai tem 隹 e a seda 唯: 「應該都是殘字致誤，只有今本與井卦本義貼切」 — "os dois devem ser erros vindos de um caractere danificado; só o texto recebido combina com o sentido do hexagrama 井". Entre os lugares em que as duas cópias são piores que o texto recebido.
+
 ## Interpretações
 * Os editores leem 唯, como Mawangdui.
 * (interpretação nossa) Também se pode ler o pássaro como pássaro: no poço do [[Hex48L2]] já há o peixe (鮒, ou o animal de [[⿰豕丰-sh]]); o pássaro seria mais um bicho junto da água.

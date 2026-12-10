@@ -47,6 +47,7 @@ Segundo o [[Shangbo Duben III]], pp.80-81:
 * 陳惠玲: no [[Hex33L2]], 飾 não faz sentido; lê 執 pelo som (弋 e 執 têm sons vizinhos, "旁轉"; exemplos de rima no 詩經 e no [[Hex48L3]]). Contra 徐在國, acha que o 執 do texto recebido está certo: 執 (nos ossos e bronzes, prender um prisioneiro pelas mãos) quer dizer "amarrar"; 埶 (plantar) faz menos sentido aqui.
 * 季旭昇 (nota na mesma página): o caractere tem mesmo 弋. Nas tiras de Chu, 弋 e 戈 quase sempre se distinguem: quando parecem iguais, o traço longo de 弋 é escrito da esquerda para a direita, e o de 戈 da direita para a esquerda.
 * 季旭昇 lê o 共 de Mawangdui como 拲 ("as duas mãos presas juntas", 說文), que tem o mesmo sentido de 執.
+* [[Li Xueqin 2006]] (p.287, lido na imagem da página): o texto recebido tem 執之用黃牛之革, a seda 共, e ele imprime o caractere das tiras com 王 à esquerda e, à direita, o que na impressão parece 戈 (não o 弋 que lemos na foto). Supõe que o original fosse 巩 ("amarrar"): a seda o escreveu 共 pelo som, e as tiras teriam um caractere a ler 攻, escrito com um erro de forma (「簡本應為[este caractere]（攻）而有形誤」).
 
 ## Interpretações
 * (Editores, 張新俊) 執, "prender".
