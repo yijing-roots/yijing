@@ -139,3 +139,11 @@
 離: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
 羅: {jiaguwen: all, jinwen: [], chuwenzi: [0, 1], qinwenzi: [0]}
 咸: {jiaguwen: [0, 1, 3, 6, 13, 17], jinwen: [0, 2, 5, 6, 9, 11, 14, 17, 22], chuwenzi: [0, 1], qinwenzi: [0]}
+遯: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+豚: {jiaguwen: [0, 2, 4, 6, 8], jinwen: all, chuwenzi: [], qinwenzi: [0]}
+壯: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: [0]}
+爿: {jiaguwen: [0, 1, 2, 3], jinwen: [], chuwenzi: [], qinwenzi: []}
+夷: {jiaguwen: all, jinwen: all, chuwenzi: [0, 1], qinwenzi: [0]}
+睽: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+蹇: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+寒: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: [0]}

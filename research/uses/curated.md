@@ -790,3 +790,35 @@ a: {周邦咸喜 @詩 大雅 崧高}: "todo o país de 周 se alegra"; {萬邦�
 b: {窕則不咸 @左 昭公 21}: sobre a música: "(o som) fino demais não enche (tudo)".
 c: {咸池、九韶之樂 @莊 至樂}: 咸池, o nome de uma música antiga (de 黃帝); {極則復反，莫不咸當 @呂 卷五}: "chegando ao extremo, volta: tudo é como deve ser".
 d: {軒轅，咸池 @淮 天文訓}: 咸池, também o nome de uma constelação.
+
+## 遯
+a: {昊天上帝，寧俾我遯 @詩 大雅 雲漢}: na seca: "Céu imenso, Senhor do Alto, deixarás que eu fuja?".
+c: {藏小大有宜，猶有所遯 @莊 大宗師}: "guardar o pequeno no grande, como convém: ainda assim algo escapa (遯)".
+d: {審於形者，不可遯以狀 @淮 脩務訓}: "a quem examina a forma não se escapa com a aparência".
+
+## 壯
+a: {方叔元老，克壯其猶 @詩 小雅 采芑}: "方叔, o grande ancião, soube fortalecer os seus planos".
+b: {臣之壯也，猶不如人 @左 僖公 30}: "quando eu estava na força da idade, já não era como os outros" (o velho 燭之武, chamado a servir).
+c: {凶年饑歲，君之民老弱轉乎溝壑，壯者散而之四方者 @孟 梁惠王下}: "nos anos de fome, os velhos e fracos rolam nas valas, os fortes se dispersam pelas quatro direções".
+d: {壯士之氣 @淮 墜形訓}: "o sopro (a força) do homem forte".
+
+## 晉
+b: {晉侯、齊師、宋師、秦師及楚人戰于城濮 @左 僖公 28}: quase sempre o nome do país de 晉 (aqui, a batalha de 城濮, 632 AEC).
+d: {齊桓、晉文，五霸之豪英也 @淮 氾論訓}: "o duque 桓 de 齊 e o duque 文 de 晉, os mais notáveis dos cinco hegemônicos".
+o: nos textos que temos, 晉 é quase só o país; o sentido "avançar" está nos dicionários ([[Erya]], [[Shiming]]) e nos comentários do [[Hex35]].
+
+## 夷
+a: {匪安匪遊，淮夷來求 @詩 大雅 江漢}: 淮夷, os povos do rio 淮 (os "bárbaros" do leste); {赫赫南仲，玁狁于夷 @詩 小雅 出車}: "o ilustre 南仲: os 玁狁 foram aplanados (vencidos)".
+b: {德以柔中國，刑以威四夷 @左 僖公 25}: 四夷, "os povos das quatro direções" (de fora).
+c: {伯夷，聖之清者也 @孟 萬章下}: 伯夷, o eremita que recusou servir aos 周, "o sábio puro".
+d: {夷狄之國，重譯而至 @淮 泰族訓}: "os países dos 夷 e 狄 vêm, com intérpretes de intérpretes".
+
+## 睽
+b: {歸妹之睽，猶無相也 @左 僖公 15}: na consulta do casamento da filha do duque de 晉 com o senhor de 秦 (o [[Hex54]] que muda em [[Hex38]]), o adivinho 史蘇: "o 歸妹 que vai para o 睽: (a noiva) fica sem quem a ajude".
+c: {上悖日月之明，下睽山川之精 @莊 天運}: "em cima, contraria a claridade do sol e da lua; embaixo, se afasta (睽) da essência dos montes e rios".
+d: {睽孤，見豕負塗 @漢 卷27}: o [[Hex38L6]] citado por 京房 como presságio (o porco coberto de lama).
+
+## 蹇
+b: {彼皆偃蹇 @左 哀公 6}: 偃蹇, "orgulhosos, arrogantes" (os que não se curvam).
+c: {聾盲跛蹇 @莊 達生}: "surdo, cego, coxo, manco" (蹇 = mancar).
+d: {易曰：「王臣蹇蹇，匪躬之故 @說苑 卷9}: o [[Hex39L2]] citado para elogiar o ministro que fala com franqueza ao senhor (蹇蹇, lido como 謇謇, "falar reto, sem medo").
