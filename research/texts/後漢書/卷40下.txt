@@ -1,11 +1,4 @@
-{{header2
-| title    = ../　卷四十下
-| section  = 班彪列傳　第三十下
-| previous = 班彪列傳
-| next     = 第五-{鍾}-離宋寒列傳
-| theme    = 歷史
-| type     = 史書
-| notes    = }}__TOC__
+
 
 班固下
 

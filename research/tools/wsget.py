@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Download a classic from zh.wikisource as plain text, one file per sub-page.
-usage: wsget.py [--notes] BOOK [OUTDIR] [--pages SUB...]
+usage: wsget.py [--notes|--star] BOOK [OUTDIR] [--pages SUB...]
   (e.g. wsget.py 詩經) -> research/texts/BOOK/*.txt
 Follows the [[/sub|..]] and [[BOOK/sub|..]] links of the main page (one level, or two
 when a sub-page is itself an index). Only the book name is sent to wikisource.
@@ -8,11 +8,15 @@ when a sub-page is itself an index). Only the book name is sent to wikisource.
 --notes: for the commentary editions (毛詩正義, 周禮注疏…): the templates that hold the
   text ({{yw|經}}, {{*|注}}, {{green|釋文}}, ...) are unwrapped instead of dropped; the
   commentary is put in （ ）.
+--star: the {{*|…}} template holds the text itself, not a note: kept as plain text (the 公羊傳 and
+  穀梁傳 on Wikisource put each 傳 in it, under its 經 entry; without --star only the 經 is left).
 --pages SUB...: fetch only these sub-pages of BOOK (e.g. --pages 卷一 卷五)."""
 import sys, os, re, time, urllib.parse, urllib.request
 A = sys.argv[1:]
 NOTES = '--notes' in A
 if NOTES: A.remove('--notes')
+STAR = '--star' in A
+if STAR: A.remove('--star')
 PAGES = None
 if '--pages' in A:
     i = A.index('--pages'); PAGES = A[i + 1:]; A = A[:i]
@@ -52,7 +56,7 @@ def links(t, base):
     r = []
     for m in re.finditer(r'\[\[([^\]|#]+)', t):
         l = m.group(1).strip()
-        if l.startswith('/'): l = base + l
+        if l.startswith('/'): l = base + '/' + l[1:].strip()     # [[/ 卷一]] (潛夫論)
         elif l.startswith('../'): l = base.rsplit('/', 1)[0] + l[2:]
         if l.startswith(B + '/') and l not in r: r.append(l)
     return r
@@ -67,8 +71,9 @@ def unwrap(m):
 # keep their first argument. Before 2026-12-10 they were dropped, and the 史記 lost its proper names
 # (曰若稽古帝堯 became 曰若稽古：曰 in the 尚書, {{書|易}}曰 became 曰 in the 史記).
 INLINE = {'專', '專名', '书', '書', '書名', '标', '標', 'propernoun', 'proper noun', 'pn', '另', '另2', '僻字', '僻',
-          'wavybookmark', 'wavy', '人名', '地名', '異體', '异体', '黑', 'yl', '讀', '加點', '着重', '缺字', '粗'}
+          'wavybookmark', 'wavy', '人名', '地名', '異體', '异体', '黑', 'yl', '讀', '加點', '着重', '缺字', '粗', 'pua'}
 UNKNOWN = {}
+ALT = []   # {{另|shown|一作…}}: the page shows the first; listed at the end, to check against the received text
 def conv(m):
     # -{zh:筴;zh-hans:策;zh-hant:筴}- -> the zh-hant (or first) variant; -{X}- -> X
     b = m.group(1)
@@ -79,7 +84,9 @@ COLOR = {'blue', 'red', 'green', 'deeppink', 'quote', 'color'}  # {{blue|text}},
 def inline(m):
     parts = m.group(1).split('|')
     name = parts[0].strip().lower()
+    if name in ('另', '另2') and len(parts) > 2: ALT.append(parts[1] + '|' + '|'.join(parts[2:])[:30])
     if name in INLINE and len(parts) > 1: return parts[1]
+    if STAR and name == '*' and len(parts) > 1: return '|'.join(parts[1:])
     if name in COLOR and len(parts) > 1:
         return parts[2] if name == 'color' and len(parts) > 2 else parts[1]
     if NOTES: return unwrap(m)
@@ -94,14 +101,26 @@ def clean(t):
     t = re.sub(r'<[^>]+>', '', t)
     t = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', t)
     t = re.sub(r"'''?|^=+|=+$", '', t, flags=re.M)
+    t = re.sub(r'__[A-Z]+__|\[\[|\]\]', '', t)   # __TOC__, unbalanced [[ in the source
     return t
 main = raw(B)
 todo = [B + '/' + p for p in PAGES] if PAGES else links(main, B); seen = set()
+if re.search(r'\{\{\s*(versions|disambig)', main, re.I) and not todo:
+    sys.exit(B + ': a page of editions: pass the edition, e.g. wsget.py "' + B + ' (維基文庫點校本)" research/texts/' + B)
+if not todo and not PAGES:   # a book on one page (爾雅): the main page is the text
+    open(os.path.join(OUT, B.split('/')[-1] + '.txt'), 'w').write(clean(transclude(main)))
 while todo:
     p = todo.pop(0)
     if p in seen: continue
     seen.add(p)
     t = raw(p); time.sleep(1)
+    rd = re.match(r'\s*#(?:REDIRECT|重定向)\s*\[\[([^\]|#]+)', t, re.I)
+    if rd:
+        # 呂氏春秋/卷一 -> 呂氏春秋注/孟春紀 (the text is elsewhere): fetch it; 新序/善謀/卷上 -> 新序/善謀 (a page of
+        # the book, fetched under its own name): skip
+        tgt = rd.group(1).strip()
+        if tgt in seen or tgt in todo or (tgt.startswith(B + '/') and p.startswith(tgt + '/')): continue
+        t = raw(tgt); time.sleep(1)
     sub = links(t, p)
     t = transclude(t)
     body = clean(t)
@@ -112,4 +131,5 @@ while todo:
     fn = os.path.join(OUT, p[len(B) + 1:].replace('/', '_') + '.txt')
     open(fn, 'w').write(body)
 print(B, len(os.listdir(OUT)), 'files')
+if ALT: print(f'{{{{另}}}} ({len(ALT)}, the first form kept):', ' '.join(ALT[:60]), file=sys.stderr)
 if UNKNOWN: print('templates dropped:', ' '.join(sorted(UNKNOWN)), file=sys.stderr)

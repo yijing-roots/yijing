@@ -1,11 +1,4 @@
-{{header
-| title    = ../
-| section  = 卷六
-| author   = 班固
-| previous = -{A|卷}-五
-| next     = 卷七
-| notes    
-}}
+
 
  王者不臣 == 
 

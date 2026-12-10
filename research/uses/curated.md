@@ -277,7 +277,7 @@ c: {作之君，作之師 @孟 梁惠王下}: "(o céu) fez para o povo um senho
 
 ## 屯
 b: {初，畢萬筮仕於晉，遇屯之比 @左 閔公 1}: o hexagrama, numa consulta (veja [[Citações antigas do Zhouyi]]); {夫屯，晝夜九日 @左 哀公 1}: "os soldados ficaram acampados, dia e noite, nove dias" (o cerco de 蔡).
-c: {心若縣於天地之間，慰屯 @莊 外物}: 慰屯, "angustiado, apertado" (o coração suspenso entre o céu e a terra; o sentido exato é discutido): perto do "dificuldade" do 說文; {置屯道 @墨 號令}: "postos de guarda".
+c: {心若縣於天地之間，慰暋沈屯 @莊 外物}: 沈屯, "abatido, apertado" (o coração suspenso entre o céu e a terra, angustiado e abatido; o sentido exato é discutido): perto do "dificuldade" do 說文; {置屯道 @墨 號令}: "postos de guarda".
 d: {則守屯田 @漢 卷64下}: 屯田, as colônias agrícolas dos soldados na fronteira.
 
 ## 往
@@ -611,7 +611,7 @@ c: {望于山川，徧于羣神 @書 堯典}: 望, o sacrifício "olhando de lon
 
 ## 後
 a: {允文文王，克開厥後 @詩 周頌 武}: "o rei 文, verdadeiramente culto, abriu o caminho para os que vieram depois" (os descendentes); {予曰有先後 @詩 大雅 緜}: "eu (o rei) tenho os que vão na frente e os que vão atrás" (os auxiliares); {老馬反為駒，不顧其後 @詩 小雅 角弓}: "o cavalo velho se faz de potro, sem pensar no depois".
-b: {江有汜，子歸，不我以，不我以，其後也悔 @詩 國風 江有汜}: "ela vai casar e não me leva: depois vai se arrepender" (o "depois" de um 悔, como no Zhouyi).
+b: {江有汜，之子歸，不我以，不我以，其後也悔 @詩 國風 江有汜}: "ela vai casar e não me leva: depois vai se arrepender" (o "depois" de um 悔, como no Zhouyi).
 c: {不孝有三，無後爲大 @孟 離婁上}: 無後, "não ter descendência", a maior falta para com os pais.
 d: {入先者，勇也；出後者，義也 @淮 道應訓}: "entrar primeiro é coragem, sair por último é justiça" (as virtudes do ladrão 蹠, em tom de ironia).
 
