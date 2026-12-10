@@ -1,0 +1,14 @@
+---
+title: Hex25L2 - contexto
+---
+[[Hex25L2]]
+
+## As palavras no seu tempo
+* **菑 … 畬** (o campo de um ano, o campo de três anos)
+    * 嗟嗟保介，維莫之春，亦又何求？如何新畬 ([[Shijing]], 周頌 臣工): o rei aos seus agentes: "no fim da primavera, o que mais pedir? como vão os campos novos (新畬)?".
+    * 作之屏之，其菑其翳 ([[Shijing]], 大雅 皇矣): os 周 abrem a terra: "arrancam, derrubam as árvores mortas em pé (菑) e as caídas".
+* **穫**
+    * 有洌氿泉，無浸穫薪 ([[Shijing]], 小雅 大東): "fonte fria que brota de lado, não molhes a lenha cortada (穫薪)".
+
+## Ecos
+* [[Liji]], 坊記: 易曰：『不耕穫，不菑畬，凶。』, com 凶 no fim, contra o 則利有攸往 do texto recebido (ver [[Citações antigas do Zhouyi]]).
