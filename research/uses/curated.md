@@ -1233,3 +1233,50 @@ d: {輪轉而無窮，象日月之運行 @淮 兵略訓}: "a roda gira sem fim, 
 ## 弧
 b: {歸妹睽孤，寇張之弧 @左 僖公 15}: o duque 獻 de 晉 consulta o Yi sobre o casamento da filha 伯姬 com 秦 e obtém 歸妹 que muda para 睽 ([[Hex54]] → [[Hex38]]); o adivinho 史蘇 responde em versos que trazem 睽孤 e 寇張之弧, as palavras do [[Hex38L6]] (e também 車說其輹, como no [[Hex26L2]]); {其出之也，桃弧棘矢，以除其災 @左 昭公 4}: quando se tira o gelo guardado, "com o arco de pessegueiro e as flechas de espinheiro, afastam-se as desgraças".
 c: {子生，男子設弧於門左，女子設帨於門右 @禮 內則}: "quando nasce a criança, se é menino, pendura-se um arco à esquerda da porta; se é menina, um lenço à direita".
+
+## 妾
+b: {臣妾逋逃 @書 費誓}: "os servos e as servas que fogem" (a ordem aos soldados: quem os encontrar, devolva ao dono); {男為人臣，女為人妾 @左 僖公 17}: numa adivinhação sobre um parto, "o menino será servo (臣) de outros, a menina, serva (妾)" (por isso a menina se chamou 妾); {妾不衣帛，馬不食粟 @國 魯語上}: na casa do ministro 季文子, "as 妾 não vestem seda, os cavalos não comem grão": a sobriedade.
+c: {無以妾為妻 @孟 告子下}: "não fazer da 妾 a esposa principal" (um dos juramentos dos senhores em 葵丘, 651 AEC); {以順為正者，妾婦之道也 @孟 滕文公下}: "ter a obediência por regra é o caminho das 妾 e das esposas" (孟子 diz que não é o caminho do homem grande).
+d: {萬民為臣妾 @淮 原道訓}: "ter todo o povo por servos e servas" (e nem isso bastaria para nutrir a vida).
+
+## 主
+a: {曾孫維主，酒醴維醹 @詩 大雅 行葦}: "o descendente é o anfitrião; o vinho é forte": 主, quem recebe e preside o banquete do sacrifício; {百神爾主矣 @詩 大雅 卷阿}: "dos cem espíritos tu és o anfitrião" (quem lhes faz as oferendas); {誕作民主 @書 多方}: "tornou-se senhor do povo".
+b: {民，神之主也 @左 僖公 19}: "o povo é o anfitrião (o sustento) dos espíritos"; {主人有言 @左 昭公 5}: a frase do [[Hex36L1]], citada numa consulta da milfolhas (veja [[Citações antigas do Zhouyi]]); {晉為盟主 @左 成公 3}: "o chefe da aliança".
+c: {使之主祭而百神享之 @孟 萬章上}: "fizeram-no presidir o sacrifício, e os cem espíritos o aceitaram": assim o céu aceitou o novo soberano.
+d: {為文王木主，載以車 @史 卷4}: o 木主, a tabuleta de madeira do pai morto (o rei 文), levada num carro na campanha do rei 武.
+
+## 父
+a: {古公亶父 @詩 大雅 緜}: 父 no nome de um homem respeitado (o antepassado dos Zhou); {既有肥羜，以速諸父 @詩 小雅 伐木}: 諸父, "os tios do lado do pai", convidados ao banquete; {厥父母慶 @書 酒誥}: "os pais deles se alegram".
+b: {必告父母 @詩 國風 南山}: "(para casar) é preciso avisar o pai e a mãe".
+c: {內則父子，外則君臣，人之大倫也 @孟 公孫丑下}: "dentro de casa, pai e filho; fora, senhor e servidor: são as grandes relações dos homens".
+d: {慈父之愛子，非為報也 @淮 繆稱訓}: "o pai amoroso ama o filho não para ser pago".
+
+## 母
+a: {思齊大任，文王之母 @詩 大雅 思齊}: 大任, "a mãe do rei 文"; {靡瞻匪父，靡依匪母 @詩 小雅 小弁}: "não há para quem olhar senão o pai, em quem se apoiar senão a mãe".
+b: {其母曰：盍亦求之 @左 僖公 24}: a mãe de 介之推 ("por que não pedes também?"; ele não pede, e os dois vão viver no mato).
+c: {所謂有國之母：母者，道也 @韓 解老}: "a mãe do país" (palavra do 老子): "a mãe é o caminho (道)".
+d: {西王母在流沙之瀕 @淮 墜形訓}: 西王母, "a Rainha-Mãe do Oeste", à beira das areias movediças (compare o 王母 do [[Hex35L2]]).
+
+## 史
+a: {既立之監，或佐之史 @詩 小雅 賓之初筵}: no banquete, "põe-se um vigia, e um 史 para ajudá-lo" (para registrar quem se embriaga); {矧太史友、內史友 @書 酒誥}: o 太史 e o 內史, cargos da corte.
+b: {史蘇占之 @左 僖公 15}: o 史 蘇 interpreta uma consulta da milfolhas com o Zhouyi (歸妹之睽: o [[Hex54]] mudando para o [[Hex38]]) e cita a linha [[Hex54L6]]; {祝史與焉 @左 昭公 20}: 祝史, "os que rezam e os escribas" dos ritos.
+c: {祝、史、宗人告社 @墨 迎敵祠}: "o 祝, o 史 e o 宗人 anunciam ao altar da terra" (antes da defesa da cidade).
+d: {乃命太史，次諸侯之列 @淮 時則訓}: "ordena ao 太史 que ponha em ordem os senhores" (para as oferendas do fim do ano).
+
+## 巫
+a: {巫咸乂王家 @書 君奭}: 巫咸, um dos sábios que "puseram em ordem a casa do rei" (de Shang); o 說文 o tem pelo primeiro 巫.
+b: {召桑田巫 @左 成公 10}: o duque de 晉 "chama o 巫 de 桑田", que lhe diz o sonho que ele teve e prevê: "não comerás o trigo novo".
+c: {九筮之名，一曰巫更 @周禮 春官宗伯}: o 筮人 cuida "dos três Yi" (連山, 歸藏, 周易) e dos nove modos de 筮, todos com nomes de 巫 (巫更, 巫咸…); {此皆巫祝以知之矣 @莊 人間世}: "isto os 巫 e os 祝 sabem" (quais animais não servem para o sacrifício ao rio).
+d: {行不用巫祝 @淮 主術訓}: o rei antigo "não usava 巫 nem 祝, e os espíritos não ousavam fazer mal".
+
+## 老
+a: {老夫灌灌，小子蹻蹻 @詩 大雅 板}: 老夫, "o velho" (a palavra de [[Hex28L2]]) que aconselha com sinceridade, e os jovens arrogantes; {召彼故老，訊之占夢 @詩 小雅 正月}: "chamam os velhos e lhes perguntam o sentido dos sonhos".
+b: {師老矣 @左 僖公 4}: "o exército está gasto" (老, cansado, depois de muito tempo em campanha).
+c: {老而無妻曰鰥，老而無夫曰寡 @孟 梁惠王下}: "velho sem mulher se diz 鰥, velha sem marido se diz 寡" (com os órfãos e os sem filhos, os que o bom governo ampara primeiro).
+d: {養長老，授几杖 @淮 時則訓}: "cuidar dos anciãos, dar-lhes o apoio e o bastão" (no outono).
+
+## 娣
+a: {諸娣從之，祁祁如雲 @詩 大雅 韓奕}: a noiva do senhor de 韓 chega, "as 娣 a acompanham, numerosas como nuvens".
+b: {其娣生卓子 @國 晉語一}: 驪姬 e a irmã mais nova, casadas com o mesmo duque de 晉: "a sua 娣 deu à luz 卓子".
+c: {設爲姪娣命婦宮女 @管 第31篇君臣下}: "(o senhor que toma esposa) tem as sobrinhas e irmãs mais novas (dela), as damas e as mulheres do palácio", tudo com regras.
+d: {諸侯有侄娣九女而已 @鹽 卷6}: "os senhores têm (a esposa,) as sobrinhas e as irmãs mais novas: nove mulheres, e só".

@@ -232,3 +232,12 @@
 口: {jiaguwen: [0, 1, 5, 8, 11], jinwen: [0, 1, 3], chuwenzi: [0, 2, 6], qinwenzi: [0]}
 輪: {jiaguwen: [], jinwen: [], chuwenzi: [0, 5], qinwenzi: [0]}
 弧: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: []}
+妾: {jiaguwen: [0, 1, 4, 6, 10, 16, 20], jinwen: [0, 2, 3], chuwenzi: [0, 1], qinwenzi: [0]}
+主: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0, 1, 3]}
+宔: {jiaguwen: [], jinwen: [1, 3], chuwenzi: [0, 6], qinwenzi: []}
+父: {jiaguwen: [0, 3, 7, 10, 13, 26, 29], jinwen: [3, 4, 10, 11, 24, 37, 43, 53, 64, 80, 90, 92], chuwenzi: [0, 2], qinwenzi: [0]}
+母: {jiaguwen: [0, 1, 5, 9, 13, 19, 25], jinwen: [0, 7, 12, 17, 29, 30, 42, 51, 64, 72, 84, 92], chuwenzi: [0, 5], qinwenzi: [0]}
+史: {jiaguwen: [0, 2, 3, 6, 8, 13, 15], jinwen: [1, 3, 4, 5, 7, 13, 14, 21, 29, 33, 52, 75], chuwenzi: [0, 4], qinwenzi: [0]}
+巫: {jiaguwen: [0, 7, 10, 12, 13, 15], jinwen: [2], chuwenzi: [0, 3], qinwenzi: [0]}
+老: {jiaguwen: [0, 1, 3, 5, 7, 10, 11], jinwen: [4, 6, 8, 11, 13], chuwenzi: [1, 2], qinwenzi: [0]}
+弟: {jiaguwen: [0, 3, 4, 5], jinwen: [0, 2, 6, 8, 10, 12, 15], chuwenzi: [0, 7], qinwenzi: [0]}
