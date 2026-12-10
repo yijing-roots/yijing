@@ -22,8 +22,8 @@ zhouyi: # judgement
   sources:
     re: |
       艮：艮其背，不獲其身，行其庭，不見其人，无咎。
-    mw: 根亓北不濩亓身乚行亓廷不見亓人无咎乚
-    sh: 艮[[sh-outer-black]]丌伓不[[⿱隹𠬪-sh]]丌身行丌廷不…
+    mw: 根亓[[北-mw]]不濩亓身乚行亓廷不見亓人无咎乚
+    sh: 艮[[sh-outer-black]]丌[[伓-sh]]不[[⿱隹𠬪-sh]]丌身行丌廷不…
 variants:
   - s: mw-ezw
     r: "背"

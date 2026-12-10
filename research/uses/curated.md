@@ -16,7 +16,7 @@
 ## 丈
 b: {巡丈城 @左 襄公 9}: "medir" (as muralhas, em 丈); {遇丈人 @論 微子}: o ancião (veja acima).
 c: {彼丈夫也，我丈夫也 @孟 滕文公上}: "um homem (adulto, feito)"; {見一丈人 @莊 天地}: o velho que rega a horta com um jarro e recusa a máquina de tirar água.
-d: {樹表高一丈 @淮 天文訓}: a medida, "um 丈" (dez 尺, cerca de 2,3 m nos Han; de memória).
+d: {樹表高一丈 @淮 天文訓}: a medida, "um 丈" (丈：十尺也, "dez 尺": [[Shuowen Jiezi]]; cerca de 2,3 m nos Han, pelo tamanho do 尺 Han: não conferido).
 
 ## 不
 a: {不顯成康 @詩 周頌 執競}: 不 = 丕, "grande, glorioso", como nos bronzes (também {有周不顯 @詩 大雅 文王}); {予惟小子，不敢替上帝命 @書 大誥}: "não".
@@ -89,7 +89,7 @@ c: {其僕曰 @孟 離婁下}: o cocheiro; {我罔爲臣僕 @書 微子}: "servo
 d: {命太僕及七騶 @淮 時則訓}: 太僕, o ministro dos cavalos e dos carros do rei.
 
 ## 信
-a: {有客信信 @詩 周頌 有客}: "passar mais uma noite" (o hóspede fica; 毛傳: 再宿曰信, de memória); {申伯信邁 @詩 大雅 崧高}: "de fato (partiu)".
+a: {有客信信 @詩 周頌 有客}: "passar mais uma noite" (o hóspede fica; 毛傳: 一宿曰宿，再宿曰信, "uma noite é 宿, duas noites é 信"; 毛詩正義, 卷十九); {申伯信邁 @詩 大雅 崧高}: "de fato (partiu)".
 b: {忠信，禮之器也 @左 昭公 2}: "lealdade e confiança"; {大無信也 @詩 國風 蝃蝀}: "não cumpre a palavra" (a moça que foge para casar).
 c: {未言而信 @莊 德充符}: "inspirar confiança" (sem falar).
 d: {雉見而信之 @淮 人間訓}: "acreditar, confiar" (o faisão que confia no chamariz).
@@ -110,7 +110,7 @@ b: {君其勿許 @左 僖公 7}: "que (o senhor) não aceite", conselho.
 c: {知其性，則知天矣 @孟 盡心上}: "a sua (natureza)".
 
 ## 冓
-b: {牆有茨，不可埽也，中冓之言，不可道也 @詩 國風 牆有茨}: "as palavras do 中冓 não se podem dizer". O 中冓 costuma ser lido como "o interior da casa, o quarto" (a leitura, de memória).
+b: {牆有茨，不可埽也，中冓之言，不可道也 @詩 國風 牆有茨}: "as palavras do 中冓 não se podem dizer". O 毛傳 diz 中冓，內冓也, "o 冓 de dentro", e o 鄭箋 explica: as palavras tramadas dentro do palácio (宮中所冓成…之語); o 韓詩, citado no [[Jingdian Shiwen]], lê 中冓 como "meia-noite" (中冓，中夜) (毛詩正義, 卷三). A leitura "o interior da casa, o quarto", comum hoje, não foi conferida.
 d: {不窺人閨門之私，聽聞中冓之言 @漢 卷47}: aqui 中冓 vem junto de 閨門之私, "o privado dos aposentos": um uso Han que apoia a leitura "o interior da casa".
 
 ## 利
@@ -127,8 +127,8 @@ d: {以察吉凶 @淮 時則訓}: a adivinhação com a tartaruga e as varetas.
 
 ## 匪
 a: {夙夜匪解，以事一人 @詩 大雅 烝民}: = 非, "não"; {下民之孽，匪降自天 @詩 小雅 十月之交}: "não (vem do céu)".
-b: {有匪君子 @詩 國風 淇奧}: = 斐, "elegante, brilhante" (毛傳, de memória); 匪來貿絲 e 匪斧不克 (acima): "não".
-c: {以待匪頒 @周禮 天官冢宰}: 匪頒, "as distribuições" (de bens aos oficiais; 鄭玄 lê 匪 como 分, "repartir": de memória).
+b: {有匪君子 @詩 國風 淇奧}: "elegante, ornado" (毛傳: 匪，文章貌, "a aparência de quem tem belos ornamentos"; o [[Jingdian Shiwen]] diz que outra cópia escreve 斐; 毛詩正義, 卷三); 匪來貿絲 e 匪斧不克 (acima): "não".
+c: {以待匪頒 @周禮 天官冢宰}: 匪頒, "as distribuições" (de bens aos oficiais: na nota de 鄭玄 ao 大宰 (匪頒之式), 鄭司農 diz 匪，分也, "匪 é repartir", e lê 頒 como 班, "dar a cada um"; e 鄭玄: 王所分賜羣臣也, "o que o rei reparte entre os oficiais"; 周禮注疏, 卷二).
 d: {我心匪石，不可轉也 @外傳 卷第1}: "não" (citando o Shijing, 柏舟); {蹇蹇帝臣，匪躬之故 @漢 卷100下}: 班固 retoma, sem citar, o 王臣蹇蹇，匪躬之故 de [[Hex39L2]]: "não por causa de si mesmo".
 
 ## 十
@@ -160,7 +160,7 @@ c: {又厚葬久喪 @墨 公孟}: 厚葬, "o enterro rico", que 墨子 condena.
 d: {賞賜甚厚 @史 卷85}: "generosos" (os presentes).
 
 ## 又
-a: {天命不又 @詩 小雅 小宛}: "o mandato do céu não vem de novo" (又 = 復; outros leem 佑, "ajudar"; de memória); {彼有旨酒，又有嘉殽 @詩 小雅 正月}: "e também".
+a: {天命不又 @詩 小雅 小宛}: "o mandato do céu não vem de novo" (毛傳: 又，復也, 又 = 復, "de novo"; 毛詩正義, 卷十二; a leitura 佑, "ajudar", não foi conferida); {彼有旨酒，又有嘉殽 @詩 小雅 正月}: "e também".
 b: {又何求 @左 定公 5}: "e ainda (o que mais pedir?)".
 c: {我得天下而不義，不爲也，又況於楚國乎 @墨 魯問}: 又況, "quanto mais".
 
@@ -186,7 +186,7 @@ c: {爲之而屋壞 @韓 外儲說左上}: "a casa caiu".
 d: {敗壞城郭 @淮 時則訓}: "derrubar (as muralhas)", a água das cheias.
 
 ## 夙
-a: {載震載夙，載生載育 @詩 大雅 生民}: na gravidez de 姜嫄, a mãe de 后稷; 毛傳 lê 夙 como 肅, "recolher-se, guardar-se" (de memória).
+a: {載震載夙，載生載育 @詩 大雅 生民}: na gravidez de 姜嫄, a mãe de 后稷; o 毛傳 lê 夙 como 早, "cedo"; o 鄭箋 diz 夙之言肅也, 夙 = 肅, "recolher-se": grávida, ela se guardava (肅戒不復御) (毛詩正義, 卷十七).
 c: {夜寢夙興 @墨 尚賢中}: "levantar cedo" (o bom oficial).
 d: {湯夙興夜寐 @淮 脩務訓}: a mesma expressão do Shijing.
 
@@ -293,7 +293,7 @@ c: {求則得之，舍則失之 @孟 告子上}: o par 得/失, "obter/perder" (
 d: {處其位，得其宜 @淮 泰族訓}: "achar o que lhe convém".
 
 ## 復
-a: {古公亶父，陶復陶穴 @詩 大雅 緜}: 復 = 𥨍, "o abrigo cavado na terra", segundo uma leitura antiga (de memória), um sentido que se perdeu; {顧我、復我 @詩 小雅 蓼莪}: "voltar-se para mim, cuidar de mim" (os pais); {朕復子明辟 @書 洛誥}: "devolvo a ti, meu senhor, o governo" (o duque de Zhou ao rei 成); {爾不我畜，言歸斯復 @詩 小雅 我行其野}: "voltar" (para a minha terra).
+a: {古公亶父，陶復陶穴 @詩 大雅 緜}: o [[Shuowen Jiezi]] cita o verso com 𥨍, 地室也, "a casa debaixo da terra"; o 毛傳 diz 陶其土而復之, e o 鄭箋 explica 復者，復於土上，鑿地曰穴, "o 復 se faz sobre o chão; cavar a terra é 穴" (毛詩正義, 卷十六): um abrigo de terra amontoada, um sentido que se perdeu; {顧我、復我 @詩 小雅 蓼莪}: "voltar-se para mim, cuidar de mim" (os pais); {朕復子明辟 @書 洛誥}: "devolvo a ti, meu senhor, o governo" (o duque de Zhou ao rei 成); {爾不我畜，言歸斯復 @詩 小雅 我行其野}: "voltar" (para a minha terra).
 b: {鴻飛遵陸，公歸不復 @詩 國風 九罭}: "o ganso voa pela terra firme; o duque parte e não volta"; {復命 @左 成公 9}: "voltar para relatar a missão"; {使復其所 @左 僖公 6}: "devolver ao seu lugar".
 c: {大夫之驕我者，吾不復見 @荀 大略篇}: "não (ver) de novo".
 d: {弊而復新 @淮 俶真訓}: "gasto, e de novo novo": o retorno.
@@ -371,7 +371,7 @@ c: {故禮煩則不莊 @呂 卷十九}: "o rito complicado demais perde a gravid
 d: {煩擾之教 @淮 道應訓}: "um ensino que perturba".
 
 ## 班
-b: {王耕一墢，班三之 @國 周語上}: "o rei abre um sulco, e os oficiais, em ordem, três vezes mais"; {班爵同 @左 襄公 26}: 班爵, "a ordem dos postos" (também 國語, 魯語上); {辰嬴賤，班在九人 @左 文公 6}: "estava na nona posição"; {邢伯告中行伯曰：有班馬之聲 @左 襄公 18}: "ouve-se o som de cavalos que se separam" (o exército de 齊 fugia de noite; 杜預 lê 班 como 別, "separar": de memória): compare o 乘馬班如 de [[Hex03L2]].
+b: {王耕一墢，班三之 @國 周語上}: "o rei abre um sulco, e os oficiais, em ordem, três vezes mais"; {班爵同 @左 襄公 26}: 班爵, "a ordem dos postos" (também 國語, 魯語上); {辰嬴賤，班在九人 @左 文公 6}: "estava na nona posição"; {邢伯告中行伯曰：有班馬之聲 @左 襄公 18}: "ouve-se o som de cavalos que se separam" (o exército de 齊 fugia de noite; 杜預: 夜遁，馬不相見，故鳴。班，別也, "fugindo de noite, os cavalos não se veem e relincham; 班 é separar"; 春秋左傳正義, 卷33): compare o 乘馬班如 de [[Hex03L2]].
 c: {班瑞于群后 @書 舜典}: "distribuiu as tábuas de jade aos senhores" (舜典, a segunda metade do 堯典); {游牝別其群，則縶騰駒，班馬正 @呂 卷五}: "separar (os cavalos)" na época da cria.
 
 ## 疾
@@ -1105,7 +1105,7 @@ c: {膚祭三，取諸左膉上 @儀 士虞禮}: no rito do enterro, a oferenda:
 ## 臀
 b: {其母夢神規其臀以墨 @國 周語下}: "a mãe sonhou que um deus lhe desenhava com tinta (um sinal) nas nádegas" (o duque 黑臀 de 晉); {晉侯黑臀卒于扈 @左 宣公 9}: a morte do duque 黑臀.
 c: {其臀一寸，其實一豆 @周禮 冬官考工記}: o 臀, "o fundo" de um vaso (a medida de capacidade).
-d: {易曰：臀無膚，其行趑趄 @新序 雜事}: o [[Hex43L4]] citado; {當笞者笞臀 @漢 卷23}: "os condenados à vara apanham nas nádegas".
+d: {易曰：臀無膚，其行趑趄 @新序 雜事}: o [[Hex43L4]] citado.
 
 ## 入
 a: {韓侯入覲，以其介圭，入覲于王 @詩 大雅 韓奕}: "o senhor de 韓 entra para a audiência, com a sua grande tábua de jade (介圭), entra para ver o rei"; {出則銜恤，入則靡至 @詩 小雅 蓼莪}: o órfão: "ao sair, levo a tristeza; ao entrar, não há a quem chegar".
@@ -1151,7 +1151,7 @@ d: {皇十紀而鴻漸兮，有羽儀於上京 @漢 卷100上}: 班固, no capí
 a: {鹿斯之奔，維足伎伎 @詩 小雅 小弁}: "o cervo corre, os pés ligeiros"; {既霑既足，生我百穀 @詩 小雅 信南山}: "(a chuva) molhou, foi bastante: nascem os nossos cem grãos" (足, "o bastante", o outro sentido).
 b: {目以處義，足以步目 @國 周語下}: "os olhos para pôr (o corpo) no que é certo, os pés para andar por onde os olhos olham"; {室家不足 @詩 國風 行露}: "não é bastante para fazer uma casa (um casamento)".
 c: {譬之猶鼎之有足也，去一焉則必不立矣 @管 第18篇大匡}: "(nós três) somos como os pés do caldeirão: tirando um, ele não fica em pé"; {不知足而為屨，我知其不為蕢也 @孟 告子上}: "quem faz sandálias sem conhecer o pé, sei que não vai fazer um cesto" (os pés de todos se parecem).
-d: {其在易曰：「鼎折足，覆公餗。」夫鼎折足者，任非其人也 @繁露 卷3}: o [[Hex50L4]] citado: "o caldeirão que quebra o pé é confiar o cargo a quem não é a pessoa certa".
+d: {其在易曰：「鼎折足，覆公餗。」夫鼎折足者，任非其人也 @繁露 卷3}: o [[Hex50L4]] citado, e lido: 鼎折足 "é confiar o cargo a quem não é a pessoa certa".
 
 ## 股
 a: {赤芾在股，邪幅在下 @詩 小雅 采菽}: "o avental vermelho sobre as coxas, as perneiras embaixo" (os senhores que chegam à corte); {妹土嗣爾股肱，純其藝黍稷 @書 酒誥}: "gente da terra de 妹, continuai com as vossas coxas e braços (o vosso trabalho), plantai com cuidado o milhete".

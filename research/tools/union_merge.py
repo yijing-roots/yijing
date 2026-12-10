@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Resolve git conflict blocks by keeping both sides (ours, then theirs, without duplicate lines).
-For the shared, append-only files (notes/review.md, research/charmanual/forms.yaml, titles.tsv,
+Superseded by merge_shared.py (section-aware). For the shared, append-only files (notes/review.md, research/charmanual/forms.yaml, titles.tsv,
 research/uses/curated.md) when 元 merges an agent's branch. Usage: union_merge.py FILE..."""
 import re, sys
 for f in sys.argv[1:]:

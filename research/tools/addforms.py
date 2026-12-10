@@ -10,6 +10,9 @@
   addforms.py merge PAGE C SRC         insert the lines printed by `zt`/`xxt` for C (read from stdin) into the
                                        bullet "* C:" of PAGE's Formas antigas, ordered by script (oracle bones,
                                        bronzes, Chu, Qin, Han, the rest), and name SRC in the section's first line
+  addforms.py charfill C...            character pages (charpage.py): one zi.tools form per script, saved in
+                                       research/charmanual/forms.yaml (C: zt) and the page rebuilt
+  addforms.py compfill C X...          the same for the component X shown with @FORMS:X@ (C: comp: {X: {zt}})
 Only the character is sent to the sites (through zt.py / xxt.py)."""
 import sys, os, re, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -164,9 +167,7 @@ def fill(page):
         sec = t[a:b].split('\n')
     return report
 
-CHEAD = [('jiaguwen', 'Ossos oraculares', 'Shang, c. 1250-1046 AEC'), ('jinwen', 'Bronzes', 'Shang e Zhou, c. 1200-221 AEC'),
-         ('chujian', 'Tiras de bambu e seda de Chu', 'séc. V-III AEC'), ('qinjian', 'Tiras de bambu de Qin', 'séc. III AEC'),
-         ('hanjian', 'Tiras de bambu de Han', 'séc. II AEC'), ('chuanchao', 'Formas transmitidas', 'dicionários e inscrições posteriores')]
+CHEAD = cp.ZTHEAD
 def char_lab(f, c):
     k, i, ch, p = f; w = p[-1]
     if k == 'jiaguwen': d = cp.OBI.get(w, w)
@@ -174,8 +175,35 @@ def char_lab(f, c):
     elif k == 'chuanchao': d = f"{p[2]}, {DYN.get(p[1], p[1])}"
     else: d = w + (', ' + cp.SLIP[w] if w in cp.SLIP else '')
     return d + (f', forma de {ch}' if ch != c else '')
-def charfill(page, c):
-    """character pages (charpage.py format): one zi.tools form per script, appended to the script's bullet."""
+
+def save_zt(c, x, sel):
+    """keep the chosen zi.tools forms in forms.yaml (entry c: zt, or comp: {x: {zt}}), then rebuild the page with
+    charpage.py if it was in sync with its template (otherwise it is left alone: see research/tools/pagesync.py)"""
+    page = os.path.join(R, 'content/chinese', c + '.pt-br.md')
+    before = cp.render(c, save=False)
+    zt = {}
+    for k, f in sel.items():
+        q = x or c; fn = os.path.join(HIST, f'{q}-{f[1]}-wbg.png')
+        if not os.path.exists(fn):
+            subprocess.run([sys.executable, os.path.join(T, 'zt.py'), '--save', q, f[1], fn], capture_output=True, timeout=200)
+        zt[k] = [[f[1], char_lab(f, q)]]
+    e = dict(cp.load_sel().get(c) or {})
+    if x: e.setdefault('comp', {}).setdefault(x, {})['zt'] = zt
+    else: e['zt'] = zt
+    if not zt and not x:
+        e.pop('zt', None)
+        tp = os.path.join(cp.MAN, c + '.md'); t = open(tp).read(); line = f'* O [[Zi Tools]] não tem formas antigas de {c}.'
+        if line not in t:   # a fact about the page, written into the template at the end of Formas antigas
+            a = t.index('### Formas antigas'); b = t.find('\n#', a + 5); b = len(t) if b < 0 else b
+            sec = t[a:b].rstrip('\n'); t = t[:a] + sec + '\n' + line + t[a + len(sec):]
+            open(tp, 'w').write(t)
+    cp.set_sel(c, e)
+    if os.path.exists(page) and open(page).read() != before:
+        print(c, ': the page differs from its template; forms.yaml updated, page not rebuilt (pagesync.py --diff', c + ')')
+    else: cp.build(c)
+
+def charfill(c):
+    """character pages (charpage.py format): one zi.tools form per script, kept in forms.yaml (zt)"""
     fs = zt_list(c)
     sel = {}
     for k, _, _ in CHEAD:
@@ -191,68 +219,17 @@ def charfill(page, c):
         sel[k] = f
     if any(k in sel for k in ('jiaguwen', 'jinwen', 'chujian', 'qinjian', 'hanjian')): sel.pop('chuanchao', None)
     if 'qinjian' in sel: sel.pop('hanjian', None)
-    t = open(page, encoding='utf-8').read()
-    a = t.index('### Formas antigas'); b = t.find('\n#', a + 5); b = len(t) if b < 0 else b
-    sec = t[a:b].rstrip('\n').split('\n')
-    if not sel:
-        sec.append(f'* O [[Zi Tools]] não tem formas antigas de {c}.')
-    for n, (k, head, per) in enumerate(CHEAD):
-        if k not in sel: continue
-        f = sel[k]
-        fn = f'{c}-{f[1]}-wbg.png'; pth = os.path.join(HIST, fn)
-        if not os.path.exists(pth):
-            subprocess.run([sys.executable, os.path.join(T, 'zt.py'), '--save', c, f[1], pth], capture_output=True, timeout=200)
-        alt = cp.KIND.get(k, ('forma transmitida',))[0]
-        item = f'![{alt}](/chinese/pict/hist/{fn}) {char_lab(f, c)} ([[Zi Tools]] {f[1]})'
-        end = next((j for j, l in enumerate(sec) if j > 0 and l.startswith('* ') and ('(forma de' in l or not l.startswith('* **'))), len(sec))
-        while end > 1 and not sec[end - 1].strip(): end -= 1
-        i = next((j for j, l in enumerate(sec[:end]) if l.startswith(f'* **{head}** (') and '(forma de' not in l), None)
-        if i is not None and i + 1 < len(sec) and sec[i + 1].startswith('    * '):
-            sec[i] = re.sub(r'do \[\[Xiaoxuetang\]\]\):$', 'do [[Xiaoxuetang]]; 1 do [[Zi Tools]]):', sec[i])
-            sec[i + 1] += ' · ' + item
-        else:   # a new bullet, before the first bullet of a later script (or before the CUHK / other lines)
-            later = [h for _, h, _ in CHEAD[n + 1:]]
-            j = next((j for j, l in enumerate(sec[:end]) if any(l.startswith(f'* **{h}**') for h in later)), None)
-            if j is None:
-                j = end
-                while j > 1 and not sec[j - 1].startswith(('* **', '    * ')): j -= 1
-                if end < len(sec) and sec[end].startswith('* ') and j <= 1: j = end if any(l.startswith('* **') and '(forma de' not in l for l in sec[1:end]) else 1
-            sec[j:j] = [f'* **{head}** ({per}; 1 forma do [[Zi Tools]]):', '    * ' + item]
-    t = t[:a] + '\n'.join(sec) + '\n' + t[b:]
-    open(page, 'w', encoding='utf-8').write(t)
+    save_zt(c, None, sel)
     return sorted(sel)
 
-def compfill(page, x):
-    """the same for the bullets "* **Script** (forma de X) (...)" of a component X."""
+def compfill(c, x):
+    """the same for the component X of C's page (@FORMS:X@), kept in forms.yaml (comp: {X: {zt}})"""
     fs = zt_list(x); sel = {}
     for k in ('jiaguwen', 'jinwen', 'chujian', 'qinjian', 'hanjian'):
         cand = [f for f in fs if f[0] == k]
         if cand: sel[k] = next((f for f in cand if f[3][-1] in ('賓組', '郭店', '上博', '睡虎地')), cand[0])
     if 'qinjian' in sel: sel.pop('hanjian', None)
-    t = open(page, encoding='utf-8').read()
-    a = t.index('### Formas antigas'); b = t.find('\n#', a + 5); b = len(t) if b < 0 else b
-    sec = t[a:b].rstrip('\n').split('\n')
-    tag = f'(forma de {x})'
-    for n, (k, head, per) in enumerate(CHEAD):
-        if k not in sel: continue
-        f = sel[k]; fn = f'{x}-{f[1]}-wbg.png'; pth = os.path.join(HIST, fn)
-        if not os.path.exists(pth):
-            subprocess.run([sys.executable, os.path.join(T, 'zt.py'), '--save', x, f[1], pth], capture_output=True, timeout=200)
-        item = f'![{cp.KIND[k][0]}](/chinese/pict/hist/{fn}) {char_lab(f, x)} ([[Zi Tools]] {f[1]})'
-        rows = [j for j, l in enumerate(sec) if l.startswith('* **') and tag in l]
-        i = next((j for j in rows if sec[j].startswith(f'* **{head}** ')), None)
-        if i is not None:
-            sec[i] = re.sub(r'do \[\[Xiaoxuetang\]\]\):$', 'do [[Xiaoxuetang]]; 1 do [[Zi Tools]]):', sec[i])
-            sec[i + 1] += ' · ' + item
-        else:
-            later = [h for _, h, _ in CHEAD[n + 1:]]
-            j = next((j for j in rows if any(sec[j].startswith(f'* **{h}** ') for h in later)), None)
-            if j is None:
-                j = rows[-1] + 1
-                while j < len(sec) and sec[j].startswith('    '): j += 1
-            sec[j:j] = [f'* **{head}** {tag} ({per}; 1 forma do [[Zi Tools]]):', '    * ' + item]
-    t = t[:a] + '\n'.join(sec) + '\n' + t[b:]
-    open(page, 'w', encoding='utf-8').write(t)
+    save_zt(c, x, sel)
     return sorted(sel)
 
 if __name__ == '__main__':
@@ -279,10 +256,10 @@ if __name__ == '__main__':
             s.paste(a, (x + 5, y + 2)); d.text((x + 2, y + 80), n[:20], font=fnt, fill=0)
         s.save(sys.argv[2])
     elif cmd == 'charfill':
-        for c in sys.argv[2:]: print(c, charfill(os.path.join(R, 'content/chinese', c + '.pt-br.md'), c))
+        for c in sys.argv[2:]: print(c, charfill(c))
     elif cmd == 'compfill':
         c = sys.argv[2]
-        for x in sys.argv[3:]: print(c, x, compfill(os.path.join(R, 'content/chinese', c + '.pt-br.md'), x))
+        for x in sys.argv[3:]: print(c, x, compfill(c, x))
     elif cmd == 'fill':
         for pg in sys.argv[2:]: print(pg, fill(pg))
     elif cmd == 'merge':
