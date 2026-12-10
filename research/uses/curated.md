@@ -1883,3 +1883,8 @@ c: {寡人願安承教 @孟 梁惠王上}: "eu desejo, em paz, receber o vosso e
 a: {騂騂角弓，翩其反矣 @詩 小雅 角弓}: "o arco de chifre bem ajustado: solto, ele se vira ao contrário"; {降福簡簡，威儀反反 @詩 周頌 執競}: "descem bênçãos grandes; a postura, grave e cuidadosa" (反反).
 b: {反自箕 @左 僖公 33}: "de volta de 箕".
 c: {去三年不反，然後收其田里 @孟 離婁下}: "se partiu e em três anos não voltou, só então se tomam as suas terras e a sua casa".
+
+## 濡
+a: {我馬維駒，六轡如濡 @詩 小雅 皇皇者華}: "os meus cavalos são potros, as seis rédeas lustrosas como molhadas".
+b: {維鵜在梁，不濡其翼 @詩 國風 候人}: "o pelicano na represa não molha as asas"; {羔裘如濡，洵直且侯 @詩 國風 羔裘}: "a pele de carneiro, lustrosa como molhada, é de verdade reta e bela".
+c: {登高不慄，入水不濡 @莊 大宗師}: "sobe às alturas e não treme, entra na água e não se molha" (o homem verdadeiro).
