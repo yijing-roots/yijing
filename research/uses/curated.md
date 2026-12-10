@@ -552,7 +552,7 @@ c: {夫迹，履之所出，而迹豈履哉 @莊 天運}: "as pegadas saem dos s
 d: {待履而行地 @淮 人間訓}: "precisam do sapato para andar na terra".
 
 ## 泰
-b: {臣筮之，得泰之八。曰：是謂天地配亨，小往大來 @國 晉語四}: uma consulta: "obtive o 泰 (o [[Hex11]]) com o oito; diz: 'céu e terra se unem e passam; o pequeno vai, o grande vem'" (as palavras do julgamento do [[Hex11]]); {君子泰而不驕；小人驕而不泰 @論 子路}: "o nobre é sereno (泰), sem arrogância; o mesquinho é arrogante, sem serenidade"; {季氏旅於泰山 @論 八佾}: 泰山, a grande montanha do leste.
+b: {臣筮之，得泰之八。曰：是謂天地配亨，小往大來 @國 晉語四}: uma consulta: "obtive o 泰 (o [[Hex11]]) com o oito"; o adivinho explica 天地配亨 ("céu e terra se unem e passam") e cita o julgamento do [[Hex11]] (小往大來); {君子泰而不驕；小人驕而不泰 @論 子路}: "o nobre é sereno (泰), sem arrogância; o mesquinho é arrogante, sem serenidade"; {季氏旅於泰山 @論 八佾}: 泰山, a grande montanha do leste.
 c: {輕用則侈泰 @韓 六反}: "gastar sem cuidado leva ao excesso" (泰 = demais, além da medida).
 d: {天一，地一，泰一 @史 卷12}: 泰一, "o Grande Um", o deus supremo do culto dos Han.
 
