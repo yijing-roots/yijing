@@ -9,6 +9,7 @@ zhouyi: # judgement
       九二：惕號，莫夜有戎，勿恤。
     mw: 九二傷號夢夜有戎勿血
     sh: …啻[[𫊝-sh]]莫譽又戎勿卹
+    dh: …號暮夜有戎勿恤
 variants:
   - s: jd
     e: "荀、翟"

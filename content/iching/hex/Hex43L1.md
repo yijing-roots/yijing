@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …勝爲咎…
     mw: 初九牀于前止往不勝乚爲咎乚
     sh: …
+    dh: 初九壯于…勝為咎
 variants:
   - s: jd
     e: "荀"
