@@ -15,6 +15,9 @@ pub struct Translations
   pub name: &'static str,
   pub variants: &'static str,
   pub variants_intro: &'static str,
+  pub variants_ref: &'static str,
+  pub nav_hexagrams: &'static str,
+  pub nav_symbols: &'static str,
 
   // sources
   pub simplified: &'static str,
@@ -51,7 +54,10 @@ impl Translations
 
       name: "Nome",
       variants: "Variantes",
-      variants_intro: "Outros textos antigos, que não transcrevemos por inteiro, que escrevem esta passagem de outro jeito. À esquerda a fonte (clique para ver o que é; o que segue o nome diz qual edição ou texto dentro dela); à direita, o texto recebido → o que ela tem.",
+      variants_intro: "Outros textos antigos, que não transcrevemos por inteiro, que escrevem esta passagem de outro jeito. À esquerda, o texto recebido → o que a fonte tem (passe o mouse sobre ※ para ver a referência); à direita, a fonte (clique para ver o que é; o que segue o nome diz qual edição ou texto dentro dela).",
+      variants_ref: "referência",
+      nav_hexagrams: "Hexagramas",
+      nav_symbols: "Símbolos",
 
       simplified: "Simplificada",
       received: "Recebida (Clássica)",
@@ -84,7 +90,10 @@ impl Translations
 
       name: "Name",
       variants: "Variants",
-      variants_intro: "Other early texts, which we do not transcribe in full, that write this passage differently. On the left the source (click to see what it is; what follows the name says which edition or text inside it); on the right, the received text → what it has.",
+      variants_intro: "Other early texts, which we do not transcribe in full, that write this passage differently. On the left, the received text → what the source has (hover over ※ to see the reference); on the right, the source (click to see what it is; what follows the name says which edition or text inside it).",
+      variants_ref: "reference",
+      nav_hexagrams: "Hexagrams",
+      nav_symbols: "Symbols",
 
       simplified: "Received Simplified",
       received: "Received (traditional)",

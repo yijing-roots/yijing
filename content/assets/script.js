@@ -1,39 +1,98 @@
-const tooltips = document.querySelectorAll('[data-tooltip]');
+const isTouchDevice = window.matchMedia('(pointer: coarse)').matches;
 
-const checkPosition = (el) => {
-  const rect = el.getBoundingClientRect();
-  const elementCenter = rect.left + rect.width / 2;
-  const viewportWidth = window.innerWidth;
+/* ---- tooltips ----
+ * One floating box for the whole page (position: fixed, hidden with display: none), so a tooltip never
+ * takes layout space and never widens the page. It shows `data-tooltip` (text) or, for `.has-tip`, the
+ * html of its `.tip-body` child (which may hold links: the box stays open while the mouse is over it).
+ * It is placed above the element, or below when there is no room, and kept inside the viewport.
+ */
+const tip = document.createElement('div');
+tip.className = 'tip';
+tip.setAttribute('role', 'tooltip');
+document.body.appendChild(tip);
 
-  let zone = 'center';
+let tipOwner = null;
+let hideTimer = undefined;
 
-  if (elementCenter < viewportWidth / 3)
+function tipTarget(node)
+{
+  return node && node.closest ? node.closest('[data-tooltip], .has-tip') : null;
+}
+
+function fillTip(el)
+{
+  const body = el.classList.contains('has-tip') ? el.querySelector('.tip-body') : null;
+  if (body)
   {
-    zone = 'left';
-  } else if (elementCenter > (viewportWidth / 3) * 2) {
-    zone = 'right';
+    tip.innerHTML = body.innerHTML;
+    tip.classList.add('rich');
+  } else {
+    tip.textContent = el.dataset.tooltip;
+    tip.classList.remove('rich');
   }
+}
 
-  el.setAttribute('data-zone', zone);
-};
+function showTip(el)
+{
+  clearTimeout(hideTimer);
+  if (tipOwner === el) return;
+  tipOwner = el;
+  fillTip(el);
+  tip.style.left = '0px';
+  tip.style.top = '0px';
+  tip.classList.add('on');
 
-tooltips.forEach(el => {
-  checkPosition(el);
-  el.addEventListener('mouseenter', _ => checkPosition(el));
-  el.addEventListener('touchstart', _ => checkPosition(el), {passive: true});
-});
+  const r = el.getBoundingClientRect();
+  const t = tip.getBoundingClientRect();
+  const vw = document.documentElement.clientWidth;
+  const vh = window.innerHeight;
+  const gap = 6, pad = 8;
 
+  let left = r.left + r.width / 2 - t.width / 2;
+  left = Math.max(pad, Math.min(left, vw - t.width - pad));
+  let top = r.top - t.height - gap;
+  if (top < pad) top = Math.min(r.bottom + gap, vh - t.height - pad);
+
+  tip.style.left = `${Math.round(left)}px`;
+  tip.style.top = `${Math.round(Math.max(pad, top))}px`;
+}
+
+function hideTip(now)
+{
+  clearTimeout(hideTimer);
+  const go = () => { tip.classList.remove('on'); tipOwner = null; };
+  if (now) go(); else hideTimer = setTimeout(go, tip.classList.contains('rich') ? 250 : 0);
+}
+
+if (!isTouchDevice)
+{
+  document.addEventListener('mouseover', ev => {
+    if (tip.contains(ev.target)) { clearTimeout(hideTimer); return; }
+    const el = tipTarget(ev.target);
+    if (el && (el.dataset.tooltip || el.classList.contains('has-tip'))) showTip(el);
+    else if (tipOwner) hideTip(false);
+  });
+  document.addEventListener('focusin', ev => {
+    const el = tipTarget(ev.target);
+    if (el) showTip(el);
+  });
+  document.addEventListener('focusout', () => hideTip(false));
+  window.addEventListener('scroll', () => hideTip(true), { passive: true });
+  window.addEventListener('resize', () => hideTip(true));
+}
+
+/* ---- highlighting every occurrence of the same character ---- */
 document.addEventListener('mouseover', handleZhHover);
 document.addEventListener('mouseout', handleZhHover);
 document.addEventListener('touchend', handleZhHover, { passive: false });
 
-const isTouchDevice = window.matchMedia('(pointer: coarse)').matches;
+/* on touch devices the tooltip goes to a bar at the bottom of the screen, with a link to follow */
 let caption = undefined;
 let captionLink = undefined;
 let captionText = undefined;
 if (isTouchDevice)
 {
-  const elt = document.createElement('caption');
+  const elt = document.createElement('div');
   elt.classList.add('link-data');
   caption = document.body.insertAdjacentElement('beforeend', elt);
 
@@ -48,8 +107,8 @@ if (isTouchDevice)
 function handleTooltip(ev)
 {
   const a = ev.target.closest('a');
-  const tooltip = ev.target.closest('[data-tooltip]');
-  if (isTouchDevice && ev.type === 'touchend' && ((a && a.href) || tooltip))
+  const tooltip = tipTarget(ev.target);
+  if (isTouchDevice && ev.type === 'touchend' && !ev.target.closest('.link-data') && ((a && a.href) || tooltip))
   {
     // prevent the a click on the first time
     ev.preventDefault();
@@ -57,8 +116,11 @@ function handleTooltip(ev)
     if (caption)
     {
       caption.classList.add('active');
-      if (tooltip)
+      const body = tooltip && tooltip.classList.contains('has-tip') ? tooltip.querySelector('.tip-body') : null;
+      if (body)
       {
+        captionText.innerHTML = body.innerHTML;
+      } else if (tooltip && tooltip.dataset.tooltip) {
         captionText.textContent = tooltip.dataset.tooltip;
       } else {
         captionText.textContent = ev.target.textContent;
@@ -72,7 +134,7 @@ function handleTooltip(ev)
         captionLink.style.display = 'none';
       }
     }
-  } else if (caption && !ev.target.closest('caption.link-data')) {
+  } else if (caption && !ev.target.closest('.link-data')) {
     caption.classList.remove('active');
   }
 }
@@ -93,15 +155,19 @@ function handleZhHover(ev)
 
   // find the u-class for this unicode character
   const uClass = [...el.classList].find(cls => cls.startsWith('utf'));
-  if (!uClass) return;
+  if (!uClass)
+  {
+    if (ev.type === 'touchend') handleTooltip(ev);
+    return;
+  }
 
   const isExpanded = el.classList.contains('zh-selected');
   if (!isExpanded)
   {
-    if (isTouchDevice && ev.type === 'touchend' && el.href)
+    if (isTouchDevice && ev.type === 'touchend' && (el.href || el.dataset.tooltip))
     {
       handleTooltip(ev);
-    } else if (caption && !ev.target.closest('caption.link-data')) {
+    } else if (caption && !ev.target.closest('.link-data')) {
       caption.classList.remove('active');
     }
 

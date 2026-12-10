@@ -1,26 +1,39 @@
 use maud::{DOCTYPE, Markup, html};
 
-use crate::ctx::Ctx;
+use crate::{ctx::Ctx, model::Language};
 
-pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx) -> maud::Markup {
+/** `alts`: the same page in every language it exists in (language, absolute url) */
+pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language, String)]) -> maud::Markup {
+    let lang = ctx.t.lang.as_str();
     html! {
         (DOCTYPE)
-        html lang= { (ctx.t.lang.as_str()) } {
+        html lang= { (lang) } {
             head {
                 meta charset="utf-8";
                 title { (title) }
-                // link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css";
                 link rel="stylesheet" href="/assets/main.css";
             }
             body {
-                main.container {
+                header.site {
+                    a.site-title href="/" { "Yi Jing" span.site-sub { " · Studies Project" } }
                     nav {
-                        ul { li { strong { "Yi Jing Studies Project" } } }
-                        ul { li { a href="/" { "Home" } } }
+                        a href=(format!("/{}/iching/hex/Hex01.html", lang)) { (ctx.t.nav_hexagrams) }
+                        a href=(format!("/{}/symbols/index.html", lang)) { (ctx.t.nav_symbols) }
+                        @if alts.len() > 1
+                        {
+                            span.langs {
+                                @for (l, url) in alts
+                                {
+                                    @if *l == ctx.t.lang { span.cur-lang { (l.as_str()) } } @else { a href=(url) hreflang=(l.as_str()) { (l.as_str()) } }
+                                }
+                            }
+                        }
                     }
-                    article.(cls) { (body) }
-                    script src="/assets/script.js" {}
                 }
+                main.container {
+                    article.(cls) { (body) }
+                }
+                script src="/assets/script.js" {}
             }
         }
     }

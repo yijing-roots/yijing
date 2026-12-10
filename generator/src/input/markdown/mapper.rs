@@ -4,6 +4,12 @@ use pulldown_cmark::{CowStr, Event, LinkType, OffsetIter, Tag, TagEnd};
 
 use crate::{db::PageOrRef, error, input::markdown::{Transformer, document::Document, ext::{MarkdownExt, MarkdownExtIter}}, utils::absolute_adress_of_page};
 
+/** escapes a value for an html attribute */
+fn attr(s: &str) -> String
+{
+  s.replace('&', "&amp;").replace('"', "&quot;").replace('<', "&lt;").replace('>', "&gt;")
+}
+
 pub struct MarkdownMapper<'a>
 {
   deque: VecDeque<Event<'a>>,
@@ -221,7 +227,7 @@ impl<'a> MarkdownMapper<'a>
 
               let (mut name, after) =
                 if let Some(inline_img) = &page.inline_img {
-                  (format!("<img class=\"inline-img\" src=\"{}\" />", inline_img), html! { span.hidden-text { (char_string.to_owned()) }})
+                  (format!("<img class=\"inline-img\" src=\"{}\" alt=\"\" />", inline_img), html! { span.hidden-text { (char_string.to_owned()) }})
                 } else {
                   (char_string.to_owned(), PreEscaped(String::new()))
                 };
@@ -346,9 +352,9 @@ impl<'a> MarkdownMapper<'a>
           {
             if let Some(img) = &page.inline_img
             {
-              self.deque.push_back(Event::InlineHtml(format!("<img class=\"inline-img\" src=\"{}\" />", img).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img\" data-tooltip=\"{}\"><img class=\"inline-img\" src=\"{}\" alt=\"\" /></span>", attr(&title), img).into()));
             } else if let Some(text) = &page.inline_text {
-              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt\" data-tooltip=\"{}\">", title.to_string()).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt\" data-tooltip=\"{}\">", attr(&title)).into()));
               self.deque.push_back(Event::Text(text.as_str().into()));
               self.deque.push_back(Event::InlineHtml("</span>".into()));
             } else if should_include_title {
@@ -369,11 +375,11 @@ impl<'a> MarkdownMapper<'a>
 
           if let Some(img) = &page.inline_img
           {
-            self.deque.push_back(ev);
-            self.deque.push_back(Event::InlineHtml(format!("<img class=\"inline-img\" src=\"{}\" />", img).into()));
+            // a character drawn as an image: same tooltip and colour as the other characters
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt zh-img\" data-tooltip=\"{}\" href=\"{}\"><img class=\"inline-img\" src=\"{}\" alt=\"\" />", attr(&title), dest_url, img).into()));
             self.consume_until_tag(TagEnd::Link, true);
           } else if let Some(text) = &page.inline_text {
-            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt\" data-tooltip=\"{}\" href=\"{}\">", title.to_string(), dest_url).into()));
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt\" data-tooltip=\"{}\" href=\"{}\">", attr(&title), dest_url).into()));
             self.deque.push_back(Event::Text(text.as_str().into()));
             self.consume_until_tag(TagEnd::Link, true);
           } else if should_include_title {

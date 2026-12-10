@@ -121,11 +121,22 @@ fn build_site(db: &DB) -> anyhow::Result<()>
             // Type-safe metadata
             let mut transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
             let html_body = transformer.transform_markdown(&mut Document::new(), &mut ctx.all_chars, &parsed.content);
-            (PreEscaped(html_body), "wiki")
+            // the page title, unless the page writes its own
+            let body = if html_body.contains("<h1") { html_body } else {
+              format!("{}{}", maud::html! {
+                @if let Some(img) = &page.inline_img { img.title-glyph src=(img) alt=""; }
+                h1.page-title { (title) }
+              }.into_string(), html_body)
+            };
+            (PreEscaped(body), "wiki")
           };
 
           // Render template
-          let final_html = layout(title, cls, body, &ctx);
+          let alts: Vec<(Language, String)> = Language::ALL.iter().rev()
+            .filter(|l| page.title.get(**l).is_some())
+            .map(|l| (*l, iching::utils::absolute_adress_of_page(page, *l)))
+            .collect();
+          let final_html = layout(title, cls, body, &ctx, &alts);
 
           // Save to dist/
           let file_name = relative_adress_of_page(page, lang);

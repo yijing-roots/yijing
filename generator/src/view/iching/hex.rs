@@ -130,7 +130,17 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
             dd {
               span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, &format!("{} → {}", r, v), &format!("variants.{}.v", gi))) }
               @let refs: Vec<&String> = { let mut rs: Vec<&String> = Vec::new(); for (_, x) in items.iter() { if let Some(p) = &x.p { if !rs.contains(&p) { rs.push(p); } } } rs };
-              @for (k, p) in refs.iter().enumerate() { " " small.ref { (mkdwn_inline(ctx, db, &mut docs, p, &format!("variants.{}.p{}", gi, k))) } }
+              @if !refs.is_empty()
+              {
+                // the references are shown on hover / tap only, to keep the list minimal
+                " "
+                span.ref-mark.has-tip tabindex="0" aria-label=(ctx.t.variants_ref) {
+                  "※"
+                  span.tip-body {
+                    @for (k, p) in refs.iter().enumerate() { @if k > 0 { br; } (mkdwn_inline(ctx, db, &mut docs, p, &format!("variants.{}.p{}", gi, k))) }
+                  }
+                }
+              }
             }
           }
         }

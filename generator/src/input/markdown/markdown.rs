@@ -45,7 +45,7 @@ impl<'a> Transformer<'a>
       Options::ENABLE_SMART_PUNCTUATION | Options::ENABLE_HEADING_ATTRIBUTES | Options::ENABLE_GFM | Options::ENABLE_SUPERSCRIPT |
       Options::ENABLE_SUBSCRIPT | Options::ENABLE_WIKILINKS).into_offset_iter();
 
-    let iter = MarkdownMapper::new(chinese_chars, docs, self, parser, raw_md);
+    let iter = super::forms::FormsIter::new(MarkdownMapper::new(chinese_chars, docs, self, parser, raw_md));
 
     let mut html_output = String::new();
     pulldown_cmark::html::push_html(&mut html_output, iter);
