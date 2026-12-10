@@ -152,3 +152,8 @@
 石: {jiaguwen: [0, 4, 8, 9, 14, 17], jinwen: [0, 1, 2, 3], chuwenzi: [0, 4], qinwenzi: [0]}
 野: {jiaguwen: all, jinwen: [0, 1, 4], chuwenzi: [0, 8, 11], qinwenzi: [0, 5]}
 林: {jiaguwen: [0, 3, 7, 11], jinwen: [0, 1, 3, 8], chuwenzi: [0, 2], qinwenzi: [0]}
+宗: {jiaguwen: [0, 2, 8, 12, 21, 25], jinwen: [0, 3, 6, 40, 63, 84], chuwenzi: [0, 2, 8], qinwenzi: [0]}
+穴: {jiaguwen: [], jinwen: [], chuwenzi: [0, 1, 4, 5], qinwenzi: [0]}
+城: {jiaguwen: [], jinwen: [0, 1, 4, 7, 10, 15], chuwenzi: [0, 2, 8], qinwenzi: [0]}
+𩫏: {jiaguwen: [0, 2, 5, 9, 14, 21, 22], jinwen: [0, 1, 6, 11, 16], chuwenzi: [0, 5], qinwenzi: [0]}
+墉: {jiaguwen: [], jinwen: [0], chuwenzi: [0, 1, 3], qinwenzi: []}

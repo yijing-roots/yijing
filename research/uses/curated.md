@@ -929,3 +929,22 @@ c: {無君子莫治野人，無野人莫養君子 @孟 滕文公上}: "sem os se
 a: {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olha o meio do bosque: os cervos, tantos!"; {誕寘之平林，會伐平林 @詩 大雅 生民}: o menino 后稷, abandonado, "é posto no bosque da planície, e chegam lenhadores ao bosque" (e o salvam).
 b: {爰喪其馬，于以求之，于林之下 @詩 國風 擊鼓}: "perdemos os cavalos; onde procurá-los? debaixo do bosque"; {鬱彼北林 @詩 國風 晨風}: "espesso é aquele bosque do norte".
 c: {斧斤以時入山林，材木不可勝用也 @孟 梁惠王上}: "se o machado só entra no bosque da montanha na estação certa, a madeira não acaba".
+
+## 宗
+a: {沔彼流水，朝宗于海 @詩 小雅 沔水}: "a água corre cheia, e vai render homenagem (朝宗) ao mar" (como os senhores ao rei, e os parentes ao templo); {食之飲之，君之宗之 @詩 大雅 公劉}: "dá-lhes de comer e de beber; é o seu senhor, é o chefe do seu clã"; {懷德維寧，宗子維城 @詩 大雅 板}: "a virtude guardada é a paz; o filho herdeiro do clã é a muralha".
+b: {于以奠之？宗室牖下 @詩 國風 采蘋}: "onde pôr (a oferenda)? debaixo da janela do salão do clã" — e quem a preside é "a moça mais nova, pura" (有齊季女).
+c: {夫明白於天地之德者，此之謂大本大宗 @莊 天道}: "quem vê claro a virtude do céu e da terra tem a grande raiz, a grande origem (大宗)".
+
+## 穴
+a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o velho senhor 亶父 escavava abrigos, escavava covas: ainda não havia casas".
+b: {穀則異室，死則同穴 @詩 國風 大車}: "em vida, cada um no seu quarto; mortos, na mesma cova" (o juramento dos que se amam).
+c: {古之民，未知爲宮室時，就陵阜而居，穴而處 @墨 辭過}: "os povos antigos, quando ainda não sabiam fazer casas, moravam junto aos montes e encostas, em covas"; {夫豐狐文豹，棲於山林，伏於巖穴，靜也 @莊 山木}: "a raposa de pelo farto e o leopardo pintado moram nos bosques da montanha e se escondem nas grutas: é a quietude".
+
+## 城
+a: {築城伊淢，作豐伊匹 @詩 大雅 文王有聲}: "construiu a muralha com o seu fosso, fez a cidade de 豐 à medida"; {天子命我，城彼朔方 @詩 小雅 出車}: "o Filho do Céu me mandou: construir a muralha lá no norte" (城 como verbo).
+b: {桓公城楚丘以封之 @國 齊語}: "o duque 桓 levantou a muralha de 楚丘 e deu-a (ao povo de 衛, que tinha perdido a sua terra)".
+c: {鑿斯池也，築斯城也，與民守之 @孟 梁惠王下}: "cava este fosso, levanta esta muralha, e guarda-a junto com o povo" (o conselho a um país pequeno entre dois grandes).
+
+## 墉
+a: {穫之挃挃，積之栗栗，其崇如墉，其比如櫛，以開百室 @詩 周頌 良耜}: "colhem, chap, chap; empilham, tantas; os montes são altos como muros, juntos como os dentes de um pente; e abrem-se cem casas (para guardar)"; {若作室家，既勤垣墉，惟其塗墍茨 @書 梓材}: "como quem faz uma casa: depois de levantar com esforço os muros, ainda é preciso rebocar e cobrir de palha".
+b: {誰謂鼠無牙？何以穿我墉 @詩 國風 行露}: "quem diz que o rato não tem dentes? como então furou o meu muro?"; {夫德，福之基也，無德而福隆，猶無基而厚墉也 @國 晉語六}: "a virtude é o alicerce da boa sorte; ter muita sorte sem virtude é como um muro grosso sem alicerce".
