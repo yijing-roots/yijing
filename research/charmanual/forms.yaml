@@ -316,3 +316,28 @@
 棟: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 囊: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
 鉉: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+直: {jiaguwen: [0, 5, 9], jinwen: all, chuwenzi: [0, 5], qinwenzi: [0]}
+盈: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [1, 3]}
+虛: {jiaguwen: [], jinwen: [], chuwenzi: [0, 3], qinwenzi: [0]}
+甘: {jiaguwen: [1, 3, 13, 14], jinwen: [], chuwenzi: [0, 8], qinwenzi: []}
+苦: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+和: {jiaguwen: [], jinwen: [1, 2], chuwenzi: [0, 5], qinwenzi: [0]}
+龢: {jiaguwen: [0, 1], jinwen: [2, 4, 9, 15], chuwenzi: [], qinwenzi: []}
+憂: {jiaguwen: [], jinwen: [1, 2, 3], chuwenzi: [], qinwenzi: [0]}
+旬: {jiaguwen: [3, 12, 42, 58], jinwen: [0, 2], chuwenzi: [0], qinwenzi: [0]}
+八: {jiaguwen: [4, 10], jinwen: [2, 11], chuwenzi: [0], qinwenzi: [0]}
+前: {jiaguwen: [], jinwen: [1, 4, 6], chuwenzi: [0, 7], qinwenzi: [0]}
+北: {jiaguwen: [3, 15, 18], jinwen: [0, 2, 13], chuwenzi: [0], qinwenzi: [0]}
+正: {jiaguwen: [0, 3, 28], jinwen: [0, 10, 24, 93], chuwenzi: [0, 2], qinwenzi: [0]}
+何: {jiaguwen: [0, 17, 42], jinwen: [0, 6, 16], chuwenzi: [0], qinwenzi: []}
+或: {jiaguwen: [], jinwen: [0, 6, 12, 23], chuwenzi: [0, 4], qinwenzi: [0]}
+則: {jiaguwen: [], jinwen: [0, 7, 9, 23], chuwenzi: [0, 5], qinwenzi: [0]}
+斯: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [0, 6], qinwenzi: []}
+剛: {jiaguwen: [0, 2], jinwen: [0, 1], chuwenzi: [0, 2], qinwenzi: [0]}
+柔: {jiaguwen: [], jinwen: [], chuwenzi: [0, 2], qinwenzi: [0]}
+健: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+順: {jiaguwen: [0], jinwen: [0, 1, 3], chuwenzi: [0], qinwenzi: [0]}
+常: {jiaguwen: [], jinwen: [0], chuwenzi: [0, 2], qinwenzi: [0]}
+始: {jiaguwen: [], jinwen: [1, 3, 9], chuwenzi: [], qinwenzi: [0]}
+美: {jiaguwen: [0, 6, 14], jinwen: [1, 2], chuwenzi: [], qinwenzi: [0]}
+誰: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: all}

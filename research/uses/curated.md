@@ -1618,3 +1618,115 @@ d: {上棟下宇，以蔽風雨 @淮 氾論訓}: os sábios "fizeram as casas co
 ## 囊
 a: {迺裹餱糧，于橐于囊 @詩 大雅 公劉}: o antepassado 公劉, ao partir com o seu povo: "embrulhou as provisões secas, nos sacos pequenos e nos grandes".
 c: {然而巨盜至，則負匱揭篋擔囊而趨，唯恐緘縢扃鐍之不固也 @莊 胠篋}: as pessoas amarram bem os baús e os sacos contra os ladrõezinhos; "mas quando chega o grande ladrão, ele leva nas costas os baús, as caixas e os sacos, e sai correndo, com medo apenas de que as cordas e as trancas não estejam bem firmes".
+
+## 直
+a: {周道如砥，其直如矢 @詩 小雅 大東}: "o caminho de Zhou é liso como a pedra de amolar, reto (直) como uma flecha"; {俾立室家，其繩則直 @詩 大雅 緜}: os antepassados dos Zhou levantam as casas: "o fio (de marcar) está reto".
+b: {木曰曲直 @書 洪範}: nas cinco fases, "a madeira: o que se curva e o que é reto"; {師直為壯，曲為老 @左 僖公 28}: "um exército que tem razão (直, reto) é forte; o que não tem (曲, torto) é fraco"; {父爲子隱，子爲父隱，直在其中矣 @論 子路}: "o pai encobre o filho, o filho encobre o pai: a retidão está nisso" (o 直 de 孔子, que passa pelo afeto).
+c: {直而溫，寬而栗 @書 堯典}: "reto e afável, largo e firme" (as qualidades a ensinar).
+
+## 盈
+a: {我倉既盈，我庾維億 @詩 小雅 楚茨}: "os nossos celeiros já estão cheios, as nossas medas são incontáveis"; {百室盈止，婦子寧止 @詩 周頌 良耜}: depois da colheita, "as cem casas estão cheias, mulheres e crianças em paz".
+b: {采采卷耳，不盈頃筐 @詩 國風 卷耳}: "colho e colho a bardana, e não encho o cesto raso" (a moça que pensa no ausente); {日困而還，月盈而匡 @國 越語下}: "o sol, chegando ao extremo, volta; a lua, cheia, começa a minguar"; {盈而蕩，天之道也 @左 莊公}: "encher e depois esvaziar: é o caminho do céu".
+c: {流水之為物也，不盈科不行 @孟 盡心上}: "a água corrente não segue adiante sem encher os buracos"; {察乎盈虛，故得而不喜，失而不憂 @莊 秋水}: "quem conhece o cheio e o vazio, quando ganha não se alegra, quando perde não se aflige".
+
+## 虛
+b: {升彼虛矣，以望楚矣 @詩 國風 定之方中}: "subo àquele monte (虛), para olhar 楚 (o lugar da nova cidade)"; depois 卜云其吉, "consultado o oráculo, é 吉"; {而封於殷虛 @左 定公 4}: "e foi feito senhor nas ruínas de 殷 (殷虛)"; {亡而爲有，虛而爲盈 @論 述而}: "não ter e fingir ter, ser vazio e fingir cheio".
+c: {虛而往，實而歸 @莊 德充符}: os discípulos de 王駘 "vão vazios e voltam cheios"; {不信仁賢，則國空虛 @孟 盡心下}: "sem confiar nos bons e capazes, o país fica vazio".
+d: {雖有城郭，名曰虛邑 @繁露 卷6}: o país onde ninguém obedece: "mesmo tendo muralhas, chama-se cidade vazia (虛邑)".
+
+## 甘
+a: {以祈甘雨，以介我稷黍 @詩 小雅 甫田}: "para pedir a chuva doce (甘雨), para ajudar o nosso painço"; {盜言孔甘，亂是用餤 @詩 小雅 巧言}: "a fala dos ladrões é muito doce, e a desordem se alimenta dela".
+b: {誰謂荼苦，其甘如薺 @詩 國風 谷風}: "quem diz que a serralha é amarga? é doce como a bolsa-de-pastor" (a mulher repudiada: a dor dela é mais amarga); {蔽芾甘棠，勿翦勿伐 @詩 國風 甘棠}: "a pereira (甘棠) frondosa: não a podeis, não a corteis" (ali descansou o senhor de 召); {幣重而言甘，誘我也 @左 僖公 10}: "presentes pesados e palavras doces: é para nos atrair".
+c: {是以甘井近竭，招木近伐 @墨 親士}: "por isso o poço de água doce é o primeiro a secar, a árvore alta é a primeira a ser cortada".
+
+## 苦
+a: {心之憂矣，其毒大苦 @詩 小雅 小明}: "o meu coração está aflito: o veneno é muito amargo".
+b: {誰謂荼苦，其甘如薺 @詩 國風 谷風}: "quem diz que a serralha é amarga? é doce como a bolsa-de-pastor"; {匏有苦葉，濟有深涉 @詩 國風 匏有苦葉}: "a cabaça tem folhas amargas, o vau tem passagens fundas" (a cabaça seca servia de boia para atravessar o rio); {有子七人，母氏勞苦 @詩 國風 凱風}: "sete filhos, e a mãe trabalhou duro (勞苦)".
+c: {能少嘗之甘謂甘，多嘗謂苦 @墨 天志下}: "provar um pouco e chamar de doce, provar muito e chamar de amargo" (quem faz isso não sabe o que é doce e o que é amargo); {必先苦其心志，勞其筋骨 @孟 告子下}: "(o céu) primeiro amarga o coração e a vontade, cansa os músculos e os ossos" (de quem vai receber uma grande tarefa).
+
+## 和
+a: {喤喤厥聲，肅雝和鳴，先祖是聽 @詩 周頌 有瞽}: os instrumentos do templo: "forte é o som, grave e harmonioso (和鳴); os antepassados escutam"; {自作不和，爾惟和哉 @書 多方}: "vós mesmos criastes a discórdia: sede harmoniosos (和)".
+b: {和如羹焉 @左 昭公 20}: 晏子 explica ao duque a diferença entre 和 e 同 (igual): "o 和 é como uma sopa": água, fogo, vinagre, molhos, sal e ameixa, que o cozinheiro tempera (宰夫和之); {以他平他謂之和 @國 鄭語}: "equilibrar uma coisa com outra (diferente) chama-se 和"; {君子和而不同，小人同而不和 @論 子路}: "o senhor está em harmonia sem ser igual; o pequeno é igual sem estar em harmonia".
+c: {八音克諧，無相奪倫，神人以和 @書 堯典}: "os oito sons concordam, nenhum toma o lugar do outro: espíritos e homens ficam em harmonia".
+
+## 憂
+a: {心之憂矣，云如之何 @詩 小雅 小弁}: "o meu coração está aflito: que fazer?"; {王事靡盬，憂我父母 @詩 小雅 北山}: "o serviço do rei não tem fim, e me aflijo pelos meus pais"; {假寐永歎，維憂用老 @詩 小雅 小弁}: "deitado sem dormir, suspiro longamente: é a aflição que me envelhece".
+b: {出自北門，憂心殷殷 @詩 國風 北門}: "saio pela porta do norte, o coração aflito"; {外寧必有內憂 @左 成公 16}: "paz fora, e haverá certamente aflição dentro".
+c: {察乎盈虛，故得而不喜，失而不憂 @莊 秋水}: "quem conhece o cheio e o vazio, quando ganha não se alegra, quando perde não se aflige"; {有采薪之憂 @孟 公孫丑下}: "tem a aflição de quem colhe lenha", um modo polido de dizer "está doente".
+
+## 旬
+a: {要囚，服念五六日，至于旬時 @書 康誥}: sobre julgar um preso: "pensar nisso cinco, seis dias, até um 旬 (dez dias)"; {王命召虎，來旬來宣 @詩 大雅 江漢}: "o rei ordenou a 召虎: vai por toda parte (旬), vai espalhar (a ordem)", o 旬 do 說文 (徧, "por toda a volta").
+b: {春，楚子圍鄭，旬有七日 @左 宣公 12}: "na primavera, o senhor de 楚 cercou 鄭 por um 旬 e sete dias" (dezessete dias); {月會、旬修，日完不忘 @國 周語中}: "reunir a cada mês, rever a cada 旬, completar a cada dia, sem esquecer".
+c: {期三百有六旬有六日 @書 堯典}: "o ano tem trezentos e seis 旬 e seis dias" (366 dias).
+
+## 八
+a: {每懷靡及，四牡彭彭，八鸞鏘鏘 @詩 大雅 烝民}: "quatro cavalos a galope, oito guizos (鸞) tilintando"; {於粲洒埽，陳饋八簋 @詩 小雅 伐木}: "a casa varrida e brilhante: servem-se oito tigelas (簋)".
+b: {七月流火，八月萑葦 @詩 國風 七月}: "no sétimo mês a estrela do Fogo desce; no oitavo, (corta-se) o junco"; {遇艮之八 @左 襄公 9}: 穆姜 consulta o milefólio e "encontra o oito de 艮" (veja [[Linhas que mudam]]); {臣筮之，得泰之八 @國 晉語四}: "consultei o milefólio e obtive o oito de 泰".
+c: {百畝之糞，上農夫食九人，上次食八人 @孟 萬章下}: "cem 畝 adubados: o melhor lavrador alimenta nove pessoas, o seguinte oito"; {武王八年征伐耆 @書 耆夜}: "no oitavo ano, o rei 武 atacou 耆" (tiras de 清華, c. 305 AEC).
+
+## 前
+a: {在今予小子旦，非克有正，迪惟前人光 @書 君奭}: 周公: "eu, o pequeno 旦, não sei corrigir; sigo só a luz dos de antes (前人)"; {先輅在左塾之前 @書 顧命}: "o primeiro carro está diante do pavilhão da esquerda".
+b: {伯也執殳，爲王前驅 @詩 國風 伯兮}: "o meu senhor, com a lança, vai à frente (前驅) do rei"; {簡兮簡兮，方將萬舞，日之方中，在前上處 @詩 國風 簡兮}: "a grande dança vai começar; o sol está no meio do céu; ele está na frente, no alto".
+c: {便嬖不足使令於前與 @孟 梁惠王上}: "os favoritos não bastam para servir diante (前) de vós?"; {與升射者相左，交于階前，相揖 @儀 大射}: no rito do tiro, os arqueiros "se cruzam diante dos degraus (階前) e se saúdam".
+
+## 北
+a: {陟彼北山，言采其杞 @詩 小雅 北山}: "subo a montanha do norte para colher o goji (杞)"; {維北有斗，不可以挹酒漿 @詩 小雅 大東}: "ao norte há a Concha (斗, a Ursa Maior), mas não serve para tirar vinho"; {豺虎不食，投畀有北 @詩 小雅 巷伯}: sobre o caluniador: "se os chacais e os tigres não o comerem, jogai-o ao norte (o país frio do norte)".
+b: {出自北門，憂心殷殷 @詩 國風 北門}: "saio pela porta do norte, o coração aflito"; {三戰三北，乃至於吳 @國 吳語}: o exército de 越 vence 吳 "três vezes, e três vezes (吳) foge (北)", e chega à capital de 吳.
+c: {魯人從君戰，三戰三北 @韓 五蠹}: "um homem de 魯 foi à guerra com o seu senhor, e três vezes fugiu (北)": tinha um pai velho para sustentar.
+
+## 正
+a: {維龜正之，武王成之 @詩 大雅 文王有聲}: sobre a nova capital: "a tartaruga (o oráculo) a confirmou (正), o rei 武 a construiu"; {正月繁霜，我心憂傷 @詩 小雅 正月}: "no primeiro mês (正月; para o 毛傳, "o quarto mês de Xia", 夏之四月, quando a geada é um mau sinal), muita geada: o meu coração está aflito".
+b: {名不正，則言不順 @論 子路}: "se os nomes não estão certos (正), as palavras não seguem"; {禮以行義，信以守禮，刑以正邪 @左 僖公 28}: "o rito para pôr em prática o justo, a confiança para guardar o rito, a punição para endireitar (正) o torto".
+c: {征之為言正也，各欲正己也，焉用戰 @孟 盡心下}: "征 (marchar contra) quer dizer 正 (corrigir): cada um quer ser corrigido; para que a guerra?" (o 孟子 liga as duas palavras); {夏氏有罪，予畏上帝，不敢不正 @書 湯誓}: 湯 contra 夏: "夏 tem culpa; temo o Senhor do Alto, não ouso deixar de corrigi-lo (正)".
+
+## 何
+a: {吉夢維何 @詩 小雅 斯干}: "o sonho de bom agouro, qual é?"; {何蓑何笠，或負其餱 @詩 小雅 無羊}: os pastores voltam "carregando (何) a capa de palha, carregando o chapéu; alguns levam a comida seca nas costas": 何 no sentido de "carregar".
+b: {無衣無褐，何以卒歲 @詩 國風 七月}: "sem roupa, sem pano grosso, como (何以) acabar o ano?"; {寇深矣，若之何 @左 僖公 15}: "o inimigo entrou fundo: que fazer (若之何)?".
+c: {何必曰利 @孟 梁惠王上}: "por que (何) falar necessariamente de proveito?" (孟子 ao rei de 梁).
+
+## 或
+a: {或息偃在牀，或不已于行 @詩 小雅 北山}: "uns descansam deitados na cama, outros não param de andar (a serviço)"; {或降于阿，或飲于池，或寢或訛 @詩 小雅 無羊}: o gado: "uns descem à encosta, outros bebem no lago, uns dormem, outros se mexem"; {作其即位，乃或亮陰，三年不言 @書 無逸}: o rei 高宗: "ao subir ao trono, ficou de luto, e por três anos não falou".
+b: {鼓人或請以城叛 @國 晉語九}: "alguém (或) do povo de 鼓 propôs trair a cidade".
+c: {或勞心，或勞力 @孟 滕文公上}: "uns trabalham com o coração (a mente), outros com a força".
+
+## 則
+a: {天生烝民，有物有則 @詩 大雅 烝民}: "o céu gerou o povo: onde há coisas, há regras (則)"; {既見君子，我心則降 @詩 小雅 出車}: "vi o senhor, e então (則) o meu coração se acalmou".
+b: {伐柯伐柯，其則不遠 @詩 國風 伐柯}: "cortar um cabo de machado, cortar um cabo de machado: o modelo (則) não está longe" (está na mão, no cabo do machado que se usa); {名不正，則言不順 @論 子路}: "se os nomes não estão certos, então as palavras não seguem".
+c: {不直則道不見，我且直之 @孟 滕文公上}: "se não se fala direito (直), então (則) o caminho não aparece; vou falar direito" (veja [[直]]).
+
+## 斯
+a: {於萬斯年，受天之祜 @詩 大雅 下武}: "por dez mil anos (斯, partícula) receber a bênção do céu"; {弓矢斯張，干戈戚揚 @詩 大雅 公劉}: "os arcos e flechas então (斯) se estendem, os escudos e lanças se erguem".
+b: {墓門有棘，斧以斯之 @詩 國風 墓門}: "na porta do túmulo há espinheiros: com o machado se racham (斯)" (o verso que o 說文 cita); {子在川上曰：逝者如斯夫 @論 子罕}: 孔子 na beira do rio: "o que passa é assim (如斯), como isto".
+
+## 剛
+a: {人亦有言：柔則茹之，剛則吐之 @詩 大雅 烝民}: "diz o povo: o mole, engole-se; o duro, cospe-se" (mas 仲山甫 não engole o mole nem cospe o duro); {采薇采薇，薇亦剛止 @詩 小雅 采薇}: "colho a ervilhaca, colho a ervilhaca: a ervilhaca já endureceu" (o tempo passa longe de casa); {旅力方剛，經營四方 @詩 小雅 北山}: "as forças ainda são firmes (剛), para cuidar dos quatro cantos".
+b: {一曰正直，二曰剛克，三曰柔克 @書 洪範}: as três virtudes: "a primeira, o reto e direito (正直); a segunda, vencer pela firmeza (剛克); a terceira, vencer pela brandura (柔克)"; {不競不絿，不剛不柔 @詩 商頌 長發}: sobre 湯: "não disputava, não se apressava; nem duro, nem mole".
+c: {寬而栗，柔而立，愿而恭，亂而敬，擾而毅，直而溫，簡而廉，剛而塞，彊而義 @書 皐陶謨}: as nove virtudes de 皋陶: "largo e firme, brando e de pé…, reto e afável…, duro e cheio (剛而塞), forte e justo": cada qualidade com o seu contrário.
+
+## 柔
+a: {荏染柔木，君子樹之 @詩 小雅 巧言}: "a árvore flexível (柔木), macia, o senhor a planta"; {柔遠能邇，以定我王 @詩 大雅 民勞}: "abrandar os de longe, tratar bem os de perto, para firmar o nosso rei"; {維仲山甫，柔亦不茹，剛亦不吐 @詩 大雅 烝民}: "仲山甫: o mole, não o engole; o duro, não o cospe".
+b: {一曰正直，二曰剛克，三曰柔克 @書 洪範}: "a terceira (virtude): vencer pela brandura (柔克)"; {柔而不屈，彊而不剛 @國 越語下}: "brando sem se dobrar, forte sem ser duro".
+
+## 健
+c: {無取健，無取詌，無取口啍。健，貪也 @荀 哀公篇}: 孔子 sobre quem escolher: "não escolhais o 健 (o forte), nem o 詌, nem o de boca solta: o 健 é o cobiçoso" (aqui 健 tem um sentido ruim).
+d: {貴壯健，賤老弱 @史 卷110}: sobre os 匈奴: "honram os fortes (壯健) e desprezam os velhos e fracos".
+
+## 順
+a: {不識不知，順帝之則 @詩 大雅 皇矣}: o Senhor do Alto ao rei 文: "sem saber, sem conhecer, segue a regra do Senhor"; {篤公劉，于胥斯原，既庶既繁，既順迺宣 @詩 大雅 公劉}: no lugar da nova terra: "o povo já é numeroso, já está em ordem (順) e à vontade".
+b: {知子之順之，雜佩以問之 @詩 國風 女曰鷄鳴}: "sei que és atencioso (順) com eles (os amigos), e te dou as pedras do meu cinto para lhes dar"; {名不正，則言不順 @論 子路}: "se os nomes não estão certos, as palavras não seguem (順)".
+
+## 常
+a: {乃生男子，載寢之牀，載衣之裳 @詩 小雅 斯干}: com 裳, a outra escrita de 常: "nasce um menino: deitam-no na cama, vestem-no com a saia (裳)"; {彼月而食，則維其常 @詩 小雅 十月之交}: "que a lua seja comida (o eclipse da lua), isso é o de sempre (常)" (o do sol, não).
+b: {綠衣黃裳 @詩 國風 綠衣}: "a túnica verde, a saia amarela (黃裳)", como no [[Hex02L5]]; {悠悠蒼天，曷其有常 @詩 國風 鴇羽}: "ó céu azul sem fim: quando haverá o de sempre (a vida normal)?"; {天六地五，數之常也 @國 周語下}: "o céu seis, a terra cinco: são os números constantes".
+
+## 始
+a: {經始靈臺，經之營之 @詩 大雅 靈臺}: "começou (經始) a torre do espírito, mediu-a e a construiu"; {其香始升，上帝居歆 @詩 大雅 生民}: no sacrifício: "o perfume começa a subir, e o Senhor do Alto se compraz".
+b: {九年春，王三月癸酉，大雨霖以震，書始也 @左 隱公 9}: "no nono ano, primavera, terceiro mês do rei, dia 癸酉: grande chuva e trovão. Registra-se o começo (da chuva)".
+
+## 美
+b: {有美一人，傷如之何 @詩 國風 澤陂}: "há uma pessoa bela: que dor, que fazer?"; {美哉 @左 襄公 29}: 季札, ouvindo as músicas dos países em 魯, diz a cada uma: "belo!" (美哉).
+c: {天地有大美而不言 @莊 知北遊}: "o céu e a terra têm uma grande beleza, e não falam"; {西施之沈，其美也 @墨 親士}: "西施 afogou-se por causa da sua beleza" (como o poço doce que seca primeiro: veja [[甘]]).
+
+## 誰
+a: {彼何人斯，其心孔艱。胡逝我梁，不入我門。伊誰云從 @詩 小雅 何人斯}: "quem é esse? o seu coração é muito difícil… a quem ele segue (誰)?".
+b: {誰能亨魚，溉之釜鬵 @詩 國風 匪風}: "quem (誰) sabe cozinhar (亨) o peixe? eu lavo a panela para ele"; {以此眾戰，誰能禦之 @左 僖公 4}: "lutando com esta multidão, quem (誰) poderia resistir?".
