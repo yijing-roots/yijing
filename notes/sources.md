@@ -75,6 +75,7 @@ Please note that I don't read Chinese, so please let me know if you find anythin
     * `出土文献研究视野与方法 第一辑.pdf` (281 pages): 國立政治大學中國文學系 (ed.)《出土文獻研究視野與方法》 第一輯 (2009-10). Book page = PDF page − 8. Its first article is 陳伯适〈出土簡帛《周易》參校鄭玄與王弼異文——異文考釋與版本問題之探討〉 (book pp.1-52, PDF pp.9-60). Not read yet.
 
 ## Books to look for
+* (2026-12-10, for [[Rituais e sacrifícios]] / [[Vasos de bronze]]) a book on Zhou bronzes and ritual archaeology, to check what is marked "não conferido em fonte primária": Lothar von Falkenhausen, *Chinese Society in the Age of Confucius* (2006); Li Feng, *Early China: A Social and Cultural History* (2013); 《殷墟婦好墓》 (文物出版社, 1980).
 The user looks for these little by little (2026-12-08); most useful first. Put what is found in srcmat and note it above.
 * A better scan of 韓自強《阜陽漢簡〈周易〉研究》 (王聰潘's 《阜陽漢簡〈周易〉校釋》, added 2026-12-10, has no plates; our `srcmat/阜阳汉简《周易》研究.pdf` has about 25 px per character in the 釋文 and very small plates: the Fuyang doubts under "Pending review" (notes/review.md) cannot be settled with it). The user will look for it (asked 2026-12-09, for 2026-12-10). Not found on the open web (searched 2026-12-10).
 * Better photos of the Mawangdui silk: ~~《長沙馬王堆漢墓簡帛集成》 volume 壹 (colour plates)~~: found 2026-12-10 (see srcmat, [[Jicheng I]]), but our PDF compresses the plates heavily: a character is no larger than in `mawangdui-hi.pdf`, and it settled none of the open -mw doubts (see Pending review).
