@@ -622,3 +622,13 @@ a: {維此文王，小心翼翼 @詩 大雅 大明}: "este rei 文, de coração
 b: {仲氏任只，其心塞淵 @詩 國風 燕燕}: "a irmã 仲 é confiável: o seu coração é pleno e profundo"; {我心之憂，日月逾邁 @書 秦誓}: "a aflição do meu coração: os dias e os meses passam".
 c: {心之官則思 @孟 告子上}: "o ofício do coração é pensar; pensando, alcança; sem pensar, não alcança".
 d: {故心者，形之主也；而神者，心之寶也 @淮 精神訓}: "o coração é o senhor do corpo, e o espírito é o tesouro do coração".
+
+## 邑
+a: {今朕作大邑于兹洛 @書 多士}: "agora faço uma grande cidade aqui, no 洛" (a nova capital dos Zhou); {肆予敢求爾于天邑商 @書 多士}: 天邑商, "a cidade celeste de Shang", a capital vencida; {于邑于謝 @詩 大雅 崧高}: 邑 como verbo, "fundar a cidade em 謝".
+b: {鄖人軍其郊，必不誡，且日虞四邑之至也 @左 桓公 11}: "a gente de 鄖 acampa nos seus arredores (郊): não estará de guarda (不誡), e cada dia espera as tropas das quatro cidades" (compare 邑人不誡 no [[Hex08L5]]); {十室之邑，必有忠信如丘者焉 @論 公冶長}: "num povoado de dez casas haverá alguém tão leal e sincero quanto eu" (孔子): o 邑 pode ser bem pequeno.
+c: {九夫為井，四井為邑，四邑為丘 @周禮 地官司徒}: "nove famílias fazem um 井 (um campo dividido), quatro 井 um 邑, quatro 邑 um 丘": a divisão ideal da terra (compare 改邑不改井 no [[Hex48]]).
+
+## 國
+a: {昔先王受命，有如召公，日辟國百里，今也日蹙國百里 @詩 大雅 召旻}: "antes, com 召公, o país se alargava cem 里 por dia; hoje encolhe cem 里 por dia"; {皇天既付中國民 @書 梓材}: 中國, "o país do centro" (as terras dos Zhou, entre os povos de fora), ainda não "a China".
+b: {國之大事，在祀與戎 @左 成公 13}: "as grandes coisas do país são o sacrifício e a guerra"; {是謂「觀國之光，利用賓于王。」 @左 莊公 22}: numa consulta com as varetas, a linha [[Hex20L4]] é lida como "ter um país" (o menino consultado terá um país, não este, mas outro).
+c: {國人皆曰賢，然後察之 @孟 梁惠王下}: 國人, "a gente da capital", cuja opinião o soberano deve ouvir.

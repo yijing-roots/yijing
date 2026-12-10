@@ -95,3 +95,5 @@
 血: {jiaguwen: all, jinwen: [], chuwenzi: [0, 3], qinwenzi: [0]}
 耳: {jiaguwen: all, jinwen: [1, 2, 4, 7, 8, 9, 10, 11, 13], chuwenzi: [0, 5], qinwenzi: [0]}
 心: {jiaguwen: all, jinwen: [1, 3, 4, 5, 7, 9, 10, 11, 12, 18, 19], chuwenzi: [0, 10], qinwenzi: [0]}
+邑: {jiaguwen: [0, 1, 3, 6, 8, 11, 13, 15, 17], jinwen: [1, 3, 4, 7, 9, 13, 17, 21, 25, 33, 40], chuwenzi: [0, 1], qinwenzi: [0]}
+國: {jiaguwen: [], jinwen: all, chuwenzi: [0, 1, 3, 4], qinwenzi: [0]}
