@@ -1,0 +1,26 @@
+# research
+
+Our working material, kept in git because it may be published: nothing here is under someone else's copyright
+(or, for the images, each folder's SOURCES.txt gives the licence). The copyrighted books, their OCR and page crops,
+the web caches and the museum photos stay in `srcmat/` (git-ignored, local only). Neither folder is mentioned in
+the site content: the pages cite the source pages in `content/sources`.
+
+- `tools/`: our helper scripts (see `tools/README.md`). They read the books from `srcmat/` and write to `content/`.
+- `index.yaml`: for every hexagram, its page in each source PDF (made by `tools/build_index.py`).
+- `texts/`: classical texts downloaded from zh.wikisource (public domain; `tools/wsget.py`).
+- `variants/`: our reading of the variant lists of 王化平《周易卦爻辭校釋》 (`variants.tsv`, `dates.tsv`,
+  `glossary.tsv`, `pages.tsv`, `doubts.txt`) and `insert.py`, which writes them into the hexagram files.
+  The page crops of the book (`crops/`, `mont/`, `tags/`) stay in `srcmat/variants/`.
+- `dunhuang/`: our readings of the Dunhuang manuscripts (`p*.tsv`) and `notes.py` (the `source_notes`).
+- `fuyang/`: our reading of 韓自強's 釋文 (`hzq.txt`), notes, and the build/apply scripts for `fu`.
+- `xiping/`: our transcriptions of the Xiping stones (from 馬衡's 集存, Luo, the Shanghai Museum photo) and `align.py`.
+- `quotes/`: the search for quotations of the Yi in `texts/` (scripts and their tsv output).
+- `charmanual/`: the hand-written templates of the character pages (`tools/charpage.py`), `forms.yaml`, `titles.tsv`.
+- `symbols/`: `pages.py` (our summaries; writes `content/symbols`), `china.py`, `list.tsv`, and two search
+  helpers (`kw.py`, `allan.py`) that read the plain texts of the books in `srcmat/symbols/`.
+- `tsinghua/`: scripts and our texts (`data.py`) for the -tsi usage pages (and some Mawangdui photo-matching scripts).
+- `images/`: public-domain or freely licensed images, each folder with its `SOURCES.txt`:
+  - `dunhuang/`: BnF Pelliot chinois photos (Gallica IIIF; rightsstatements.org NoC-NC: no copyright,
+    non-commercial reuse, attribution "Source gallica.bnf.fr / BnF").
+  - `xiping-commons/`: Xiping stone rubbings and photos from Wikimedia Commons (public domain or CC BY-SA).
+  - `luo-xiping/`: 羅振玉《漢熹平石經殘字集錄》, scans from ctext.org (public-domain book).

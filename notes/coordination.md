@@ -19,7 +19,7 @@ This file is for 元, the Claude who coordinates the work on this project, and f
 - CLAUDE.md: the project, its premises and the core conventions (short; loaded in every session), with an index of the notes.
 - notes/conventions.md: front-matter formats and the detailed and technical notes; notes/sources.md: the srcmat catalogue and "Books to look for"; notes/milestones.md: milestones and current work; notes/open-tasks.md: the open tasks; notes/review.md: "To check on the printed books", "To check when translating", "Pending review by the user".
 - Memory (`~/.claude/projects/-src-compartilhado-iching/memory/`): rules learned from the team (one file each, index in MEMORY.md).
-- `srcmat/tools/README.md`: the helper scripts.
+- `research/tools/README.md`: the helper scripts.
 
 ## Planned (2026-12-10)
 - Split CLAUDE.md into smaller documents under `notes/` (sources catalogue, conventions, open tasks, review lists), keeping CLAUDE.md short with pointers.

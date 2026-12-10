@@ -118,13 +118,15 @@ Transcription conventions for `mw` and `sh` (agreed while transcribing; see `con
 * Do not create image pages for characters that some common OS font renders (the browser falls back to it); only for characters that are not in Unicode or that no installed font has.
 
 #### content/symbols
-Symbol pages (started 2026-12-09, the user asked): one page per thing that the old drawings show (tree, foot, moon, shell…), with what the three symbol dictionaries say about it (comparative mythology and Jung's archetypes of the collective unconscious), what they say about China (not checked unless said), and our notes on the drawings (marked as ours). English file names (Tree.md, title in both languages; the content in Tree.pt-br.md); `index` lists them. Written by `srcmat/symbols/pages.py` (the summaries live there: edit them there and rerun). Character pages link their symbols in a bullet "Símbolos no desenho" at the top of Interpretações (in the templates `srcmat/charmanual/C.md`). These are interpretations, never facts about the drawing.
+Symbol pages (started 2026-12-09, the user asked): one page per thing that the old drawings show (tree, foot, moon, shell…), with what the three symbol dictionaries say about it (comparative mythology and Jung's archetypes of the collective unconscious), what they say about China (not checked unless said), and our notes on the drawings (marked as ours). English file names (Tree.md, title in both languages; the content in Tree.pt-br.md); `index` lists them. Written by `research/symbols/pages.py` (the summaries live there: edit them there and rerun). Character pages link their symbols in a bullet "Símbolos no desenho" at the top of Interpretações (in the templates `research/charmanual/C.md`). These are interpretations, never facts about the drawing.
 
 #### content/sources
 Stub articles (currently) to provide citation for the sources used - create as needed.
 
-### srcmat (ignored in git)
+### srcmat (ignored in git) and research (in git)
 Contains the source material that is being used for this work. It is ignored from git for copyright reasons but should be available locally:
+
+`research/` (in git, since 2026-12-10) holds what may be published: our scripts (`research/tools`), our data and readings (variants, dunhuang, fuyang, xiping, quotes, charmanual, symbols, tsinghua, `index.yaml`), the public-domain classical texts from Wikisource (`research/texts`) and public-domain or freely licensed images (`research/images`). `srcmat/` keeps the copyrighted books, their OCR and crops, the web caches and the museum photos. See `research/README.md`. Neither is mentioned in the content.
 
 Catalogue of the books and folders (page offsets, maps) and the books still to look for: [notes/sources.md](notes/sources.md).
 
@@ -133,7 +135,7 @@ The rules every session needs. Details and technical notes are in [notes/convent
 * Coordination: read `notes/coordination.md` (who 元 is, how the work is shared with sub-agents, what is planned).
 * On the site there is one voice: 'nossa'. Never attribute content to 'the user' or to Claude (the team, 2026-12-10).
 * Never mention `srcmat` (paths, tools, "the copy in srcmat") in the content: it is for local use only and will not be available to readers (the user, 2026-12-09). Say "the Wikisource edition", "our PDF", "we have the book", or cite the source page instead. `grep -rn srcmat content` must list nothing. `charpage.py` was fixed accordingly.
-* Helper scripts live in `srcmat/tools/` (documented in `srcmat/tools/README.md`, which is git-ignored with the rest of srcmat). The session scratchpad is wiped between sessions, so put any tool worth keeping there. `srcmat/.tmp` holds temporary images and `srcmat/web` is the cache of zi.tools / CUHK pages.
+* Helper scripts live in `research/tools/` (in git; documented in `research/tools/README.md`). The session scratchpad is wiped between sessions, so put any tool worth keeping there. `srcmat/.tmp` holds temporary images and `srcmat/web` is the cache of zi.tools / CUHK pages.
 * Building:
     * Run `cd generator && CARGO_TARGET_DIR=<a writable dir> cargo run -- --check --no-fonts` (about a minute). It builds once and ends with `==== N error(s), M warning(s) ====` and the list: invalid wikilinks (file, line, reason), front-matter errors (file and field), images a page uses that do not exist, pages without front matter (warnings). Exit code 1 when there are errors. Drop `--no-fonts` when the site is to be served (new characters need the subset fonts). `--help` lists the options (`--verbose`, `--content DIR`, `--dist DIR`).
     * Plain `cargo run` is the watch mode, for working with a browser open; it prints the same summary after every rebuild.
