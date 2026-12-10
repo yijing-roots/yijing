@@ -39,6 +39,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.9 do PDF].
+* [[Hou Naifeng 2009]] (pp.76, 78): transcreve a mesma forma (尸 sobre 示); não a comenta.
 
 ## Interpretações
 * Leitura tradicional: 輿尸 = "carregar cadáveres em carroça" (a derrota do exército).

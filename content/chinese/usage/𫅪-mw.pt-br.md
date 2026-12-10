@@ -54,6 +54,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 翡 \[pp.1, 6, 7 do PDF].
+* [[Hou Naifeng 2009]] (pp.11, 475-476): imprime 翡 (非 sobre 羽, a ordem inversa da nossa) no [[Hex01L5]] e no [[Hex62L1]] / [[Hex62L6]]; não distingue as duas ordens e não comenta a forma. Cita o 異文釋 de 李富孫: textos de Han escrevem 飛 como 蜚.
 
 ## Interpretações
 * (Jicheng) Forma de 翡, usada por 飛, pelo som.

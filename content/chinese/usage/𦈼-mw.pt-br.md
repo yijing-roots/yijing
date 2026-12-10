@@ -35,6 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 垂 \[p.9 do PDF].
+* [[Hou Naifeng 2009]] (p.309): imprime 垂, a forma comum; não comenta a forma.
 
 ## Interpretações
 * (Jicheng) É 𦈼, usado por 垂.

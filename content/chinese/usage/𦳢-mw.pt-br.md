@@ -34,6 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
+* [[Hou Naifeng 2009]] (p.116): transcreve a mesma forma; o 案 só trata da frase 拔茅連茹.
 
 ## Interpretações
 * (Zhang Zhenglang) 𦳢 é a forma "antiga" (古文) do 《易》 para 彙, como registra o 《釋文》.

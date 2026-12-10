@@ -35,6 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   ![Liao Mingchun](/chinese/pict/𣐹-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.6 do PDF]
 * [[Zhang Zhenglang]], 《六十四卦》校勘記 (sobre o [[Hex48L4]]; p.76 do livro; escrita à mão; nossa leitura): "𣐹即椒，王弼本作甃。椒假為甃" — "𣐹 é 椒 (a pimenteira); o texto de 王弼 tem 甃 (o revestimento de tijolos do poço); 椒 está emprestado por 甃". 尗 é a forma antiga de 叔, a parte fonética de 椒.
+* [[Hou Naifeng 2009]] (pp.395, 397): transcreve a mesma forma (井𣐹), e diz no 案: 「帛本𣐹即椒」 ("o 𣐹 da seda é 椒"); 椒 (精紐覺部) e 甃 (莊紐幽部) soam perto.
 
 ## Interpretações
 * (張政烺) 𣐹 = 椒, usado por 甃 pelo som.

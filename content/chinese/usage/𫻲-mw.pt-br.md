@@ -37,6 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
+* [[Hou Naifeng 2009]] (p.408): transcreve a mesma forma (我𫻲有疾). No 案: tem 求 como som, e 求 e 仇 tinham o mesmo som antigo (群紐幽部).
 
 ## Interpretações
 * (Zhang Zhenglang) É 救, escrito com 戈 no lugar de 攴; usado por 仇 pelo som.

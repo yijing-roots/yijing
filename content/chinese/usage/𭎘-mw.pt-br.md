@@ -49,6 +49,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.11 do PDF].
+* [[Hou Naifeng 2009]] (p.266): transcreve a mesma forma (土 ao lado de 缶); não a comenta.
 
 ## Interpretações
 * ([[Jicheng III]]) 𭎘 é 缶, a mesma palavra do texto recebido.
