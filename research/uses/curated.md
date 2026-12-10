@@ -2052,3 +2052,13 @@ c: {塗有餓莩而不知發 @孟 梁惠王上}: "nas estradas há mortos de fom
 a: {出納王命，王之喉舌 @詩 大雅 烝民}: "leva para fora e traz para dentro as ordens do rei: é a garganta e a língua do rei" (o ministro 仲山甫).
 b: {乃歸女而納幣 @國 晉語四}: "devolveu a moça (à casa dela) e entregou os presentes (do noivado)" (納幣, um passo do casamento); {君實不察其罪，被此名也以出，人誰納我 @左 僖公 4}: "o senhor não examinou a culpa; saindo com essa fama, quem me receberá?".
 c: {泄柳閉門而不納 @孟 滕文公下}: "泄柳 fechou a porta e não (o) deixou entrar" (o príncipe que vinha visitá-lo).
+
+## 筮
+a: {卜筮偕止，會言近止，征夫邇止 @詩 小雅 杕杜}: "a tartaruga e os talos concordam, todos dizem que está perto: o soldado está chegando"; {若卜筮，罔不是孚 @書 君奭}: "como a tartaruga e os talos: não há quem não confie".
+b: {爾卜爾筮，體無咎言 @詩 國風 氓}: "consultaste a tartaruga, consultaste os talos: o sinal não tinha palavra de desgraça" (a moça que se casa); {公曰：筮之 @左 僖公 25}: "o duque disse: 'consultai os talos'" (e saiu o 大有 que se torna 睽).
+c: {能无卜筮而知吉凶乎 @莊 庚桑楚}: "consegues saber o que é bom e o que é mau sem a tartaruga e sem os talos?".
+d: {陳厲公使以周易筮之 @史 卷36}: "o duque 厲 de 陳 mandou consultar os talos pelo Zhouyi" (sobre o filho recém-nascido).
+
+## 瀆
+b: {今楚內棄其民，而外絕其好，瀆齊盟 @左 成公 16}: "agora 楚, por dentro, abandona o seu povo; por fora, rompe as amizades e suja os juramentos solenes"; {自經於溝瀆，而莫之知也 @論 憲問}: "enforcar-se numa vala, sem que ninguém saiba" (a fidelidade estreita, que 孔子 não queria para 管仲).
+c: {中古之世，天下大水，而鯀、禹決瀆 @韓 五蠹}: "nos tempos do meio, houve a grande inundação, e 鯀 e 禹 abriram os canais"; {女有家，男有室，無相瀆也，謂之有禮 @管 第18篇大匡}: "a mulher tem a sua família, o homem a sua casa; não se misturam: isso se chama ter os ritos".
