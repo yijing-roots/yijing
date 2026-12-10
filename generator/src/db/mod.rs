@@ -82,6 +82,21 @@ impl DB
     None
   }
 
+  /** every page whose path starts with `folder` (e.g. ["studies"]), once each */
+  pub fn pages_in(&self, folder: &[&str]) -> Vec<&BasePage>
+  {
+    let mut out: Vec<&BasePage> = self.pages.values()
+      .filter_map(|v| match v {
+        PageOrRef::Page(p) if p.path.len() > folder.len() && p.path.iter().zip(folder.iter()).all(|(a, b)| a == b) => Some(p),
+        _ => None,
+      })
+      .collect();
+    // a page can be stored under several keys (its name, and longer paths when names collide)
+    out.sort_by(|a, b| a.path.cmp(&b.path));
+    out.dedup_by(|a, b| a.path == b.path);
+    out
+  }
+
   pub fn query_page(&self, name: &str) -> Option<&PageOrRef>
   {
     assert!(self.stage >= DBStage::PopulatingReferences);

@@ -112,8 +112,11 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
 
     @if !page.variants.is_empty()
     {
-      h2 { (ctx.t.variants) }
-      p.variants-intro { small { (ctx.t.variants_intro) } }
+      h2 {
+        (ctx.t.variants)
+        // the explanation only on demand (hover / tap)
+        " " span.help.has-tip tabindex="0" aria-label=(ctx.t.variants_intro) { "?" span.tip-body { (ctx.t.variants_intro) } }
+      }
       section.sources.variants
       {
         dl {

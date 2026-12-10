@@ -1,0 +1,143 @@
+//! Navigation between the hexagrams and their lines, and the index of the 64 hexagrams.
+
+use std::path::Path;
+use maud::{Markup, html};
+use gray_matter::{Matter, engine::YAML};
+
+use crate::{ctx::Ctx, model::{Language, iching::hex::HexPage}};
+
+pub struct HexInfo
+{
+  pub num: u8,
+  pub utf: String,
+  /** the name in the received text */
+  pub name: String,
+  pub base: crate::model::BasePage,
+  /** which of the lines L1-L6 have a page */
+  pub lines: [bool; 6],
+  /** whether there is a HexNN_ALL page (用九 / 用六) */
+  pub all: bool,
+}
+
+/** reads content/iching/hex/HexNN.md for the 64 hexagrams (King Wen order) */
+pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
+{
+  let matter = Matter::<YAML>::new();
+  let mut out = Vec::new();
+  for n in 1..=64u8
+  {
+    let path = dir.join(format!("Hex{:02}.md", n));
+    if !path.exists() { continue; }
+    let raw = std::fs::read_to_string(&path)?;
+    let parsed = matter.parse(&raw);
+    let Some(data) = parsed.data else { continue };
+    let json: serde_json::Value = data.into();
+    let page: HexPage = serde_path_to_error::deserialize(json)?;
+    let (utf, num) = page.seq.as_ref().map(|s| (s.utf.clone(), s.kingwen)).unwrap_or_default();
+    let name = page.name.as_ref().map(|n| n.sources.get_main().trim().to_owned()).unwrap_or_default();
+    let mut lines = [false; 6];
+    for k in 0..6 { lines[k] = dir.join(format!("Hex{:02}L{}.md", n, k + 1)).exists(); }
+    let all = dir.join(format!("Hex{:02}_ALL.md", n)).exists();
+    out.push(HexInfo { num: if num == 0 { n } else { num }, utf, name, base: page.base, lines, all });
+  }
+  Ok(out)
+}
+
+/** "Hex04" → (4, None); "Hex04L3" → (4, Some(3)); "Hex01_ALL" → (1, Some(7)) */
+pub fn parse_stem(stem: &str) -> Option<(u8, Option<u8>)>
+{
+  let rest = stem.strip_prefix("Hex")?;
+  let num: u8 = rest.get(0..2)?.parse().ok()?;
+  let tail = &rest[2..];
+  if tail.is_empty() { return Some((num, None)); }
+  if tail == "_ALL" { return Some((num, Some(7))); }
+  let l: u8 = tail.strip_prefix('L')?.parse().ok()?;
+  Some((num, Some(l)))
+}
+
+fn hex_url(lang: Language, n: u8) -> String { format!("/{}/iching/hex/Hex{:02}.html", lang.as_str(), n) }
+fn line_url(lang: Language, n: u8, l: u8) -> String
+{
+  if l == 7 { format!("/{}/iching/hex/Hex{:02}_ALL.html", lang.as_str(), n) } else { format!("/{}/iching/hex/Hex{:02}L{}.html", lang.as_str(), n, l) }
+}
+
+/** 用九 / 用六 */
+fn all_label(n: u8) -> &'static str { if n == 2 { "用六" } else { "用九" } }
+
+/** the navigation bar shown on a hexagram or line page */
+pub fn hex_nav(ctx: &mut Ctx, hexes: &[HexInfo], stem: &str) -> Markup
+{
+  let lang = ctx.t.lang;
+  let Some((num, line)) = parse_stem(stem) else { return html! {} };
+  let Some(pos) = hexes.iter().position(|h| h.num == num) else { return html! {} };
+  let cur = &hexes[pos];
+  let prev = if pos > 0 { hexes.get(pos - 1) } else { None };
+  let next = hexes.get(pos + 1);
+  for c in cur.name.chars().chain(all_label(num).chars()) { ctx.all_chars.insert(c); }
+
+  // the lines that exist, in order (7 = 用九/用六)
+  let mut lines: Vec<u8> = (1..=6u8).filter(|k| cur.lines[(*k - 1) as usize]).collect();
+  if cur.all { lines.push(7); }
+  let (prev_line, next_line) = match line {
+    Some(l) => {
+      let i = lines.iter().position(|x| *x == l);
+      (i.and_then(|i| if i > 0 { lines.get(i - 1) } else { None }).copied(), i.and_then(|i| lines.get(i + 1)).copied())
+    }
+    None => (None, None),
+  };
+
+  html!
+  {
+    nav.hexnav aria-label=(ctx.t.hexagram) {
+      span.hexnav-hex {
+        @if let Some(p) = prev { a.step href=(hex_url(lang, p.num)) title=(format!("{} {}", ctx.t.hexagram, p.num)) { "‹" } } @else { span.step.off { "‹" } }
+        a.hexnav-cur.cur[line.is_none()] href=(hex_url(lang, num)) title=(format!("{} {}", ctx.t.hexagram, num)) {
+          span.hexglyph { (cur.utf) } " " span.num { (num) } " " span.zh lang="zh-Hant" { (cur.name) }
+        }
+        @if let Some(p) = next { a.step href=(hex_url(lang, p.num)) title=(format!("{} {}", ctx.t.hexagram, p.num)) { "›" } } @else { span.step.off { "›" } }
+      }
+      @if !lines.is_empty()
+      {
+        span.hexnav-lines {
+          @if line.is_some() {
+            @if let Some(l) = prev_line { a.step href=(line_url(lang, num, l)) title=(ctx.t.prev) { "‹" } } @else { span.step.off { "‹" } }
+          }
+          @for l in &lines
+          {
+            @let label = if *l == 7 { all_label(num).to_owned() } else { l.to_string() };
+            @let title = if *l == 7 { all_label(num).to_owned() } else { format!("{} {}", ctx.t.line, l) };
+            @if line == Some(*l) { span.cur title=(title) { (label) } }
+            @else { a href=(line_url(lang, num, *l)) title=(title) { (label) } }
+          }
+          @if line.is_some() {
+            @if let Some(l) = next_line { a.step href=(line_url(lang, num, l)) title=(ctx.t.next) { "›" } } @else { span.step.off { "›" } }
+          }
+        }
+      }
+    }
+  }
+}
+
+/** the index of the 64 hexagrams */
+pub fn hex_index(ctx: &mut Ctx, hexes: &[HexInfo]) -> Markup
+{
+  let lang = ctx.t.lang;
+  for h in hexes { for c in h.name.chars() { ctx.all_chars.insert(c); } }
+  html!
+  {
+    h1.page-title { (ctx.t.hex_index_title) }
+    ol.hexgrid {
+      @for h in hexes
+      {
+        @let title = h.base.title.get(lang).unwrap_or("");
+        @let meaning = title.split_once(" - ").map(|(_, m)| m).unwrap_or("");
+        li { a href=(hex_url(lang, h.num)) title=(title) {
+          span.hexglyph { (h.utf) }
+          span.num { (h.num) }
+          span.zh lang="zh-Hant" { (h.name) }
+          @if !meaning.is_empty() { span.meaning { (meaning) } }
+        } }
+      }
+    }
+  }
+}

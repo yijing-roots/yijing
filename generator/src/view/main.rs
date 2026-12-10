@@ -10,14 +10,15 @@ pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language
         html lang= { (lang) } {
             head {
                 meta charset="utf-8";
+                meta name="viewport" content="width=device-width, initial-scale=1";
                 title { (title) }
                 link rel="stylesheet" href="/assets/main.css";
             }
             body {
                 header.site {
-                    a.site-title href="/" { "Yi Jing" span.site-sub { " · Studies Project" } }
+                    a.site-title href=(format!("/{}/index.html", lang)) { "Yi Jing" span.site-sub { " · Studies Project" } }
                     nav {
-                        a href=(format!("/{}/iching/hex/Hex01.html", lang)) { (ctx.t.nav_hexagrams) }
+                        a href=(format!("/{}/iching/hex/index.html", lang)) { (ctx.t.nav_hexagrams) }
                         a href=(format!("/{}/symbols/index.html", lang)) { (ctx.t.nav_symbols) }
                         @if alts.len() > 1
                         {

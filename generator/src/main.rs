@@ -8,7 +8,8 @@ use iching::model::iching::hex::HexPage;
 use iching::model::{BasePage, ChinesePage, Language};
 use iching::utils::relative_adress_of_page;
 use iching::view::chinese;
-use iching::view::iching::hex;
+use iching::view::iching::{hex, nav};
+use iching::view::index;
 use iching::view::main::layout;
 use maud::PreEscaped;
 use notify::RecursiveMode;
@@ -74,6 +75,7 @@ fn build_site(db: &DB) -> anyhow::Result<()>
   let mut ctx = Ctx::new(Language::PtBr);
   let mut first_next = true;
   let mut all_ttfs = HashSet::new();
+  let hexes = nav::load_hexagrams(Path::new("../content/iching/hex"))?;
   for &lang in Language::ALL
   {
     ctx = ctx.with_lang(lang);
@@ -102,7 +104,10 @@ fn build_site(db: &DB) -> anyhow::Result<()>
           let (body, cls) = if entry.path().iter().find(|v| v == &OsStr::new(&"hex")).is_some() {
             let json: serde_json::Value = parsed.data.unwrap().into();
             let meta: HexPage = serde_path_to_error::deserialize(json)?;
-            (hex::body(&mut ctx, db, &meta), "hex")
+            let stem = entry.file_name().to_str().unwrap_or("").split('.').next().unwrap_or("").to_owned();
+            let nav = nav::hex_nav(&mut ctx, &hexes, &stem);
+            let body = hex::body(&mut ctx, db, &meta);
+            (maud::html! { (nav) (body) }, "hex")
           } else if entry.path().parent().map(|v| v.iter().last() == Some(&OsStr::new(&"chinese"))) == Some(true) {
             let json: serde_json::Value = parsed.data.unwrap().into();
             let mut meta: ChinesePage = serde_path_to_error::deserialize(json)?;
@@ -159,7 +164,30 @@ fn build_site(db: &DB) -> anyhow::Result<()>
         fs::copy(entry.path(), dest_path)?;
       }
     }
+    // generated pages: home, the index of the hexagrams, the lists of the folders
+    let alts_for = |sub: &str| -> Vec<(Language, String)> {
+      Language::ALL.iter().rev().map(|l| (*l, format!("/{}/{}", l.as_str(), sub))).collect()
+    };
+    let mut write_page = |sub: &str, title: &str, cls: &str, body: maud::Markup, ctx: &Ctx| -> anyhow::Result<()> {
+      let html = layout(title, cls, body, ctx, &alts_for(sub));
+      let dest = dist.join(lang.as_str()).join(sub);
+      fs::create_dir_all(dest.with_file_name(""))?;
+      fs::write(dest, html.into_string())?;
+      Ok(())
+    };
+    let body = index::home(&mut ctx, db, hexes.len());
+    write_page("index.html", ctx.t.home_title, "home", body, &ctx)?;
+    let body = nav::hex_index(&mut ctx, &hexes);
+    write_page("iching/hex/index.html", ctx.t.hex_index_title, "hexindex", body, &ctx)?;
+    for (folder, title, _) in index::sections(&ctx)
+    {
+      let body = index::folder_index(&mut ctx, db, title, folder);
+      write_page(&format!("{}/index.html", folder), title, "wiki", body, &ctx)?;
+    }
   }
+
+  // the site root: go to the reader's language
+  fs::write(dist.join("index.html"), ROOT_INDEX)?;
   println!("Done!");
 
   for font in all_ttfs
@@ -168,6 +196,10 @@ fn build_site(db: &DB) -> anyhow::Result<()>
   }
   Ok(())
 }
+
+const ROOT_INDEX: &str = r#"<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Yi Jing</title>
+<script>location.replace((navigator.languages || [navigator.language || ""]).some(l => /^pt/i.test(l)) ? "/pt-br/index.html" : "/en/index.html");</script>
+<link rel="stylesheet" href="/assets/main.css"></head><body><main><p><a href="/pt-br/index.html">Português</a> · <a href="/en/index.html">English</a></p></main></body></html>"#;
 
 // --- 5. Background Watcher ---
 fn main() -> anyhow::Result<()>
