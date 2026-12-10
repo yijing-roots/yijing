@@ -2062,3 +2062,17 @@ d: {陳厲公使以周易筮之 @史 卷36}: "o duque 厲 de 陳 mandou consulta
 ## 瀆
 b: {今楚內棄其民，而外絕其好，瀆齊盟 @左 成公 16}: "agora 楚, por dentro, abandona o seu povo; por fora, rompe as amizades e suja os juramentos solenes"; {自經於溝瀆，而莫之知也 @論 憲問}: "enforcar-se numa vala, sem que ninguém saiba" (a fidelidade estreita, que 孔子 não queria para 管仲).
 c: {中古之世，天下大水，而鯀、禹決瀆 @韓 五蠹}: "nos tempos do meio, houve a grande inundação, e 鯀 e 禹 abriram os canais"; {女有家，男有室，無相瀆也，謂之有禮 @管 第18篇大匡}: "a mulher tem a sua família, o homem a sua casa; não se misturam: isso se chama ter os ritos".
+
+## 擊
+a: {琴瑟擊鼓，以御田祖 @詩 小雅 甫田}: "com as cítaras e batendo os tambores, recebemos o ancestral dos campos".
+b: {坎其擊鼓，宛丘之下 @詩 國風 宛丘}: "tum, batem o tambor ao pé do monte 宛丘".
+c: {予擊石拊石，百獸率舞 @書 堯典}: "bato na pedra (sonora), toco a pedra, e os cem animais dançam juntos" (夔, o músico de 舜); {是猶荷轅而擊蛾也 @墨 公孟}: "é como levantar o varal do carro para bater numa mariposa".
+
+## 禦
+a: {兄弟鬩于牆，外禦其務 @詩 小雅 常棣}: "os irmãos brigam dentro dos muros, mas, de fora, juntos afastam o insulto"; {不侮矜寡，不畏彊禦 @詩 大雅 烝民}: "não despreza as viúvas e os sem-ninguém, não teme os fortes e duros".
+b: {舞則選兮，射則貫兮，四矢反兮，以禦亂兮 @詩 國風 猗嗟}: "na dança, escolhido; no tiro, acerta: as quatro flechas no mesmo ponto; assim se afasta a desordem".
+c: {保民而王，莫之能禦也 @孟 梁惠王上}: "quem cuida do povo e reina, ninguém o pode deter".
+
+## 敬
+a: {敬之敬之，天維顯思 @詩 周頌 敬之}: "respeitai, respeitai: o céu é claro (vê tudo)"; {敬天之怒，無敢戲豫 @詩 大雅 板}: "respeita a ira do céu, não ouses brincar e descansar".
+b: {禮，國之幹也；敬，禮之輿也 @左 僖公 11}: "os ritos são o tronco do país; o respeito é o carro dos ritos"; {至於犬馬，皆能有養；不敬，何以別乎 @論 爲政}: "até cães e cavalos são alimentados; sem respeito, que diferença há?" (o cuidado com os pais).
