@@ -666,3 +666,13 @@ c: {以兩造禁民訟，入束矢於朝 @周禮 秋官司寇}: "nos processos e
 b: {坎其擊缶，宛丘之道 @詩 國風 宛丘}: "bum, batem no pote, no caminho do monte 宛丘" (a dança, no inverno e no verão); {具綆缶 @左 襄公 9}: num incêndio, "preparar as cordas e os potes" (para tirar água); {季桓子穿井，獲如土缶 @國 魯語下}: "cavou um poço e achou algo como um pote de barro" (veja [[井]]).
 c: {農夫春耕夏耘，秋斂冬藏，息於聆缶之樂 @墨 三辯}: os camponeses "descansam com a música do pote".
 d: {夫擊甕叩缶彈箏搏髀，而歌呼嗚嗚快耳者，真秦之聲也 @史 卷87}: "bater no jarro, percutir o pote, tanger a cítara e bater nas coxas, cantando e gritando 'uu-uu' para alegrar os ouvidos: essa é a verdadeira música de 秦" (李斯); {齊景公飲酒而樂，釋衣冠自鼓缶 @新序 刺奢}: o duque, bebendo, "tirou o chapéu e o manto e bateu ele mesmo no pote".
+
+## 天
+a: {悠悠昊天，曰父母且 @詩 小雅 巧言}: "imenso céu, a quem chamamos pai e mãe"; {天不可信，我道惟寧〈文〉王德 @書 君奭}: 周公: "não se pode confiar no Céu (que o mandato dure); o nosso caminho é a virtude do rei 文"; {敢敬告天子 @書 康王之誥}: 天子, "o filho do Céu", o rei.
+b: {天道遠，人道邇 @左 昭公 18}: 子產, recusando um sacrifício pedido por um adivinho: "o caminho do Céu é distante, o caminho dos homens é próximo".
+c: {天時不如地利，地利不如人和 @孟 公孫丑下}: "a ocasião do céu vale menos que a vantagem do terreno; a do terreno, menos que a concórdia entre as pessoas".
+
+## 雨
+a: {有渰萋萋，興雨祁祁，雨我公田，遂及我私 @詩 小雅 大田}: "as nuvens se juntam, a chuva vem farta: chove no campo do senhor, e depois no nosso" (雨 como verbo, "chover sobre"); {以祈甘雨 @詩 小雅 甫田}: "para pedir a chuva boa" (com música e sacrifício ao deus dos campos); {上天同雲，雨雪雰雰 @詩 小雅 信南山}: 雨雪, "cai neve".
+b: {冬十月，不雨 @左 僖公 2}: a crônica registra a falta de chuva, mês a mês, como um acontecimento do país.
+c: {《詩》云：『雨我公田，遂及我私。』 @孟 滕文公上}: 孟子 cita o 大田 para mostrar que os Zhou tinham o campo do senhor (公田), cultivado em comum.
