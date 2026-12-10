@@ -38,6 +38,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
+* [[Hou Naifeng 2009]] (p.106): imprime 翔, a forma comum; o 案 só trata de 祥/詳; não comenta a forma.
 
 ## Interpretações
 * (Jicheng) Forma de 翔, usada por 祥, pelo som.

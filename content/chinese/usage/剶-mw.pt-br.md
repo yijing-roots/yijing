@@ -41,6 +41,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
   ![Liao Mingchun](/chinese/pict/剶-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
 
   Ele também pula o [[Hex23L2]] inteiro (veja [[蔕-mw]]).
+* [[Hou Naifeng 2009]] (p.185): imprime 剝, a forma comum; não comenta a forma (no 案 do nome lembra que no [[Hex56]] a seda escreve 童剝 por 童僕).
 
 ## Interpretações
 * (Jicheng) 剶 é só uma outra forma de escrever 剝, por causa da semelhança e do som próximo.

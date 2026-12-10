@@ -33,6 +33,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.7 do PDF].
+* [[Hou Naifeng 2009]] (pp.445, 449): imprime 瞁 no texto, e no 案 reproduz a forma da seda: comparada com 羽 e 目 na seda, a parte de cima não é 羽, e a esquerda é como 目; como mostrou 李零, Mawangdui escreve 明 com 目 (囧) e 月 parecido com 勿, então a parte de cima é 明, e a transcrição estrita é ⿱明犬 (com 狊 dentro, e pode ser lida 狊); ou então são dois olhos sobre 犬, com um 目 a mais, e se lê 瞁.
 
 ## Interpretações
 * (張政烺, Jicheng) Variante de 狊 ("o cão que olha"), lida como 闃 ("silêncio").

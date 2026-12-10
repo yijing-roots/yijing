@@ -35,6 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 夬, como a equipe de edição original \[p.1 do PDF].
+* [[Hou Naifeng 2009]] (p.106): imprime 夬, como o primeiro 釋文 (o 整理小組); não comenta a forma.
 
 ## Interpretações
 * (Jicheng, 張政烺) Erro do copista: a intenção era 夬.

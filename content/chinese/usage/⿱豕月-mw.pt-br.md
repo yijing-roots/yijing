@@ -34,6 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.14 do PDF].
+* [[Hou Naifeng 2009]] (p.470): imprime 豚, a forma comum; não comenta a forma.
 
 ## Interpretações
 * (Jicheng) 豚, "leitão".

@@ -111,6 +111,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve 竆, com 穴 (a caverna, com as duas marcas embaixo do teto) e não 宀, nos quatro lugares ([[Hex04L3]], [[Hex51L6]], [[Hex52L4]], [[Hex59L3]]) \[pp.2, 3, 6, 14 do PDF]:
 
   ![Liao Mingchun](/chinese/pict/⿱宀躳-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.2 do PDF]
+* [[Hou Naifeng 2009]] (pp.34-35, 466): imprime 竆 (穴 sobre 躳) no [[Hex04L3]] e no [[Hex59L3]]. Cita 廖名春 (2004, 〈楚簡《周易》校釋記（一）〉): a forma de Mawangdui no [[Hex04L3]] está danificada embaixo à direita, talvez 竆 ou ⿱穴⿰身邑; e no [[Hex59L3]] a seda escreve ⿱穴⿰身邑 (citando 傅舉有、陳松長《馬王堆漢墓文物》, 1992, p.11).
 
 ## Interpretações
 * (Jicheng) Variante de 竆 / 窮, lido como 躬.
@@ -121,3 +122,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * *(Interpretação nossa, a verificar)* Um corpo (身) dentro de uma caverna (穴): o corpo encolhido, abrigado, ou encurralado (窮, "sem saída"). Contra esta leitura: a seda não mostra o 八 de 穴 (o teto é de 宀, a casa), e "encurralado" combina mal com o [[Hex52L4]], que fala do corpo em repouso.
 * *(Interpretação nossa, a verificar)* Com o teto de 宀, o desenho é o corpo debaixo do teto da casa: o corpo abrigado, como num palácio. Pela análise do [[Shuowen Jiezi]] (veja Fatos), a forma pode ser lida tanto como 宮 com 躳 por inteiro quanto como 窮 escrito com 宀.
 * *(Interpretação do editor do site)* A forma pode ser lida tanto como 窮 quanto como 宮 com o corpo dentro. Pelo sentido, a leitura do palácio combina melhor com o uso, sobretudo no [[Hex52L4]], que fala do corpo em repouso (艮其身): o corpo como palácio, a casa onde se mora e que se aquieta. A seda apoia o desenho: o teto é de 宀, a casa, e não de 穴, a caverna.
+* (廖名春, citado por [[Hou Naifeng 2009]]) O componente de baixo seria 身 com 邑 (não 躳 = 身 com 呂): ⿱穴⿰身邑, uma forma de 竆.

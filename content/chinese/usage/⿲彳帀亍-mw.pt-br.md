@@ -37,6 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 衛 (a forma comum) \[p.3 do PDF].
+* [[Hou Naifeng 2009]] (p.214): imprime 衛; os autores que ele cita (李零, 廖名春, 何琳儀) só dizem que a seda tem 衛. Não comenta a forma.
 
 ## Interpretações
 * (Jicheng) Erro do copista por 衛.

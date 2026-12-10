@@ -44,6 +44,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 禽 \[p.7 do PDF].
+* [[Hou Naifeng 2009]] (p.289): imprime 禽, a forma comum; não comenta a forma.
 
 ## Interpretações
 * (Jicheng) Erro do copista por 禽.
