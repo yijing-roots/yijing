@@ -1,0 +1,49 @@
+# 羅振玉《漢熹平石經殘字集錄》 (research/images/luo-xiping, e0004297_NNNN.png), 周易 part: our reading of Luo's written-out rows (2026-12-09).
+# One stone row per line, right to left as printed; □ = lost; {X} = printed small (partly preserved). "## page | fragment" headers.
+## 0014 | 蒙需訟 (首行七十三字，次行七十四字)
+六
+九
+□不
+## 0014 | 泰否同人
+□六四
+否亨六三
+□其高陵
+## 0015 | 臨觀噬嗑賁剝
+臨吉无咎䷓觀
+用獄初九屨校
+轝而徒六二賁{其}
+貞凶六三剝无咎
+## 0016-0017 | 家人至歸妹 (十六行)
+悔厲吉婦子嘻嘻終吝六四富家大吉九五王假有家勿恤吉上九有
+□初有終九四睽孤遇元夫交孚厲无咎六五悔亡厥宗噬膚往何咎
+□來譽六二王臣蹇蹇匪躬之故九三往蹇來反六四往蹇來連九
+□負且乘致寇至貞吝九四解而拇朋至斯孚六五君子維{有}
+{无}咎酌損之九二利貞征凶弗損益之六三三人行則損
+□益利用攸往利涉大川初九利用為大作元吉无{咎}
+□惠心勿問元吉有孚惠我德上九莫益之或擊之
+□子夬夬獨行遇雨若濡有慍无咎九四臀无膚
+□二包有魚无咎不利賓九三臀无膚其行□
+{終}乃亂乃萃若號一握為笑勿恤往□
+□見大人勿恤南征吉初六允升大□
+入于幽谷三歲不覿九二困于□
+困于葛藟于劓劊曰動悔有□
+其福六四井甃无咎九□
+吉九五大人虎辯未□
+{虧}悔終吉九四鼎□
+濟九陵勿逐七□
+六艮其止□
+咎六二□
+凶□
+## 0019 | 豐旅巽兌渙節中孚
+{肱}无咎九
+□九三旅焚
+□之貞九二
+吉九二孚兌
+其羣元吉渙
+□節吉往有
+□咎
+## 0020 | 小過既濟未濟
+无咎弗
+逐七日得
+曳其{輪}
+# Luo's notes (pp.0017-0019): the four 蹇 of Hex39 are written with a different form on the stone (he names it; glyph to check); Hex42 利用攸往 (received 利有攸往); Hex45L1 笑 written with 犬 (关/芺 form); Hex47L6 于劓劊 (received 于臲卼; 京房's text 劓劊); Hex51L2 躋九陵 (received 躋于九陵; Luo's row prints 濟?); Hex49L5 虎辯 (received 變); Hex52L1 艮其止 (received 趾).

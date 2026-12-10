@@ -1,0 +1,40 @@
+# P.2616 (BnF, Gallica ark:/12148/btv1b8302122c): our reading of the Zhouyi text, 2026-12-10, frames f001-f008.
+# A faint cursive hand; text and notes are close in size; much is faded (written … where we cannot read it, � where one character is missing).
+# The ditto mark (a small ㄑ-like stroke) is written ＝, as on the Mawangdui silk. Black dots after some lines (Hex06L2, Hex06L3) are not written.
+# line	dh value	notes
+Hex05L6	上…之客三人來敬之終吉	f001; the text of Hex05L5 is lost (only the end of its 象 is left). 上 at the foot of a column whose lower part is lost; 之客… heads the next column.
+Hex06	䷅訟有孚窒惕中吉終凶利見大人不利涉大川	f001; the figure is drawn (坎下乾上).
+Hex06L1	初六不永所事小有言終吉	f002; 初六不 very faint, traces fit.
+Hex06L2	九二不克訟歸而逋其邑人三百戶无眚	f002
+Hex06L3	六三食舊德貞厲終吉或從王事无成	f002; 无 faint.
+Hex06L4	九四不克訟復即命渝安貞吉	f002
+Hex06L5	九五訟元吉	f002
+Hex06L6	上九或錫之鞶帶終朝三褫之	f002-f003; 上九或 faint.
+Hex07	䷆師貞丈人吉无咎	f003; the figure is drawn (坎下坤上).
+Hex07L1	初六師出以律否臧凶	f003; 以律否 very faint, traces fit.
+Hex07L2	九二在師中吉无咎王三錫命也	f003; 也 is written beside 命 at the head of the next column, above a thick stroke that separates the text from 王弼's note: the 校釋 (p.58) reads 錫命也 too (agrees).
+Hex07L3	六三師或輿尸凶	f003
+Hex07L4	六四師左次无咎	f003
+Hex07L5	六五田有禽利執…帥師弟子輿尸貞…	f003-f004; the lower part of the first column (言无咎長子) is too faded to read; 凶 after 貞 not visible (a pale patch).
+Hex07L6	上六大君有命開國承家小人勿用	f004; 國 in a short form (normalised).
+Hex08	䷇比吉原筮元永貞无咎不寧方來後夫凶	f004; the figure is drawn (坤下坎上).
+Hex08L1	初六有孚比之无咎有孚盈缶�來…吉	f004; one character faded after 缶 (終), 有它 in a damaged spot.
+Hex08L2	六二比之自內貞吉	f004-f005; 內貞吉 faint.
+Hex08L3	…匪人	f005; the column is very faded: only 匪人 can be read.
+Hex08L4	六四外比之貞吉	f005
+Hex08L5	九五顯比王用三驅失前…	f005; the rest of the column (禽邑人不誡吉) is too faded to read.
+Hex08L6	上六比之无首凶	f005; 凶 faint.
+Hex09	䷈小畜亨…郊	f005; the figure is drawn (乾下巽上). After 小畜亨 the lower part of the column is faded (密雲不雨自我西 not legible); 郊 heads the next column.
+Hex09L1	初九復自道何其咎吉	f006
+Hex09L2	…	f006; the lower part of the column, where 九二牽復吉 should be, is faded.
+Hex09L3	九三輿說…夫妻反目	f006; the character after 說 (輻) is faded.
+Hex09L4	六四有孚血去惕出无咎也	f006; 也 after 咎 is in the text size, before 王弼's note: as 錫命也 in Hex07L2 (not in the 校釋).
+Hex09L5	九五有孚攣如富以其…	f006; 鄰 faded.
+Hex09L6	上九既雨既處尚德載婦貞厲月幾望君子征凶	f006; 德 and 凶 faint; 幾 clear; a small mark between 子 and 征.
+Hex10	䷉履虎尾不咥人亨	f007; the figure is drawn (兌下乾上).
+Hex10L1	初九素履往无咎	f007
+Hex10L2	九二履道坦＝幽人貞吉	f007; 坦 + ditto mark.
+Hex10L3	六三眇能視跛能履＝虎尾咥人凶武人為于大君	f007; 履 + ditto mark (= 履履虎尾).
+Hex10L4	九四履虎尾愬＝終吉	f007-f008
+Hex10L5	九五夬履貞厲	f008
+Hex10L6	上九視履考祥其旋元吉	f008 (frame 8 also has the end of 履; SOURCES.txt says frames 1-7)

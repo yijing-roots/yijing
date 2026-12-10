@@ -1,0 +1,66 @@
+# P.2530 (BnF, Gallica ark:/12148/btv1b83020451): our reading of the Zhouyi text (large characters), 2026-12-10, from the BnF colour images (frame = fNNN.jpg).
+# line	dh value	notes (differences from re; doubts; frame)
+Hex21L6	上九何校滅耳凶	f001; 何: only the top is left (paper lost), traces fit. The text of Hex21L5 is lost (only its 象 and notes survive).
+Hex22	賁亨小利有攸往	f001; no hexagram figure drawn.
+Hex22L1	初九賁其趾舍車而徒	f001-f002
+Hex22L2	六二賁其須	f002
+Hex22L3	九三賁如濡如永貞吉	f002
+Hex22L4	六四賁如皤如白馬翰如匪寇婚媾	f002; 寇 and 媾 in the common Tang shapes (normalised).
+Hex22L5	六五賁于丘園束帛戔戔吝終吉	f002; 吝 in a Tang shape (亠/乂 over 口, looks like 者 without 日): the same shape is in 王弼's note 故必吝焉, so 吝. 于 (the 188071 subcommentary quotes 於).
+Hex22L6	上九白賁无咎	f002
+Hex23	剝不利有攸往	f002-f003; 剝 written 剥 throughout (normalised). Trigrams 坤下艮上, no figure.
+Hex23L1	初六剝牀以足蔑貞凶	f003; 牀 (re 床). 足: the top is rubbed off at the head of a column, the bottom (like 之) is left: traces fit 足 (王弼's note: 剝牀之足也).
+Hex23L2	六二剝牀以辯蔑貞凶	f003; 辯 (re 辨; 言 in the middle, clear): agrees with the 校釋 (p.169).
+Hex23L3	六三剝无咎	f003; no 之 (re 剝之无咎): agrees with the 校釋 (p.170).
+Hex23L4	六四剝牀以膚凶	f003
+Hex23L5	六五貫魚以宮人寵无不利	f003
+Hex23L6	上九碩果不食君子得輿小人剝廬	f003-f004
+Hex24	復亨出入无疾朋來无咎反復其道七日來復利有攸往	f004; 來 written 来 (normalised); 反復 with 復 (the 彖 writes 反覆).
+Hex24L1	初九不遠復无祇悔元吉	f004; 祇 (示 + 氏, no dot under 氏; re 祗). Tang hands often confuse 氏/氐: kept as written.
+Hex24L2	六二休復吉	f004
+Hex24L3	六三頻復厲无咎	f004-f005
+Hex24L4	六四中行獨復	f005
+Hex24L5	六五敦復无悔	f005
+Hex24L6	上六迷復凶有灾眚用行師終有大敗以其國君凶至于十年不克征	f005; 灾 (re 災): agrees with the 校釋 (p.179).
+Hex25	无妄元亨利貞其匪正有眚不利有攸往	f005-f006; trigrams 震下乾上, no figure.
+Hex25L1	初九无妄往吉	f006
+Hex25L2	六二不耕穫不菑畬則利有攸往	f006; 菑 in the Tang shape 葘 (normalised).
+Hex25L3	六三无妄之灾或繫之牛行人之得邑人之灾	f006; 灾 twice (re 災): agrees with the 校釋 (p.184).
+Hex25L4	九四可貞无咎	f006
+Hex25L5	九五无妄之疾勿藥有喜	f006
+Hex25L6	上九无妄行有眚无攸利	f006-f007
+Hex26	大畜利貞不家食吉利涉大川	f007
+Hex26L1	初九有厲利巳	f007; 巳 (re 已): the hand closes the top-left of 已/巳 alike (also in the 象 利巳不犯灾也): written as it looks, not a real variant.
+Hex26L2	九二輿說輹	f007
+Hex26L3	九三良馬逐利艱貞曰閑輿衛利有攸往	f007; 曰 (square, open at the top left; could be read 日: the 曰/日 question of this line is old).
+Hex26L4	六四童牛之牿元吉	f007
+Hex26L5	六五豶豕之牙吉	f007
+Hex26L6	上九何天之衢亨	f008
+Hex27	頤貞吉觀頤自求口實	f008
+Hex27L1	初九舍爾靈龜觀我朵頤凶	f008; 朵 written 朶 (normalised).
+Hex27L2	六二顛頤拂經于丘頤征凶	f008
+Hex27L3	六三拂頤貞凶十年勿用无攸利	f008
+Hex27L4	六四顛頤吉虎視眈眈其欲逐逐无咎	f009; 虎 written with 巾 under 虍 (the usual Tang shape; normalised). 眈 written 目 + 冗 (冘 written like 冗, as 沈 → 沉; normalised): this is the 伯2530 form of 眈 that the 校釋 (p.199) prints and that we could not read.
+Hex27L5	六五拂經居貞吉不可涉大川	f009
+Hex27L6	上九由頤厲吉利涉大川	f009
+Hex28	䷛大過棟橈利有攸往亨	f009; the figure is drawn (trigrams 巽下兌上).
+Hex28L1	初六藉用白茅无咎	f009
+Hex28L2	九二枯楊生梯老夫得其女妻无不利	f009-f010; 梯 (re 稊): agrees with the 校釋 (p.204).
+Hex28L3	九三棟橈凶	f010
+Hex28L4	九四棟隆吉有它吝	f010; 吝 in the same Tang shape as Hex22L5.
+Hex28L5	九五枯楊生華老婦得其士夫无咎无譽	f010
+Hex28L6	上六過涉滅頂凶无咎	f010
+Hex29	䷜習坎有孚維心亨行有尚	f010; the figure is drawn (坎下坎上). 有 (only the top) and 尚 (only the bottom) are half lost in a hole; traces fit.
+Hex29L1	初六習坎入于坎窞凶	f011
+Hex29L2	九二坎有險求小得	f011
+Hex29L3	六三來之坎坎險且枕入于坎窞勿用	f011
+Hex29L4	六四樽酒簋貳用缶納約自牖終无咎	f011-f012; 缶: the right half lost in a hole, the left fits. 簋 with the 竹 top flattened (normalised).
+Hex29L5	九五坎不盈祇既平无咎	f012; 祇 (re 祗), as Hex24L1. 盈 in a Tang shape (normalised).
+Hex29L6	上六係用徽纆寘于叢棘三歲不得凶	f012
+Hex30	䷝離利貞亨畜牝牛吉	f012; the figure is drawn (離下離上).
+Hex30L1	初九履錯然敬之无咎	f012-f013
+Hex30L2	六二黃離元吉	f013
+Hex30L3	九三日昃之離不鼓缶而歌則大耋之嗟凶	f013; 昃 written 日 over 夨 (a man with the head bent, as in the oracle-bone 昃; not in our IDS list; normalised to 昃): the 校釋 (p.218) records this shape.
+Hex30L4	九四突如其來如焚如死如棄如	f013; 棄 in a Tang shape (normalised).
+Hex30L5	六五出涕沱若慼嗟若吉	f013; 慼 (re 戚): 戈 frame with 心 at the bottom, clear; it could also be a shortened 感, but 慼 (= 戚, "grief") fits. Not in the 校釋.
+Hex30L6	上九王用出征有嘉折首獲匪其醜无咎	f013; f014: end title 周易卷第三 and a note in another hand dated 顯慶五年五月十四日 (660).

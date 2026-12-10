@@ -1,0 +1,43 @@
+# P.2619 + P.3872 B (BnF, one item, Gallica ark:/12148/btv1b8307410r): our reading of the Zhouyi text, 2026-12-10, frames f001-f006.
+# A clear regular hand. The 校釋 cites the part from Hex61L3 on as 伯3872B and the part before as 伯2619: the join of the two pieces is not identified by us.
+# line	dh value	notes
+Hex58L1	初九和兌吉	f001; the start of 兌 (Hex58) is lost: the roll begins in its 彖. 兌 written 兊 throughout (normalised).
+Hex58L2	九二孚兌吉悔亡	f001
+Hex58L3	六三來兌凶	f001
+Hex58L4	九四商兌未寧介疾有喜	f001; 寧 in a Tang shape (normalised).
+Hex58L5	九五孚于剝有厲	f001; 剝 written 剥 (normalised).
+Hex58L6	上六引兌	f001
+Hex59	䷺渙亨王假有廟利泏大川利貞	f001; the figure is drawn (坎下巽上). 泏 (re 涉): 氵 with 止 over 山, which the 校釋 (p.409) prints 泏 ("probably a mistake for 涉, by the similar shape"; Dunhuang copies often write 涉 as 渉). Our variants.tsv had 沺: our misreading of the 校釋's print.
+Hex59L1	初六拯馬壯�	f002; no 用 (re 用拯馬壯吉): agrees with the 校釋 (p.410). 壯 is rubbed (士 and a dot where 爿 would be; 王弼's note beside it writes 壯 like 社); the character after it (吉) is rubbed off.
+Hex59L2	九二渙犇其几悔亡	f002; 犇 (three 牛, clear; re 奔): agrees with the 校釋 (p.411). 几 (re 机; also in the 象): not in the 校釋.
+Hex59L3	六三渙其躬无悔	f002
+Hex59L4	六四渙其羣元吉渙有丘匪夷所思	f002; 羣 (君 over 羊; re 群). 夷 in an old shape (the 校釋, p.413, calls it the 漢魏 stele form; normalised).
+Hex59L5	九五渙汗其大號渙王居无咎	f002
+Hex59L6	上九渙其血去逖出无咎	f002
+Hex60	䷻節亨苦節不可貞	f002; the figure is drawn (兌下坎上).
+Hex60L1	初九不出戶庭无咎	f002-f003; 戶 written 户 (normalised).
+Hex60L2	九二不出門庭凶	f003
+Hex60L3	六三不節若則嗟若无咎	f003
+Hex60L4	六四安節亨	f003
+Hex60L5	九五甘節吉往有尚	f003
+Hex60L6	上六苦節貞凶悔亡	f003
+Hex61	䷼中孚腞魚吉利泏大川利貞	f003; the figure is drawn (兌下巽上). 腞 (月 + 彖; re 豚): agrees with the 校釋 (p.419). 泏 as in Hex59 (the 校釋 p.419; our variants.tsv had 沺).
+Hex61L1	初九虞吉有他不燕	f003; 他 (re 它): agrees with the 校釋 (p.420).
+Hex61L2	九二鳴鶴在陰其子和之我有好爵吾與爾靡之	f003; 爾 in a Tang shape (normalised).
+Hex61L3	六三得敵或鼓或罷或泣或哥	f003-f004; 哥 (re 歌): agrees with the 校釋 (p.423, which cites it as 伯3872B).
+Hex61L4	六四月幾望馬匹亡无咎	f004; 幾 (clear). 匹 written like 疋 (the usual Tang shape; normalised).
+Hex61L5	九五有孚攣如无咎	f004; 攣: the bottom is compressed (手, or 子 as in the 孿 of the Xiping stone: cannot be told).
+Hex61L6	上九翰音登于天貞凶	f004; after 天, at the foot of the column, a character is blotted out with ink (the scribe's deletion?); 貞凶 heads the next column.
+Hex62	䷽小過亨利貞可小事不可大事飛鳥遺之音不宜上宜下大吉	f004; the figure is drawn (艮下震上).
+Hex62L1	初六飛鳥以凶	f004
+Hex62L2	六二過其祖遇其妣不及其君遇其臣无咎	f004
+Hex62L3	九三弗過防之從或戕之凶	f004-f005
+Hex62L4	九四无咎弗過之往厲必戒勿用永貞	f005; 弗過之 (no 遇; re 弗過遇之): agrees with the 校釋 (p.429).
+Hex62L5	六五蜜雲不雨自我西郊公弋取彼在穴	f005; 蜜 (re 密; the bottom like 虫): agrees with the 校釋 (p.430, cited as 伯3872B).
+Hex62L6	上六弗遇過之飛鳥離之凶是謂灾眚	f005; 灾 (re 災): agrees with the 校釋 (p.431).
+Hex63	䷾既濟亨小利貞初吉亂	f005; the figure is drawn (離下坎上). 初吉亂 without 終: agrees with the 校釋 (p.432). 初 written 𥘉 (normalised).
+Hex63L1	初九曳其輪義无咎	f005; 義无咎 where re has 濡其尾无咎 (the words of the 象 曳其輪義无咎也): clear on the photo. Not in the 校釋.
+Hex63L2	六二婦喪其茀勿逐七日得	f005-f006
+Hex63L3	九三高宗伐鬼方三年克之小人勿用	f006; 伐 written like 代 (no slanting stroke of 戈), here and in 王弼's note (故代鬼方): taken as this hand's 伐 (normalised); to check.
+Hex63L4	六四繻有衣袽終日戒	f006
+Hex63L5	九五東隣殺牛不如西隣之禴祭實受其福	f006; 隣 (阝 on the left; re 鄰) both times, kept as a standard variant like 羣 and 牀. The roll breaks off in the 象 of this line.

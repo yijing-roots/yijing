@@ -1,0 +1,37 @@
+# variants not entered: the printed glyph could not be read with certainty
+Hex05 p.40: 《釋文》「孚又作X」, 黃焯「宋本X作Y」: X looks like 甫 over 男/力, Y like 尃 or 專.
+Hex02L6 p.21: the 校釋 says 阜簡 writes 蠪 (our fu, from Shaughnessy, has 龍): to check on the Fuyang photos. DONE 2026-12-09: Han Ziqiang's book has 蠪 (and 于, 野); fu corrected, page 蠪-fu.
+Hex06L6 p.54: 《釋文》出 X (帶 with 竹 on top?), 云「亦作帶」: the 釋文's own lemma for 帶; glyph not read with certainty.
+Hex11L1 p.88: 《釋文》「董作X，出也」: X not read (looks like 夤 without 夕?). Also the 古文 form, entered as ⿱艹胃, to check.
+Hex12L4 p.99: 《釋文》「鄭作古X字」 for 疇 (X like 𠷎?) and Hex12L5 p.99 《要》作X for 繫 (like 毄 with 車?): not entered.
+Hex20 p.147: 《釋文》「(薦)本又作X」: X not read with certainty.
+Hex24L1 p.176: 《要》作X for 祗 (entered as ⿱艹是, to check) and 《釋文》「九家本作X字，音支」 (X with 攴?, not entered).
+Hex27L4 p.199: 伯2530作X for 眈 and 《釋文》劉作X for 逐 (like 跾?): not entered.
+Hex30L3 p.218: 說文日部 / 伯2530 / 集解 forms of 昃 (variant shapes) not entered.
+Hex31L4 p.228: 釋文 京作X (X looks like 忄 + 童 with something; not entered). 斯6162 慟慟 read at small size.
+Hex31L5 p.228: 晁氏易 third form 作X (骨 + ?) not entered.
+Hex36L4 p.260: 繆和 獲 → X (禾 + 隹-like; 穫?) not entered.
+Hex38L3 p.272-273: 徐鍇《說文繫傳》 其牛X (疒 + ?) and 釋文 王肅作X for 劓 (鼻/臬 + 危?) not entered.
+DONE (content/history/Hex39 - 蹇 e 謇) CANDIDATE PAGE: Hex39L2 匪躬之故 / 非今之故 (Shanghai 今, 二三子問 今, the 校釋 discussion p.281); Hex39 蹇/謇 (p.278-279, Han stelae).
+Hex40L6 p.288: 二三子問 隼 → X (隹 + ?) and 帛書繫辭 隼 → X (复-like + 隹?) not entered.
+Hex43L4 p.306: 伯3640 牽 → X (a variant shape) not entered; the 釋文 forms of 次 read at small size.
+Hex46L1 p.324: 說文 夲部 (and 施氏易 via 朱震) 允 → X (夲 + 屮 + 允) not entered.
+DONE FINDING Hex45L6 mw: the 校釋 (p.321 n.2) says the last character, read 洎 by 張政烺 and 于豪亮, has 旨 (not 自) on the left (劉洪濤 2007, bsm.org.cn show_article.php?id=750), and that Jicheng (p.29) follows it. Our mw has 洎: check Jicheng and the photo.
+Hex47L5 p.332: 釋文 荀、王肅、陸 劓刖 → XY (鼻/臬 + 危?, and 兀 + ?) not entered; same pair in Hex47L6?
+Hex47L6 p.333: 釋文 說文作X for 卼 (出 + ?) and for 臲 (臬 + 刂?) not entered.
+DONE (Hex48 - 繘井) CANDIDATE PAGE: Hex48 繘井 / 達井 (陳劍: the Shanghai ⿱X月 is 達; 王引之 繘 = 矞 'to pierce'), 校釋 pp.335-336.
+Hex48L2 p.338: 晁氏易 陸希聲作X for 漏 (尸 + 婁: 屢 or 屨?) not entered.
+Hex48L5 p.341: 說文 水部 洌 → X (氵 + ?) not entered.
+Hex50L6 p.355: 二三子問 鉉 → X (似作; 廖名春: 璧 abbreviated) not entered. Hex51 p.357: 筮法's second form of 震 not entered.
+Hex52L3 p.366: 釋文 孟喜、京房、一行 夤 → X (月 + ?) not entered.
+DONE (月幾望) CANDIDATE PAGE: Hex54L5 日月幾望 (mw 日月既望, 昭力 良月幾望; 虞翻's 坎月離日; 校釋 p.380).
+Hex55L3 p.387: 釋文 字林作X for 沫 (昧 or 眛) not entered.
+Hex55L6 p.390: 釋文 姚作X and 校勘記 岳本作X其 for 闃 (門 + ?) not entered.
+Hex59L2 p.411: 伯2619 奔 → the glyph read as 犇 (three 牛?) to confirm.
+Hex59L4 p.413: 伯2619 writes a variant form of 夷 (漢魏 stele form) not entered.
+DONE (Hex60L1 - 戶庭 e 戶牖) CANDIDATE PAGE: Hex60L1 戶庭 / 戶牖 (mw, 繫辭; 侯乃峰: 牖 rhymes with 咎; 校釋 p.416).
+Hex61 p.419: 伯2619 豚 → 月 + 豕 form; entered as 腞 (月 + 彖), to check.
+Hex61L2 pp.422-423: not entered (glyphs unsure): 鶴 in 繫辭/二三子問/繆和 (雚/隺 + ?), 集解 and 伯3872B 鶴 (隺 over 鳥?), 衆經音義 鳴鶴在渚, 繆和 爵 (省形 with 寸), 伯3872B 爾 (俗寫), 釋文 陸作X and 埤蒼作X for 靡.
+Hex63L4 p.435: not entered: 子夏、王廙 繻 → a variant of 襦 (glyph unclear); 伯3872B a variant form of 濡. 說文 entered as 䋈 (⿱奴糸, as the 說文 itself), 京 and 考工記 as 絮: check the 校釋's glyphs.
+Hex64 p.440: 二三子問 entered in the 校釋's reading (小 restored, 狐, 濟 and 其 are its readings of other forms: 狐 variant, 𣿭?, 丌).
+DOUBT Hex48 xp: the 校釋 (p.335) says the Han stone has 攺 (the old 改); our xp (from the 集存 print) has 改; the print is too small to tell 己 from 巳; check the rubbing.

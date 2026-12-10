@@ -1,0 +1,651 @@
+# line	s	e	r	v	page (printed page of 王化平《周易卦爻辭校釋》)
+Hex01	mw-ezw		乾	鍵	2
+Hex01	mw-zh		乾	鍵	2
+Hex01	tsi-sf		乾	倝	2
+Hex01	jd	董遇	乾	幹	2
+Hex01L1	mw-ezw		潛	寑	5
+Hex01L1	mw-zh		潛	橬	5
+Hex01L1	mw-zh		龍	蠪	5
+Hex01L2	mw-zh		龍	蠪	6
+Hex01L3	mw-ezw		乾乾	鍵鍵	7
+Hex01L3	mw-zh		乾乾	鍵鍵	7
+Hex01L3	mw-ezw		惕	沂	7
+Hex01L3	mw-zh		惕	沂	7
+Hex01L3	sw	夕部	厲	夤	7
+Hex01L4	jd	古本	或	惑	8
+Hex01L4	mw-zh		躍	⿰魚翟	8
+Hex01L5	mw-ezw		飛	蜚	8
+Hex01L5	yin	史記	飛	蜚	8
+Hex01L5	mw-zh		飛	𫅪	8
+Hex01L5	mw-zh		龍	蠪	9
+Hex40L4	jd	荀	拇	母	287
+Hex01L6	mw-xc		亢	抗	9
+Hex01L6	mw-ezw		亢	抗	9
+Hex01L6	mw-zh		亢	炕	9
+Hex01L6	sw	心部	亢	忼	9
+Hex01L6	yin	漢書	亢	炕	9
+Hex01L6	mw-xc		悔	⿱毋心	9
+Hex01L6	mw-ezw		悔	⿱毋心	9
+Hex01L6	mw-zh		悔	⿱毋心	9
+Hex01_ALL	mw-zh		龍	蠪	10
+Hex02	mw-zh		坤	川	14
+Hex02	mw-mh		坤	川	14
+Hex02	jd		坤	巛	14
+Hex02	tsi-sf		坤	⿱昆大	15
+Hex02	mw-zh		朋	崩	15
+Hex02L1	jd	鄭	履	禮	17
+Hex02L2	mw-zh		无不利	吉	18
+Hex02L3	mw-zh		或從王事	或從事	19
+Hex02L4	mw-ezw		括	聒	19
+Hex02L4	mw-zh		括	聒	19
+Hex02L5	mw-ezw		裳	常	20
+Hex02L5	mw-zh		裳	常	20
+Hex02L6	mw-zh		龍	蠪	21
+Hex02L6	mw-zh		戰	單	21
+Hex02L6	mw-ezw		野	壄	21
+Hex02L6	mw-zh		野	壄	21
+Hex02L6	mw-zh		野	⿰田予	21
+Hex03L2	sw	馬部	邅	驙	25
+Hex03L2	yin	漢書（顏師古注）	邅	亶	25
+Hex03L2	jd	宋本	邅	亶	25
+Hex03L2	jd	鄭	班	般	26
+Hex03L2	jd	本	媾	冓	26
+Hex03L2	jd	或本	媾	構	26
+Hex03L3	jd	王肅	鹿	麓	26
+Hex03L1	jd	本	磐	盤	25
+Hex03L1	jd	又	磐	槃	25
+Hex03L1	yin	爾雅釋文	磐	般	25
+Hex03L1	jj		磐	盤	25
+Hex03L6	sw		血	洟	30
+Hex03L6	yin	後漢書（注）	泣血	泣洟	30
+Hex03L6	yin	隸釋（陳球後碑）	泣血	泣洟	30
+Hex04	mw-mh		亨	亯	32
+Hex04	mw-mh		童	蕫	32
+Hex04	jd	字書	童	僮	32
+Hex04	yin	呂氏春秋（高誘注）	童蒙求我	童蒙來求我	32
+Hex04	yin	蔡邕〈處士圂叔則銘〉	童蒙求我	童蒙來求	32
+Hex04	jk	古本	童蒙求我	童蒙來求我	32
+Hex04	mw-mh		告	吉	33
+Hex04	mw-mh		瀆	讀	33
+Hex04	sw	黑部	瀆	黷	33
+Hex04L1	sw	辵部	吝	遴	34
+Hex04L2	jd	鄭	包	苞	35
+Hex04L2	yin	晁說之《古周易》（京房、鄭、陸績、一行）	包	彪	35
+Hex04L2	ts		包	苞	35
+Hex04L3	jd	本	取	娶	36
+Hex04L3	jj		取	娶	36
+Hex04L3	jk	足利本	取	娶	36
+Hex04L4	jk	古本	吝	咎	37
+Hex04L6	jd	馬、鄭	擊	繫	39
+Hex04L6	yin	晁氏易（荀爽、一行）	擊	繫	39
+Hex04L6	jd	本	禦	衛	39
+Hex04L6	yin	蔡邕〈明堂月令論〉	利禦寇	利用禦寇	39
+Hex04L6	jk	古本	利禦寇	利用禦寇	39
+Hex05	mw-xc		需	嬬	40
+Hex05	mw-zh		需	嬬	40
+Hex05	yin	胡一桂《周易啓蒙翼傳》引《歸藏》	需	溽	40
+Hex05L2	jd	鄭	沙	沚	44
+Hex05L2	yin	何楷《古周易訂詁》引孟喜本	需于沙	需于沙衍	44
+Hex05L3	jd	鄭、王肅	寇	戎	45
+Hex05L6	mw-zh		速	遬	46
+Hex05L6	sw	艸部	速	遬	46
+Hex06	mw-zh		訟	容	48
+Hex06	jd	馬融、鄭玄	窒	咥	48
+Hex06L6	jd	王肅	鞶	槃	54
+Hex06L6	jj		褫	拕	54
+Hex06L6	jd	鄭	褫	拕	54
+Hex07	jj	崔憬引《子夏傳》	丈人	大人	56
+Hex07L1	yin	呂祖謙《古易音訓》引《晁氏易》（劉、荀、陸、一行）	否	不	57
+Hex07L2	mw-zl		錫	賜	58
+Hex07L2	jd	鄭	錫	賜	58
+# now in dh (P.2616, 2026-12-10): Hex07L2	yin	敦煌 伯2616	錫命	錫命也	58
+Hex07L5	jd	徐	禽	擒	63
+Hex08L1	jd	本	它	他	68
+Hex08L3	jd	王肅	匪人	匪人凶	69
+Hex08L5	mw-zl		三	參	71
+Hex08L5	mw-mh		三	參	71
+Hex08L5	mw-zl		驅	毆	71
+Hex08L5	mw-mh		驅	毆	71
+Hex08L5	jj		驅	敺	71
+Hex08L5	jd	鄭	驅	敺	71
+Hex08L5	mw-zl		誡	戒	71
+Hex08L5	mw-mh		誡	戒	71
+Hex08L5	ts	初刻	誡	戒	71
+Hex09	mw-zh		畜	蓄	73
+Hex09	jd	本	畜	蓄	73
+Hex09L3	jd	馬融	輿	車	75
+Hex09L3	sw	車部	輿說輻	輿脫輹	75
+Hex09L3	jj		輻	輹	75
+Hex09L3	jd	本	輻	輹	75
+Hex09L4	jd	馬	血	恤	77
+Hex09L5	jd	子夏傳	攣	戀	77
+Hex09L6	jd	子夏傳	德	得	78
+Hex09L6	yin	京房、虞翻	德	得	78
+Hex09L6	jd	子夏傳	幾	近	78
+Hex10	yin	文選〈西征賦〉注引鄭玄	咥	噬	80
+Hex10	jj	荀	亨	亨利貞	80
+Hex10L3	jj		能	而	82
+Hex10L3	jd	依字	跛	⿺尢皮	82
+Hex10L4	sw	虎部	愬愬	虩虩	83
+Hex10L4	jd	馬	愬愬	虩虩	83
+Hex10L6	jj		祥	詳	85
+Hex10L6	jd	本	祥	詳	85
+Hex11	mw-zl		泰	奈	87
+Hex11	mw-zl		泰	柰	87
+Hex11L1	jd	古文	彙	⿱艹胃	88
+Hex11L1	jk	古本	征	往	88
+Hex11L2	jd	本	包	苞	89
+Hex11L2	ts		包	苞	89
+Hex11L2	sw	川部	荒	巟	89
+Hex11L2	jj		荒	巟	89
+Hex11L2	jd	本	荒	巟	90
+Hex11L3	yin	王逸《離騷注》	陂	頗	91
+Hex11L3	sw	目部	恤	卹	91
+Hex11L4	jd		翩翩	篇篇	92
+Hex11L4	jd	古文	翩翩	偏偏	92
+Hex11L6	jd	子夏	隍	堭	93
+Hex11L6	jd	姚	隍	湟	93
+Hex11L6	yin	呂祖謙《古易音訓》引《晁氏易》古文	隍	皇	94
+Hex12	mw-zh		否	婦	95
+Hex12L1	yin	一切經音義	拔茅茹	拔茅連茹	96
+Hex12L2	ts		包	苞	97
+Hex12L3	ts		包	苞	98
+Hex12L5	mw-yao		苞	枹	99
+Hex12L5	jj		苞	包	99
+Hex12L5	jk	石經初刻	苞	包	99
+Hex12L5	jk	古本	繫于苞桑	繫苞桑	99
+Hex13L4	jd	鄭	墉	庸	105
+Hex13L5	mw-xc		咷	逃	106
+Hex13L5	mw-xc		笑	哭	106
+Hex14L2	jj		車	轝	109
+Hex14L2	jd	蜀才	車	輿	109
+Hex14L2	yin	呂祖謙《古易音訓》引《晁氏易》（子夏傳）	車	輿	110
+Hex14L3	jd	京房	亨	享	110
+Hex14L4	jj		彭	尫	111
+Hex14L4	jd	子夏	彭	旁	111
+Hex14L4	jd	虞	彭	尫	111
+Hex14L5	mw-ezw		交	絞	112
+Hex14L5	mw-ezw		威	委	112
+Hex14L6	mw-xc		祐	右	113
+Hex14L6	jj		祐	右	113
+Hex15	mw-ezw		謙	嗛	114
+Hex15	mw-zh		謙	兼	114
+Hex15	mw-zh		謙	嗛	114
+Hex15	mw-mh		謙	溓	114
+Hex15	mw-mh		謙	嗛	114
+Hex15	yin	漢書〈藝文志〉	謙	嗛	114
+Hex15	jd	子夏	謙	嗛	114
+Hex15	mw-mh		亨	亯	114
+Hex15L1	mw-mh		謙謙	嗛嗛	115
+Hex15L2	mw-zh		謙	嗛	116
+Hex15L3	mw-xc		謙	溓	116
+Hex15L3	mw-ezw		謙	嗛	116
+Hex15L3	mw-mh		謙	嗛	116
+Hex15L4	yin	呂祖謙引《晁氏易》（京房）	撝	揮	117
+Hex15L5	jd	王廙	侵	寑	118
+Hex15L6	mw-mh		謙	溓	119
+Hex15L6	mw-mh		征邑國	征國	119
+Hex15L6	jd		征邑國	征國	119
+Hex16	mw-xc		豫	余	121
+Hex16	mw-zh		豫	余	121
+Hex16L2	jd	古文	介	砎	123
+Hex16L2	jd	馬	介	扴	123
+Hex16L2	yin	白虎通〈諫諍〉	介于石	介如石	123
+Hex16L2	yin	中論〈智行〉	介于石	介於石	123
+Hex16L3	jd	子夏	盱	紆	124
+Hex16L3	jd	京	盱	汙	124
+Hex16L3	jd	姚	盱	旴	124
+Hex16L3	mw-ezw		豫	予	124
+Hex16L3	jk	古本	盱豫悔	盱豫有悔	124
+Hex16L3	ts		遲	遟	124
+Hex16L4	jd	馬	由	猶	125
+Hex16L4	jj		盍	盇	125
+Hex16L4	jj		簪	戠	125
+Hex16L4	jd	古文	簪	貸	125
+Hex16L4	jd	京	簪	撍	125
+Hex16L4	jd	馬	簪	臧	125
+Hex16L4	jd	荀	簪	宗	125
+Hex16L4	jd	虞	簪	戠	125
+Hex17L1	jd	蜀才	官	館	130
+Hex17L6	jd	京房	亨	享	134
+Hex18L6	mw-zh		尚	上	141
+Hex18L6	mw-zh		事	德	141
+Hex19	mw-zh		臨	林	142
+Hex20	jd	王肅	而不薦	而不觀薦	147
+Hex20L2	jd	本	闚	窺	149
+Hex21	mw-zh		噬嗑	筮閘	153
+Hex21	mw-xc		噬嗑	筮蓋	153
+Hex21L1	mw-zh		屨	屢	154
+Hex21L1	mw-xc		屨	構	154
+Hex21L1	mw-xc		趾	止	154
+Hex21L1	jd		趾	止	154
+Hex21L3	jj		腊	昔	156
+Hex21L4	sw	肉部	胏	⿱仕肉	157
+Hex21L4	jd	子夏	胏	脯	157
+Hex21L6	jd	本	何	荷	159
+Hex22	yin	一切經音義	小利有攸往	小利利有攸往	160
+Hex22	ts	旁添	小利有攸往	小利貞有攸往	160
+Hex22L1	jd	一本	趾	止	162
+Hex22L1	jd	鄭、張	車	輿	162
+Hex22L1	yin	一切經音義	舍車而徒	捨車而塗	162
+Hex22L2	yin	呂祖謙引《晁氏易》（今文）	須	嬬	163
+Hex22L4	jd	鄭、陸	皤	燔	164
+Hex22L4	jd	荀	皤	波	164
+Hex22L5	jd	黃本	賁	世	165
+Hex22L5	jd	子夏傳	戔戔	殘殘	165
+Hex23L1	jd	荀	蔑	滅	168
+# now in dh (P.2530, 2026-12-10): Hex23L2	yin	敦煌 伯2530	辨	辯	169
+Hex23	mw-zh		剝	剶	167
+# now in dh (P.2530, 2026-12-10): Hex23L3	yin	敦煌 伯2530	剝之无咎	剝无咎	170
+Hex23L3	jd		剝之无咎	剝无咎	170
+Hex23L4	jd	京	膚	簠	170
+Hex23L6	jj		得輿	德車	172
+Hex23L6	jd	京	得輿	德輿	172
+Hex23L6	jd	董	得輿	德車	172
+Hex24	jd	京	朋	崩	174
+Hex24	jd	本	反復	反覆	174
+Hex24L1	mw-yao		祗	⿱艹是	176
+Hex24L1	jd	王肅	祗	禔	176
+Hex24L1	mw-yao		悔	誨	176
+Hex24L2	mw-mh		復	覆	177
+Hex24L3	jd	本	頻	嚬	177
+Hex24L3	jd	鄭	頻	顰	177
+Hex24L3	jk	呂東萊引鄭	頻	卑	177
+Hex24L6	jd		災	灾	179
+Hex24L6	jd	鄭	災	烖	179
+# now in dh (P.2530, 2026-12-10): Hex24L6	yin	敦煌 伯2530	災	灾	179
+Hex24L6	mw-mh		征	佂	179
+Hex25	mw-zh		无妄	无孟	181
+Hex25	yin	史記〈春申君列傳〉	无妄	毋望	181
+# now in dh (P.2530, 2026-12-10): Hex25L3	yin	敦煌 伯2530	災	灾	184
+Hex26	mw-zh		畜	蓄	187
+Hex26	jd	本	畜	蓄	187
+Hex26L2	jd	本	輿	轝	188
+Hex26L2	jj		輹	腹	189
+Hex26L2	jd	或	輹	輻	189
+Hex26L3	jd	鄭	逐	逐逐	189
+Hex26L4	sw	告部	童	僮	190
+Hex26L4	jd	廣蒼	童	犝	190
+Hex26L4	sw	告部	牿	告	190
+Hex26L4	jd	九家	牿	告	190
+Hex27	jk	閩本、明監本、毛本	實	食	195
+Hex27L1	jd	京	朵	揣	196
+Hex27L2	jd	子夏傳	拂	弗	197
+Hex27L2	yin	玉篇〈口部〉	拂	咈	197
+Hex27L4	jj		視	眎	199
+Hex27L4	yin	周禮（賈公彥疏）	視	眂	199
+Hex27L4	jd	子夏傳	逐逐	攸攸	199
+Hex27L4	jd	荀	逐逐	悠悠	199
+Hex27L4	yin	漢書〈敘傳下〉	逐逐	浟浟	199
+Hex28L1	mw-xc		藉	籍	203
+# now in dh (P.2530, 2026-12-10): Hex28L2	yin	敦煌 伯2530	稊	梯	204
+Hex28L2	jd	鄭	稊	荑	204
+Hex28L2	yin	後漢書〈方術列傳〉注	稊	荑	204
+Hex29	mw-zh		坎	勞	208
+Hex29	jd	本	坎	埳	208
+Hex29	jd	京、劉	坎	欿	208
+Hex29L3	jd	古文、鄭、向	險	檢	210
+Hex29L3	jd	九家	枕	玷	210
+Hex29L3	jd	古文	枕	沈	210
+Hex29L4	yin	晁氏易（京、一行）	納	內	211
+Hex29L4	jd	陸	牖	誘	211
+Hex29L5	sw		祗	禔	213
+Hex29L5	jj		祗	禔	213
+Hex29L5	jd	京	祗	禔	213
+Hex29L6	yin	穀梁傳（范甯集解）	係	繼	214
+Hex29L6	jd	劉	寘	示	214
+Hex29L6	jd	子夏傳	寘	湜	214
+Hex29L6	jd	姚	寘	寔	214
+Hex29L6	jd	張	寘	置	214
+Hex30	tsi-sf		離	羅	216
+Hex30	mw-xc		離	羅	216
+Hex30L3	jd	王嗣宗本	昃	仄	218
+Hex30L3	jd	鄭	鼓	擊	218
+Hex30L3	jd	京	耋	絰	218
+Hex30L3	jd	蜀才	耋	咥	218
+Hex30L3	jj		嗟	差	218
+Hex30L3	jd	荀	嗟	差	218
+Hex30L3	jd	古文、鄭	嗟凶	嗟	218
+Hex30L4	jj		突	𠫓	219
+Hex30L4	ts		棄	弃	219
+Hex30L5	jd	荀	沱	池	220
+Hex30L5	jd	一本	沱	沲	220
+Hex30L5	jd	子夏傳	戚	嘁	220
+Hex31	jd	本	取	娶	224
+Hex31	yin	敦煌 斯6162	取	娶	224
+Hex31L1	jj		拇	母	225
+Hex31L1	jd	子夏	拇	踇	225
+Hex31L1	jd	荀	拇	母	225
+Hex31L1	yin	敦煌 斯6162	拇	栂	225
+Hex31L2	jd	荀	腓	肥	226
+Hex31L4	mw-xc		憧憧	童童	227
+Hex31L4	mw-mh		憧憧	童童	227
+Hex31L4	yin	敦煌 斯6162	憧憧	慟慟	228
+Hex31L4	mw-xc		朋	傰	228
+Hex31L4	mw-xc		爾	壐	228
+Hex31L4	yin	敦煌 斯6162	爾	尒	228
+Hex31L5	yin	呂祖謙引《晁氏易》	脢	脥	228
+Hex31L5	yin	呂祖謙引《晁氏易》	脢	膴	228
+Hex31L6	jd	虞	輔	䩉	229
+Hex31L6	jd	孟	頰	俠	229
+Hex32L1	jd	鄭	浚	濬	232
+Hex32L1	mw-mh		浚	夐	232
+Hex32L3	jd	鄭本	或承	咸承	234
+Hex32L3	mw-ezw		承	⿱丞手	234
+Hex32L3	mw-mh		承	⿱丞手	234
+Hex32L3	mw-ezw		羞	憂	234
+Hex32L3	mw-mh		吝	閵	234
+Hex32L3	mw-ezw		吝	藺	234
+Hex32L5	yin	禮記〈緇衣〉	貞	偵	235
+Hex32L6	jj		振	震	236
+Hex32L6	jd	張	振	震	236
+Hex32L6	yin	呂祖謙引《晁氏易》（虞）	振	震	236
+Hex32L6	sw	木部	振	榰	236
+Hex33	mw-zh		遯	掾	238
+Hex33	jd	又	遯	⿺辶彖	238
+Hex33	jd	又	遯	遁	238
+Hex33L3	jd	本	係	繫	241
+Hex33L6	yin	呂祖謙引《晁氏易》（陸希聲）	肥	飛	242
+Hex33L6	yin	文選〈思玄賦〉	肥遯	飛遯	242
+Hex33L6	yin	隸辨〈老子銘〉	肥遯	肥遁	243
+Hex34	mw-xc		大壯	大莊	244
+Hex34	mw-zh		大壯	大牀	244
+Hex34L3	mw-zh		藩	蕃	246
+Hex34L3	jd	王肅	羸	縲	246
+Hex34L3	jd	鄭、虞	羸	纍	246
+Hex34L3	jd	蜀才	羸	累	246
+Hex34L3	jd	張	羸	虆	246
+Hex34L4	jj		輿	轝	247
+Hex34L4	jj		輹	腹	247
+Hex34L4	jd	本	輹	輻	247
+Hex34L5	jd	陸	易	埸	248
+Hex35	sw	日部	晉	⿱臸日	250
+Hex35	jd	孟	晉	齊	250
+Hex35	mw-ezw		侯	矦	250
+Hex35	mw-ezw		蕃	番	250
+Hex35L1	sw	衣部	罔孚	有孚	252
+Hex35L2	mw-zh		晉	榗	253
+Hex35L2	mw-zh		愁	秋	253
+Hex35L2	yin	修華嶽廟碑、劉脩碑	介福	⿱大介福	253
+Hex35L2	yin	漢官典職儀式選用	介福	介祉	253
+Hex35L4	jj		鼫	碩	254
+Hex35L4	jd	子夏傳	鼫	碩	254
+Hex35L4	yin	呂祖謙引《晁氏易》（翟）	鼫	碩	254
+Hex35L5	jd	孟喜、馬融、鄭玄、虞翻、王肅本	失	矢	255
+Hex35L5	jj	荀爽	失	矢	255
+Hex35L6	jj		維	惟	255
+Hex36	mw-mh		明	眀	257
+Hex36L2	jd	子夏、鄭、陸	夷	睇	259
+Hex36L2	jd	京	夷	眱	259
+Hex36L2	jd	馬、王肅	股	般	259
+Hex36L2	jd	姚	左股	右槃	259
+Hex36L2	sw	手部、車部	拯	抍	259
+Hex36L2	jd	子夏	拯	抍	259
+Hex36L2	yin	博陵太守孔彪碑	拯馬	抍馬	259
+Hex36L2	yin	呂祖謙引《晁氏易》（九家）	拯	承	259
+Hex36L3	jd	本	狩	守	260
+Hex36L4	mw-mh		庭	廷	260
+Hex36L5	jd	蜀才	箕	其	261
+Hex36L5	jd	劉向	箕子	荄滋	261
+Hex36L6	mw-mh		明	眀	262
+Hex37L2	yin	大戴禮記〈本命〉注	攸	由	265
+Hex37L2	yin	漢書〈谷永傳〉	无攸遂，在中饋	在中餽，無攸遂	265
+Hex37L2	yin	古列女傳〈鄒孟軻母〉	无攸遂，在中饋	在中饋，無攸遂	265
+Hex37L3	jd	荀	嗃嗃	確確	265
+Hex37L3	jd	劉	嗃嗃	熇熇	265
+Hex37L3	yin	晁氏易（鄭）	嗃嗃	熇熇	266
+Hex37L3	jd	張	嘻嘻	嬉嬉	266
+Hex37L3	jd	陸	嘻嘻	喜喜	266
+Hex38	mw-xc		睽	⿰言乖	268
+Hex38L2	jd	字書	巷	衖	271
+Hex38L3	jj		掣	觢	272
+Hex38L3	sw	角部	掣	觢	272
+Hex38L3	jd	鄭	掣	⿱㓞牛	272
+Hex38L3	jd	子夏	掣	挈	272
+Hex38L3	jd	荀	掣	觭	272
+Hex38L3	sw	刀部	劓	㓷	273
+Hex38L6	mw-mh		先張之弧	先張之柧	276
+Hex38L6	mw-mh		後說之弧	後說之壺	276
+Hex38L6	jd	本、京、馬、鄭、王肅、翟子玄	後說之弧	後說之壺	276
+Hex39	yin	一切經音義	蹇	謇	278
+Hex39L2	yin	衛尉衡方碑	王臣蹇蹇	謇謇王臣	278
+Hex39L2	yin	王逸《離騷注》、後漢書〈楊震傳〉注、三國志〈陳群傳〉注、文選〈辯亡論〉注	蹇蹇	謇謇	278
+Hex39	mw-zh		蹇	䞿	278
+Hex39L2	mw-ezw		蹇蹇	䞿䞿	281
+Hex39L2	mw-ezw		躬	今	281
+Hex39L5	mw-ezw		蹇	䞿	282
+Hex39L5	mw-ezw		朋	傰	283
+Hex40L5	jj	虞	維	惟	287
+Hex40L6	mw-ezw		墉	庸	288
+Hex41	jd	蜀才	簋	軌	290
+Hex41L1	sw	辵部	巳	㠯	291
+Hex41L1	jj		巳	祀	291
+Hex41L1	jd	本	巳	以	291
+Hex41L1	jd	虞	巳	祀	291
+Hex41L1	jd	荀	遄	顓	291
+Hex42L3	jd	王肅	用圭	用桓圭	298
+Hex42L4	jj		國	邦	299
+Hex42L5	mw-mh		有孚惠心	有覆惠心	300
+Hex42L5	mw-mh		有孚惠我德	有復惠我德	300
+# now in dh (P.3640, 2026-12-10): Hex43	yin	敦煌 伯3640	揚	楊	302
+Hex43L1	jd	荀	趾	止	303
+Hex43L2	jd	荀、翟	惕	錫	304
+Hex43L2	sw	目部	恤	卹	304
+Hex43L3	jd	鄭	頄	頯	305
+Hex43L3	jd	蜀才	頄	仇	305
+Hex43L4	yin	新序〈雜事五〉	次且	趦趄	306
+# now in dh (P.3640, 2026-12-10): Hex43L4	yin	敦煌 伯3640	次且	趑趄	306
+Hex43L4	jd	本	次	趀	306
+Hex43L4	jd	或	次	⿰足次	306
+Hex43L4	jd	說文、鄭	次	趑	306
+Hex43L4	jd	本	且	趄	306
+Hex43L4	jd	或	且	跙	306
+Hex43L4	jd	子夏	牽	掔	306
+Hex43L5	jd	一本	莧	莞	307
+Hex43L5	jd	蜀才	陸	睦	307
+Hex44	mw-zh		姤	坸	310
+Hex44	mw-zh		姤	句	310
+Hex44	jd	古文（薛）	姤	遘	310
+Hex44	jd	鄭	姤	遘	310
+Hex44	jd		取	娶	310
+Hex44L1	jd	說文	柅	檷	311
+Hex44L1	jd	王肅	柅	抳	311
+Hex44L1	jd	子夏	柅	鑈	311
+Hex44L1	jd	蜀才	柅	尼	311
+Hex44L2	jd	本	包	庖	312
+Hex44L2	jd	荀	包	胞	312
+Hex44L1	jj		蹢	⿰足啻	312
+Hex44L1	jd	一本	蹢	躑	312
+Hex44L1	jd	古文	蹢	⿰足啻	312
+Hex44L1	jd	本	躅	⿰足屬	312
+Hex44L1	jd	古文	躅	⿰足逐	312
+Hex44L1	jj		躅	⿰足逐	312
+Hex44L5	jd	子夏	杞	芑	314
+Hex44L5	jj		杞	芑	314
+Hex44L5	yin	孔穎達引《子夏傳》	以杞包瓜	作杞匏瓜	314
+Hex44L5	yin	徐鍇《說文繫傳》	隕	霣	315
+Hex45	jd	馬、鄭、陸、虞	萃亨	萃	317
+Hex45L1	jd	傅氏	握	渥	318
+Hex45L2	jd	蜀才	禴	躍	319
+Hex45L2	jd	劉	禴	爚	319
+Hex45L6	jj		咨	資	321
+Hex45L6	yin	文選〈長笛賦〉注	咨	諮	321
+Hex45L6	yin	呂祖謙引《晁氏易》（陸希聲）	咨	資	322
+Hex46	mw-zh		升	登	323
+Hex46	jd	鄭本	升	昇	323
+Hex46	jd	本	用見	利見	323
+Hex47L2	yin	鄭玄	紱	韍	330
+Hex47L3	mw-xc		蒺	疾	330
+Hex47L3	mw-mh		蒺	疾	330
+Hex47L3	mw-mh		蔾	莉	330
+Hex47L3	mw-xc		蔾	利	330
+Hex47L4	jd	子夏、翟	徐徐	荼荼	331
+Hex47L4	jd	王肅	徐徐	余余	331
+Hex47L4	jj		徐徐	荼荼	331
+Hex47L4	jd	本	金車	金輿	331
+Hex47L4	jj		車	轝	331
+Hex47L5	jd	鄭	劓刖	倪伌	332
+Hex47L5	jd	京	劓刖	劓劊	332
+Hex47L5	jd	本	祭祀	享祀	332
+Hex47L6	jd	本	藟	虆	333
+Hex47L6	jd	薛	卼	杌	333
+Hex48	mw-zh		井	丼	335
+Hex48	jd	蜀才	羸	累	336
+Hex48L2	jd	荀	射	耶	338
+Hex48L2	jd	說文	甕	罋	338
+Hex48L3	yin	史記〈屈原列傳〉	井渫	井泄	339
+Hex48L3	yin	史記〈屈原列傳〉	可用汲	可以汲	339
+Hex48L6	jd	荀	收	甃	340
+Hex48L6	jd	干本	勿	网	340
+Hex48L6	yin	朱震《漢上易傳》（干寶）	幕	冂	340
+Hex49	mw-zh		巳日	茞日	342
+Hex50L2	jk	古本	不我能即	不能我即	352
+Hex50L4	mw-ezw		覆	復	353
+Hex50L4	mw-yao		覆	復	353
+Hex50L4	mw-ezw		餗	莡	353
+Hex50L4	mw-yao		餗	莡	353
+Hex50L4	mw-ezw		其形渥	其刑屋	353
+Hex50L4	mw-yao		其形渥	其刑屋	353
+Hex50L4	jd	鄭	渥	剭	353
+Hex50L4	yin	周禮〈秋官·司烜氏〉鄭玄注	其形渥	其刑剭	353
+Hex50L4	yin	呂祖謙《古易音訓》引《晁氏易》（九家、京、虞）	渥	剭	353
+Hex50L4	yin	晁氏易（一行、陸希聲）	渥	剭	354
+Hex50L4	yin	潛夫論〈三式〉	其形渥	其刑渥	354
+Hex51	tsi-sf		震	來	357
+Hex51	mw-zh		震	辰	357
+Hex51	jd	荀	虩虩	愬愬	357
+Hex51	jd	本	言	語	357
+Hex51L2	jd	本	億	噫	359
+Hex51L2	jd	本	躋	隮	359
+Hex51L4	jd	荀本	遂	隊	360
+Hex51L5	jk	毛本	意	億	361
+Hex51L5	ts		意	億	361
+Hex51L6	jk	古本	征	往	362
+Hex52	mw-ezw		艮	根	363
+Hex52	mw-zh		艮	謹	363
+Hex52	mw-ezw		背	北	363
+Hex52	mw-ezw		庭	廷	363
+Hex52L1	jd	荀	趾	止	364
+Hex52L2	jd	本	腓	肥	365
+Hex52L2	jd		拯	承	365
+Hex52L3	yin	呂祖謙引《晁氏易》（孟、一行）	列	裂	365
+Hex52L3	yin	韓詩外傳	夤	⿰月寅	366
+Hex52L3	jd	鄭本	夤	⿰月寅	366
+Hex52L3	jd	荀	夤	腎	366
+Hex52L3	yin	韓詩外傳	厲	危	366
+Hex52L3	jd	荀	薰	動	366
+Hex52L3	jj		薰	閽	366
+Hex52L5	mw-ezw		輔	㕮	367
+Hex52L5	jj		序	孚	367
+Hex53L2	yin	史記〈孝武本紀〉、〈封禪書〉、漢書〈郊祀志上〉	鴻漸于磐	鴻漸于般	368
+Hex53L3	mw-zh		孕	繩	369
+Hex53L3	jd	荀	孕	乘	369
+Hex54L1	jj		能	而	377
+Hex54L2	jj		能	而	378
+Hex54L3	yin	呂祖謙引《晁氏易》（子夏、孟、京）	須	嫥	378
+Hex54L3	jd	荀、陸	須	嬬	378
+Hex54L5	mw-zl		月幾望	良月幾望	380
+Hex54L5	jd	荀	幾	既	380
+Hex54L6	mw-mh		承	⿱丞手	381
+Hex54L6	mw-mh		筐	匡	381
+Hex54L6	jd		筐	匡	381
+Hex54L6	sw	血部	血	衁	381
+Hex55	mw-zh		豐	酆	383
+Hex55	mw-ezw		假	叚	383
+Hex55L1	jj		配	妃	385
+Hex55L1	jd	鄭	配	妃	385
+Hex55L1	yin	朱震《漢上易傳》（孟喜）	配	妃	385
+Hex55L1	jd	荀	旬	均	385
+Hex55L1	jd	劉昞	旬	鈞	385
+Hex55L2	jd	鄭、薛	蔀	菩	386
+Hex55L2	jd	孟	見斗	見主	386
+Hex55L3	jd	本	沛	旆	387
+Hex55L3	jd	子夏	沛	芾	387
+Hex55L3	jd	鄭、干	沛	韋	387
+Hex55L3	jd	鄭	沬	昧	387
+Hex55L3	yin	漢書〈王商傳〉、〈王莽傳〉	沬	昧	387
+Hex55L3	jd	姚	肱	股	387
+Hex55L4	mw-mh		蔀	剖	388
+Hex55L6	jd	說文	豐	寷	389
+Hex55L6	yin	淮南子〈泰族〉、論衡〈藝增〉	闚	窺	389
+Hex55L6	jd	孟	闃	窒	390
+Hex56L1	jd	或	瑣	璅	392
+Hex56L2	jd	本	懷其資	懷其資斧	393
+Hex56L2	jj		童	僮	393
+Hex56L3	jj		童	僮	394
+Hex56L6	yin	漢書〈孝成許皇后傳〉	笑	咲	396
+Hex57	sw		巽	顨	398
+Hex57L3	jk	古本	頻	嚬	401
+Hex57L6	yin	漢書〈王莽傳下〉、〈敘傳〉（及顏師古注）	資	齊	403
+Hex57L6	jj		資	齊	403
+Hex58	mw-zh		兌	說	404
+Hex58L2	jk	古本	兌	說	405
+Hex59	mw-xc		渙	奐	409
+# now in dh (P.2619, 2026-12-10): Hex59	yin	敦煌 伯2619	涉	泏	409
+# now in dh (P.2619, 2026-12-10): Hex59L1	yin	敦煌 伯2619	用拯馬壯	拯馬壯	410
+Hex59L1	jd	子夏	拯	抍	410
+Hex59L1	sw		拯	撜	410
+Hex59L1	jk	古本	吉	吉悔亡	410
+Hex59L2	mw-mh		奔	賁	411
+# now in dh (P.2619, 2026-12-10): Hex59L2	yin	敦煌 伯2619	奔	犇	411
+Hex59L2	mw-mh		机	階	411
+Hex59L2	mw-mh		悔	每	411
+Hex59L4	jd	姚	有丘	有近	412
+Hex59L4	jd	荀	匪夷	匪弟	413
+Hex59L5	mw-ezw		渙汗其大號	渙丌肝	413
+Hex60L1	mw-xc		庭	牖	417
+Hex60L2	jk	古本	凶	之凶	416
+Hex60L3	jj		嗟	差	417
+Hex61	jd	黃	豚	遯	419
+# now in dh (P.2619, 2026-12-10): Hex61	yin	敦煌 伯2619	豚	腞	419
+# now in dh (P.2619, 2026-12-10): Hex61	yin	敦煌 伯2619	涉	泏	419
+# now in dh (P.2619, 2026-12-10): Hex61L1	yin	敦煌 伯2619	它	他	420
+Hex61L2	mw-xc		爾	壐	423
+Hex61L2	mw-ezw		爾	壐	423
+Hex61L2	mw-mh		爾	壐	423
+Hex61L2	mw-ezw		靡	羸	423
+Hex61L2	mw-mh		靡	羸	423
+Hex61L2	jd	本	靡	縻	423
+Hex61L2	jd	京	靡	劘	423
+Hex61L2	yin	朱震《漢上易傳》（子夏傳、陸績）	靡	縻	423
+# now in dh (P.3872B, 2026-12-10): Hex61L3	yin	敦煌 伯3872B	歌	哥	423
+Hex61L4	jd	京	幾	近	424
+Hex61L4	jd	荀	幾	既	424
+Hex62	mw-xc		小過	少過	426
+# now in dh (P.2619, 2026-12-10): Hex62L4	yin	敦煌 伯2619	弗過遇之	弗過之	429
+# now in dh (P.3872B, 2026-12-10): Hex62L5	yin	敦煌 伯3872B	密	蜜	430
+Hex62L5	mw-ezw		郊	茭	430
+Hex62L5	mw-ezw		弋	射	430
+Hex62L5	mw-ezw		彼	皮	430
+# now in dh (P.3872B, 2026-12-10): Hex62L6	yin	敦煌 伯3872B	災	灾	431
+Hex63	mw-zh		既濟	既齎	432
+# now in dh (P.3872B, 2026-12-10): Hex63	yin	敦煌 伯3872B	初吉終亂	初吉亂	432
+Hex63L2	jj		茀	髴	434
+Hex63L2	jd	子夏	茀	髴	434
+Hex63L2	jd	荀	茀	紱	434
+Hex63L2	jd	董	茀	髢	434
+Hex63L4	yin	周禮〈夏官·羅氏〉鄭玄注（鄭司農）	繻	襦	435
+Hex63L4	yin	徐鍇《說文繫傳》〈巾部〉	繻有衣袽	濡有衣帤	435
+Hex63L4	yin	考工記〈弓人〉鄭玄注（鄭司農）	繻有衣袽	襦有衣絮	435
+Hex63L4	sw	糸部	繻有衣袽	需有衣䋈	435
+Hex63L4	jd	子夏	袽	茹	435
+Hex63L4	jd	京	袽	絮	435
+Hex64	mw-zh		未濟	齎	440
+Hex64	mw-ezw		小狐汔濟，濡其尾	小狐涉川幾濟濡其尾	440
+Hex64	yin	史記〈春申君傳〉、新序〈善謀〉	小狐汔濟，濡其尾	狐涉水，濡其尾	440
+Hex64	mw-ezw		攸	逌	440
+Hex64L4	jj		國	邦	443
+Hex14L3	yin	左傳（僖公二十五年）	亨	享	[[Zuozhuan]] 僖公二十五年 · [[Citações antigas do Zhouyi]]
+Hex54L6	yin	左傳（僖公十五年）	實	貺	[[Zuozhuan]] 僖公十五年 · [[Citações antigas do Zhouyi]]
+Hex54L6	yin	左傳（僖公十五年）	血	衁	[[Zuozhuan]] 僖公十五年 · [[Citações antigas do Zhouyi]]
+Hex25L2	yin	禮記〈坊記〉	則利有攸往	凶	[[Liji]] 坊記 · [[Citações antigas do Zhouyi]]
+Hex63L5	yin	禮記〈坊記〉	實	寔	[[Liji]] 坊記 · [[Citações antigas do Zhouyi]]
+Hex10L4	yin	呂氏春秋〈慎大〉	履虎尾，愬愬終吉	愬愬履虎尾，終吉	[[Lushi Chunqiu]] 慎大 · [[Citações antigas do Zhouyi]]
+Hex15	yin	說苑〈敬慎〉	君子有終	君子有終吉	[[Shuoyuan]] 敬慎 · [[Citações antigas do Zhouyi]]
+Hex15	yin	韓詩外傳 卷3、卷8	君子有終	君子有終吉	[[Hanshi Waizhuan]] 卷3, 卷8 · [[Citações antigas do Zhouyi]]
+Hex28L1	yin	漢書〈宣元六王傳〉	藉	借	[[Hanshu]] 宣元六王傳 · [[Citações antigas do Zhouyi]]
+Hex17	mw-xc		隨	隋	130
+Hex17	mw-zh		隨	隋	130
+Hex26L3	jj		曰	日	190
+Hex26L3	jd	劉	曰	日	190
+Hex26L3	mw-zl		閑	闌	190

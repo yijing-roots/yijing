@@ -1,0 +1,67 @@
+# Notes on our reading of the 釋文 (hzq.txt)
+21: the 釋文 prints a form like 函 (卤 in 凵 with a stroke on top); the tracing (摹本, PDF index 14) shows a vessel shape: written 卣 (Shanghai writes 卣 for 攸; Mawangdui writes 攸 — corrected 2026-12-09). To check.
+21: 躳 printed as 身 + 宮 (Shaughnessy's EA69).
+30: the 按 says only the right part 邑 of the last character survives; 邦 is the editor's reading.
+32: printed 㬎 (日 over 絲, without 頁), where Shaughnessy has 顯.
+34, 38: printed 鄗 or 部 (the left part is too small to tell 高 from 咅); kept Shaughnessy's 鄗 (高 sounds like 郊). To check.
+9: printed 迺 (辶) or 廼 (廴): small; Shaughnessy has 廼. To check.
+40: printed like 堅 (臣 and 又 over 土), both in the strip text and in the 今本與帛書 note, where Mawangdui has 朢; maybe the old 望 (臣 over 𡈼, 𦣠). Written 堅 as printed. To check on the tracing.
+45: printed 如, where Shaughnessy and the received text have 茹.
+46: the 按 says the strip may also belong to Hex54L5 (帝乙歸妹); placed here by order.
+45: the 按 says 拔茅茹 is also in Hex12L1; placed here by order.
+48: 〔卜〕 printed in brackets (restored or partly visible? see the book's conventions).
+50: the 按 says this divination text is joined here because its content fits the line (以亨 ends a phrase, common in the texts).
+52: the 按 says only the left 亻 of 伓 survives (where the received text has 否).
+55: footnote ① after 不孝 (to read).
+58: footnotes ② (after 遆强) and ③ (after the last character); the last character (疒 over a crossed form) kept as Shaughnessy's 𤵸; to compare.
+62: printed 偶 (Shaughnessy's EB2A is the same form); the character after 卜 kept as Shaughnessy's 𣪠 (printed like 毄 at this size); footnote ④.
+63: 鄗 is clear here (高 + 阝), which supports 鄗 in strips 34 and 38. Footnote ⑤.
+64: the strip starts with the hexagram figure (printed as a drawing of six lines; the 今本 note gives ䷍ with the figure in parentheses); written ䷍ (as in our xp values).
+65 and 101: a variant of 艱 (堇 beside 豈-like part), the same form as Shaughnessy's EB32 (which he uses only in Hex21L4): written EB32 in both. Shaughnessy puts this strip in the judgement; the 釋文 puts it under 初九.
+67, 68, 84, 123 (and 63): 𠧩 (每 beside 卜, U+209E9), the strips' form of 悔; the 釋文's introduction (book p.46) lists it: 「悔」字又作「𠧩」. Shaughnessy writes 悔 except in Hex13L6.
+68: the 按 says lines ending in 有悔 are also Hex01L6 (亢龍有悔), but the remains of the first character do not look like 龍, so it is placed here.
+69: the 按 says 貞无咎 is also in Hex25L4 (可貞无咎); placed here by order.
+72: the strip has 六三 before 係小 (the received 六二 係小子); the 按 (written under 豫, apparently meaning this strip) says the Fuyang 六三 is probably a scribal error. Placed under Hex17L2, as the editor does.
+75: 隋 (the strips' name of the hexagram, Hex17 header 隋(隨)卦), where Shaughnessy has 隨.
+79: printed 于 (Shaughnessy: 於).
+81, 83: printed 榦 (木), Shaughnessy: 幹.
+86: the strip starts with the hexagram figure (written ䷒).
+87: the 按 says 至于 is also in Hex24L6 (至于十年不克征); placed here by order.
+93: the 按 says 利女子之貞 is probably a variant of 利女貞, which is also in Hex37; placed here by order.
+94: the editor adds (使) after 吏 (his reading, not written here). 進 and 退 look alike at this size; kept 進退 … 後退 as Shaughnessy.
+99: the strip starts with 毄 (missing in Shaughnessy's text, which starts …囚者).
+105: the number 一〇五 is printed under the 賁卦 heading, with no text in its column (a strip with nothing legible? to check on the plates).
+106: the same 函-like form as strip 21, where the received text has 攸: written 卣 (see 21).
+108: 止 (Shaughnessy: 趾). 110: 非寇 (Shaughnessy: 匪寇). 112: 冬 (Shaughnessy: 終).
+121: the 按 says only the right part 頁 of 頻 survives; 頻 is the editor's reading.
+125: 非 (Shaughnessy: 匪), 卣 (Shaughnessy: 攸; see 21); 𨒌 (辶 + 正) as Shaughnessy.
+134: the 按 says 十 was lost while the strip was being cleaned (so printed 〔十〕), and the left side of 弗 is damaged.
+135: 嗔 (口 + 真), where Shaughnessy has 顛.
+136: the first character is Shaughnessy's EA8A (the same form); the mark after 遂 is printed as one short stroke, not the two of ＝ (the received text has 逐逐): written ＝, to check on the plates.
+138: hexagram figure (䷛); 卣 (see 21).
+139-140: the 不死 that Shaughnessy puts at the end of Hex28L1 starts strip 139, before ・初六: it ends the divination of the judgement; strip 140 starts with 得之, the end of Hex28L1. 143: 𠨧 and 𦯔 (141) as Shaughnessy; footnote ⑥.
+149: strip 149 ends with 寘; Shaughnessy's 于叢棘 after it is not on the strips (it was copied from the received text). The editor adds (事) after 吏.
+152: EB27 as Shaughnessy (the same form).
+153: footnote ⑦.
+155: printed 厂 over 瓜 (⿸厂瓜, not in Unicode), where Shaughnessy has 昃. To check on the plates; needs a page.
+157: 焚 (Shaughnessy: 紛). 159: the 按 says Fuyang writes 艮其父 for 艮其輔 in Hex52; strip 159 may be the 其父 (輔) of Hex31L6, placed here.
+161: 卣 (see 21). Shaughnessy's Hex33L1 also repeats the received text (初六遯尾厲勿用有攸往), and his Hex33L2 adds 勝說, which the strip does not have. 159: Shaughnessy puts 其父 in Hex31L5; the editor in Hex31L6 (咸其輔).
+165: the lost character before ・初九 ends the previous text (placed under Hex34 by the editor; written here as Hex33L6, i.e. not used).
+166: the 按 says lines ending with 有孚 are also Hex49L5 (未占有孚); placed here by order.
+171: the character after 于 is printed as a small picture of the strip's form (like a clerical-script 飛); written 飛. Shaughnessy's 囗 after 其 is the 釋文's □ (lost).
+172: here 悔 is printed with 忄 (not 𠧩): both forms are on the strips.
+178: 𣷞 as Shaughnessy (printed like 渫 with 世 replaced; the same form at this size).
+187: the 蹇-like form printed in the heading and in the strip, kept as Shaughnessy's EB33 (same form at this size).
+188: the 按 says Hex44L1 also has 貞吉有攸往; placed under Hex40 (有攸往，夙吉) by order. 卣 (see 21). 190: under 夬 with no 今本 note (往不勝為咎 is Hex43L1).
+194: the 按 says 言不 is also in Hex43L4 (聞言不信); placed here by order. 195: the 按 says 三歲不覿 is also in Hex55L6; placed here by order.
+196: the 按 says 于酒食 is also in Hex05L5 (需于酒食); placed here by order. 198: footnote ⑧.
+200-201: Shaughnessy's Hex49L6 (…豹便小人革…面征凶…) adds 革 and 征 from the received text; the strips have 豹便小人 and 面⿹戈正兇: the character for 征 is printed as 正 inside 戈 (not in Unicode; to check on the plates and to give a page).
+205: 父 (Shaughnessy: 輔).
+209: placed under 中孚 with no note; 大谷 stands where the judgement ends 利涉大川 (川 → 谷?), and 吳 for 虞 (初九虞吉).
+211: 堅 as in strip 40; in both 今本與帛書 notes the Mawangdui 朢 is printed with the same 堅-like glyph, so the 釋文's font may render 朢 like this: the strips may have 朢. To check on the tracings (strips 40 and 211).
+213: 飛 printed as a picture (as in 171). 218: the 按 says 弗過 is in both Hex62L3 and Hex62L4; the editor puts the strip with L4 (Shaughnessy: L3).
+222 onwards (book pp.70-76 and after): strips the editor could not place, grouped by how they end (卜 texts, 吉, 无咎, 兇, 吝, 利…); not used in `fu`. Some of his guesses: 265 泰□ and 266 大畜 may be hexagram names (按: 上兩簡疑爲卦名); 大人吉小人有吝 may be Hex12L5's divination; 富家吉貧家兇 may be Hex37L4's; 訟者必 and 可以獄訟 may belong to Hex06 or Hex21. Not entered.
+2: 倗 (亻 + 朋), where Shaughnessy has 朋 (first misread by us as 偝; fixed after zooming).
+21 (revised): written with Shaughnessy's EA69 (⿰身宮), not 躳: footnote ⑰ says the strips write 躳 with 宮 (從身從宮), as the Mawangdui silk.
+Footnotes ①-⑧ (book pp.84-85, PDF indexes 94-95) explain words of the divination texts: ① 卜子産不孝 (strip 55: 呂氏春秋 孝行覽 quoting the 商書 "刑三百，罪莫重於不孝"; 睡虎地 封診式 告子); ② 戰斲適强 (58, 142): 斲 = 斲/斵, borrowed for 鬭 "to fight"; 適 = 敵 "enemy"; ③ 𤵸 (58): a form of 癃 (說文 罷病; 素問 膀胱不利爲癃); ④ 毄囚 (62): 毄 = 繫, a prisoner held in custody; ⑤ 居官法免 (63): 法 = 廢, removal from office (睡虎地 秦律雜抄); ⑥ 𠨧徙 (143): 𠨧/䙴 = 遷, three senses: promotion, moving away, banishment (說文 䙴 升高也); ⑦ 臨官立衆 (153): 立 = 蒞, taking office to govern (also in the 日書 of 放馬灘 and 睡虎地); ⑧ 卜半及家彼半 (198): 半 = 判 "to divide", 彼 = 破: dividing a household. ⑨-⑱ are on unplaced strips (⑰: 小人宫身, read 躳身; ⑯ 齊 = 霽 "the rain stops").
+41: our first reading 幽 was wrong: the 釋文 prints ⿺辶⿰卣欠 (卣 and 欠 inside 辶/廴); the editor's note p.108 (found by the study agent, checked 2026-12-09).

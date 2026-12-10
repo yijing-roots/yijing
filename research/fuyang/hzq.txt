@@ -1,0 +1,225 @@
+# 韓自強《阜陽漢簡〈周易〉研究》 釋文 (book pp.45-86; PDF indexes 56-; render with tools/fupage.py IDX OUT 2).
+# One line per strip: "N<TAB>segments", a segment = "HexNN[Lk] text", segments separated by " | " when a strip covers two lines.
+# The line is the one the editor places the strip under (his 今本與帛書 note after it); "?" after the line = the editor says the placement is a guess (按).
+# Text as printed: ・ = the round ink dot before a line title, ＝ = the ditto mark, □ = a lost character as printed.
+# Read by us from the page images (about 25 px per character; look-alike forms checked by zooming).
+1	Hex01L2 九二見
+2	Hex02 □倗東
+3	Hex02? 貞吉卜□
+4	Hex02L2 大不習无
+5	Hex02L5 事 | Hex02L6 ・上六蠪戰于野其
+6	Hex02L6 玄黃
+7	Hex03 家 | Hex03L1 ・初九般
+8	Hex03L2 貞不字
+9	Hex03L2 十年迺字
+10	Hex03L3 六三畟鹿毋吳惟入于
+11	Hex03L3 子幾不如舍往吝卜有求不
+12	Hex03L4? 吉无不利
+13	Hex03L5 九五肫其膏小
+14	Hex03L5 貞吉大
+15	Hex03L5 貞兇
+16	Hex04 我求童＝蒙＝求我
+17	Hex04 三儥＝則不
+18	Hex04L2 老婦吉子克
+19	Hex04L2 家利嫁
+20	Hex04L2 人不吉 | Hex04L3 ・六三勿用取女見金
+21	Hex04L3 有无卣利
+22	Hex05L2 小有
+23	Hex05L4 自穴卜以
+24	Hex06 不利涉大
+25	Hex06L3 厲冬吉
+26	Hex07L1 帀出
+27	Hex07L3 ・六三帀或
+28	Hex07L5 田有禽
+29	Hex07L5 □尸貞兇
+30	Hex07L5 不吉 | Hex07L6 ・上六大君有命啓邦□
+31	Hex08L1 □比之毋
+32	Hex08L4 不獲 | Hex08L5 ・九五㬎比王用三驅失前禽邑人不
+33	Hex08L6 六比毋首
+34	Hex09 雨自我西鄗卜
+35	Hex09 得也 | Hex09L1 ・初九復自道何其咎吉有
+36	Hex09L3 妻反目
+37	Hex09L4 四有復血去易
+38	Hex09L5 五有復攣如不富以其鄗卜家
+39	Hex09L6 □得戴婦貞
+40	Hex09L6 厲月幾堅君子正
+41	Hex10L2 ・九二履道坦＝⿺辶⿰卣欠人
+42	Hex10L3 □能視跛能
+43	Hex10L3 尾實人兇武人爲
+44	Hex10L6 □視履
+45	Hex11L1? 拔茅如
+46	Hex11L5? ・六五帝乙
+47	Hex11L6 □自邑告命貞吝
+48	Hex12 貞大往小來〔卜〕
+49	Hex12L2 吉大人不
+50	Hex12L2 亨以卜大人不吉小
+51	Hex12L2 人吉 | Hex12L3 ・六三枹羞卜雨
+52	Hex12L6 先伓後喜卜□
+53	Hex13 同人于壄亨
+54	Hex13 □君子之貞
+55	Hex13L2 ・六二同人于宗吝卜子産不孝吏
+56	Hex13L3 三伏戎于□
+57	Hex13L3 興卜有罪者兇
+58	Hex13L3 戰斲遆强不得志卜病者不死乃𤵸 | Hex13L4 ・九四乘高唐弗克
+59	Hex13L4 有爲不成 | Hex13L5 ・九五同
+60	Hex13L5 人先號
+61	Hex13L5 後笑大帀
+62	Hex13L5 相偶卜𣪠囚
+63	Hex13L6 九同人于鄗无𠧩卜居官法免
+64	Hex14 ䷍大有元亨卜雨不雨
+65	Hex14L1 无交害非咎則
+66	Hex16L1 六鳴豫兇卜求有得也後必□
+67	Hex16L3 ・六三歌豫𠧩夷
+68	Hex16L3? □有𠧩卜□
+69	Hex17? 貞无咎卜病者
+70	Hex17L1 九官有□
+71	Hex17L1 貞吉出門交有
+72	Hex17L1 吉 | Hex17L2 ・六三係小
+73	Hex17L2 失丈夫卜
+74	Hex17L3 丈夫失
+75	Hex17L3 小子隋有求
+76	Hex17L3 得利虛貞卜家
+77	Hex17L4 罪 | Hex17L5 ・九五復嘉吉卜□
+78	Hex17L5 □有患難者解 | Hex17L6 ・上六拘
+79	Hex17L6 亨于支山卜有求
+80	Hex18 日後甲三日
+81	Hex18L1 六榦
+82	Hex18L1 咎厲冬吉卜有
+83	Hex18L2 榦母之
+84	Hex18L3 □小有𠧩无
+85	Hex18L6 侯高上其事卜事
+86	Hex19 ䷒林
+87	Hex19? 至于
+88	Hex19L3 □憂之无咎
+89	Hex19L5 大君之義吉
+90	Hex20L1 六童觀
+91	Hex20L1 小人无咎
+92	Hex20L1 君子吝卜次
+93	Hex20L2? 利女子之
+94	Hex20L3 三觀我産進退吏君先進而後退復□
+95	Hex20L4 之光利用□
+96	Hex20L6 觀其
+97	Hex21 筮閘亨利用獄訟者
+98	Hex21L1 ・初九屢校威
+99	Hex21L1 毄囚者桎梏吉不兇 | Hex21L2 ・六二筮膚威
+100	Hex21L3 六三筮腊肉
+101	Hex21L4 □金矢利貞吉卜有求也求
+102	Hex21L4 後吉 | Hex21L5 ・六五筮乾肉得
+103	Hex21L5 黃金貞厲
+104	Hex21L6 何校威耳
+106	Hex22 ䷕賁亨小利有卣往卜
+107	Hex22L1 初九賁
+108	Hex22L1 其止舍
+109	Hex22L2 六二賁
+110	Hex22L4 皤如白馬翰如非寇
+111	Hex22L5 後吉 | Hex22L6 ・上九白賁无
+112	Hex23 □冬得不喜罪人不吉 | Hex23L1 ・初六僕□
+113	Hex23L1 足蔑貞兇卜
+114	Hex23L2 僕牀以辨蔑貞
+115	Hex23L4 四僕牀以父兇□
+116	Hex23L6 九碩果不食君子
+117	Hex24 馮來无咎
+118	Hex24L1 九不遠
+119	Hex24L1 智悔元吉卜
+120	Hex24L2 六二休復吉卜
+121	Hex24L2 出妻皆復 | Hex24L3 ・六三頻
+122	Hex24L4 中行獨復
+123	Hex24L5 五敦復无𠧩
+124	Hex24L5 得 | Hex24L6 ・上六迷復兇有□
+125	Hex25 无亡元亨利貞其非𨒌有眚不利有卣往卜雨不雨不□
+126	Hex25 齊＝不吏君不吉田魚不得 | Hex25L1 ・初九无亡往吉卜田魚得而
+127	Hex25L2 不耕獲不
+128	Hex25L4 ・九四可貞无咎
+129	Hex26L2 也 | Hex26L3 ・九三良馬遂利
+130	Hex26L4 四童
+131	Hex27 □吉 | Hex27L1 ・初九舍而靈龜觀我
+132	Hex27L1 端頤兇濟
+133	Hex27L1 □吏 | Hex27L2 ・六二奠頤弗經于丘頤政兇求不得
+134	Hex27L3 弗頤貞兇〔十〕
+135	Hex27L3 □□□□十年之後乃復 | Hex27L4 ・六四嗔頤吉虎視眈＝其
+136	Hex27L4 遂＝无咎卜此大
+137	Hex27L5 ・六五不經
+138	Hex28 ䷛大過橦橈利用卣往亨卜病者不死妻夫不相去
+139	Hex28 不死 | Hex28L1 ・初六□用白
+140	Hex28L1 得之 | Hex28L2 ・九二枯楊
+141	Hex28L2 生𦯔老夫得
+142	Hex28L2 女妻无不利卜病者不死戰斲
+143	Hex28L2 適强而有勝有罪而𠨧徙
+144	Hex28L4 □吉有它吝卜邑及
+145	Hex28L6 ・上六過涉
+146	Hex29 復雟心亨
+147	Hex29L2 有險
+148	Hex29L4 自牖冬无咎卜病
+149	Hex29L5 咎卜百吏盡吉 | Hex29L6 ・上六係用徽纆寘
+150	Hex29L6 歲不得兇卜齊不齊卜田不得利中
+151	Hex30 ䷝離利貞亨畜牝牛吉
+152	Hex30 居官及家不吉罪人不解 | Hex30L1 ・初九履然
+153	Hex30L1 敬之无咎卜臨官立衆
+154	Hex30L1 敬其下乃吉
+155	Hex30L2 之上吉非則兇 | Hex30L3 ・九三日⿸厂瓜之離
+156	Hex30L3 歌則大
+157	Hex30L4 九四其出如其來如焚如棄
+158	Hex30L5 差若吉卜
+159	Hex31L6? 其父
+160	Hex33 之以吉居事不吉 | Hex33L1 ・初六椽
+161	Hex33L1 厲勿用有卣
+162	Hex33L2 莫之
+163	Hex33L4 吉小
+164	Hex33L4 吉 | Hex33L5 ・九五嘉椽貞吉卜病不死行作之
+165	Hex33L6 □ | Hex34L1 ・初九壯
+166	Hex34L1? 有復卜□
+167	Hex34L2 二貞吉
+168	Hex34L3 羊觸藩羸其
+169	Hex35L2 福于其王母
+170	Hex36L1 九明
+171	Hex36L1 于飛垂其□
+172	Hex37L1 閒有家悔亡
+173	Hex37L1 □ | Hex37L2 ・六二无
+174	Hex37L2 中貴貞
+175	Hex37L6 如冬吉卜
+176	Hex38 吉大事敗 | Hex38L1 ・初九𠧩亡喪馬
+177	Hex38L2 厲不得 | Hex38L3 ・六三見
+178	Hex38L3 車𣷞其牛絜其人天且劓
+179	Hex38L3 无初有
+180	Hex38L5 □筮膚往何
+181	Hex38L6 見豕負塗載
+182	Hex38L6 一車
+183	Hex38L6 兌之壺非寇昏媾
+184	Hex39 利西南
+185	Hex39 利東北利見
+186	Hex39 人貞吉卜
+187	Hex39L3 往來反卜病不死
+188	Hex40? 吉有卣往
+189	Hex41L4 四損其
+190	Hex43L1 勝爲咎
+191	Hex45 吉 | Hex45L1 ・初六有□
+192	Hex46L3 ・九三登虛邑卜病
+193	Hex46L4 亨于枝山吉
+194	Hex47? 言不
+195	Hex47L1? 三歲不□
+196	Hex47L2? 于酒食
+197	Hex48 邑不
+198	Hex48L2 敝屢卜半及家彼半
+199	Hex48L5 ・九五井厲□
+200	Hex49L6 豹便小人
+201	Hex49L6 面⿹戈正兇
+202	Hex50L5 大事兇 | Hex50L6 ・上九鼎
+203	Hex50L6 大吉无不
+204	Hex52L3 厲薰
+205	Hex52L5 艮其父
+206	Hex54L2 幽人之貞□
+207	Hex56L2 ・六二旅即其次
+208	Hex60L3 不節若則
+209	Hex61 大谷 | Hex61L1 ・初九吳
+210	Hex61L2 我有好爵吾與
+211	Hex61L4 六四月幾堅
+212	Hex61L5 取婦嫁女不吉田不得 | Hex61L6 ・上九翰音
+213	Hex62 不可大吏飛鳥遺音不宜上宜下
+214	Hex62 大吉
+215	Hex62L1 六非鳥
+216	Hex62L2 六二過
+217	Hex62L2 其君遇
+218	Hex62L4? 弗過
+219	Hex62L4 之往厲
+220	Hex62L5 密雲不雨自我西
+221	Hex64L4 大國
