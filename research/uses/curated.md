@@ -2023,3 +2023,22 @@ c: {周主亡玉簪，令吏求之，三日不能得也 @韓 內儲說上七術}
 
 ## 莧
 c: {葉下於𩏴，𩏴下於莧，莧下於蒲 @管 第58篇地員}: a ordem das plantas, da terra mais alta para a mais úmida: "o 葉 fica abaixo do 𩏴, o 𩏴 abaixo do 莧, o 莧 abaixo do 蒲 (a taboa)".
+
+## 含
+a: {不啻不敢含怒 @書 無逸}: "não só não ousavam guardar a raiva" (os reis antigos, quando o povo os insultava).
+b: {惟汝含德 @書 盤庚上}: "sois vós que guardais (para vós) a virtude" (盤庚 aos nobres); {王使榮叔歸含 @左 文公 5}: "o rei mandou 榮叔 levar o 含" (o jade ou a pérola posta na boca do morto); {國君含垢，天之道也 @左 宣公 15}: "o senhor de um país engole a sujeira: é o caminho do céu" (um provérbio).
+c: {生不布施，死何含珠爲 @莊 外物}: "vivo, não deu nada; morto, para que a pérola na boca?" (o poema dos letrados que roubam um túmulo).
+
+## 迷
+a: {天子是毗，俾民不迷 @詩 小雅 節南山}: "que o Filho do Céu o tenha como apoio, para que o povo não se perca"; {無若殷王受之迷亂，酗于酒德哉 @書 無逸}: "não sejas como 受, o rei de 殷, perdido na desordem, afundado no vinho".
+b: {周易有之，在復之頤曰：迷復凶 @左 襄公 28}: "o Zhouyi tem, no 復 que se torna 頤: 迷復凶" (子大叔, falando do rei de 楚; veja "No Zhouyi"); {宵迷 @左 哀公 2}: "de noite, perderam-se (do caminho)"; {懷其寶而迷其邦，可謂仁乎 @論 陽貨}: "guardar o seu tesouro e deixar o seu país perdido: pode-se chamar isso de bondade?".
+c: {觀於濁水而迷於清淵 @莊 山木}: "olhando a água turva, perdi-me do poço claro".
+
+## 磐
+c: {磐石千里，不可謂富 @韓 顯學}: "mil 里 de rochas grandes não se podem chamar riqueza" (terra que não se cultiva).
+d: {方居則若磐石之不可拔也 @外傳 卷第3}: "parado, (o exército) é como uma grande rocha, que não se arranca".
+
+## 虞
+a: {質爾民人，謹爾侯度，用戒不虞 @詩 大雅 抑}: "endireita o teu povo, cuida das tuas regras de senhor, para te guardares do imprevisto" (不虞, "o que não se previu").
+b: {於虞人之箴曰：芒芒禹跡 @左 襄公 4}: "na advertência do 虞人 (o guarda das matas e da caça) se diz: 'vastos são os rastros de 禹'" (e segue: "os bichos têm o seu capim alto, cada um tem o seu lugar"); {于嗟乎騶虞 @詩 國風 騶虞}: "ah, o 騶虞!" (o animal do 說文, ou o guarda da caça real).
+c: {昔齊景公田，招虞人以旌，不至，將殺之 @孟 滕文公下}: "o duque 景 de 齊 foi caçar e chamou o 虞人 com uma bandeira; ele não veio, e o duque quis matá-lo" (porque o 虞人 se chama com o chapéu de pele, não com a bandeira); {有不虞之譽，有求全之毀 @孟 離婁上}: "há elogios que não se esperavam, e censuras para quem buscou ser perfeito".

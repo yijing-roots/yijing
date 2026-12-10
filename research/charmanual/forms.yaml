@@ -439,3 +439,7 @@
 衢: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['184_7_0', '汗簡, dinastia Song']]}}
 簪: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 莧: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+含: {jiaguwen: [], jinwen: [0, 7, 32, 34], chuwenzi: [0, 6], qinwenzi: [], zt: {jinwen: [['657_5_1', 'Reinos Combatentes final, c. 300-221 AEC, forma de 今']], chujian: [['100_1_3', '郭店, túmulo de c. 300 AEC']]}}
+迷: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: [], zt: {chujian: [['162_2_1', '上博, c. 300 AEC']]}}
+磐: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {般: {jiaguwen: [3, 7], jinwen: [0, 6], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['525_1_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1217_2_0', 商]], qinjian: [['261_6_0', '睡虎地, túmulo de c. 217 AEC']]}}}}
+虞: {jiaguwen: [], jinwen: [0, 3, 5, 7], chuwenzi: [], qinwenzi: [0], zt: {jinwen: [['580_5_1', 'Zhou do Oeste médio, c. 950-850 AEC']], qinjian: [['140_5_0', '睡虎地, túmulo de c. 217 AEC']]}}
