@@ -348,3 +348,8 @@
 枯: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: all}
 華: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
 𠌶: {jiaguwen: [], jinwen: [0, 1, 7, 11, 13], chuwenzi: [], qinwenzi: []}
+瓶: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+缾: {jiaguwen: [], jinwen: [], chuwenzi: [0, 1], qinwenzi: []}
+甕: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+雝: {jiaguwen: [13, 21], jinwen: [6, 9], chuwenzi: [], qinwenzi: [0]}
+繘: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}

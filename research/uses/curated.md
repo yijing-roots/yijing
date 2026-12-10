@@ -1758,3 +1758,13 @@ d: {春伐枯槁 @淮 主術訓}: "na primavera, cortar o que está seco" (a len
 a: {常棣之華，鄂不韡韡。凡今之人，莫如兄弟 @詩 小雅 常棣}: "as flores do 常棣, os cálices não brilham? De todas as pessoas de hoje, nenhuma é como os irmãos"; {昔我往矣，黍稷方華 @詩 小雅 出車}: "quando parti, o painço estava em flor".
 b: {桃之夭夭，灼灼其華，之子于歸 @詩 國風 桃夭}: o canto de casamento: "o pessegueiro tão novo, as flores tão brilhantes: esta moça vai para a casa do marido"; {且華而不實，怨之所聚也 @左 文公 5}: "e (ser) flor sem fruto junta os rancores".
 c: {言順比滑澤，洋洋纚纚然，則見以爲華而不實 @韓 難言}: o conselheiro: se fala fluente e bonito, "é visto como flor sem fruto".
+
+## 瓶
+b: {飲馬于重丘，毀其瓶 @左 襄公 17}: 孫蒯, caçando, "deu de beber aos cavalos em 重丘 e quebrou o jarro (do poço)": as pessoas de 重丘 fecharam as portas e o insultaram.
+c: {見瓶水之冰，而知天下之寒 @呂 卷十五}: "ver o gelo na água do jarro, e saber o frio do mundo todo"; {老婦之祭也，盛於盆，尊於瓶 @禮 禮器}: o sacrifício do canto da casa "é o sacrifício da velha: põe-se (a comida) na bacia, (o vinho) no jarro".
+
+## 甕
+c: {鑿隧而入井，抱甕而出灌 @莊 天地}: o velho da horta "cavou um túnel para descer ao poço, e saía com o pote nos braços para regar" (e recusa a máquina de tirar água: veja [[丈]]); {桑以爲樞，而甕牖二室 @莊 讓王}: a casa de 原憲, o discípulo pobre: "amoreira por gonzo da porta, e janelas de boca de pote nos dois quartos"; {救火者，令吏挈壺甕而走火 @韓 外儲說右下}: "para apagar um incêndio, mandar o funcionário correr ao fogo carregando jarros e potes" (é o trabalho de um só homem; o sábio governa os funcionários).
+
+## 繘
+c: {管人汲，不說繘，屈之 @儀 士喪禮}: no rito do morto, "o servidor tira a água, não desamarra a corda (do jarro): enrola-a" (o mesmo no [[Liji]], 喪大記).
