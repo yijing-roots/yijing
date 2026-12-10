@@ -13,5 +13,5 @@ title: Hex47L2 - contexto
 
 ## Comentários antigos
 * **李鼎祚** ([[Zhouyi Jijie]], 卷9): a linha 2 é o posto de quem cuida da comida (o 中饋); o 坎 é o vinho e a comida, a linha 6 o templo: a comida entra no templo; 朱紱，宗廟之服, "a faixa vermelha, roupa do templo"; o 乾 é o "grande vermelho".
-* **荀爽** (via [[Zhouyi Jijie]], 卷9): a linha 2 sobe ao templo e a 5 a serve: "convém oferecer e sacrificar".
-* **王弼** ([[Zhouyi Zhengyi]]): humilde e no meio, todos vêm a ele: "não dá conta de tanto": aperto de comida e vinho; 坎，北方之卦也。朱紱，南方之物也, "o 坎 é o trigrama do norte, a faixa vermelha é coisa do sul": atrai até os de longe.
+* **荀爽** (via [[Zhouyi Jijie]], 卷9): a linha 2 sobe ao templo e a 5 a serve: daí o 利用享祀.
+* **王弼** ([[Zhouyi Zhengyi]]): humilde e no meio, todos vêm a ele: "não dá conta de tanto": daí o 困于酒食; 坎，北方之卦也。朱紱，南方之物也, "o 坎 é o trigrama do norte, a faixa vermelha é coisa do sul": atrai até os de longe.

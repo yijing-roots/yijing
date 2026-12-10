@@ -13,4 +13,4 @@ title: Hex47L1 - contexto
 ## Comentários antigos
 * **九家易** (via [[Zhouyi Jijie]], 卷9): o 株木 é a linha 3; "o pântano sem água, e o metal (兌) fere a madeira": seca, vira toco; o vale escuro é a linha 2.
 * **干寶** (via [[Zhouyi Jijie]], 卷9): o 兌 é um buraco, o 坎 o escondido: "escondido embaixo, com um buraco: a imagem da nádega".
-* **王弼** ([[Zhouyi Zhengyi]]): no fundo, sem lugar onde sentar: a nádega presa no toco; não alcança o par: esconde-se; "o aperto não dura mais que alguns anos": saindo dele, aparece.
+* **王弼** ([[Zhouyi Zhengyi]]): no fundo, sem lugar onde sentar: daí o 臀困于株木; não alcança o par: esconde-se; "o aperto não dura mais que alguns anos": saindo dele, aparece.
