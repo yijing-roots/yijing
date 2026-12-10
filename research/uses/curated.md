@@ -2089,3 +2089,16 @@ d: {苟有至者，則必貪而尸祿者也 @說苑 卷8}: "se alguém viesse, s
 ## 寧
 a: {濟濟多士，文王以寧 @詩 大雅 文王}: "muitos e dignos são os oficiais: com eles 文王 está em paz"; {喪亂既平，既安且寧 @詩 小雅 常棣}: "a morte e a desordem já passaram, há segurança e paz"; {治民祗懼，不敢荒寧 @書 無逸}: "governava o povo com respeito e temor, e não ousava se largar no descanso".
 b: {害澣害否，歸寧父母 @詩 國風 葛覃}: "o que lavar e o que não lavar? (vou) voltar para visitar os meus pais" (歸寧, a visita da moça casada à casa dos pais); {自子之行，晉無寧歲 @國 晉語四}: "desde que partiste, 晉 não teve um ano de paz".
+
+## 牽
+a: {睆彼牽牛，不以服箱 @詩 小雅 大東}: "brilha aquela (estrela do) Boiadeiro (牽牛), mas não puxa a carroça"; {肇牽車牛，遠服賈用，孝養厥父母 @書 酒誥}: "puxai os carros e os bois, ide longe comerciar, e sustentai com respeito os vossos pais".
+b: {鄭伯肉袒牽羊以逆 @左 宣公 12}: "o senhor de 鄭, de peito nu, puxando um carneiro, foi ao encontro (do rei de 楚)" (o gesto de quem se rende e se oferece).
+c: {有牽牛而過堂下者，王見之，曰：牛何之 @孟 梁惠王上}: "alguém passava embaixo do salão puxando um boi; o rei o viu e disse: 'aonde vai o boi?'" (o boi do sacrifício, de que o rei teve pena).
+
+## 去
+a: {風雨攸除，鳥鼠攸去 @詩 小雅 斯干}: "o vento e a chuva ficam de fora, os pássaros e os ratos vão embora" (a casa nova); {鳥乃去矣，后稷呱矣 @詩 大雅 生民}: "os pássaros então se foram, e 后稷 chorou" (o menino abandonado no gelo, que os pássaros cobriam com as asas).
+b: {逝將去女，適彼樂土 @詩 國風 碩鼠}: "vou-me embora, deixar-te, e ir para aquela terra feliz" (o povo ao rato grande, o senhor que come tudo); {子貢欲去吿朔之餼羊 @論 八佾}: "子貢 queria tirar o carneiro oferecido no anúncio da lua nova" (e 孔子: "tu amas o carneiro; eu amo o rito").
+
+## 攣
+c: {且古者嘗有紩衣攣領而王天下者 @晏 卷二}: "na antiguidade houve quem reinasse sob o céu com a roupa cosida e a gola amarrada" (com roupa simples).
+d: {膝攣 @史 卷79}: "os joelhos encolhidos" (a cara feia de 蔡澤, descrita pelo fisionomista); {上所以攣攣顧念我者，乃以平生容貌也 @漢 卷97上}: "se o imperador se prende tanto a mim, é pela minha aparência de sempre" (a dama 李, que não quis ser vista doente).
