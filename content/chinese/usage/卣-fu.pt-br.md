@@ -19,6 +19,7 @@ Desenho à mão do editor (à esquerda) e foto (à direita) da tira 21 (有 ⿰�
 * Na introdução (p.46 do livro), o editor não inclui esta forma entre as variantes das tiras.
 * No desenho da tira 21, o quarto caractere é pequeno: um traço por cima e um recipiente embaixo. Não dá para conferir o X de dentro.
 * **Composição** (da forma impressa): um gancho (como 乙) sobre 凵 (o recipiente aberto) com 㐅 dentro. A forma lembra a do [[Shuowen Jiezi]] para o vaso 卣 (o 說文 o escreve com um gancho sobre o vaso; citado de memória, a conferir). Por isso a escrevemos 卣 (interpretação nossa da forma impressa).
+* No estudo (p.108 do livro), a propósito da tira 41, o editor diz que Fuyang escreve 攸 com esta forma (阜易「攸」字作「卣」) e cita o 說文 para ela: 氣行貌，从乃卤聲，讀若攸, "o movimento do sopro; feito de 乃, com 卤 pelo som; lê-se como 攸". Cita também o 禹貢 (陽鳥攸居), que o 漢書 escreve com 逌 em vez de 攸. O 乃 dessa explicação seria o gancho que vemos por cima (leitura nossa da citação; o 說文 não foi conferido) — [[Fuyang]].
 * O mesmo lugar em Xangai: 卣 (ver [[卣]]); em Mawangdui: 攸 (em todas as linhas); no texto recebido: 攸.
 
 ### Formas antigas

@@ -17,13 +17,14 @@ Desenho à mão do editor (à esquerda) e foto (à direita) da tira 67 (・六�
   ![Han Ziqiang](/chinese/pict/𠧩-fu-han-wbg.png) — [[Fuyang]] \[p.65 do PDF, tira 68]
 
 * Na introdução (p.46 do livro, p.57 do PDF), o editor dá esta forma como exemplo de variante das tiras: 「悔」字又作「𠧩」.
+* No estudo (p.112 do livro), sobre a tira 67, o editor diz só que o texto recebido e Mawangdui têm 悔, e cita o 說文 e o 玉篇 (abaixo); não comenta a escolha do 卜.
 * Uma vez, na tira 172 ([[Hex37L1]], 閒有家悔亡), o 釋文 imprime o 悔 comum, com 忄. As duas formas convivem nas tiras.
 * No desenho da tira 67, o 卜 à direita de 每 é visível (um traço vertical com um traço curto ao lado).
 * **Composição:** ⿰每卜
     * 每: a mulher com um enfeite no cabelo; dá o som (měi, perto de 悔 huǐ).
     * 卜: a rachadura no osso ou no casco queimado, a adivinhação.
 * O 康熙字典 (via [[Zi Tools]]) cita o 玉篇: "forma antiga de 悔. O trigrama de fora chama-se 𠧩, o de dentro chama-se 貞" (古文悔字。外卦曰𠧩，內卦曰貞).
-* O 《尚書．洪範》 (texto do Wikisource) lista, entre os sinais da adivinhação, 曰貞，曰悔 ("chama-se 貞, chama-se 悔"); a tradição lê ali 貞 e 悔 como os trigramas de dentro e de fora. O [[Shuowen Jiezi]] traria 𠧩 no radical 卜, citando esse mesmo trecho com 𠧩 (citado de memória, a conferir: o nosso 說文 do Wikisource não tem a entrada).
+* O 《尚書．洪範》 (texto do Wikisource) lista, entre os sinais da adivinhação, 曰貞，曰悔 ("chama-se 貞, chama-se 悔"); a tradição lê ali 貞 e 悔 como os trigramas de dentro e de fora. O [[Shuowen Jiezi]] traz 𠧩 no radical 卜, citando esse mesmo trecho com 𠧩: 𠧩，易卦之上體也。商書曰：曰貞，曰𠧩。从卜每聲, "𠧩 é o trigrama de cima. O 商書 diz: chama-se 貞, chama-se 𠧩. Feito de 卜, com 每 pelo som" (como o editor de Fuyang o cita, [[Fuyang]] p.112 do livro; o nosso 說文 do Wikisource não tem a entrada).
 * O mesmo verso em Mawangdui: ⿱每心 (ver [[悔-mw]]); em Xangai: 母 sobre 心 (ver [[𢘓-sh]]); no texto recebido: 悔.
 
 ### Formas antigas
