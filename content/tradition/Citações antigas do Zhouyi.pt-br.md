@@ -28,9 +28,9 @@ Aqui o Zhouyi é citado como autoridade ("o Yi diz: …"), sem consulta. Só as 
     * 坊記: "東鄰殺牛，不如西鄰之禴祭，寔受其福" ≈ [[Hex63L5]] (寔 por 實); **"不耕穫，不菑畬，凶"** ≈ [[Hex25L2]], onde o texto recebido termina com 則利有攸往 ("então é favorável ter aonde ir"): o 坊記 conhecia a linha com o sentido oposto.
     * 緇衣: "不恆其德，或承之羞" = [[Hex32L3]], e "恆其德偵，婦人吉，夫子凶" ≈ [[Hex32L5]] (偵 por 貞; ver [[偵]]). Os 緇衣 das tiras de 郭店 (c. 300 AEC) e do 上博 não têm esta citação (ver abaixo, "O que não foi conferido").
     * 經解: "君子慎始，差若豪氂，繆以千里" é dado como palavra do 易, mas não está no Zhouyi nem nos comentários que conhecemos ([[Shuoyuan]], 建本, cita algo parecido).
-* [[Xunzi]] (séc. III AEC), 大略: "復自道，何其咎" = [[Hex09L1]] (sem o 吉 final).
+* [[Xunzi]] (séc. III AEC), 大略: "復自道，何其咎" = [[Hex09L1]] (sem o 吉 final); 非相: "括囊，無咎無譽" = [[Hex02L4]], dito do "letrado podre" (腐儒) que se cala.
 * [[Lushi Chunqiu]] (c. 239 AEC): 務本, "復自道，何其咎，吉" = [[Hex09L1]], igual; **慎大, "愬愬履虎尾，終吉"** ≈ [[Hex10L4]] (recebido: 履虎尾，愬愬終吉), com a ordem trocada.
-* [[Huainanzi]] (139 AEC): 人間訓, "潛龍勿用" = [[Hex01L1]] e "君子終日乾乾，夕惕若厲，無咎" = [[Hex01L3]]; 繆稱訓, "亢龍有悔" = [[Hex01L6]], "含章可貞" = [[Hex02L3]], "乘馬班如，泣血漣如" = [[Hex03L6]], "即鹿無虞，惟入于林中，君子幾不如舍，往吝" = [[Hex03L3]], "同人於野，利涉大川" ≈ [[Hex13]] (sem 亨); 齊俗訓, "履霜，堅冰至" = [[Hex02L1]]; 氾論訓, "小過亨，利貞" = [[Hex62]]; 泰族訓, "鳴鶴在陰，其子和之" = [[Hex61L2]].
+* [[Huainanzi]] (139 AEC): 人間訓, "潛龍勿用" = [[Hex01L1]] e "君子終日乾乾，夕惕若厲，無咎" = [[Hex01L3]]; 繆稱訓, "亢龍有悔" = [[Hex01L6]], "含章可貞" = [[Hex02L3]], "乘馬班如，泣血漣如" = [[Hex03L6]], "即鹿無虞，惟入于林中，君子幾不如舍，往吝" = [[Hex03L3]], "同人於野，利涉大川" ≈ [[Hex13]] (sem 亨); 齊俗訓, "履霜，堅冰至" = [[Hex02L1]]; 氾論訓, "小過亨，利貞" = [[Hex62]]; 詮言訓, "括囊，無咎無譽" = [[Hex02L4]]; 泰族訓, "鳴鶴在陰，其子和之" = [[Hex61L2]].
 * [[Shuoyuan]] (劉向, séc. I AEC; capítulos conferidos pelo número do 卷 e pelo assunto no Wikisource: 卷9 正諫, 卷10 敬慎, 卷12 奉使, 卷14 至公, 卷17 雜言, 卷20 反質): 正諫, "王臣蹇蹇，匪躬之故" = [[Hex39L2]]; 敬慎, **"謙亨，君子有終吉"** ≈ [[Hex15]] (recebido: 謙：亨，君子有終, sem 吉); 奉使, "渙其群，元吉" = [[Hex59L4]]; 至公, "無首，吉" = o 用九 de [[Hex01]]; 雜言, "困亨貞，大人吉，無咎。有言不信" = [[Hex47]]; 反質, "東鄰殺牛，不如西鄰之禴祭" = [[Hex63L5]]. O 反質 também conta que 孔子, ao tirar 賁, suspirou (a mesma história está no 孔子家語, 卷2; conferido).
 
 As diferenças em negrito foram postas nas listas de variantes das linhas.
@@ -41,6 +41,8 @@ Procuradas da mesma forma em [[Zhanguo Ce]], [[Shiji]], [[Hanshi Waizhuan]], [[C
 * [[Shiji]], 范雎蔡澤傳 (fala de 蔡澤, c. 255 AEC): "亢龍有悔" ([[Hex01L6]]) e, como "palavra do sábio", "飛龍在天，利見大人" ([[Hex01L5]]). 陳杞世家 e 田敬仲完世家 recontam a consulta de 672 AEC do 左傳 (觀之否); o 田敬仲完世家 diz 卜 ("consultar") onde o 陳杞世家 diz 以周易筮之.
 * [[Hanshi Waizhuan]], 卷3 (o conselho de 周公 a 伯禽) e 卷8: **"謙亨，君子有終吉"** ≈ [[Hex15]], com o mesmo 吉 a mais do [[Shuoyuan]]. A lista de variantes do 校釋 cita, para o 韓詩外傳, 危 em vez de 厲 em [[Hex52L3]]; o nosso texto do Wikisource (卷2) tem 厲, e também as edições 四部叢刊 e 四庫全書 do Wikisource. O 危 aparece em autores do séc. XVII que citam o 韓詩外傳: 何楷《古周易訂詁》 (「易曰艮其限列其夤危薰心」) e 毛奇齡《仲氏易》 (「韓詩外傳引易作危」); talvez seja daí que o 校釋 o tira (conferido no Wikisource; a edição que o 校釋 usa não foi vista).
 * [[Hanshu]], 宣元六王傳: **"借用白茅，無咎"** ≈ [[Hex28L1]] (借 por 藉).
+* [[Hanshu]], 卷36 (劉向): "拔茅茹以其彙，征吉" = [[Hex11L1]]: os bons, embaixo, "pensam em avançar com os seus semelhantes" (在下位，則思與其類俱進). 卷85 (谷永): "屯其膏，小貞吉，大貞凶" = [[Hex03L5]]: o rei que, num tempo de fome, não reduz os gastos e se engorda (不損用而大自潤) tem o 凶.
+* [[Xinxu]], 雜事: 孔子 a 哀公 de 魯, sobre o perigo de governar: "履虎尾" = [[Hex10]] (só as três palavras), junto com o verso do Shijing 如履薄冰 (o texto do Wikisource tem 如履薄在, um erro da cópia).
 * [[Xinxu]], 雜事: "中孚處魚吉" ≈ [[Hex61]] (處 por 豚). Este texto do Wikisource tem erros de conversão (鹹 por 咸 na mesma frase), então o 處 pode ser erro da cópia: não foi posto nas variantes.
 * [[Yantielun]]: "焚如棄如" ([[Hex30L4]], sem o 死如 do meio) e "東鄰殺牛，不如西鄰之禴祭也" ([[Hex63L5]]); [[Lunheng]]: "東鄰殺牛，不如西鄰之祭" (sem 禴). São citações abreviadas, não variantes.
 * [[Chunqiu Fanlu]]: [[Hex09L1]] e [[Hex50L4]], iguais.
