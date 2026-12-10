@@ -366,3 +366,5 @@
 豶: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 沙: {jiaguwen: [], jinwen: [1, 2, 5], chuwenzi: [], qinwenzi: [0]}
 棘: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: [0]}
+圭: {jiaguwen: [0, 4, 6], jinwen: [2, 3, 5], chuwenzi: [0, 1], qinwenzi: []}
+帶: {jiaguwen: [0, 1, 2], jinwen: [4], chuwenzi: [0, 8], qinwenzi: [0]}

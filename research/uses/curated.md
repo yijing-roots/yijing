@@ -1805,3 +1805,11 @@ c: {東漸于海，西被于流沙 @書 禹貢}: "a leste, chega ao mar; a oeste
 a: {營營青蠅，止于棘 @詩 小雅 青蠅}: "as moscas zumbem e pousam no 棘" (os caluniadores); {王事多難，維其棘矣 @詩 小雅 出車}: "o serviço do rei tem muitas dificuldades: é urgente (棘)".
 b: {交交黃鳥，止于棘 @詩 國風 黃鳥}: "o pássaro amarelo pia e pousa no 棘" (o lamento pelos homens enterrados com o senhor de 秦).
 c: {及其得柘棘枳枸之間也，危行側視，振動悼慄 @莊 山木}: o macaco, que nas árvores altas é rei, "quando fica entre os arbustos de espinhos (柘, 棘, 枳, 枸), anda com cuidado, olha de lado, treme de medo" (não é que perdeu a força: o lugar não lhe serve); {舍其梧槚，養其樲棘，則為賤場師焉 @孟 告子上}: "o jardineiro que deixa de lado as boas árvores e cuida dos espinheiros é um mau jardineiro".
+
+## 圭
+a: {錫爾介圭，以作爾寶 @詩 大雅 崧高}: o rei a 申伯, que parte para governar o sul: "dou-te o grande 圭, para ser o teu tesouro"; {白圭之玷，尚可磨也。斯言之玷，不可為也 @詩 大雅 抑}: "a mancha num 圭 branco ainda se pode polir; a mancha numa palavra não se pode desfazer"; {太保承介圭 @書 顧命}: na posse do novo rei, "o 太保 segura o grande 圭".
+b: {如金如錫，如圭如璧 @詩 國風 淇奧}: o homem nobre, "como o ouro, como o estanho, como o 圭, como o disco de jade"; {執圭，鞠躬如也，如不勝 @論 鄉黨}: 孔子, como enviado, "segurando o 圭, curvava-se, como se não aguentasse o peso".
+
+## 帶
+a: {彼都人士，垂帶而厲 @詩 小雅 都人士}: "os senhores da capital, com o cinto pendente e as pontas soltas".
+b: {心之憂矣，之子無帶 @詩 國風 有狐}: "meu coração está aflito: esse homem não tem cinto" (a mulher que pensa no homem sozinho, como a raposa na beira do rio); {容兮遂兮，垂帶悸兮 @詩 國風 芄蘭}: o rapaz que já usa os enfeites de adulto: "todo cheio de pose, com o cinto pendente balançando".
