@@ -1784,3 +1784,11 @@ b: {南有樛木，葛藟纍之 @詩 國風 樛木}: "no sul há uma árvore de 
 
 ## 紱
 d: {黼衣朱紱，四牡龍旂 @漢 卷73}: o poema de 韋孟 sobre os antepassados: "a roupa bordada e o 紱 vermelho-vivo, os quatro cavalos e a bandeira de dragões"; {將率既至，授單于印紱 @漢 卷94下}: "os generais chegaram e entregaram ao 單于 o selo e a sua fita (紱)".
+
+## 蒺
+b: {困于石，往不濟也。據于蒺梨，可恃傷也 @左 襄公 25}: 陳文子 explica a linha do [[Hex47L3]] que 崔杼 tirou: "困于石: ir e não atravessar; 據于蒺梨: aquilo em que se apoia fere".
+c: {皆積絫石、蒺蔾 @墨 備城門}: na defesa da muralha, "em todo lugar, juntar pedras empilhadas e estrepes (蒺蔾)".
+d: {春樹蒺藜，夏不可採其葉，秋得其刺焉 @外傳 卷第7}: "quem planta abrolho na primavera não colhe folhas no verão, e no outono recebe os espinhos" (quem ajuda gente ruim).
+
+## 蔾
+c: {皆積絫石、蒺蔾 @墨 備城門}: na defesa da muralha, "em todo lugar, juntar pedras empilhadas e estrepes (蒺蔾)"; {戶穴有兩蒺蔾 @墨 備穴}: "na porta do túnel, dois 蒺蔾" (estrepes).
