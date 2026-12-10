@@ -1001,3 +1001,16 @@ d: {使牧羝，羝乳乃得歸 @漢 卷54}: os Xiongnu mandam 蘇武 para o mar
 a: {鴥彼飛隼，載飛載止 @詩 小雅 沔水}: "rápido, o falcão voa: ora voa, ora pousa"; {鴥彼飛隼，其飛戾天，亦集爰止 @詩 小雅 采芑}: "rápido, o falcão voa, chega ao céu, e também desce e pousa".
 b: {有隼集于陳侯之庭而死，楛矢貫之 @國 魯語下}: "um falcão caiu morto no pátio do senhor de 陳, atravessado por uma flecha de 楛 (com ponta de pedra)"; o senhor manda perguntar a 孔子, que reconhece a flecha do povo 肅慎, do nordeste distante: "o falcão veio de longe".
 c: {鳥隼為旟 @周禮 春官宗伯}: os estandartes: "o do pássaro e do falcão se chama 旟".
+
+## 桑
+a: {維桑與梓，必恭敬止 @詩 小雅 小弁}: "a amoreira e a catalpa (que os pais plantaram), é preciso respeitá-las".
+b: {桑之未落，其葉沃若。于嗟鳩兮，無食桑葚 @詩 國風 氓}: "antes de a amoreira perder as folhas, elas são viçosas. Ah, pombas, não comam as amoras" (a moça que se arrepende de ter se entregado; no mesmo poema, ela consultou o casco e as varetas, 爾卜爾筮).
+c: {五畝之宅，樹之以桑，五十者可以衣帛矣 @孟 梁惠王上}: "uma casa de cinco 畝, com amoreiras plantadas: aos cinquenta anos, as pessoas poderão vestir seda".
+
+## 杞
+a: {陟彼北山，言采其杞 @詩 小雅 北山}: "subo a montanha do norte, colho o 杞" (o oficial que, a serviço do rei, não pode cuidar dos pais); {翩翩者鵻，載飛載止，集于苞杞 @詩 小雅 四牡}: "a pomba voa batendo as asas, ora voa, ora pousa, e pousa na moita de 杞".
+b: {夏禮，吾能言之，杞不足徵也 @論 八佾}: 孔子: "os ritos dos Xia, eu posso falar deles, mas 杞 (o país dos descendentes dos Xia) não dá provas suficientes".
+
+## 瓜
+a: {麻麥幪幪，瓜瓞唪唪 @詩 大雅 生民}: as plantações de 后稷: "o cânhamo e o trigo espessos, os melões grandes e pequenos fartos"; {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo há uma cabana, na beira dos campos há melões".
+b: {七月食瓜，八月斷壺 @詩 國風 七月}: "no sétimo mês, comemos os melões; no oitavo, cortamos as cabaças"; {瓜時而往 @左 莊公 8}: os dois oficiais mandados guardar a fronteira "partem no tempo dos melões", com a promessa de serem trocados no tempo dos melões do ano seguinte; {吾豈匏瓜也哉？焉能繫而不食 @論 陽貨}: 孔子: "por acaso sou uma cabaça? Como posso ficar pendurado sem ser comido?".

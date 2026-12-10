@@ -174,3 +174,6 @@
 牝: {jiaguwen: [0, 4, 14, 18, 27, 33], jinwen: [], chuwenzi: [0], qinwenzi: [0]}
 羝: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
 隹: {jiaguwen: [1, 15, 22, 30], jinwen: [2], chuwenzi: [0], qinwenzi: [0]}
+桑: {jiaguwen: all, jinwen: [], chuwenzi: [0, 3], qinwenzi: [0]}
+杞: {jiaguwen: [0, 1, 3], jinwen: [0, 1, 3, 9], chuwenzi: [], qinwenzi: []}
+瓜: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: all}
