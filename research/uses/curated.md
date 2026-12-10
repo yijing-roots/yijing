@@ -278,6 +278,10 @@ d: {書同文字 @史 卷6}: "os caracteres escritos" (unificados pelo primeiro 
 * O sentido de "caractere escrito" vem depois: no 說文 (敘), 字 é o que "se multiplica, nasce" (孳乳) das formas primeiras.
 * O "nome de cortesia" (字) era dado ao rapaz aos vinte anos e à moça quando ficava noiva: 女子許嫁，笄而字 (禮記, 曲禮上).
 
+## 它
+a: {它山之石，可以為錯 @詩 小雅 鶴鳴}: "as pedras de outra (它) montanha podem servir de pedra de amolar".
+b: {之死矢靡它 @詩 國風 柏舟}: a moça jura: "até a morte, não haverá outro (它)".
+
 ## 寇
 a: {民之未戾，職盜為寇 @詩 大雅 桑柔}: "os ladrões se tornam bandidos"; {式遏寇虐 @詩 大雅 民勞}: "conter os bandidos e os cruéis"; {寇攘姦宄 @書 康誥}: "saquear e roubar, traição dentro e fora".
 b: {六曰司寇 @書 洪範}: 司寇, um dos oito cargos do governo; {墮軍實而長寇讎 @左 僖公 33}: 寇讎, "o inimigo" (também em 哀公 1); {孔子之為司寇也 @左 定公 1}: Confúcio foi 司寇 de 魯.
@@ -428,6 +432,11 @@ c: {以為無益而舍之者，不耘苗者也 @孟 公孫丑上}: "quem acha (�
 b: {聖人不煩卜筮 @左 哀公 18}: "o sábio não incomoda a adivinhação" (citando um livro antigo, 志: não consulta sem necessidade); {嘖有煩言 @左 定公 4}: "palavras de queixa".
 c: {故禮煩則不莊 @呂 卷十九}: "o rito complicado demais perde a gravidade".
 d: {煩擾之教 @淮 道應訓}: "um ensino que perturba".
+
+## 爾
+a: {俾爾多益，以莫不庶 @詩 小雅 天保}: o céu "faz que tu (爾) tenhas muito acréscimo, que nada te falte".
+b: {爾愛其羊，我愛其禮 @論 八佾}: 孔子 a 子貢: "tu (爾) amas o carneiro; eu amo o rito".
+c: {爾為爾，我為我 @孟 公孫丑上}: "tu (爾) és tu, eu sou eu" (as palavras de 柳下惠).
 
 ## 班
 b: {王耕一墢，班三之 @國 周語上}: "o rei abre um sulco, e os oficiais, em ordem, três vezes mais"; {班爵同 @左 襄公 26}: 班爵, "a ordem dos postos" (também 國語, 魯語上); {辰嬴賤，班在九人 @左 文公 6}: "estava na nona posição"; {邢伯告中行伯曰：有班馬之聲 @左 襄公 18}: "ouve-se o som de cavalos que se separam" (o exército de 齊 fugia de noite; 杜預: 夜遁，馬不相見，故鳴。班，別也, "fugindo de noite, os cavalos não se veem e relincham; 班 é separar"; 春秋左傳正義, 卷33): compare o 乘馬班如 de [[Hex03L2]].
