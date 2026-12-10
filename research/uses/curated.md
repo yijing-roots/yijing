@@ -1792,3 +1792,6 @@ d: {春樹蒺藜，夏不可採其葉，秋得其刺焉 @外傳 卷第7}: "quem 
 
 ## 蔾
 c: {皆積絫石、蒺蔾 @墨 備城門}: na defesa da muralha, "em todo lugar, juntar pedras empilhadas e estrepes (蒺蔾)"; {戶穴有兩蒺蔾 @墨 備穴}: "na porta do túnel, dois 蒺蔾" (estrepes).
+
+## 牿
+b: {今惟淫舍牿牛馬，杜乃擭，敜乃穽，無敢傷牿 @書 費誓}: a ordem do senhor de 魯 antes da campanha: "agora os bois e os cavalos dos currais vão soltos por toda parte: fechem as armadilhas, tapem os fossos, não firam os animais dos currais" (o texto que o [[Shuowen Jiezi]] cita).
