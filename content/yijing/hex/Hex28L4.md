@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九四：棟隆，吉；有它吝。
     fu: …�吉有它吝卜邑及…
-    mw: 九四棟龔吉有它閵乚
+    mw: 九四棟[[龔-mw]]吉有它閵乚
     sh: …
     dh: 九四棟隆吉有它吝
   source_notes:
