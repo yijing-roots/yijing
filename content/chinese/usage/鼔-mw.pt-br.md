@@ -42,6 +42,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 122 (sobre o [[Hex30L3]]; p.85 do livro; escrita à mão; nossa leitura): "按《說文·攴部》云『鼔，擊鼓也』。鼔與鼓字形音義皆不同，通行王弼本自唐石經以下多混而不別，帛書與《說文》相合，宋…本《周易》亦不誤" — "o 說文 (seção 攴) diz: '鼔 é bater o tambor'. 鼔 e 鼓 diferem na forma, no som e no sentido; o texto corrente de 王弼, desde as pedras dos clássicos da dinastia Tang, quase sempre os confunde. A seda concorda com o 說文, e uma edição Song do Yijing também não erra".
 * [[Liao Mingchun Mawangdui]] escreve 鼓 nos dois lugares \[pp.11, 14 do PDF]; ele normaliza os caracteres.
+* [[Hou Naifeng 2009]] (pp.266, 473): imprime 鼓 (com 支) no [[Hex30L3]] e no [[Hex61L3]]; não distingue 鼔 de 鼓 e não comenta a forma.
 
 ## Interpretações
 * (張政烺) A seda escreve certo: 鼔, o verbo "bater o tambor, tocar", e não 鼓, o tambor. O texto recebido confundiu os dois.

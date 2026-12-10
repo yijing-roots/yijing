@@ -41,6 +41,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma (每 sobre 心) em quase todos os lugares; no [[Hex50L3]] escreve o 悔 comum \[p.13 do PDF].
+* [[Hou Naifeng 2009]] (p.12): imprime 悔 e avisa no 案: 「帛本悔字，原作⿱每心形，以下皆同」 ("na seda, 悔 é escrito com 每 sobre 心, e assim em todo o texto").
 
 ## Interpretações
 * (Jicheng) É 悔, escrito com o coração embaixo.

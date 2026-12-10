@@ -35,6 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 告 \[p.8 do PDF].
+* [[Hou Naifeng 2009]] (p.114): imprime 告; não comenta a forma.
 
 ## Interpretações
 * (Jicheng) Erro de cópia: a intenção era 告.

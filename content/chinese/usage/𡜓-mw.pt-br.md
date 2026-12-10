@@ -53,6 +53,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] transcreve com 吅 (duas bocas) sobre 女, como biroco (𡜓), e sem colchetes (ou seja, como caractere legível):
 
   ![Liao Mingchun](/chinese/pict/𡜓-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.5 do PDF]
+* [[Hou Naifeng 2009]] (p.27): transcreve a mesma forma (吅 sobre 女). No 案 diz que a seda costuma escrever 吝 como 閵, e que aqui 𡜓 é um caractere de dois sons (雙聲符字): 吅 (= 鄰) e 文 dão ambos o som, e ele é usado por 吝.
 
 ## Interpretações
 * (王輝; 何琳儀; [[Ding Sixin 2011]]) 𡜓 = 厸 ("vizinho", 鄰) com 文 acrescentado para o som: os dois sinais dão o som de 吝, e o caractere é um empréstimo de som para 吝. Até 2026-12-08 esta página se chamava unk-吝-mw (caractere não identificado); a leitura desses três autores a identifica.

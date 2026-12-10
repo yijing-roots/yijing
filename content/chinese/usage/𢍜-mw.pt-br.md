@@ -43,6 +43,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   ![Liao Mingchun](/chinese/pict/𢍜-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.4 do PDF]
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 44 (p.74 do livro; escrita à mão; nossa leitura): ele escreve a frase como 尊酒巧訹用缶 (o texto de 王弼 tem 樽酒簋貳用缶). A nota trata de 訹 (que ele lê como 簋, o vaso de grãos) e termina: "用缶，即尊與簋均以陶器為之" — "'usar 缶' quer dizer que o jarro de vinho (尊) e o vaso de grãos (簋) eram ambos de barro".
+* [[Hou Naifeng 2009]] (p.259): imprime 奠酒; não comenta a forma (o 案 trata de 貳/訪).
 
 ## Interpretações
 * (Jicheng) Forma de 尊, "jarro de vinho" (樽).

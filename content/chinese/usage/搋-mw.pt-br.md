@@ -37,6 +37,7 @@ Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve 褫 (衤, a roupa, ao lado de 虒), a forma do texto recebido \[p.2 do PDF]:
 
   ![Liao Mingchun](/chinese/pict/搋-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.2 do PDF]
+* [[Hou Naifeng 2009]] (pp.67, 70, 73): transcreve a mesma forma. Cita 李零 (2006, 〈讀上博楚簡《周易》〉): o caractere tem 扌 à esquerda e, à direita, 虍 sobre 巾 com um traço horizontal; 張政烺 lia 搋 (虍 + 巾 seria uma variante de 虎; com o traço, 虒); 李零 suspeita que ele vem da forma de Chu ⿰衣鹿. No 案, Hou segue o primeiro 釋文 (de 張政烺): a parte direita é 虎, como mostram as formas de 虎 na escrita de Han (seu artigo 〈讀簡帛散札〉, 簡帛網, 2006-11-26); então 搋 é uma forma popular (俗體) de 褫, não um erro.
 
 ## Interpretações
 * (張政烺, [[Jicheng III]]) 搋, emprestado por 褫 ("tirar").

@@ -60,6 +60,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 承 (o caractere do texto recebido) nos quatro lugares ([[Hex07L6]], [[Hex12L2]], [[Hex32L3]], [[Hex54L6]]) \[pp.1, 7, 9 do PDF], como a equipe de edição original.
+* [[Hou Naifeng 2009]] (pp.81, 116, 286): imprime 承, a forma comum ([[Hex07L6]], [[Hex12L2]], [[Hex32L3]]); não comenta a forma.
 
 ## Interpretações
 * (Jicheng) Forma de 拯, usada por 承.

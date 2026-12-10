@@ -40,4 +40,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 野 (a forma comum) \[pp.2, 8 do PDF].
+* [[Hou Naifeng 2009]] (p.19): imprime 野, a forma comum; não comenta a forma.
 

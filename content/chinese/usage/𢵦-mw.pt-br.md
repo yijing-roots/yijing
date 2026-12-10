@@ -53,6 +53,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve um caractere com 扌 (a mão) à esquerda, sem colchetes; nesta impressão pequena, a parte direita não se lê com certeza \[p.3 do PDF]:
 
   ![Liao Mingchun](/chinese/pict/𢵦-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
+* [[Hou Naifeng 2009]] (pp.233-236): transcreve a mesma forma (□我𢵦頤). Cita 陳偉 (2004), 廖名春 (2004: 𢵦 perto de 揣, a palavra original, como em 京房), 黃人二 (2005), 何琳儀 (2006: 朵 e 𢵦/端 trocam-se pelo som) e 孟蓬生 (2006). No 案 concorda com a leitura do caractere de Chu como 敳 = 揣.
 
 ## Interpretações
 * (張政烺) 𢵦 é a forma com que a escrita de Mawangdui escreve 揣 (como no 老子 B); a seda concorda com o texto de 京房 (揣). Lido 朵, "mexer-se".

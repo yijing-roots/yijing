@@ -34,6 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 蓺 ou 蓻 (não se distingue nesta impressão) \[p.13 do PDF].
+* [[Hou Naifeng 2009]] (p.93): transcreve a mesma forma (少蓺); o 案 só trata dos nomes do 歸藏; não comenta 蓺.
 
 ## Interpretações
 * (Tradicional) Lido como 畜: "o pequeno acúmulo / a pequena domesticação" — reter, conter, criar.

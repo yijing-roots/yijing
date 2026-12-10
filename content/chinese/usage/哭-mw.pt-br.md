@@ -35,6 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.3 do PDF].
 * [[Ding Sixin 2011]], p.231 (sobre o [[Hex26L5]]): Xangai tem 芬豕, o 昭力 de Mawangdui e o texto recebido 豶豕. Cita o 校勘記 de 張政烺 ("哭 tem 吅 e 犬, é uma variante de 吠, usada por 豶") e **prefere a explicação de 何琳儀**: no 哭 da seda, 犬 é o sentido e **吅 dá o som**, o que o liga a 芬 (Xangai) e a 豶 (texto recebido). 豶 é o porco castrado (說文: "羠豕也"; 劉: "豕去勢曰豶").
+* [[Hou Naifeng 2009]] (pp.226-228): transcreve 哭 (哭豨之牙). Cita 何琳儀 (2006, 〈帛書《周易》校記〉): não é "chorar", mas uma variante de 獜, com 吅 (= 鄰) dando o som e 犬. No 案, Hou volta à leitura 吠 ("latir") que os primeiros editores punham entre parênteses: 吠 e 豶 começavam com o mesmo som; segundo 段玉裁, 哭 era originalmente o uivo do cão (犬 + 吅), e 哭 e 吠 seriam no início um só caractere. Também cita 李學勤 (〈出土文物與《周易》研究〉, 《齊魯學刊》 2005 n.2): 哭 seria 芬 mal escrito, 「亦可備一說」.
 
 ## Interpretações
 * (何琳儀, preferido por [[Ding Sixin 2011]]) 犬 com 吅 dando o som; lido como 芬 (Xangai) e 豶 (texto recebido).
@@ -42,3 +43,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (李學勤) Erro de cópia: o copista confundiu 芬 com 哭. 芬 por sua vez seria empréstimo de som para 豶.
 * (Tradicional) 豶豕之牙: o dente (ou as presas) de um porco castrado, que é manso e já não fere. A linha fala de domar o que é perigoso.
 * *(Interpretação nossa, a verificar)* Pelo desenho: duas bocas sobre um cão, um animal que grita ou late. Lido literalmente, 哭豨 seria o javali que grita, talvez o porco no momento da castração, o que combina com a leitura tradicional.
+* (侯乃峰, [[Hou Naifeng 2009]]) 哭 = 吠, "latir": 哭 seria no início o uivo do cão (犬 com duas bocas), e só depois "chorar".

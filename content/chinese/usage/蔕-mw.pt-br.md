@@ -49,6 +49,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
   ![Ding Sixin](/chinese/pict/蔕-mw-ding-wbg.png) — [[Ding Sixin 2011]] \[p.248 do PDF]
 
   e anota: "[este caractere], 阜本作[outro], 今本作蔑 … 案：[os dois] 均從蔑聲，與蔑通。侯乃峰說前二字均為蔑字之變體" — "Fuyang tem outra forma, o texto recebido tem 蔑 … as duas formas têm o som de 蔑 e se leem 蔑; 侯乃峰 diz que ambas são variantes de 蔑". Ou seja, para ele a parte de baixo é o 蔑 deformado, e não o 帶 de 蔕.
+* [[Hou Naifeng 2009]] (p.185): imprime uma forma com 艹 em cima, 巾 e 戈 (como a de [[Ding Sixin 2011]]), e diz no 案 que as formas da seda e de Fuyang 「皆蔑之變體」 ("são variantes de 蔑").
 
 ## Interpretações
 * (張政烺, 廖名春) 戴, variante ou erro de escrita de 蔑, usado por 蔑.
