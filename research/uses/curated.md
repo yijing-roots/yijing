@@ -118,6 +118,11 @@ b: {子為元帥 @左 宣公 12}: "o comandante principal".
 c: {元首起哉 @書 皐陶謨}: 元首, "a cabeça", o soberano (com 股肱, "as pernas e os braços", os ministros); {元士受地視子 @孟 萬章下}: "o oficial superior".
 d: {不恤元元 @外傳 卷第1}: 元元, "o povo" (uma palavra dos Han).
 
+## 先
+a: {祀事孔明，先祖是皇 @詩 小雅 信南山}: "o rito é feito com todo o brilho; os antepassados (先祖) são gloriosos"; {先民有言，詢于芻蕘 @詩 大雅 板}: "os antigos (先民) diziam: pergunta (até) a quem corta capim e lenha".
+b: {工欲善其事，必先利其器 @論 衞靈公}: "o artesão que quer fazer bem o seu trabalho primeiro (先) afia as ferramentas".
+c: {先立乎其大者，則其小者不能奪也 @孟 告子上}: "firma-te primeiro (先) no que é grande, e o pequeno não poderá tirá-lo".
+
 ## 其
 a: {王其疾敬德 @書 召誥}: "que (o rei se apresse a respeitar a virtude)", o 其 de desejo, como nos bronzes; {有杕之杜，其葉萋萋 @詩 小雅 杕杜}: "as suas (folhas)".
 b: {君其勿許 @左 僖公 7}: "que (o senhor) não aceite", conselho.
@@ -187,6 +192,11 @@ c: {五畝之宅，樹之以桑，五十者可以衣帛矣 @孟 梁惠王上}: "
 a: {吉日維戊 @詩 小雅 吉日}: o dia auspicioso (para a caça); {藹藹王多吉士 @詩 大雅 卷阿}: 吉士, "homens bons"; {二月初吉 @詩 小雅 小明}: 初吉, o dia do começo do mês, como nos bronzes.
 b: {卜徒父筮之，吉 @左 僖公 15}: o veredito de uma consulta com as varetas (que deu o hexagrama 蠱, [[Hex18]]), e {乃大吉也 @左 僖公 15}, "é muito auspicioso".
 c: {殺龜以卜，吉 @莊 外物}: o veredito da tartaruga (a história da tartaruga divina do senhor de 宋).
+
+## 命
+a: {維天之命，於穆不已 @詩 周頌 維天之命}: "a ordem (命) do céu: oh, profunda, sem cessar"; {王命南仲，往城于方 @詩 小雅 出車}: "o rei ordenou (命) a 南仲 que fosse fortificar 方".
+b: {五十而知天命 @論 爲政}: "aos cinquenta anos conheci a ordem (命) do céu".
+c: {莫之致而至者，命也 @孟 萬章上}: "o que chega sem que ninguém o traga é o destino (命)".
 
 ## 咎
 a: {發言盈庭，誰敢執其咎 @詩 小雅 小旻}: "assumir a culpa"; {或慘慘畏咎 @詩 小雅 北山}: "temer a punição".
