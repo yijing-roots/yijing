@@ -22,6 +22,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * **子夏傳** (via [[Jingdian Shiwen]]): 傷害曰災，妖祥曰眚, "o dano é 災; os presságios ruins são 眚".
 * **鄭玄** (via [[Jingdian Shiwen]]): "o estranho que nasce de dentro é 眚, o que vem de fora é 祥, o que fere as coisas é 災".
-* **虞翻** (via [[Zhouyi Jijie]], 卷6): 坤 é o escuro, o perder-se; o número do 坤 é dez: "dez anos".
-* **李鼎祚** ([[Zhouyi Jijie]], 卷6): também.
+* **虞翻** (via [[Zhouyi Jijie]], 卷6): 坤 é o escuro, o perder-se; o número do 坤 é dez: daí o 十年. **李鼎祚** ([[Zhouyi Jijie]], 卷6) concorda.
 * **何妥** (via [[Zhouyi Jijie]], 卷6): governar pede aceitar conselhos; quem se perde e não volta não pode pastorear o povo; derrotado, pensa em voltar, mas o caminho já está longe.

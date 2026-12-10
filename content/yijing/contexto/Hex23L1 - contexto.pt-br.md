@@ -12,4 +12,4 @@ title: Hex23L1 - contexto
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 巽 é a madeira, a cama; 震 embaixo é o pé; 蔑，無。貞，正也.
 * [[Jingdian Shiwen]]: 蔑 é 削, "raspar, cortar" ("no país de 楚 diz-se 削蔑"); **馬融**: 無, "não ter"; **鄭玄**: 輕慢, "desprezar"; **荀爽** escreve 滅, "destruir".
-* **王弼** ([[Zhouyi Zhengyi]]): 床者，人之所以安也, "a cama é onde o homem descansa"; 剝床以足 é "desgastar o pé da cama"; 蔑猶削也.
+* **王弼** ([[Zhouyi Zhengyi]]): 床者，人之所以安也, "a cama é onde o homem descansa"; lê 剝床以足 como o desgaste do pé da cama; 蔑猶削也.
