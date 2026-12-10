@@ -31,10 +31,10 @@ HEAD = '* Nos textos antigos (o mais antigo primeiro; as épocas são aproximada
 # Quotations that write the character another way, on purpose (the page says how the text writes it):
 # the check accepts these characters for C. 妄: the 史記 writes the name 无妄 as 毋望; 巳: the 大誥 writes
 # the exclamation 已 (the bronzes do not tell 巳 and 已 apart); 床: the texts write 牀 (the section's * note
-# says so); 常: 裳, the other writing of 常 (黃裳 / Mawangdui 黃常, Hex02L5); 木: 株, the tree stump (韓非子).
+# says so); 常: 裳, the other writing of 常 (黃裳 / Mawangdui 黃常, Hex02L5); 木: 株, the tree stump (韓非子); 顛: the 論語 of Wikisource writes 顚.
 # Any other quotation without C is a problem for --check, unless the section has a "* " note line
 # (written on the page) that explains it: then it is only listed.
-WRITTEN_AS = {'妄': '望', '巳': '已', '床': '牀', '常': '裳', '木': '株', '係': '繫', '獲': '田'}  # 係: the page also covers 繫; 獲: a 穀梁 quote on the hunt (田) and its catch
+WRITTEN_AS = {'妄': '望', '巳': '已', '床': '牀', '常': '裳', '木': '株', '係': '繫', '獲': '田', '顛': '顚'}  # 係: the page also covers 繫; 獲: a 穀梁 quote on the hunt (田) and its catch
 Q = re.compile(r'\{([^{}@]+?)\s*@(\S+)\s+([^{}]+?)\}')
 
 def strip(s): s = re.sub(r'〈[^〉]*〉', '', s); return re.sub(r'[^㐀-鿿\U00020000-\U0003ffff]', '', s)

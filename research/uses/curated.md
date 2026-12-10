@@ -1926,6 +1926,98 @@ b: {退食自公，委蛇委蛇 @詩 國風 羔羊}: "retiram-se da corte para c
 b: {以朱絲係玉二榖而禱 @左 襄公 18}: "amarrou com fio vermelho dois pares de jade, e rezou" (antes de atravessar o rio com o exército); {係馬舌 @國 吳語}: "amarraram a língua dos cavalos" (para marchar de noite em silêncio).
 o: 繫, a outra escrita: {繫之絲木 @國 周語下}: "prende-se (o som) à seda e à madeira", as cordas dos instrumentos; {桓公與之繫馬三百 @國 齊語}: "o duque 桓 deu-lhes trezentos cavalos de amarrar" (cavalos de estábulo, a quem perdera tudo).
 
+## 克
+a: {克配彼天 @詩 周頌 思文}: "foi capaz de igualar-se ao céu" (o 后稷, o antepassado de 周); {爾不克敬 @書 多士}: "se não conseguirdes ser respeitosos".
+b: {伐柯如何？匪斧不克 @詩 國風 伐柯}: "como se corta o cabo do machado? Sem machado não se consegue"; {武王克商 @左 宣公 12}: "o rei 武 venceu 商"; {克己復禮爲仁 @論 顏淵}: "vencer a si mesmo e voltar aos ritos: isso é 仁".
+
+## 伐
+a: {伐木丁丁 @詩 小雅 伐木}: "cortam árvores, 'ding, ding'"; {鉦人伐鼓 @詩 小雅 采芑}: "os do gongo batem o tambor".
+b: {坎坎伐檀兮 @詩 國風 伐檀}: "'kan, kan', cortam o sândalo"; {以伐遠揚 @詩 國風 七月}: "para cortar os ramos compridos" (das amoreiras, no mês dos bichos-da-seda); {願無伐善，無施勞 @論 公冶長}: "quero não me gabar do bem que faço, nem alardear o meu esforço" (顏淵).
+
+## 載
+a: {載馳載驅，周爰咨諏 @詩 小雅 皇皇者華}: "corre, galopa, e por toda parte pergunta e se aconselha" (載…載…: "e… e…"); {載寢之牀 @詩 小雅 斯干}: "põem-no a dormir na cama" (o menino recém-nascido).
+b: {既見復關，載笑載言 @詩 國風 氓}: "quando vi 復關, ri e falei"; {公載寶以出 @左 昭公 20}: "o duque pôs os tesouros no carro e saiu".
+c: {夫天无不覆，地无不載 @莊 德充符}: "o céu cobre tudo, a terra carrega tudo"; {水則載舟，水則覆舟 @荀 哀公}: "a água leva o barco, a água vira o barco".
+
+## 舍
+a: {舍矢既鈞 @詩 大雅 行葦}: "soltaram as flechas, todas iguais" (舍, "soltar"); {爾之安行，亦不遑舍 @詩 小雅 何人斯}: "andas devagar, e nem assim tens tempo de parar (para descansar)".
+b: {舍於冀野 @國 晉語五}: "parou (pernoitou) no campo de 冀"; {舍旃舍旃，苟亦無然 @詩 國風 采苓}: "larga isso, larga isso, não é assim".
+c: {源泉混混，不舍晝夜 @孟 離婁下}: "a fonte corre sem parar, não descansa nem de dia nem de noite".
+
+## 拯
+b: {目于眢井而拯之 @左 宣公 12}: "olha no poço seco e tira-o de lá" (a senha combinada para salvar um amigo, num cerco).
+c: {子路拯溺者，其人拜之以牛 @呂 卷十六}: "子路 tirou da água um homem que se afogava, e o homem lhe agradeceu com um boi"; {民以為將拯己於水火之中也 @孟 梁惠王下}: "o povo pensava que ele vinha tirá-lo da água e do fogo".
+
+## 戒
+a: {大田多稼，既種既戒 @詩 小雅 大田}: "o campo grande, muito a plantar: já escolhidas as sementes, já aprontadas (as ferramentas)"; {豈不日戒，玁狁孔棘 @詩 小雅 采薇}: "como não ficar de guarda todo dia? Os 玁狁 apertam muito".
+b: {將叔無狃，戒其傷女 @詩 國風 大叔于田}: "não te acostumes (à caça ao tigre), meu senhor; cuidado, que ele te fere".
+c: {往之女家，必敬必戒，無違夫子 @孟 滕文公下}: "vais para a tua casa: sê respeitosa, sê atenta, não contraries o teu marido" (a mãe à filha que se casa); {齋戒沐浴，則可以祀上帝 @孟 離婁下}: "abstendo-se e banhando-se, pode-se oferecer sacrifício ao 上帝".
+
+## 遂
+a: {雨我公田，遂及我私 @詩 小雅 大田}: "chove no nosso campo comum, e chega até os nossos campos" (遂, "e daí, até"); {矢詩不多，維以遂歌 @詩 大雅 卷阿}: "não são muitos os poemas que apresento: só para levar o canto adiante".
+b: {公不聽，遂如齊 @國 魯語上}: "o duque não ouviu, e então foi para 齊" (遂, "então, em seguida", o uso mais comum nas crônicas).
+d: {百事乃遂 @淮 時則訓}: "e todas as coisas se cumprem".
+
+## 顛
+a: {顛覆厥德，荒湛于酒 @詩 大雅 抑}: "virou de pernas para o ar a sua virtude, afogou-se no vinho".
+b: {東方未明，顛倒衣裳 @詩 國風 東方未明}: "o leste ainda escuro, (me visto) com a roupa às avessas" (chamado à corte antes da hora); {有車鄰鄰，有馬白顛 @詩 國風 車鄰}: "carros que rodam, cavalos de testa branca"; {危而不持，顚而不扶 @論 季氏}: "se não o seguras quando cambaleia, nem o amparas quando cai" (o texto que temos escreve 顚, a mesma palavra).
+
+## 包
+b: {野有死麕，白茅包之 @詩 國風 野有死麕}: "no campo, um cervo morto, embrulhado em capim branco"; {爾貢包茅不入 @左 僖公 4}: "o vosso tributo de feixes de capim não chegou" (o capim para coar o vinho do sacrifício); {唯地能包萬物以為一 @國 越語下}: "só a terra consegue envolver as dez mil coisas e fazer delas uma".
+c: {大道能包之而不能辯之 @莊 天下}: "o grande caminho pode envolver (as coisas), mas não distingui-las".
+
+## 承
+a: {吹笙鼓簧，承筐是將 @詩 小雅 鹿鳴}: "tocam o órgão de boca, vibram as palhetas, e erguem a cesta (dos presentes) para oferecer"; {太保承介圭 @書 顧命}: "o 太保 segurava, com as duas mãos, o grande cetro de jade".
+b: {於我乎，每食四簋，今也每食不飽。于嗟乎，不承權輿 @詩 國風 權輿}: "ai de mim! Antes, quatro tigelas a cada refeição; hoje, nunca farto. Ai! Não se continuou como no começo".
+c: {寡人願安承教 @孟 梁惠王上}: "eu desejo, em paz, receber o vosso ensinamento".
+
+## 反
+a: {騂騂角弓，翩其反矣 @詩 小雅 角弓}: "o arco de chifre bem ajustado: solto, ele se vira ao contrário"; {降福簡簡，威儀反反 @詩 周頌 執競}: "descem bênçãos grandes; a postura, grave e cuidadosa" (反反).
+b: {反自箕 @左 僖公 33}: "de volta de 箕".
+c: {去三年不反，然後收其田里 @孟 離婁下}: "se partiu e em três anos não voltou, só então se tomam as suas terras e a sua casa".
+
+## 濡
+a: {我馬維駒，六轡如濡 @詩 小雅 皇皇者華}: "os meus cavalos são potros, as seis rédeas lustrosas como molhadas".
+b: {維鵜在梁，不濡其翼 @詩 國風 候人}: "o pelicano na represa não molha as asas"; {羔裘如濡，洵直且侯 @詩 國風 羔裘}: "a pele de carneiro, lustrosa como molhada, é de verdade reta e bela".
+c: {登高不慄，入水不濡 @莊 大宗師}: "sobe às alturas e não treme, entra na água e não se molha" (o homem verdadeiro).
+
+## 飲
+a: {民之質矣，日用飲食 @詩 小雅 天保}: "a simplicidade do povo: beber e comer, todo dia"; {或降于阿，或飲于池 @詩 小雅 無羊}: "(os bois) uns descem a encosta, outros bebem no tanque"; {厭厭夜飲，不醉無歸 @詩 小雅 湛露}: "à vontade, bebe-se à noite: sem estar bêbado, ninguém volta".
+b: {出宿于泲，飲餞于禰 @詩 國風 泉水}: "(ao partir para casar) pernoitei em 泲, bebi o vinho da despedida em 禰".
+
+## 處
+a: {西南其戶，爰居爰處，爰笑爰語 @詩 小雅 斯干}: "as portas voltadas para o sudoeste: ali se mora, ali se fica, ali se ri, ali se conversa" (a casa nova); {自西徂東，靡所定處 @詩 大雅 桑柔}: "do oeste ao leste, nenhum lugar onde ficar"; {王事靡盬，不遑啟處 @詩 小雅 四牡}: "o serviço do rei não tem fim: não há tempo de sentar-se".
+b: {居處恭，執事敬，與人忠 @論 子路}: "em casa, respeitoso; no serviço, atento; com os outros, leal".
+
+## 盥
+a: {太保受同，降，盥 @書 顧命}: "o 太保 recebeu a taça, desceu, e lavou as mãos".
+b: {奉匜沃盥，既而揮之 @左 僖公 23}: "(懷嬴) segurava o jarro e derramava a água para ele lavar as mãos; e ele sacudiu as mãos (molhando-a)" (o príncipe 重耳, em 秦).
+d: {盥去手垢 @衡 70}: "o 盥 tira a sujeira das mãos".
+
+## 薦
+a: {於薦廣牡，相予肆祀 @詩 周頌 雝}: "oferece-se o macho grande, e ajudam-me a dispor o sacrifício"; {醓醢以薦，或燔或炙 @詩 大雅 行葦}: "o molho de carne é oferecido, uns assam, outros grelham".
+b: {君賜腥，必熟而薦之 @論 鄉黨}: "se o senhor lhe dava carne crua, cozinhava-a e a oferecia (aos antepassados)".
+
+## 淵
+a: {鳶飛戾天，魚躍于淵 @詩 大雅 旱麓}: "o milhafre voa até o céu, o peixe salta no 淵"; {魚潛在淵，或在于渚 @詩 小雅 鶴鳴}: "o peixe mergulha no 淵, ou fica junto à ilhota"; {戰戰兢兢，如臨深淵，如履薄冰 @詩 小雅 小旻}: "tremendo, com cuidado, como à beira de um 淵 fundo, como andando sobre gelo fino".
+b: {秉心塞淵 @詩 國風 定之方中}: "guarda o coração sincero e fundo".
+
+## 巷
+a: {誕寘之隘巷，牛羊腓字之 @詩 大雅 生民}: "puseram-no (o menino 后稷) numa ruela estreita, e os bois e os carneiros o protegeram e o amamentaram".
+b: {子之丰兮，俟我乎巷兮 @詩 國風 丰}: "tu, tão belo, esperavas por mim na ruela"; {一簞食，一瓢飮，在陋巷 @論 雍也}: "um cesto de comida, uma cabaça de água, numa ruela pobre" (顏回).
+
+## 牖
+a: {天之牖民，如壎如篪 @詩 大雅 板}: "o céu abre (o entendimento d)o povo como a ocarina e a flauta (se respondem)".
+b: {綢繆牖戶 @詩 國風 鴟鴞}: "amarro bem a janela e a porta" (o pássaro, que conserta o ninho antes da chuva); {伯牛有疾，子問之，自牖執其手 @論 雍也}: "伯牛 estava doente; o mestre foi visitá-lo, e pela janela lhe segurou a mão".
+
+## 屋
+a: {相在爾室，尚不愧于屋漏 @詩 大雅 抑}: "olha-te no teu quarto: que não te envergonhes nem no canto mais escondido da casa"; {瞻烏爰止，于誰之屋 @詩 小雅 正月}: "olha o corvo: onde vai pousar? No telhado de quem?".
+b: {晝爾于茅，宵爾索綯，亟其乘屋，其始播百穀 @詩 國風 七月}: "de dia, ao capim; de noite, torcer as cordas; depressa, subir ao telhado (para cobri-lo), que logo se semeiam os cem grãos".
+
+## 衢
+b: {詛于五父之衢 @左 定公 6}: "fizeram o juramento (com maldição) na encruzilhada de 五父"; {馬及衢而騁 @左 定公 8}: "o cavalo, chegando à encruzilhada, disparou".
+d: {寧戚飯牛，康衢擊車輻而歌 @說苑 卷11}: "寧戚, dando de comer ao boi, na grande encruzilhada batia nos raios da roda e cantava" (e o duque 桓 o ouviu e o chamou).
+
 ## 簪
 c: {周主亡玉簪，令吏求之，三日不能得也 @韓 內儲說上七術}: "o senhor de 周 perdeu o grampo de jade; mandou os funcionários procurarem, e em três dias não acharam" (ele o achou num dia, e os funcionários passaram a temê-lo); {簪以爲父，管以爲母 @荀 賦篇}: o enigma da agulha: "o grampo é o seu pai, o estojo a sua mãe".
 
