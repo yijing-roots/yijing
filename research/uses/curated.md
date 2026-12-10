@@ -1888,3 +1888,11 @@ c: {去三年不反，然後收其田里 @孟 離婁下}: "se partiu e em três 
 a: {我馬維駒，六轡如濡 @詩 小雅 皇皇者華}: "os meus cavalos são potros, as seis rédeas lustrosas como molhadas".
 b: {維鵜在梁，不濡其翼 @詩 國風 候人}: "o pelicano na represa não molha as asas"; {羔裘如濡，洵直且侯 @詩 國風 羔裘}: "a pele de carneiro, lustrosa como molhada, é de verdade reta e bela".
 c: {登高不慄，入水不濡 @莊 大宗師}: "sobe às alturas e não treme, entra na água e não se molha" (o homem verdadeiro).
+
+## 飲
+a: {民之質矣，日用飲食 @詩 小雅 天保}: "a simplicidade do povo: beber e comer, todo dia"; {或降于阿，或飲于池 @詩 小雅 無羊}: "(os bois) uns descem a encosta, outros bebem no tanque"; {厭厭夜飲，不醉無歸 @詩 小雅 湛露}: "à vontade, bebe-se à noite: sem estar bêbado, ninguém volta".
+b: {出宿于泲，飲餞于禰 @詩 國風 泉水}: "(ao partir para casar) pernoitei em 泲, bebi o vinho da despedida em 禰".
+
+## 處
+a: {西南其戶，爰居爰處，爰笑爰語 @詩 小雅 斯干}: "as portas voltadas para o sudoeste: ali se mora, ali se fica, ali se ri, ali se conversa" (a casa nova); {自西徂東，靡所定處 @詩 大雅 桑柔}: "do oeste ao leste, nenhum lugar onde ficar"; {王事靡盬，不遑啟處 @詩 小雅 四牡}: "o serviço do rei não tem fim: não há tempo de sentar-se".
+b: {居處恭，執事敬，與人忠 @論 子路}: "em casa, respeitoso; no serviço, atento; com os outros, leal".
