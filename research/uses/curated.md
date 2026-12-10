@@ -501,3 +501,8 @@ d: {斬首拜爵 @淮 氾論訓}: "cortar cabeças (de inimigos) e receber títu
 b: {三之日于耜，四之日舉趾 @詩 國風 七月}: "no terceiro mês, os arados; no quarto, levantam os pés" (vão arar); {莫敖必敗。舉趾高，心不固矣 @左 桓公 13}: "o general vai perder: levanta muito o pé, o coração não está firme"; {麟之趾 @詩 國風 麟之趾}: "os pés do 麟" (o unicórnio, que não pisa nos seres vivos).
 c: {叔山无趾，踵見仲尼 @莊 德充符}: "叔山 Sem-Dedos foi ver 孔子 andando sobre os calcanhares" (perdeu os dedos do pé num castigo e vem aprender); {請衽何趾 @禮 曲禮上}: "ao estender a esteira de dormir, perguntar para que lado (ficam) os pés".
 d: {敢私鑄鐵器煮鹽者，釱左趾 @史 卷30}: "quem fundir ferro ou fizer sal por conta própria terá o pé esquerdo preso numa argola de ferro".
+## 終
+a: {終朝采綠，不盈一匊 @詩 小雅 采綠}: 終朝, "a manhã inteira" (colhendo, e não enche um punhado); {靡不有初，鮮克有終 @詩 大雅 蕩}: "não há quem não tenha um começo; poucos chegam ao fim", o provérbio do começo e do fim (初 e 終); {亦罔不能厥初，惟其終 @書 君奭}: "todos sabem começar: (o difícil) é o fim".
+b: {遇《乾》之《否》，曰：『配而不終 @國 周語下}: uma consulta ao Yi (o hexagrama [[Hex01]] que muda em [[Hex12]]): "emparelha, mas não chega ao fim"; {終日射侯 @詩 國風 猗嗟}: "atira ao alvo o dia inteiro".
+c: {此言始之易，終之難也 @策 秦 四}: depois de citar o provérbio do Shijing e o Yi (易曰：狐濡其尾, [[Hex64]]): "isto diz que começar é fácil, terminar é difícil"; {消息盈虛，終則有始 @莊 秋水}: "minguar e crescer, encher e esvaziar: o fim tem um começo" (as mesmas palavras 終則有始 estão no comentário 彖 do [[Hex18]] e do [[Hex32]]); {文王九十七乃終 @禮 文王世子}: "o rei 文 morreu aos noventa e sete anos" (終 = morrer).
+d: {十二歲而大周天，終而復始 @淮 天文訓}: "(o ciclo do céu) em doze anos dá a volta inteira: termina e recomeça".
