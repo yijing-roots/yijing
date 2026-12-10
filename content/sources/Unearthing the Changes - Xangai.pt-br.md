@@ -757,8 +757,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex49]] (texto)
     * Shaughnessy: 革[[sh-outer-black]]攺日廼孚元羕貞𥝢貞𠳨亡
-    * Nosso: 革[[sh-outer-black]]攺日卤孚元羕貞[[𥝢-sh]]貞呣亡
-    * Diferenças: 廼 → 卤; 𠳨 → 呣
+    * Nosso: 革[[sh-outer-black]]攺日卤孚元羕貞[[𥝢-sh]]貞[[呣-sh]]亡
+    * Diferenças: 廼 → 卤; 𠳨 → [[呣-sh]]
 * [[Hex49L1]]
     * Shaughnessy: 初九[[⿱巩女-sh]]用黃牛之革
     * Nosso: 初九[[⿱巩女-sh]]用黃牛之革
