@@ -695,3 +695,26 @@ c: {今王田獵於此，百姓聞王車馬之音 @孟 梁惠王下}: 田獵, "c
 ## 門
 a: {廼立皐門，皐門有伉。廼立應門，應門將將 @詩 大雅 緜}: os antepassados dos Zhou, ao fundar a cidade, "ergueram a porta de fora, alta; ergueram a porta do palácio, majestosa"; {諸侯出廟門俟 @書 顧命}: "os senhores saem pela porta do templo e esperam" (no funeral do rei 成).
 b: {出其東門，有女如雲 @詩 國風 出其東門}: "saio pela porta do leste: há moças como nuvens"; {門于陽州 @左 定公 8}: 門 como verbo, "atacar a porta (da cidade de 陽州)".
+
+## 同
+a: {四方攸同 @詩 大雅 文王有聲}: "os quatro lados se unem (ao rei)"; {太保受同 @書 顧命}: 同, uma taça de vinho usada no rito (o 太保 recebe a taça).
+b: {不如我同姓 @詩 國風 杕杜}: "(ninguém) como os do meu clã" (同姓, "o mesmo sobrenome"); {凡諸侯同盟，死則赴以名 @左 僖公 23}: 同盟, "os senhores que juraram a mesma aliança" (quando um morre, os outros são avisados com o seu nome).
+c: {諱名不諱姓，姓所同也，名所獨也 @孟 盡心下}: "evita-se dizer o nome (do morto), não o sobrenome: o sobrenome é comum, o nome é só dele".
+d: {三人同舍，二人相爭 @淮 詮言訓}: "três moram juntos, dois brigam" (e o terceiro decide, não por ser sábio, mas por não brigar).
+
+## 謙
+b: {明夷之謙 @左 昭公 5}: uma consulta ao Yi no nascimento de 穆子 (o [[Hex36]] que muda em [[Hex15]]); na leitura do adivinho, {謙不足 @左 昭公 5}: "謙 é 'não chegar a ser completo'" (o filho não será o herdeiro principal).
+c: {齊君由謙殺之，恐不辜 @墨 明鬼下}: aqui 謙 = 兼, "os dois": "o senhor de 齊 queria matar os dois, e temia que fossem inocentes".
+d: {此六者皆謙德也 @外傳 卷第8}: o duque de 周 ensina: guardar a virtude com respeito, a terra com economia, o posto com humildade… "estas seis são a virtude 謙", e cita o [[Hex15]] (謙亨君子有終吉); {皆不謙讓 @史 卷20}: 謙讓, "ceder por modéstia".
+
+## 豫
+a: {敬天之怒，無敢戲豫 @詩 大雅 板}: "respeita a ira do céu, não ouses brincar e folgar" (戲豫); {無康好逸豫 @書 康誥}: "não busques o descanso, não ames o lazer" (逸豫).
+b: {備豫不虞 @左 成公 9}: "preparar-se de antemão (豫, = 預) para o imprevisto".
+c: {隹王五十年，不豫 @書 保訓}: nas tiras de Tsinghua (保訓): "no quinquagésimo ano, o rei (文) não estava bem" (不豫, "doente"; literalmente "sem alegria").
+d: {不豫謀，不棄時 @淮 詮言訓}: "não planejar de antemão, não perder o momento".
+
+## 隨
+a: {無縱詭隨，以謹無良 @詩 大雅 民勞}: "não soltes os que seguem com engano (詭隨, os bajuladores): vigia os maus".
+b: {是謂艮之隨。隨其出也 @左 襄公 9}: a consulta de 穆姜: o adivinho lê o [[Hex52]] que muda em [[Hex17]], "隨 é sair (seguir para fora): sairás logo"; ela responde citando o Zhouyi (隨，元亨利貞，无咎) e diz que não tem essas virtudes; {以身隨之 @國 越語下}: "seguir com o próprio corpo" (entregar-se como refém).
+c: {封人去之，堯隨之 @莊 天地}: "o guarda da fronteira foi embora; 堯 o seguiu".
+d: {動而有益，則損隨之 @淮 繆稱訓}: "agir e ganhar (益): a perda (損) vem logo atrás"; {其母隨而嗁 @淮 人間訓}: "a mãe (da corça) seguia chorando".
