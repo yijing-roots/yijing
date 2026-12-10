@@ -21,10 +21,12 @@ pub struct HexInfo
   pub yang: [Option<bool>; 6],
   /** the title of each line page */
   pub line_titles: [Option<crate::model::BasePage>; 6],
+  /** the label of each line in the received text (初九, 六二…) */
+  pub labels: [String; 6],
 }
 
 /** reads a line page and tells whether its label (初九, 六二…) says yang (九) or yin (六), and its title */
-fn read_line(path: &Path) -> Option<(Option<bool>, crate::model::BasePage)>
+fn read_line(path: &Path) -> Option<(Option<bool>, String, crate::model::BasePage)>
 {
   let raw = std::fs::read_to_string(path).ok()?;
   let data = Matter::<YAML>::new().parse(&raw).data?;
@@ -33,7 +35,7 @@ fn read_line(path: &Path) -> Option<(Option<bool>, crate::model::BasePage)>
     .trim().chars().take(2).collect();
   let yang = if label.contains('九') { Some(true) } else if label.contains('六') { Some(false) } else { None };
   let page: HexPage = serde_path_to_error::deserialize(json).ok()?;
-  Some((yang, page.base))
+  Some((yang, label, page.base))
 }
 
 /** reads content/iching/hex/HexNN.md for the 64 hexagrams (King Wen order) */
@@ -58,11 +60,12 @@ pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
     let all = dir.join(format!("Hex{:02}_ALL.md", n)).exists();
     let mut yang = [None; 6];
     let mut line_titles: [Option<crate::model::BasePage>; 6] = Default::default();
+    let mut labels: [String; 6] = Default::default();
     for k in 0..6
     {
-      if let Some((y, base)) = read_line(&dir.join(format!("Hex{:02}L{}.md", n, k + 1))) { yang[k] = y; line_titles[k] = Some(base); }
+      if let Some((y, label, base)) = read_line(&dir.join(format!("Hex{:02}L{}.md", n, k + 1))) { yang[k] = y; labels[k] = label; line_titles[k] = Some(base); }
     }
-    out.push(HexInfo { num: if num == 0 { n } else { num }, utf, name, base: page.base, lines, all, yang, line_titles });
+    out.push(HexInfo { num: if num == 0 { n } else { num }, utf, name, base: page.base, lines, all, yang, line_titles, labels });
   }
   Ok(out)
 }
@@ -143,31 +146,87 @@ pub fn hex_nav(ctx: &mut Ctx, hexes: &[HexInfo], stem: &str) -> Markup
 }
 
 /**
- * on a line page, the hexagram drawn line by line (as big as on the hexagram page): the current line is bright,
- * its correlate (the same place in the other trigram: 1↔4, 2↔5, 3↔6) a little less faint than the others;
- * every other line links to its page. On the 用九 / 用六 page all lines are bright.
+ * the hexagram a line leads to (之卦): the same figure with that line changed (7 = all six, 用九 / 用六).
+ * The oldest sources name a line this way: 左傳 昭公二十九年 calls the first line of 乾 「乾之姤」.
+ */
+pub fn zhi<'a>(hexes: &'a [HexInfo], cur: &HexInfo, line: u8) -> Option<&'a HexInfo>
+{
+  if cur.yang.iter().any(|y| y.is_none()) { return None; }
+  let mut want = cur.yang;
+  for k in 0..6 { if line == 7 || k + 1 == line as usize { want[k] = want[k].map(|y| !y); } }
+  hexes.iter().find(|h| h.yang == want)
+}
+
+/** the six lines of a figure, top (6) to bottom (1); `cls(l)` adds classes, `link(l)` makes a line a link (url, tooltip) */
+fn bars(h: &HexInfo, cls: impl Fn(u8) -> &'static str, link: impl Fn(u8) -> Option<(String, String)>) -> Markup
+{
+  html!
+  {
+    @for l in (1..=6u8).rev()
+    {
+      @let k = (l - 1) as usize;
+      @let c = format!("hexline {}{}", if h.yang[k] == Some(true) { "yang" } else { "yin" }, cls(l));
+      @if let Some((href, tip)) = link(l) {
+        a class=(c) href=(href) data-tooltip=(tip) aria-label=(tip) { span {} span {} }
+      } @else {
+        span class=(c) { span {} span {} }
+      }
+    }
+  }
+}
+
+/** "乾之姤 · 44" */
+fn zhi_label(cur: &HexInfo, to: &HexInfo) -> String { format!("{}之{} · {}", cur.name, to.name, to.num) }
+
+/**
+ * the hexagram drawn line by line, as big as the font glyph it replaces.
+ * On the hexagram page every line is bright and links to its page (the tooltip says where the line leads).
+ * On a line page the current line is bright, its correlate (the same place in the other trigram: 1↔4, 2↔5, 3↔6)
+ * a little less faint than the others, every other line links to its page, and beside the figure, small,
+ * the hexagram the line leads to, with the changed line(s) bright. On the 用九 / 用六 page all lines are bright.
  */
 pub fn line_figure(ctx: &mut Ctx, hexes: &[HexInfo], stem: &str) -> Markup
 {
   let lang = ctx.t.lang;
-  let Some((num, Some(line))) = parse_stem(stem) else { return html! {} };
+  let Some((num, line)) = parse_stem(stem) else { return html! {} };
   let Some(cur) = hexes.iter().find(|h| h.num == num) else { return html! {} };
   if cur.yang.iter().any(|y| y.is_none()) { return html! {} }
+  for h in hexes { for c in h.name.chars() { ctx.all_chars.insert(c); } }
+  for c in cur.labels.concat().chars().chain("之·".chars()) { ctx.all_chars.insert(c); }
+
+  let Some(line) = line else {
+    // the hexagram page
+    return html!
+    {
+      div.hexfig.whole role="img" aria-label=(cur.utf) {
+        (bars(cur, |_| "", |l| {
+          let k = (l - 1) as usize;
+          if !cur.lines[k] { return None; }
+          let to = zhi(hexes, cur, l).map(|t| format!(" · {}", zhi_label(cur, t))).unwrap_or_default();
+          Some((line_url(lang, num, l), format!("{}{}", cur.labels[k], to)))
+        }))
+      }
+    };
+  };
+
   let correlate = if line <= 3 { line + 3 } else if line <= 6 { line - 3 } else { 0 };
+  let to = zhi(hexes, cur, line);
   html!
   {
-    div.hexfig role="img" aria-label=(format!("{} {}", ctx.t.hexagram, num)) {
-      // drawn from the top (line 6) down to line 1
-      @for l in (1..=6u8).rev()
-      {
-        @let k = (l - 1) as usize;
-        @let cls = format!("{}{}", if cur.yang[k] == Some(true) { "yang" } else { "yin" },
-          if line == 7 || l == line { " cur" } else if l == correlate { " corr" } else { "" });
-        @let title = cur.line_titles[k].as_ref().and_then(|b| b.title.get(lang)).map(|t| t.to_owned()).unwrap_or_else(|| format!("{} {}", ctx.t.line, l));
-        @if l == line || !cur.lines[k] {
-          span class=(format!("hexline {}", cls)) { span {} span {} }
-        } @else {
-          a class=(format!("hexline {}", cls)) href=(line_url(lang, num, l)) data-tooltip=(title) aria-label=(title) { span {} span {} }
+    div.hexfig-wrap {
+      div.hexfig role="img" aria-label=(format!("{} {}", ctx.t.hexagram, num)) {
+        (bars(cur, |l| if line == 7 || l == line { " cur" } else if l == correlate { " corr" } else { "" }, |l| {
+          let k = (l - 1) as usize;
+          if l == line || !cur.lines[k] { return None; }
+          let title = cur.line_titles[k].as_ref().and_then(|b| b.title.get(lang)).map(|t| t.to_owned()).unwrap_or_else(|| format!("{} {}", ctx.t.line, l));
+          Some((line_url(lang, num, l), title))
+        }))
+      }
+      @if let Some(to) = to {
+        @let label = zhi_label(cur, to);
+        a.zhi href=(hex_url(lang, to.num)) data-tooltip=(label) aria-label=(label) {
+          span.zhi-arrow { "→" }
+          span.hexfig.small { (bars(to, |l| if line == 7 || l == line { " cur" } else { "" }, |_| None)) }
         }
       }
     }

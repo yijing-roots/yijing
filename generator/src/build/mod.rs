@@ -23,7 +23,7 @@ use crate::model::{BasePage, ChinesePage, Language};
 use crate::utils::relative_adress_of_page;
 use crate::view::chinese;
 use crate::view::iching::{hex, nav};
-use crate::view::index;
+use crate::view::{guide, index};
 use crate::view::main::layout;
 use crate::{error, info, warn};
 
@@ -116,7 +116,8 @@ fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAM
     let stem = entry.file_name().and_then(|f| f.to_str()).unwrap_or("").split('.').next().unwrap_or("").to_owned();
     let nav = nav::hex_nav(ctx, hexes, &stem);
     let fig = nav::line_figure(ctx, hexes, &stem);
-    let body = hex::body(ctx, db, &meta);
+    let drawn = !fig.0.is_empty();
+    let body = hex::body(ctx, db, &meta, drawn);
     return Ok(Some((maud::html! { (nav) (fig) (body) }, "hex")));
   }
 
@@ -214,6 +215,8 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
     write_page("index.html", ctx.t.home_title, "home", body, &ctx)?;
     let body = nav::hex_index(&mut ctx, &hexes);
     write_page("iching/hex/index.html", ctx.t.hex_index_title, "hexindex", body, &ctx)?;
+    let body = guide::body(&mut ctx);
+    write_page("guide.html", guide::title(lang), "wiki guide", body, &ctx)?;
     for (folder, title, _) in index::sections(&ctx)
     {
       let body = index::folder_index(&mut ctx, db, title, folder);

@@ -175,14 +175,15 @@ fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model
   }
 }
 
-pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
+/** `drawn`: the figure is drawn line by line above (nav::line_figure), so the glyph is kept only for screen readers */
+pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, drawn: bool) -> Markup
 {
   let mut docs = Document::new();
   html!
   {
     @if let Some(seq) = &page.seq
     {
-      h1.hexagram { (seq.utf) }
+      @if drawn { h1.vh { (seq.utf) } } @else { h1.hexagram { (seq.utf) } }
       dl.seq {
         dt { cite data-tooltip=(ctx.t.seq_kingwen) { "wen" } }
         dd { (format!("#{}",seq.kingwen)) }
@@ -207,11 +208,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
 
     @if !page.variants.is_empty()
     {
-      h2 {
-        (ctx.t.variants)
-        // the explanation only on demand (hover / tap)
-        " " span.help.has-tip tabindex="0" aria-label=(ctx.t.variants_intro) { "?" span.tip-body { (ctx.t.variants_intro) } }
-      }
+      h2 { (ctx.t.variants) }
       section.sources.variants
       {
         dl {

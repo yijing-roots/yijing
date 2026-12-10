@@ -1008,28 +1008,34 @@ a[href*=":"]::after {
   }
 }
 
-/* "?" next to a heading: its explanation on hover / tap */
-.help {
+/* "?" in the header: the page "how to read" */
+header.site .guide-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 1.5em;
-  height: 1.5em;
-  margin-left: 0.4em;
-  vertical-align: 0.35em;
+  align-self: center;
+  width: 1.4em;
+  height: 1.4em;
   border: 1px solid var(--half-color);
   border-radius: 50%;
-  font-family: 'JetBrainsMono';
-  font-size: 0.45em;
-  font-weight: 400;
+  font-size: 0.8em;
   color: var(--muted);
-  cursor: help;
+  text-decoration: none;
 }
 
-.help:hover, .help:focus {
+header.site .guide-link:hover, header.site .guide-link:focus-visible {
   color: var(--strong-color);
   border-color: var(--muted);
-  outline: none;
+}
+
+/* only for screen readers */
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* ---- navigation between hexagrams and lines ---- */
@@ -1242,6 +1248,11 @@ img.dict-glyph[src*="-wbg"], img.title-glyph[src*="-wbg"] {
   content: "· ";
 }
 
+/* the page "how to read": the source's date, the signs */
+.guide .vdate { color: var(--muted); font-size: 0.85em; white-space: nowrap; }
+.guide .vdate::before { content: "· "; }
+.guide .signs dt { color: var(--strong-color); font-size: 1.15em; white-space: nowrap; }
+
 /* translations: translator and date; glossed characters; details behind ※ */
 p.tr-by {
   margin: 2.5rem 0 -1.75rem;
@@ -1296,6 +1307,33 @@ p.tr-by {
 .hexfig .corr { color: #5b616b; }
 .hexfig .cur { color: var(--strong-color); }
 .hexfig a.hexline:hover, .hexfig a.hexline:focus-visible { color: var(--muted); }
+
+/* the hexagram page: the figure drawn as the glyph it replaces (bright), each line a link to its page */
+.hexfig.whole .hexline { color: var(--strong-color); }
+
+/* a line page: beside the figure, small, the hexagram the line leads to (之卦), the changed line bright */
+.hexfig-wrap { position: relative; }
+.hexfig-wrap .zhi {
+  position: absolute;
+  left: calc(50% + clamp(150px, 42vw, 400px) * 0.375 + clamp(12px, 3vw, 40px));
+  bottom: calc(clamp(150px, 42vw, 400px) * 0.07);
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  color: var(--half-color);
+  text-decoration: none;
+  border: 0;
+}
+.hexfig-wrap .zhi-arrow { font-size: clamp(14px, 2.5vw, 22px); }
+.hexfig.small {
+  font-size: clamp(40px, 11vw, 104px);
+  margin: 0;
+  gap: 0.04em;
+}
+.hexfig.small .hexline { color: #4a4f57; }
+.hexfig.small .cur { color: var(--muted); }
+.hexfig-wrap .zhi:hover .hexline, .hexfig-wrap .zhi:focus-visible .hexline { color: var(--muted); }
+.hexfig-wrap .zhi:hover .cur, .hexfig-wrap .zhi:focus-visible .cur { color: var(--strong-color); }
 
 /* a note after a source's alias (which manuscript, fragment…): quiet, and never split */
 .sources dt .src-note {

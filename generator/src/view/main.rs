@@ -20,6 +20,7 @@ pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language
                     nav {
                         a href=(format!("/{}/iching/hex/index.html", lang)) { (ctx.t.nav_hexagrams) }
                         a href=(format!("/{}/symbols/index.html", lang)) { (ctx.t.nav_symbols) }
+                        a.guide-link href=(format!("/{}/guide.html", lang)) title=(crate::view::guide::title(ctx.t.lang)) aria-label=(crate::view::guide::title(ctx.t.lang)) { "?" }
                         @if alts.len() > 1
                         {
                             span.langs {
