@@ -23,6 +23,8 @@ pub struct HexInfo
   pub line_titles: [Option<crate::model::BasePage>; 6],
   /** the label of each line in the received text (初九, 六二…) */
   pub labels: [String; 6],
+  /** our translation of the name, per language (the first phrase of the first translation), when there is one */
+  pub name_t: std::collections::HashMap<Language, String>,
 }
 
 /** reads a line page and tells whether its label (初九, 六二…) says yang (九) or yin (六), and its title */
@@ -55,6 +57,9 @@ pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
     let Ok(page) = serde_path_to_error::deserialize::<_, HexPage>(json) else { continue };
     let (utf, num) = page.seq.as_ref().map(|s| (s.utf.clone(), s.kingwen)).unwrap_or_default();
     let name = page.name.as_ref().map(|n| n.sources.get_main().trim().to_owned()).unwrap_or_default();
+    let name_t = page.name.as_ref().map(|n| n.translations.iter()
+      .filter_map(|(l, ts)| Some((*l, ts.first()?.phrases().first()?.translation.replace('`', "").trim().to_owned())))
+      .filter(|(_, t)| !t.is_empty()).collect()).unwrap_or_default();
     let mut lines = [false; 6];
     for k in 0..6 { lines[k] = dir.join(format!("Hex{:02}L{}.md", n, k + 1)).exists(); }
     let all = dir.join(format!("Hex{:02}_ALL.md", n)).exists();
@@ -65,7 +70,7 @@ pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
     {
       if let Some((y, label, base)) = read_line(&dir.join(format!("Hex{:02}L{}.md", n, k + 1))) { yang[k] = y; labels[k] = label; line_titles[k] = Some(base); }
     }
-    out.push(HexInfo { num: if num == 0 { n } else { num }, utf, name, base: page.base, lines, all, yang, line_titles, labels });
+    out.push(HexInfo { num: if num == 0 { n } else { num }, utf, name, base: page.base, lines, all, yang, line_titles, labels, name_t });
   }
   Ok(out)
 }

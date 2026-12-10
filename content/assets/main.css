@@ -1344,8 +1344,8 @@ p.tr-by {
 }
 .hexfig.small .hexline { color: #4a4f57; }
 .hexfig.small .cur { color: var(--muted); }
-.hexfig-wrap .zhi:hover .hexline, .hexfig-wrap .zhi:focus-visible .hexline { color: var(--muted); }
-.hexfig-wrap .zhi:hover .cur, .hexfig-wrap .zhi:focus-visible .cur { color: var(--strong-color); }
+.hexfig-wrap a.zhi:hover .hexline, .hexfig-wrap a.zhi:focus-visible .hexline { color: var(--muted); }
+.hexfig-wrap a.zhi:hover .cur, .hexfig-wrap a.zhi:focus-visible .cur { color: var(--strong-color); }
 
 /* a note after a source's alias (which manuscript, fragment…): quiet, and never split */
 .sources dt .src-note {
@@ -1425,16 +1425,18 @@ article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, artic
 .cast-ask textarea {
   box-sizing: border-box;
   width: 100%;
-  background: transparent;
+  background: #0e0f11;
   color: var(--color);
-  border: 0;
-  border-bottom: 1px solid var(--half-color);
-  padding: 0.5rem 0;
+  border: 1px solid #23262b;
+  border-radius: 6px;
+  padding: 0.7rem 0.9rem;
   font: inherit;
   text-align: center;
   resize: none;
 }
-.cast-ask textarea:focus { outline: none; border-bottom-color: var(--muted); }
+.cast-ask textarea::placeholder { color: var(--half-color); }
+.cast-ask textarea:focus { outline: none; border-color: var(--half-color); }
+.cast-ask textarea:disabled { opacity: 0.5; }
 .cast button {
   font: inherit;
   font-size: var(--text-small);

@@ -15,10 +15,11 @@ fn data(ctx: &Ctx, hexes: &[HexInfo]) -> String
 {
   let lang = ctx.t.lang;
   let pt = lang == Language::PtBr;
-  // per hexagram (King Wen order): [name, labels of the lines from the bottom (comma-separated), which line pages exist (bits 1-6),
+  // per hexagram (King Wen order): [name, labels of the lines from the bottom (comma-separated), our translation
+  // of the name (or ""), which line pages exist (bits 1-6),
   // whether there is a 用九 / 用六 page]; the urls are made from `base`
   let hex: Vec<serde_json::Value> = hexes.iter().map(|h| serde_json::json!([
-    h.num, h.name, h.labels.join(","),
+    h.num, h.name, h.labels.join(","), h.name_t.get(&lang).cloned().unwrap_or_default(),
     (0..6).filter(|k| h.lines[*k]).map(|k| 1 << k).sum::<u8>(),
     h.all,
   ])).collect();
@@ -53,7 +54,8 @@ pub fn body(ctx: &mut Ctx, hexes: &[HexInfo]) -> Markup
       p.cast-question hidden {}
       div.hexfig-wrap {
         div.hexfig.cast-fig role="img" {}
-        a.zhi hidden { span.zhi-arrow { "→" } span.hexfig.small {} }
+        // not a link itself: each of its lines links to its page
+        div.zhi hidden { span.zhi-arrow { "→" } span.hexfig.small {} }
       }
       p.cast-names hidden {}
       p.cast-lines hidden {}
