@@ -934,3 +934,8 @@ c: {人之有是四端也，猶其有四體也 @孟 公孫丑上}: "o homem tem 
 a: {五日為期，六日不詹 @詩 小雅 采綠}: "cinco dias era o prazo; no sexto, (ele) ainda não aparece".
 b: {一曰水，二曰火，三曰木，四曰金，五曰土 @書 洪範}: as "cinco fases" (五行): "a primeira é a água, a segunda o fogo, a terceira a madeira, a quarta o metal, a quinta a terra".
 c: {一曰五色亂目，使目不明 @莊 天地}: as cinco maneiras de perder a natureza: "a primeira, as cinco cores perturbam os olhos e eles deixam de ver claro".
+
+## 嘉
+a: {南有嘉魚，烝然罩罩 @詩 小雅 南有嘉魚}: "no sul há bons peixes (嘉魚), pegos aos montes nas cestas"; {君子有酒，嘉賓式燕以樂 @詩 小雅 南有嘉魚}: "o senhor tem vinho; os bons hóspedes (嘉賓) festejam com alegria"; {令終有俶，公尸嘉告 @詩 大雅 既醉}: "o representante do morto anuncia o bom (嘉) presságio".
+b: {皇天嘉之，祚以天下 @國 周語下}: sobre 禹: "o augusto céu o aprovou (嘉) e lhe deu o mundo".
+c: {嘉爵速飲，後爵乃從 @書 耆夜}: no brinde de 耆夜 (tiras de 清華, c. 305 AEC): "bebei depressa a boa taça (嘉爵), a seguinte virá depois"; {歌《南有嘉魚》，笙《崇丘》 @儀 燕禮}: no rito do banquete, "canta-se 南有嘉魚 e toca-se no 笙 o 崇丘".
