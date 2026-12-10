@@ -14,7 +14,7 @@ name:
       [[⿱丰緐-tsi]]
     mw: 蘩
     fu: 賁
-    ma: 岑𩃟
+    ma: "岑[[𩃟-ma]]"
     sh: …
 
 zhouyi: # judgement

@@ -4,7 +4,7 @@
 import re, subprocess, os
 H = os.path.dirname(os.path.abspath(__file__))
 HEX = os.path.join(H, '../../content/yijing/hex')
-LINKS = ['⿺辶⿰卣欠', '蠪', '⿸厂瓜', '⿹戈正', '𠧩', '卣', '倗', '嗔', '㬎']
+LINKS = ['⿺辶⿰卣欠', '蠪', '⿸厂瓜', '⿹戈正', '𠧩', '卣', '倗', '嗔', '㬎', '𤵸', '𣪠', '𨒌', '𦯔', '𠨧', '𣷞']
 out = subprocess.run(['python3', '-I', os.path.join(H, 'build.py')], capture_output=True, text=True, check=True).stdout
 for l in out.splitlines():
     k, v, *_ = l.split('\t')

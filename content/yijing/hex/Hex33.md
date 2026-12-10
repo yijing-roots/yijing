@@ -15,8 +15,8 @@ name:
     tsi: 敚
     mw: 掾
     fu: 椽
-    wj: 𨔡
-    ma: 𨔡
+    wj: "[[𨔵-wj]]"
+    ma: "[[𨔵-ma]]"
     mw-zh: "掾"
     jd: "⿺辶彖（又）; 遁（又）"
 
