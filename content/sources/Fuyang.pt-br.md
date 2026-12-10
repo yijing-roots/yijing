@@ -3,10 +3,10 @@ title: Han Ziqiang 2004 (Fuyang)
 ---
 韓自強《阜陽漢簡〈周易〉研究》, 上海古籍出版社, 2004.
 
-O livro do editor das tiras de bambu de Fuyang (阜陽, túmulo do marquês de 汝陰, c. 165 AEC), com fotos e desenhos à mão (摹本) de todas as tiras (pp.3-44 do livro; p.14 do PDF em diante), a transcrição (釋文, pp.45-86; p.57 do PDF em diante, numerada por tira) e um estudo (pp.87 em diante). Está em `srcmat/阜阳汉简《周易》研究.pdf` (só imagens).
+O livro do editor das tiras de bambu de Fuyang (阜陽, túmulo do marquês de 汝陰, c. 165 AEC), com fotos e desenhos à mão (摹本) de todas as tiras (pp.3-44 do livro; p.14 do PDF em diante), a transcrição (釋文, pp.45-86; p.57 do PDF em diante, numerada por tira) e um estudo (pp.87 em diante). Usamos um PDF só de imagens, de baixa resolução (cerca de 25 pixels por caractere no 釋文).
 
 ## O nosso `fu`
-Até 2026-12-09, o nosso `fu` era copiado de [[Unearthing the Changes]] (Shaughnessy, 2014). Em 2026-12-09 ele foi refeito a partir do 釋文 deste livro, tira por tira (tiras 1-221, as que o editor põe sob uma linha). A nossa leitura do 釋文 está em `srcmat/fuyang/hzq.txt` e as notas em `srcmat/fuyang/notes.txt`. O valor de cada linha é montado por `srcmat/fuyang/build.py`:
+Até 2026-12-09, o nosso `fu` era copiado de [[Unearthing the Changes]] (Shaughnessy, 2014). Em 2026-12-09 ele foi refeito a partir do 釋文 deste livro, tira por tira (tiras 1-221, as que o editor põe sob uma linha). O valor de cada linha foi montado assim:
 
 * Cada tira é um pedaço: entre duas tiras, e antes ou depois de uma tira quebrada, escrevemos … (texto perdido). □ do editor (um caractere perdido) vira �.
 * Seguimos a atribuição do editor (a nota 今本與帛書 depois de cada tira). Quando ele diz (按) que a tira poderia ir em outra linha, a nossa nota registra isso: tiras 3, 12, 45, 46, 159, 166, 188, 194, 195, 196, 218.
@@ -19,4 +19,4 @@ O que mudou em relação a Shaughnessy (exemplos): ele completava trechos com o 
 
 O que não foi conferido: a leitura do 釋文 foi feita nas imagens do PDF (uns 25 pixels por caractere), comparando as formas parecidas com zoom; as fotos e os desenhos das tiras são pequenos demais para conferir cada caractere, e só foram olhados para 蠪, ⿸厂瓜, ⿹戈正 e 卣.  Os nomes dos hexagramas (`name`) foram conferidos com as tiras: só o Hex07 (帀, como nas linhas) e o Hex39 (a forma das tiras, a mesma de Shaughnessy na linha) mudaram.
 
-As notas do 釋文 (注釋, pp.84-86 do livro, pp.95-97 do PDF) explicam palavras dos textos de adivinhação: 斲 por 鬭 ("lutar") e 適 por 敵 ("inimigo"), 𤵸 como uma forma de 癃 (uma doença), 毄 por 繫 ("prender"), 法 por 廢 ("destituir do cargo"), 𠨧 por 遷 ("mudar de posto, ser banido"), 立 por 蒞 ("assumir o governo"), 半 por 判 ("dividir") e 彼 por 破; e, na nota ⑰, que as tiras escrevem 躳 com 宮 (從身從宮), como Mawangdui. Resumo nosso em `srcmat/fuyang/notes.txt`.
+As notas do 釋文 (注釋, pp.84-86 do livro, pp.95-97 do PDF) explicam palavras dos textos de adivinhação: 斲 por 鬭 ("lutar") e 適 por 敵 ("inimigo"), 𤵸 como uma forma de 癃 (uma doença), 毄 por 繫 ("prender"), 法 por 廢 ("destituir do cargo"), 𠨧 por 遷 ("mudar de posto, ser banido"), 立 por 蒞 ("assumir o governo"), 半 por 判 ("dividir") e 彼 por 破; e, na nota ⑰, que as tiras escrevem 躳 com 宮 (從身從宮), como Mawangdui. (Resumo nosso.)

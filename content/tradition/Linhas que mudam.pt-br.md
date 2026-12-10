@@ -3,10 +3,10 @@ title: Linhas que mudam
 ---
 Quando a ideia de que uma linha "muda" e transforma o hexagrama noutro (o 之卦, "o hexagrama para onde se vai") aparece nas fontes. Resposta curta: ela já está nas mais antigas histórias de consulta ao Zhouyi, no [[Zuozhuan]] e no [[Guoyu]] (fatos de 672-486 AEC; textos escritos provavelmente nos séc. V-IV AEC). Ela é, portanto, muito anterior ao séc. V EC.
 
-Cada item diz se foi conferido no texto que temos (`srcmat/texts`) ou se é citado de memória.
+Cada item diz se foi conferido no texto que temos (edições do Wikisource) ou se é citado de memória.
 
 ## Fatos
-### Nos textos transmitidos (conferido em `srcmat/texts`)
+### Nos textos transmitidos (conferido nas edições do Wikisource)
 * **A fórmula 遇X之Y**, "encontrou X, que vai para Y". Aparece em quase todas as consultas do [[Zuozhuan]] e do [[Guoyu]], da mais antiga à mais recente: 遇觀之否 (672 AEC), 遇歸妹之睽 (645), 遇大有之睽 (635), 遇明夷之謙 (537), 遇屯之比 (535), 遇坤之比 (530), 遇泰之需 (486)… Em cada caso, X e Y diferem por uma só linha, e a frase citada é a dessa linha (ver [[Citações antigas do Zhouyi]]).
 * **A linha é nomeada pelo hexagrama resultante**, e não por 初九, 九二… No [[Zuozhuan]] (昭公二十九年, 513 AEC), as linhas de 乾 são citadas assim: 乾之姤 (a 1ª), 其同人 (a 2ª), 其大有 (a 5ª), 其夬 (a 6ª), 其坤 (todas: o 用九), e 坤之剝 (a 6ª de 坤). Mesmo numa discussão sem consulta (宣公十二年, 597: 在師之臨; 襄公二十八年, 545: 在復之頤), a linha se chama "o hexagrama X que vai para Y".
 * **Várias linhas que mudam, e o "oito".** No [[Zuozhuan]] (襄公九年, 564 AEC), 穆姜 obtém 艮之八, e o adivinho diz 是謂艮之隨, "isto se chama 艮 que vai para 隨". 艮 (䷳) e 隨 (䷐) diferem em cinco linhas; só a segunda (yin) é igual nos dois (cálculo nosso). Isto é: cinco linhas mudaram, e o "oito" seria a linha yin que não mudou. No [[Guoyu]] (晉語四, c. 637 AEC): 得貞屯、悔豫，皆八也; 屯 e 豫 diferem em três linhas (a 1ª, a 4ª e a 5ª); as três que ficam iguais (a 2ª, a 3ª e a 6ª) são todas yin, o que combina com 八 = "linha yin que não muda" (cálculo nosso). Nos dois casos, 八 é o número da linha yin estável, como no procedimento descrito abaixo. E: 得泰之八 (c. 636 AEC).
