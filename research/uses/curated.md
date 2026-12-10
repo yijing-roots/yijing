@@ -1833,3 +1833,11 @@ b: {退食自公，委蛇委蛇 @詩 國風 羔羊}: "retiram-se da corte para c
 ## 係
 b: {以朱絲係玉二榖而禱 @左 襄公 18}: "amarrou com fio vermelho dois pares de jade, e rezou" (antes de atravessar o rio com o exército); {係馬舌 @國 吳語}: "amarraram a língua dos cavalos" (para marchar de noite em silêncio).
 o: 繫, a outra escrita: {繫之絲木 @國 周語下}: "prende-se (o som) à seda e à madeira", as cordas dos instrumentos; {桓公與之繫馬三百 @國 齊語}: "o duque 桓 deu-lhes trezentos cavalos de amarrar" (cavalos de estábulo, a quem perdera tudo).
+
+## 克
+a: {克配彼天 @詩 周頌 思文}: "foi capaz de igualar-se ao céu" (o 后稷, o antepassado de 周); {爾不克敬 @書 多士}: "se não conseguirdes ser respeitosos".
+b: {伐柯如何？匪斧不克 @詩 國風 伐柯}: "como se corta o cabo do machado? Sem machado não se consegue"; {武王克商 @左 宣公 12}: "o rei 武 venceu 商"; {克己復禮爲仁 @論 顏淵}: "vencer a si mesmo e voltar aos ritos: isso é 仁".
+
+## 伐
+a: {伐木丁丁 @詩 小雅 伐木}: "cortam árvores, 'ding, ding'"; {鉦人伐鼓 @詩 小雅 采芑}: "os do gongo batem o tambor".
+b: {坎坎伐檀兮 @詩 國風 伐檀}: "'kan, kan', cortam o sândalo"; {以伐遠揚 @詩 國風 七月}: "para cortar os ramos compridos" (das amoreiras, no mês dos bichos-da-seda); {願無伐善，無施勞 @論 公冶長}: "quero não me gabar do bem que faço, nem alardear o meu esforço" (顏淵).
