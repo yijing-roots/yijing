@@ -821,3 +821,13 @@ c: {豕脀：臂一、脊一、胁一、肤三 @儀 有司}: no rito, as carnes 
 b: {其母夢神規其臀以墨 @國 周語下}: "a mãe sonhou que um deus lhe desenhava com tinta (um sinal) nas nádegas" (o duque 黑臀 de 晉); {晉侯黑臀卒于扈 @左 宣公 9}: a morte do duque 黑臀.
 c: {其臀一寸，其實一豆 @周禮 冬官考工記}: o 臀, "o fundo" de um vaso (a medida de capacidade).
 d: {易曰：臀無膚，其行趑趄 @新序 雜事}: o [[Hex43L4]] citado; {當笞者笞臀 @漢 卷23}: "os condenados à vara apanham nas nádegas".
+
+## 出
+a: {韓侯出祖，出宿于屠 @詩 大雅 韓奕}: "o senhor de 韓 sai e faz o sacrifício do caminho (祖); sai e passa a noite em 屠" (a partida tinha o seu rito); {睠言顧之，潸焉出涕 @詩 小雅 大東}: "olho para trás, e as lágrimas correm" (出涕, como no [[Hex30L5]]); {出自幽谷，遷于喬木 @詩 小雅 伐木}: o pássaro "sai do vale escuro e muda-se para a árvore alta".
+b: {邢人潰，出奔師 @左 僖公 1}: 出奔, "fugir para fora (do país)", a expressão mais comum da crônica; {郯伯姬來歸，出也 @左 宣公 16}: "伯姬, (casada) em 郯, voltou: foi repudiada (出)" (veja [[歸]]).
+c: {出乎爾者，反乎爾者也 @孟 梁惠王下}: 曾子: "o que sai de ti volta para ti"; {日出而作，日入而息 @莊 讓王}: "quando o sol sai, trabalho; quando entra, descanso".
+
+## 入
+a: {韓侯入覲，以其介圭，入覲于王 @詩 大雅 韓奕}: "o senhor de 韓 entra para a audiência, com a sua grande tábua de jade (介圭), entra para ver o rei"; {出則銜恤，入則靡至 @詩 小雅 蓼莪}: o órfão: "ao sair, levo a tristeza; ao entrar, não há a quem chegar".
+b: {三年而治兵，入而振旅 @左 隱公 5}: "a cada três anos treina-se a tropa; ao entrar (voltar), reagrupa-se" (o 爾雅 diz o mesmo; veja [[出]]).
+c: {禹八年於外，三過其門而不入 @孟 滕文公上}: 禹, ocupado com as águas, "ficou oito anos fora, passou três vezes pela sua porta e não entrou".
