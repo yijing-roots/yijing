@@ -1,0 +1,11 @@
+---
+title: Hex11L4 - contexto
+---
+[[Hex11L4]]
+
+## As palavras no seu tempo
+* **翩翩**
+    * 翩翩者鵻，載飛載下，集于苞栩 ([[Shijing]], 小雅 四牡): "as rolas, 翩翩, voam, descem, pousam no carvalho cerrado" (e o soldado não pode cuidar do pai). O mesmo 集于苞 de [[Hex12L5]].
+* **以其鄰**: ver [[Hex09L5 - contexto]].
+* **不戒**
+    * 百官象物而動，軍政不戒而備 ([[Zuozhuan]], 宣公 12, 597 AEC): no exército de 楚, "cada oficial se move pelo seu estandarte; tudo está pronto sem precisar de aviso".

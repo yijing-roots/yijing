@@ -1,0 +1,15 @@
+---
+title: Hex11L5 - contexto
+---
+[[Hex11L5]]
+
+## As palavras no seu tempo
+* **帝乙**
+    * 自成湯至于帝乙，罔不明德卹祀 ([[Shangshu]], 多士): o rei de Zhou aos nobres de 殷: "de 成湯 até 帝乙, (os reis de 殷) todos fizeram brilhar a virtude e cuidaram dos sacrifícios". 帝乙 é o penúltimo rei de 殷, pai de 紂 (de memória).
+* **歸妹** (a moça que vai para a casa do marido)
+    * 大邦有子，俔天之妹。文定厥祥，親迎于渭 ([[Shijing]], 大雅 大明): "o grande país tinha uma filha, como a irmã do céu; (o rei 文) fixou o dia do presságio e foi buscá-la ele mesmo no 渭". Há quem leia este casamento do rei 文 como o 帝乙歸妹 (de memória).
+* **祉**
+    * 吉甫燕喜，既多受祉 ([[Shijing]], 小雅 六月): "吉甫 festeja, já recebeu muitas bênçãos".
+
+## Ecos
+* [[Zuozhuan]], 哀公 9 (486 AEC): 陽虎 obtém 泰之需, e a resposta fala de 帝乙之元子, 歸妹 e 祉, as palavras desta linha (ver [[Citações antigas do Zhouyi]]).
