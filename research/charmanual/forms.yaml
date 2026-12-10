@@ -77,3 +77,5 @@
 首: {jiaguwen: all, jinwen: [0, 1, 3, 4, 5, 12, 15, 17, 22, 35, 57, 60, 61, 63], chuwenzi: [0, 2, 11], qinwenzi: [0]}
 止: {jiaguwen: all, jinwen: [1], chuwenzi: [0, 4], qinwenzi: [0]}
 終: {jiaguwen: [0, 1, 2, 3, 5, 8, 12, 13], jinwen: [2, 4, 7, 10, 14, 17, 21, 24, 27, 29, 39], chuwenzi: [0, 1, 2, 9], qinwenzi: [0]}
+見: {jiaguwen: [0, 1, 3, 5, 7, 10, 12, 15, 18], jinwen: [3, 4, 8, 9, 12, 14, 17, 21, 23, 26, 31], chuwenzi: [0, 4], qinwenzi: [0]}
+王: {jiaguwen: [0, 2, 6, 9, 15, 19, 23, 29, 31, 35, 40], jinwen: [0, 2, 6, 16, 18, 20, 24, 35, 47, 66, 80, 93], chuwenzi: [0, 11], qinwenzi: [0]}

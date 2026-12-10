@@ -506,3 +506,21 @@ a: {終朝采綠，不盈一匊 @詩 小雅 采綠}: 終朝, "a manhã inteira" 
 b: {遇《乾》之《否》，曰：『配而不終 @國 周語下}: uma consulta ao Yi (o hexagrama [[Hex01]] que muda em [[Hex12]]): "emparelha, mas não chega ao fim"; {終日射侯 @詩 國風 猗嗟}: "atira ao alvo o dia inteiro".
 c: {此言始之易，終之難也 @策 秦 四}: depois de citar o provérbio do Shijing e o Yi (易曰：狐濡其尾, [[Hex64]]): "isto diz que começar é fácil, terminar é difícil"; {消息盈虛，終則有始 @莊 秋水}: "minguar e crescer, encher e esvaziar: o fim tem um começo" (as mesmas palavras 終則有始 estão no comentário 彖 do [[Hex18]] e do [[Hex32]]); {文王九十七乃終 @禮 文王世子}: "o rei 文 morreu aos noventa e sete anos" (終 = morrer).
 d: {十二歲而大周天，終而復始 @淮 天文訓}: "(o ciclo do céu) em doze anos dá a volta inteira: termina e recomeça".
+
+## 君
+a: {越庶伯、君子 @書 酒誥}: os 君子 numa lista de chefes e oficiais: "os senhores", gente da casa governante; {君婦莫莫，為豆孔庶 @詩 小雅 楚茨}: 君婦, "a senhora (da casa)", que prepara as travessas do sacrifício; {君曰卜爾，萬壽無疆 @詩 小雅 天保}: "o senhor diz: consulto (a sorte) por ti: dez mil anos sem fim".
+b: {君子喻於義，小人喻於利 @論 里仁}: "o 君子 entende o que é justo, o 小人 entende o que dá lucro": o 君子 já é uma qualidade da pessoa, não só do nascimento; {寡君使克也 @國 晉語五}: 寡君, "o meu senhor (o soberano do meu país)", na fala de um enviado.
+c: {無君子莫治野人，無野人莫養君子 @孟 滕文公上}: "sem os 君子 ninguém governaria a gente do campo; sem a gente do campo ninguém sustentaria os 君子": 君子 ainda é também a classe dos que governam.
+d: {君子之德風也，小人之德屮也 @漢 卷56}: "a virtude do 君子 é o vento; a do 小人, a erva" (palavras de 孔子, citadas por 董仲舒; o 論語 também as tem).
+
+## 見
+a: {既見君子，我心則降 @詩 小雅 出車}: "ver" (o senhor que volta): "quando vi o 君子, meu coração se acalmou"; {載見辟王，曰求厥章 @詩 周頌 載見}: "vêm à presença do soberano" (a audiência dos senhores na corte); {率見昭考，以孝以享 @詩 周頌 載見}: "apresentar-se ao pai ilustre (o ancestral), para servi-lo e oferecer".
+b: {其《同人》曰：『見龍在田。』 @左 昭公 29}: a linha do Zhouyi citada numa conversa sobre os dragões ([[Hex01L2]]); {今其冑見，神之見也 @國 周語上}: 見 = "aparecer, manifestar-se" (um espírito apareceu no país de 虢).
+c: {見乎蓍龜，動乎四體 @禮 中庸}: "(os sinais) aparecem nas varetas e na tartaruga, movem-se nos quatro membros"; {吾乃今於是乎見龍 @莊 天運}: 孔子, depois de encontrar 老聃: "agora vi um dragão".
+d: {天垂象，見吉凶 @說苑 卷18}: "o céu pendura as imagens e mostra o bom e o mau agouro" (uma citação do 繫辭).
+
+## 王
+a: {王事多難，維其棘矣 @詩 小雅 出車}: 王事, "o serviço do rei" (a campanha), como 從王事 no Zhouyi; {禴祠烝嘗，于公先王 @詩 小雅 天保}: os sacrifícios das quatro estações, oferecidos "aos senhores e aos reis antepassados".
+b: {春，王正月 @左 僖公 1}: "o primeiro mês do rei": a crônica conta os meses pelo calendário do rei de Zhou, mesmo nos países dos senhores.
+c: {以德行仁者王 @孟 公孫丑上}: 王 como verbo, "ser rei, reinar" (pela virtude, e não pela força); {祭王父曰「皇祖考」，王母曰「皇祖妣」 @禮 曲禮下}: no sacrifício, o avô (王父) e a avó (王母) recebem os nomes de 皇祖考 e 皇祖妣 (veja o 王母 do [[Hex35L2]]).
+d: {古之造文者，三畫而連其中，謂之王 @繁露 卷11}: "os que criaram a escrita chamaram 王 os três traços ligados pelo meio" (céu, terra e homem): a leitura que o 說文 cita.
