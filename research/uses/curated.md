@@ -676,3 +676,12 @@ c: {天時不如地利，地利不如人和 @孟 公孫丑下}: "a ocasião do c
 a: {有渰萋萋，興雨祁祁，雨我公田，遂及我私 @詩 小雅 大田}: "as nuvens se juntam, a chuva vem farta: chove no campo do senhor, e depois no nosso" (雨 como verbo, "chover sobre"); {以祈甘雨 @詩 小雅 甫田}: "para pedir a chuva boa" (com música e sacrifício ao deus dos campos); {上天同雲，雨雪雰雰 @詩 小雅 信南山}: 雨雪, "cai neve".
 b: {冬十月，不雨 @左 僖公 2}: a crônica registra a falta de chuva, mês a mês, como um acontecimento do país.
 c: {《詩》云：『雨我公田，遂及我私。』 @孟 滕文公上}: 孟子 cita o 大田 para mostrar que os Zhou tinham o campo do senhor (公田), cultivado em comum.
+
+## 鄰
+a: {彼有旨酒，又有嘉殽。洽比其鄰，昏姻孔云 @詩 小雅 正月}: os ricos "têm bom vinho e boa comida, estão em harmonia com os vizinhos, e os parentes por casamento são muito próximos" (vizinhos e casamentos juntos, como no [[Hex51L6]]).
+b: {親仁善鄰，國之寶也 @左 隱公 6}: "ser próximo dos bons e tratar bem os vizinhos é o tesouro de um país"; {救災恤鄰，道也 @左 僖公 13}: "socorrer na desgraça e ter cuidado (恤) com o vizinho é o caminho certo" (um país em fome pede grão ao vizinho).
+c: {五家為鄰，五鄰為里 @周禮 地官司徒}: "cinco famílias fazem um 鄰, cinco 鄰 um 里" (a divisão dos campos de fora da cidade); {今吾子以鄰國為壑 @孟 告子下}: "agora tu fazes do país vizinho o teu escoadouro" (de quem desvia as cheias para o vizinho).
+
+## 月
+a: {惟二月既望，越六日乙未 @書 召誥}: "no segundo mês, depois da lua cheia (既望), seis dias depois, no dia 乙未": as datas se contavam pelas fases da lua (veja [[月幾望]]); {如月之恆，如日之升 @詩 小雅 天保}: "como a lua que cresce, como o sol que sobe" (um voto ao senhor; veja [[恆]]); {彼月而微，此日而微 @詩 小雅 十月之交}: "aquela lua escureceu, este sol escureceu" (os eclipses, sinais de desordem).
+b: {七月流火，九月授衣 @詩 國風 七月}: "no sétimo mês a estrela do Fogo desce; no nono, dão-se as roupas (de inverno)": o calendário do ano agrícola, mês a mês.
