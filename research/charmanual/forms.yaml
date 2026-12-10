@@ -364,3 +364,5 @@
 黎: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
 牿: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 豶: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+沙: {jiaguwen: [], jinwen: [1, 2, 5], chuwenzi: [], qinwenzi: [0]}
+棘: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: [0]}

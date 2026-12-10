@@ -1795,3 +1795,13 @@ c: {皆積絫石、蒺蔾 @墨 備城門}: na defesa da muralha, "em todo lugar,
 
 ## 牿
 b: {今惟淫舍牿牛馬，杜乃擭，敜乃穽，無敢傷牿 @書 費誓}: a ordem do senhor de 魯 antes da campanha: "agora os bois e os cavalos dos currais vão soltos por toda parte: fechem as armadilhas, tapem os fossos, não firam os animais dos currais" (o texto que o [[Shuowen Jiezi]] cita).
+
+## 沙
+a: {鳧鷖在沙，公尸來燕來宜 @詩 大雅 鳬鷖}: "os patos e as gaivotas estão na areia; o representante do morto vem ao banquete" (o banquete depois do sacrifício).
+b: {秋，八月，辛卯，沙鹿崩 @左 僖公 14}: "no outono, no oitavo mês, no dia 辛卯, (o monte) 沙鹿 desmoronou" (um presságio).
+c: {東漸于海，西被于流沙 @書 禹貢}: "a leste, chega ao mar; a oeste, cobre as areias que correm" (até onde vai o ensino de 禹).
+
+## 棘
+a: {營營青蠅，止于棘 @詩 小雅 青蠅}: "as moscas zumbem e pousam no 棘" (os caluniadores); {王事多難，維其棘矣 @詩 小雅 出車}: "o serviço do rei tem muitas dificuldades: é urgente (棘)".
+b: {交交黃鳥，止于棘 @詩 國風 黃鳥}: "o pássaro amarelo pia e pousa no 棘" (o lamento pelos homens enterrados com o senhor de 秦).
+c: {及其得柘棘枳枸之間也，危行側視，振動悼慄 @莊 山木}: o macaco, que nas árvores altas é rei, "quando fica entre os arbustos de espinhos (柘, 棘, 枳, 枸), anda com cuidado, olha de lado, treme de medo" (não é que perdeu a força: o lugar não lhe serve); {舍其梧槚，養其樲棘，則為賤場師焉 @孟 告子上}: "o jardineiro que deixa de lado as boas árvores e cuida dos espinheiros é um mau jardineiro".
