@@ -1248,3 +1248,35 @@ p.tr-by {
   display: inline-block;
   margin-bottom: 0.2em;
 }
+
+/* ---- a line page: the hexagram drawn line by line, the current line bright (as big as on the hexagram page) ---- */
+.hexfig {
+  font-size: clamp(150px, 42vw, 400px);
+  width: 0.75em;
+  margin: calc(10vh + 0.07em) auto 0.07em;
+  display: flex;
+  flex-direction: column;
+  gap: 0.04em;
+}
+
+.hexfig .hexline {
+  display: flex;
+  justify-content: space-between;
+  height: 0.1175em;
+  color: var(--half-color);
+  border: 0;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.hexfig .hexline > span {
+  background: currentColor;
+  width: 100%;
+}
+
+.hexfig .yin > span { width: calc(50% - 0.0575em); }
+.hexfig .yang > span + span { display: none; }
+
+.hexfig .corr { color: #5b616b; }
+.hexfig .cur { color: var(--strong-color); }
+.hexfig a.hexline:hover, .hexfig a.hexline:focus-visible { color: var(--muted); }

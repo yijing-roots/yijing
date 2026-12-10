@@ -113,8 +113,9 @@ fn build_site(db: &DB) -> anyhow::Result<()>
             let meta: HexPage = serde_path_to_error::deserialize(json)?;
             let stem = entry.file_name().to_str().unwrap_or("").split('.').next().unwrap_or("").to_owned();
             let nav = nav::hex_nav(&mut ctx, &hexes, &stem);
+            let fig = nav::line_figure(&mut ctx, &hexes, &stem);
             let body = hex::body(&mut ctx, db, &meta);
-            (maud::html! { (nav) (body) }, "hex")
+            (maud::html! { (nav) (fig) (body) }, "hex")
           } else if entry.path().parent().map(|v| v.iter().last() == Some(&OsStr::new(&"chinese"))) == Some(true) {
             let json: serde_json::Value = parsed.data.unwrap().into();
             let mut meta: ChinesePage = serde_path_to_error::deserialize(json)?;
