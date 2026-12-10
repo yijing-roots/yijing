@@ -2426,3 +2426,24 @@ d: {渴而飲水，非不快也 @淮 詮言訓}: "beber água com sede: não é 
 ## 劓
 a: {無或劓刵人 @書 康誥}: "que ninguém corte narizes nem orelhas" (o rei a 康叔; a nota da edição corrige 刵, "a orelha", para 刖, "o pé").
 c: {夫堯旣已黥汝以仁義，而劓汝以是非矣 @莊 大宗師}: "se 堯 já te marcou (a testa) com a bondade e a justiça, e te cortou o nariz com o certo e o errado…" (as penas como imagem).
+
+## 身
+a: {大任有身，生此文王 @詩 大雅 大明}: "大任 ficou grávida e deu à luz o rei 文"; {我聞其聲，不見其身 @詩 小雅 何人斯}: "ouço a sua voz, não vejo o seu corpo".
+b: {淑慎其身 @詩 國風 燕燕}: "cuidadosa e boa na sua pessoa"; {言，身之文也 @左 僖公 24}: "a palavra é o enfeite da pessoa"; {吾日三省吾身 @論 學而}: "três vezes por dia examino a mim mesmo".
+
+## 好
+a: {妻子好合，如鼓瑟琴 @詩 小雅 常棣}: "mulher e filhos em boa harmonia, como quem toca as cítaras"; {我有嘉賓，中心好之 @詩 小雅 彤弓}: "tenho bons hóspedes, e no fundo do coração gosto deles".
+b: {惠而好我，攜手同行 @詩 國風 北風}: "quem é bom e gosta de mim, de mãos dadas vamos juntos"; {結二國之好 @左 文公 12}: "atar a amizade dos dois reinos"; {吾未見好德如好色者也 @論 子罕}: "ainda não vi quem goste da virtude como gosta da beleza".
+
+## 孤
+b: {孤違蹇叔，以辱二三子，孤之罪也 @左 僖公 33}: o senhor de 秦, depois da derrota: "eu (孤) não ouvi 蹇叔 e vos fiz passar vergonha: a culpa é minha" (孤, o "órfão", era como os senhores falavam de si mesmos); {長其孤 @國 吳語}: "criar os órfãos".
+c: {昔周之興，有士二人，處於孤竹，曰伯夷、叔齊 @莊 讓王}: "quando Zhou se ergueu, havia dois homens que moravam em 孤竹: 伯夷 e 叔齊"; {振孤寡 @墨 辭過}: "socorrer os órfãos e as viúvas".
+
+## 負
+a: {何蓑何笠，或負其餱 @詩 小雅 無羊}: "com capa de palha e chapéu, alguns levam nas costas as suas provisões" (os pastores); {螟蛉有子，蜾蠃負之 @詩 小雅 小宛}: "a lagarta tem filhos, e a vespa os leva nas costas".
+b: {臣負羈絏，從君巡於天下 @左 僖公 24}: "eu carreguei as rédeas e as cordas, e segui o senhor por todo o mundo" (no exílio de 重耳); {申亥負王以歸 @國 吳語}: "申亥 levou o rei nas costas para casa" (o rei morto).
+c: {頒白者不負戴於道路矣 @孟 梁惠王上}: "os de cabelos brancos não levarão mais cargas nas costas e na cabeça pelas estradas".
+
+## 孕
+b: {梁嬴孕，過期 @左 僖公 17}: "梁嬴 estava grávida, e o tempo passou (sem dar à luz)"; {鳥獸孕，水蟲成 @國 魯語上}: "quando as aves e os bichos estão prenhes e os bichos da água crescem" (é tempo de proibir as redes).
+c: {其母居伊水之上，孕 @呂 卷十四}: "a mãe (de 伊尹) morava junto ao rio 伊; grávida, (sonhou que um espírito lhe dizia…)".
