@@ -905,3 +905,25 @@ a: {瑟彼玉瓚，黃流在中 @詩 大雅 旱麓}: "brilha a concha de jade, c
 b: {彼其之子，美如玉 @詩 國風 汾沮洳}: "aquela pessoa, bela como o jade".
 c: {夫昔者君子比德於玉焉：温潤而澤，仁也 @禮 聘義}: 孔子: "antigamente, o senhor comparava a virtude ao jade: morno, liso e brilhante, é a bondade" (e segue: cada qualidade do jade é uma virtude); {玉在山而草木潤 @荀 勸學}: "o jade no monte, e as plantas ficam viçosas"; {玉不琢，不成器 @禮 學記}: "jade não lapidado não vira vaso" (a pessoa sem estudo não conhece o caminho).
 d: {家有千金之玉，不知治，猶之貧也 @外傳 卷第2}: "ter em casa um jade de mil peças de ouro e não saber lavrá-lo é o mesmo que ser pobre".
+
+## 簋
+a: {於粲洒埽，陳饋八簋 @詩 小雅 伐木}: "que brilho! regado e varrido, serve-se a comida em oito 簋" (o banquete para os amigos e parentes); {有饛簋飧，有捄棘匕 @詩 小雅 大東}: "o 簋 cheio de comida, a colher de espinheiro curva".
+b: {於我乎，每食四簋，今也每食不飽 @詩 國風 權輿}: "ai de mim! antes, quatro 簋 a cada refeição; agora, a cada refeição, não me sacio".
+c: {朔月少牢，五俎四簋 @禮 玉藻}: "no primeiro dia do mês, a oferenda menor: cinco tábuas de carne, quatro 簋".
+d: {陳簠簋，列樽俎，設籩豆者，祝也 @淮 泰族訓}: "quem arruma os vasos 簠 e 簋, enfileira os 樽 (jarros de vinho) e as tábuas, põe as tigelas, é o oficiante" (compare o 樽酒簋貳 do [[Hex29L4]]).
+
+## 鶴
+a: {鶴鳴于九皐，聲聞于野 @詩 小雅 鶴鳴}: "o grou canta no nono pântano, a voz se ouve no campo" (e na outra estrofe, "se ouve no céu"); {有鶖在梁，有鶴在林 @詩 小雅 白華}: "há um marabu na barragem, há um grou no bosque".
+b: {衛懿公好鶴，鶴有乘軒者 @左 閔公 2}: "o duque 懿 de 衛 gostava de grous: havia grous que andavam de carruagem" (e o povo, chamado para a guerra, disse: "mandem os grous").
+c: {一奏之，有玄鶴二八，道南方來 @韓 十過}: o músico 師曠 toca, "e na primeira vez, dezesseis grous negros vieram do sul" (na segunda se enfileiraram; na terceira, esticaram o pescoço e cantaram, abriram as asas e dançaram).
+d: {故易曰：鳴鶴在陰，其子和之 @淮 泰族訓}: "o frio e o calor seguem os da sua espécie; os sons respondem aos tons: por isso o Yi diz 鳴鶴在陰，其子和之" (o [[Hex61L2]] citado).
+
+## 豚
+b: {士有豚犬之奠，庶人有魚炙之薦 @國 楚語上}: nas regras dos sacrifícios, "o oficial (士) oferece leitão e cão, o povo oferece peixe assado" (o soberano, o boi; o grande oficial, o carneiro; compare o 豚魚 do [[Hex61]]); {陽貨欲見孔子，孔子不見，歸孔子豚 @論 陽貨}: "陽貨 queria ver 孔子; 孔子 não o recebeu, e ele mandou um leitão de presente a 孔子".
+c: {雞豚狗彘之畜，無失其時，七十者可以食肉矣 @孟 梁惠王上}: "galinhas, leitões, cães e porcos criados no tempo certo, e os de setenta anos poderão comer carne"; {魯祝以一豚祭，而求百福於鬼神 @墨 魯問}: "o sacerdote de 魯 sacrifica um leitão e pede cem bênçãos aos espíritos".
+d: {椎牛而祭墓，不如雞豚逮親存也 @外傳 卷第7}: "matar um boi para o sacrifício no túmulo não vale (servir) galinha e leitão enquanto os pais estão vivos".
+
+## 鼠
+a: {風雨攸除，鳥鼠攸去，君子攸芋 @詩 小雅 斯干}: (a casa nova) "dela se afastam o vento e a chuva, dela vão embora os pássaros e os ratos: aqui o senhor se abriga".
+b: {碩鼠碩鼠，食我黍 @詩 國風 碩鼠}: "rato grande, rato grande, que comes o meu milhete!" (outras edições: 無食我黍, "não comas"; os senhores que comem o trabalho do povo; compare a variante 碩鼠 do [[Hex35L4]]); {相鼠有皮，人而無儀 @詩 國風 相鼠}: "olha o rato: tem pele; uma pessoa sem compostura…"; {夫鼠晝伏夜動 @左 襄公 23}: "o rato se esconde de dia e se mexe de noite".
+c: {梧鼠五技而窮 @荀 勸學}: "o rato 梧 tem cinco habilidades e fica sem saída" (a nota da edição diz que 梧鼠 deve ser 鼫鼠; compare o Shuowen, acima, e o [[Hex35L4]]).
