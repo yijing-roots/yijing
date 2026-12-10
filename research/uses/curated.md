@@ -1841,3 +1841,17 @@ b: {伐柯如何？匪斧不克 @詩 國風 伐柯}: "como se corta o cabo do ma
 ## 伐
 a: {伐木丁丁 @詩 小雅 伐木}: "cortam árvores, 'ding, ding'"; {鉦人伐鼓 @詩 小雅 采芑}: "os do gongo batem o tambor".
 b: {坎坎伐檀兮 @詩 國風 伐檀}: "'kan, kan', cortam o sândalo"; {以伐遠揚 @詩 國風 七月}: "para cortar os ramos compridos" (das amoreiras, no mês dos bichos-da-seda); {願無伐善，無施勞 @論 公冶長}: "quero não me gabar do bem que faço, nem alardear o meu esforço" (顏淵).
+
+## 載
+a: {載馳載驅，周爰咨諏 @詩 小雅 皇皇者華}: "corre, galopa, e por toda parte pergunta e se aconselha" (載…載…: "e… e…"); {載寢之牀 @詩 小雅 斯干}: "põem-no a dormir na cama" (o menino recém-nascido).
+b: {既見復關，載笑載言 @詩 國風 氓}: "quando vi 復關, ri e falei"; {公載寶以出 @左 昭公 20}: "o duque pôs os tesouros no carro e saiu".
+c: {夫天无不覆，地无不載 @莊 德充符}: "o céu cobre tudo, a terra carrega tudo"; {水則載舟，水則覆舟 @荀 哀公}: "a água leva o barco, a água vira o barco".
+
+## 舍
+a: {舍矢既鈞 @詩 大雅 行葦}: "soltaram as flechas, todas iguais" (舍, "soltar"); {爾之安行，亦不遑舍 @詩 小雅 何人斯}: "andas devagar, e nem assim tens tempo de parar (para descansar)".
+b: {舍於冀野 @國 晉語五}: "parou (pernoitou) no campo de 冀"; {舍旃舍旃，苟亦無然 @詩 國風 采苓}: "larga isso, larga isso, não é assim".
+c: {源泉混混，不舍晝夜 @孟 離婁下}: "a fonte corre sem parar, não descansa nem de dia nem de noite".
+
+## 拯
+b: {目于眢井而拯之 @左 宣公 12}: "olha no poço seco e tira-o de lá" (a senha combinada para salvar um amigo, num cerco).
+c: {子路拯溺者，其人拜之以牛 @呂 卷十六}: "子路 tirou da água um homem que se afogava, e o homem lhe agradeceu com um boi"; {民以為將拯己於水火之中也 @孟 梁惠王下}: "o povo pensava que ele vinha tirá-lo da água e do fogo".
