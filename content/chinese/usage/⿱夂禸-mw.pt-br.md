@@ -11,11 +11,24 @@ O Manuscrito de Mawangdui escreve o mesmo caractere, com 夂 sobre 禸, em dois 
 [[Zhang Zhenglang]] \[p.22 do PDF, coluna 70上, [[Hex14L1]], após 大有元亨初九无交]
 :::
 
+![Foto colorida](/chinese/pict/⿱夂禸-mw-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.31 do PDF, coluna 70上, no [[Hex14L1]], foto colorida]
+:::
+
 ![Manuscrito](/chinese/pict/⿱夂禸-mw-original-2-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 13上, [[Hex41]], após …有攸往]
 :::
+
+![Foto colorida](/chinese/pict/⿱夂禸-mw-2-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.23 do PDF, coluna 13上, no [[Hex41]], foto colorida]
+:::
+
 
 ## Fatos
 * [[Jicheng III]] imprime o caractere da mesma forma nos dois lugares, e o lê por meio de 䡇: como 害 no [[Hex14L1]] e como 曷 no [[Hex41]]:
@@ -42,6 +55,8 @@ O Manuscrito de Mawangdui escreve o mesmo caractere, com 夂 sobre 禸, em dois 
 * O nome ⿱夂禸 só descreve a forma impressa; não existe no Unicode. O Manuscrito de Xangai não tem nenhum dos dois trechos.
 * O [[Shuowen Jiezi]], na entrada de 它 (a cobra), citada pelo [[CUHK Lexis]]: "上古艸居，患它，故相問無它乎" ("na antiguidade, morava-se no mato e se temiam as cobras; por isso as pessoas se perguntavam: 'nada de cobra?'"). Nos ossos oraculares, "亡它" ("sem cobra") é "sem dano".
 * Segundo o [[CUHK Lexis]], 蚩 é escrito nas tiras de Chu e no selo com 虫 (a cobra) e 之 (que nas formas antigas é um pé) em cima. Não lemos o artigo de 裘錫圭 citado pelo [[Jicheng III]] (《釋「蚩」》).
+
+* Nas fotos coloridas do [[Jicheng I]] (acima; observação nossa, 2026-12-10): nos dois lugares, a parte de cima é um traço inclinado cortado por dois traços horizontais (no [[Hex41]], o de cima mais longo), como na foto de Zhang. Isso serve tanto para 夂 quanto para o 丰 que [[Ding Sixin 2011]] propõe: a foto colorida não resolve.
 
 ### Formas antigas
 Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CUHK Lexis]].

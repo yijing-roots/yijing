@@ -9,6 +9,12 @@ No julgamento do [[Hex06]], no Manuscrito Mawangdui, vê-se:
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 5上, 6º caractere depois do desenho do hexagrama]
 :::
 
+![Foto colorida](/chinese/pict/哀-mw-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.23 do PDF, coluna 5上, foto colorida]
+:::
+
 onde o texto recebido tem 中 em 窒惕中吉 (e o Manuscrito de Xangai também tem 中).
 
 ## Fatos
@@ -31,6 +37,8 @@ onde o texto recebido tem 中 em 窒惕中吉 (e o Manuscrito de Xangai também 
 * O mesmo 哀 aparece no [[Hex14L3]], 小人弗哀, onde o texto recebido tem 小人弗克 ("o homem pequeno não consegue"). Ali o [[Jicheng III]] \[p.35 do PDF] transcreve 哀〈克〉 — "哀, erro por 克" —, ou seja, nesse ponto o próprio Jicheng lê 克, como Shaughnessy e biroco leem no [[Hex06]].
 * E de novo no [[Hex24L6]], 至十年弗哀正, onde o texto recebido tem 至于十年不克征; [[Jicheng III]] \[p.30 do PDF] transcreve outra vez 哀〈克〉.
 
+* Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): a cor separa bem a tinta da seda, mas a foto é muito comprimida, e o interior de 衣 é uma mancha escura de poucos pixels: não se vê se o traço vertical de 中 atravessa a caixa (衷) ou se ali há só uma caixa (哀). Nas duas fotos, um traço fino e escuro desce do meio do caractere até abaixo dele; pode ser a ponta do traço vertical de 中 (o que favoreceria 衷) ou uma dobra da seda: não sabemos dizer. A dúvida continua.
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
@@ -51,7 +59,8 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 克 nos três lugares ([[Hex06]], [[Hex14L3]], [[Hex24L6]]) \[pp.1, 9, 11 do PDF].
-* [[Hou Naifeng 2009]] (pp.58, 61-62): **imprime 衷吉**, não 哀 nem 克. Cita 何琳儀 (2006, 〈帛書《周易》校記〉): 「帛本衷从衣从中，至為明晰」 ("na seda, 衷 tem 衣 e 中, bem claro"), com as formas de 衷 do 文字編 (p.350); o 克 do primeiro 釋文 (《文物》 1984) seria um erro grave. No 案, Hou acrescenta que 李學勤 (《周易溯源》, 2006, p.286) diz o mesmo. No [[Hex14L3]] e no [[Hex24L6]] Hou imprime 克 (p.122, p.195). **A conferir** na foto: 衷 (中 dentro de 衣) ou 哀 (口 dentro de 衣).
+* [[Hou Naifeng 2009]] (pp.58, 61-62): **imprime 衷吉**, não 哀 nem 克. Cita 何琳儀 (2006, 〈帛書《周易》校記〉): 「帛本衷从衣从中，至為明晰」 ("na seda, 衷 tem 衣 e 中, bem claro"), com as formas de 衷 do 文字編 (p.350); o 克 do primeiro 釋文 (《文物》 1984) seria um erro grave. No 案, Hou acrescenta que 李學勤 (《周易溯源》, 2006, p.286) diz o mesmo. No [[Hex14L3]] e no [[Hex24L6]] Hou imprime 克 (p.122, p.195). **A conferir** na foto: 衷 (中 dentro de 衣) ou 哀 (口 dentro de 衣); a foto colorida do [[Jicheng I]] também não resolve (veja acima).
+* [[Li Xueqin 2006]] (p.286; conferido no livro, 2026-12-10), ao comparar com o Manuscrito de Xangai, que tem 中吉 como o texto recebido: "簡本還可糾正帛書本過去釋文的誤處。例如《訟》卦辭，今本『中吉』，簡本全同，而帛書本釋為『克吉』，已有學者指出『克為中之訛』。細看原件照片，帛書這個字其實是『衷』" — "as tiras corrigem erros das transcrições antigas da seda: no julgamento do 訟, onde o texto recebido e as tiras têm 中吉, a seda foi lida 克吉 […]; olhando com atenção as fotos do original, o caractere da seda é na verdade 衷". Ele não diz quais fotos.
 * [[Zhao Jianwei 2000]] (p.21): sobre o [[Hex06]], diz que a seda tem 克 no lugar de 中 (克吉) e que é um erro de cópia: no 說文, a forma antiga (古文) de 克 parece com 中; o 象傳 (中吉，剛來而得中也) tem 中. Não comenta o [[Hex14L3]] nem o [[Hex24L6]].
 * [[Wang Guiyuan 1999]] (pp.123, 199): a tabela põe sob 克 duas formas do 春秋事語 (linhas 80 e 3) que têm o desenho de 哀 (衣 com uma caixa dentro). Segundo o mesmo livro (p.41), o 老子 A e o 春秋事語 foram copiados pelo mesmo escriba, que escreve 哀 quase igual (veja as formas acima). 衷 não aparece na tabela. Isso confirma, em outros textos, o que diz a nota do [[Jicheng III]]: nas sedas de Mawangdui, 克 é muitas vezes escrito com a forma de 哀.
 

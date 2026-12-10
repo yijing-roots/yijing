@@ -9,6 +9,12 @@ No [[Hex01L3]] (夕惕若厲, "à tarde, cauteloso: perigo"), onde o texto receb
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 1上, no [[Hex01L3]], após 九三君子終日鍵＝夕; o caractere seguinte é 若, e depois vêm 𭙿, 无, 咎, ・九四 e o fim da coluna]
 :::
 
+![Foto colorida](/chinese/pict/沂-mw-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.23 do PDF, coluna 1上, no [[Hex01L3]], foto colorida]
+:::
+
 ## Fatos
 * [[Jicheng III]] imprime 沂〈泥〉: pela convenção do livro, "沂, escrito por engano em lugar de 泥" \[p.15 do PDF]:
 
@@ -24,6 +30,8 @@ No [[Hex01L3]] (夕惕若厲, "à tarde, cauteloso: perigo"), onde o texto receb
 * Dois comentários do mesmo rolo de seda, o 二三子問 e o 衷, citam a frase com 沂 (lista de variantes do [[Hex01L3]], segundo [[Wang Huaping 2020]] p.7).
 * O manuscrito de Xangai não tem esta linha (as tiras dos [[Hex01]] a [[Hex03]] se perderam).
 * O [[Shuowen Jiezi]]: "沂：水。出東海費東，西入泗" ("沂: um rio"); "泥：水。出北地郁郅北蠻中" ("泥: um rio"); "惕：敬也" ("惕: respeito, cautela").
+
+* Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): a água à esquerda (três traços) é clara. A parte da direita tem em cima um traço que vira para baixo (como o alto de 尸 ou 尺) e um traço que desce para a esquerda; não se veem os dois traços curtos e separados do alto de 斤. O canto de baixo, à direita, não parece danificado. A foto é comprimida: é uma impressão, não uma leitura certa; ela inclina um pouco para 尺/尼 (泥), não para 斤.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; o [[CUHK Lexis]] não foi consultado (fora do ar).

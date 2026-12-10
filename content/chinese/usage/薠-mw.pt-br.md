@@ -9,6 +9,12 @@ No [[Hex55L3]] (豐其沛, "abundante o seu 沛"), onde o texto recebido tem 沛
 [[Zhang Zhenglang]] \[p.19 do PDF, coluna 41下, no [[Hex55L3]], após 九三豐亓; depois vêm 日中見[[苿-mw]]]
 :::
 
+![Foto colorida](/chinese/pict/薠-mw-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.28 do PDF, coluna 41下, no [[Hex55L3]], foto colorida]
+:::
+
 ## Fatos
 * [[Jicheng III]] imprime 薠(沛), "薠, lido 沛", sem nota \[p.27 do PDF]:
 
@@ -20,6 +26,8 @@ No [[Hex55L3]] (豐其沛, "abundante o seu 沛"), onde o texto recebido tem 沛
 * Na foto (observação nossa): 火 e 頁 se veem bem; o 艹 não aparece separado. No alto há um traço grosso por toda a largura, que pode ser o 艹 achatado desta mão: no [[苿-mw]] da mesma coluna, o 艹 é um traço horizontal com pequenos traços em cima.
 * O [[Shuowen Jiezi]]: "薠：青薠，似莎者。从艸煩聲" ("薠: o 青薠, uma erva parecida com a tiririca (莎)").
 * As outras fontes da mesma frase: Xangai 豐丌芾 (芾, outra planta); o texto recebido 豐其沛; o 經典釋文 registra 旆 ("bandeira") numa outra edição, 芾 no 子夏傳 e 韋 nas edições de 鄭玄 e 干寶 (lista de variantes do [[Hex55L3]], segundo [[Wang Huaping 2020]] p.387). Na pedra de Xiping, esta parte se perdeu.
+
+* Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): como na foto de Zhang, 火 e 頁 se veem bem, com um traço grosso no alto da parte esquerda; não aparece um 艹 separado.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; o [[CUHK Lexis]] não foi consultado (fora do ar).

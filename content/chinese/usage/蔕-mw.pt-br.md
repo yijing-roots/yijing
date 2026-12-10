@@ -8,6 +8,12 @@ No [[Hex23L1]] (e [[Hex23L2]]), onde o texto recebido tem 蔑, no Manuscrito de 
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 12上, no [[Hex23L1]]]
 :::
 
+![Foto colorida](/chinese/pict/蔕-mw-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.23 do PDF, coluna 12上, no [[Hex23L1]], foto colorida]
+:::
+
 ## Fatos
 * [[Jicheng III]] imprime 蔕(幭—蔑) nas duas linhas: o caractere da seda é 蔕 (艹 sobre 帶), lido como 幭, e este como 蔑. Não há nota sobre ele ([[Jicheng III]], p.20 do PDF).
 * **Composição:** ⿱艹帶
@@ -17,6 +23,8 @@ No [[Hex23L1]] (e [[Hex23L2]]), onde o texto recebido tem 蔑, no Manuscrito de 
     * ![Transcrito](/chinese/pict/蔕-mw-earlier-wbg.png)
 * [[Edward - Classic of Changes]] identifica esse caractere como ![Shaughnessy](/chinese/pict/蔕-mw-edward-wbg.png)
 * Nosso mw mostrava 蔑; agora mostra 蔕, a forma do [[Jicheng III]]. Até 2026-12-07, esta página se chamava 蔑-mw.
+
+* Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): o 艹 em cima e, à direita, um traço longo inclinado com gancho (como o de 戈) se veem; embaixo, à esquerda, há traços que podem ser 巾. Logo abaixo do caractere, à direita, a seda está gasta (uma mancha clara), e a parte de baixo, à direita, pode ter-se perdido. Não resolve entre 蔕 e 蔑.
 
 ### Identificação
 O autor do projeto tinha lido a forma ⿰苜戈 (acima) como uma variante do próprio 蔑. À esquerda, três partes: em cima talvez 屮, as sobrancelhas (que nos caracteres modernos viraram 艹); no meio 目 (o olho); embaixo, a parte de baixo do olho, ou da pessoa de 戍. À direita, 戈. Essa leitura combina com o 蔑 dos ossos: a pessoa de olho grande e a alabarda. A forma de [[Edward - Classic of Changes]] também tem 戈 à direita.

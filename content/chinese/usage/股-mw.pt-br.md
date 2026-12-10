@@ -9,6 +9,12 @@ No [[Hex31L5]] (咸其脢, "sente nas costas"), onde o texto recebido tem 脢 ("
 [[Zhang Zhenglang]] \[p.21 do PDF, coluna 61下, no [[Hex31L5]], após 九五欽亓]
 :::
 
+![Foto colorida](/chinese/pict/股-mw-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.30 do PDF, coluna 61下, no [[Hex31L5]], foto colorida]
+:::
+
 ## Fatos
 * [[Jicheng III]] imprime 股〈脢〉 ("股, erro por 脢"):
 
@@ -23,6 +29,8 @@ No [[Hex31L5]] (咸其脢, "sente nas costas"), onde o texto recebido tem 脢 ("
 * **Comparação com a foto** (nossa, 2026-12-08): na seda, a parte da direita tem em cima um traço fechado com gancho (como 卩), e embaixo 又. É a forma da direita de 服 (𠬝: 卩 sobre 又), e não a de 殳 (几, duas pernas, sobre 又). O 服 certo do [[Hex13L3]] (服容, onde o texto recebido tem 伏戎), na mesma seda, é quase igual:
 
   ![o 服 do Hex13L3](/chinese/pict/股-mw-fu-hex13-wbg.png) — [[Zhang Zhenglang]] \[p.14 do PDF, coluna 7上, no [[Hex13L3]]]
+
+* Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): a parte da direita tem o mesmo desenho que na foto de Zhang (em cima uma forma fechada, com um traço longo à esquerda; embaixo 又). A compressão da foto não deixa ver se o alto é o 几 de 殳 ou o 卩 de 服: não resolve.
 
 **A conferir:** a forma da seda parece ser 服, e não 股 (veja a comparação acima e as formas Han abaixo). A transcrição mantém por enquanto o 股 dos editores.
 

@@ -9,6 +9,12 @@ No [[Hex45L6]], onde o texto recebido tem 齎咨涕洟 (涕 "lágrimas", 洟 "mu
 [[Zhang Zhenglang]] \[p.20 do PDF, coluna 60上, no [[Hex45L6]], após 涕]
 :::
 
+![Foto colorida](/chinese/pict/洎-mw-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.29 do PDF, coluna 60上, no [[Hex45L6]], foto colorida]
+:::
+
 ## Fatos
 * [[Jicheng III]] imprime ⿰氵旨 (氵 ao lado de 旨):
 
@@ -29,6 +35,8 @@ No [[Hex45L6]], onde o texto recebido tem 齎咨涕洟 (涕 "lágrimas", 洟 "mu
 ::: figcaption
 [[Zhang Zhenglang]] \[p.20 do PDF, coluna 60上]
 :::
+
+* Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): a parte da direita é uma caixa com dois traços dentro e só um traço curto em cima, sem o 匕 separado de 旨. Combina com 自 (洎), como na foto de Zhang.
 
 ### Formas antigas
 * 洎 na escrita clerical (隸書) dos Han do Oeste (202 AEC - 9 EC), na evolução do caractere do Dong Chinese (dong-chinese.com; captura de tela do usuário, 2026-12-09): ![escrita clerical](/chinese/pict/hist/洎-dong-clerical-wbg.png) — o site não diz de qual texto vem a forma. Os três traços de 氵 e, à direita, 自 com um só traço curto em cima: o mesmo desenho da seda (observação do usuário; comparamos lado a lado e concordamos).

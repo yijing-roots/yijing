@@ -11,11 +11,24 @@ O Manuscrito de Mawangdui escreve 𢷺 (扌, a mão, ao lado de 賣) em dois lug
 [[Zhang Zhenglang]], no [[Hex04]]
 :::
 
+![Foto colorida](/chinese/pict/𢷺-mw-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.23 do PDF, coluna 15上, no [[Hex04]], foto colorida]
+:::
+
 ![Manuscrito](/chinese/pict/𢷺-mw-original-2-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.20 do PDF, coluna 62上, no [[Hex47L1]], após 三歲不]
 :::
+
+![Foto colorida](/chinese/pict/𢷺-mw-2-color.png)
+
+::: figcaption
+[[Jicheng I]] \[p.29 do PDF, coluna 62上, no [[Hex47L1]], foto colorida]
+:::
+
 
 ## Fatos
 * [[Jicheng III]] imprime 𢷺 nos dois lugares. No [[Hex04]], 𢷺＝ (com o sinal de repetição), lido 𢷺𢷺, isto é, 瀆，瀆 ([[Jicheng III]], p.20 do PDF); no [[Hex47L1]], lido 覿 ([[Jicheng III]], p.33 do PDF):
@@ -38,6 +51,8 @@ O Manuscrito de Mawangdui escreve 𢷺 (扌, a mão, ao lado de 賣) em dois lug
 * Nas pedras de Han (熹平石經, 175-183 EC), o [[Hex47L1]] tem 覿, como o texto recebido: 羅振玉 escreve a linha como 入于幽谷三歲不覿 (《漢熹平石經殘字集錄》, p.17 do arquivo, primeira coluna).
 * 𢷺 existe no Unicode (U+22DFA), mas nenhuma das fontes que usamos o desenha.
 * (Correção) Esta página chamava-se antes 擯-mw: a forma impressa pelo Jicheng é 𢷺, e não 擯.
+
+* Nas fotos coloridas do [[Jicheng I]] (acima; observação nossa, 2026-12-10): no [[Hex04]], o lado esquerdo tem um traço horizontal que atravessa o vertical (扌), como na foto de Zhang. No [[Hex47L1]], os traços curtos ficam todos à esquerda do vertical, sem atravessá-lo: parece 彳 (ou 亻), não 扌. A foto colorida é muito comprimida, mas a diferença entre os dois lugares se vê nas duas fotos.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; para esses, a segunda referência é o [[Shuowen Jiezi]] e o [[Duanzhu Shuowen]] (veja acima).
@@ -62,7 +77,7 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; par
 
   ![Liao Mingchun](/chinese/pict/𢷺-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.10 do PDF]
 
-  Na foto da seda do [[Hex47L1]] (acima), o lado esquerdo também parece 彳: dois traços curtos inclinados e um vertical (nossa observação, 2026-12-08). **A conferir:** 扌 ou 彳 no [[Hex47L1]].
+  Na foto da seda do [[Hex47L1]] (acima), o lado esquerdo também parece 彳: dois traços curtos inclinados e um vertical (nossa observação, 2026-12-08). **A conferir:** 扌 ou 彳 no [[Hex47L1]]. As fotos coloridas do [[Jicheng I]] (2026-12-10) também mostram 彳 (veja em Fatos); falta decidir se a transcrição muda.
 * [[Hou Naifeng 2009]] (pp.29, 31, 374): transcreve ⿰扌賣 no [[Hex04]] e (na impressão pequena, aparentemente a mesma forma) no [[Hex47L1]]. No 案 do [[Hex04]] só observa que o 繆和 da seda escreve 讀 no lugar de 瀆.
 * [[Zhao Jianwei 2000]] não comenta a forma: no [[Hex04]] (pp.15-16) trata só do 瀆 do texto recebido (repetir a consulta é profanar); no [[Hex47L1]] (p.96) diz apenas que a seda usa caracteres emprestados (借字) para 臀, 幽谷 e 覿, sem dizer quais, e que tem 凶 depois deles.
 * [[Wang Guiyuan 1999]] (pp.71-72): nas sedas, 亻 e 彳 "se trocam com frequência", por serem parecidos (exemplos do 老子 A e do 戰國縱橫家書). O livro não fala de 扌 e 彳. As formas de 彳 e 扌 estão nas pp.131 e 262 (veja as formas acima).
