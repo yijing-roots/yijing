@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       初六，咸其拇。
     mw: 初六欽亓栂乚
-    sh: 初六欽丌拇
+    sh: 初六欽丌[[unk-拇-sh]]
 variants:
   - s: jj
     r: "拇"

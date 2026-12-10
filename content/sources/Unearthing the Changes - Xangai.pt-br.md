@@ -432,8 +432,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 鄉 → 卿
 * [[Hex31L1]]
     * Shaughnessy: 初六欽其拇
-    * Nosso: 初六欽丌拇
-    * Diferenças: 其 → 丌
+    * Nosso: 初六欽丌[[unk-拇-sh]]
+    * Diferenças: 其拇 → 丌[[unk-拇-sh]]
 * [[Hex31L2]]
     * Shaughnessy: 六二欽其[[⿱癶月-sh]]凶處吉
     * Nosso: 六二欽丌[[⿱癶月-sh]]凶凥吉
@@ -448,8 +448,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 憧… → 僮
 * [[Hex31L5]]
     * Shaughnessy: 九五欽其拇亡𢘓
-    * Nosso: 九五欽丌拇亡[[𢘓-sh]]
-    * Diferenças: 其 → 丌
+    * Nosso: 九五欽丌[[unk-拇-sh]]亡[[𢘓-sh]]
+    * Diferenças: 其拇 → 丌[[unk-拇-sh]]
 * [[Hex31L6]]
     * Shaughnessy: 上六欽[[⿰父頁-sh]]夹䏦[[sh-outer-black]]
     * Nosso: 上六欽[[⿰父頁-sh]]夾䏦[[sh-outer-black]]
@@ -619,8 +619,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex40L4]]
     * Shaughnessy: 九四繲其拇
-    * Nosso: 九四繲丌拇…
-    * Diferenças: 其 → 丌; — → …
+    * Nosso: 九四繲丌[[unk-拇-sh]]…
+    * Diferenças: 其拇 → 丌[[unk-拇-sh]]…
 
 ## [[Hex43]]
 
@@ -961,8 +961,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 未淒 → …
 * [[Hex64L1]]
     * Shaughnessy: …閵
-    * Nosso: …閵
-    * Sem diferenças.
+    * Nosso: …[[unk-吝-sh]]
+    * Diferenças: 閵 → [[unk-吝-sh]]
 * [[Hex64L2]]
     * Shaughnessy: 九二[[unk-曳-sh]]其輪貞吉𥝢涉大川
     * Nosso: 九二[[unk-曳-sh]]丌輪貞吉[[𥝢-sh]]涉大川
