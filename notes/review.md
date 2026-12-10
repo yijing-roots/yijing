@@ -50,6 +50,13 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex48L2 (sh): 隹-sh (changed from the editors' 佳 on 2026-12-10, see Pending review): the photo is small and its left side faded; confirm there is no separate 亻.
 
 ## Pending review by the user
+* (2026-12-10) Usage pages and the last image words (branch ws/images5): usage pages 快-mw (Hex54L5), 唯-mw (Hex48L2), 䔞-sh (Hex47L6), 隹-sh extended; character pages 桷 樽 鼫 斗 蔀. Photos checked: 快 and the first 袂 of Hex54L5 on the 2009 Hunan photo (col. 37下) and on Zhang Zhenglang; 唯 on both (col. 29下); 䔞 on the Shanghai strip 43 (p.59). CUHK was down again: no CUHK references.
+    * 快-mw: clear on both photos (忄, not 衤); a crack in the silk runs under it. The mwhn.py column keys 37上 and 38上 point to the same column on p.18 (38上 is about x=0.597 of the page): worth fixing in mwhn_cols.json.
+    * 唯-mw: Wang Huaping 2020 (p.338) and 何琳儀/李零 think the received 甕 is an error for 唯; 丁四新 (p.300-301) reads 唯 and Shanghai 佳/隹 as 甕, and says the Shanghai form "comes from a shortened 雝" (從雝省), close to our hypothesis on 甕.
+    * 䔞-sh: the 集韻 quote in the editors' note (䔞，《博雅》：始也，一曰艸孚甲出也) was read on a small, skewed page image; the "艸孚甲出" wording to check.
+    * 桷: Mawangdui has two characters, 寇㱿, for 桷 (Hex53L4); not checked on the photo; a candidate for a usage page.
+    * 鼫: Mawangdui 炙鼠 (Hex35L4), not checked on the photo; 蔀: Mawangdui 剖, Shanghai 坿 (Hex55L4, L6), not checked on the photos.
+    * (interpretação nossa) on the pages: 快 as "alegre" (if not only the sound); 桷 as a flat perch for the web-footed goose; 斗 at midday as perhaps an eclipse; 䔞 as "the rope" among plant (葛), cloth (褐) and rope.
 * (2026-12-10) Character pages, image words round 4 (branch ws/images4): 茹 袂 苞 稊 枯 華 瓶 甕 繘 株 葛 藟 紱 蒺 蔾 牿 豶 沙 棘 圭 帶 茀 豹 簪 莧. Quotes checked with `apply.py --check`; 說文/爾雅/釋名 from dictlook.py; old commentators from oldcomm.py and the 經典釋文 text. CUHK was down: no CUHK references on these pages. To check:
     * **De memória:** 紱: that 巿 (赤巿, 朱巿) is one of the investiture gifts listed in Western Zhou bronzes (the 小學堂 has 63 bronze forms of 巿, which supports it, but we did not read the inscriptions); 沙: 彤沙 as an ornament of a weapon in the same gift lists; 莧: the reading of 莧陸 as 萈 "the mountain goat" leaping (attributed vaguely to Qing scholars; source not found).
     * 瓶: two 信陽 slip forms that the 小學堂 files under 缾 seem to have 土 instead of 缶 (= 垪, the Mawangdui form); our observation on small images.
