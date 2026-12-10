@@ -831,3 +831,7 @@ c: {出乎爾者，反乎爾者也 @孟 梁惠王下}: 曾子: "o que sai de ti 
 a: {韓侯入覲，以其介圭，入覲于王 @詩 大雅 韓奕}: "o senhor de 韓 entra para a audiência, com a sua grande tábua de jade (介圭), entra para ver o rei"; {出則銜恤，入則靡至 @詩 小雅 蓼莪}: o órfão: "ao sair, levo a tristeza; ao entrar, não há a quem chegar".
 b: {三年而治兵，入而振旅 @左 隱公 5}: "a cada três anos treina-se a tropa; ao entrar (voltar), reagrupa-se" (o 爾雅 diz o mesmo; veja [[出]]).
 c: {禹八年於外，三過其門而不入 @孟 滕文公上}: 禹, ocupado com as águas, "ficou oito anos fora, passou três vezes pela sua porta e não entrou".
+
+## 巳
+a: {越三日丁巳，用牲于郊，牛二 @書 召誥}: o dia 丁巳, na contagem do ciclo (o 4º dos dez e o 6º dos doze); {已！予惟小子，若涉淵水 @書 大誥}: a exclamação do começo da fala, escrita 已 no texto que temos (como o 巳 do 大盂鼎): "Ah! eu, pequeno, sou como quem atravessa águas profundas".
+b: {冬，十有一月，己巳，朔，宋公及楚人戰于泓 @左 僖公 22}: o dia 己巳.
