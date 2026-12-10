@@ -659,7 +659,7 @@ c: {望于山川，徧于羣神 @書 堯典}: 望, o sacrifício "olhando de lon
 
 ## 後
 a: {允文文王，克開厥後 @詩 周頌 武}: "o rei 文, verdadeiramente culto, abriu o caminho para os que vieram depois" (os descendentes); {予曰有先後 @詩 大雅 緜}: "eu (o rei) tenho os que vão na frente e os que vão atrás" (os auxiliares); {老馬反為駒，不顧其後 @詩 小雅 角弓}: "o cavalo velho se faz de potro, sem pensar no depois".
-b: {江有汜，子歸，不我以，不我以，其後也悔 @詩 國風 江有汜}: "ela vai casar e não me leva: depois vai se arrepender" (o "depois" de um 悔, como no Zhouyi).
+b: {江有汜，之子歸，不我以，不我以，其後也悔 @詩 國風 江有汜}: "ela vai casar e não me leva: depois vai se arrepender" (o "depois" de um 悔, como no Zhouyi).
 c: {不孝有三，無後爲大 @孟 離婁上}: 無後, "não ter descendência", a maior falta para com os pais.
 d: {入先者，勇也；出後者，義也 @淮 道應訓}: "entrar primeiro é coragem, sair por último é justiça" (as virtudes do ladrão 蹠, em tom de ironia).
 
@@ -1122,3 +1122,114 @@ c: {《詩》云：「我龜既厭，不我告猶。」 @禮 緇衣}: o mesmo ve
 
 ## 百
 a: {昔先王受命，有如召公，日辟國百里，今也日蹙國百里 @詩 大雅 召旻}: "outrora, (com ministros) como o duque de 召, o país crescia cem 里 por dia; hoje encolhe cem 里 por dia"; {羣黎百姓，徧為爾德 @詩 小雅 天保}: 百姓, "as cem famílias", todo o povo.
+## 禽
+b: {男則玉、帛、禽、鳥，以章物也 @國 魯語上}: os presentes de visita: "os homens (levam) jade, seda, caça, aves, para mostrar a sua posição".
+c: {終日而不獲一禽 @孟 滕文公下}: "o dia inteiro sem apanhar uma só presa" (o cocheiro que conduzia segundo as regras; quando as quebrou, apanharam dez); {草木暢茂，禽獸繁殖 @孟 滕文公上}: "as plantas viçosas, os bichos se multiplicando" (o mundo antes de 禹); {執禽者左首 @禮 曲禮上}: "quem leva uma ave (de presente) segura a cabeça para a esquerda".
+d: {去禽獸害稼穡者，故以田言之 @說苑 卷19}: por que a caçada se chama 田 ("campo")? "Para tirar os bichos que fazem mal à plantação: por isso se diz com 田" (compare o 田有禽 do [[Hex07L5]]).
+
+## 床
+* Os textos antigos escrevem 牀 (com 爿) e 床 (com 广), conforme a edição; as duas formas são a mesma palavra.
+a: {或息偃在牀 @詩 小雅 北山}: "uns descansam deitados na cama" (e outros não param na estrada); {乃生男子，載寢之牀 @詩 小雅 斯干}: "nasce um menino: deitam-no na cama" (um sonho de bom agouro para a casa).
+b: {十月蟋蟀入我牀下 @詩 國風 七月}: "no décimo mês, o grilo entra debaixo da minha cama" (o frio que chega; compare o 床下 do [[Hex57L2]] e do [[Hex57L6]]); {床笫之言不踰閾 @左 襄公 27}: "as palavras da cama e da esteira não passam da soleira".
+c: {象往入舜宮，舜在床琴 @孟 萬章上}: 象 entra na casa de 舜 e o encontra "na cama, tocando a cítara".
+d: {匡床蒻席，非不寧也 @淮 主術訓}: "a cama quadrada e a esteira de junco não deixam de ser confortáveis" (mas o soberano sábio não descansa enquanto o povo sofre na fronteira).
+
+## 雉
+a: {雉之朝雊，尚求其雌 @詩 小雅 小弁}: "o faisão canta de manhã, ainda procurando a fêmea".
+b: {雄雉于飛，泄泄其羽 @詩 國風 雄雉}: "o faisão macho voa, batendo as asas devagar" (a mulher que pensa no marido longe); {有兔爰爰，雉離于羅 @詩 國風 兔爰}: "a lebre anda solta, o faisão cai na rede"; {山梁雌雉，時哉時哉 @論 鄉黨}: "a fêmea do faisão na ponte da montanha: que bom momento, que bom momento!" (palavras de 孔子; o pássaro levanta voo e pousa no tempo certo).
+c: {高宗肜日，越有雊雉 @書 高宗肜日}: "no dia do sacrifício 肜 de 高宗 (o rei 武丁), apareceu um faisão cantando" (o sinal que leva o ministro 祖己 a aconselhar o rei); {士執雉 @周禮 春官宗伯}: nas visitas, "o oficial (士) leva um faisão" (cada posição leva o seu presente).
+d: {有雉登鼎耳雊，武丁懼 @史 卷28}: "um faisão subiu na asa do caldeirão e cantou: 武丁 teve medo" (a mesma história do Shujing; compare o [[Hex50L3]], 鼎耳 e 雉膏).
+
+## 羽
+a: {鳳皇于飛，翽翽其羽 @詩 大雅 卷阿}: "a fênix voa, as asas zunindo"; {設業設虡，崇牙樹羽 @詩 周頌 有瞽}: na música do templo dos ancestrais, "armam as traves e os suportes (dos sinos e tambores), com os dentes altos e as penas espetadas" (as penas como enfeite do rito).
+b: {倉庚于飛，熠燿其羽 @詩 國風 東山}: "o papa-figos voa, as penas brilhando"; {蜉蝣之羽，衣裳楚楚 @詩 國風 蜉蝣}: "as asas do efêmero: as roupas bem-postas" (a beleza que dura um dia).
+c: {龠師：掌教國子舞羽吹龠 @周禮 春官宗伯}: o mestre da flauta "ensina os filhos da nobreza a dançar com as penas e a tocar a flauta 龠"; {白羽之白也，猶白雪之白 @孟 告子上}: "o branco da pena branca é como o branco da neve branca?".
+d: {皇十紀而鴻漸兮，有羽儀於上京 @漢 卷100上}: 班固, no capítulo sobre os seus antepassados: "como o ganso que avança, teve penas de rito (羽儀) na capital" (as palavras do [[Hex53L6]]).
+
+## 足
+a: {鹿斯之奔，維足伎伎 @詩 小雅 小弁}: "o cervo corre, os pés ligeiros"; {既霑既足，生我百穀 @詩 小雅 信南山}: "(a chuva) molhou, foi bastante: nascem os nossos cem grãos" (足, "o bastante", o outro sentido).
+b: {目以處義，足以步目 @國 周語下}: "os olhos para pôr (o corpo) no que é certo, os pés para andar por onde os olhos olham"; {室家不足 @詩 國風 行露}: "não é bastante para fazer uma casa (um casamento)".
+c: {譬之猶鼎之有足也，去一焉則必不立矣 @管 第18篇大匡}: "(nós três) somos como os pés do caldeirão: tirando um, ele não fica em pé"; {不知足而為屨，我知其不為蕢也 @孟 告子上}: "quem faz sandálias sem conhecer o pé, sei que não vai fazer um cesto" (os pés de todos se parecem).
+d: {其在易曰：「鼎折足，覆公餗。」夫鼎折足者，任非其人也 @繁露 卷3}: o [[Hex50L4]] citado: "o caldeirão que quebra o pé é confiar o cargo a quem não é a pessoa certa".
+
+## 股
+a: {赤芾在股，邪幅在下 @詩 小雅 采菽}: "o avental vermelho sobre as coxas, as perneiras embaixo" (os senhores que chegam à corte); {妹土嗣爾股肱，純其藝黍稷 @書 酒誥}: "gente da terra de 妹, continuai com as vossas coxas e braços (o vosso trabalho), plantai com cuidado o milhete".
+b: {五月斯螽動股，六月莎雞振羽 @詩 國風 七月}: "no quinto mês o gafanhoto mexe as coxas (e canta), no sexto o grilo sacode as asas".
+c: {股肱喜哉，元首起哉 @書 皐陶謨}: a canção: "os braços e as pernas se alegram, a cabeça se levanta" (os ministros e o soberano); {腓大於股，難以趣走 @韓 揚權}: "se a barriga da perna for maior que a coxa, é difícil correr" (compare o 腓 e o 股 do [[Hex31]]).
+d: {以股肱周室，輔翼成王 @淮 要略}: 周公 "foi as pernas e os braços da casa de Zhou, e as asas do rei 成".
+
+## 拇
+b: {有首領股肱，至于手拇毛脈 @國 楚語上}: (a cidade é como um corpo) "tem cabeça e pescoço, coxas e braços, até os polegares, os pelos e as veias".
+c: {駢拇枝指，出乎性哉，而侈於德 @莊 駢拇}: "o dedão grudado (ao dedo do lado) e o dedo a mais vêm da natureza, mas são mais do que é preciso" (o capítulo começa com 拇).
+
+## 木
+a: {伐木丁丁，鳥鳴嚶嚶。出自幽谷，遷于喬木 @詩 小雅 伐木}: "cortam árvores, toc-toc; os pássaros cantam, ying-ying: saem do vale escuro e passam para as árvores altas" (compare o [[Hex47L1]]); {溫溫恭人，如集于木 @詩 小雅 小宛}: "a pessoa gentil e respeitosa é como (um pássaro) pousado na árvore" (com cuidado; compare o [[Hex53L4]]).
+b: {山有木，工則度之 @左 隱公 11}: um ditado de Zhou: "o monte tem árvores, o carpinteiro as mede".
+c: {牛山之木嘗美矣 @孟 告子上}: "as árvores do monte 牛 já foram belas" (cortadas sem parar, o monte ficou nu; assim a bondade da pessoa); {田中有株，兔走觸株 @韓 五蠹}: "no campo havia um toco; uma lebre correu, bateu no toco" (e o lavrador ficou esperando outra; o 株 do [[Hex47L1]]).
+d: {水生木，木生火 @淮 天文訓}: as cinco fases: "a água gera a madeira, a madeira gera o fogo".
+
+## 石
+a: {節彼南山，維石巖巖 @詩 小雅 節南山}: "alta é a montanha do sul, as pedras empilhadas"; {有扁斯石，履之卑兮 @詩 小雅 白華}: "há uma pedra chata: quem pisa nela fica baixo"; {它山之石，可以攻玉 @詩 小雅 鶴鳴}: "a pedra de outro monte serve para lavrar o jade".
+b: {木石之怪曰夔、蝄蜽 @國 魯語下}: 孔子: "os seres estranhos da madeira e da pedra se chamam 夔 e 蝄蜽".
+c: {以其所書於竹帛，鏤於金石 @墨 兼愛下}: "pelo que escreveram no bambu e na seda e gravaram no bronze e na pedra" (para passar aos descendentes).
+d: {易曰：介如石，不終日，貞吉 @白 卷四}: o [[Hex16L2]] citado com 如 ("como a pedra"), junto da frase do Lunyu em que 孔子 parte quando o senhor não vem à corte por três dias (o 不終日: não esperar o dia acabar).
+
+## 楊
+a: {昔我往矣，楊柳依依 @詩 小雅 采薇}: "quando eu parti, os salgueiros balançavam" (e na volta caía a neve); {汎汎楊舟，載沈載浮 @詩 小雅 菁菁者莪}: "flutua o barco de choupo, ora afunda, ora boia".
+b: {東門之楊，其葉牂牂 @詩 國風 東門之楊}: "o choupo da porta do leste, as folhas espessas" (o encontro marcado ao entardecer); {阪有桑，隰有楊 @詩 國風 車鄰}: "na encosta, as amoreiras; na baixada úmida, os choupos".
+c: {今夫楊，橫樹之則生，倒樹之則生，折而樹之又生 @策 魏 二}: "o choupo: plantado deitado, brota; plantado de cabeça para baixo, brota; quebrado e plantado, brota de novo" (mas se um só o arranca, não cresce).
+d: {京房易傳曰：枯楊生稊，枯木復生，人君亡子 @漢 卷27}: o [[Hex28L2]] lido como presságio: "a árvore seca que volta a brotar: o soberano não tem filho" (registrado entre os prodígios).
+
+## 衣
+a: {載衣之裳，載弄之璋 @詩 小雅 斯干}: (nasce um menino) "vestem-no com a saia, dão-lhe um cetro de jade para brincar" (衣, "vestir"); {絲衣其紑 @詩 周頌 絲衣}: "a roupa de seda, clara" (no sacrifício).
+b: {無衣無褐，何以卒歲 @詩 國風 七月}: "sem roupa, sem manta de lã: como passar o fim do ano?"; {衣敝縕袍，與衣狐貉者立，而不恥者，其由也與 @論 子罕}: "vestido com uma túnica gasta, recheada de fios velhos, de pé ao lado de quem veste pele de raposa, sem vergonha: esse é 由 (子路)".
+c: {五畝之宅，樹之以桑，五十者可以衣帛矣 @孟 梁惠王上}: "numa casa de cinco 畝, plantem amoreiras, e os de cinquenta anos poderão vestir seda".
+d: {貧困饑寒，衣敝，履不完 @史 卷126}: o letrado 東郭 esperando o chamado da corte, "pobre, com fome e frio, a roupa gasta, os sapatos furados".
+
+## 玉
+a: {瑟彼玉瓚，黃流在中 @詩 大雅 旱麓}: "brilha a concha de jade, com o licor amarelo dentro" (o vinho do sacrifício); {生芻一束，其人如玉 @詩 小雅 白駒}: "um feixe de capim fresco (para o cavalo): aquela pessoa é como jade".
+b: {彼其之子，美如玉 @詩 國風 汾沮洳}: "aquela pessoa, bela como o jade".
+c: {夫昔者君子比德於玉焉：温潤而澤，仁也 @禮 聘義}: 孔子: "antigamente, o senhor comparava a virtude ao jade: morno, liso e brilhante, é a bondade" (e segue: cada qualidade do jade é uma virtude); {玉在山而草木潤 @荀 勸學}: "o jade no monte, e as plantas ficam viçosas"; {玉不琢，不成器 @禮 學記}: "jade não lapidado não vira vaso" (a pessoa sem estudo não conhece o caminho).
+d: {家有千金之玉，不知治，猶之貧也 @外傳 卷第2}: "ter em casa um jade de mil peças de ouro e não saber lavrá-lo é o mesmo que ser pobre".
+
+## 簋
+a: {於粲洒埽，陳饋八簋 @詩 小雅 伐木}: "que brilho! regado e varrido, serve-se a comida em oito 簋" (o banquete para os amigos e parentes); {有饛簋飧，有捄棘匕 @詩 小雅 大東}: "o 簋 cheio de comida, a colher de espinheiro curva".
+b: {於我乎，每食四簋，今也每食不飽 @詩 國風 權輿}: "ai de mim! antes, quatro 簋 a cada refeição; agora, a cada refeição, não me sacio".
+c: {朔月少牢，五俎四簋 @禮 玉藻}: "no primeiro dia do mês, a oferenda menor: cinco tábuas de carne, quatro 簋".
+d: {陳簠簋，列樽俎，設籩豆者，祝也 @淮 泰族訓}: "quem arruma os vasos 簠 e 簋, enfileira os 樽 (jarros de vinho) e as tábuas, põe as tigelas, é o oficiante" (compare o 樽酒簋貳 do [[Hex29L4]]).
+
+## 鶴
+a: {鶴鳴于九皐，聲聞于野 @詩 小雅 鶴鳴}: "o grou canta no nono pântano, a voz se ouve no campo" (e na outra estrofe, "se ouve no céu"); {有鶖在梁，有鶴在林 @詩 小雅 白華}: "há um marabu na barragem, há um grou no bosque".
+b: {衛懿公好鶴，鶴有乘軒者 @左 閔公 2}: "o duque 懿 de 衛 gostava de grous: havia grous que andavam de carruagem" (e o povo, chamado para a guerra, disse: "mandem os grous").
+c: {一奏之，有玄鶴二八，道南方來 @韓 十過}: o músico 師曠 toca, "e na primeira vez, dezesseis grous negros vieram do sul" (na segunda se enfileiraram; na terceira, esticaram o pescoço e cantaram, abriram as asas e dançaram).
+d: {故易曰：鳴鶴在陰，其子和之 @淮 泰族訓}: "o frio e o calor seguem os da sua espécie; os sons respondem aos tons: por isso o Yi diz 鳴鶴在陰，其子和之" (o [[Hex61L2]] citado).
+
+## 豚
+b: {士有豚犬之奠，庶人有魚炙之薦 @國 楚語上}: nas regras dos sacrifícios, "o oficial (士) oferece leitão e cão, o povo oferece peixe assado" (o soberano, o boi; o grande oficial, o carneiro; compare o 豚魚 do [[Hex61]]); {陽貨欲見孔子，孔子不見，歸孔子豚 @論 陽貨}: "陽貨 queria ver 孔子; 孔子 não o recebeu, e ele mandou um leitão de presente a 孔子".
+c: {雞豚狗彘之畜，無失其時，七十者可以食肉矣 @孟 梁惠王上}: "galinhas, leitões, cães e porcos criados no tempo certo, e os de setenta anos poderão comer carne"; {魯祝以一豚祭，而求百福於鬼神 @墨 魯問}: "o sacerdote de 魯 sacrifica um leitão e pede cem bênçãos aos espíritos".
+d: {椎牛而祭墓，不如雞豚逮親存也 @外傳 卷第7}: "matar um boi para o sacrifício no túmulo não vale (servir) galinha e leitão enquanto os pais estão vivos".
+
+## 鼠
+a: {風雨攸除，鳥鼠攸去，君子攸芋 @詩 小雅 斯干}: (a casa nova) "dela se afastam o vento e a chuva, dela vão embora os pássaros e os ratos: aqui o senhor se abriga".
+b: {碩鼠碩鼠，無食我黍 @詩 國風 碩鼠}: "rato grande, rato grande, que comes o meu milhete!" (outras edições: 無食我黍, "não comas"; os senhores que comem o trabalho do povo; compare a variante 碩鼠 do [[Hex35L4]]); {相鼠有皮，人而無儀 @詩 國風 相鼠}: "olha o rato: tem pele; uma pessoa sem compostura…"; {夫鼠晝伏夜動 @左 襄公 23}: "o rato se esconde de dia e se mexe de noite".
+c: {梧鼠五技而窮 @荀 勸學}: "o rato 梧 tem cinco habilidades e fica sem saída" (a nota da edição diz que 梧鼠 deve ser 鼫鼠; compare o Shuowen, acima, e o [[Hex35L4]]).
+
+## 目
+a: {有靦面目，視人罔極 @詩 小雅 何人斯}: "tens rosto e olhos (como gente), mas o teu olhar sobre os outros não tem fundo".
+b: {巧笑倩兮，美目盼兮 @詩 國風 碩人}: "o sorriso gracioso, as covinhas; os olhos belos, o branco e o preto bem nítidos"; {夫耳目，心之樞機也 @國 周語下}: "os ouvidos e os olhos são os eixos do coração".
+c: {耳目之官不思，而蔽於物 @孟 告子上}: "os órgãos do ouvido e do olho não pensam, e as coisas os encobrem" (o coração é que pensa); {古之人目短於自見，故以鏡觀面 @韓 觀行}: "os antigos: o olho não alcança ver a si mesmo, por isso olhavam o rosto no espelho".
+
+## 口
+a: {誕實匍匐，克岐克嶷，以就口食 @詩 大雅 生民}: o menino 后稷 "engatinhava, e já sabia se firmar e se levantar, para buscar a comida da boca" (compare o 自求口實 do [[Hex27]]); {好言自口，莠言自口 @詩 小雅 正月}: "as palavras boas saem da boca, as palavras ruins saem da boca".
+b: {防民之口，甚於防川 @國 周語上}: "represar a boca do povo é pior do que represar um rio"; {若不恤其患，而以為口實 @左 襄公 22}: "se não cuidar dos males (do país pequeno) e fizer disso 口實 (o assunto da boca, o pretexto)…".
+c: {臣君者，豈為其口實 @晏 卷五}: 晏子: "quem serve o senhor, é para o 口實 (o sustento da boca)?".
+d: {貨財曰賻，水被曰襚，口實曰唅 @說苑 卷19}: nos presentes para os mortos, "o que se põe na boca (口實) se chama 唅".
+
+## 輪
+b: {坎坎伐輪兮，寘之河之漘兮 @詩 國風 伐檀}: "toc, toc, corta-se madeira para as rodas, e põe-se na beira do rio".
+c: {今輪人以規，匠人以矩 @墨 天志下}: "o fazedor de rodas usa o compasso, o carpinteiro, o esquadro"; {桓公讀書於堂上，輪扁斲輪於堂下 @莊 天道}: "o duque 桓 lia no salão; o fazedor de rodas 扁 lavrava uma roda embaixo" (e lhe diz que o livro é só o resto dos sábios: o jeito de fazer a roda não se põe em palavras).
+d: {輪轉而無窮，象日月之運行 @淮 兵略訓}: "a roda gira sem fim, como o caminho do sol e da lua" (o que acaba e recomeça).
+
+## 弧
+b: {歸妹睽孤，寇張之弧 @左 僖公 15}: o duque 獻 de 晉 consulta o Yi sobre o casamento da filha 伯姬 com 秦 e obtém 歸妹 que muda para 睽 ([[Hex54]] → [[Hex38]]); o adivinho 史蘇 responde em versos que trazem 睽孤 e 寇張之弧, as palavras do [[Hex38L6]] (e também 車說其輹, como no [[Hex26L2]]); {其出之也，桃弧棘矢，以除其災 @左 昭公 4}: quando se tira o gelo guardado, "com o arco de pessegueiro e as flechas de espinheiro, afastam-se as desgraças".
+c: {子生，男子設弧於門左，女子設帨於門右 @禮 內則}: "quando nasce a criança, se é menino, pendura-se um arco à esquerda da porta; se é menina, um lenço à direita".
