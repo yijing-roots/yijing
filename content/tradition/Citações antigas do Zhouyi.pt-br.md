@@ -47,6 +47,43 @@ Procuradas da mesma forma em [[Zhanguo Ce]], [[Shiji]], [[Hanshi Waizhuan]], [[C
 * 潛夫論 (王符, séc. II EC): "其亡其亡，係於苞桑" ([[Hex12L5]]; 係於 por 繫于, só formas da escrita) e "鼎折足，覆公餗，其刑渥，凶" ([[Hex50L4]]; 刑 por 形, já nas variantes).
 * No [[Hou Hanshu]], várias citações estão nas notas de 李賢 (séc. VII EC), não no texto de 范曄 (por exemplo 以其匯徵吉, [[Hex11L1]]).
 
+## Ecos indiretos
+Frases e imagens das linhas que aparecem em outros textos sem que o Yi seja nomeado. Nos textos mais antigos (o Shijing, o Zuozhuan), são sobretudo palavras e imagens em comum: mostram a língua e os costumes que o Zhouyi supõe, e não que um texto copiou o outro. Nos textos Han, são alusões de quem conhecia o Yi de cor. Procuradas por programa (frases raras de 3 ou mais caracteres em comum com o texto recebido, e uma lista de imagens) e lidas uma a uma; as citações explícitas (易曰…) ficaram de fora.
+
+* **Zhou do Oeste** (as odes 雅 do [[Shijing]]):
+    * 小雅 小旻: 不敢暴虎，不敢馮河, "não ousar enfrentar o tigre sem armas, nem atravessar o rio a pé" ≈ o 用馮河 de [[Hex11L2]]. 馮河 é a ousadia temerária, também no [[Lunyu]] (述而: 暴虎馮河).
+    * 小雅 賓之初筵: 既醉而出，並受其福, os convidados que saem quando estão bêbados "recebem todos a bênção" = o 並受其福 de [[Hex48L3]].
+* **Primaveras e Outonos** (as canções 國風, o [[Zuozhuan]], o [[Guoyu]]):
+    * 國風 鴇羽: 肅肅鴇行，集于苞桑, as abetardas "pousam no tufo de amoreira" (a canção do soldado que não pode cuidar dos pais) ≈ o 繫于苞桑 de [[Hex12L5]].
+    * 國風 氓: 匪我愆期，子無良媒, "não sou eu que adio a data: tu não tens um bom casamenteiro" ≈ o 歸妹愆期 de [[Hex54L4]]. Nos dois, 愆期 é o atraso de um casamento.
+    * 國風 葛屨 (e 小雅 大東): 糾糾葛屨，可以履霜, "sandálias de cipó trançado servem para pisar a geada" ≈ o 履霜 de [[Hex02L1]].
+    * 國風 綠衣: 綠衣黃裳, "a túnica verde, a saia amarela" ≈ o 黃裳 de [[Hex02L5]].
+    * 國風 卷耳: 我馬玄黃, "o meu cavalo está 玄黃" (exausto, doente: o sentido exato é discutido) ≈ o 其血玄黃 de [[Hex02L6]].
+    * 國風 凱風: 爰有寒泉，在浚之下, "há uma fonte fria abaixo de 浚" ≈ o 寒泉 de [[Hex48L5]].
+    * 國風 谷風: 不我能慉, "não consegue me querer bem": a mesma construção antiga de 不我能即 em [[Hex50L2]].
+    * Zuozhuan, 僖公 19 (641 AEC): 古者六畜不相為用，小事不用大牲, "nos assuntos pequenos não se usa a vítima grande" ≈ o 用大牲吉 de [[Hex45]].
+    * Zuozhuan, 宣公 12 (597 AEC): 鄭伯肉袒牽羊以逆, o senhor de 鄭, de ombro nu, "puxando um carneiro", vai ao encontro do vencedor: puxar o carneiro é o gesto de rendição (também 微子 diante do rei 武, [[Shiji]] 卷38). Compare o 牽羊悔亡 de [[Hex43L4]].
+    * Zuozhuan, 昭公 28 (514 AEC): 射雉獲之，其妻始笑而言, o marido feio "atira num faisão e o acerta": só então a esposa sorri e fala ≈ o 射雉 de [[Hex56L5]].
+    * Guoyu, 晉語四: 今將婚媾以從秦, o casamento de 重耳 com uma princesa de 秦 ≈ o 匪寇婚媾 das linhas ([[Hex03L2]]…): 婚媾 é a aliança por casamento.
+    * Guoyu, 楚語下: 士、庶人不過其祖, nos sacrifícios, os oficiais e o povo "não vão além do avô" ≈ o 過其祖 de [[Hex62L2]] (que a linha fale desse limite dos ritos é só uma possibilidade, nossa).
+* **Reinos Combatentes:**
+    * [[Mengzi]], 滕文公上: 吾聞出於幽谷、遷于喬木者，未聞下喬木而入於幽谷者, "ouvi falar de quem sai do vale escuro para as árvores altas, não de quem desce das árvores para o vale" ≈ o 入于幽谷 de [[Hex47L1]].
+    * [[Zhuangzi]], 天運: 孔子, depois de ver 老聃: 吾乃今於是乎見龍, "agora vi um dragão" ≈ o 見龍 de [[Hex01L2]]: o dragão é o grande homem.
+    * [[Hanfeizi]], 難勢 (citando 慎子): 飛龍乘雲，騰蛇遊霧, "o dragão voador monta as nuvens": sem as nuvens (a posição), é como uma minhoca ≈ o 飛龍在天 de [[Hex01L5]].
+    * [[Hanfeizi]], 外儲說右上: 舍車而下走, "largar o carro e ir a pé" ≈ o 舍車而徒 de [[Hex22L1]]. Aqui é renunciar à própria vantagem.
+    * [[Hanfeizi]], 飾邪: 越王勾踐恃大朋之龜與吴戰而不勝, "o rei de 越 confiou na grande tartaruga de (muitos) 朋, lutou com 吳 e não venceu" ≈ o 十朋之龜 de [[Hex41L5]] e [[Hex42L2]]: uma carapaça preciosa de adivinhação.
+    * [[Liji]], 曲禮下: 雞曰翰音, "o galo (do sacrifício) chama-se 翰音" ≈ o 翰音登于天 de [[Hex61L6]].
+    * [[Liji]], 檀弓上: 飲食衎爾, "comer e beber à vontade" ≈ o 飲食衎衎 de [[Hex53L2]].
+    * [[Liji]], 玉藻: 至于八月不雨，君不舉, "se até o oitavo mês não chove, o senhor não faz banquete" ≈ o 至于八月有凶 de [[Hex19]].
+* **Han:**
+    * [[Huainanzi]], 齊俗訓: 古者，民童蒙不知東西, "antigamente, o povo era 童蒙 e não distinguia leste e oeste" (também 俶真訓: 童蒙之心) ≈ o 童蒙 de [[Hex04]]: aqui, a inocência das origens, louvada.
+    * [[Yantielun]] (81 AEC), 卷2: 心憧憧若涉大川, "o coração inquieto, como quem atravessa um grande rio" ≈ o 憧憧往來 de [[Hex31L4]] e o 涉大川 das fórmulas; 卷10: 括囊不言，容身而去, um ministro que "amarrou o saco e não falou" para se salvar ≈ o 括囊 de [[Hex02L4]] (também no [[Qianfu Lun]]: 括囊共默).
+    * [[Shuoyuan]], 卷17: a água 受惡不讓，似包蒙, "recebe a sujeira sem recusar: parece o 包蒙" ≈ [[Hex04L2]].
+    * [[Fayan]] (揚雄, c. 9 EC): 先甲一日易，後甲一日難 (cap. 9) ≈ o 先甲三日，後甲三日 de [[Hex18]]; 輿尸、血刃，皆所不為也 (cap. 11) ≈ o 師或輿尸 de [[Hex07L3]]; 或問鴻漸 (cap. 1), sobre [[Hex53]].
+    * [[Hanshu]]: no 敘傳, 班固 escreve 枯楊生華 ([[Hex28L5]]) e 蹇蹇帝臣，匪躬之故 ([[Hex39L2]]); 卷82: 有鼎折足之凶 ([[Hex50L4]]); 卷94下: 莽作焚如之刑, 王莽 dá a um castigo (queimar vivo) o nome de 焚如 ([[Hex30L4]]); 卷27 e 卷87: 三驅, a caça que deixa uma saída à presa ([[Hex08L5]]).
+    * [[Lunheng]] (王充, séc. I EC), cap. 42: 履霜以知堅冰必至，天之道也 ([[Hex02L1]]); cap. 58: 高宗伐鬼方三年克之 ([[Hex63L3]]), dado como fato da história.
+    * [[Qianfu Lun]] (séc. II EC), 卷8: 鳴鶴在陰，其子和之 ([[Hex61L2]]), sem dizer que é do Yi; 卷1: 或潛龍未用，或亢龍在天 ([[Hex01]]); 卷1: 景君明經年不出戶庭, "passou anos sem sair do pátio", estudando ([[Hex60L1]]).
+
 ## Consultas sem citação do texto
 Consultas em que o texto dito não é o do Zhouyi que conhecemos (vem de outro livro de adivinhação, ou é a interpretação do adivinho):
 * 661 AEC (閔公元年): 遇屯之比 (畢萬); só a leitura dos trigramas.

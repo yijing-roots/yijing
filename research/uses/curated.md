@@ -129,7 +129,7 @@ d: {以察吉凶 @淮 時則訓}: a adivinhação com a tartaruga e as varetas.
 a: {夙夜匪解，以事一人 @詩 大雅 烝民}: = 非, "não"; {下民之孽，匪降自天 @詩 小雅 十月之交}: "não (vem do céu)".
 b: {有匪君子 @詩 國風 淇奧}: = 斐, "elegante, brilhante" (毛傳, de memória); 匪來貿絲 e 匪斧不克 (acima): "não".
 c: {以待匪頒 @周禮 天官冢宰}: 匪頒, "as distribuições" (de bens aos oficiais; 鄭玄 lê 匪 como 分, "repartir": de memória).
-d: {我心匪石，不可轉也 @外傳 卷第1}: "não" (citando o Shijing, 柏舟).
+d: {我心匪石，不可轉也 @外傳 卷第1}: "não" (citando o Shijing, 柏舟); {蹇蹇帝臣，匪躬之故 @漢 卷100下}: 班固 retoma, sem citar, o 王臣蹇蹇，匪躬之故 de [[Hex39L2]]: "não por causa de si mesmo".
 
 ## 十
 a: {十千維耦 @詩 周頌 噫嘻}: 十千, "dez mil" (pares de lavradores: "muitíssimos"); {民獻有十夫 @書 大誥}: "dez (homens sábios)".
@@ -212,17 +212,17 @@ c: {雖有智慧，不如乘勢 @孟 公孫丑上}: 不如, "não se compara a, 
 
 ## 大
 a: {大人占之 @詩 小雅 斯干}: 大人, o homem que interpreta os sonhos (também no 無羊, em outro sonho); compare o 大人 do Zhouyi (利見大人); {皇天改大邦殷之命 @書 康王之誥}: "o grande país (Shang)".
-b: {汝則有大疑 @書 洪範}: "uma grande dúvida", que se resolve consultando o coração, os ministros, o povo e a adivinhação; {大子曰 @左 僖公 4}: 大子 = 太子, "o filho herdeiro".
-c: {有大人者，正己而物正者也 @孟 盡心上}: 大人, "o grande homem", que se endireita a si e as coisas se endireitam.
+b: {汝則有大疑 @書 洪範}: "uma grande dúvida", que se resolve consultando o coração, os ministros, o povo e a adivinhação; {大子曰 @左 僖公 4}: 大子 = 太子, "o filho herdeiro"; {古者六畜不相為用，小事不用大牲 @左 僖公 19}: 大牲, "a vítima grande" (o boi), só para os grandes assuntos: compare o 用大牲吉 de [[Hex45]].
+c: {有大人者，正己而物正者也 @孟 盡心上}: 大人, "o grande homem", que se endireita a si e as coisas se endireitam; {越王勾踐恃大朋之龜與吴戰而不勝 @韓 飾邪}: "a grande tartaruga de (muitos) 朋", uma carapaça preciosa de adivinhação: compare o 十朋之龜 de [[Hex41L5]] e [[Hex42L2]].
 d: {大將軍 @史 卷30}: = 太, em títulos.
 
 ## 婚
-b: {至于婚友 @書 盤庚上}: "até os parentes por casamento e os amigos"; {夫婚姻，禍福之階也 @國 周語中}: "o casamento é o degrau da desgraça e da fortuna" (富辰); {同姓不婚，惡不殖也 @國 晉語四}: "não se casa com o mesmo sobrenome, porque a descendência não prospera"; {世為婚姻 @左 哀公 3}: 婚姻, "aliados por casamento, de geração em geração".
+b: {至于婚友 @書 盤庚上}: "até os parentes por casamento e os amigos"; {夫婚姻，禍福之階也 @國 周語中}: "o casamento é o degrau da desgraça e da fortuna" (富辰); {同姓不婚，惡不殖也 @國 晉語四}: "não se casa com o mesmo sobrenome, porque a descendência não prospera"; {世為婚姻 @左 哀公 3}: 婚姻, "aliados por casamento, de geração em geração"; {今將婚媾以從秦 @國 晉語四}: 婚媾 junto, como no 匪寇婚媾 do Zhouyi: o casamento de 重耳 com uma princesa de 秦, uma aliança.
 c: {婚姻娉內，送逆無禮 @荀 富國篇}: os ritos do casamento (pedir, mandar buscar a noiva).
 d: {約婚姻 @史 卷40}: "acertar um casamento", isto é, uma aliança entre Estados.
 
 ## 媾
-b: {彼其之子，不遂其媾 @詩 國風 候人}: "aquele moço não chegou à união"; {如舊昬媾 @左 隱公 11}: "como os antigos parentes por casamento" (昬 = 婚).
+b: {彼其之子，不遂其媾 @詩 國風 候人}: "aquele moço não chegou à união"; {如舊昬媾 @左 隱公 11}: "como os antigos parentes por casamento" (昬 = 婚); {今將婚媾以從秦 @國 晉語四}: 婚媾, a aliança de casamento de 重耳 com 秦 (veja [[婚]]).
 c: {得無割其內而媾乎 @策 趙 三}: "fazer as pazes (cedendo terras)": nos Reinos Combatentes, 媾 é o acordo de paz entre Estados inimigos.
 d: {割六縣而媾 @史 卷76}: o mesmo sentido, "fazer as pazes".
 * 繫辭下: 男女構精，萬物化生, "homem e mulher unem as essências, e as coisas nascem" (構 por 媾).
@@ -248,6 +248,7 @@ c: {寇賊姦宄 @書 舜典}: "bandidos, assassinos, traidores" (舜典 é a se
 a: {綏萬邦，婁豐年 @詩 周頌 桓}: "colheitas fartas", o sentido antigo de 年, a colheita (como nos ossos, 受年); {自古有年 @詩 小雅 甫田}: 有年, "ter boa colheita"; {於萬斯年，受天之祜 @詩 大雅 下武}: "por dez mil anos, receber a bênção do céu"; {命歷年 @書 召誥}: "(o céu) decide quantos anos (dura o reinado)".
 b: {自我不見，于今三年 @詩 國風 東山}: "desde que não te vejo, já são três anos".
 c: {大國五年，小國七年 @孟 離婁上}: "anos" (o tempo para governar o mundo seguindo o rei 文).
+d: {高宗伐鬼方，三年克之 @衡 58}: 王充 conta, como fato histórico e sem citar o Yi, a frase de [[Hex63L3]].
 
 ## 婦
 a: {哲夫成城，哲婦傾城 @詩 大雅 瞻卬}: "o homem sábio ergue a cidade, a mulher sábia a derruba"; {京室之婦 @詩 大雅 思齊}: "a esposa da casa real" (大姒, a mãe do rei 武).
@@ -301,7 +302,7 @@ d: {弊而復新 @淮 俶真訓}: "gasto, e de novo novo": o retorno.
 a: {克明德慎罰 @書 康誥}: 明德, "tornar brilhante o 德 e ser cuidadoso nos castigos"; {帝遷明德 @詩 大雅 皇矣}: o Soberano transfere o 德 brilhante (para os Zhou); {德音秩秩 @詩 大雅 假樂}: 德音, "a boa fama, a palavra virtuosa".
 b: {招攜以禮，懷遠以德 @左 僖公 7}: "atrair os que se afastam com o rito, os distantes com o 德"; {無德而貪 @左 宣公 6}: (dito com uma referência ao Zhouyi, 豐之離).
 c: {德之流行，速於置郵而傳命 @孟 公孫丑上}: "o 德 corre mais depressa que o correio".
-d: {媒妁譽人，而莫之德也 @淮 繆稱訓}: 德 como verbo, "ser grato": "a casamenteira elogia as pessoas, e ninguém lhe é grato".
+d: {媒妁譽人，而莫之德也 @淮 繆稱訓}: 德 como verbo, "ser grato": "a casamenteira elogia as pessoas, e ninguém lhe é grato"; {子孫雖有食舊德之義 @潛 卷四}: 食舊德, "viver do 德 dos antepassados", a expressão de [[Hex06L3]], aqui sem citar o Yi.
 
 ## 恆
 b: {天事恆象 @左 昭公 17}: "o céu, nos seus assuntos, sempre mostra imagens" (os presságios no céu); {因陰陽之恆，順天地之常 @國 越語下}: "a constância do yin e do yang".
