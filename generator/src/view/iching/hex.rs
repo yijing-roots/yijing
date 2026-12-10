@@ -66,12 +66,13 @@ fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path:
       @for meaning in translation
       {
         (add_or(&mut first, ctx))
-        ol.translation {
+        // phrase by phrase: the Chinese on the left, the translation on the right (stacked on phones)
+        div.translation {
           @for part in meaning
           {
-            figure {
-              blockquote lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &part.original, &format!("{}.translations.{}.{}.original", path, ctx.t.lang.as_str(), &part.original))) }
-              figcaption { (mkdwn(ctx, db, docs, &format!("\n{}\n", part.translation), &format!("{}.translations.{}.{}.translation", path, ctx.t.lang.as_str(), &part.original))) }
+            div.tr-row {
+              div.tr-zh lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, docs, &part.original, &format!("{}.translations.{}.{}.original", path, ctx.t.lang.as_str(), &part.original))) }
+              div.tr-t { (mkdwn_inline(ctx, db, docs, &part.translation, &format!("{}.translations.{}.{}.translation", path, ctx.t.lang.as_str(), &part.original))) }
             }
           }
         }
@@ -122,12 +123,16 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
         dl {
           @for (gi, (r, v, items)) in group_variants(&page.variants).iter().enumerate()
           {
+            div.vrow {
             dt {
               @for (k, (i, x)) in items.iter().enumerate()
               {
                 @if k > 0 { ", " }
                 (source_cite(ctx, x.s))
                 @if let Some(e) = &x.e { " " span lang="zh-Hant" translate="no" data-tooltip=[x.et.as_deref()] { (mkdwn_inline(ctx, db, &mut docs, e, &format!("variants.{}.e", i))) } }
+                // when: the quotation's own date, or the source's
+                @if let Some(d) = &x.d { " " span.vdate { (d) } }
+                @else if let Some(d) = x.s.date(ctx.t.lang) { " " span.vdate.short { (d) } }
               }
             }
             dd {
@@ -144,6 +149,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage) -> Markup
                   }
                 }
               }
+            }
             }
           }
         }

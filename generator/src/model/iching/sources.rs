@@ -130,6 +130,30 @@ impl HexSource
     }
   }
 
+  /** the approximate date of the source (None for the received text and for quotations, which carry
+   * their own date in the variant) */
+  pub fn date(&self, lang: crate::model::Language) -> Option<&'static str>
+  {
+    let pt = matches!(lang, crate::model::Language::PtBr);
+    let (p, e) = match self {
+      Self::Shanghai | Self::Tsinghua | Self::TsinghuaShifa => ("c. 300 AEC", "c. 300 BCE"),
+      Self::Wangjiatai => ("séc. III AEC", "3rd c. BCE"),
+      Self::Mawangdui | Self::MwErsanzi | Self::MwXici | Self::MwZhong | Self::MwYao | Self::MwMiuhe | Self::MwZhaoli => ("c. 168 AEC", "c. 168 BCE"),
+      Self::Fuyang => ("c. 165 AEC", "c. 165 BCE"),
+      Self::Shuowen => ("100 EC", "100 CE"),
+      Self::Xiping => ("175-183 EC", "175-183 CE"),
+      Self::Shiwen => ("c. 583", "c. 583"),
+      Self::Dunhuang => ("séc. VII-X", "7th-10th c."),
+      Self::Jijie => ("séc. VIII", "8th c."),
+      Self::TangStone => ("837", "837"),
+      Self::SongPrint => ("séc. XII", "12th c."),
+      Self::Jiaokanji => ("1816", "1816"),
+      Self::MaGuohan => ("séc. XIX", "19th c."),
+      Self::Received | Self::Simplified | Self::Suggested | Self::Quote => return None,
+    };
+    Some(if pt { p } else { e })
+  }
+
   pub fn to_string(&self, ctx: &Ctx) -> &'static str
   {
     match self {

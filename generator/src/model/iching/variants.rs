@@ -17,6 +17,9 @@ pub struct Variant
   pub r: String,
   /** what the source has instead */
   pub v: String,
+  /** the date of the quotation (for `yin`: of the event and of the text), shown after `e` (optional) */
+  #[serde(default)]
+  pub d: Option<String>,
   /** where it was found (markdown) */
   #[serde(default)]
   pub p: Option<String>,
