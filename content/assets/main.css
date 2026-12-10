@@ -919,7 +919,7 @@ figcaption {
   margin-bottom: 2rem;
 }
 
-/* older, secondary photos of a manuscript character (usage pages): smaller and quieter */
+/* older, secondary photos of a manuscript character, when one stands alone: smaller and quieter */
 .older-photos p > img:only-child:not(.inline-img) {
   max-height: 4.5rem;
   margin: 0.5rem auto 0.25rem;
@@ -928,6 +928,65 @@ figcaption {
 
 .older-photos figcaption {
   margin-bottom: 1rem;
+}
+
+/* ---- the photos of a usage page (see input/markdown/photos.rs): the photos in a row, larger; under them the
+   older photos as a row of small cards, each with its caption ---- */
+.photos {
+  margin: 2rem 0;
+}
+
+.photos .main, .photos .older {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1rem 1.5rem;
+}
+
+.photos .older {
+  gap: 0.75rem 1rem;
+  margin-top: 1.25rem;
+}
+
+.photos figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.photos img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.photos .main figure { flex: 0 1 14rem; }
+.photos .main img { max-height: 10rem; }
+.photos .main figure:only-child { flex-basis: 20rem; }
+.photos .main figure:only-child img { max-height: 12rem; }
+.photos .older figure { flex: 0 1 8rem; }
+.photos .older img { max-height: 4.5rem; opacity: 0.8; }
+
+.photos figcaption {
+  margin: 0.4rem 0 0;
+  font-size: var(--text-small);
+  line-height: 1.35;
+}
+
+.photos .older figcaption {
+  font-size: 0.72em;
+  line-height: 1.3;
+}
+
+/* on a phone: two photos to a row, three older cards */
+@media (max-width: 699px) {
+  .photos .main { gap: 1rem; }
+  .photos .main figure:not(:only-child) { flex-basis: calc(50% - 0.5rem); }
+  .photos .main figure:not(:only-child) img { max-height: 8rem; }
+  .photos .older figure { flex-basis: calc(33% - 0.75rem); }
 }
 
 /* ---- "Formas antigas": the historical forms as a compact row of images (see input/markdown/forms.rs) ---- */

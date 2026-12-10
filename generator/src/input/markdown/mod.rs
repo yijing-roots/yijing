@@ -3,6 +3,7 @@ mod markdown;
 mod ext;
 mod document;
 mod forms;
+mod photos;
 
 pub use markdown::Transformer;
 pub use document::Document;

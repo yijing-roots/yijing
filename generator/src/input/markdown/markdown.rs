@@ -50,7 +50,7 @@ impl<'a> Transformer<'a>
     let mut html_output = String::new();
     pulldown_cmark::html::push_html(&mut html_output, iter);
 
-    html_output
+    super::photos::gallery(&html_output)
   }
 
 }
