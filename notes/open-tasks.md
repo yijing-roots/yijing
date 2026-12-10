@@ -18,3 +18,4 @@ A short list of what is not done yet, with pointers to the details elsewhere in 
 * 元亨利貞: the user's own view is not written yet (the user asked to wait).
 * The "To check when translating" (notes/review.md) items, and the translations themselves.
 * Chu divination records (2026-12-10): read for 貞 and the numerical hexagrams; still open: the photos of the Baoshan slips (《包山楚簡》 plates) to check the six figures; the Xincai figures (illegible in our scan; the plates at the end of the book not looked at); the rest of the Wangshan 釋文 (pp.240-309) not read.
+* Formula marks (2026-12-10, to think about; nothing changed yet): the team feels 元 could be marked always (元 = the beginning, when something is still wholly immaterial: the inspiration), and that 元亨利貞 deserve a stronger, special treatment than the other recurring words (吉 凶 悔 吝 厲 无咎). Now: one faint dot for all (generator/src/view/yijing/formula.rs). Revisit when the meanings and the translation are settled.
