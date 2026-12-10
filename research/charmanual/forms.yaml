@@ -241,7 +241,6 @@
 士: {jiaguwen: [], jinwen: [0, 1, 2, 3, 8, 10, 11, 18, 21, 30], chuwenzi: [0, 9], qinwenzi: [0]}
 友: {jiaguwen: [0, 1, 4, 6, 9, 12, 16], jinwen: [2, 3, 4, 6, 7, 9, 18, 31, 43, 46, 50], chuwenzi: [0, 3], qinwenzi: [0]}
 祖: {jiaguwen: [0], jinwen: [2, 7, 12], chuwenzi: [0, 5], qinwenzi: [0]}
-且: {jiaguwen: [0, 1, 4, 7, 9, 14, 22, 24], jinwen: [3, 13, 23, 27, 33, 34, 35, 44, 47, 95], chuwenzi: [0, 1], qinwenzi: []}
 妣: {jiaguwen: [0, 1], jinwen: [2, 6, 7, 10, 11, 12], chuwenzi: [], qinwenzi: []}
 眾: {jiaguwen: [0, 2, 5, 9, 15, 21, 26, 35], jinwen: [0, 1, 3, 4], chuwenzi: [0, 4], qinwenzi: [0]}
 行: {jiaguwen: [0, 3, 4, 13, 16, 17, 22, 28], jinwen: [1, 6, 11, 12, 28, 41], chuwenzi: [0, 6], qinwenzi: [0]}
@@ -401,3 +400,4 @@
 尚: {jiaguwen: [], jinwen: [0, 1, 4, 9], chuwenzi: [0, 2], qinwenzi: [0], zt: {jiaguwen: [['58_4_0', 'Zhou do Oeste, c. 1046-771 AEC']], jinwen: [['89_0_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['85_8_0', '郭店, túmulo de c. 300 AEC']], qinjian: [['22_7_0', '睡虎地, túmulo de c. 217 AEC']]}}
 飛: {jiaguwen: [], jinwen: [], chuwenzi: [0, 4], qinwenzi: [], zt: {chujian: [['964_5_0', '曾侯乙墓, túmulo de c. 433 AEC']], qinjian: [['329_3_0', '嶽麓書院, c. 220 AEC']]}}
 生: {jiaguwen: [0, 8, 16], jinwen: [1, 7, 25, 69], chuwenzi: [0, 8], qinwenzi: [0], zt: {jiaguwen: [['401_4_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['588_10_0', '郭店, túmulo de c. 300 AEC']], jinwen: [['783_1_0', 'Zhou do Oeste médio, c. 950-850 AEC']], qinjian: [['178_5_0', '放馬灘, c. 230 AEC']]}}
+且: {jiaguwen: [0, 4, 15, 21], jinwen: [3, 13, 33, 44], chuwenzi: all, qinwenzi: all, zt: {jiaguwen: [['798_5_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1958_5_0', 商]], chujian: [['1170_1_1', '郭店, túmulo de c. 300 AEC']], qinjian: [['394_2_0', '睡虎地, túmulo de c. 217 AEC']]}}

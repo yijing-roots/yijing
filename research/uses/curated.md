@@ -10,6 +10,11 @@
 ## 丌
 * Não aparece nos textos transmitidos que temos, que escrevem [[其]].
 
+## 且
+a: {君子有酒，旨且有 @詩 小雅 魚麗}: "o senhor tem vinho, bom e (且) farto".
+b: {坎坎伐檀兮，寘之河之干兮，河水清且漣猗 @詩 國風 伐檀}: "tóc, tóc (坎坎), cortam o sândalo, deixam-no na margem do rio; a água do rio é clara e (且) ondulada" (坎坎, como no [[Hex29L3]]); {邦有道，貧且賤焉，恥也 @論 泰伯}: "quando o país tem o caminho, ser pobre e (且) humilde é uma vergonha".
+c: {且夫水之積也不厚，則負大舟也无力 @莊 逍遙遊}: "além disso (且夫), se a água acumulada não é funda, não tem força para levar um barco grande".
+
 ## 事
 a: {偕偕士子，朝夕從事。王事靡盬，憂我父母 @詩 小雅 北山}: "o oficial, forte, de manhã à noite cumpre o serviço (從事); o serviço do rei (王事) não tem fim, e preocupa os meus pais" (王事, como em [[Hex02L3]] e [[Hex06L3]]).
 b: {國之大事，在祀與戎 @左 成公 13}: "os grandes assuntos (大事) do estado são os sacrifícios e a guerra"; {事父母，能竭其力 @論 學而}: "servir (事) o pai e a mãe, com todas as forças".
