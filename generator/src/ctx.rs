@@ -89,9 +89,7 @@ impl Translations
       hex_index_title: "Os 64 hexagramas",
       home_title: "Estudos do Yi Jing",
       home_intro: &[
-        "Um estudo dos textos mais antigos do Yi Jing (o Zhouyi), a partir dos manuscritos: o de Xangai (tiras de bambu, c. 300 AEC), o de Mawangdui (seda, c. 168 AEC), o de Fuyang, as pedras dos Han, os manuscritos de Dunhuang, ao lado do texto recebido.",
-        "Mostramos o que está escrito em cada manuscrito, como está, para poder compará-los. Cada caractere chinês tem a sua página: como era desenhado, onde mais aparece. A partir de cada caractere, construímos aos poucos uma interpretação.",
-        "Separamos os fatos (o que está nos manuscritos, onde uma palavra aparece) das interpretações (o que ela quer dizer), e acolhemos muitas leituras diferentes.",
+        "Os textos mais antigos do Yi Jing, manuscrito por manuscrito, e cada caractere com a sua página.",
       ],
       home_explore: "Explorar",
       sec_studies: "Estudos",
@@ -148,9 +146,7 @@ impl Translations
       hex_index_title: "The 64 hexagrams",
       home_title: "Yi Jing Studies",
       home_intro: &[
-        "A study of the oldest texts of the Yi Jing (the Zhouyi), starting from the manuscripts: Shanghai (bamboo slips, c. 300 BCE), Mawangdui (silk, c. 168 BCE), Fuyang, the Han stone classics, the Dunhuang manuscripts, side by side with the received text.",
-        "We show what is written in each manuscript, as it is, so they can be compared. Each Chinese character has its own page: how it was drawn, and where else it appears. From each character, an interpretation is built little by little.",
-        "We keep the facts (what is in the manuscripts, where a word appears) apart from the interpretations (what it means), and we welcome many different readings.",
+        "The oldest texts of the Yi Jing, manuscript by manuscript, and every character with its own page.",
       ],
       home_explore: "Explore",
       sec_studies: "Studies",
