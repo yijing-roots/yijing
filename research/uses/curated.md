@@ -2288,3 +2288,22 @@ c: {世不渝而民不易 @墨 非命下}: "o mundo não mudou (不渝) e o povo
 a: {錫爾介圭，以作爾寶 @詩 大雅 崧高}: o rei ao senhor de 申: "dou-te (錫) o grande 圭 de jade, para ser o teu tesouro".
 b: {天王使毛伯來錫公命 @左 文公 1}: "o rei do céu (o rei de Zhou) mandou o senhor 毛 vir dar (錫) ao duque a nomeação (命)" (o 錫命 do [[Hex07L2]]).
 c: {六分其金而錫居一，謂之鐘鼎之齊 @周禮 冬官考工記}: "dividido o metal em seis partes, o estanho (錫) sendo uma, é a liga dos sinos e dos caldeirões" (o bronze; 錫 no sentido de "estanho").
+
+## 躬
+a: {命之不易，無遏爾躬 @詩 大雅 文王}: "o mandato (do céu) não é fácil: que não se acabe em ti (爾躬, 'na tua pessoa')"; {予亦致天之罰于爾躬 @書 多士}: o rei aos de 殷: "eu levarei o castigo do céu à vossa própria pessoa (爾躬)".
+b: {古者言之不出，恥躬之不逮也 @論 里仁}: "os antigos não deixavam sair as palavras: tinham vergonha de que a própria pessoa (躬) não as alcançasse"; {入公門，鞠躬如也 @論 鄉黨}: "ao entrar na porta do senhor, curvava o corpo (鞠躬)"; {躬自厚而薄責於人，則遠怨矣 @論 衞靈公}: "exigir muito de si mesmo (躬自) e pouco dos outros afasta o rancor".
+
+## 幹
+a: {今爾惟時宅爾邑，繼爾居，爾厥有幹有年于兹洛 @書 多士}: o rei aos de 殷, levados para 洛: "agora morai na vossa cidade, continuai a vossa casa, e tereis trabalho (幹) e anos (de vida) aqui em 洛" (o sentido de 幹 aqui é discutido).
+b: {禮，國之幹也 @左 僖公 11}: "o rito é o tronco (幹) do estado"; {愛親明賢，政之幹也 @國 晉語四}: "amar os parentes e reconhecer os capazes é o tronco (幹) do governo".
+c: {皮幹筋角之徵甚重 @管 第80篇}: "os tributos de peles, hastes (幹, a madeira dos arcos), tendões e chifres são muito pesados".
+
+## 維
+a: {皎皎白駒，食我場苗。縶之維之，以永今朝 @詩 小雅 白駒}: "o potro branco, brilhante, come os brotos da minha horta; prendo-o, amarro-o (維之), para que esta manhã dure" (維之, como no [[Hex17L6]]); {王事多難，維其棘矣 @詩 小雅 出車}: "os assuntos do rei têm muitas dificuldades: é (維) urgente" (a palavrinha).
+b: {維鵲有巢，維鳩居之 @詩 國風 鵲巢}: "a pega (維鵲) tem um ninho, a pomba (維鳩) mora nele" (a palavrinha, que abre o verso).
+c: {國有四維。一維絶則傾，二維絶則危，三維絶則覆，四維絶則滅 @管 第01篇}: "o estado tem quatro cabos (維): rompido um, inclina; dois, corre perigo; três, vira; quatro, acaba".
+
+## 介
+a: {祀事孔明，先祖是皇。報以介福，萬壽無疆 @詩 小雅 信南山}: "o rito foi bem feito, os antepassados se alegram, e pagam com grande fortuna (介福), dez mil anos sem fim" (o 介福 do [[Hex35L2]]).
+b: {清人在彭，駟介旁旁 @詩 國風 清人}: "os homens de 清 estão em 彭, as quatro parelhas de couraça (駟介) avançam" (介, a couraça); {天禍鄭國，使介居二大國之閒 @左 襄公 9}: "o céu castigou o país de 鄭, pondo-o entre (介居) dois grandes países".
+c: {唯上介有禽獻 @周禮 秋官司寇}: nas embaixadas, "só o primeiro ajudante (上介) recebe a caça de presente" (介, o acompanhante do enviado).
