@@ -1350,3 +1350,37 @@ p.tr-by {
   color: inherit;
   text-decoration-color: var(--half-color);
 }
+
+/* ---- the hexagram and line pages: quiet (2026-12-10) ----
+ * the section headings are small labels; the Chinese carries the page; the links in the texts and on the
+ * source aliases show only on hover (the dotted underline of a glossed character stays: it means something) */
+article.hex h2 {
+  font-family: 'JetBrainsMono', 'LXGW WenKai TC';
+  font-size: var(--text-vsmall);
+  font-weight: 400;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+article.hex .sources dd {
+  font-size: 1.2em;
+  letter-spacing: 0.04em;
+}
+
+article.hex .tr-zh { font-size: 1.05em; }
+
+article.hex .sources dd a.zh-elt, article.hex .tr-zh a.zh-elt, article.hex .sources dt cite a {
+  text-decoration-color: transparent;
+}
+
+article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, article.hex .sources dt cite a:hover {
+  text-decoration-color: currentColor;
+}
+
+/* a line page has no title: the figure leads, then the text after a breath */
+.hexfig-wrap { margin-bottom: clamp(2.5rem, 9vh, 5.5rem); }
+
+/* the home: the intro a quiet voice, the list of places leads */
+.home-intro { color: var(--muted); margin-bottom: 4rem; }
+

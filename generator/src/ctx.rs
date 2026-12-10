@@ -60,7 +60,6 @@ pub struct Translations
 
   // sequences
   pub seq_title: &'static str,
-  pub seq_kingwen: &'static str,
   pub seq_fuxi: &'static str,
   pub seq_mw: &'static str,
 
@@ -122,7 +121,6 @@ impl Translations
       suggested_desc: "Sugestão",
 
       seq_title: "Sequência",
-      seq_kingwen: "Sequência do Rei Wen (clássica)",
       seq_fuxi: "Sequência do Fu Xi (binária)",
       seq_mw: "Sequência de Mǎwángduī",
 
@@ -182,7 +180,6 @@ impl Translations
       suggested_desc: "Suggestion",
 
       seq_title: "Sequence",
-      seq_kingwen: "King Wen Sequence (classic)",
       seq_fuxi: "Fu Xi Sequence (binary)",
       seq_mw: "Mǎwángduī Sequence",
 

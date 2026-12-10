@@ -185,15 +185,15 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, drawn: bool) -> Markup
     {
       @if drawn { h1.vh { (seq.utf) } } @else { h1.hexagram { (seq.utf) } }
       dl.seq {
-        dt { cite data-tooltip=(ctx.t.seq_kingwen) { "wen" } }
-        dd { (format!("#{}",seq.kingwen)) }
+        // the King Wen number is in the navigation bar
         dt { cite data-tooltip=(ctx.t.seq_fuxi) { "fu xi" } }
         dd { (format!("#{}",seq.fuxi)) }
         dt { cite data-tooltip=(ctx.t.seq_mw) { "mw" } }
         dd { (format!("#{}",seq.mawangdui)) }
       }
     } @else {
-      h1.line { (page.base.title.get(ctx.t.lang).unwrap()) }
+      // the navigation bar and the figure already say which line this is
+      h1.vh { (page.base.title.get(ctx.t.lang).unwrap_or_default()) }
     }
     @if let Some(name) = &page.name
     {
@@ -203,7 +203,8 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, drawn: bool) -> Markup
       (msl(ctx, db, &mut docs, name, "name"))
     }
 
-    h2 { ("Zhou Yi") }
+    // a heading only where there are other sections to tell it from (the name, on the hexagram page)
+    @if page.name.is_some() { h2 { ("Zhou Yi") } }
     (msl(ctx, db, &mut docs, &page.zhouyi, "zhouyi"))
 
     @if !page.variants.is_empty()
