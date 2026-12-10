@@ -71,7 +71,7 @@ Imagens do [[Xiaoxuetang]]; ids do [[Zi Tools]] para as mesmas épocas. O [[CUHK
 
 ## Interpretações
 * (Editores, 陳惠玲, 黃人二, 何琳儀) 尨 está pelo som de 蒙: um empréstimo fonético, sem relação de sentido.
-* (Leitura do usuário) O cão combina melhor com o hexagrama do que a planta parasita (uma imagem tradicional de 蒙 é a cuscuta, a planta que se enrola e cobre). Várias linhas do [[Hex04]] falam de disciplina: como tratar o que em nós ainda não sabe. Um cão jovem, que precisa ser educado, representa essa ideia ainda melhor.
+* *(Interpretação nossa)* O cão combina melhor com o hexagrama do que a planta parasita (uma imagem tradicional de 蒙 é a cuscuta, a planta que se enrola e cobre). Várias linhas do [[Hex04]] falam de disciplina: como tratar o que em nós ainda não sabe. Um cão jovem, que precisa ser educado, representa essa ideia ainda melhor.
 * *(Interpretação nossa, a verificar)*
     * O pelo comprido que cobre os olhos do cão combina com o sentido de 蒙, "cobrir, encobrir": o cão que não enxerga através do próprio pelo.
     * 尨茸, "emaranhado, em desordem", e as palavras com 尨 (牻, 哤: "misturado", "fala confusa"): a confusão de quem ainda não sabe.

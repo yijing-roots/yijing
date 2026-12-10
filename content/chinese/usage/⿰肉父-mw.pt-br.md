@@ -68,7 +68,7 @@ evolução do caractere 肉 [^dong-chinese.com](https://www.dong-chinese.com/wik
 evolução do caractere 肉 [^zi.tools](https://zi.tools/zi/%E8%82%89)
 :::
 
-Como mostra a comparação acima, nesta seda os dois já são iguais. A forma não decide; o sentido, sim: o caractere aparece no [[Hex31L6]] e no [[Hex52L5]], e nos dois hexagramas cada linha fala de uma parte do corpo. Por isso lemos o componente como 肉 (carne) e chamamos o caractere de ⿰肉父 (conclusão do autor do projeto).
+Como mostra a comparação acima, nesta seda os dois já são iguais. A forma não decide; o sentido, sim: o caractere aparece no [[Hex31L6]] e no [[Hex52L5]], e nos dois hexagramas cada linha fala de uma parte do corpo. Por isso lemos o componente como 肉 (carne) e chamamos o caractere de ⿰肉父 (conclusão nossa).
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -94,5 +94,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Jicheng) Usado por 輔, pelo som (父 dá o som de 甫 e de 輔).
 * ([[CUHK Lexis]]) O 輔 do texto recebido era originalmente uma peça do carro (as varas que reforçam as rodas); o sentido "maxilar" vem da imagem do que sustenta.
 * *(Interpretação nossa, a verificar)* Os dois manuscritos escolhem um classificador do corpo: 肉 (carne) em Mawangdui, 頁 (cabeça) em Xangai, enquanto o texto recebido usa 輔, com 車 (carro). Nos manuscritos, a palavra fica escrita com o corpo, o que combina com as duas linhas: o [[Hex31]] e o [[Hex52]] sobem pelo corpo, linha a linha (do pé até a boca).
-* *(Interpretação nossa, do autor do projeto)* O [[Shuowen Jiezi]] explica 父 assim: "矩也。家長率教者。从又舉杖" ("é a regra: o chefe da família, que conduz e ensina; vem da mão (又) que ergue um bastão"). Lido assim, o 父 do maxilar seria a parte do corpo que conduz e ensina: a boca que fala, sustentada pelo maxilar.
+* *(Interpretação nossa)* O [[Shuowen Jiezi]] explica 父 assim: "矩也。家長率教者。从又舉杖" ("é a regra: o chefe da família, que conduz e ensina; vem da mão (又) que ergue um bastão"). Lido assim, o 父 do maxilar seria a parte do corpo que conduz e ensina: a boca que fala, sustentada pelo maxilar.
 * (徐在國, citado por [[Hou Naifeng 2009]]) ⿰肉父 = 脯, usado por 輔.

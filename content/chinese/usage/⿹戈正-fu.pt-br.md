@@ -17,7 +17,7 @@ Desenho à mão do editor (à esquerda) e foto da tira (à direita), tira 201 (�
   ![Han Ziqiang](/chinese/pict/⿹戈正-fu-han-wbg.png) — [[Fuyang]] \[p.79 do PDF]
 
 * A tira 200 tem 豹便小人, e o editor põe as duas tiras sob o [[Hex49L6]]. O caractere 革 (de 革面) não aparece em nenhuma das duas.
-* No desenho do livro, a tira 201 é um pedaço curto com dois caracteres legíveis (面 e o seguinte) e a ponta quebrada. O desenho é pequeno demais para conferir a forma. O livro que temos é um PDF: não está entre os que o usuário vai fotografar.
+* No desenho do livro, a tira 201 é um pedaço curto com dois caracteres legíveis (面 e o seguinte) e a ponta quebrada. O desenho é pequeno demais para conferir a forma. O livro que temos é um PDF: não está entre os livros impressos que vamos fotografar.
 * **Composição** (da forma impressa): ⿹戈正
     * 戈: a alabarda (a arma de haste com lâmina transversal).
     * 正: o pé (止) que avança em direção a uma cidade (o traço ou o quadrado por cima): marchar contra, ir corrigir. É a forma antiga de 征.

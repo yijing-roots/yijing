@@ -17,7 +17,7 @@ A forma de 利 ("favorável", "o proveito") nas tiras de Xangai: o grão (禾) a
     * 禾: o pé de grão, com a espiga caída.
     * 勿: a faca (刀) com pontos ou traços; segundo o [[CUHK Lexis]], a forma primeira de 刎, "cortar"; os pontos seriam os grãos (林義光) ou as lascas do colmo que voam (劉興隆).
     * O caractere do Unicode 𥝢 (U+25762) desenha a direita como 勹 com um só traço dentro (⿰禾⿹勹丿); nas tiras há dois ou três.
-* Até 2026-12-10 a nossa transcrição seguia a impressão dos editores (利); desde então escrevemos 𥝢, o que está na tira (decisão do usuário).
+* Até 2026-12-10 a nossa transcrição seguia a impressão dos editores (利); desde então escrevemos 𥝢, o que está na tira.
 * Mawangdui (Han) escreve 利, com 刂.
 
 ### Formas antigas
