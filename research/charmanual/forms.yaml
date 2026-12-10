@@ -341,3 +341,30 @@
 始: {jiaguwen: [], jinwen: [1, 3, 9], chuwenzi: [], qinwenzi: [0]}
 美: {jiaguwen: [0, 6, 14], jinwen: [1, 2], chuwenzi: [], qinwenzi: [0]}
 誰: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: all}
+宮: {jiaguwen: [0, 1, 5, 13, 16, 23, 24, 25], jinwen: [0, 1, 3, 6, 7, 10, 13, 20, 46], chuwenzi: [0, 4], qinwenzi: [0]}
+食: {jiaguwen: [0, 1, 4, 5, 7, 10, 13, 14, 15, 18], jinwen: [0, 1, 2, 4], chuwenzi: [0, 3, 6], qinwenzi: [0]}
+至: {jiaguwen: [0, 2, 6, 9, 13, 16, 19, 26], jinwen: [0, 1, 3, 7, 11, 16, 25, 26], chuwenzi: [0, 5], qinwenzi: [0]}
+致: {jiaguwen: [], jinwen: [0, 1, 2], chuwenzi: [], qinwenzi: [0]}
+隻: {jiaguwen: [0, 5, 7, 12, 17, 28, 42, 54], jinwen: [1, 3, 4, 7, 10, 15], chuwenzi: [0], qinwenzi: []}
+獲: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}
+逐: {jiaguwen: [0, 3, 9, 13, 24, 35, 36, 37, 39], jinwen: [0, 1, 2], chuwenzi: [], qinwenzi: [0]}
+凥: {jiaguwen: [], jinwen: [12, 13], chuwenzi: [0, 2], qinwenzi: []}
+居: {jiaguwen: [], jinwen: [0, 1, 2], chuwenzi: [0, 4], qinwenzi: [0]}
+視: {jiaguwen: [0, 1, 5, 7, 9, 12, 14, 19], jinwen: [0], chuwenzi: [0, 1, 6], qinwenzi: [0]}
+夭: {jiaguwen: [0, 1, 2], jinwen: [0], chuwenzi: [0], qinwenzi: []}
+笑: {jiaguwen: [], jinwen: [], chuwenzi: [0, 2, 4], qinwenzi: []}
+鳴: {jiaguwen: [0, 3, 5, 9, 13, 15, 21, 24], jinwen: [1, 2, 4], chuwenzi: [0, 1, 3], qinwenzi: [0]}
+道: {jiaguwen: [], jinwen: [0, 1, 2, 7, 10, 12], chuwenzi: [0, 4], qinwenzi: [0]}
+陸: {jiaguwen: [0], jinwen: [0, 1, 3, 6, 7, 8], chuwenzi: [0, 1], qinwenzi: [0]}
+谷: {jiaguwen: all, jinwen: [0, 1, 3], chuwenzi: [0, 8], qinwenzi: [0]}
+廟: {jiaguwen: [], jinwen: [0, 6, 7, 10, 14, 15, 21, 22, 31, 32], chuwenzi: [0, 2, 6], qinwenzi: []}
+執: {jiaguwen: [0, 1, 4, 9, 14, 21, 24], jinwen: [1, 5, 9, 12], chuwenzi: [0, 3], qinwenzi: [0]}
+取: {jiaguwen: [0, 4, 9, 13, 17, 21, 26, 38], jinwen: [0, 2, 4, 9, 11, 14, 22], chuwenzi: [0, 8], qinwenzi: [0]}
+祭: {jiaguwen: [0, 1, 7, 8, 13, 16, 20, 23], jinwen: [0, 1, 2, 4], chuwenzi: [0, 4], qinwenzi: [0]}
+立: {jiaguwen: [0, 5, 9, 21], jinwen: [2, 6, 10], chuwenzi: [0], qinwenzi: []}
+泣: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: []}
+差: {jiaguwen: [], jinwen: [0, 1, 6, 7], chuwenzi: [0, 2], qinwenzi: []}
+嗟: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+進: {jiaguwen: [0], jinwen: [2, 3, 4, 5], chuwenzi: [0, 1, 9], qinwenzi: []}
+退: {jiaguwen: all, jinwen: [0, 1, 2], chuwenzi: [0, 1, 6], qinwenzi: []}
+係: {jiaguwen: all, jinwen: [0], chuwenzi: all, qinwenzi: []}

@@ -200,7 +200,7 @@ def zhouyi_block(c, maxlist=20):
     if not hits: return '* Não aparece no texto recebido.'
     out = [f'* {tot} vez{"es" if tot > 1 else ""} no texto recebido, em {len(hits)} trecho{"s" if len(hits) > 1 else ""}.']
     if len(hits) <= maxlist:
-        for n, r in hits: out.append(f'    * [[{n}]]: ' + r.replace(c, f'**{c}**'))
+        for n, r in hits: out.append(f'    * [[{n}]]: ' + r.replace(c, f'**{c}**').replace('****', ''))
     else:
         cnt = collections.Counter()
         for n, r in hits:
@@ -277,7 +277,8 @@ def book_text(f, b):
     t = re.sub(r'（[^（）]*）', '', t)
     lines = t.split('\n')
     if b == '詩經':
-        lines = [l[1:] for l in lines if l.startswith(':') and '《' not in l]
+        if any(l.startswith(':') for l in lines): lines = [l[1:] for l in lines if l.startswith(':') and '《' not in l]
+        else: lines = [l.strip() for l in lines if re.search('[，。？！]', l) and '《' not in l and '‧' not in l and not l.startswith('毛詩序')]   # 柏舟 (邶風)
     else:
         lines = [l.lstrip(':') for l in lines if not re.match(r'\s*(毛詩序|缩略图|分類|Category|\||\{|__|案)', l) and not re.search('的|原作|整理|版本', l)]
     _cache[f] = '\n'.join(lines)
