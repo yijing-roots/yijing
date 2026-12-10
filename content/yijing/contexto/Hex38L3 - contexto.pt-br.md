@@ -9,7 +9,8 @@ title: Hex38L3 - contexto
 * **劓**: um castigo, já no [[Shangshu]] (康誥).
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: **鄭玄** escreve 㸷: "o boi com os dois chifres erguidos"; o 說文 tem 觢: "um chifre para baixo, outro para cima"; o **子夏傳**: "um chifre erguido"; **荀爽** escreve 觭. **虞翻** (via [[Zhouyi Jijie]], 卷8): "os chifres do boi, um baixo e um alto".
+* [[Jingdian Shiwen]]: **鄭玄** escreve 㸷: "o boi com os dois chifres erguidos"; o 說文 tem 觢: "um chifre para baixo, outro para cima"; o **子夏傳**: "um chifre erguido"; **荀爽** escreve 觭.
+* **虞翻** (via [[Zhouyi Jijie]], 卷8): "os chifres do boi, um baixo e um alto".
 * **馬融** (via [[Jingdian Shiwen]]): 天 é marcar a testa (uma pena); 劓 é cortar o nariz; **王肅** escreve 臲.
 * **王弼** ([[Zhouyi Zhengyi]]): o carro puxado para trás "perdeu a carga"; o boi preso não avança; mas a linha mantém o seu par (a 6): no começo sofre, no fim encontra o forte que a ajuda.
 

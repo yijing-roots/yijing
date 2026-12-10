@@ -5,7 +5,9 @@ title: Hex16L4 - contexto
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 由 é 從, "a partir de"; **鄭玄**: 用, "usar"; **馬融** escreve 猶 e lê 猶豫, "hesitar".
-* [[Jingdian Shiwen]]: 簪 é 疾, "rápido" (o **子夏傳**; **鄭玄**: 速); outros escrevem 撍 (京房), 臧 (馬融), 宗 (荀爽), 戠 (虞翻). **虞翻** (via [[Zhouyi Jijie]], 卷4): 戠 é "juntar-se, reunir-se": as linhas yin se juntam todas; **侯果** (ibid.): como o grampo (簪) que prende o cabelo.
+* [[Jingdian Shiwen]]: 簪 é 疾, "rápido" (o **子夏傳**; **鄭玄**: 速); outros escrevem 撍 (京房), 臧 (馬融), 宗 (荀爽), 戠 (虞翻).
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 戠 é "juntar-se, reunir-se": as linhas yin se juntam todas.
+* **侯果** (via [[Zhouyi Jijie]], 卷4): como o grampo (簪) que prende o cabelo.
 * **王弼** ([[Zhouyi Zhengyi]]): a única linha yang, que todas as yin seguem: dela vem a alegria; 盍，合也。簪，疾也: "se não duvida, os amigos se juntam depressa".
 
 ## Leituras

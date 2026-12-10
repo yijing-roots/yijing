@@ -20,6 +20,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **昭力** ([[Zhao Li]], col. 12下-14上; [[Jicheng III]] p.155 do PDF): 昭力 pergunta se o Yi também fala das pessoas comuns. Resposta: os 62 hexagramas "cobrem tudo entre os seis lados"; o 不耕而穫 de 无孟 (o nome do hexagrama) é "o sentido do lavrador". O 昭力 tem 而, que não está no nosso mw (不耕穫).
 
 ## Comentários antigos
-* **馬融** (via [[Jingdian Shiwen]]): 菑 é "o campo de um ano", 畬 "o campo de três anos"; **董遇** (ibid.): 菑 é "virar o mato", 畬 é "o campo todo capinado"; o 說文: 畬 é "o campo trabalhado há dois anos".
+* **馬融** (via [[Jingdian Shiwen]]): 菑 é "o campo de um ano", 畬 "o campo de três anos".
+* **董遇** (via [[Jingdian Shiwen]]): 菑 é "virar o mato", 畬 é "o campo todo capinado"; o 說文: 畬 é "o campo trabalhado há dois anos".
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 一歲曰菑，二歲曰畬, "o de um ano é 菑, o de dois é 畬"; 震 é o grão, 艮 a mão: "o grão na mão" é a colheita.
 * **王弼** ([[Zhouyi Zhengyi]]): lê "não lavra e colhe, não desbrava e tem o campo pronto": completa o que outro começou, sem criar; não toma para si o mérito, e assim cumpre o caminho do ministro. [[Jingdian Shiwen]]: ler 不耕而穫 (acrescentando 而) "seguindo a nota" é erro.

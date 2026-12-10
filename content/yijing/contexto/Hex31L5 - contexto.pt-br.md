@@ -4,7 +4,8 @@ title: Hex31L5 - contexto
 [[Hex31L5]]
 
 ## Comentários antigos
-* **脢**, segundo **孔穎達** ([[Zhouyi Zhengyi]]): o **子夏傳**: 在脊曰脢, "o que fica na espinha"; **馬融**: 背, "as costas"; **鄭玄**: 脊肉, "a carne da espinha"; **王肅**: "nas costas, dos dois lados da espinha"; o 說文: 背肉, "a carne das costas". **虞翻** (via [[Zhouyi Jijie]], 卷7): 夾脊肉也.
+* **脢**, segundo **孔穎達** ([[Zhouyi Zhengyi]]): o **子夏傳**: 在脊曰脢, "o que fica na espinha"; **馬融**: 背, "as costas"; **鄭玄**: 脊肉, "a carne da espinha"; **王肅**: "nas costas, dos dois lados da espinha"; o 說文: 背肉, "a carne das costas".
+* **虞翻** (via [[Zhouyi Jijie]], 卷7): 夾脊肉也.
 * **王弼** ([[Zhouyi Zhengyi]]): 脢者，心之上，口之下, "acima do coração, abaixo da boca": não toca fundo, mas também não é sem intenção: por isso só "sem arrependimento".
 
 ## Leituras

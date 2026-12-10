@@ -11,5 +11,6 @@ title: Hex23L5 - contexto
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 貫 é 穿, "furar, enfiar".
-* **何妥** (via [[Zhouyi Jijie]], 卷5): as cinco linhas yin, "cabeça com cabeça, em fila", são como peixes enfiados num fio; o peixe é coisa yin; as mulheres do palácio (a rainha, as concubinas) têm cada uma a sua ordem, sem confusão. **虞翻** (ibid.): 巽 é o peixe e a corda, 艮 a mão que enfia.
+* **何妥** (via [[Zhouyi Jijie]], 卷5): as cinco linhas yin, "cabeça com cabeça, em fila", são como peixes enfiados num fio; o peixe é coisa yin; as mulheres do palácio (a rainha, as concubinas) têm cada uma a sua ordem, sem confusão.
+* **虞翻** (via [[Zhouyi Jijie]], 卷5): 巽 é o peixe e a corda, 艮 a mão que enfia.
 * **王弼** ([[Zhouyi Zhengyi]]): se o favor aos pequenos fica nas mulheres do palácio e não fere o que é reto, por muitos que sejam, não há culpa.

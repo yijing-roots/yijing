@@ -23,11 +23,11 @@ title: Hex01L3 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **二三子問** ([[Ersanzi wen]], col. 15下-16下; [[Jicheng III]] p.49 do PDF): cita 君子終日鍵鍵，夕沂若，厲，无咎 (como o mw; o [[Jicheng III]] corrige 沂 para 泥). Confúcio: fala do senhor que cuida do tempo (務時): quando o tempo chega, age com toda a força, como quem corre a cavalo; quando o tempo acaba, para e descansa.
+* **二三子問** ([[Ersanzi wen]], col. 15下-16下; [[Jicheng III]] p.49 do PDF): cita 君子終日鍵鍵，夕沂若，厲，无咎 (como o nosso mw; o [[Jicheng III]] corrige 沂 para 泥). Confúcio: fala do senhor que cuida do tempo (務時): quando o tempo chega, age com toda a força, como quem corre a cavalo; quando o tempo acaba, para e descansa.
 * **衷** ([[Yi zhi yi]], col. 25下-26上; [[Jicheng III]] p.102 do PDF): a primeira metade da linha "é agir" (用), a segunda (夕沂若…) "é descansar" (息).
 * **衷** ([[Yi zhi yi]], col. 32上-32下; [[Jicheng III]] p.105 do PDF): o senhor se mostra todo dia e espera ser chamado: chamado, age; não chamado, fica quieto. Confúcio: "é saber descansar: que culpa há nisso?"
 
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷1): a linha 3 é a camada do homem: por isso fala do 君子. No [[Jingdian Shiwen]], 鄭玄 explica 惕 como 懼, "temer".
 * **荀爽** (via [[Zhouyi Jijie]], 卷1): o "dia" (日) é imagem do soberano, a "tarde" do súdito que se mantém alerta.
-* **王弼** ([[Zhouyi Zhengyi]]): a linha está no alto do trigrama de baixo e no pé do de cima, nem no céu nem no campo: por isso trabalha o dia inteiro e "à tarde ainda está alerta, como em perigo" (夕惕猶若厲).
+* **王弼** ([[Zhouyi Zhengyi]]): a linha está no alto do trigrama de baixo e no pé do de cima, nem no céu nem no campo: por isso trabalha o dia inteiro, e lê 夕惕若厲 como 夕惕猶若厲: à tarde ainda alerta, "como" diante de um perigo.

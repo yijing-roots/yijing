@@ -10,7 +10,8 @@ title: Hex57L4 - contexto
 
 ## Comentários antigos
 * **李鼎祚** ([[Zhouyi Jijie]], 卷11), citando o 穀梁傳: a caçada da primavera se chama 田, a do verão 苗, a do outono 蒐, a do inverno 狩; as três partes: a carne seca para os vasos do sacrifício (乾豆), a dos hóspedes, a da cozinha do senhor; e a nota: "o melhor tiro acerta o coração", é secado para os vasos; o do meio, a coxa, vai aos hóspedes; o de baixo, a barriga, à cozinha: "honrar os espíritos, respeitar os hóspedes". **王弼** ([[Zhouyi Zhengyi]]) dá as mesmas três.
-* **翟玄** (via [[Zhouyi Jijie]], 卷11): as "três espécies" são as três linhas de baixo: o galo (巽), a ovelha (兌), o faisão (離). **虞翻** (ibid.): 地中稱田; o lobo (艮), o porco (坎), o faisão (離).
+* **翟玄** (via [[Zhouyi Jijie]], 卷11): as "três espécies" são as três linhas de baixo: o galo (巽), a ovelha (兌), o faisão (離).
+* **虞翻** (via [[Zhouyi Jijie]], 卷11): 地中稱田; o lobo (艮), o porco (坎), o faisão (離).
 
 ## História e costumes
 * 天子諸侯無事，則歲三田，一爲乾豆，二爲賓客，三爲充君之庖 ([[Liji]], 王制): três caçadas por ano, uma para a carne seca do sacrifício, uma para os hóspedes, uma para a cozinha do senhor. Ver [[Hex08L5 - contexto]] e [[História e costumes no Zhouyi]].

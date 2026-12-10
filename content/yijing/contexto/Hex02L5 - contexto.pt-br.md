@@ -21,5 +21,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 40下-41下; [[Jicheng III]] p.108 do PDF): cita 黃常，元吉. Confúcio: "é o refinamento denso que não se mostra" (尉文而不發): o letrado guarda a sua luz dentro e é malhado por fora; não usa a sua brancura para mostrar a negrura dos outros, e assim o seu refinamento brilha cada vez mais.
 
 ## Comentários antigos
-* **干寶** (via [[Zhouyi Jijie]], 卷2): 黃，中之色。裳，下之飾, "o amarelo é a cor do centro; a saia (裳), o adorno de baixo". Vê o regente que governa pelo rei, como 周公.
+* **干寶** (via [[Zhouyi Jijie]], 卷2): repete as palavras de 子服惠伯 (黃，中之色。裳，下之飾; ver Ecos) e vê o regente que governa pelo rei, como 周公.
 * **王弼** ([[Zhouyi Zhengyi]]): as mesmas palavras sobre 黃 e 裳; 坤 é o caminho do súdito, sua beleza está embaixo: 非用武者也, "não é de quem usa as armas".

@@ -19,5 +19,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude (o 繫辭下 recebido tem uma lista parecida, com 巽 no lugar de 渙): 履 é "a base da virtude".
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 履 é 禮, "rito, conduta"; 咥 é 齧, "morder"; **馬融** (ibid.): 齕, "morder, roer".
+* [[Jingdian Shiwen]]: 履 é 禮, "rito, conduta"; 咥 é 齧, "morder".
+* **馬融** (via [[Jingdian Shiwen]]): 齕, "morder, roer".
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): o tigre é 坤 (no hexagrama "par", 謙) e não 兌, como querem "os letrados vulgares": é o fraco que pisa no forte; 兌 (alegre) responde à boca do tigre, e por isso ele não morde.

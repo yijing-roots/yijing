@@ -12,5 +12,6 @@ title: Hex06L4 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 渝，變也, "mudar"; 巽 é a ordem (命).
-* **馬融** (via [[Jingdian Shiwen]]): também 渝 = "mudar"; **鄭玄** (ibid.): 渝 é 然, "assim, concordar".
+* **馬融** (via [[Jingdian Shiwen]]): também 渝 = "mudar".
+* **鄭玄** (via [[Jingdian Shiwen]]): 渝 é 然, "assim, concordar".
 * **王弼** ([[Zhouyi Zhengyi]]): volta ao princípio e muda a ordem que dera antes; ficando tranquilo, não erra o caminho.

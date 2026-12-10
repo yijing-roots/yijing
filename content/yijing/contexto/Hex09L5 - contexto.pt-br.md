@@ -8,7 +8,8 @@ title: Hex09L5 - contexto
     * 彼有旨酒，又有嘉殽。洽比其鄰，昏姻孔云 ([[Shijing]], 小雅 正月): os ricos "têm vinho bom e boa carne; vivem em acordo com os vizinhos, os parentes por casamento são muitos" (e eu, sozinho, sofro). O [[Zuozhuan]] (僖公 22) cita o verso como 協比其鄰.
 
 ## Comentários antigos
-* **馬融** (via [[Jingdian Shiwen]]): 攣 é 連, "ligar"; **子夏傳** (ibid.) escreve 戀, "pensar em, apegar-se".
+* **馬融** (via [[Jingdian Shiwen]]): 攣 é 連, "ligar".
+* **子夏傳** (via [[Jingdian Shiwen]]): escreve 戀, "pensar em, apegar-se".
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 攣，引也, "puxar"; 巽 é a corda; 以，及也, "estender a"; 五貴稱富, "a linha 5, nobre, é rica".
 * **王弼** ([[Zhouyi Zhengyi]]): é rica e cheia, mas não guarda para si: enriquece com o vizinho.
 

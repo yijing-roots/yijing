@@ -14,7 +14,8 @@ title: Hex18 - contexto
 * [[Fayan]], 9: 先甲一日易，後甲一日難.
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 蠱 é 事, 惑, 亂, "assunto; engano; desordem"; cita o [[Zuozhuan]]: 於文皿蟲為蠱, "na escrita, 皿 (vaso) e 蟲 (vermes) fazem 蠱", e 女惑男，風落山謂之蠱, "a mulher que engana o homem, o vento que derruba (as folhas d)a montanha". **伏曼容** (via [[Zhouyi Jijie]], 卷5): 蠱，惑亂也: "todo assunto nasce de uma desordem".
+* [[Jingdian Shiwen]]: 蠱 é 事, 惑, 亂, "assunto; engano; desordem"; cita o [[Zuozhuan]]: 於文皿蟲為蠱, "na escrita, 皿 (vaso) e 蟲 (vermes) fazem 蠱", e 女惑男，風落山謂之蠱, "a mulher que engana o homem, o vento que derruba (as folhas d)a montanha".
+* **伏曼容** (via [[Zhouyi Jijie]], 卷5): 蠱，惑亂也: "todo assunto nasce de uma desordem".
 * **子夏傳** (via [[Zhouyi Jijie]], 卷5): os três dias antes de 甲 são 辛 壬 癸, os três depois são 乙 丙 丁 (do ciclo de dez dias).
 * **馬融** (via [[Zhouyi Jijie]], 卷5): 甲 é o leste; 艮 (nordeste) vem antes, 巽 (sudeste) depois; 甲 é o primeiro dos dez dias, como 蠱 é o começo dos assuntos; três dias antes e depois porque "punir sem ter avisado é tirania": o povo precisa aprender a ordem.
 * **鄭玄** (e 褚氏, 何氏, 周氏, via [[Zhouyi Zhengyi]]): 甲 é o dia de publicar uma ordem nova; três dias antes é 辛, que se lê 新, "renovar-se".
