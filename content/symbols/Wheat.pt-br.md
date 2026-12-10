@@ -17,7 +17,7 @@ O que os dicionários dizem da China não foi conferido nas fontes chinesas, sal
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
-* [[Rutt]] (p. 328): o Shijing (碩鼠: "碩鼠碩鼠，食我黍", "rato grande, rato grande, não coma o nosso milhete") e o rato do [[Hex35]].
+* [[Rutt]] (p. 328): o Shijing (碩鼠: "碩鼠碩鼠，無食我黍", "rato grande, rato grande, não coma o nosso milhete") e o rato do [[Hex35]].
 * [[Eberhard]] (PDF p.397): o trigo corresponde à madeira, à primavera, ao verde e ao carneiro (teoria das correspondências, mais tardia).
 
 ## Com os desenhos
