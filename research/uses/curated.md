@@ -1527,3 +1527,22 @@ c: {魯人從君戰，三戰三北 @韓 五蠹}: "um homem de 魯 foi à guerra 
 a: {維龜正之，武王成之 @詩 大雅 文王有聲}: sobre a nova capital: "a tartaruga (o oráculo) a confirmou (正), o rei 武 a construiu"; {正月繁霜，我心憂傷 @詩 小雅 正月}: "no primeiro mês (正月; para o 毛傳, "o quarto mês de Xia", 夏之四月, quando a geada é um mau sinal), muita geada: o meu coração está aflito".
 b: {名不正，則言不順 @論 子路}: "se os nomes não estão certos (正), as palavras não seguem"; {禮以行義，信以守禮，刑以正邪 @左 僖公 28}: "o rito para pôr em prática o justo, a confiança para guardar o rito, a punição para endireitar (正) o torto".
 c: {征之為言正也，各欲正己也，焉用戰 @孟 盡心下}: "征 (marchar contra) quer dizer 正 (corrigir): cada um quer ser corrigido; para que a guerra?" (o 孟子 liga as duas palavras); {夏氏有罪，予畏上帝，不敢不正 @書 湯誓}: 湯 contra 夏: "夏 tem culpa; temo o Senhor do Alto, não ouso deixar de corrigi-lo (正)".
+
+## 何
+a: {吉夢維何 @詩 小雅 斯干}: "o sonho de bom agouro, qual é?"; {何蓑何笠，或負其餱 @詩 小雅 無羊}: os pastores voltam "carregando (何) a capa de palha, carregando o chapéu; alguns levam a comida seca nas costas": 何 no sentido de "carregar".
+b: {無衣無褐，何以卒歲 @詩 國風 七月}: "sem roupa, sem pano grosso, como (何以) acabar o ano?"; {寇深矣，若之何 @左 僖公 15}: "o inimigo entrou fundo: que fazer (若之何)?".
+c: {何必曰利 @孟 梁惠王上}: "por que (何) falar necessariamente de proveito?" (孟子 ao rei de 梁).
+
+## 或
+a: {或息偃在牀，或不已于行 @詩 小雅 北山}: "uns descansam deitados na cama, outros não param de andar (a serviço)"; {或降于阿，或飲于池，或寢或訛 @詩 小雅 無羊}: o gado: "uns descem à encosta, outros bebem no lago, uns dormem, outros se mexem"; {作其即位，乃或亮陰，三年不言 @書 無逸}: o rei 高宗: "ao subir ao trono, ficou de luto, e por três anos não falou".
+b: {鼓人或請以城叛 @國 晉語九}: "alguém (或) do povo de 鼓 propôs trair a cidade".
+c: {或勞心，或勞力 @孟 滕文公上}: "uns trabalham com o coração (a mente), outros com a força".
+
+## 則
+a: {天生烝民，有物有則 @詩 大雅 烝民}: "o céu gerou o povo: onde há coisas, há regras (則)"; {既見君子，我心則降 @詩 小雅 出車}: "vi o senhor, e então (則) o meu coração se acalmou".
+b: {伐柯伐柯，其則不遠 @詩 國風 伐柯}: "cortar um cabo de machado, cortar um cabo de machado: o modelo (則) não está longe" (está na mão, no cabo do machado que se usa); {名不正，則言不順 @論 子路}: "se os nomes não estão certos, então as palavras não seguem".
+c: {不直則道不見，我且直之 @孟 滕文公上}: "se não se fala direito (直), então (則) o caminho não aparece; vou falar direito" (veja [[直]]).
+
+## 斯
+a: {於萬斯年，受天之祜 @詩 大雅 下武}: "por dez mil anos (斯, partícula) receber a bênção do céu"; {弓矢斯張，干戈戚揚 @詩 大雅 公劉}: "os arcos e flechas então (斯) se estendem, os escudos e lanças se erguem".
+b: {墓門有棘，斧以斯之 @詩 國風 墓門}: "na porta do túmulo há espinheiros: com o machado se racham (斯)" (o verso que o 說文 cita); {子在川上曰：逝者如斯夫 @論 子罕}: 孔子 na beira do rio: "o que passa é assim (如斯), como isto".

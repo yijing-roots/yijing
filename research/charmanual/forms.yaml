@@ -291,3 +291,7 @@
 前: {jiaguwen: [], jinwen: [1, 4, 6], chuwenzi: [0, 7], qinwenzi: [0]}
 北: {jiaguwen: [3, 15, 18], jinwen: [0, 2, 13], chuwenzi: [0], qinwenzi: [0]}
 正: {jiaguwen: [0, 3, 28], jinwen: [0, 10, 24, 93], chuwenzi: [0, 2], qinwenzi: [0]}
+何: {jiaguwen: [0, 17, 42], jinwen: [0, 6, 16], chuwenzi: [0], qinwenzi: []}
+或: {jiaguwen: [], jinwen: [0, 6, 12, 23], chuwenzi: [0, 4], qinwenzi: [0]}
+則: {jiaguwen: [], jinwen: [0, 7, 9, 23], chuwenzi: [0, 5], qinwenzi: [0]}
+斯: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [0, 6], qinwenzi: []}
