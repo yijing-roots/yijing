@@ -12,3 +12,6 @@ title: Hex18 - contexto
 ## Ecos
 * [[Zuozhuan]], 僖公 15 (645 AEC): 其卦遇蠱, numa consulta com outro texto (千乘三去…); ver [[Citações antigas do Zhouyi]].
 * [[Fayan]], 9: 先甲一日易，後甲一日難.
+
+## História e costumes
+* Os Shang davam a cada ancestral as oferendas no dia do seu nome, numa semana de dez dias ([[Allan 1991]], pp.50-51); 外事以剛日，內事以柔日 ([[Liji]], 曲禮上). Leituras de 先甲三日 (子夏易傳, 馬融, 鄭玄, 王引之) em [[Wang Huaping 2020]] (pp.136-137) e em [[História e costumes no Zhouyi]].

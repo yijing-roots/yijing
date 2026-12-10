@@ -13,3 +13,6 @@ title: Hex03L2 - contexto
 
 ## Ecos
 * [[Guoyu]], 晉語四: 今將婚媾以從秦, o casamento de 重耳 com uma princesa de 秦 (ver [[Citações antigas do Zhouyi]], Ecos indiretos).
+
+## História e costumes
+* O noivo ia buscar a noiva num carro, com outros carros e tochas (乘墨車，從車二乘，執燭前馬, [[Yili]], 士昬禮); 百兩彭彭, cem carros ([[Shijing]], 韓奕). [[Rutt]] fala de casamento com rapto "real ou fingido" (pp.30, 316); não achamos registro de rapto ritual nos textos de Zhou. Ver [[História e costumes no Zhouyi]].

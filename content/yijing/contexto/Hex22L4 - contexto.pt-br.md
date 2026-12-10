@@ -9,3 +9,6 @@ title: Hex22L4 - contexto
 * **翰** (o voo alto)
     * 宛彼鳴鳩，翰飛戾天 ([[Shijing]], 小雅 小宛): "pequena, a rola que canta: voa alto até o céu".
 * **白馬**: ver 馬 (有客 亦白其馬). **匪寇婚媾**: ver [[Hex03L2 - contexto]].
+
+## História e costumes
+* O cortejo que vem buscar a noiva: ver [[Hex03L2 - contexto]] e [[História e costumes no Zhouyi]].

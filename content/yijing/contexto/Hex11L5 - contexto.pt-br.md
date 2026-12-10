@@ -13,3 +13,7 @@ title: Hex11L5 - contexto
 
 ## Ecos
 * [[Zuozhuan]], 哀公 9 (486 AEC): 陽虎 obtém 泰之需, e a resposta fala de 帝乙之元子, 歸妹 e 祉, as palavras desta linha (ver [[Citações antigas do Zhouyi]]).
+
+## História e costumes
+* Um osso oracular de Zhou, achado ao pé do monte 岐, registra um rito no templo de 帝乙 (彝文武帝乙宗) ([[Origin and Early Development of the Zhou Changes]], p.98).
+* 顧頡剛 e 李鏡池 leram a linha como o casamento do rei 文 do poema 大明 ([[Rutt]], pp.29, 347). O [[Baihutong]] (卷8) diz que o 帝乙 do Yi é 成湯. Ver [[História e costumes no Zhouyi]].

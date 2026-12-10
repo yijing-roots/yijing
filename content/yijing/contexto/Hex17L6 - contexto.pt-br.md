@@ -12,3 +12,6 @@ title: Hex17L6 - contexto
 
 ## Leituras
 * [[Wang Huaping 2020]] (p.134): a tira, 係而敂之，從乃𥍋之, é mais regular que o texto recebido; com 孟蓬生, lê o último verbo como 解: "amarra-se o prisioneiro; quando se submete, solta-se". As duas versões fazem sentido; a da tira pode vir de outra tradição. Outras leituras em [[𥍋-sh]].
+
+## História e costumes
+* As tiras de 阜陽 escrevem 支山, como 枝山 em [[Hex46L4]]: o "monte do oeste" seria o 岐, o monte da terra dos Zhou ([[Wang Huaping 2020]], p.134). Ver [[História e costumes no Zhouyi]].

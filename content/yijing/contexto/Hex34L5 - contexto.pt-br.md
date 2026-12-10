@@ -5,3 +5,6 @@ title: Hex34L5 - contexto
 
 ## Leituras
 * [[Wang Huaping 2020]] (p.248): 易 é um lugar (王念孫: a última palavra é sempre lugar, como 于野, 于郊); 顧頡剛 vê a história de 王亥, que perdeu os rebanhos em 有易, como no [[Hex56L6]].
+
+## História e costumes
+* 王亥, ancestral dos Shang, está nos ossos oraculares ([[Allan 1991]], p.54); as tiras de 清華 (保訓, c. 300 AEC) falam da vingança de 微 contra 有易. A objeção de 劉大鈞 (por que 喪羊 sem arrependimento e 喪牛 nefasto?) em [[Wang Huaping 2020]] (pp.248-249). Ver [[História e costumes no Zhouyi]].

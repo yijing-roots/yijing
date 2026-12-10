@@ -85,7 +85,7 @@ Note that when a character doesn't exist in the Unicode standard, it is preferre
 Articles on history and cultural references (e.g. Western Zhou).
 
 #### content/studies
-Studies of words and passages of the Zhouyi (moved from history on 2026-12-09, the user asked for a better organisation): 元亨利貞, 貞 - ocorrências, 月幾望, and the pages on interesting comments of the 校釋 (Hex39 - 蹇 e 謇, Hex48 - 繘井, Hex60L1 - 戶庭 e 戶牖).
+Studies of words and passages of the Zhouyi (moved from history on 2026-12-09, the user asked for a better organisation): 元亨利貞, 貞 - ocorrências, 月幾望, and the pages on interesting comments of the 校釋 (Hex39 - 蹇 e 謇, Hex48 - 繘井, Hex60L1 - 戶庭 e 戶牖); História e costumes no Zhouyi (the lines that allude to events and customs, with the records; 2026-12-10).
 
 #### content/tradition
 How the Yi was used and transmitted: Citações antigas do Zhouyi (early quotations), Linhas que mudam (changing lines). Wikilinks are by page name, so moving a page between folders does not break links.

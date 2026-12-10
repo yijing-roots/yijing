@@ -13,3 +13,6 @@ title: Hex03L3 - contexto
 ## Ecos
 * [[Huainanzi]], 繆稱訓: cita a linha inteira (易曰).
 * [[Zhuangzi]] (達生) e [[Zhanguo Ce]] (燕 二) têm 于林中, sem relação clara com a linha.
+
+## História e costumes
+* O 山虞 do [[Zhouli]] (地官) cuida das matas e, na grande caçada, prepara o terreno e reúne a caça (若大田獵，則萊山田之野). Ver [[História e costumes no Zhouyi]].
