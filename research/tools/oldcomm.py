@@ -18,7 +18,7 @@ def hexname(n):
     t = open(os.path.join(R, '..', 'content/yijing/hex/Hex%02d.md' % n)).read()
     return re.search(r'^name:\n  sources:\n    re: (\S+)', t, re.M).group(1)
 ALT = {'无妄': ['無妄', '无妄'], '恆': ['恒', '恆'], '既濟': ['既濟', '旣濟'], '兌': ['兌', '兊'],
-       '遯': ['遯', '遁'], '噬嗑': ['噬嗑'], '大過': ['大過'], '頤': ['頤']}
+       '遯': ['遯', '遁'], '剝': ['剝', '剥'], '未濟': ['未濟'], '噬嗑': ['噬嗑'], '大過': ['大過'], '頤': ['頤']}
 def alts(n): return ALT.get(n, [n])
 LINE = re.compile(r'^(初[六九]|[六九][二三四五]|上[六九]|用[六九])[：:，,]')
 CAP = 9999 if FULL else 300
@@ -80,8 +80,13 @@ def shiwen(name, nxt):
         nm = hexname(k)
         best = None
         for a in alts(nm) + ([nm[-1]] if len(nm) > 1 else []):
-            j = t.find(a + '〈', pos)
-            if j >= 0 and (best is None or j < best): best = j
+            for m in re.finditer(re.escape(a) + '〈', t[pos:]):
+                w = t[pos + m.end():pos + m.end() + 300].split('〉')
+                if k == 1 or re.search('宫|純卦', '〉'.join(w[:2])):
+                    j = pos + m.start()
+                    if best is None or j < best: best = j
+                    break
+            if best is not None: break
         if best is None: best = pos
         starts.append(best); pos = best + 1
     a = starts[N - 1]; b = starts[N] if N < 64 else a + 2500

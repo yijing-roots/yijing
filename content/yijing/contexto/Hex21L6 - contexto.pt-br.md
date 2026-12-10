@@ -16,5 +16,10 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 14下-18下; [[Jicheng III]] p.98 do PDF): "何校 traz azar", oposto a 屢校 ([[Hex21L1]]).
 * **衷** ([[Yi zhi yi]], col. 27下; [[Jicheng III]] p.102 do PDF): 何校 é "firme e se quebra".
 
+## Comentários antigos
+* **鄭玄** (via [[Zhouyi Jijie]], 卷5): 離 é a madeira seca, 坎 a orelha: "a madeira sobre a orelha". **荀爽** (ibid.): o 坎 de cima é a orelha.
+* [[Jingdian Shiwen]]: 何 também se escreve 荷; **王肅**: 荷擔, "carregar nos ombros". No 象 (聰不明): **馬融**: "a orelha não ouve nada"; **鄭玄**: "os olhos não veem, os ouvidos não ouvem".
+* **王弼** ([[Zhouyi Zhengyi]]): no extremo das penas, o mal acumulado que não se corrige.
+
 ## História e costumes
 * 校：木囚也, "a peça de madeira que prende" ([[Shuowen Jiezi]]). Ver [[História e costumes no Zhouyi]].

@@ -16,5 +16,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繫辭** ([[Mawangdui Xici]], col. 41下-42下; [[Jicheng III]] p.82 do PDF): o homem pequeno não se envergonha do que não é bom e só se corrige com castigo: "castigo pequeno, aviso grande, é a sorte do homem pequeno". Cita 構校滅止，无咎 (o nosso mw está perdido no meio). É o texto do 繫辭 recebido.
 * **衷** ([[Yi zhi yi]], col. 14下-18下; [[Jicheng III]] p.98 do PDF): "屢校 traz sorte" (o fim de uma lista lacunar), oposto a 何校 ([[Hex21L6]]).
 
+## Comentários antigos
+* **虞翻** e **干寶** (via [[Zhouyi Jijie]], 卷5): 屨 é 貫, "enfiar"; 趾，足也; o 校 é "o cepo de madeira enfiado" (貫械). [[Jingdian Shiwen]]: o texto dele tem 滅止.
+* **王弼** ([[Zhouyi Zhengyi]]): a falta começa pequena, e a pena também: o cepo no pé só impede de andar; "pequena punição, grande aviso", e isso é a sorte.
+
 ## História e costumes
 * 校：木囚也, "a peça de madeira que prende" ([[Shuowen Jiezi]]). Ver [[História e costumes no Zhouyi]].

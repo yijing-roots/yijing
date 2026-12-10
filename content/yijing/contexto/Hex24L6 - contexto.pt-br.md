@@ -18,3 +18,8 @@ title: Hex24L6 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 不克征 mostra "a justiça (義) que não alcança". O nosso mw tem 弗[[哀-mw]]正 nessa parte da linha.
+
+## Comentários antigos
+* **子夏傳** (via [[Jingdian Shiwen]]): 傷害曰災，妖祥曰眚, "o dano é 災; os presságios ruins são 眚"; **鄭玄** (ibid.): "o estranho que nasce de dentro é 眚, o que vem de fora é 祥, o que fere as coisas é 災".
+* **虞翻** (via [[Zhouyi Jijie]], 卷6): 坤 é o escuro, o perder-se; o número do 坤 é dez: "dez anos". **李鼎祚** (ibid.) também.
+* **何妥** (via [[Zhouyi Jijie]], 卷6): governar pede aceitar conselhos; quem se perde e não volta não pode pastorear o povo; derrotado, pensa em voltar, mas o caminho já está longe.
