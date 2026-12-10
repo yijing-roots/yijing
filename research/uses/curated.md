@@ -948,3 +948,22 @@ c: {鑿斯池也，築斯城也，與民守之 @孟 梁惠王下}: "cava este fo
 ## 墉
 a: {穫之挃挃，積之栗栗，其崇如墉，其比如櫛，以開百室 @詩 周頌 良耜}: "colhem, chap, chap; empilham, tantas; os montes são altos como muros, juntos como os dentes de um pente; e abrem-se cem casas (para guardar)"; {若作室家，既勤垣墉，惟其塗墍茨 @書 梓材}: "como quem faz uma casa: depois de levantar com esforço os muros, ainda é preciso rebocar e cobrir de palha".
 b: {誰謂鼠無牙？何以穿我墉 @詩 國風 行露}: "quem diz que o rato não tem dentes? como então furou o meu muro?"; {夫德，福之基也，無德而福隆，猶無基而厚墉也 @國 晉語六}: "a virtude é o alicerce da boa sorte; ter muita sorte sem virtude é como um muro grosso sem alicerce".
+
+## 妻
+a: {妻子好合，如鼓瑟琴 @詩 小雅 常棣}: "a esposa e os filhos em harmonia, como quem toca as cítaras 瑟 e 琴"; {刑于寡妻，至于兄弟 @詩 大雅 思齊}: "(o rei 文) é o modelo para a sua esposa, e daí para os irmãos".
+b: {伐柯如何？匪斧不克。取妻如何？匪媒不得 @詩 國風 伐柯}: "como se corta um cabo de machado? sem machado, não se consegue. como se toma uma esposa? sem casamenteiro, não se alcança".
+c: {仕非為貧也，而有時乎為貧；娶妻非為養也，而有時乎為養 @孟 萬章下}: "não se assume um cargo por pobreza, mas às vezes é por pobreza; não se toma esposa para ser sustentado, mas às vezes é para isso".
+
+## 臣
+a: {溥天之下，莫非王土；率土之濱，莫非王臣 @詩 小雅 北山}: "sob todo o céu, não há terra que não seja do rei; até a beira das terras, não há gente que não seja servidor do rei"; {民之無辜，并其臣僕 @詩 小雅 正月}: "o povo sem culpa, e junto os seus servos".
+b: {君使臣以禮，臣事君以忠 @論 八佾}: 孔子: "o senhor emprega o servidor segundo o rito; o servidor serve o senhor com lealdade".
+c: {君之視臣如手足，則臣視君如腹心 @孟 離婁下}: "se o senhor vê os servidores como as suas mãos e os seus pés, os servidores veem o senhor como o seu ventre e o seu coração".
+
+## 賓
+a: {呦呦鹿鳴，食野之苹。我有嘉賓，鼓瑟吹笙 @詩 小雅 鹿鳴}: "uu, uu, chamam os cervos, comendo a artemísia do campo; tenho bons convidados: tocam-se a cítara e o órgão de boca"; {君婦莫莫，為豆孔庶，為賓為客 @詩 小雅 楚茨}: "a senhora da casa, em silêncio, prepara muitas tigelas, para os hóspedes e os convidados" (no sacrifício).
+b: {是謂觀國之光，利用賓于王 @左 莊公 22}: a linha do Yi ([[Hex20L4]]), numa consulta (veja acima).
+c: {名者，實之賓也 @莊 逍遙遊}: 許由, que recusa o reino: "o nome é o hóspede da realidade" — e não quer ser hóspede.
+
+## 客
+a: {有客有客，亦白其馬 @詩 周頌 有客}: "há um hóspede, há um hóspede: também os seus cavalos são brancos" (o descendente de Shang que vem à corte de Zhou, segundo os comentários); {為賓為客 @詩 小雅 楚茨}: "para os hóspedes e os convidados".
+b: {宋，先代之後也，於周為客 @左 僖公 24}: "Song descende da dinastia anterior: para os Zhou, é hóspede" (e se deve tratá-lo com honras).
