@@ -1873,3 +1873,13 @@ b: {東方未明，顛倒衣裳 @詩 國風 東方未明}: "o leste ainda escuro
 ## 包
 b: {野有死麕，白茅包之 @詩 國風 野有死麕}: "no campo, um cervo morto, embrulhado em capim branco"; {爾貢包茅不入 @左 僖公 4}: "o vosso tributo de feixes de capim não chegou" (o capim para coar o vinho do sacrifício); {唯地能包萬物以為一 @國 越語下}: "só a terra consegue envolver as dez mil coisas e fazer delas uma".
 c: {大道能包之而不能辯之 @莊 天下}: "o grande caminho pode envolver (as coisas), mas não distingui-las".
+
+## 承
+a: {吹笙鼓簧，承筐是將 @詩 小雅 鹿鳴}: "tocam o órgão de boca, vibram as palhetas, e erguem a cesta (dos presentes) para oferecer"; {太保承介圭 @書 顧命}: "o 太保 segurava, com as duas mãos, o grande cetro de jade".
+b: {於我乎，每食四簋，今也每食不飽。于嗟乎，不承權輿 @詩 國風 權輿}: "ai de mim! Antes, quatro tigelas a cada refeição; hoje, nunca farto. Ai! Não se continuou como no começo".
+c: {寡人願安承教 @孟 梁惠王上}: "eu desejo, em paz, receber o vosso ensinamento".
+
+## 反
+a: {騂騂角弓，翩其反矣 @詩 小雅 角弓}: "o arco de chifre bem ajustado: solto, ele se vira ao contrário"; {降福簡簡，威儀反反 @詩 周頌 執競}: "descem bênçãos grandes; a postura, grave e cuidadosa" (反反).
+b: {反自箕 @左 僖公 33}: "de volta de 箕".
+c: {去三年不反，然後收其田里 @孟 離婁下}: "se partiu e em três anos não voltou, só então se tomam as suas terras e a sua casa".
