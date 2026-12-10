@@ -705,3 +705,98 @@ c: {夫迹，履之所出，而迹豈履哉 @莊 天運}: "a pegada sai do sapat
 a: {彼童而角，實虹小子 @詩 大雅 抑}: "procurar chifres no (carneiro) sem chifres engana a gente" (童 = sem chifres); {爾羊來思，其角濈濈 @詩 小雅 無羊}: "os teus carneiros vêm, os chifres juntos"; {騂騂角弓，翩其反矣 @詩 小雅 角弓}: "o arco de chifre, bem esticado: solto, volta para trás".
 b: {總角之宴，言笑晏晏 @詩 國風 氓}: "quando éramos crianças de cabelo em chifres (總角, as duas tranças), brincávamos e ríamos"; {誰謂雀無角 @詩 國風 行露}: "quem diz que o pardal não tem chifre (bico)?".
 c: {甯戚飯牛居車下，望桓公而悲，擊牛角疾歌 @呂 卷十九}: 甯戚, que dava de comer aos bois, "bateu no chifre do boi e cantou" (e o duque o chamou para o seu serviço).
+
+## 勿
+a: {經始勿亟，庶民子來 @詩 大雅 靈臺}: "(o rei) começou (a torre) sem pressa, e o povo veio como filhos"; {子子孫孫，勿替引之 @詩 小雅 楚茨}: "filhos dos filhos, não deixeis cair (o rito), continuai-o".
+b: {蔽芾甘棠，勿翦勿伐 @詩 國風 甘棠}: "a pereira frondosa: não a podeis, não a corteis"; {在《乾》之《姤》，曰：『潛龍勿用 @左 昭公 29}: o Zhouyi citado pela linha ([[Hex01L1]], o hexagrama [[Hex01]] que muda em [[Hex44]]), numa conversa sobre os dragões.
+c: {賢者能勿喪耳 @孟 告子上}: "o sábio só consegue não o perder" (o coração bom, que todos têm).
+d: {守而勿失 @淮 主術訓}: "guardar e não perder".
+
+## 日
+a: {吉日維戊，既伯既禱 @詩 小雅 吉日}: "o dia bom é (o dia) 戊: já se fez a prece (pela caça)" (um dos dez nomes de dia); {五日為期，六日不詹 @詩 小雅 采綠}: "cinco dias era o prazo; no sexto, ele não aparece".
+b: {九月，戊申朔，日有食之 @左 僖公 5}: "no nono mês, (dia) 戊申, primeiro do mês, o sol foi comido" (um eclipse, como nos ossos); {夏之日，冬之夜 @詩 國風 葛生}: "os dias do verão, as noites do inverno" (o luto).
+c: {昔者十日並出，萬物皆照 @莊 齊物論}: "outrora dez sóis saíram juntos, e todas as coisas foram iluminadas" (o mito dos dez sóis); {日中則移，月滿則虧 @策 秦 三}: "o sol do meio-dia se move, a lua cheia mingua", um provérbio (語曰).
+d: {逮至堯之時，十日並出，焦禾稼 @淮 本經訓}: "no tempo de 堯, dez sóis saíram juntos e queimaram as plantações" (até o arqueiro 羿 os abater).
+
+## 若
+a: {王若曰：「爾殷遺多士 @書 多士}: 王若曰, "o rei falou assim", a abertura dos discursos (como nos ossos e nos bronzes); {既庭且碩，曾孫是若 @詩 小雅 大田}: "(os grãos) retos e grandes: o descendente fica contente (若 = de acordo, satisfeito)"; {我馬維駱，六轡沃若 @詩 小雅 皇皇者華}: 沃若, "macias, lustrosas" (as rédeas): 若 depois da palavra, como no Zhouyi.
+b: {桑之未落，其葉沃若 @詩 國風 氓}: "a amoreira, antes de perder as folhas: as folhas lustrosas"; {故民入川澤山林，不逢不若 @左 宣公 3}: "o povo entrava nos rios e nas matas sem encontrar o que não lhe era favorável (不若)" (graças aos caldeirões de 禹, que mostravam os seres).
+c: {惟爾元孫發也，不若旦也 @書 周武王有疾周公所自以代王之志}: "o vosso neto 發 não é como (não vale) 旦" (o duque de Zhou se oferece no lugar do rei; tiras de 清華).
+d: {故老子曰：「大直若屈，大巧若拙 @淮 道應訓}: "o muito reto parece curvo, o muito hábil parece desajeitado".
+
+## 朋
+a: {既見君子，錫我百朋 @詩 小雅 菁菁者莪}: "vi o senhor, e ele me deu cem 朋 (de conchas)", a dádiva como nos bronzes; {每有良朋，況也永歎 @詩 小雅 常棣}: "os bons amigos só suspiram longamente" (mas não ajudam como os irmãos).
+b: {朋酒斯饗，曰殺羔羊 @詩 國風 七月}: 朋酒, "um par de jarros de vinho" (o par, como os dois cordões), na festa do fim do ano; {彼其之子，碩大無朋 @詩 國風 椒聊}: "aquele senhor, grande, sem par".
+c: {父子有親，君臣有義，夫婦有別，長幼有序，朋友有信 @孟 滕文公上}: "entre amigos, a confiança", uma das cinco relações.
+d: {元龜岠冉長尺二寸，直二千一百六十，為大貝十朋 @漢 卷24}: "a grande tartaruga, de um pé e duas polegadas, vale 2160 (moedas), ou dez 朋 de conchas grandes"; e logo adiante: "duas conchas grandes fazem um 朋" (大貝四寸八分以上，二枚為一朋).
+
+## 後
+a: {允文文王，克開厥後 @詩 周頌 武}: "o rei 文, verdadeiramente culto, abriu o caminho para os que vieram depois" (os descendentes); {予曰有先後 @詩 大雅 緜}: "eu (o rei) tenho os que vão na frente e os que vão atrás" (os auxiliares); {老馬反為駒，不顧其後 @詩 小雅 角弓}: "o cavalo velho se faz de potro, sem pensar no depois".
+b: {江有汜，子歸，不我以，不我以，其後也悔 @詩 國風 江有汜}: "ela vai casar e não me leva: depois vai se arrepender" (o "depois" de um 悔, como no Zhouyi).
+c: {不孝有三，無後爲大 @孟 離婁上}: 無後, "não ter descendência", a maior falta para com os pais.
+d: {入先者，勇也；出後者，義也 @淮 道應訓}: "entrar primeiro é coragem, sair por último é justiça" (as virtudes do ladrão 蹠, em tom de ironia).
+
+## 永
+a: {王其德之，用祈天永命 @書 召誥}: "que o rei pratique a virtude, para pedir ao céu um mandato longo"; {孝子不匱，永錫爾類 @詩 大雅 既醉}: "os filhos fiéis não se esgotam: (o céu) vos dará para sempre (descendentes) da vossa espécie"; {終其永懷 @詩 小雅 正月}: "até o fim, a longa saudade".
+b: {漢之廣矣，不可泳思，江之永矣，不可方思 @詩 國風 漢廣}: "o 漢 é largo, não se atravessa a nado; o 江 é longo, não se atravessa de jangada" (永, o rio longo, ao lado de 泳, nadar); {永矢弗諼 @詩 國風 考槃}: "jura para sempre não esquecer".
+c: {詩言志，歌永言 @書 舜典}: "o poema diz a intenção; o canto alonga as palavras".
+d: {故文德為貴，而威武為下，此天下之所以永全也 @繁露 卷6}: "a virtude civil acima, a força das armas abaixo: assim o mundo se conserva inteiro por muito tempo".
+
+## 艱
+a: {我受命無疆惟休，亦大惟艱 @書 君奭}: "recebemos o mandato, sem limites, e isso é uma graça; e é também muito difícil"; {公尸燕飲，無有後艱 @詩 大雅 鳬鷖}: "o representante dos antepassados bebe e se alegra: não haverá desgraça depois" (o rito afasta o 艱).
+b: {出自北門，憂心殷殷，終窶且貧，莫知我艱 @詩 國風 北門}: "saio pela porta do norte, o coração aflito; pobre e sem nada, ninguém sabe da minha dificuldade"; {險阻艱難，備嘗之矣 @左 僖公 28}: "perigos, obstáculos, dificuldades: provou de todos" (o duque 文 de 晉, depois de dezenove anos fora do país).
+c: {暨稷播，奏庶艱食鮮食 @書 益稷}: 艱食, "o alimento difícil" (o grão que custa a crescer, ao lado da carne fresca, 鮮食).
+d: {楚師深入，戰於鴻門，曾無藩籬之艱 @史 卷6}: "o exército de 楚 entrou fundo, lutou em 鴻門, sem nenhuma dificuldade de cercas (sem obstáculo)".
+
+## 恤
+a: {惟王受命，無疆惟休，亦無疆惟恤 @書 召誥}: "o rei recebeu o mandato: uma graça sem limites, e também uma preocupação sem limites"; {出則銜恤，入則靡至 @詩 小雅 蓼莪}: "ao sair, levo a aflição na boca; ao entrar, não tenho a quem ir" (o filho sem pai e mãe).
+b: {伍之人祭祀同福，死喪同恤 @國 齊語}: "os do mesmo grupo de cinco famílias partilham a bênção dos sacrifícios e se socorrem nas mortes"; {恤民為德 @左 襄公 7}: "cuidar do povo é a virtude".
+c: {詩曰：“禮義之不愆，何恤人之言兮 @荀 天論篇}: "se não falto ao rito e ao justo, por que me afligiria com o que dizem os outros?".
+d: {在位者驕奢，不恤元元 @外傳 卷第1}: "os que estavam no poder, arrogantes, não cuidavam do povo".
+
+## 歲
+a: {戊辰，王在新邑烝祭，歲文王騂牛一，武王騂牛一 @書 洛誥}: 歲 como sacrifício (como nos ossos): "no dia 戊辰, o rei, na nova cidade, fez o sacrifício 烝; ofereceu em 歲 um touro vermelho ao rei 文, e um ao rei 武"; {曰歸曰歸，歲亦莫止 @詩 小雅 采薇}: "voltar, voltar! e o ano já se acaba".
+b: {自我徂爾，三歲食貧 @詩 國風 氓}: "desde que fui para a tua casa, três anos comi pobreza" (三歲, como no Zhouyi); {昔武王伐殷，歲在鶉火 @國 周語下}: "quando o rei 武 atacou os Shang, Júpiter (歲) estava na casa 鶉火"; {日月逝矣，歲不我與 @論 陽貨第十七}: "os dias e os meses passam, os anos não esperam por nós".
+c: {參萬歲而一成純 @莊 齊物論}: "misturar dez mil anos e fazer deles uma só pureza".
+d: {歲餘，復歸世父 @史 卷5}: 歲餘, "mais de um ano depois".
+
+## 三
+a: {作其即位，乃或亮陰，三年不言 @書 無逸}: "quando (高宗) subiu ao trono, ficou de luto, três anos sem falar" (o mesmo 高宗 do [[Hex63L3]]); {三后在天，王配于京 @詩 大雅 下武}: "os três reis (antepassados) estão no céu".
+b: {一日不見，如三月兮 @詩 國風 子衿}: "um dia sem te ver é como três meses"; {子曰：「三人行，必有我師焉 @論 述而第七}: "quando três pessoas caminham juntas, uma delas é o meu mestre" (compare 三人行, [[Hex41L3]]).
+c: {三人行而一人惑，所適者猶可致也 @莊 天地}: "se três caminham e um se perde, ainda se chega aonde se vai" (o mesmo 三人行).
+d: {三人行浴，見玄鳥墮其卵 @史 卷3}: "três (mulheres) foram se banhar e viram um pássaro escuro deixar cair o seu ovo" (簡狄 o engole e concebe 契, o antepassado dos Shang).
+
+## 惕
+b: {誰侜予美，心焉惕惕 @詩 國風 防有鵲巢}: "quem engana o meu amado? o coração inquieto" (惕惕, que o 爾雅 explica como "querer bem"); {無日不惕 @左 襄公 22}: "não há dia sem receio" (um pequeno país diante das ordens dos grandes); {既而皆入其地，王安挺志，一日惕，一日留 @國 吳語}: "um dia depressa, um dia devagar" (韋昭: 惕 = 疾, "rápido").
+c: {今人乍見孺子將入於井，皆有怵惕惻隱之心 @孟 公孫丑上}: "quem vê de repente uma criança prestes a cair no poço sente o sobressalto e a compaixão".
+d: {呉起惕然曰 @淮 道應訓}: 惕然, "alarmado, de sobressalto".
+
+## 幾
+a: {疾大漸，惟幾 @書 顧命}: "a doença avança muito: estou em perigo" (o rei 成 antes de morrer); {庶幾夙夜，以永終譽 @詩 周頌 振鷺}: 庶幾, "quem dera, que (sejamos) dia e noite (diligentes)".
+b: {晉卜偃曰：「期年將有大咎，幾亡國 @左 僖公 14}: o adivinho 卜偃: "dentro de um ano haverá uma grande desgraça (大咎): o país quase se perderá" (幾 = "quase"); {王曰：「幾何 @國 周語中}: "quanto?".
+c: {危微之幾，惟明君子而後能知之 @荀 解蔽篇}: "o ponto mínimo (幾) entre o perigo e o sutil, só o 君子 esclarecido o conhece".
+
+## 喜
+a: {菁菁者莪，在彼中沚，既見君子，我心則喜 @詩 小雅 菁菁者莪}: "vi o senhor, e o meu coração se alegrou"; {我有嘉賓，中心喜之 @詩 小雅 彤弓}: "tenho um hóspede excelente, e no fundo do coração me alegro com ele"; {田畯至喜 @詩 小雅 大田}: "o inspetor dos campos chega e se alegra"; mas 鄭玄 (箋) lê 喜 como 饎, "vinho e comida": "o inspetor chega, (e lhe servem) comida e vinho".
+b: {且以喜樂，且以永日 @詩 國風 山有樞}: "para se alegrar, e para encompridar o dia" (o vinho e a música).
+c: {今夫君子，不喜不樂 @書 耆夜}: "e agora o 君子, sem alegria e sem prazer" (tiras de 清華, uma canção de banquete).
+d: {不哀不樂，不喜不怒 @淮 繆稱訓}: "quem encarna o Caminho não se entristece nem se alegra".
+
+## 甲
+b: {時甲子昧爽，王朝至于商郊牧野 @書 牧誓}: "no dia 甲子, antes da aurora, o rei chegou de manhã a 牧野, nos arredores de Shang" (o dia da batalha contra os Shang).
+c: {填然鼓之，兵刃既接，棄甲曳兵而走 @孟 梁惠王上}: "os tambores rufam, as lâminas se cruzam: (os soldados) largam a couraça e fogem arrastando as armas" (甲 = couraça).
+d: {辛卯夜，若景光十有二明。《易》曰：『先甲三日，後甲三日。』朕甚念年歲未咸登，飭躬齋戒，丁酉，拜況于郊 @漢 卷6}: o imperador 武 cita o [[Hex18]] e faz os ritos no dia 辛卯 e no dia 丁酉, três dias antes e três depois de 甲午.
+
+## 庚
+a: {東有啟明，西有長庚 @詩 小雅 大東}: 長庚, "a estrela da tarde" (Vênus) no oeste, oposta à estrela da manhã no leste.
+b: {春日載陽，有鳴倉庚 @詩 國風 七月}: "o dia de primavera esquenta, canta o papa-figos (倉庚)"; {今將崇諸侯之姦，而披其地，以塞夷庚 @左 成公 18}: 夷庚, "a grande estrada" (entre 吳 e 晉, segundo 杜預).
+c: {季子臯葬其妻，犯人之禾。申祥以告，曰：「請庚之 @禮 檀弓下}: "peço que pague (os grãos estragados)" (庚 = "pagar de volta", segundo 鄭玄).
+
+## 七
+a: {越三日丁巳，用牲于郊，牛二。越翌日戊午，乃社于新邑，牛一、羊一、豕一。越七日甲子 @書 召誥}: a contagem dos dias pelo ciclo: "três dias depois, 丁巳… sete dias depois, 甲子".
+b: {立依於庭牆而哭，日夜不絕聲，勺飲不入口，七日 @左 定公 4}: 申包胥 chora sete dias junto ao muro da corte de 秦, sem beber; o duque de 秦 canta 無衣 e manda o exército; {七日，新城西偏，將有巫者而見我焉 @左 僖公 10}: "daqui a sete dias, a oeste da cidade nova, haverá uma xamã, e por ela me verás" (o espírito do príncipe 申生).
+c: {吾又守之，七日而後能外物 @莊 大宗師}: "guardei-o mais, e em sete dias ele pôde pôr as coisas de fora" (três, sete, nove dias, os degraus do aprendizado); {孔子圍於陳、蔡之間，七日不火食 @莊 山木}: "孔子, cercado entre 陳 e 蔡, passou sete dias sem comida cozida".
+
+## 東
+a: {東有啟明，西有長庚 @詩 小雅 大東}: "no leste, a estrela da manhã; no oeste, a 長庚 (a estrela da tarde)"; {東人之子，職勞不來。西人之子，粲粲衣服 @詩 小雅 大東}: "os filhos da gente do leste só trabalham, sem recompensa; os filhos da gente do oeste, de roupas brilhantes" (o leste dos Shang vencidos e o oeste dos Zhou).
+b: {我東曰歸，我心西悲 @詩 國風 東山}: "no leste, (quando) disseram 'voltar', o meu coração se entristeceu para o oeste"; {嘒彼小星，三五在東 @詩 國風 小星}: "as estrelas pequenas, três, cinco, no leste".
