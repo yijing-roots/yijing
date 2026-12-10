@@ -461,3 +461,15 @@ d: {吾馬之失，安得不食子之苗 @淮 人間訓}: "o meu cavalo escapou:
 ## 貞
 c: {凡國大貞，卜立君，卜大封 @周禮 春官宗伯}: 大貞, "a grande consulta" do país (a escolha do soberano, as grandes concessões de terra): 貞 ainda é "consultar"; {貞而不撓，說在勝 @墨 經下}: "firme e sem se curvar": no 墨子, 貞 é a viga que aguenta o peso sem vergar ({貞，衡木如重焉而不撓 @墨 經說下}), um uso concreto de 貞 = "firme".
 d: {束縛桎梏，不諱其恥，不可謂貞 @淮 氾論訓}: 貞, "a integridade" (de quem não aceita a vergonha); {守節貞理，守死不往 @外傳 卷第1}: a moça que recusa ir ao casamento mal preparado: 貞 já é a firmeza da mulher, o sentido mais comum depois.
+
+## 用
+a: {越三日丁巳，用牲于郊 @書 召誥}: "usar (oferecer) as vítimas" no sacrifício do subúrbio (dois bois), o sentido dos ossos oraculares; {吉蠲為饎，是用孝享 @詩 小雅 天保}: 是用, "com isso, por isso" (oferecer aos ancestrais: compare 用享 no Zhouyi); {謀夫孔多，是用不集 @詩 小雅 小旻}: "por isso não se chega a nada" (no poema em que "a nossa tartaruga, cansada, já não nos diz o plano").
+b: {宋公使邾文公用鄫子于次睢之社 @左 僖公 19}: "usar" alguém como oferenda no altar da terra (o texto condena o ato); {鼓、用牲於社 @左 莊公 25}: no eclipse, "tocar os tambores e oferecer vítimas no altar da terra"; {于以用之，公侯之事 @詩 國風 采蘩}: "onde usá-la? no sacrifício do senhor".
+c: {見賢焉，然後用之 @孟 梁惠王下}: "empregar" (uma pessoa, no governo); {禹用力，而湯用兵 @莊 天運}: 用兵, "fazer a guerra".
+d: {甲子受制，木用事 @淮 天文訓}: 用事, "estar no comando" (a madeira, uma das cinco fases, rege 72 dias).
+
+## 孚
+a: {儀刑文王，萬邦作孚 @詩 大雅 文王}: "tomai 文王 como modelo, e dez mil países terão confiança" (毛傳: "孚，信也"); {故一人有事于四方，若卜筮，罔不是孚 @書 君奭}: "quando o rei agia nas quatro direções, era como a consulta (com a tartaruga e as varetas): ninguém deixava de confiar" (孚 junto da adivinhação).
+b: {小信未孚，神弗福也 @左 莊公 10}: antes de uma batalha, o duque diz que nunca aumenta as vítimas e o jade das oferendas, "sempre com sinceridade"; a resposta: "uma sinceridade pequena ainda não inspira confiança (孚): os espíritos não abençoam"; {獄成而孚 @書 呂刑}: "o processo concluído, e digno de fé".
+c: {孚尹旁達，信也 @禮 聘義}: o brilho do jade que aparece por fora (孚尹), comparado à confiança; {天既孚命正厥德 @書 高宗肜日}: "o Céu já deu (ou confirmou) o mandato, para corrigir a virtude".
+d: {夫鴻鵠之未孚於卵也 @淮 人間訓}: "quando o cisne ainda não saiu do ovo" (孚 = chocar, eclodir, o sentido do 說文); {不得良雞覆伏孚育 @外傳 卷第5}: "sem uma boa galinha que cubra e choque (o ovo)".
