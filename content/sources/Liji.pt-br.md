@@ -1,4 +1,4 @@
 ---
 title: Liji
 ---
-《禮記》 ("Registros dos ritos"): textos sobre os ritos reunidos pelos letrados dos séc. IV-I AEC e organizados no séc. I AEC (戴聖). Vários capítulos (坊記, 表記, 緇衣) citam o Zhouyi como palavras de 孔子 (ver [[Citações antigas do Zhouyi]]). Texto do Wikisource. Descrição de memória.
+《禮記》 ("Registros dos ritos"): textos sobre os ritos reunidos pelos letrados dos séc. IV-I AEC e organizados no séc. I AEC (戴聖). Vários capítulos (坊記, 表記, 緇衣) citam o Zhouyi como palavras de 孔子 (ver [[Citações antigas do Zhouyi]]). Texto do Wikisource. As citações do Zhouyi nos três capítulos foram conferidas no texto; as datas são de memória. O 緇衣 das tiras de 郭店 (c. 300 AEC) não tem a citação do Yi (ver [[Citações antigas do Zhouyi]]).

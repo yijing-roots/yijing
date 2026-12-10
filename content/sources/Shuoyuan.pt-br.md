@@ -1,4 +1,4 @@
 ---
 title: Shuoyuan
 ---
-《說苑》: histórias e falas exemplares reunidas por 劉向 (77-6 AEC) a partir de textos mais antigos. Cita muito o Zhouyi (ver [[Citações antigas do Zhouyi]]). Texto do Wikisource. Descrição de memória.
+《說苑》: histórias e falas exemplares reunidas por 劉向 (77-6 AEC) a partir de textos mais antigos. Cita muito o Zhouyi (ver [[Citações antigas do Zhouyi]]). Texto do Wikisource. Datas de 劉向 conferidas na Wikipedia (em inglês); o resto da descrição é de memória.

@@ -12,7 +12,7 @@ Os anos são os dos fatos narrados, não os da escrita: o [[Zuozhuan]] e o [[Guo
 * **c. 636 AEC** (Guoyu, 晉語四, 董因): 得泰之八, "天地配亨，小往大來" ≈ [[Hex11]] (小往大來 é do julgamento; 天地配亨 é a leitura do adivinho).
 * **635 AEC** (Zuozhuan, 僖公二十五年): 遇大有之睽, "遇公用享于天子之卦也" ≈ [[Hex14L3]] (recebido: 公用亨于天子): 享 ("oferecer o banquete") por 亨.
 * **597 AEC** (Zuozhuan, 宣公十二年): 周易有之，在師之臨曰："師出以律，否臧凶" = [[Hex07L1]], igual. Aqui a linha é citada numa discussão, sem consulta.
-* **564 AEC** (Zuozhuan, 襄公九年): 遇艮之八, e a senhora 穆姜 cita 隨，元亨利貞，无咎 = [[Hex17]], e o comenta com as quatro virtudes (元，體之長也…), as mesmas palavras do 文言 de [[Hex01]]. (No texto do Wikisource que usamos falta o 无 de 无咎; as edições comuns o têm: a conferir.)
+* **564 AEC** (Zuozhuan, 襄公九年): 遇艮之八, e a senhora 穆姜 cita 隨，元亨利貞，无咎 = [[Hex17]], e o comenta com as quatro virtudes (元，體之長也…), as mesmas palavras do 文言 de [[Hex01]]. (No texto do Wikisource que usamos, e também no do ctext.org, falta o 无 de 无咎; o 春秋左傳注疏 de 阮元 (卷30, a citação no subcomentário: 「元亨利貞，無咎」) e o 太平御覽 (卷727) o têm: é um erro dessas cópias digitais. Conferido no Wikisource.)
 * **545 AEC** (Zuozhuan, 襄公二十八年): 周易有之，在復之頤曰："迷復凶" = [[Hex24L6]], igual (citação numa discussão).
 * **537 AEC** (Zuozhuan, 昭公五年): 遇明夷之謙: o adivinho comenta, parte por parte, 明夷于飛, 垂其翼, 君子于行, 三日不食, 有攸往, 主人有言 = [[Hex36L1]], igual.
 * **535 AEC** (Zuozhuan, 昭公七年): 遇屯 e 遇屯之比: 元亨 e 利建侯 = [[Hex03]], igual.
@@ -26,12 +26,12 @@ Aqui o Zhouyi é citado como autoridade ("o Yi diz: …"), sem consulta. Só as 
 * [[Liji]] (compilado no séc. I AEC; os capítulos são mais antigos):
     * 表記: "初筮告，再三瀆，瀆則不告" = [[Hex04]]; "不家食，吉" = [[Hex26]]; "不事王侯，高尚其事" = [[Hex18L6]]. Todas iguais.
     * 坊記: "東鄰殺牛，不如西鄰之禴祭，寔受其福" ≈ [[Hex63L5]] (寔 por 實); **"不耕穫，不菑畬，凶"** ≈ [[Hex25L2]], onde o texto recebido termina com 則利有攸往 ("então é favorável ter aonde ir"): o 坊記 conhecia a linha com o sentido oposto.
-    * 緇衣: "不恆其德，或承之羞" = [[Hex32L3]], e "恆其德偵，婦人吉，夫子凶" ≈ [[Hex32L5]] (偵 por 貞; ver [[偵]]).
+    * 緇衣: "不恆其德，或承之羞" = [[Hex32L3]], e "恆其德偵，婦人吉，夫子凶" ≈ [[Hex32L5]] (偵 por 貞; ver [[偵]]). O 緇衣 das tiras de 郭店 (c. 300 AEC) não tem esta citação (ver abaixo, "O que não foi conferido").
     * 經解: "君子慎始，差若豪氂，繆以千里" é dado como palavra do 易, mas não está no Zhouyi nem nos comentários que conhecemos ([[Shuoyuan]], 建本, cita algo parecido).
 * [[Xunzi]] (séc. III AEC), 大略: "復自道，何其咎" = [[Hex09L1]] (sem o 吉 final).
 * [[Lushi Chunqiu]] (c. 239 AEC): 務本, "復自道，何其咎，吉" = [[Hex09L1]], igual; **慎大, "愬愬履虎尾，終吉"** ≈ [[Hex10L4]] (recebido: 履虎尾，愬愬終吉), com a ordem trocada.
 * [[Huainanzi]] (139 AEC): 人間訓, "潛龍勿用" = [[Hex01L1]] e "君子終日乾乾，夕惕若厲，無咎" = [[Hex01L3]]; 繆稱訓, "亢龍有悔" = [[Hex01L6]], "含章可貞" = [[Hex02L3]], "乘馬班如，泣血漣如" = [[Hex03L6]], "即鹿無虞，惟入于林中，君子幾不如舍，往吝" = [[Hex03L3]], "同人於野，利涉大川" ≈ [[Hex13]] (sem 亨); 齊俗訓, "履霜，堅冰至" = [[Hex02L1]]; 氾論訓, "小過亨，利貞" = [[Hex62]]; 泰族訓, "鳴鶴在陰，其子和之" = [[Hex61L2]].
-* [[Shuoyuan]] (劉向, séc. I AEC; capítulos nomeados de memória): 正諫, "王臣蹇蹇，匪躬之故" = [[Hex39L2]]; 敬慎, **"謙亨，君子有終吉"** ≈ [[Hex15]] (recebido: 謙：亨，君子有終, sem 吉); 奉使, "渙其群，元吉" = [[Hex59L4]]; 至公, "無首，吉" = o 用九 de [[Hex01]]; 雜言, "困亨貞，大人吉，無咎。有言不信" = [[Hex47]]; 反質, "東鄰殺牛，不如西鄰之禴祭" = [[Hex63L5]]. O 反質 também conta que 孔子, ao tirar 賁, suspirou (a mesma história está no 孔子家語).
+* [[Shuoyuan]] (劉向, séc. I AEC; capítulos conferidos pelo número do 卷 e pelo assunto no Wikisource: 卷9 正諫, 卷10 敬慎, 卷12 奉使, 卷14 至公, 卷17 雜言, 卷20 反質): 正諫, "王臣蹇蹇，匪躬之故" = [[Hex39L2]]; 敬慎, **"謙亨，君子有終吉"** ≈ [[Hex15]] (recebido: 謙：亨，君子有終, sem 吉); 奉使, "渙其群，元吉" = [[Hex59L4]]; 至公, "無首，吉" = o 用九 de [[Hex01]]; 雜言, "困亨貞，大人吉，無咎。有言不信" = [[Hex47]]; 反質, "東鄰殺牛，不如西鄰之禴祭" = [[Hex63L5]]. O 反質 também conta que 孔子, ao tirar 賁, suspirou (a mesma história está no 孔子家語, 卷2; conferido).
 
 As diferenças em negrito foram postas nas listas de variantes das linhas.
 
@@ -39,7 +39,7 @@ As diferenças em negrito foram postas nas listas de variantes das linhas.
 Procuradas da mesma forma em [[Zhanguo Ce]], [[Shiji]], [[Hanshi Waizhuan]], [[Chunqiu Fanlu]], [[Xinxu]], [[Yantielun]], [[Hanshu]], [[Baihutong]], [[Lunheng]] e [[Hou Hanshu]]. Nestes textos, a maior parte das citações do "易" é do 繫辭 e do 文言, não do texto das linhas. As citações das linhas são quase sempre iguais ao texto recebido, e as diferenças que importam já estão nas listas de variantes, porque o [[Wang Huaping 2020]] as registra: 史記 屈原傳, 井泄…可以汲 ([[Hex48L3]]); 史記 春申君傳 e 新序, 狐涉水，濡其尾 ([[Hex64]]); 白虎通, 介如石 ([[Hex16L2]]); 漢書, 日中見昧 ([[Hex55L3]]) e 在中餽，無攸遂 ([[Hex37L2]]); 淮南子 e 論衡, 窺 ([[Hex55L6]]). O que é novo:
 * [[Zhanguo Ce]], 秦策四 (fala de um conselheiro a 秦, séc. III AEC): "狐濡其尾", "isto quer dizer que começar é fácil, terminar é difícil" ([[Hex64]], abreviado). É a mesma fala que o [[Shiji]] (春申君傳) dá com 狐涉水，濡其尾.
 * [[Shiji]], 范雎蔡澤傳 (fala de 蔡澤, c. 255 AEC): "亢龍有悔" ([[Hex01L6]]) e, como "palavra do sábio", "飛龍在天，利見大人" ([[Hex01L5]]). 陳杞世家 e 田敬仲完世家 recontam a consulta de 672 AEC do 左傳 (觀之否); o 田敬仲完世家 diz 卜 ("consultar") onde o 陳杞世家 diz 以周易筮之.
-* [[Hanshi Waizhuan]], 卷3 (o conselho de 周公 a 伯禽) e 卷8: **"謙亨，君子有終吉"** ≈ [[Hex15]], com o mesmo 吉 a mais do [[Shuoyuan]]. A lista de variantes do 校釋 cita, para o 韓詩外傳, 危 em vez de 厲 em [[Hex52L3]]; o nosso texto do Wikisource tem 厲 (as edições diferem; não conferido).
+* [[Hanshi Waizhuan]], 卷3 (o conselho de 周公 a 伯禽) e 卷8: **"謙亨，君子有終吉"** ≈ [[Hex15]], com o mesmo 吉 a mais do [[Shuoyuan]]. A lista de variantes do 校釋 cita, para o 韓詩外傳, 危 em vez de 厲 em [[Hex52L3]]; o nosso texto do Wikisource (卷2) tem 厲, e também as edições 四部叢刊 e 四庫全書 do Wikisource. O 危 aparece em autores do séc. XVII que citam o 韓詩外傳: 何楷《古周易訂詁》 (「易曰艮其限列其夤危薰心」) e 毛奇齡《仲氏易》 (「韓詩外傳引易作危」); talvez seja daí que o 校釋 o tira (conferido no Wikisource; a edição que o 校釋 usa não foi vista).
 * [[Hanshu]], 宣元六王傳: **"借用白茅，無咎"** ≈ [[Hex28L1]] (借 por 藉).
 * [[Xinxu]], 雜事: "中孚處魚吉" ≈ [[Hex61]] (處 por 豚). Este texto do Wikisource tem erros de conversão (鹹 por 咸 na mesma frase), então o 處 pode ser erro da cópia: não foi posto nas variantes.
 * [[Yantielun]]: "焚如棄如" ([[Hex30L4]], sem o 死如 do meio) e "東鄰殺牛，不如西鄰之禴祭也" ([[Hex63L5]]); [[Lunheng]]: "東鄰殺牛，不如西鄰之祭" (sem 禴). São citações abreviadas, não variantes.
@@ -59,8 +59,8 @@ Consultas em que o texto dito não é o do Zhouyi que conhecemos (vem de outro l
 
 ## O que não foi conferido
 * **Nenhum destes textos é um manuscrito.** São textos transmitidos: copiados por mais de dois mil anos, fixados pelos editores Han (o 左傳 que lemos é o da edição com o comentário de 杜預, séc. III EC) e, aqui, numa edição moderna do Wikisource, em escrita normalizada. Os copistas podem ter acertado as citações pelo texto do Zhouyi que conheciam: por isso a igualdade com o texto recebido pesa pouco, e as formas dos caracteres não dizem nada sobre a época. O que resistiu a essa uniformização (衁, 貺, 享 no 左傳; 凶 no 禮記; as frases que não são do Zhouyi; o modo de nomear as linhas, "乾之姤", em vez de 初九) tem mais valor justamente por isso (interpretação nossa).
-* Para comparar com manuscritos: o capítulo 緇衣 existe também em tiras de bambu de Chu (郭店, c. 300 AEC, e 上博 vol. 1); vale ver se elas trazem a citação do Zhouyi e com que caracteres (não conferido: não temos esses livros). Do 左傳 e do 國語 não conhecemos manuscritos antigos com estas passagens (de memória, a conferir).
-* Os textos são os do Wikisource; não foram comparados com outra edição (ver a falta de 无 no 襄公九年).
+* Para comparar com manuscritos: o capítulo 緇衣 existe também em tiras de bambu de Chu (郭店, c. 300 AEC, e 上博 vol. 1). **No 緇衣 de 郭店 não há a citação do Zhouyi**: o trecho termina com o verso do 詩 (宋人有言曰：人而無恆，不可為卜筮也…《詩》云：「我龜既厭，不我告猶。」), sem o 兌命 e sem o 易曰 que o 禮記 acrescenta ([[Hex32L3]], [[Hex32L5]]). Conferido na transcrição do 郭店楚墓竹簡 no Wikisource, que põe lado a lado o texto das tiras e o do 禮記 (não nas fotos). Também o 禮記 escreve 南人 onde as tiras de 郭店 e de 上博 têm 宋人 (nota do 禮記/緇衣 do Wikisource). O 緇衣 de 上博 não foi conferido. A citação do Yi no 緇衣 pode então ser posterior a c. 300 AEC (interpretação nossa). Do 左傳 e do 國語 não conhecemos manuscritos antigos com estas passagens (de memória, a conferir).
+* Os textos são os do Wikisource; em geral não foram comparados com outra edição (a falta de 无 no 襄公九年 foi conferida no 春秋左傳注疏 de 阮元: é um erro da cópia).
 * As datas foram calculadas a partir do ano do duque (por exemplo, 莊公二十二年 = 672 AEC).
 * Os textos dos séc. IV-I AEC também são do Wikisource e não foram comparados com outra edição; foram procurados pelas frases exatas do texto recebido (frases de 4 caracteres ou mais) e pelas palavras 易曰, 周易, 易稱: uma citação com outras palavras pode ter escapado.
 * Também foram procurados, sem citações do Zhouyi: 法言, 儀禮, 周禮, 春秋公羊傳, 春秋穀梁傳, 列子, 墨子, 晏子春秋 (só frases comuns como 三日不食). O 管子 traz um "易曰" que não é do Zhouyi.

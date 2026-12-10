@@ -18,8 +18,8 @@ O que os dicionários dizem da China não foi conferido nas fontes chinesas, sal
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
 * [[Wang Xiaodun]] (上册) (p. 295): 族, "clã", é uma flecha sob a bandeira (veja [[Flag]]).
-* [[Wang Xiaodun]] (p. 728), citando o 禮記 (月令) e 鄭玄: no rito de 高禖, a mulher recebia arco e flechas (授以弓矢), "sinal de pedir um filho homem" (não conferido).
-* [[Eberhard]] (PDF p.57): arco e flechas anunciam o nascimento de um menino; no terceiro dia, atiravam-se flechas de artemísia com um arco de amoreira, para afastar os maus espíritos (o 禮記 conta o costume; não conferido).
+* [[Wang Xiaodun]] (p. 728), citando o 禮記 (月令) e 鄭玄: no rito de 高禖, a mulher recebia arco e flechas (授以弓矢), "sinal de pedir um filho homem". O 月令 (仲春) diz: 「是月也，玄鳥至。至之日，以大牢祠于高禖…帶以弓韣，授以弓矢于高禖之前」 (conferido no 禮記 do Wikisource; a nota de 鄭玄, conferida no 禮記正義 do Wikisource, diz 「帶以弓韣，授以弓矢，求男之祥也」, e explica que as mulheres eram as do rei 「今有娠者」, "que agora estão grávidas").
+* [[Eberhard]] (PDF p.57): arco e flechas anunciam o nascimento de um menino; no terceiro dia, atiravam-se flechas de artemísia com um arco de amoreira, para afastar os maus espíritos (o 禮記 conta o costume: no 內則, três dias depois do nascimento do filho do senhor, 「射人以桑弧蓬矢六，射天地四方」, "o arqueiro, com arco de amoreira e flechas de artemísia, atira seis vezes: ao céu, à terra e às quatro direções"; também no 射義: 「故男子生，桑弧蓬矢六，以射天地四方」. Conferido no Wikisource. O 禮記 não fala em afastar os maus espíritos: isso é de Eberhard).
 * [[Eberhard]] (PDF p.24): partir uma flecha ao meio selava um acordo.
 
 ## Com os desenhos

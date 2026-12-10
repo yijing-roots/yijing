@@ -13,11 +13,11 @@ A linha 1 do [[Hex60]] tem 戶庭 no texto recebido, mas Mawangdui tem 戶牖. E
 * As fontes:
     * [[Hex60L1]]: o texto recebido tem 不出戶庭; Mawangdui (o texto, nosso `mw`: 不出戶牖) e o 繫辭 de Mawangdui (o comentário que cita esta linha) têm 戶牖.
     * [[Hex60L2]]: o texto recebido e a pedra de Xiping têm 不出門庭; Mawangdui tem 門廷.
-* O 繫辭 recebido também cita a linha com 戶庭 (não conferido por nós).
+* O 繫辭 recebido também cita a linha com 戶庭: 「不出戶庭，無咎。」子曰：「亂之所生也，則言語以為階…」 (繫辭上; conferido no 周易正義 do Wikisource).
 * O [[Wang Huaping 2020]] (p.417): em Mawangdui, o 戶牖 da linha 1 e o 門庭 da linha 2 são bem diferentes, e o texto recebido talvez esteja errado. Ele cita 張政烺 e 侯乃峰 (2009, p.469). 侯乃峰 observa que 牖 rima com 咎 (無咎, no fim da mesma linha), o que confirma o erro do texto recebido.
 * Na explicação, ele diz que as linhas 1 e 2 falam do limite do corpo. A linha 1 está embaixo da linha 2, e o 戶牖 deve ser menor que o 門庭: 戶 é o quarto, e "não sair do 戶牖" é não sair do quarto.
 * O [[Shuowen Jiezi]] registra 戶 e 牖 juntos como as aberturas do quarto: "扆：戶牖之閒謂之扆" — "o espaço entre a porta e a janela se chama 扆".
-* No 道德經 (cap. 47), o par também aparece: 不出戶，知天下；不窺牖，見天道 (citado de memória, a conferir; a nossa cópia do 道德經 está vazia).
+* No 道德經 (cap. 47), o par também aparece: 不出戶，知天下；不窺牖，見天道 (conferido em edições do 道德經 no Wikisource, como o 道德真經取善集, 卷8; o 呂氏春秋 (卷17, 君守) cita 不出於戶而知天下，不窺於牖而知天道, e o 淮南子 (主術訓) tem 不出戶而知天下，不窺牖而知天道).
 
 ## Interpretações
 * (張政烺, 侯乃峰, 王化平) O texto antigo tinha 戶牖: a porta e a janela do quarto, e a linha 2 passa ao portão e ao pátio, mais largos.

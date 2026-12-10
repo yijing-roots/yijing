@@ -21,7 +21,7 @@ Desenho à mão do editor (à esquerda) e foto (à direita) da tira 32 (・九�
 * **Composição:** ⿱日絲
     * 日: o sol.
     * 絲: dois fios de seda.
-* O [[Shuowen Jiezi]] explica 顯 como "o enfeite brilhante da cabeça" (頭明飾也), de 頁, com o som de 㬎. A entrada de 㬎 falta no nosso 說文 do Wikisource. De memória, ela diz: "muitas coisas miúdas; de 日, ver os fios ao sol; o 古文 usa-o por 顯" (眾微杪也。从日中視絲。古文以爲顯字). A conferir.
+* O [[Shuowen Jiezi]] explica 顯 como "o enfeite brilhante da cabeça" (頭明飾也), de 頁, com o som de 㬎. A entrada de 㬎 diz: "muitas coisas miúdas; de 日, ver os fios ao sol; o 古文 usa-o por 顯" (「衆微杪也。从日中視絲。古文以爲顯字。」), e continua: "ou: o aspecto de muitas bocas; lê-se como 唫; ou é 繭, os pequenos casulos que há no meio da seda bruta" (或曰衆口皃。讀若唫唫。或以爲繭；繭者，絮中往往有小繭也). Conferido no 說文 do Wikisource (卷7, e a edição 四部叢刊).
 
 ### Formas antigas
 Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não foi consultado (estava fora do ar em 2026-12-09).
@@ -32,5 +32,5 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não foi consultado (estava fora do ar
 * Nos bronzes do Zhou do Oeste, a fórmula 丕顯 ("grandemente ilustre") é muito comum. Se ela se escreve com ou sem 頁 não foi conferido.
 
 ## Interpretações
-* 㬎 é provavelmente a forma mais antiga de 顯 (como diria o 說文); o 頁 teria sido acrescentado depois. Fuyang conserva a forma sem a cabeça (interpretação nossa, apoiada no 說文 de memória).
+* 㬎 é provavelmente a forma mais antiga de 顯 (como diria o 說文); o 頁 teria sido acrescentado depois. Fuyang conserva a forma sem a cabeça (interpretação nossa, apoiada no 說文).
 * O desenho mostra os fios de seda vistos contra o sol: o que só se vê com luz, o que fica à mostra. 顯比 seria então "a união que se mostra", "a aliança às claras" (interpretação nossa, a conferir ao traduzir).

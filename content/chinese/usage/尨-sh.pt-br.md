@@ -47,7 +47,7 @@ Textos conferidos na edição do Wikisource.
 * [[Zuozhuan]], 閔公二年 (660 AEC): o duque de 晉 manda o príncipe herdeiro 申生 à guerra vestido com uma roupa de duas cores (偏衣, 尨服). Os oficiais leem isso como mau sinal: "衣之尨服，遠其躬也" ("vesti-lo com uma roupa mesclada é afastá-lo de si"), "尨，涼" ("o mesclado é frio"), "尨奇無常" ("o mesclado é estranho, sem regra").
 * [[Zuozhuan]], 僖公五年 (655 AEC, contado como lembrança de antes): os versos de 士蒍 "狐裘尨茸，一國三公，吾誰適從？" ("o casaco de pele de raposa, todo desgrenhado; um país, três senhores: a quem vou seguir?"). 尨茸: o pelo emaranhado, em desordem.
 * [[Erya]], 釋畜, sobre os cães: "未成毫，狗。… 尨，狗也。" ("O que ainda não tem o pelo formado é 狗 [o filhote]. … 尨 é cão.")
-* 周禮, 地官, 牧人: "凡外祭毀事，用尨可也" ("nos sacrifícios de fora e nos ritos de destruição, pode-se usar o [animal] 尨"). Que 尨 aqui seja "de cor misturada, não pura" é a leitura dos comentadores (citado de memória, a conferir).
+* 周禮, 地官, 牧人: "凡外祭毀事，用尨可也" ("nos sacrifícios de fora e nos ritos de destruição, pode-se usar o [animal] 尨"). A nota de 鄭玄 cita 杜子春 (séc. I EC): 「尨謂雜色不純」, "尨 quer dizer de cor misturada, não pura"; e diz que o texto antigo escrevia 龍 em vez de 尨 (故書…尨作龍). (Texto conferido no 周禮 do Wikisource; a nota, no 周禮註疏, 卷十三, do Wikisource.)
 * Palavras do [[Shuowen Jiezi]] com 尨 dando o som: 牻 "o boi de pelo branco e preto misturado"; 哤 "palavras discordantes; ou: fala confusa"; 駹 "o cavalo de cara e testa brancas"; 厖 "pedra grande".
 * O [[Shuowen Jiezi]] dá a 蒙 o nome de uma planta: "蒙，王女也" (como o cita o [[Shangbo Duben III]], p.3; falta na nossa edição do 說文). O [[Erya]] (釋草) tem "蒙，王女" e, em outro lugar, "唐蒙，女蘿；女蘿，菟絲": o 女蘿 é a cuscuta, uma planta parasita que se enrola sobre as outras. Veja [[蒙]].
 

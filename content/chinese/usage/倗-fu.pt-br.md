@@ -34,7 +34,7 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não foi consultado (estava fora do ar
 * 朋:
     * Ossos oraculares (grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), os dois cordões de conchas: ![ossos oraculares](/chinese/pict/hist/朋-269_3_3-wbg.png) — [[Zi Tools]] 269_3_3.
     * Bronze, Zhou do Oeste inicial: ![bronze](/chinese/pict/hist/朋-818_0_1-wbg.png) — [[Zi Tools]] 818_0_1.
-* Nos bronzes, a forma com a pessoa que carrega as conchas é antiga: os exemplos do [[Zi Tools]] vão do Zhou do Oeste inicial às Primaveras e Outonos. Nos bronzes, 倗 aparece como nome de família e de estado (por exemplo 倗生, 倗伯); citado de memória, a conferir.
+* Nos bronzes, a forma com a pessoa que carrega as conchas é antiga: os exemplos do [[Zi Tools]] vão do Zhou do Oeste inicial às Primaveras e Outonos. Nos bronzes, 倗 aparece como nome de família e de estado: o estado de 倗, cujo cemitério do Zhou do Oeste foi escavado em 橫水 (絳縣, 山西) em 2004-2007, com bronzes de 倗伯, "o senhor de 倗" (por exemplo 「倗伯乍畢姬寶旅鼎」; conferido em notícias da escavação, não no relatório). O nome 倗生 (o 簋 também chamado 格伯簋) é citado de memória, a conferir.
 
 ## Interpretações
 * 倗 pode ser só outra maneira de escrever 朋, com a pessoa acrescentada para dizer que se trata de gente ("os companheiros") e não de conchas (interpretação nossa).

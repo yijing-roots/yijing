@@ -7,4 +7,4 @@ São textos diferentes: o 別卦 é uma lista de nomes de hexagramas, que não t
 
 A fonte é o [[Wang Huaping 2020]]; ainda não conferimos nas fotos (não temos o volume 肆).
 
-As datas e descrições gerais desta página são de memória (a conferir).
+Conferido (em resumos do volume e na Wikipedia, "Tsinghua Bamboo Slips"): o volume 肆 saiu em 2013 (中西書局) com o 筮法 e o 別卦; o 別卦 tinha 8 tiras com 7 nomes cada (uma tira perdida); a data de c. 305 AEC é a do radiocarbono das tiras de Tsinghua (305 ± 30 AEC).

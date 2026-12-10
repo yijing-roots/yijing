@@ -14,4 +14,4 @@ Quando dois desses comentários escrevem a mesma linha do mesmo jeito, aparecem 
 
 As citações vêm do [[Wang Huaping 2020]], que as reúne linha por linha. Transcrição e fotos: 《長沙馬王堆漢墓簡帛集成》 ([[Jicheng III]]) e 張政烺 ([[Zhang Zhenglang]]); ainda não as conferimos nas fotos.
 
-As datas e descrições gerais desta página são de memória (a conferir).
+A data do túmulo 3 (168 AEC) foi conferida (Wikipedia, "Mawangdui"); a lista dos seis comentários confere com o sumário do livro de [[Zhang Zhenglang]] (二三子問, 繫辭, 易之義, 要, 繆和, 昭力). As descrições do conteúdo de cada um são de memória (a conferir).
