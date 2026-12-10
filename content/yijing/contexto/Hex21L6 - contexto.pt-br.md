@@ -9,4 +9,4 @@ title: Hex21L6 - contexto
     * 匪面命之，言提其耳 ([[Shijing]], 大雅 抑): "não só lhe dei ordens de frente, puxei-o pela orelha".
 
 ## História e costumes
-* 校：木囚也, "a prisão de madeira" ([[Shuowen Jiezi]]); 掌囚……上罪梏拲而桎，中罪桎梏，下罪梏 ([[Zhouli]], 秋官): as peças de madeira nas mãos, nos pés, no pescoço, segundo o peso do crime. Ver [[História e costumes no Zhouyi]].
+* 校：木囚也, "a peça de madeira que prende" ([[Shuowen Jiezi]]). Ver [[História e costumes no Zhouyi]].

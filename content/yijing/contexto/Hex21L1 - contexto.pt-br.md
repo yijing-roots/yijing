@@ -10,4 +10,4 @@ title: Hex21L1 - contexto
 * **屨**: ver [[Hex02L1 - contexto]] (葛屨).
 
 ## História e costumes
-* 校：木囚也 ([[Shuowen Jiezi]]); 掌囚……上罪梏拲而桎 ([[Zhouli]], 秋官). As tiras de 阜陽 trazem, depois da linha, a nota 毄囚者桎梏吉不兇, sobre o preso e as suas peias. Ver [[História e costumes no Zhouyi]].
+* 校：木囚也, "a peça de madeira que prende" ([[Shuowen Jiezi]]). Ver [[História e costumes no Zhouyi]].
