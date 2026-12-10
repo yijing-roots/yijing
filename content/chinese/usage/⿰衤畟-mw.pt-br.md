@@ -3,10 +3,20 @@ title: ⿰衤畟 por 昃 (manuscrito de Mawangdui)
 ---
 No [[Hex30L3]] (日昃之離, "o brilho do sol que se põe"), onde o texto recebido tem 昃 ("o sol que declina, a tarde"), o Manuscrito de Mawangdui escreve um caractere com 畟 à direita:
 
+![Foto do Museu de Hunan](/chinese/pict/⿰衤畟-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 69上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿰衤畟-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.22 do PDF, coluna 69上, após 九三日]
+:::
+
 :::
 
 ## Fatos

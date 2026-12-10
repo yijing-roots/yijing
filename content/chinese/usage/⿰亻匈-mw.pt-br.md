@@ -3,10 +3,20 @@ title: ⿰亻匈 por 朋 (manuscrito de Mawangdui)
 ---
 No [[Hex39L5]] (大蹇朋來, "grande dificuldade; os amigos vêm"), onde o texto recebido tem 朋 ("amigos, companheiros"), o Manuscrito de Mawangdui tem uma pessoa (亻) ao lado de 匈:
 
+![Foto do Museu de Hunan](/chinese/pict/⿰亻匈-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 24下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿰亻匈-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.17 do PDF, coluna 24下, após 九五大䞿]
+:::
+
 :::
 
 ## Fatos

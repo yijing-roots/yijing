@@ -3,10 +3,20 @@ title: ⿰目小 por 眇 (manuscrito de Mawangdui)
 ---
 No [[Hex10L3]], onde o texto recebido tem 眇能視 ("o caolho consegue ver"), o Manuscrito de Mawangdui escreve 目 (olho) + 小 (pequeno), em vez de 目 + 少 (眇):
 
+![Foto do Museu de Hunan](/chinese/pict/⿰目小-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 4上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿰目小-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 4上, após 六三]
+:::
+
 :::
 
 ## Fatos

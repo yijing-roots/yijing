@@ -919,6 +919,17 @@ figcaption {
   margin-bottom: 2rem;
 }
 
+/* older, secondary photos of a manuscript character (usage pages): smaller and quieter */
+.older-photos p > img:only-child:not(.inline-img) {
+  max-height: 4.5rem;
+  margin: 0.5rem auto 0.25rem;
+  opacity: 0.8;
+}
+
+.older-photos figcaption {
+  margin-bottom: 1rem;
+}
+
 /* ---- "Formas antigas": the historical forms as a compact row of images (see input/markdown/forms.rs) ---- */
 .old-forms > ul > li {
   font-size: var(--text-small);

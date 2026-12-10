@@ -3,6 +3,20 @@ title: ⿰馬左 por 嗟 (manuscrito de Mawangdui)
 ---
 No [[Hex45L3]] (萃如嗟如, "reunir-se, e suspirar"), onde o texto recebido tem 嗟 ("ai!, suspirar"), o Manuscrito de Mawangdui escreve um caractere com 馬 (cavalo) e 左 (esquerda):
 
+![Foto do Museu de Hunan](/chinese/pict/⿰馬左-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 59下
+:::
+
+![Para comparar](/chinese/pict/⿰馬左-mw-hn-cmp.png)
+
+::: figcaption
+Para comparar: 馬 do [[Hex02]] (利牝馬) — [[Hunan Museum]], foto de 2009, coluna 44上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿰馬左-mw-original-wbg.png)
 
 ::: figcaption
@@ -15,7 +29,10 @@ No [[Hex45L3]] (萃如嗟如, "reunir-se, e suspirar"), onde o texto recebido te
 [[Jicheng I]] \[p.30 do PDF, coluna 59下, no [[Hex45L3]], foto colorida]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): o caractere parece uma peça só, parecida com 長: um traço vertical à esquerda com quatro traços horizontais, um traço horizontal longo, e embaixo um traço que desce para a esquerda e um traço longo que se abre para a direita. Não se veem os quatro pontos de 馬 (compare com o 馬 do [[Hex02]], no alto da página) nem um 左 separado à direita. Nesta foto, a forma ⿰馬左 impressa pelo [[Jicheng III]] não se confirma.
 * [[Jicheng III]] imprime ⿰馬左 e o lê como 嗟, sem nota:
 
   ![Transcrito](/chinese/pict/⿰馬左-mw-transcr-wbg.png) — [[Jicheng III]]

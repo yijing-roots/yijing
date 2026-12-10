@@ -3,10 +3,20 @@ title: ⿰魚龠 por 躍 (manuscrito de Mawangdui)
 ---
 No [[Hex01L4]], no Manuscrito Mawangdui, vê-se (o caractere é o segundo de cima para baixo; a seda está bastante danificada neste ponto):
 
+![Foto do Museu de Hunan](/chinese/pict/⿰魚龠-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 1下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿰魚龠-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.15 do PDF, coluna 1下, 2º caractere]
+:::
+
 :::
 
 Transcrito como

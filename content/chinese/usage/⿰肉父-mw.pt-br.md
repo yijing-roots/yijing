@@ -5,16 +5,36 @@ O Manuscrito de Mawangdui escreve este caractere (肉 "carne" + 父) em duas lin
 
 * No [[Hex52L5]] (艮其輔 no texto recebido):
 
+![Foto do Museu de Hunan](/chinese/pict/⿰肉父-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 10下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿰肉父-mw-original-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[p.15 do PDF, coluna 10下, após 六五根亓]
 :::
 
+:::
+
 * No [[Hex31L6]] (咸其輔頰舌, "a influência chega às mandíbulas, às bochechas e à língua"):
+
+![Foto do Museu de Hunan](/chinese/pict/⿰肉父-mw-hn-2.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 61下
+:::
+
+::: older-photos
 
 ![Manuscrito](/chinese/pict/⿰肉父-mw-original-2-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[p.21 do PDF, coluna 61下, após 尚六欽亓]
+:::
+
 :::
 
 ## Fatos

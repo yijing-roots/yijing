@@ -3,13 +3,24 @@ title: ⿰王豊 por 胏 (manuscrito de Mawangdui)
 ---
 No [[Hex21L4]], onde o texto recebido tem 噬乾胏 ("morder a carne seca com osso"), o Manuscrito de Mawangdui escreve 筮乾 seguido de um caractere formado por 王 (玉, jade) à esquerda e 豊 (vaso de oferenda) à direita:
 
+![Foto do Museu de Hunan](/chinese/pict/⿰王豊-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 79上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿰王豊-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.22 do PDF, último caractere da coluna 79上]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (2009), o fim da coluna está gasto: do caractere restam só traços fracos. Na foto de [[Zhang Zhenglang]] (abaixo) ele ainda se lê.
 * [[Jicheng III]] transcreve ⿰王豊 e lê 胏:
 
   ![Transcrito](/chinese/pict/⿰王豊-mw-transcr-wbg.png) — [[Jicheng III]] \[p.37 do PDF]

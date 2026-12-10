@@ -3,10 +3,20 @@ title: ⿰壽戈 por 醜 (manuscrito de Mawangdui)
 ---
 No [[Hex30L6]] (獲匪其醜, "captura os que não são do seu grupo"), onde o texto recebido tem 醜, o Manuscrito de Mawangdui escreve 壽 ao lado de 戈 (alabarda):
 
+![Foto do Museu de Hunan](/chinese/pict/⿰壽戈-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 69下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿰壽戈-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.23 do PDF, coluna 69下, após 尚九王出正有嘉折首獾不]
+:::
+
 :::
 
 ## Fatos
