@@ -14,7 +14,7 @@ Mawangdui, no mesmo lugar:
 ![Mawangdui](/chinese/pict/菜-sh-hn.png)
 
 ::: figcaption
-[[Hunan Museum]] — foto de 2009, coluna 8下, entre 勿樂有 e 尚九
+[[Hunan Museum]] — foto de 2009, coluna 8下, entre 勿藥有 e 尚九
 :::
 
 ## Fatos
@@ -26,7 +26,7 @@ Mawangdui, no mesmo lugar:
     * 艹: as plantas, a relva.
     * 采: uma mão (爫) sobre uma árvore ou planta (木): "colher".
     * Na foto, as três partes são claras: 艹 em cima, a mão no meio, 木 embaixo.
-* A linha do manuscrito: 九五亡忘又疾勿藥又菜. Só Xangai tem 菜: Mawangdui tem 喜, como o texto recebido (九五无孟之疾勿樂有喜, seguido da marca 乚). Na foto da seda, o caractere depois de 有 é 喜 (壴, o tambor, sobre 口), sem a relva em cima nem a mão sobre a árvore (a foto acima).
+* A linha do manuscrito: 九五亡忘又疾勿藥又菜. Só Xangai tem 菜: Mawangdui tem 喜, como o texto recebido (九五无孟之疾勿藥有喜, seguido da marca 乚). Na foto da seda, o caractere depois de 有 é 喜 (壴, o tambor, sobre 口), sem a relva em cima nem a mão sobre a árvore (a foto acima).
 
 ### Formas antigas
 Imagens do [[Zi Tools]].
