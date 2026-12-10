@@ -146,7 +146,8 @@ impl BasePage
 
     if let Some(lang) = lang
     {
-      self.title.add(lang, added.title.get(lang).unwrap().to_owned());
+      // a file may lack the title in this language (e.g. a base .md with only `pt-br:`): keep what we have
+      if let Some(t) = added.title.get(lang) { self.title.add(lang, t.to_owned()); }
       if let Some(description) = &added.description
       {
         self.description.get_or_insert(MultiLang::Map(HashMap::new()))

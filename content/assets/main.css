@@ -1225,3 +1225,26 @@ img.dict-glyph[src*="-wbg"], img.title-glyph[src*="-wbg"] {
 .variants .vdate::before {
   content: "· ";
 }
+
+/* translations: translator and date; glossed characters; details behind ※ */
+p.tr-by {
+  margin: 2.5rem 0 -1.75rem;
+  color: var(--muted);
+  font-size: var(--text-small);
+}
+
+.tr-glossed {
+  text-decoration: underline dotted var(--muted);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  cursor: help;
+}
+
+.tip .tip-label {
+  color: #9aa0aa;
+}
+
+.tip .tip-glosses {
+  display: inline-block;
+  margin-bottom: 0.2em;
+}

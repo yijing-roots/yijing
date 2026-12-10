@@ -60,20 +60,89 @@ fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path:
       }
     }
 
-    @if let Some(translation) = msl.translations.get(&ctx.t.lang)
+    @if let Some(translations) = msl.translations.get(&ctx.t.lang)
     {
       @let mut first = true;
-      @for meaning in translation
+      @for (ti, entry) in translations.iter().enumerate()
       {
         (add_or(&mut first, ctx))
-        // phrase by phrase: the Chinese on the left, the translation on the right (stacked on phones)
-        div.translation {
-          @for part in meaning
-          {
-            div.tr-row {
-              div.tr-zh lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, docs, &part.original, &format!("{}.translations.{}.{}.original", path, ctx.t.lang.as_str(), &part.original))) }
-              div.tr-t { (mkdwn_inline(ctx, db, docs, &part.translation, &format!("{}.translations.{}.{}.translation", path, ctx.t.lang.as_str(), &part.original))) }
+        (translation(ctx, db, docs, entry, &format!("{}.translations.{}.{}", path, ctx.t.lang.as_str(), ti)))
+      }
+    }
+  }
+}
+
+/** the details of a phrase (glosses, other readings, note), shown on hover / tap behind a ※ */
+fn phrase_details(ctx: &mut Ctx, db: &DB, docs: &mut Document, part: &crate::model::iching::Translation, path: &str) -> Option<Markup>
+{
+  // the glosses in the order of the phrase
+  let mut glosses: Vec<(String, &String)> = Vec::new();
+  for c in part.original.chars()
+  {
+    let k = c.to_string();
+    if let Some(g) = part.gloss.get(&k) { if !glosses.iter().any(|(x, _)| *x == k) { glosses.push((k, g)); } }
+  }
+  for (k, g) in &part.gloss { if !glosses.iter().any(|(x, _)| x == k) { glosses.push((k.clone(), g)); } }
+  if glosses.is_empty() && part.alt.is_empty() && part.note.is_none() { return None; }
+  Some(html!
+  {
+    span.ref-mark.has-tip tabindex="0" aria-label=(ctx.t.tr_details) {
+      "※"
+      span.tip-body {
+        @if !glosses.is_empty() {
+          span.tip-glosses {
+            @for (k, (c, g)) in glosses.iter().enumerate() {
+              @if k > 0 { " · " }
+              span lang="zh-Hant" { (mkdwn_inline(ctx, db, docs, c, &format!("{}.g", path))) } " " (g)
             }
+          }
+        }
+        @for a in &part.alt { br; span.tip-label { (ctx.t.tr_or) " " } (mkdwn_inline(ctx, db, docs, a, &format!("{}.alt", path))) }
+        @if let Some(n) = &part.note { @if !glosses.is_empty() || !part.alt.is_empty() { br; } (mkdwn_inline(ctx, db, docs, n, &format!("{}.note", path))) }
+      }
+    }
+  })
+}
+
+/** a translation, phrase by phrase: the Chinese on the left, the translation on the right (stacked on phones) */
+fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model::iching::TranslationEntry, path: &str) -> Markup
+{
+  use crate::model::iching::TranslationEntry;
+  html!
+  {
+    @if let TranslationEntry::Full(f) = entry
+    {
+      @if f.by.is_some() || f.date.is_some() || f.note.is_some()
+      {
+        p.tr-by {
+          @if let Some(by) = &f.by { (by) }
+          @if f.by.is_some() && f.date.is_some() { " · " }
+          @if let Some(d) = &f.date { (d) }
+          @if let Some(n) = &f.note { " " span.ref-mark.has-tip tabindex="0" aria-label=(ctx.t.tr_details) { "※" span.tip-body { (mkdwn_inline(ctx, db, docs, n, &format!("{}.note", path))) } } }
+        }
+      }
+    }
+    div.translation {
+      @for (pi, part) in entry.phrases().iter().enumerate()
+      {
+        @let ppath = format!("{}.{}", path, pi);
+        div.tr-row {
+          div.tr-zh lang="zh-Hant" translate="no" {
+            // a glossed character: its gloss is its tooltip
+            @if !part.gloss.is_empty() && !part.original.contains('[') {
+              @for c in part.original.chars() {
+                @if let Some(g) = part.gloss.get(&c.to_string()) {
+                  @let _ = ctx.all_chars.insert(c);
+                  span.zh-elt.tr-glossed class=(format!("utf{}", c as u32)) data-tooltip=(g) { (c) }
+                } @else { (mkdwn_inline(ctx, db, docs, &c.to_string(), &ppath)) }
+              }
+            } @else {
+              (mkdwn_inline(ctx, db, docs, &part.original, &ppath))
+            }
+          }
+          div.tr-t {
+            (mkdwn_inline(ctx, db, docs, &part.translation, &format!("{}.t", ppath)))
+            @if let Some(d) = phrase_details(ctx, db, docs, part, &ppath) { " " (d) }
           }
         }
       }

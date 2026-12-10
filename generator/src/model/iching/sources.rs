@@ -233,21 +233,73 @@ impl HexSource
   }
 }
 
+/** one phrase of a translation (see CLAUDE.md, "Translations") */
 #[derive(Deserialize, Debug)]
 pub struct Translation
 {
+  /** the Chinese phrase */
   #[serde(alias = "o")]
   pub original: String,
+  /** its translation (markdown; `[words added by the translator]` in backticks) */
   #[serde(alias = "t")]
   pub translation: String,
+  /** other possible readings of the phrase */
+  #[serde(default, deserialize_with = "one_or_many")]
+  pub alt: Vec<String>,
+  /** a note on the phrase (markdown) */
+  #[serde(default)]
+  pub note: Option<String>,
+  /** glosses of single characters: { 童: jovem, 蒙: encoberto } */
+  #[serde(default, alias = "g")]
+  pub gloss: HashMap<String, String>,
+}
+
+/** a whole translation: its phrases, and optionally who made it, when, and a note */
+#[derive(Deserialize, Debug)]
+pub struct FullTranslation
+{
+  #[serde(default)]
+  pub by: Option<String>,
+  #[serde(default)]
+  pub date: Option<String>,
+  #[serde(default)]
+  pub note: Option<String>,
+  pub phrases: Vec<Translation>,
+}
+
+/** a translation, written either as a plain list of phrases (the old form) or with `phrases:` */
+#[derive(Deserialize, Debug)]
+#[serde(untagged)]
+pub enum TranslationEntry
+{
+  Full(FullTranslation),
+  Phrases(Vec<Translation>),
+}
+
+impl TranslationEntry
+{
+  pub fn phrases(&self) -> &[Translation]
+  {
+    match self { Self::Full(f) => &f.phrases, Self::Phrases(p) => p }
+  }
+}
+
+/** accepts `alt: text` as well as `alt: [text, text]` */
+fn one_or_many<'de, D: serde::Deserializer<'de>>(d: D) -> Result<Vec<String>, D::Error>
+{
+  #[derive(Deserialize)]
+  #[serde(untagged)]
+  enum OneOrMany { One(String), Many(Vec<String>) }
+  Ok(match OneOrMany::deserialize(d)? { OneOrMany::One(s) => vec![s], OneOrMany::Many(v) => v })
 }
 
 #[derive(Deserialize, Debug)]
 pub struct MultiSourceLang
 {
   pub sources: MultiSource,
+  /** for each language, one or more translations */
   #[serde(default)]
-  pub translations: HashMap<Language, Vec<Vec<Translation>>>,
+  pub translations: HashMap<Language, Vec<TranslationEntry>>,
 }
 
 #[derive(Deserialize, Debug)]
