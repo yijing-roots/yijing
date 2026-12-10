@@ -399,6 +399,11 @@ b: {蔡潰，遂伐楚，次于陘 @左 僖公 4}: "acampar" (como o 齊師、�
 c: {民為貴，社稷次之，君為輕 @孟 盡心下}: "vem em seguida"; {適次，釋弓 @儀 大射}: 次, o lugar cercado de cortinas, onde o arqueiro se prepara (veja acima).
 d: {以次進 @史 卷86}: "um depois do outro" (荊軻 e 秦舞陽 diante do rei de 秦).
 
+## 為
+a: {曾孫之穡，以為酒食 @詩 小雅 信南山}: "a colheita do bisneto (o senhor dos ritos): com ela se faz (為) o vinho e a comida" (das oferendas).
+b: {八月載績，載玄載黃。我朱孔陽，為公子裳 @詩 國風 七月}: "no oitavo mês fiamos, tingimos de escuro e de amarelo; o nosso vermelho é o mais vivo: para fazer (為) a saia do senhor".
+c: {以為無益而舍之者，不耘苗者也 @孟 公孫丑上}: "quem acha (以為) que não adianta e larga (o campo) é o que não capina os brotos" (depois da história do homem de 宋 que puxava os brotos para crescerem).
+
 ## 煩
 b: {聖人不煩卜筮 @左 哀公 18}: "o sábio não incomoda a adivinhação" (citando um livro antigo, 志: não consulta sem necessidade); {嘖有煩言 @左 定公 4}: "palavras de queixa".
 c: {故禮煩則不莊 @呂 卷十九}: "o rito complicado demais perde a gravidade".
@@ -500,6 +505,11 @@ d: {吾馬之失，安得不食子之苗 @淮 人間訓}: "o meu cavalo escapou:
 ## 貞
 c: {凡國大貞，卜立君，卜大封 @周禮 春官宗伯}: 大貞, "a grande consulta" do país (a escolha do soberano, as grandes concessões de terra): 貞 ainda é "consultar"; {貞而不撓，說在勝 @墨 經下}: "firme e sem se curvar": no 墨子, 貞 é a viga que aguenta o peso sem vergar ({貞，衡木如重焉而不撓 @墨 經說下}), um uso concreto de 貞 = "firme".
 d: {束縛桎梏，不諱其恥，不可謂貞 @淮 氾論訓}: 貞, "a integridade" (de quem não aceita a vergonha); {守節貞理，守死不往 @外傳 卷第1}: a moça que recusa ir ao casamento mal preparado: 貞 já é a firmeza da mulher, o sentido mais comum depois.
+
+## 黃
+a: {何草不黃？何日不行 @詩 小雅 何草不黃}: "que erva não está amarela (黃)? que dia não se marcha?" (e logo depois: 何草不玄, "que erva não está escura?": 玄 e 黃 juntos, como no [[Hex02L6]]); {彼都人士，狐裘黃黃 @詩 小雅 都人士}: "aquele senhor da capital, com o seu casaco de raposa amarelo".
+b: {八月載績，載玄載黃 @詩 國風 七月}: "no oitavo mês fiamos, tingimos de escuro (玄) e de amarelo (黃)" (o par 玄黃 do [[Hex02L6]], aqui como cores do tecido); {綠兮衣兮，綠衣黃裏 @詩 國風 綠衣}: "verde a roupa, verde por fora e amarela (黃) por dentro"; e na estrofe seguinte, 綠衣黃裳, "a saia (裳) amarela", como 黃裳 no [[Hex02L5]].
+c: {方相氏：掌蒙熊皮、黃金四目 @周禮 夏官司馬}: o 方相氏, que expulsa as pestes, "veste uma pele de urso, com quatro olhos de metal amarelo (黃金)".
 
 ## 龍
 a: {龍旂陽陽 @詩 周頌 載見}: "os estandartes de dragão tremulam" (os senhores vêm ao rei); {既見君子，為龍為光 @詩 小雅 蓼蕭}: 龍 lido 寵, "favor, honra" (os comentários; também {我龍受之 @詩 周頌 酌}).
