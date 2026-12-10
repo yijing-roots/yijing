@@ -4,6 +4,10 @@
 usage: apply.py --check [C...]   verify every quoted phrase in the named book and chapter
        apply.py [C...]           write the "Nos textos antigos" block into content/chinese/C.pt-br.md
                                  and into the template research/charmanual/C.md
+       apply.py --drift [C...]   list the characters whose template block differs from curated.md
+                                 (an edit made on the template or the page, that `apply.py C` would undo)
+       apply.py --adopt [C...]   copy those template blocks back into curated.md (line by line; the
+                                 quotations keep their {PHRASE @BOOK CHAPTER} form)
 
 curated.md: one "## C" section per character; lines starting with "a:", "b:", "c:", "d:" are the
 periods of research/texts/periods.yaml, "o:" is "Outros usos", other lines are written as they are
@@ -26,8 +30,11 @@ ABBR = {'詩': '詩經', '書': '尚書', '左': '春秋左氏傳', '國': '國�
 HEAD = '* Nos textos antigos (o mais antigo primeiro; as épocas são aproximadas):'
 # Quotations that write the character another way, on purpose (the page says how the text writes it):
 # the check accepts these characters for C. 妄: the 史記 writes the name 无妄 as 毋望; 巳: the 大誥 writes
-# the exclamation 已 (the bronzes do not tell 巳 and 已 apart).
-WRITTEN_AS = {'妄': '望', '巳': '已'}
+# the exclamation 已 (the bronzes do not tell 巳 and 已 apart); 床: the texts write 牀 (the section's * note
+# says so); 常: 裳, the other writing of 常 (黃裳 / Mawangdui 黃常, Hex02L5); 木: 株, the tree stump (韓非子).
+# Any other quotation without C is a problem for --check, unless the section has a "* " note line
+# (written on the page) that explains it: then it is only listed.
+WRITTEN_AS = {'妄': '望', '巳': '已', '床': '牀', '常': '裳', '木': '株'}
 Q = re.compile(r'\{([^{}@]+?)\s*@(\S+)\s+([^{}]+?)\}')
 
 def strip(s): s = re.sub(r'〈[^〉]*〉', '', s); return re.sub(r'[^㐀-鿿\U00020000-\U0003ffff]', '', s)
@@ -70,12 +77,15 @@ def render(c, lines):
 def check(cs):
     secs = sections(); bad = 0
     for c in cs or secs:
+        noted = any(l.startswith('* ') for l in secs.get(c, []))
         for l in secs.get(c, []):
             k = l[0] if re.match(r'[abcd]:', l) else None
             for m in Q.finditer(l):
                 ph, bk, ch = m.groups(); b = ABBR.get(bk, bk)
                 if b not in u.CFG['books']: print(c, 'UNKNOWN BOOK', bk); bad += 1; continue
-                if c not in ph and not c.startswith('_') and not any(x in ph for x in WRITTEN_AS.get(c, '')): print(c, 'char not in phrase:', ph)
+                if c not in ph and not c.startswith('_') and not any(x in ph for x in WRITTEN_AS.get(c, '')):
+                    if noted: print(c, 'char not in phrase (the section has a * note):', ph)
+                    else: bad += 1; print(c, 'CHAR NOT IN PHRASE (no * note in the section; or add it to WRITTEN_AS):', ph)
                 ok, hits = find(ph, b, ch)
                 if not ok:
                     bad += 1; print(c, 'NOT FOUND' if not hits else 'OTHER CHAPTER', ph, '@', b, ch, hits[:4])
@@ -111,7 +121,64 @@ def apply(cs):
             open(path, 'w').write(t)
         print('wrote', c)
 
+def template_block(c):
+    """the "Nos textos antigos" lines of the template research/charmanual/C.md (None if it has none)"""
+    path = os.path.join(R, 'research/charmanual', c + '.md')
+    if not os.path.exists(path): return None
+    tl = open(path).read().split('\n')
+    if HEAD not in tl: return None
+    i = tl.index(HEAD); j = i + 1
+    while j < len(tl) and tl[j].startswith('    '): j += 1
+    return tl[i:j]
+
+def unrender(line, old):
+    """a rendered line back to curated.md form, reusing the quotations of the old curated line"""
+    m = re.match(r'    \* \*\*(.*?):\*\* (.*)', line)
+    if m:
+        k = next((k for k in 'abcd' if f"{u.PER[k]['name']} ({u.PER[k]['dates']})" == m.group(1)), 'o' if m.group(1) == 'Outros usos' else None)
+        if k is None: return None
+        body = f'{k}: {m.group(2)}'
+    elif line.startswith('        '): body = '    ' + line.strip()
+    elif line.startswith('    '): body = line[4:]
+    else: return None
+    for q in Q.finditer(old):
+        ph, bk, ch = q.groups()
+        body = body.replace(f'{ph} ([[{u.page(ABBR.get(bk, bk))}]], {ch.strip()})', q.group(0))
+    return body
+
+def drift(cs=None):
+    """characters whose curated.md section no longer renders to the block in their template"""
+    secs = sections()
+    return [c for c in cs or secs if c in secs and template_block(c) is not None and render(c, secs[c]).split('\n') != template_block(c)]
+
+def adopt(cs):
+    """copy the template's block back into curated.md (after an edit made on the template or the page)"""
+    path = os.path.join(R, 'research/uses/curated.md'); t = open(path).read()
+    secs = sections(); n = 0
+    for c in drift(cs):
+        tb = template_block(c)
+        if all(l.startswith('* ') for l in secs[c]) or len(tb) != len(secs[c]) + 1:
+            print(c, 'cannot adopt (the lines do not correspond one to one): edit curated.md by hand'); continue
+        m = re.search(r'^## ' + re.escape(c) + r'\n(.*?)(?=^## |\Z)', t, re.M | re.S)
+        raw = m.group(1).split('\n')
+        keep = [k for k, l in enumerate(raw) if l.strip() and not l.startswith('<!--')]
+        new = list(secs[c]); ok = True
+        for k, (cur, tl) in enumerate(zip(secs[c], tb[1:])):
+            if render(c, [cur]).split('\n')[1:] == [tl]: continue
+            b = unrender(tl, cur)
+            if b is None or render(c, [b]).split('\n')[1:] != [tl]:
+                print(c, 'cannot adopt line:', tl[:80]); ok = False; break
+            new[k] = b
+        if not ok: continue
+        for k, l in zip(keep, new): raw[k] = l
+        t = t[:m.start(1)] + '\n'.join(raw) + t[m.end(1):]
+        n += 1; print('adopted', c)
+    open(path, 'w').write(t)
+    return n
+
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a and a[0] == '--check': check(a[1:])
+    elif a and a[0] == '--adopt': adopt(a[1:])
+    elif a and a[0] == '--drift': print(' '.join(drift(a[1:])) or 'none')
     else: apply(a)
