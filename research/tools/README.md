@@ -38,6 +38,17 @@ opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
 - `check_chars.py [HexNN]`: characters that no font (site font + OS fallbacks) renders and
   that have no page, plus wikilinks to missing pages.
 - `audit_sh.py`: compares `sh` fields with Unearthing the Changes.
+- `audit_content.py [--only 1,3] [--hex HexNN ...]`: lists gaps and small errors, changes
+  nothing. 1: IDS / private-use / rare characters (no glyph in the site or common OS fonts) in
+  `sources:` values with no page (NEEDPAGE) or with only an `X-<src>` page that is not linked
+  (LINKPAGE); 2: broken [[links]] in the hexagram files, usage pages no hexagram links (ORPHAN,
+  or USEDBARE when the bare character uses its inline_img); 3: usage pages without `## Fatos`,
+  compound ones without **Composição:**, rare ones without `inline_img`/`inline_text`,
+  figcaptions inside lists; 4: `…` where the received text has exactly one character between the
+  same neighbours (GAP1: only a candidate for �, check the photo), punctuation in mw/sh, `[ ]`,
+  ASCII `?`; 5: chinese pt-br pages without a title, pt-br pages without their `.md`, missing
+  images, image alt text with Chinese characters. Set FT_PATH to an unzipped fonttools wheel
+  (otherwise pymupdf reads the fonts); compound characters are found with `srcmat/ids.txt`.
 
 ## Lessons
 - Native resolutions: mawangdui-hi ~300 dpi grayscale; bambu-shanghai-2 ~390 dpi colour;

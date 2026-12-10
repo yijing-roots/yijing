@@ -33,8 +33,8 @@ Imagens do [[Zi Tools]].
     * Ossos oraculares (grupo 賓組, mesmo período): ![ossos oraculares](/chinese/pict/hist/昃-420_0_2-wbg.png) — [[Zi Tools]] 420_0_2.
     * Ossos oraculares (grupo 無名組, c. 1150-1100 AEC): ![ossos oraculares](/chinese/pict/hist/昃-420_2_2-wbg.png) — [[Zi Tools]] 420_2_2.
     * Tiras de Chu (包山, c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/昃-645_10_0-wbg.png) — [[Zi Tools]] 645_10_0. Um traço por cima e outro à esquerda (como 厂), e dentro o sol (日) com duas pernas.
-    * 汗簡 (dicionário de formas antigas, séc. X): ![汗簡](/chinese/pict/hist/昃-644_4_0-wbg.png) — [[Zi Tools]] 644_4_0. Também o sol com pernas, sob um abrigo.
-    * 集篆古文韻海 (dicionário Song, séc. XII): ![集篆古文韻海](/chinese/pict/hist/昃-644_4_1-wbg.png) — [[Zi Tools]] 644_4_1. O sol sobre uma pessoa inclinada.
+    * 汗簡 (dicionário de formas antigas, séc. X): ![forma do Hanjian](/chinese/pict/hist/昃-644_4_0-wbg.png) — [[Zi Tools]] 644_4_0. Também o sol com pernas, sob um abrigo.
+    * 集篆古文韻海 (dicionário Song, séc. XII): ![forma do Jizhuan guwen yunhai](/chinese/pict/hist/昃-644_4_1-wbg.png) — [[Zi Tools]] 644_4_1. O sol sobre uma pessoa inclinada.
 * O [[CUHK Lexis]] não foi consultado para esta página (o site estava fora do ar em 2026-12-09).
 
 ## Interpretações

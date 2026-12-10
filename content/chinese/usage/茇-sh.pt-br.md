@@ -11,7 +11,7 @@ No [[Hex55L3]] (豐其沛，日中見沫, no texto recebido), onde o texto receb
 
 O 芾 do começo da mesma linha (豐丌芾), para comparar:
 
-![Manuscrito, o 芾 anterior](/chinese/pict/茇-sh-original-2.png)
+![Manuscrito, a ocorrência anterior](/chinese/pict/茇-sh-original-2.png)
 
 ::: figcaption
 [[Shangbo III]] \[p.67 do PDF, tira 51, 1º pedaço, 5º caractere ([[Hex55L3]])]

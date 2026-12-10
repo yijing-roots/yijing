@@ -51,7 +51,7 @@ Para comparar: 擊 do [[Hex12L5]], com 殳 à direita — [[Hunan Museum]], foto
 * Xangai escreve 拇 aqui ("o dedão"), segundo [[Ding Sixin 2011]] (p.406).
 * **Comparação com a foto** (nossa, 2026-12-08): na seda, a parte da direita tem em cima um traço fechado com gancho (como 卩), e embaixo 又. É a forma da direita de 服 (𠬝: 卩 sobre 又), e não a de 殳 (几, duas pernas, sobre 又). O 服 certo do [[Hex13L3]] (服容, onde o texto recebido tem 伏戎), na mesma seda, é quase igual:
 
-  ![o 服 do Hex13L3](/chinese/pict/股-mw-fu-hex13-wbg.png) — [[Zhang Zhenglang]] \[p.14 do PDF, coluna 7上, no [[Hex13L3]]]
+  ![o caractere comparável do Hex13L3](/chinese/pict/股-mw-fu-hex13-wbg.png) — [[Zhang Zhenglang]] \[p.14 do PDF, coluna 7上, no [[Hex13L3]]]
 
 * Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): a parte da direita tem o mesmo desenho que na foto de Zhang (em cima uma forma fechada, com um traço longo à esquerda; embaixo 又). A compressão da foto não deixa ver se o alto é o 几 de 殳 ou o 卩 de 服: não resolve.
 
