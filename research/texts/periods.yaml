@@ -1,0 +1,76 @@
+# Periods of the early texts in research/texts, oldest first.
+# One place for the table used by research/tools/ancientuses.py (and charpage.py).
+# Dates are approximate (from the source pages in content/sources, notes/sources.md, and
+# common knowledge: marked "from memory" where not checked). "uncertain: true" marks a
+# dating that is disputed; such texts are shown with a "?" in the candidate lists.
+#
+# Each book: page = the source page in content/sources (wikilink), period = a|b|c|d|x,
+# and optionally `chapters:` {period: [file stems]} to split a book by chapter (stems not
+# listed fall into the book's `period`), `exclude:` stems to skip.
+# Shijing poems are split by the section in their first line (國風 / 小雅 / 大雅 / 周頌 / 魯頌 / 商頌).
+
+periods:
+  a: {name: Zhou do Oeste, dates: c. 1046-771 AEC}
+  b: {name: Primaveras e Outonos, dates: 770-c. 450 AEC}
+  c: {name: Reinos Combatentes, dates: c. 450-221 AEC}
+  d: {name: Han, dates: 206 AEC - 220 EC}
+  x: {name: depois dos Han, dates: séc. III EC em diante}
+
+books:
+  詩經:
+    page: Shijing
+    # 周頌, 大雅, 小雅: Western Zhou (some 小雅 poems are from the first years of the Eastern Zhou: uncertain);
+    # 國風, 魯頌, 商頌: c. 8th-6th c. BCE (商頌 is a Song state work, 魯頌 7th c.; from memory)
+    sections: {周頌: a, 大雅: a, 小雅: a, 國風: b, 魯頌: b, 商頌: b}
+    uncertain_sections: [小雅]
+  尚書:
+    page: Shangshu
+    period: c          # 堯典 (with 舜典, its second half), 皐陶謨, 益稷, 禹貢, 甘誓, 湯誓, 高宗肜日, 西伯戡黎, 微子: written in the Warring States (disputed)
+    uncertain: true
+    chapters:
+      # the "five announcements" and the other core 周書 chapters, Western Zhou (most scholars)
+      a: [大誥, 康誥, 酒誥, 梓材, 召誥, 洛誥, 多士, 無逸, 君奭, 多方, 立政, 顧命, 康王之誥]
+      # later 周書 chapters and 盤庚 (Shang setting, written down in the Zhou: disputed)
+      b: [牧誓, 金縢, 洪範, 呂刑, 文侯之命, 費誓, 秦誓, 盤庚上, 盤庚中, 盤庚下]
+    uncertain_chapters: [無逸, 立政, 牧誓, 金縢, 洪範, 呂刑, 盤庚上, 盤庚中, 盤庚下]
+    # the 古文 chapters (forged c. 4th c. CE) and the preface: not used
+    exclude: [書序, 五子之歌, 仲虺之誥, 伊訓, 冏命, 君牙, 君陳, 周官, 咸有一德, 大禹謨, 太甲上, 太甲下, 太甲中,
+              微子之命, 旅獒, 武成, 泰誓上, 泰誓下, 泰誓中, 湯誥, 畢命, 胤征, 蔡仲之命, 說命上, 說命下, 說命中]
+    # Tsinghua bamboo texts (c. 305 BCE manuscripts) that Wikisource puts here: Warring States
+    tsinghua: [保訓, 傅說之命上, 傅說之命下, 傅說之命中, 厚父, 周武王有疾周公所自以代王之志, 封許之命, 尹至, 尹誥, 耆夜]
+  春秋左氏傳: {page: Zuozhuan, period: b, note: "events 722-468 BCE; composed c. 4th c. BCE"}
+  國語: {page: Guoyu, period: b, note: "events c. 990-453 BCE; composed c. 4th c. BCE"}
+  論語: {page: Lunyu, period: b, note: "sayings of 孔子 (551-479 BCE); compiled 5th-4th c. BCE"}
+  孟子: {page: Mengzi, period: c}
+  墨子: {page: Mozi, period: c}
+  莊子: {page: Zhuangzi, period: c}
+  荀子: {page: Xunzi, period: c}
+  韓非子: {page: Hanfeizi, period: c}
+  管子: {page: Guanzi, period: c, uncertain: true, note: "chapters from the 4th c. BCE to the Han"}
+  呂氏春秋: {page: Lushi Chunqiu, period: c}
+  晏子春秋: {page: Yanzi Chunqiu, period: c, uncertain: true}
+  周禮: {page: Zhouli, period: c, uncertain: true, note: "a Warring States ideal of the Zhou offices (disputed)"}
+  儀禮: {page: Yili, period: c, uncertain: true}
+  禮記: {page: Liji, period: c, uncertain: true, note: "compiled 1st c. BCE; chapters of the 4th-2nd c. BCE"}
+  春秋公羊傳: {page: Gongyang Zhuan, period: c, uncertain: true, note: "oral in the Warring States, written down in the early Han"}
+  春秋穀梁傳: {page: Guliang Zhuan, period: c, uncertain: true, note: "oral in the Warring States, written down in the Han"}
+  戰國策: {page: Zhanguo Ce, period: c, note: "Warring States speeches, edited by 劉向 (1st c. BCE)"}
+  淮南子: {page: Huainanzi, period: d}
+  韓詩外傳: {page: Hanshi Waizhuan, period: d}
+  春秋繁露: {page: Chunqiu Fanlu, period: d}
+  史記: {page: Shiji, period: d}
+  鹽鐵論: {page: Yantielun, period: d}
+  說苑: {page: Shuoyuan, period: d}
+  新序: {page: Xinxu, period: d}
+  法言: {page: Fayan, period: d}
+  漢書: {page: Hanshu, period: d}
+  白虎通: {page: Baihutong, period: d}
+  論衡: {page: Lunheng, period: d}
+  潛夫論: {page: Qianfu Lun, period: d}
+  後漢書: {page: Hou Hanshu, period: x, note: "范曄, 5th c. CE, on the Eastern Han"}
+  孔子家語: {page: Kongzi Jiayu, period: x, uncertain: true, note: "edited by 王肅 (3rd c. CE); some material older"}
+  列子: {page: Liezi, period: x, uncertain: true, note: "the received text is probably of the 3rd-4th c. CE"}
+  # dictionaries: quoted on the pages in their own place, not as uses
+  說文解字: {page: Shuowen Jiezi, period: skip}
+  爾雅: {page: Erya, period: skip}
+  釋名: {page: Shiming, period: skip}

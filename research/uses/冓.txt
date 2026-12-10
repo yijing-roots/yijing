@@ -1,0 +1,7 @@
+===== 冓  a:0  b:3  c:0  d:1  x:0
+-- b Primaveras e Outonos (770-c. 450 AEC): 3 occurrences, 1 clusters
+  [中冓] x3
+     詩經 國風 牆有茨 #0: 中冓之言  ‖ 牆有茨，不可埽也，中冓之言，不可道也，所可道也，言之醜也。
+-- d Han (206 AEC - 220 EC): 1 occurrences, 1 clusters
+  [中冓] x1
+     漢書 卷47 #0: 聽聞中冓之言  ‖ 是故帝王之意，不窺人閨門之私，聽聞中冓之言。

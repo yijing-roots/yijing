@@ -291,8 +291,10 @@ def texts_counts(c):
     return res
 
 def texts_block(c):
-    cs = texts_counts(c)
-    return '* Quantas vezes aparece: ' + '; '.join(f'{n}: {k}' for n, k in cs) + '. (Textos do Wikisource; o Shujing só com os capítulos 今文.)'
+    # per period of research/texts/periods.yaml (the text examples themselves come from
+    # research/uses/curated.md, written into the templates by research/uses/apply.py)
+    sys.path.insert(0, os.path.dirname(__file__)); import ancientuses
+    return ancientuses.counts_line(c)
 
 def examples(c, per=4, books=('詩經', '尚書', '春秋左氏傳', '國語', '論語', '道德經', '孟子')):
     out = []
