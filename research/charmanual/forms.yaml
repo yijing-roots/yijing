@@ -522,3 +522,5 @@
 憧: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {童: {zt: {jiaguwen: [['159_0_0', 'grupo 無名, c. 1150-1100 AEC']], jinwen: [['277_4_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['233_0_3', '郭店, túmulo de c. 300 AEC']], qinjian: [['71_5_0', '睡虎地, túmulo de c. 217 AEC']]}}}}
 易: {jiaguwen: [5, 9, 24], jinwen: [15, 26, 49], chuwenzi: [3], qinwenzi: [0], zt: {jiaguwen: [['578_2_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1370_4_0', 商]], chujian: [['850_6_0', '郭店, túmulo de c. 300 AEC']], qinjian: [['286_6_0', '睡虎地, túmulo de c. 217 AEC']]}}
 山: {jiaguwen: [0, 5, 8], jinwen: [4, 18, 31], chuwenzi: [0, 5], qinwenzi: [0], zt: {jiaguwen: [['557_7_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1337_1_0', 商]], chujian: [['817_9_2', '上博, c. 300 AEC']], qinjian: [['276_6_3', '嶽麓書院, c. 220 AEC']]}}
+快: {jiaguwen: [], jinwen: [], chuwenzi: [0, 9], qinwenzi: [], zt: {qinjian: [['310_0_0', '里耶, c. 222-208 AEC']]}}
+劓: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['124_5_0', '睡虎地, túmulo de c. 217 AEC, forma de 㓷']]}}

@@ -2417,3 +2417,12 @@ c: {以羊易之 @孟 梁惠王上}: o rei, vendo um boi levado ao sacrifício: 
 a: {天作高山，大王荒之 @詩 周頌 天作}: "o céu fez o monte alto (o 岐), o grande rei (大王) o desbravou"; {如山如阜，如岡如陵 @詩 小雅 天保}: "como o monte, como a colina, como o espinhaço, como o morro" (votos de vida longa ao rei).
 b: {錫之山川，土田附庸 @詩 魯頌 閟宮}: "deu-lhe montes e rios, terras e cidades vassalas"; {是歲也，三川竭，岐山崩 @國 周語上}: "naquele ano, os três rios secaram e o monte 岐 desabou" (no fim de Zhou do Oeste); {山有木，工則度之 @左 隱公 11}: um provérbio de Zhou: "o monte tem árvores, o carpinteiro as mede".
 c: {山林不童，而百姓有餘材也 @荀 王制}: "os montes e matas não ficam pelados, e o povo tem madeira de sobra".
+
+## 快
+b: {君若來，將待刑以快君志 @國 晉語三}: "se o senhor vier, esperarei o castigo, para satisfazer a vontade do senhor"; {以快楚心 @左 襄公 28}: "para contentar o coração de 楚".
+c: {吾何快於是 @孟 梁惠王上}: o rei: "que satisfação eu teria nisso?" (na guerra); {應侯固不快 @策 秦 三}: "o marquês de 應 já não estava contente".
+d: {渴而飲水，非不快也 @淮 詮言訓}: "beber água com sede: não é que não dê prazer".
+
+## 劓
+a: {無或劓刵人 @書 康誥}: "que ninguém corte narizes nem orelhas" (o rei a 康叔; a nota da edição corrige 刵, "a orelha", para 刖, "o pé").
+c: {夫堯旣已黥汝以仁義，而劓汝以是非矣 @莊 大宗師}: "se 堯 já te marcou (a testa) com a bondade e a justiça, e te cortou o nariz com o certo e o errado…" (as penas como imagem).
