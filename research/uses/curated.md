@@ -641,3 +641,28 @@ c: {今王田獵於此，百姓聞王車馬之音 @孟 梁惠王下}: 田獵, "c
 ## 門
 a: {廼立皐門，皐門有伉。廼立應門，應門將將 @詩 大雅 緜}: os antepassados dos Zhou, ao fundar a cidade, "ergueram a porta de fora, alta; ergueram a porta do palácio, majestosa"; {諸侯出廟門俟 @書 顧命}: "os senhores saem pela porta do templo e esperam" (no funeral do rei 成).
 b: {出其東門，有女如雲 @詩 國風 出其東門}: "saio pela porta do leste: há moças como nuvens"; {門于陽州 @左 定公 8}: 門 como verbo, "atacar a porta (da cidade de 陽州)".
+
+## 車
+a: {我出我車，于彼牧矣 @詩 小雅 出車}: "tiro o meu carro e vou para os pastos (da fronteira)"; {牧野洋洋，檀車煌煌 @詩 大雅 大明}: na batalha de 牧野, "os carros de sândalo brilham"; {無將大車 @詩 小雅 無將大車}: "não empurres o carro grande: só vais te cobrir de pó" (o carro de carga, como o 大車 do [[Hex14L2]]).
+b: {何彼穠矣，唐棣之華，曷不肅雝，王姬之車 @詩 國風 何彼襛矣}: o carro da noiva, filha do rei.
+c: {周顧視車轍中，有鮒魚焉 @莊 外物}: "olhei para trás e, no sulco da roda do carro, havia um peixinho 鮒" (que pede um pouco de água: compare o 鮒 do [[Hex48L2]]).
+
+## 輿
+b: {近臣諫，遠臣謗，輿人誦 @國 楚語上}: "os ministros próximos aconselham, os distantes criticam, a multidão (輿人) canta (as suas queixas)"; {敬，禮之輿也 @左 僖公 11}: "o respeito é o carro do rito" (o que o leva).
+c: {子產聽鄭國之政，以其乘輿濟人於溱、洧 @孟 離婁下}: 子產 "atravessava as pessoas nos rios 溱 e 洧 no seu próprio carro" (bondade, mas não governo: melhor seria fazer pontes); {輿死扶傷 @管 第80篇輕重甲}: "carregar os mortos e amparar os feridos" (輿 como verbo, compare o 輿尸 do [[Hex07L3]]).
+d: {天子乃損膳，解乘輿駟 @史 卷30}: "o imperador diminuiu a sua mesa e soltou os cavalos do seu carro" (para socorrer os famintos).
+
+## 金
+a: {追琢其章，金玉其相 @詩 大雅 棫樸}: "lavrados os seus ornamentos, de metal e jade a sua substância"; {赤芾金舄 @詩 小雅 車攻}: "aventais vermelhos, sapatos de metal" (os nobres na caçada); {鞗革金厄 @詩 大雅 韓奕}: "as rédeas de couro, a canga de metal" (os presentes do rei).
+b: {大子帥師，公衣之偏衣，佩之金玦 @左 閔公 2}: o duque dá ao príncipe "uma roupa de duas cores e um anel partido de metal", sinais de que o rejeita; {以金石之樂節之 @左 襄公 9}: "marcar o ritmo com a música de metal e pedra" (os sinos e as pedras sonoras).
+c: {以兩劑禁民獄，入鈞金 @周禮 秋官司寇}: num processo criminal, cada parte "entrega uma medida de metal" antes de ser ouvida (veja [[矢]]); {孰能說王之意，止劒士者，賜之千金 @莊 說劍}: "a quem convencer o rei… mil (medidas de) metal".
+
+## 矢
+a: {弓矢斯張，干戈戚揚，爰方啟行 @詩 大雅 公劉}: "os arcos e as flechas prontos, os escudos, as lanças e os machados erguidos, partem"; {周道如砥，其直如矢 @詩 小雅 大東}: "a estrada dos Zhou é lisa como a pedra de amolar, reta como a flecha"; {既張我弓，既挾我矢 @詩 小雅 吉日}: "arco esticado, flecha entre os dedos" (na caçada).
+b: {彤弓一，彤矢百 @書 文侯之命}: o rei dá ao senhor de 晉 "um arco vermelho, cem flechas vermelhas" (sinal do poder de punir); {考槃在澗，碩人之寬，獨寐寤言，永矢弗諼 @詩 國風 考槃}: 矢 = "jurar": "juro para sempre não esquecer"; {索訟者三禁而不可上下，坐成以束矢 @國 齊語}: no processo, "conclui-se com um feixe de flechas" (o depósito).
+c: {以兩造禁民訟，入束矢於朝 @周禮 秋官司寇}: "nos processos entre duas partes, cada uma entrega um feixe de flechas no tribunal, e só então é ouvida" (veja [[金]]); {未絕一絃，未折一矢 @策 秦 一}: "sem romper uma corda (de arco), sem quebrar uma flecha" (vencer pela palavra).
+
+## 缶
+b: {坎其擊缶，宛丘之道 @詩 國風 宛丘}: "bum, batem no pote, no caminho do monte 宛丘" (a dança, no inverno e no verão); {具綆缶 @左 襄公 9}: num incêndio, "preparar as cordas e os potes" (para tirar água); {季桓子穿井，獲如土缶 @國 魯語下}: "cavou um poço e achou algo como um pote de barro" (veja [[井]]).
+c: {農夫春耕夏耘，秋斂冬藏，息於聆缶之樂 @墨 三辯}: os camponeses "descansam com a música do pote".
+d: {夫擊甕叩缶彈箏搏髀，而歌呼嗚嗚快耳者，真秦之聲也 @史 卷87}: "bater no jarro, percutir o pote, tanger a cítara e bater nas coxas, cantando e gritando 'uu-uu' para alegrar os ouvidos: essa é a verdadeira música de 秦" (李斯); {齊景公飲酒而樂，釋衣冠自鼓缶 @新序 刺奢}: o duque, bebendo, "tirou o chapéu e o manto e bateu ele mesmo no pote".
