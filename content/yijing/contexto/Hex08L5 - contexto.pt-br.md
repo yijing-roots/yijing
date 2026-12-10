@@ -10,7 +10,7 @@ title: Hex08L5 - contexto
     * 鄖人軍其郊，必不誡 ([[Zuozhuan]], 桓公 11, 701 AEC): "a gente de 鄖 acampou nos seus próprios arredores: não estará de guarda".
 
 ## Ecos
-* [[Hanshu]], 卷27: 田狩有三驅之制, "a caça tem a regra das três batidas"; 卷87 (揚雄): 文王三驅之意, a caça que deixa uma saída à presa (na leitura tradicional; de memória).
+* [[Hanshu]], 卷27: 田狩有三驅之制, "a caça tem a regra das três batidas"; 卷87 (揚雄): 文王三驅之意, "o sentido das três batidas do rei 文". O que são as três batidas: 王弼 (周易正義, 比): a presa que vem em direção ao caçador é poupada, a que foge é flechada (禽逆來趣己則舍之，背己而走則射之); 孔穎達 diz que os antigos mestres liam "bater a caça três vezes, e parar" (三度驅禽而射之也。三度則已), e 褚氏 e outros "cercar a caça por três lados" (三面著人驅禽), o que deixa um lado aberto.
 
 ## História e costumes
 * 天子不合圍，諸侯不掩羣 ([[Liji]], 王制): o Filho do Céu não fecha o cerco por todos os lados. A rede de 湯, aberta de três lados: 不用命，乃入吾網 ([[Shiji]], 殷本紀; [[Lushi Chunqiu]], 異用).

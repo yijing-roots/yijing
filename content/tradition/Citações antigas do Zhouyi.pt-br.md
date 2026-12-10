@@ -60,7 +60,7 @@ Frases e imagens das linhas que aparecem em outros textos sem que o Yi seja nome
     * 國風 氓: 匪我愆期，子無良媒, "não sou eu que adio a data: tu não tens um bom casamenteiro" ≈ o 歸妹愆期 de [[Hex54L4]]. Nos dois, 愆期 é o atraso de um casamento.
     * 國風 葛屨 (e 小雅 大東): 糾糾葛屨，可以履霜, "sandálias de cipó trançado servem para pisar a geada" ≈ o 履霜 de [[Hex02L1]].
     * 國風 綠衣: 綠衣黃裳, "a túnica verde, a saia amarela" ≈ o 黃裳 de [[Hex02L5]].
-    * 國風 卷耳: 我馬玄黃, "o meu cavalo está 玄黃" (exausto, doente: o sentido exato é discutido) ≈ o 其血玄黃 de [[Hex02L6]].
+    * 國風 卷耳: 我馬玄黃, "o meu cavalo está 玄黃" (doente: o 毛傳 diz 玄馬病則黃) ≈ o 其血玄黃 de [[Hex02L6]].
     * 國風 凱風: 爰有寒泉，在浚之下, "há uma fonte fria abaixo de 浚" ≈ o 寒泉 de [[Hex48L5]].
     * 國風 谷風: 不我能慉, "não consegue me querer bem": a mesma construção antiga de 不我能即 em [[Hex50L2]].
     * Zuozhuan, 僖公 19 (641 AEC): 古者六畜不相為用，小事不用大牲, "nos assuntos pequenos não se usa a vítima grande" ≈ o 用大牲吉 de [[Hex45]].

@@ -5,7 +5,7 @@ title: Hex01L3 - contexto
 
 ## As palavras no seu tempo
 * **終日**
-    * 跂彼織女，終日七襄 ([[Shijing]], 小雅 大東): a Tecelã (uma estrela) "o dia inteiro 七襄" (muda sete vezes de posição, na leitura comum; de memória), e não completa o tecido.
+    * 跂彼織女，終日七襄 ([[Shijing]], 小雅 大東): a Tecelã (uma estrela) "o dia inteiro 七襄" (muda sete vezes de posição: o 鄭箋 diz que do amanhecer à noite são sete 辰, e a cada 辰 ela se move, 從旦至莫七辰，辰一移; o 毛傳 diz só 襄，反也; 毛詩正義, 卷十三), e não completa o tecido.
     * 終日射侯，不出正兮 ([[Shijing]], 國風 猗嗟): "o dia inteiro atira no alvo, sem sair do centro".
 * **乾乾**
     * 淳淳乎慎謹畏化，而不肯自足；乾乾乎取舍不悅 ([[Lushi Chunqiu]], 卷26 士容): o retrato do 君子: "cuidadoso, nunca satisfeito consigo; 乾乾 no que toma e no que larga" (tradução incerta). É o único 乾乾 que achamos fora das citações do Yi.

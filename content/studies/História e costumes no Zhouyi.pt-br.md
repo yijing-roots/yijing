@@ -37,9 +37,9 @@ Ver também: [[Rituais e sacrifícios]], [[Vasos de bronze]], [[Western Zhou]], 
 ### 王亥 e 有易: o rebanho perdido
 [[Hex34L5]] (喪羊于易; Mawangdui: 亡羊于易) e [[Hex56L6]] (喪牛于易; Mawangdui: 亡牛于易).
 * **Os ossos oraculares.** 王亥 é um ancestral dos Shang, com o título de 高祖, pai de 上甲 (o primeiro a ter o nome de um dos dez dias); acima do seu nome desenha-se muitas vezes um pássaro ([[Allan 1991]], pp.54, 175).
-* **As tiras de 清華, 保訓** (c. 300 AEC; texto do Wikisource): 昔微矵中於河，以復有易，有易伓厥罪: 微 (上甲微, o filho de 王亥, de memória) se vinga de 有易, e 有易 responde pelo crime (leitura de memória).
+* **As tiras de 清華, 保訓** (c. 300 AEC; texto do Wikisource): 昔微矵中於河，以復有易，有易伓厥罪: 微 (上甲微; no [[Shiji]], 殷本紀, ele é filho de 振: 冥卒，子振立。振卒，子微立; que 振 seja 王亥 é uma identificação moderna, não conferida) se vinga de 有易, e 有易 responde pelo crime (leitura de memória).
 * **O [[Lushi Chunqiu]]** (勿躬): 王冰作服牛, "王冰 inventou a atrelagem dos bois" (王冰 é lido como 王亥: de memória).
-* **A história** — 王亥 leva os seus rebanhos a 有易 (ou 易), é morto pelo senhor do lugar, por adultério ou por uma disputa de pastos, e perde os animais — vem do 楚辭 天問, do 山海經 e do 竹書紀年, que não temos ([[Rutt]], p.327; de memória para o 山海經 e o 竹書紀年).
+* **A história** — 王亥 leva os seus rebanhos a 有易 (ou 易), é morto pelo senhor do lugar, por adultério ou por uma disputa de pastos, e perde os animais — vem do 楚辭 天問, do 山海經 e do 竹書紀年 ([[Rutt]], p.327). O 山海經 (大荒東經, texto do Wikisource) diz: 王亥托于有易、河伯僕牛。有易殺王亥，取僕牛, "王亥 confiou os seus bois a 有易 e a 河伯; 有易 matou 王亥 e tomou os bois" (sem dizer o motivo). O 天問 e o 竹書紀年 não foram lidos.
 * **顧頡剛** leu 易 nas duas linhas como 有易, e as linhas como a história de 王亥; 李鏡池 o seguiu ([[Wang Huaping 2020]], p.248; [[Rutt]], pp.29, 327, que lembra que o "carneiro" de 34 pode ter sido posto para combinar com as outras linhas de 34, que falam de carneiros).
 * **As leituras antigas de 易.** O [[Jingdian Shiwen]]: 鄭音亦，謂狡易也 (鄭玄 lê "descuido"); 陸作場，謂疆場也 (陸績 escreve 場, "a borda dos campos"). 王念孫: como em 同人于野, 同人于門, a última palavra é sempre um lugar ([[Wang Huaping 2020]], p.248).
 * **A objeção.** 劉大鈞: se as duas linhas contam o mesmo fato, por que uma não tem do que se arrepender e a outra é nefasta? [[Wang Huaping 2020]] (pp.248-249) acha a objeção "bem lógica" e deixa a linha 34L5 sem explicação.
@@ -72,7 +72,7 @@ Ver também: [[Rituais e sacrifícios]], [[Vasos de bronze]], [[Western Zhou]], 
 
 ### 匪寇婚媾: cavaleiros que não são bandidos
 [[Hex03L2]], [[Hex22L4]], [[Hex38L6]].
-* **O cortejo do noivo.** No 士昬禮 ([[Yili]]), o noivo vai buscar a noiva num carro, com dois carros atrás e tochas à frente dos cavalos (乘墨車，從車二乘，執燭前馬); o rito se fazia ao anoitecer, 昏, de onde o nome 昏禮 (de memória). 以爾車來，以我賄遷, "vieste com o teu carro e levaste os meus bens" ([[Shijing]], 氓); 韓侯迎止……百兩彭彭, cem carros para buscar a noiva ([[Shijing]], 韓奕).
+* **O cortejo do noivo.** No 士昬禮 ([[Yili]]), o noivo vai buscar a noiva num carro, com dois carros atrás e tochas à frente dos cavalos (乘墨車，從車二乘，執燭前馬); o rito se fazia ao anoitecer, 昏, de onde o nome: 士娶妻之禮，以昬為期，因而名焉, "o casamento do 士: marca-se para o anoitecer, e daí o nome" (鄭玄, 目錄, citado no subcomentário de 賈公彥; 儀禮注疏, 卷四). 以爾車來，以我賄遷, "vieste com o teu carro e levaste os meus bens" ([[Shijing]], 氓); 韓侯迎止……百兩彭彭, cem carros para buscar a noiva ([[Shijing]], 韓奕).
 * **Casamento por rapto?** [[Rutt]] fala de "costumes de casamento com rapto real ou fingido" (p.30) e traduz "buscar (ou raptar) a noiva" (p.316). Não achamos registro de rapto ritual nos textos de Zhou que lemos.
 * *(Interpretação nossa)* A linha põe lado a lado o bando que ataca e o cortejo que vem buscar a noiva: um grupo de cavaleiros chegando ao entardecer podia parecer as duas coisas.
 
@@ -120,7 +120,7 @@ Ver também: [[Rituais e sacrifícios]], [[Vasos de bronze]], [[Western Zhou]], 
 ### O casco da tartaruga e as conchas: 靈龜, 十朋之龜
 [[Hex27L1]] (舍爾靈龜); [[Hex41L5]] e [[Hex42L2]] (十朋之龜).
 * A tartaruga da adivinhação: 寧王遺我大寶龜, "o rei pacificador nos deixou a grande tartaruga preciosa" ([[Shangshu]], 大誥); no 洪範, 龜從，筮從, "a tartaruga concorda, as varetas concordam". 龜人：掌六龜之屬……天龜曰靈屬 ([[Zhouli]], 春官). 一曰神龜，二曰靈龜 ([[Erya]], 釋魚, a lista das dez tartarugas).
-* 朋 é uma fieira de conchas (貝), o dinheiro e o presente: 既見君子，錫我百朋 ([[Shijing]], 菁菁者莪); 大貝百朋 ([[Huainanzi]], 道應訓). A tartaruga valia conchas: nas moedas de 王莽 (séc. I EC), 元龜……爲大貝十朋, "a grande tartaruga … vale dez fieiras de conchas grandes" ([[Hanshu]], 卷24, 食貨志). Rutt: as conchas como moeda ou presente real são um traço dos Zhou do Oeste ([[Rutt]], p.31). Nos bronzes, o rei dá 貝 contados em 朋 (de memória).
+* 朋 é uma fieira de conchas (貝), o dinheiro e o presente: 既見君子，錫我百朋 ([[Shijing]], 菁菁者莪); 大貝百朋 ([[Huainanzi]], 道應訓). A tartaruga valia conchas: nas moedas de 王莽 (séc. I EC), 元龜……爲大貝十朋, "a grande tartaruga … vale dez fieiras de conchas grandes" ([[Hanshu]], 卷24, 食貨志). Rutt: as conchas como moeda ou presente real são um traço dos Zhou do Oeste ([[Rutt]], p.31). Nos bronzes, os 貝 são contados em 朋: 易（賜）貝卅朋, "deu trinta 朋 de conchas" (何尊), 八十朋 (裘衛盉) ([[CUHK Lexis]], 朋).
 
 ### 告公用圭: o jade na mão
 [[Hex42L3]] (中行告公用圭; Mawangdui: 閨) e [[Hex42L4]].

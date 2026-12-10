@@ -8,6 +8,12 @@ the site content: the pages cite the source pages in `content/sources`.
 - `tools/`: our helper scripts (see `tools/README.md`). They read the books from `srcmat/` and write to `content/`.
 - `index.yaml`: for every hexagram, its page in each source PDF (made by `tools/build_index.py`).
 - `texts/`: classical texts downloaded from zh.wikisource (public domain; `tools/wsget.py`).
+  The commentary editions (`wsget.py --notes`; the commentary in （ ） or 〈 〉,
+  not in `periods.yaml`, so `ancientuses.py` skips them; `quotes/find.py` and `quotes/yiyue.py` skip them by name): `毛詩正義` (毛傳, 鄭箋, 孔穎達; whole),
+  `周易正義` (王弼, 孔穎達; whole), and chapters only: `周禮注疏` (阮元 ed., 卷二, 卷六, 卷三十六),
+  `春秋左傳正義` (卷03, 卷33), `禮記正義` (08-11, 檀弓上), `論語注疏` (阮元 ed., 卷十五), `儀禮注疏`
+  (阮元 ed., 卷四, 士昏禮), `山海經` (大荒東經, without 郭璞's notes), `楚辭章句` (卷03 天問: the Wikisource
+  page is incomplete).
 - `variants/`: our reading of the variant lists of 王化平《周易卦爻辭校釋》 (`variants.tsv`, `dates.tsv`,
   `glossary.tsv`, `pages.tsv`, `doubts.txt`) and `insert.py`, which writes them into the hexagram files.
   The page crops of the book (`crops/`, `mont/`, `tags/`) stay in `srcmat/variants/`.

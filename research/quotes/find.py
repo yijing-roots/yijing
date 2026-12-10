@@ -4,9 +4,11 @@ find.py -> prints LINE<TAB>phrase<TAB>book/file<TAB>context"""
 import re, glob, os, yaml
 R = os.path.dirname(os.path.abspath(__file__)) + '/../..'
 texts = {}
+# the commentary editions (wsget.py --notes) quote the Yi everywhere: skipped
+COMM = ('毛詩正義', '周易正義', '周禮注疏', '春秋左傳正義', '禮記正義', '論語注疏', '儀禮注疏')
 for f in glob.glob(R + '/research/texts/*/*.txt'):
     b = f.split('/texts/')[1]
-    if b.startswith('說文') or b.startswith('爾雅') or b.startswith('釋名') or '全覽' in b: continue
+    if b.startswith('說文') or b.startswith('爾雅') or b.startswith('釋名') or '全覽' in b or b.split('/')[0] in COMM: continue
     texts[b] = open(f).read()
 def key(k):
     m = re.match(r'Hex(\d+)(?:L(\d))?', k); return (int(m[1]), int(m[2] or 0))
