@@ -170,3 +170,7 @@
 奐: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
 節: {jiaguwen: [], jinwen: [0, 2, 4, 6, 8], chuwenzi: all, qinwenzi: [0, 1]}
 即: {jiaguwen: [0, 1, 2, 3, 4], jinwen: [0, 1, 2], chuwenzi: [], qinwenzi: []}
+中: {jiaguwen: [0, 3, 9, 21, 24, 26], jinwen: [0, 10, 22, 49, 52, 64, 78], chuwenzi: [0, 4, 9], qinwenzi: [0]}
+濟: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+齊: {jiaguwen: [0, 2, 4, 6], jinwen: [0, 5, 10, 20], chuwenzi: [0, 5], qinwenzi: [0]}
+未: {jiaguwen: [0, 5, 10, 20], jinwen: [0, 5, 10, 15], chuwenzi: [0, 20, 40], qinwenzi: [0]}

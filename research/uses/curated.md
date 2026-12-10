@@ -902,3 +902,21 @@ d: {君臣上下之間，渙然有離德者也 @新序 雜事 卷三}: "entre se
 a: {節彼南山，維石巖巖 @詩 小雅 節南山}: "alta (節) a montanha do sul, as rochas escarpadas".
 c: {其生財密，其用之節也 @墨 七患}: "produzem riqueza com cuidado e a usam com medida (節)".
 d: {通動靜之機，明開塞之節 @淮 兵略訓}: "conhecer o momento de mover-se e de parar, a medida (節) de abrir e fechar".
+
+## 中
+a: {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olho o meio da mata: os cervos, em bando"; {我有嘉賓，中心貺之 @詩 小雅 彤弓}: "tenho bons hóspedes: do fundo do coração (中心) os presenteio"; {皇天既付中國民 @書 梓材}: "o Céu Augusto entregou (ao rei) o povo do país do meio (中國)".
+b: {左旋右抽，中軍作好 @詩 國風 清人}: "giram à esquerda, sacam à direita: o exército do centro (中軍) se exibe"; {咨！爾舜！天之曆數在爾躬，允執其中 @論 堯曰第二十}: 堯 a 舜: "a ordem do céu está em ti: segura de verdade o meio (中)"; {中庸之爲德也，其至矣乎 @論 雍也第六}: "a virtude do meio constante (中庸) é a mais alta".
+c: {君一位，卿一位，大夫一位，上士一位，中士一位，下士一位 @孟 萬章下}: os graus: "…o 士 de cima, o do meio (中), o de baixo".
+d: {一身之中，神之分離剖判 @淮 俶真訓}: "dentro de um só corpo, o espírito se divide e se parte".
+
+## 濟
+a: {今在予小子旦，若游大川，予往暨汝奭其濟 @書 君奭}: 周公 a 召公: "eu, o pequeno 旦, sou como quem nada num grande rio: vou contigo, 奭, para atravessá-lo (濟)"; {予惟小子，若涉淵水，予惟往求朕攸濟 @書 大誥}: "eu, o pequeno, sou como quem atravessa águas fundas: vou buscar por onde atravessar".
+b: {不濟，則以死繼之 @左 僖公 9}: "se não conseguir (濟), continuarei com a minha morte"; {以濟大事 @國 晉語四}: "para levar a cabo (濟) uma grande obra".
+c: {越人善遊矣，而溺者不濟矣 @韓 難勢}: "os de 越 nadam bem, mas (se forem chamados de longe) o que se afoga não será salvo (濟)".
+d: {《詩》曰：「濟濟多士，文王以寧 @外傳 卷第10}: "numerosos (濟濟) os oficiais: o rei 文 tem paz".
+
+## 未
+a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o velho duque 亶父 cavava abrigos e grutas: ainda não (未) havia casas"; {未見君子，憂心忡忡 @詩 小雅 出車}: "ainda não vi o meu senhor: o coração inquieto".
+b: {今吳未有福，楚未有禍 @左 哀公 1}: "agora 吳 ainda não tem a fortuna, nem 楚 a desgraça".
+c: {雖疏食菜羹，未嘗不飽 @孟 萬章下}: "mesmo com arroz grosso e sopa de verduras, nunca deixava de se fartar".
+d: {君子修美，雖未有利，福將在後至 @淮 脩務訓}: "o nobre cultiva o belo: mesmo sem proveito ainda, a felicidade virá depois".
