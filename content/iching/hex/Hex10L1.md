@@ -9,6 +9,7 @@ zhouyi: # judgement
       初九：素履，往无咎。
     mw: 初九錯禮往无咎乚
     sh: …
+    dh: 初九素履往无咎
 tuanzhuan: # commentary
   sources:
     re: |

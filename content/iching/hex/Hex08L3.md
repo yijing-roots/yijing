@@ -9,6 +9,7 @@ zhouyi: # judgement
       六三：比之匪人。
     mw: 六三比之非人乚
     sh: 六晶比之非人
+    dh: …匪人
 variants:
   - s: jd
     e: "王肅"

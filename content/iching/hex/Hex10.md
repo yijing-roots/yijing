@@ -24,6 +24,7 @@ zhouyi: # judgement
       履虎尾，不咥人，亨。
     mw: 禮虎尾不真人亨乚
     sh: …
+    dh: ䷉履虎尾不咥人亨
 variants:
   - s: yin
     e: "文選〈西征賦〉注引鄭玄"

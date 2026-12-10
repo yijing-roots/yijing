@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 九四禮虎尾朔＝終吉乚
     sh: …
     xp: …履虎尾…
+    dh: 九四履虎尾愬＝終吉
 variants:
   - s: sw
     e: "虎部"

@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: ・初九復自道何其咎吉有…
     mw: 初九復自道何亓咎吉乚
     sh: …
+    dh: 初九復自道何其咎吉
 tuanzhuan: # commentary
   sources:
     re: |

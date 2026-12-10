@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 尚六大人君有命啟國[[𢪻-mw]]家小人勿用
     sh: 上六大君子又命啓邦丞[[⿱⺈豕-sh]][[⿱小人-sh]]＝勿用
     xp: 上六大君…
+    dh: 上六大君有命開國承家小人勿用
 tuanzhuan: # commentary
   sources:
     re: |

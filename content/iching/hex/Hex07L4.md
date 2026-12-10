@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 六四師左次无咎乚
     sh: 六四帀左[[⿱宀朿-sh]]亡咎
     xp: …左次无咎
+    dh: 六四師左次无咎
 tuanzhuan: # commentary
   sources:
     re: |

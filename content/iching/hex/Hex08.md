@@ -24,6 +24,7 @@ zhouyi: # judgement
       不寧方來，後夫凶。
     mw: 比吉原筮元永貞无咎不寧方來後夫兇乚
     sh: 比[[sh-solid-red]][[备-sh]][[箁-sh]]元羕貞吉亡咎不[[⿱穴𬐘-sh]]方逨[[𨒥-sh]]夫凶
+    dh: ䷇比吉原筮元永貞无咎不寧方來後夫凶
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 六二比之…貞吉乚
     sh: 六二比之自內吉
     xp: …二比之自內貞…
+    dh: 六二比之自內貞吉
 tuanzhuan: # commentary
   sources:
     re: |

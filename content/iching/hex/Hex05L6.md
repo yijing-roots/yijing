@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 尚六人于穴有不楚客三人來敬之終吉
     sh: …吉[[sh-solid-red]]
     xp: 上六入于穴…
+    dh: 上…之客三人來敬之終吉
 variants:
   - s: mw-zh
     r: "速"

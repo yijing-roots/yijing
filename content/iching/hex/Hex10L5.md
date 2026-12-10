@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 九五[[史-mw]]禮貞[[𭙿-mw]]乚
     sh: …
     xp: …夬履貞…
+    dh: 九五夬履貞厲
 tuanzhuan: # commentary
   sources:
     re: |

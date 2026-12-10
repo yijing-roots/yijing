@@ -24,6 +24,7 @@ zhouyi: # judgement
     fu: …雨自我西鄗卜…得也
     mw: 少[[蓺-mw]]亨密雲不雨自我西茭乚
     sh: …
+    dh: ䷈小畜亨…郊
 variants:
   - s: mw-zh
     r: "畜"

@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: ・六三帀或…
     mw: 六三師或與[[𫵖-mw]]兇乚
     sh: 六晶帀或[[𪴿-sh]][[⿰歹𫵖-sh]]凶
+    dh: 六三師或輿尸凶
 tuanzhuan: # commentary
   sources:
     re: |

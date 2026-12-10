@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 六三食售德貞[[𭙿-mw]]或從王事无成乚
     sh: 六晶飤舊悳貞礪冬吉或從王事亡成
     xp: …從王事无成
+    dh: 六三食舊德貞厲終吉或從王事无成
 tuanzhuan: # commentary
   sources:
     re: |

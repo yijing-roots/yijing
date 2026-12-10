@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 尚九視禮巧[[⿱羽羊-mw]]亓睘元吉
     sh: …
     xp: …考…旋元吉
+    dh: 上九視履考祥其旋元吉
 variants:
   - s: jj
     r: "祥"

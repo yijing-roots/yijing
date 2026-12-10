@@ -10,6 +10,7 @@ zhouyi: # judgement
     mw: 尚九或賜之般帶終朝三[[搋-mw]]之
     sh: 上九或賜[[⿰糸⿱半田-sh]]𦄂冬朝晶[[𪊬-sh]]之[[sh-solid-red]]
     xp: 上九或錫…
+    dh: 上九或錫之鞶帶終朝三褫之
 variants:
   - s: jd
     e: "王肅"

@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: ・九二履道坦＝[[⿺辶⿰卣欠-fu]]人…
     mw: 九二禮道亶＝幽人貞吉乚
     sh: …
+    dh: 九二履道坦＝幽人貞吉
 tuanzhuan: # commentary
   sources:
     re: |
