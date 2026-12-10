@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …六二休復吉卜…出妻皆復
     mw: 六二休復�
     sh: …
+    dh: 六二休復吉
 variants:
   - s: mw-mh
     r: "復"

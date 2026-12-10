@@ -11,6 +11,7 @@ zhouyi: # judgement
     fu: ・上六迷復兇有�…
     mw: 尚六迷復兇有茲省用行師終有大敗以亓國君凶乚至十年弗[[哀-mw]]正
     sh: 上六迷…
+    dh: 上六迷復凶有灾眚用行師終有大敗以其國君凶至于十年不克征
 variants:
   - s: jd
     r: "災"
@@ -21,13 +22,6 @@ variants:
     et: "edição de Zheng Xuan (鄭)"
     r: "災"
     v: "烖"
-    p: "[[Wang Huaping 2020]] p.179"
-  - s: yin
-    e: "敦煌 伯2530"
-    et: "manuscrito de Dunhuang P.2530 (伯2530)"
-    d: "manuscrito Tang (séc. VII-X)"
-    r: "災"
-    v: "灾"
     p: "[[Wang Huaping 2020]] p.179"
   - s: mw-mh
     r: "征"

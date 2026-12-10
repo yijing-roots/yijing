@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …九碩果不食君子…
     mw: 尚九石果不食君子得車小人[[剶-mw]]蘆
     sh: …
+    dh: 上九碩果不食君子得輿小人剝廬
 variants:
   - s: jj
     r: "得輿"

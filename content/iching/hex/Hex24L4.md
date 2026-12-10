@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 六四中行獨復乚
     sh: …
     xp: 六四中…
+    dh: 六四中行獨復
 tuanzhuan: # commentary
   sources:
     re: |

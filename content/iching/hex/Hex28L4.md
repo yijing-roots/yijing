@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …�吉有它吝卜邑及…
     mw: 九四棟龔吉有它閵乚
     sh: …
+    dh: 九四棟隆吉有它吝
 tuanzhuan: # commentary
   sources:
     re: |

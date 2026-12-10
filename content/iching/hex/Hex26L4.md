@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …四童…
     mw: 六四童牛之鞫元吉乚
     sh: 六四僮牛之檡元吉
+    dh: 六四童牛之牿元吉
 variants:
   - s: sw
     e: "告部"

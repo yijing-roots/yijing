@@ -9,6 +9,7 @@ zhouyi: # judgement
       初六：習坎，入于坎窞，凶。
     mw: 初六習贛人贛閻凶乚
     sh: …
+    dh: 初六習坎入于坎窞凶
 tuanzhuan: # commentary
   sources:
     re: |

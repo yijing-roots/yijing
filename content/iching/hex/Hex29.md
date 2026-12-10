@@ -24,6 +24,7 @@ zhouyi: # judgement
     fu: …復雟心亨…
     mw: 習贛有復[[巂-mw]]心亨行有尚乚
     sh: …
+    dh: ䷜習坎有孚維心亨行有尚
 tuanzhuan: # commentary
   sources:
     re: |

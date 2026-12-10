@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: ・上九白賁无…
     mw: …无咎
     sh: …
+    dh: 上九白賁无咎
 tuanzhuan: # commentary
   sources:
     re: |

@@ -26,6 +26,7 @@ zhouyi: # judgement
     mw: |
       [[剶-mw]]不利有攸往乚
     sh: …
+    dh: 剝不利有攸往
 tuanzhuan: # commentary
   sources:
     re: |

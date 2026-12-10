@@ -11,7 +11,7 @@ zhouyi: # judgement
     mw: …舍車而徒乚
     sh: …
     xp: …轝而徒
-    dh: 初九賁其趾…
+    dh: 初九賁其趾舍車而徒
 variants:
   - s: jd
     e: "一本"

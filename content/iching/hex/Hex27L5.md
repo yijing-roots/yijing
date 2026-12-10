@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: ・六五不經…
     mw: 六…居貞吉…川乚
     sh: 六五[[⿱弜⿱隹心-sh]]經凥貞吉不可涉大川
+    dh: 六五拂經居貞吉不可涉大川
 tuanzhuan: # commentary
   sources:
     re: |

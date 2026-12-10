@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 六四[[剶-mw]]臧以膚兇乚
     sh: …
     xp: 六四剝牀以簠凶
+    dh: 六四剝牀以膚凶
 variants:
   - s: jd
     e: "京"

@@ -26,6 +26,7 @@ zhouyi: # judgement
     fu: ䷝離利貞亨畜牝牛吉…居官及家不吉罪人不解
     mw: 羅利貞亨畜牝牛吉
     sh: …
+    dh: ䷝離利貞亨畜牝牛吉
 tuanzhuan: # commentary
   sources:
     re: |

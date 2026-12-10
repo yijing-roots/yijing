@@ -9,6 +9,7 @@ zhouyi: # judgement
       六五：豶豕之牙，吉。
     mw: 六五[[哭-mw]]豨之牙吉乚
     sh: 六五芬豕之[[𤘈-sh]]吉
+    dh: 六五豶豕之牙吉
 tuanzhuan: # commentary
   sources:
     re: |

@@ -24,6 +24,7 @@ zhouyi: # judgement
     fu: ䷛大過橦橈利用[[卣-fu]]往亨卜病者不死妻夫不相去…不死
     mw: 泰過棟龔利有攸往亨乚
     sh: …
+    dh: ䷛大過棟橈利有攸往亨
 tuanzhuan: # commentary
   sources:
     re: |

@@ -10,14 +10,8 @@ zhouyi: # judgement
     fu: ・九二枯楊…生𦯔老夫得…女妻无不利卜病者不死戰斲…適强而有勝有罪而𠨧徙…
     mw: 九二楛楊生荑老夫得亓女妻无不利乚
     sh: …
+    dh: 九二枯楊生梯老夫得其女妻无不利
 variants:
-  - s: yin
-    e: "敦煌 伯2530"
-    et: "manuscrito de Dunhuang P.2530 (伯2530)"
-    d: "manuscrito Tang (séc. VII-X)"
-    r: "稊"
-    v: "梯"
-    p: "[[Wang Huaping 2020]] p.204"
   - s: jd
     e: "鄭"
     et: "edição de Zheng Xuan (鄭)"

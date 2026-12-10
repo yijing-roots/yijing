@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …差若吉卜…
     mw: 六五出涕沱若卒䦈若吉乚
     sh: …
+    dh: 六五出涕沱若慼嗟若吉
 variants:
   - s: jd
     e: "荀"

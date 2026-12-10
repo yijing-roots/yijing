@@ -24,6 +24,7 @@ zhouyi: # judgement
     fu: ䷕賁亨小利有[[卣-fu]]往卜…
     mw: …有攸往
     sh: …
+    dh: 賁亨小利有攸往
 variants:
   - s: yin
     e: "一切經音義"

@@ -11,7 +11,7 @@ zhouyi: # judgement
     mw: 六二蘩亓�
     sh: …
     xp: 六二賁其須
-    dh: 六二賁其須…
+    dh: 六二賁其須
 variants:
   - s: yin
     e: "呂祖謙引《晁氏易》（今文）"

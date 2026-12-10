@@ -28,6 +28,7 @@ zhouyi: # judgement
     mw: 无孟元亨利貞非正有省不利有攸往乚
     sh: 亡忘元卿利貞丌非[[⿺辶复-sh]]又[[⿱青示-sh]]不利又卣[[𨓏-sh]]
     xp: …有…
+    dh: 无妄元亨利貞其匪正有眚不利有攸往
 tuanzhuan: # commentary
   sources:
     re: |

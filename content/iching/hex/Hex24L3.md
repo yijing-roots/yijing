@@ -11,6 +11,7 @@ zhouyi: # judgement
     mw: 六三編復[[𭙿-mw]]无咎乚
     sh: …
     xp: …復厲无咎
+    dh: 六三頻復厲无咎
 variants:
   - s: jd
     e: "本"

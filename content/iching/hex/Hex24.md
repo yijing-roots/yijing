@@ -25,6 +25,7 @@ zhouyi: # judgement
     fu: …馮來无咎…
     mw: 復亨出人无疾堋來无咎反復亓道七日來復利有攸往乚
     sh: …
+    dh: 復亨出入无疾朋來无咎反復其道七日來復利有攸往
 variants:
   - s: jd
     e: "京"

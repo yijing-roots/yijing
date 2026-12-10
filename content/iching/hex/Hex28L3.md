@@ -9,6 +9,7 @@ zhouyi: # judgement
       九三：棟橈，凶。
     mw: 九三棟橈凶乚
     sh: …
+    dh: 九三棟橈凶
 tuanzhuan: # commentary
   sources:
     re: |

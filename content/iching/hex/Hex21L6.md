@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …何校威耳…
     mw: 尚九荷校滅耳兇
     sh: …
+    dh: 上九何校滅耳凶
 variants:
   - s: jd
     e: "本"

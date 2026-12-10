@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …九不遠…智悔元吉卜…
     mw: 初九不遠復无提[[悔-mw]]元吉乚
     sh: …
+    dh: 初九不遠復无祇悔元吉
 variants:
   - s: mw-yao
     r: "祗"

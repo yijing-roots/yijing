@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: ・初六�用白…得之
     mw: 初六籍用白茅无咎乚
     sh: …
+    dh: 初六藉用白茅无咎
 variants:
   - s: mw-xc
     r: "藉"

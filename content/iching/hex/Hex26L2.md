@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …也
     mw: 九二車說緮乚
     sh: 九二車敓复
+    dh: 九二輿說輹
 variants:
   - s: jd
     e: "本"

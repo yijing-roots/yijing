@@ -10,6 +10,7 @@ zhouyi: # judgement
     fu: …有險…
     mw: 九二贛有訦求少得乚
     sh: …
+    dh: 九二坎有險求小得
 tuanzhuan: # commentary
   sources:
     re: |

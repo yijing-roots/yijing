@@ -9,6 +9,7 @@ zhouyi: # judgement
       上九：何天之衢，亨。
     mw: 尚九何天之瞿亨
     sh: 上九[[⿰力可-sh]]天之[[unk-衢-sh]]卿[[sh-hollow-black]]
+    dh: 上九何天之衢亨
 tuanzhuan: # commentary
   sources:
     re: |

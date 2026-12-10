@@ -9,6 +9,7 @@ zhouyi: # judgement
       九五：枯楊生華，老婦得其士夫，无咎无譽。
     mw: 六五楛楊生華老婦得亓士夫无咎无譽乚
     sh: …
+    dh: 九五枯楊生華老婦得其士夫无咎无譽
 tuanzhuan: # commentary
   sources:
     re: |
