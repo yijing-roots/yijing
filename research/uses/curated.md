@@ -718,3 +718,41 @@ a: {無縱詭隨，以謹無良 @詩 大雅 民勞}: "não soltes os que seguem 
 b: {是謂艮之隨。隨其出也 @左 襄公 9}: a consulta de 穆姜: o adivinho lê o [[Hex52]] que muda em [[Hex17]], "隨 é sair (seguir para fora): sairás logo"; ela responde citando o Zhouyi (隨，元亨利貞，无咎) e diz que não tem essas virtudes; {以身隨之 @國 越語下}: "seguir com o próprio corpo" (entregar-se como refém).
 c: {封人去之，堯隨之 @莊 天地}: "o guarda da fronteira foi embora; 堯 o seguiu".
 d: {動而有益，則損隨之 @淮 繆稱訓}: "agir e ganhar (益): a perda (損) vem logo atrás"; {其母隨而嗁 @淮 人間訓}: "a mãe (da corça) seguia chorando".
+
+## 蠱
+b: {於文，皿蟲為蠱 @左 昭公 1}: o médico 和 explica a doença do senhor de 晉: "na escrita, 皿 (o vaso) e 蟲 (os vermes) fazem 蠱; o grão que voa (o caruncho) também é 蠱; no Zhouyi, a mulher que seduz o homem, o vento que derruba (as folhas d)a montanha, chama-se 蠱: tudo é a mesma coisa"; {其卦遇《蠱》 @左 僖公 15}: uma consulta de 秦 antes da guerra com 晉, que obtém o [[Hex18]].
+c: {狐蠱爲順辭於前者日賜 @韓 詭使}: "os que enfeitiçam (como raposas) com palavras agradáveis recebem presentes todo dia".
+d: {為巫蠱 @史 卷111}: 巫蠱, "fazer feitiços" (a acusação pela qual uma família inteira foi exterminada, na corte do imperador 武).
+
+## 臨
+a: {上帝臨女，無貳爾心 @詩 大雅 大明}: "o Senhor do Alto te olha de cima: não divida o teu coração" (antes da batalha de 牧野); {明明上天，照臨下土 @詩 小雅 小明}: "o céu claro, lá em cima, brilha e olha a terra embaixo".
+b: {臨之以敬 @左 昭公 6}: "estar acima (do povo, governá-lo) com respeito"; {如臨深淵，如履薄冰 @論 泰伯}: "como à beira de um abismo, como pisando gelo fino" (citando o Shijing).
+c: {臨難而不失其德 @莊 讓王}: "diante do perigo, não perder a virtude".
+d: {夫臨江而釣 @淮 原道訓}: "à beira do rio, pescar".
+
+## 觀
+a: {相其陰陽，觀其流泉 @詩 大雅 公劉}: 公劉 escolhe onde fundar a aldeia: "examinou o lado do sol e o da sombra, observou as fontes"; {遹觀厥成 @詩 大雅 文王有聲}: "e viu a obra terminada".
+b: {遇《觀》之《否》 @左 莊公 22}: o adivinho de 周 consulta o Yi no nascimento de 敬仲 e obtém o [[Hex20]] que muda em [[Hex12]]; lê a linha [[Hex20L4]] (觀國之光，利用賓于王) como sinal de que a família terá um país, "não este, outro"; {且觀之兵 @國 周語上}: 觀 = 示, "mostrar": "mostrar-lhes as armas".
+c: {由是觀之，無惻隱之心，非人也 @孟 公孫丑上}: "olhando a partir disto: quem não tem um coração que se compadece não é humano".
+d: {觀其邪正，以制其命 @淮 兵略訓}: "observar o que é torto e o que é reto, para decidir o destino (do inimigo)".
+
+## 噬
+b: {國狗之瘈，無不噬也 @左 哀公 12}: "o cão raivoso do país morde todo mundo"; {彼君子兮，噬肯適我 @詩 國風 有杕之杜}: aqui 噬 é lido como partícula (逝 ou 曷, "acaso"): "aquele senhor, acaso virá a mim?".
+c: {叱之必噬人 @策 韓 二}: "(o cão é bravo:) se gritam com ele, morde"; {諸搏攫抵噬之獸 @呂 卷八}: "os animais que atacam, agarram, chifram e mordem".
+d: {無有攫噬之心 @淮 覽冥訓}: "(no tempo da paz perfeita, os bichos) não tinham vontade de agarrar e morder"; {噬嗑之卦，下動上明 @潛 卷四}: "o hexagrama 噬嗑: movimento embaixo, claridade em cima", lido como o hexagrama das penas e das leis.
+
+## 嗑
+c: {皇則嗑然而笑 @莊 天地}: 嗑然, "rir às gargalhadas (de boca aberta)" (o povo ri das canções vulgares).
+d: {噬嗑之卦 @潛 卷四}: o nome do [[Hex21]].
+
+## 賁
+a: {皎皎白駒，賁然來思 @詩 小雅 白駒}: "o potro branco, luzente, vem enfeitado (賁然, 'com brilho')"; {綴衣、虎賁 @書 立政}: 虎賁, "os (guardas) valentes como tigres" (賁 = 奔, "que se lançam").
+b: {鶉之賁賁 @左 僖公 5}: uma canção de crianças: "a (constelação da) codorna brilha" (賁賁, "brilhante, vistoso").
+c: {孔子卜，得賁 @呂 卷二十二}: Confúcio consulta e obtém o [[Hex22]]; diz "não é bom": "o branco seja branco, o preto seja preto: que tem de bom o 賁 (o enfeite)?"; {虎賁三千人 @孟 盡心下}: "três mil guardas valentes" (os do rei 武).
+d: {三錫虎賁 @外傳 卷第8}: o terceiro dos nove presentes do rei, os guardas 虎賁.
+
+## 剝
+a: {或剝或亨 @詩 小雅 楚茨}: "uns esfolam (a vítima), outros cozinham" (no sacrifício aos ancestrais); {是剝是菹，獻之皇祖 @詩 小雅 信南山}: "descascam (os pepinos), fazem conserva, e oferecem ao grande ancestral".
+b: {八月剝棗 @詩 國風 七月}: "no oitavo mês, derrubam as jujubas (batendo na árvore)"; {君王命剝圭以為鏚柲 @左 昭公 12}: "o rei mandou cortar o jade (圭) para fazer o cabo do machado"; {《坤》之《剝》曰：『龍戰于野』 @左 昭公 29}: o [[Hex02L6]] chamado "o 坤 que vai para o 剝".
+c: {皆剝之，收其皮革 @墨 雜守}: "esfolam todos (os animais) e recolhem os couros".
+d: {其卦為剝，剝落萬物 @漢 卷27}: "o hexagrama (do nono mês) é o 剝: (o yin) faz cair as dez mil coisas".

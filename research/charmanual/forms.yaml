@@ -118,3 +118,15 @@
 豫: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: all}
 象: {jiaguwen: [0, 2, 5, 8, 13], jinwen: [0, 1, 4, 6], chuwenzi: [0], qinwenzi: []}
 隨: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
+蠱: {jiaguwen: all, jinwen: [], chuwenzi: [], qinwenzi: []}
+臨: {jiaguwen: all, jinwen: [0, 2, 3, 4], chuwenzi: [0, 7], qinwenzi: [0]}
+觀: {jiaguwen: all, jinwen: [0, 2], chuwenzi: [0, 7, 11], qinwenzi: [0]}
+雚: {jiaguwen: [1, 3, 6, 8, 12], jinwen: [0, 2], chuwenzi: [], qinwenzi: []}
+噬: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+筮: {jiaguwen: [], jinwen: all, chuwenzi: [0, 1, 5], qinwenzi: [0]}
+嗑: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+盍: {jiaguwen: [0, 1, 4], jinwen: [0, 3], chuwenzi: [0, 6], qinwenzi: [0]}
+賁: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
+卉: {jiaguwen: [], jinwen: [], chuwenzi: [0, 2], qinwenzi: []}
+剝: {jiaguwen: all, jinwen: [], chuwenzi: [], qinwenzi: []}
+彔: {jiaguwen: [0, 1, 2, 3], jinwen: [0, 1, 2, 3], chuwenzi: [0], qinwenzi: []}
