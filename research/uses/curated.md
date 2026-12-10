@@ -2307,3 +2307,17 @@ c: {國有四維。一維絶則傾，二維絶則危，三維絶則覆，四維�
 a: {祀事孔明，先祖是皇。報以介福，萬壽無疆 @詩 小雅 信南山}: "o rito foi bem feito, os antepassados se alegram, e pagam com grande fortuna (介福), dez mil anos sem fim" (o 介福 do [[Hex35L2]]).
 b: {清人在彭，駟介旁旁 @詩 國風 清人}: "os homens de 清 estão em 彭, as quatro parelhas de couraça (駟介) avançam" (介, a couraça); {天禍鄭國，使介居二大國之閒 @左 襄公 9}: "o céu castigou o país de 鄭, pondo-o entre (介居) dois grandes países".
 c: {唯上介有禽獻 @周禮 秋官司寇}: nas embaixadas, "só o primeiro ajudante (上介) recebe a caça de presente" (介, o acompanhante do enviado).
+
+## 敦
+a: {敦弓既堅，四鍭既鈞 @詩 大雅 行葦}: na competição de arco do banquete, "os arcos 敦 (enfeitados, ou grossos: o sentido é discutido) já estão firmes, as quatro flechas já estão iguais".
+b: {王事敦我，政事一埤遺我 @詩 國風 北門}: "os assuntos do rei me pesam (敦), os do governo se amontoam todos sobre mim".
+c: {聞柳下惠之風者，薄夫敦，鄙夫寬 @孟 盡心下}: "quem ouve falar do jeito de 柳下惠: o mesquinho fica generoso (敦), o tacanho fica largo".
+
+## 曳
+b: {子有衣裳，弗曳弗婁 @詩 國風 山有樞}: "tens roupas e não as arrastas (曳), não as vestes" (as roupas longas que se arrastam no chão); {輿曳柴而從之 @左 襄公 18}: um truque de guerra: "os carros arrastavam (曳) ramos atrás de si" (para levantar poeira e parecer um exército maior; de memória) (o 輿曳 do [[Hex38L3]]).
+c: {寧生而曳尾塗中 @莊 秋水}: a tartaruga: "prefiro viver arrastando (曳) a cauda na lama" (a morrer e ser guardada no templo).
+
+## 藩
+a: {价人維藩，大師維垣 @詩 大雅 板}: "os homens bons são a cerca (藩), a grande tropa é o muro".
+b: {以藩屏周 @左 定公 4}: os senhores feudais foram postos "para ser a cerca e o anteparo (藩屏) de Zhou".
+c: {乃欲西面事秦，稱東藩 @策 韓 一}: "e queres voltar-te para o oeste e servir Qin, chamando-te a cerca (藩) do leste" (um país vassalo).
