@@ -1394,3 +1394,17 @@ c: {在止於至善 @禮 大學}: "(o caminho do grande estudo) está em parar n
 a: {工祝致告，徂賚孝孫 @詩 小雅 楚茨}: "o sacerdote leva a mensagem (dos espíritos) e vai dar ao filho piedoso" (as bênçãos); {厥父母慶，自洗腆，致用酒 @書 酒誥}: "os pais se alegram; lava-se, prepara-se bem, e então se oferece o vinho".
 b: {豈不爾思，遠莫致之 @詩 國風 竹竿}: "como não pensar em ti? é longe, não posso fazer chegar (a ti)"; {而致孝乎鬼神 @論 泰伯}: "(禹) comia pouco, e levava a piedade até os espíritos".
 c: {欲誠其意者，先致其知。致知在格物 @禮 大學}: "quem quer tornar sincera a intenção, antes leva o saber até o fim; levar o saber até o fim está em chegar às coisas" (致 e 至 lado a lado no mesmo trecho: 物格而後知至).
+
+## 獲
+a: {躍躍毚兔，遇犬獲之 @詩 小雅 巧言}: "a lebre esperta salta, (mas) encontra o cão, que a apanha"; {執訊獲醜，薄言還歸 @詩 小雅 出車}: "pegaram os que interrogar, tomaram os inimigos, e voltaram para casa"; {笑語卒獲 @詩 小雅 楚茨}: "risos e conversas, todos acertados" (no banquete do sacrifício: 獲 como "atingir, acertar a medida").
+b: {求無不獲 @國 周語下}: "nada que se busque deixa de se obter"; {西狩獲麟 @左 哀公 14}: "na caça do oeste, apanharam o 麟" (o animal raro, a última notícia da crônica do 春秋).
+c: {四時之田用三焉，唯其所先得，一為乾豆，二為賓客，三為充君之庖 @穀 桓公}: "das caças das quatro estações, faz-se três usos: um para a carne seca do sacrifício, dois para os hóspedes, três para a cozinha do senhor" (veja [[Hex57L4]]).
+
+## 逐
+b: {齊師大敗，逐之，三周華不注之山 @國 晉語五}: "o exército de 齊 foi derrotado; perseguiram-no, e deram três voltas no monte 華不注"; {乃逐叔孫僑如 @國 周語下}: "então expulsou 叔孫僑如" (逐 como "expulsar", o sentido mais comum nas crônicas).
+c: {望之而不能見也，逐之而不能及也 @莊 天運}: "olha-se e não se vê, corre-se atrás e não se alcança" (a música do 黃帝, no 莊子).
+d: {秦失其鹿，天下共逐之 @史 卷92}: "o 秦 perdeu o seu cervo, e todo o mundo corre atrás dele" (o poder, como um cervo na caça).
+
+## 居
+a: {王事多難，不遑啟居 @詩 小雅 出車}: "o serviço do rei tem muitas dificuldades, não há tempo de se ajoelhar nem de se sentar" (啟 e 居, as duas maneiras de descansar); {我圖爾居，莫如南土 @詩 大雅 崧高}: "pensei na tua morada: nada melhor que a terra do sul".
+b: {維鵲有巢，維鳩居之 @詩 國風 鵲巢}: "a pega tem um ninho, e a pomba mora nele" (a noiva que chega à casa); {百歲之後，歸于其居 @詩 國風 葛生}: "depois dos cem anos, voltarei à sua morada" (a viúva, que irá juntar-se ao marido no túmulo); {居！吾語女 @論 陽貨}: "senta! vou te dizer" (孔子 a 子路).

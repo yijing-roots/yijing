@@ -200,7 +200,7 @@ def zhouyi_block(c, maxlist=20):
     if not hits: return '* Não aparece no texto recebido.'
     out = [f'* {tot} vez{"es" if tot > 1 else ""} no texto recebido, em {len(hits)} trecho{"s" if len(hits) > 1 else ""}.']
     if len(hits) <= maxlist:
-        for n, r in hits: out.append(f'    * [[{n}]]: ' + r.replace(c, f'**{c}**'))
+        for n, r in hits: out.append(f'    * [[{n}]]: ' + r.replace(c, f'**{c}**').replace('****', ''))
     else:
         cnt = collections.Counter()
         for n, r in hits:
