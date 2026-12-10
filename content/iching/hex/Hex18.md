@@ -23,7 +23,7 @@ zhouyi: # judgement
       蠱：元亨，利涉大川。先甲三日，後甲三日。
     fu: …日後甲三日…
     mw: 箇�吉亨利涉大川先甲三日後甲三日乚
-    sh: 蛊[[sh-solid-black]]元卿利涉大川选甲晶日[[𨒥-sh]]甲晶日
+    sh: 蛊[[sh-solid-black]]元卿[[𥝢-sh]]涉大川选甲晶日[[𨒥-sh]]甲晶日
 tuanzhuan: # commentary
   sources:
     re: |

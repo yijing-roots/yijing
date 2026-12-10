@@ -26,7 +26,7 @@ zhouyi: # judgement
       豫：利建侯，行師。
     mw: 餘利建矦行師乚
     sh: |
-      [[⿸余彡-sh]][[sh-solid-black]]利建[[𥎦-sh]]行帀
+      [[⿸余彡-sh]][[sh-solid-black]][[𥝢-sh]]建[[𥎦-sh]]行帀
 tuanzhuan: # commentary
   sources:
     re: |

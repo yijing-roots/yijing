@@ -22,7 +22,7 @@ zhouyi: # judgement
     re: |
       咸，亨，利貞，取女吉。
     mw: 欽亨利貞取女吉乚
-    sh: 欽[[sh-hollow-black]]卿利貞取女吉
+    sh: 欽[[sh-hollow-black]]卿[[𥝢-sh]]貞取女吉
 variants:
   - s: jd
     e: "本"

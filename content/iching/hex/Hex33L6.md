@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上九：肥遯，无不利。
     mw: 尚九肥掾先不利
-    sh: 上九肥[[𬛊-sh]]亡不利[[sh-outer-black]]
+    sh: 上九肥[[𬛊-sh]]亡不[[𥝢-sh]][[sh-outer-black]]
 variants:
   - s: yin
     e: "呂祖謙引《晁氏易》（陸希聲）"

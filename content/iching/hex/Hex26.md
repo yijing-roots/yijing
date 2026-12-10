@@ -20,7 +20,7 @@ zhouyi: # judgement
     re: |
       大畜：利貞，不家食吉，利涉大川。
     mw: 泰蓄利貞不家食吉利涉大川乚
-    sh: 大[[⿱竺土-sh]][[sh-solid-black]]利貞不豙而飤吉利涉大川
+    sh: 大[[⿱竺土-sh]][[sh-solid-black]][[𥝢-sh]]貞不豙而飤吉[[𥝢-sh]]涉大川
     dh: 大畜利貞不家食吉利涉大川
   source_notes:
     dh: P.2530

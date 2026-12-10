@@ -26,7 +26,7 @@ zhouyi: # judgement
       王假有廟，利涉大川，利貞。
     mw: 渙亨王叚于廟利涉大川乚利貞乚
     sh: |
-      [[⿱⿰睿爰廾-sh]][[sh-solid-red-inner-black]]卿王叚于[[𫳝-sh]]利見大人利涉大川
+      [[⿱⿰睿爰廾-sh]][[sh-solid-red-inner-black]]卿王叚于[[𫳝-sh]][[𥝢-sh]]見大人[[𥝢-sh]]涉大川
     dh: ䷺渙亨王假有廟利泏大川利貞
   source_notes:
     dh: P.2619

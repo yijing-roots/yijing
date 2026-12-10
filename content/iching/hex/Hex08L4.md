@@ -9,7 +9,7 @@ zhouyi: # judgement
       六四：外比之，貞吉。
     fu: …不獲
     mw: 六四外比之貞吉乚
-    sh: 六四外[[𢻹-sh]]之亡不利
+    sh: 六四外[[𢻹-sh]]之亡不[[𥝢-sh]]
     xp: …之貞吉
     dh: 六四外比之貞吉
   source_notes:

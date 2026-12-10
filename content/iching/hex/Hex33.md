@@ -24,7 +24,7 @@ zhouyi: # judgement
   sources:
     re: 遯：亨，小利貞。
     sh: |
-      [[𬛊-sh]][[sh-outer-black]]卿少利貞
+      [[𬛊-sh]][[sh-outer-black]]卿少[[𥝢-sh]]貞
     fu: …之以吉居事不吉
     mw: 掾亨小利貞乚
 tuanzhuan: # commentary

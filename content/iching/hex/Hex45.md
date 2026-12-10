@@ -23,7 +23,7 @@ zhouyi: # judgement
       用大牲吉，利有攸往。
     fu: …吉
     mw: 卒王叚于廟利見大人亨利貞用大生吉利有攸往乚
-    sh: 啐[[sh-outer-red]]王[[⿱吅各-sh]]于[[𫳝-sh]]利見大人卿利貞用大牲利又卣[[𨓏-sh]]
+    sh: 啐[[sh-outer-red]]王[[⿱吅各-sh]]于[[𫳝-sh]][[𥝢-sh]]見大人卿[[𥝢-sh]]貞用大牲[[𥝢-sh]]又卣[[𨓏-sh]]
 variants:
   - s: jd
     e: "馬、鄭、陸、虞"

@@ -22,7 +22,7 @@ zhouyi: # judgement
     re: |
       漸：女歸吉，利貞。
     mw: 漸女歸吉利貞乚
-    sh: 漸[[sh-outer-black]]女䢜吉利貞
+    sh: 漸[[sh-outer-black]]女䢜吉[[𥝢-sh]]貞
 tuanzhuan: # commentary
   sources:
     re: |

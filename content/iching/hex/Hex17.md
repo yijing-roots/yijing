@@ -27,7 +27,7 @@ zhouyi: # judgement
     fu: …貞无咎卜病者…
     mw: 隋元亨利貞无咎乚
     sh: |
-      [[陵-sh]][[sh-solid-black]]元卿利貞亡咎
+      [[陵-sh]][[sh-solid-black]]元卿[[𥝢-sh]]貞亡咎
 tuanzhuan: # commentary
   sources:
     re: |

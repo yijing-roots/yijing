@@ -23,7 +23,7 @@ zhouyi: # judgement
       恆：亨，无咎，利貞，利有攸往。
     mw: 恆亨无咎利貞利有攸往乚
     sh: |
-      [[𠄨-sh]][[sh-outer-black]]卿利貞亡咎
+      [[𠄨-sh]][[sh-outer-black]]卿[[𥝢-sh]]貞亡咎
 tuanzhuan: # commentary
   sources:
     re: |

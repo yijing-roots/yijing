@@ -20,7 +20,7 @@ zhouyi: # judgement
     re: |
       革：巳日乃孚，元亨利貞，悔亡。
     mw: �茞日乃復元亨利貞[[悔-mw]]亡乚
-    sh: 革[[sh-outer-black]]攺日卤孚元羕貞利貞呣亡
+    sh: 革[[sh-outer-black]]攺日卤孚元羕貞[[𥝢-sh]]貞呣亡
 variants:
   - s: mw-zh
     r: "巳日"
