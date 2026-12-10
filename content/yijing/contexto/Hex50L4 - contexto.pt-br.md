@@ -15,3 +15,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 14下-18下; [[Jicheng III]] p.98 do PDF): cita o 折足 de 鼎; o resto está perdido.
 * **衷** ([[Yi zhi yi]], col. 21下-22下; [[Jicheng III]] p.101 do PDF): o 折足 de 鼎 é um dos "cinco textos" da falha do firme.
 * **要** ([[Yao]], col. 9下-10上; [[Jicheng III]] p.117 do PDF): virtude pouca e posição alta, saber pouco e planos grandes, força pouca e carga pesada: poucos escapam. Cita a linha como o [[Ersanzi wen]]: "fala de quem não aguenta o encargo". O mesmo trecho está no 繫辭下 recebido, mas não no 繫辭 da seda.
+
+## Comentários antigos
+* [[Jingdian Shiwen]]: 餗: **虞翻**: "o conjunto das oito iguarias"; **馬融**: 䭈, "papa grossa"; **鄭玄**: 菜, "verduras". **李鼎祚** ([[Zhouyi Jijie]], 卷10): "coisas como a gordura de faisão".
+* **九家易** (via [[Zhouyi Jijie]], 卷10): o 鼎, "três pés num corpo", é como os três duques que sustentam o Filho do Céu: eles harmonizam o yin e o yang como o 鼎 harmoniza os cinco sabores.
+* O texto de **王弼** ([[Zhouyi Zhengyi]]) tem 其形渥: 渥，沾濡之貌, "o jeito de molhado": o corpo encharcado do caldo; o do [[Zhouyi Jijie]], 其刑渥 (**虞翻**: "uma grande pena"); **鄭玄** (via [[Jingdian Shiwen]]) escreve 剭.
