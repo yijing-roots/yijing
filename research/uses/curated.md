@@ -1280,3 +1280,45 @@ a: {諸娣從之，祁祁如雲 @詩 大雅 韓奕}: a noiva do senhor de 韓 ch
 b: {其娣生卓子 @國 晉語一}: 驪姬 e a irmã mais nova, casadas com o mesmo duque de 晉: "a sua 娣 deu à luz 卓子".
 c: {設爲姪娣命婦宮女 @管 第31篇君臣下}: "(o senhor que toma esposa) tem as sobrinhas e irmãs mais novas (dela), as damas e as mulheres do palácio", tudo com regras.
 d: {諸侯有侄娣九女而已 @鹽 卷6}: "os senhores têm (a esposa,) as sobrinhas e as irmãs mais novas: nove mulheres, e só".
+
+## 士
+a: {思皇多士，生此王國 @詩 大雅 文王}: 多士, "os muitos oficiais (homens de valor)" que nascem no reino; {百辟卿士，媚于天子 @詩 大雅 假樂}: 卿士, os altos oficiais.
+b: {士刲羊，亦無衁也 @左 僖公 15}: a linha [[Hex54L6]], na consulta do 史 蘇 (veja [[史]]); {三軍之士，皆如挾纊 @左 宣公 12}: "os homens dos três exércitos" (o rei os anima, e é como se vestissem algodão no frio).
+c: {上士一位，中士一位，下士一位 @孟 萬章下}: os três graus de 士, abaixo do 大夫, na ordem dos cargos.
+d: {得道之士，外化而內不化 @淮 人間訓}: "o 士 que alcançou o caminho muda por fora e não muda por dentro": 士 já é "o homem de valor, o letrado".
+
+## 宗
+a: {食之飲之，君之宗之 @詩 大雅 公劉}: "dá-lhes de comer e de beber; é o seu senhor e o seu chefe de linhagem"; {赫赫宗周，褒姒烕之 @詩 小雅 正月}: 宗周, "o Zhou ancestral" (a capital do oeste).
+b: {失守宗廟 @左 宣公 10}: "perdeu a guarda do templo dos ancestrais" (deixou o seu país).
+c: {祝、史、宗人告社 @墨 迎敵祠}: o 宗人, o oficial do templo da linhagem; {此之謂大本大宗 @莊 天道}: "a grande raiz, o grande ancestral" (o que é claro na virtude do céu e da terra).
+d: {以供皇天上帝、名山大川、四方之神、宗廟社稷 @淮 時則訓}: 宗廟, o templo dos ancestrais, entre os que recebem as oferendas.
+
+## 友
+a: {矧太史友、內史友 @書 酒誥}: 友, "os colegas" (os do mesmo cargo); {矧伊人矣，不求友生 @詩 小雅 伐木}: "e nós, homens, não buscaríamos amigos?" (como o pássaro que canta chamando o companheiro); {燕及朋友 @詩 大雅 假樂}: "o banquete chega aos 朋友" (os parentes e companheiros do rei).
+b: {朋友攸攝 @左 襄公 31}: "os amigos se ajudam" (palavras de um poema, citadas).
+c: {非其友不友 @孟 公孫丑上}: 伯夷 "não tomava por amigo quem não era o seu amigo"; {父子有親，君臣有義，夫婦有別，長幼有序，朋友有信 @孟 滕文公上}: entre os amigos, a confiança (uma das cinco relações).
+d: {信于朋友 @淮 主術訓}: "ser de confiança com os amigos".
+
+## 祖
+a: {祭以清酒，從以騂牡，享于祖考 @詩 小雅 信南山}: 祖考, "os ancestrais"; {乃命爾先祖成湯革夏 @書 多士}: 先祖, "o vosso antepassado 成湯".
+b: {皇皇后帝，皇祖后稷 @詩 魯頌 閟宮}: 皇祖, "o augusto ancestral 后稷" (o primeiro dos Zhou); {嗣續其祖，如穀之滋 @國 晉語四}: "continuar o seu ancestral, como o grão que se multiplica".
+c: {喪祭從先祖 @孟 滕文公上}: "nos lutos e sacrifícios, seguir os ancestrais" (o costume).
+d: {畢，饗先祖 @淮 時則訓}: no fim do ano, "por fim, oferecer o banquete aos ancestrais".
+
+## 妣
+a: {為酒為醴，烝畀祖妣 @詩 周頌 豐年}: "fazemos vinho e licor, e os oferecemos ao avô e à avó" (os ancestrais); {似續妣祖，築室百堵 @詩 小雅 斯干}: "continuar a avó e o avô, construir a casa de cem muros".
+b: {晉之妣也 @左 昭公 10}: "a ancestral de 晉" (邑姜, a mãe do primeiro senhor de 晉); {則我皇妣大姜之姪伯陵之後 @國 周語下}: 皇妣, "a augusta ancestral" 大姜.
+c: {百姓如喪考妣 @書 堯典}: quando 堯 morreu, "o povo estava como quem perde o pai e a mãe".
+d: {先祖配天，先妣配墬 @漢 卷25}: "o primeiro ancestral faz par com o céu, a primeira ancestral faz par com a terra".
+
+## 弟
+a: {伐木于阪，釃酒有衍，籩豆有踐，兄弟無遠 @詩 小雅 伐木}: "os irmãos, que nenhum fique longe" (no banquete); {豈弟君子，來游來歌 @詩 大雅 卷阿}: 豈弟, "amável, sereno" (o senhor).
+b: {終鮮兄弟，維予與女 @詩 國風 揚之水}: "irmãos, temos poucos: só eu e tu".
+c: {養弟子以萬鍾 @孟 公孫丑下}: 弟子, "os discípulos" (de 孟子): o sentido que 弟子 terá depois.
+d: {孝于父母，弟于兄嫂 @淮 主術訓}: 弟 = 悌, "ser bom (como um irmão mais novo) com o irmão mais velho e a cunhada".
+
+## 眾
+a: {爰眾爰有，夾其皇澗 @詩 大雅 公劉}: "(a gente) já era muita, já tinha o bastante", dos dois lados do riacho (a fundação de 豳).
+b: {其眾素飽 @左 僖公 28}: "a sua gente (os soldados) sempre esteve bem alimentada".
+c: {格爾眾庶，悉聽朕言 @書 湯誓}: "vinde, vós, a multidão, ouvi todas as minhas palavras"; {君子之所為，眾人固不識也 @孟 告子下}: 眾人, "a gente comum".
+d: {眾人相一，則百人有餘力矣 @淮 主術訓}: "se os muitos se fazem um, cem homens têm força de sobra".
