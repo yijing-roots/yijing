@@ -859,3 +859,13 @@ c: {然後知生於憂患，而死於安樂也 @孟 告子下}: "então se sabe 
 a: {樂只君子，邦家之光 @詩 小雅 南山有臺}: "alegria a esses senhores, o brilho (a glória) do país e das casas"; {維天有漢，監亦有光 @詩 小雅 大東}: "no céu há o Rio (a Via Láctea): olha-se nele, e há luz (mas não reflete nada)"; {用答揚文武之光訓 @書 顧命}: o rei moribundo pede ao filho que "responda e exalte o ensinamento brilhante dos reis 文 e 武".
 b: {是謂「觀國之光，利用賓于王。」代陳有國乎 @左 莊公 22}: uma consulta com o Zhouyi sobre o menino 陳敬仲 dá esta linha ([[Hex20L4]]), e o adivinho explica: {光，遠而自他有耀者也 @左 莊公 22}: "光 é o que vem de longe e brilha a partir de outro"; {匪東方則明，月出之光 @詩 國風 雞鳴}: "não é o leste que clareia: é a luz da lua que nasce".
 c: {明明上帝，臨下之光 @書 耆夜}: num brinde de 周公 (tiras de 清華, c. 305 AEC), "luminoso Senhor do Alto, a luz que olha para baixo".
+
+## 實
+a: {畟畟良耜，俶載南畝，播厥百穀，實函斯活 @詩 周頌 良耜}: "o bom arado corta fundo, começa nos campos do sul; semeiam-se os cem grãos: a semente (實) guarda a vida"; {衆維魚矣，實維豐年 @詩 小雅 無羊}: "muitos peixes (no sonho): de fato (實), é um ano farto".
+b: {園有棘，其實之食 @詩 國風 園有桃}: "no pomar há jujubeiras: os seus frutos (實) se comem"; {歲云秋矣，我落其實，而取其材 @左 僖公 15}: numa consulta (o hexagrama 蠱), "é outono: derrubamos os seus frutos e tomamos a sua madeira"; {天實為之，謂之何哉 @詩 國風 北門}: "foi o céu, de fato, que o fez: que dizer?".
+c: {名者，實之賓也 @莊 逍遙遊}: "o nome é o hóspede da realidade (實)".
+
+## 一
+a: {媚茲一人，應侯順德 @詩 大雅 下武}: 一人, "o homem único", o rei; {人知其一，莫知其他 @詩 小雅 小旻}: "as pessoas sabem uma coisa e não sabem as outras".
+b: {一之日觱發，二之日栗烈 @詩 國風 七月}: no calendário do 七月, "nos dias do (mês) um, o vento gelado; nos dias do dois, o frio cortante"; {夫戰，勇氣也。一鼓作氣，再而衰，三而竭 @左 莊公 10}: "a batalha é coragem: ao primeiro tambor ela se levanta, ao segundo enfraquece, ao terceiro se esgota".
+c: {天地與我並生，萬物與我爲一 @莊 齊物論}: "o céu e a terra nasceram comigo, e as dez mil coisas e eu somos um".
