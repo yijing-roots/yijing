@@ -3,10 +3,20 @@ title: 𡜓 por 吝 (manuscrito de Mawangdui)
 ---
 No [[Hex03L3]], no Manuscrito Mawangdui (coluna 27, metade inferior, último caractere antes da quebra), vê-se:
 
+![Foto do Museu de Hunan](/chinese/pict/𡜓-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 27下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/𡜓-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.17 do PDF, último caractere da coluna 27下]
+:::
+
 :::
 
 Transcrito pelo [[Jicheng III]] como
@@ -22,6 +32,7 @@ e por biroco (transcrição em unicode) como ![biroco](/chinese/pict/𡜓-mw-bir
 Na versão recebida, ele ocupa o lugar de 吝 (lìn, aflição, mesquinhez, arrependimento): 往吝 — "ir adiante: aflição".
 
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): em cima, duas pequenas alças lado a lado (厶厶, 厸); embaixo, um traço horizontal e duas pernas cruzadas, como o 文 que o [[Jicheng III]] imprime; 女 não se exclui.
 * O [[Jicheng III]] não traz nenhuma nota sobre este caractere, e também não indica uma leitura entre parênteses. A sua impressão tem em cima dois 厶 lado a lado (厸) e embaixo traços cruzados.
 * **Composição:** ⿱厸文 (segundo 王輝 e 何琳儀, veja abaixo; a forma Unicode usada pelas transcrições é 𡜓, ⿱吅女)
     * 厸 (ou 吅): dois pequenos sinais lado a lado. Segundo o 漢書 (敘傳) e o comentário de 顏師古, 厸 é "a forma antiga de 鄰" ("o vizinho"); 吅 seria uma variação dela. Dá o som (lín).

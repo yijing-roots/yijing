@@ -3,6 +3,14 @@ title: 蔕 por 蔑 (manuscrito de Mawangdui)
 ---
 No [[Hex23L1]] (e [[Hex23L2]]), onde o texto recebido tem 蔑, no Manuscrito de Mawangdui, vê-se:
 
+![Foto do Museu de Hunan](/chinese/pict/蔕-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 12上, [[Hex23L1]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/蔕-mw-original-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 12上, no [[Hex23L1]]]
@@ -14,7 +22,10 @@ No [[Hex23L1]] (e [[Hex23L2]]), onde o texto recebido tem 蔑, no Manuscrito de 
 [[Jicheng I]] \[p.23 do PDF, coluna 12上, no [[Hex23L1]], foto colorida]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): 艹 em cima; embaixo, à esquerda, uma caixa com traços horizontais dentro (como 巾), e à direita um 戈 claro (o traço longo inclinado, com o ponto). É a forma que [[Ding Sixin 2011]] imprime (艹, 巾 e 戈), entre 蔑 e 蔕.
 * [[Jicheng III]] imprime 蔕(幭—蔑) nas duas linhas: o caractere da seda é 蔕 (艹 sobre 帶), lido como 幭, e este como 蔑. Não há nota sobre ele ([[Jicheng III]], p.20 do PDF).
 * **Composição:** ⿱艹帶
     * 艹: as plantas.

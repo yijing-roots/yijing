@@ -3,6 +3,14 @@ title: 薠 por 沛 (manuscrito de Mawangdui)
 ---
 No [[Hex55L3]] (豐其沛, "abundante o seu 沛"), onde o texto recebido tem 沛, o Manuscrito de Mawangdui escreve 薠, uma planta (艹 sobre 煩):
 
+![Foto do Museu de Hunan](/chinese/pict/薠-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 41下, [[Hex55L3]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/薠-mw-original-wbg.png)
 
 ::: figcaption
@@ -15,7 +23,10 @@ No [[Hex55L3]] (豐其沛, "abundante o seu 沛"), onde o texto recebido tem 沛
 [[Jicheng I]] \[p.28 do PDF, coluna 41下, no [[Hex55L3]], foto colorida]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): em cima, uma barra espessa que cobre todo o caractere (o 艹 achatado desta mão?); embaixo, à esquerda, traços curtos (火 ou 氵), e à direita 頁. A barra de cima não se separa em duas partes.
 * [[Jicheng III]] imprime 薠(沛), "薠, lido 沛", sem nota \[p.27 do PDF]:
 
   ![Transcrito](/chinese/pict/薠-mw-transcr-wbg.png) — [[Jicheng III]]

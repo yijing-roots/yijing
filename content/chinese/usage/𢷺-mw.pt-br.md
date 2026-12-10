@@ -5,6 +5,20 @@ O Manuscrito de Mawangdui escreve 𢷺 (扌, a mão, ao lado de 賣) em dois lug
 * no julgamento do [[Hex04]] (再三瀆，瀆則不告, "na segunda e na terceira vez, é profanação"), por 瀆;
 * no [[Hex47L1]] (三歲不覿, "três anos sem ver"), por 覿.
 
+![Foto do Museu de Hunan](/chinese/pict/𢷺-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 15上, [[Hex04]]
+:::
+
+![Foto do Museu de Hunan](/chinese/pict/𢷺-mw-hn-2.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 62上, [[Hex47L1]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/𢷺-mw-original-wbg.png)
 
 ::: figcaption
@@ -29,8 +43,11 @@ O Manuscrito de Mawangdui escreve 𢷺 (扌, a mão, ao lado de 賣) em dois lug
 [[Jicheng I]] \[p.29 do PDF, coluna 62上, no [[Hex47L1]], foto colorida]
 :::
 
+:::
+
 
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): no [[Hex04]], a parte esquerda é um traço vertical com um traço curto em cima e um traço horizontal mais longo que o atravessa (扌). No [[Hex47L1]], o traço de cima também atravessa o vertical e passa para a direita, e o segundo fica quase todo à esquerda: não é um 彳 claro (dois traços curtos só à esquerda), mas também não é igual ao 扌 do [[Hex04]].
 * [[Jicheng III]] imprime 𢷺 nos dois lugares. No [[Hex04]], 𢷺＝ (com o sinal de repetição), lido 𢷺𢷺, isto é, 瀆，瀆 ([[Jicheng III]], p.20 do PDF); no [[Hex47L1]], lido 覿 ([[Jicheng III]], p.33 do PDF):
 
   ![Transcrito](/chinese/pict/𢷺-mw-transcr-wbg.png) ![Transcrito](/chinese/pict/𢷺-mw-transcr-2-wbg.png) — [[Jicheng III]]

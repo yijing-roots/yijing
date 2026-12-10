@@ -3,6 +3,20 @@ title: 鼔 por 鼓 (manuscrito de Mawangdui)
 ---
 No [[Hex30L3]] (不鼓缶而歌, "não toca o jarro e canta") e no [[Hex61L3]] (或鼓或罷, "ora toca o tambor, ora para"), onde o texto recebido tem 鼓, o Manuscrito de Mawangdui escreve o tambor (壴) com 攴 à direita, a mão que segura a vara:
 
+![Foto do Museu de Hunan](/chinese/pict/鼔-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 69上, [[Hex30L3]]
+:::
+
+![Foto do Museu de Hunan](/chinese/pict/鼔-mw-hn-2.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 88下, [[Hex61L3]]
+:::
+
+::: older-photos
+
 ![Manuscrito, Hex30L3](/chinese/pict/鼔-mw-original-wbg.png)
 
 ::: figcaption
@@ -15,7 +29,10 @@ No [[Hex30L3]] (不鼓缶而歌, "não toca o jarro e canta") e no [[Hex61L3]] (
 [[Zhang Zhenglang]] \[p.25 do PDF, coluna 88下, no [[Hex61L3]], após 或]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): nos dois lugares, a parte direita tem em cima um traço curto que desce e se curva (como um 5), sobre 又; não é a cruz (十) de 支. Fica mais perto de 攴 (ou de 殳) que de 支.
 * [[Jicheng III]] escreve o caractere e a leitura (鼔(鼓)), mas na fonte dele os dois têm o mesmo desenho:
 
   ![Transcrito](/chinese/pict/鼔-mw-transcr-wbg.png) — [[Jicheng III]] \[p.34 do PDF]
