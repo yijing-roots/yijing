@@ -13,7 +13,7 @@ name:
     mw: 辰
     ma: 釐
     sh: …
-    tsi-sf: "來"
+    tsi-sf: "[[⿱來土-tsi]]; [[⿱䢅日-tsi]]"
     mw-zh: "辰"
 
 zhouyi: # judgement

@@ -16,7 +16,7 @@ name:
     sh: …
     mw-ezw: "鍵"
     mw-zh: "鍵"
-    tsi-sf: "倝"
+    tsi-sf: "[[⿰𠦝𠂉-tsi]]"
     jd: "幹（董遇）"
 
 zhouyi: # judgement

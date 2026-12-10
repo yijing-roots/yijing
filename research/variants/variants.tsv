@@ -1,7 +1,7 @@
 # line	s	e	r	v	page (printed page of 王化平《周易卦爻辭校釋》)
 Hex01	mw-ezw		乾	鍵	2
 Hex01	mw-zh		乾	鍵	2
-Hex01	tsi-sf		乾	倝	2
+Hex01	tsi-sf		乾	[[⿰𠦝𠂉-tsi]]	2
 Hex01	jd	董遇	乾	幹	2
 Hex01L1	mw-ezw		潛	寑	5
 Hex01L1	mw-zh		潛	橬	5
@@ -31,7 +31,7 @@ Hex01_ALL	mw-zh		龍	蠪	10
 Hex02	mw-zh		坤	川	14
 Hex02	mw-mh		坤	川	14
 Hex02	jd		坤	巛	14
-Hex02	tsi-sf		坤	⿱昆大	15
+Hex02	tsi-sf		坤	[[⿱𦥑大-tsi]]	15
 Hex02	mw-zh		朋	崩	15
 Hex02L1	jd	鄭	履	禮	17
 Hex02L2	mw-zh		无不利	吉	18
@@ -291,6 +291,8 @@ Hex28L2	yin	後漢書〈方術列傳〉注	稊	荑	204
 Hex29	mw-zh		坎	勞	208
 Hex29	jd	本	坎	埳	208
 Hex29	jd	京、劉	坎	欿	208
+# 坎 in the 筮法 (not in the 校釋; from Tsinghua IV, 2026-12-10)
+Hex29	tsi-sf		坎	[[𬡤-tsi]]	
 Hex29L3	jd	古文、鄭、向	險	檢	210
 Hex29L3	jd	九家	枕	玷	210
 Hex29L3	jd	古文	枕	沈	210
@@ -522,7 +524,8 @@ Hex50L4	yin	周禮〈秋官·司烜氏〉鄭玄注	其形渥	其刑剭	353
 Hex50L4	yin	呂祖謙《古易音訓》引《晁氏易》（九家、京、虞）	渥	剭	353
 Hex50L4	yin	晁氏易（一行、陸希聲）	渥	剭	354
 Hex50L4	yin	潛夫論〈三式〉	其形渥	其刑渥	354
-Hex51	tsi-sf		震	來	357
+Hex51	tsi-sf		震	[[⿱來土-tsi]]	357
+Hex51	tsi-sf		震	[[⿱䢅日-tsi]]	357
 Hex51	mw-zh		震	辰	357
 Hex51	jd	荀	虩虩	愬愬	357
 Hex51	jd	本	言	語	357

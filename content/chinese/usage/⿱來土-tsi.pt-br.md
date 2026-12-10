@@ -1,0 +1,35 @@
+---
+title: ⿱來土 por 震 (manuscrito de Tsinghua)
+---
+Uma das duas formas do nome do trigrama 震 ([[Hex51]]) no [[Tsinghua Shifa]] (o 《筮法》 das tiras de Tsinghua, c. 300 AEC): na seção 21 ("四季吉凶", as quatro estações), quatro vezes, nas tiras 37 e 38. A outra forma, na seção 24, é [[⿱䢅日-tsi]].
+
+![Manuscrito](/chinese/pict/⿱來土-tsi-original.png)
+
+::: figcaption
+[[Tsinghua IV]] \[p.51 do PDF, fotos ampliadas, tira 37, parte de baixo, 2º caractere (大吉來巽少吉)]
+:::
+
+## Fatos
+* Os editores do [[Tsinghua IV]] imprimem esta forma e a leem 來, e 來 como o trigrama 震:
+
+  ![Transcrito](/chinese/pict/⿱來土-tsi-transcr-wbg.png) — [[Tsinghua IV]] (p.119 do PDF)
+
+* **Composição:** ⿱來土
+    * 來: um pé de trigo, com a espiga e as folhas.
+    * 土: um monte de terra sobre o chão.
+    * Na foto: o tronco vertical com os braços e as folhas de 來, e embaixo dois traços horizontais (土), que dividem o mesmo tronco.
+* A mesma forma é usada por 來 no Zhouyi de Xangai: veja [[⿱來土-sh]].
+* A nota dos editores ([[Tsinghua IV]], p.119 do PDF): 來 é o trigrama 震; o 歸藏 escreve 震 como 釐 (no 輯本 de 馬國翰: “初釐”; também 干寶, no comentário ao 周禮); 李過: “為震為釐，釐者理也，以帝出乎震，萬物所始條理也”; 來 e 釐 têm o mesmo som antigo (來母, rima 之部). No 說明 (p.87 do PDF): “「震」或作「來（釐）」”.
+* O [[Wang Huaping 2020]] (p.357) registra as duas formas: “《筮法》作「來」「⿱䢅日」，整理者均讀為「震」”. Até 2026-12-10 escrevíamos só 來.
+* Os outros textos: veja o [[Hex51]] (o 歸藏 de 馬國翰, `ma`, tem 釐).
+
+### Formas antigas
+* 來: veja as formas em [[⿱來土-sh]] (ossos oraculares, bronze, Chu).
+* O [[CUHK Lexis]] estava fora do ar quando esta página foi feita (2026-12-10).
+
+### Na literatura
+* [[Tsinghua IV]], nota da seção 21: 來 = 震, como 釐 no 歸藏.
+* [[Wang Huaping 2020]] p.357.
+
+## Interpretações
+* 來, 釐 e 震 podem ser só o mesmo som escrito de modos diferentes (os editores). Mas o desenho também fala: o trigo que brota da terra na primavera, e é justamente na primavera, no leste, que o 筮法 põe este trigrama (seções 21 e 24). (interpretação nossa)

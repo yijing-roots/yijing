@@ -3,8 +3,8 @@ title: "Tsinghua 筮法 (Shifa)"
 ---
 清華大學藏戰國竹簡（肆）《筮法》 (*Shifa*, "O método de adivinhação"): um texto em tiras de bambu de Chu (c. 305 AEC), da coleção da Universidade Tsinghua, publicado em 2013 no [[Tsinghua IV]], junto com o [[Tsinghua Biegua]] (a nossa fonte `tsi`).
 
-São textos diferentes: o 別卦 é uma lista de nomes de hexagramas, que não tem os oito hexagramas "dobrados" (乾, 坤, 坎, 離, 震, 艮, 巽, 兌), e em que falta uma tira. Por isso o `tsi` não tem nome para o [[Hex01]]. Já o 筮法 explica como ler as adivinhações e dá os nomes dos oito trigramas: é daí que vêm os nomes `tsi-sf` dos hexagramas dobrados (por exemplo, 倝 para 乾 e ⿱昆大 para 坤).
+São textos diferentes: o 別卦 é uma lista de nomes de hexagramas, que não tem os oito hexagramas "dobrados" (乾, 坤, 坎, 離, 震, 艮, 巽, 兌), e em que falta uma tira. Por isso o `tsi` não tem nome para o [[Hex01]]. Já o 筮法 explica como ler as adivinhações e dá os nomes dos oito trigramas: é daí que vêm os nomes `tsi-sf` dos hexagramas dobrados.
 
-A fonte é o [[Wang Huaping 2020]]. Agora temos o volume 肆 ([[Tsinghua IV]]): o 別卦 foi conferido nas fotos (veja [[Tsinghua Biegua]], com o resumo dos editores: oito tiras, uma perdida, sete nomes por tira, na ordem do Zhouyi de Mawangdui); os nomes `tsi-sf` ainda não foram conferidos nas fotos do 筮法.
+Os nomes `tsi-sf` foram conferidos nas fotos ampliadas e no 釋文 do [[Tsinghua IV]] (2026-12-10): 乾 [[⿰𠦝𠂉-tsi]], 坤 [[⿱𦥑大-tsi]], 坎 [[𬡤-tsi]] (lido 勞), 離 羅, e 震 com duas formas: [[⿱來土-tsi]] (lido 來, seção 21) e [[⿱䢅日-tsi]] (seção 24). 艮, 巽 e 兌 parecem escritos como no texto recebido (pela impressão dos editores, olhada de passagem; não conferido nas fotos). Os editores (說明, p.87 do PDF) dizem que estes nomes são parecidos com os do 歸藏: "坤 escrito 臾, 坎 sempre 勞, 震 às vezes 來 (釐)".
 
 Conferido (em resumos do volume e na Wikipedia, "Tsinghua Bamboo Slips"): o volume 肆 saiu em 2013 (中西書局) com o 筮法 e o 別卦; o 別卦 tinha 8 tiras com 7 nomes cada (uma tira perdida); a data de c. 305 AEC é a do radiocarbono das tiras de Tsinghua (305 ± 30 AEC).

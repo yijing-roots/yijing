@@ -19,7 +19,7 @@ name:
     mw-zh: "川"
     mw-mh: "川"
     jd: "巛"
-    tsi-sf: "⿱昆大"
+    tsi-sf: "[[⿱𦥑大-tsi]]"
 
 zhouyi: # judgement
   sources:

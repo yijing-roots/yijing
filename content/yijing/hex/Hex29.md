@@ -16,6 +16,7 @@ name:
     sh: …
     mw-zh: "勞"
     jd: "埳（本）; 欿（京、劉）"
+    tsi-sf: "[[𬡤-tsi]]"
 
 zhouyi: # judgement
   sources:
