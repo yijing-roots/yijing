@@ -14,12 +14,14 @@ variants:
   - s: yin
     e: "呂祖謙引《晁氏易》（孟、一行）"
     et: "Lü Zuqian citando o Yi de Chao: Meng Xi e Yixing"
+    d: "séc. XII (via 晁說之); lê 孟喜 (séc. I AEC) e 一行 (séc. VIII)"
     r: "列"
     v: "裂"
     p: "[[Wang Huaping 2020]] p.365"
   - s: yin
     e: "韓詩外傳"
     et: "Hanshi waizhuan (韓詩外傳)"
+    d: "séc. II AEC (韓嬰)"
     r: "夤"
     v: "⿰月寅"
     p: "[[Wang Huaping 2020]] p.366"
@@ -38,6 +40,7 @@ variants:
   - s: yin
     e: "韓詩外傳"
     et: "Hanshi waizhuan (韓詩外傳)"
+    d: "séc. II AEC (韓嬰)"
     r: "厲"
     v: "危"
     p: "[[Wang Huaping 2020]] p.366"

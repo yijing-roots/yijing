@@ -18,6 +18,7 @@ variants:
   - s: yin
     e: "漢書〈宣元六王傳〉"
     et: "Hanshu (漢書, 班固, séc. I EC), capítulo 宣元六王傳"
+    d: "séc. I EC"
     r: "藉"
     v: "借"
     p: "[[Hanshu]] 宣元六王傳 · [[Citações antigas do Zhouyi]]"

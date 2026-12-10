@@ -13,6 +13,7 @@ variants:
   - s: yin
     e: "禮記〈坊記〉"
     et: "Liji (禮記), capítulo 坊記"
+    d: "séc. IV-II AEC (compilado no séc. I AEC)"
     r: "實"
     v: "寔"
     p: "[[Liji]] 坊記 · [[Citações antigas do Zhouyi]]"

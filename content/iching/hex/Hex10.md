@@ -28,6 +28,7 @@ variants:
   - s: yin
     e: "文選〈西征賦〉注引鄭玄"
     et: "Wenxuan, nota citando Zheng Xuan (文選 西征賦)"
+    d: "nota de 李善 (séc. VII); lê 鄭玄, séc. II EC"
     r: "咥"
     v: "噬"
     p: "[[Wang Huaping 2020]] p.80"

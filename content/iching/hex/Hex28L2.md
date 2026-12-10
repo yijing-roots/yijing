@@ -14,6 +14,7 @@ variants:
   - s: yin
     e: "敦煌 伯2530"
     et: "manuscrito de Dunhuang P.2530 (伯2530)"
+    d: "manuscrito Tang (séc. VII-X)"
     r: "稊"
     v: "梯"
     p: "[[Wang Huaping 2020]] p.204"
@@ -26,6 +27,7 @@ variants:
   - s: yin
     e: "後漢書〈方術列傳〉注"
     et: "Hou Hanshu, comentário (後漢書 方術列傳)"
+    d: "nota de 李賢, séc. VII"
     r: "稊"
     v: "荑"
     p: "[[Wang Huaping 2020]] p.204"

@@ -15,12 +15,14 @@ variants:
   - s: yin
     e: "新序〈雜事五〉"
     et: "Xinxu, Zashi 5 (新序 雜事五)"
+    d: "séc. I AEC (劉向)"
     r: "次且"
     v: "趦趄"
     p: "[[Wang Huaping 2020]] p.306"
   - s: yin
     e: "敦煌 伯3640"
     et: "manuscrito de Dunhuang P.3640 (伯3640)"
+    d: "manuscrito Tang (séc. VII-X)"
     r: "次且"
     v: "趑趄"
     p: "[[Wang Huaping 2020]] p.306"

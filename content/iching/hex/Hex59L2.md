@@ -18,6 +18,7 @@ variants:
   - s: yin
     e: "敦煌 伯2619"
     et: "manuscrito de Dunhuang P.2619 (伯2619)"
+    d: "manuscrito Tang (séc. VII-X)"
     r: "奔"
     v: "犇"
     p: "[[Wang Huaping 2020]] p.411"

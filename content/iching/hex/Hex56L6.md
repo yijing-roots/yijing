@@ -14,6 +14,7 @@ variants:
   - s: yin
     e: "漢書〈孝成許皇后傳〉"
     et: "Hanshu, biografia da imperatriz Xu (漢書 孝成許皇后傳)"
+    d: "séc. I EC"
     r: "笑"
     v: "咲"
     p: "[[Wang Huaping 2020]] p.396"

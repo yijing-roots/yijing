@@ -20,6 +20,7 @@ variants:
   - s: yin
     e: "晁說之《古周易》（京房、鄭、陸績、一行）"
     et: "Chao Yuezhi, Gu Zhouyi: Jing Fang, Zheng Xuan, Lu Ji, Yixing (晁說之 古周易)"
+    d: "séc. XI; lê edições Han-Tang"
     r: "包"
     v: "彪"
     p: "[[Wang Huaping 2020]] p.35"

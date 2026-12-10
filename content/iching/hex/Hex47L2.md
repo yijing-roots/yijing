@@ -15,6 +15,7 @@ variants:
   - s: yin
     e: "鄭玄"
     et: "Zheng Xuan (鄭玄), sem dizer onde"
+    d: "séc. II EC"
     r: "紱"
     v: "韍"
     p: "[[Wang Huaping 2020]] p.330"

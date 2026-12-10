@@ -15,12 +15,14 @@ variants:
   - s: yin
     e: "衛尉衡方碑"
     et: "estela Han de Heng Fang (衛尉衡方碑)"
+    d: "estela Han, 168 EC"
     r: "王臣蹇蹇"
     v: "謇謇王臣"
     p: "[[Wang Huaping 2020]] p.278 · [[Hex39 - 蹇 e 謇]]"
   - s: yin
     e: "王逸《離騷注》、後漢書〈楊震傳〉注、三國志〈陳群傳〉注、文選〈辯亡論〉注"
     et: "comentários Han e posteriores (Wang Yi, Hou Hanshu, Sanguozhi, Wenxuan)"
+    d: "séc. II EC (王逸); as notas, séc. V-VII"
     r: "蹇蹇"
     v: "謇謇"
     p: "[[Wang Huaping 2020]] p.278 · [[Hex39 - 蹇 e 謇]]"

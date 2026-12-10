@@ -23,12 +23,14 @@ variants:
   - s: yin
     e: "孔穎達引《子夏傳》"
     et: "Kong Yingda citando o Zixia zhuan (孔穎達引子夏傳)"
+    d: "séc. VII (孔穎達); lê o 子夏傳"
     r: "以杞包瓜"
     v: "作杞匏瓜"
     p: "[[Wang Huaping 2020]] p.314"
   - s: yin
     e: "徐鍇《說文繫傳》"
     et: "Xu Kai, Shuowen xizhuan (徐鍇 說文繫傳)"
+    d: "séc. X"
     r: "隕"
     v: "霣"
     p: "[[Wang Huaping 2020]] p.315"

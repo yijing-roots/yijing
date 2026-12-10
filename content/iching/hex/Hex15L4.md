@@ -13,6 +13,7 @@ variants:
   - s: yin
     e: "呂祖謙引《晁氏易》（京房）"
     et: "Lü Zuqian citando o Yi de Chao: Jing Fang (京房)"
+    d: "séc. XII (via 晁說之); lê 京房, séc. I AEC"
     r: "撝"
     v: "揮"
     p: "[[Wang Huaping 2020]] p.117"

@@ -20,6 +20,7 @@ variants:
   - s: yin
     e: "玉篇〈口部〉"
     et: "dicionário Yupian (玉篇 口部)"
+    d: "543 (顧野王); a edição de hoje é Song"
     r: "拂"
     v: "咈"
     p: "[[Wang Huaping 2020]] p.197"

@@ -14,18 +14,21 @@ variants:
   - s: yin
     e: "大戴禮記〈本命〉注"
     et: "Da Dai Liji, comentário (大戴禮記 本命)"
+    d: "nota de 盧辯, séc. VI"
     r: "攸"
     v: "由"
     p: "[[Wang Huaping 2020]] p.265"
   - s: yin
     e: "漢書〈谷永傳〉"
     et: "Hanshu, biografia de Gu Yong (漢書 谷永傳)"
+    d: "séc. I EC"
     r: "无攸遂，在中饋"
     v: "在中餽，無攸遂"
     p: "[[Wang Huaping 2020]] p.265"
   - s: yin
     e: "古列女傳〈鄒孟軻母〉"
     et: "Gu lienü zhuan, a mãe de Mêncio (古列女傳)"
+    d: "séc. I AEC (劉向)"
     r: "无攸遂，在中饋"
     v: "在中饋，無攸遂"
     p: "[[Wang Huaping 2020]] p.265"

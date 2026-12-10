@@ -38,6 +38,7 @@ variants:
   - s: yin
     e: "漢書〈王商傳〉、〈王莽傳〉"
     et: "Hanshu, biografias de Wang Shang e Wang Mang"
+    d: "séc. I EC"
     r: "沬"
     v: "昧"
     p: "[[Wang Huaping 2020]] p.387"

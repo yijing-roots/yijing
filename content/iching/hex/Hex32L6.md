@@ -23,6 +23,7 @@ variants:
   - s: yin
     e: "呂祖謙引《晁氏易》（虞）"
     et: "Lü Zuqian citando o Yi de Chao: Yu Fan (虞)"
+    d: "séc. XII (via 晁說之); lê 虞翻, séc. III EC"
     r: "振"
     v: "震"
     p: "[[Wang Huaping 2020]] p.236"

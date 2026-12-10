@@ -30,6 +30,7 @@ variants:
   - s: yin
     e: "漢書"
     et: "Hanshu (漢書)"
+    d: "séc. I EC"
     r: "亢"
     v: "炕"
     p: "[[Wang Huaping 2020]] p.9"

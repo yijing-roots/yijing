@@ -28,6 +28,7 @@ variants:
   - s: yin
     e: "敦煌 伯3640"
     et: "manuscrito de Dunhuang P.3640 (伯3640)"
+    d: "manuscrito Tang (séc. VII-X)"
     r: "揚"
     v: "楊"
     p: "[[Wang Huaping 2020]] p.302"

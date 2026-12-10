@@ -13,18 +13,21 @@ variants:
   - s: yin
     e: "周禮〈夏官·羅氏〉鄭玄注（鄭司農）"
     et: "Zhouli, comentário de Zheng Xuan citando Zheng Zhong"
+    d: "nota de 鄭玄 (séc. II EC); lê 鄭眾, séc. I EC"
     r: "繻"
     v: "襦"
     p: "[[Wang Huaping 2020]] p.435"
   - s: yin
     e: "徐鍇《說文繫傳》〈巾部〉"
     et: "Xu Kai, Shuowen xizhuan"
+    d: "séc. X"
     r: "繻有衣袽"
     v: "濡有衣帤"
     p: "[[Wang Huaping 2020]] p.435"
   - s: yin
     e: "考工記〈弓人〉鄭玄注（鄭司農）"
     et: "Kaogongji, comentário de Zheng Xuan citando Zheng Zhong"
+    d: "nota de 鄭玄 (séc. II EC); lê 鄭眾, séc. I EC"
     r: "繻有衣袽"
     v: "襦有衣絮"
     p: "[[Wang Huaping 2020]] p.435"

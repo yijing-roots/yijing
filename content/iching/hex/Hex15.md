@@ -37,12 +37,14 @@ variants:
   - s: yin
     e: "說苑〈敬慎〉"
     et: "Shuoyuan (說苑, 劉向, séc. I AEC), capítulo 敬慎"
+    d: "séc. I AEC (劉向)"
     r: "君子有終"
     v: "君子有終吉"
     p: "[[Shuoyuan]] 敬慎 · [[Citações antigas do Zhouyi]]"
   - s: yin
     e: "韓詩外傳 卷3、卷8"
     et: "Hanshi waizhuan (韓詩外傳, 韓嬰, séc. II AEC), capítulos 3 e 8"
+    d: "séc. II AEC (韓嬰)"
     r: "君子有終"
     v: "君子有終吉"
     p: "[[Hanshi Waizhuan]] 卷3, 卷8 · [[Citações antigas do Zhouyi]]"

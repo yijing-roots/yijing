@@ -25,12 +25,14 @@ variants:
   - s: yin
     e: "白虎通〈諫諍〉"
     et: "Baihu tong (白虎通 諫諍)"
+    d: "79 EC"
     r: "介于石"
     v: "介如石"
     p: "[[Wang Huaping 2020]] p.123"
   - s: yin
     e: "中論〈智行〉"
     et: "Zhonglun (中論 智行)"
+    d: "c. 200 EC (徐幹)"
     r: "介于石"
     v: "介於石"
     p: "[[Wang Huaping 2020]] p.123"

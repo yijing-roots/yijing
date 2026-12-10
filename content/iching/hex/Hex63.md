@@ -27,6 +27,7 @@ variants:
   - s: yin
     e: "敦煌 伯3872B"
     et: "manuscrito de Dunhuang P.3872B (伯3872B)"
+    d: "manuscrito Tang (séc. VII-X)"
     r: "初吉終亂"
     v: "初吉亂"
     p: "[[Wang Huaping 2020]] p.432"

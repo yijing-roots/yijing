@@ -13,12 +13,14 @@ variants:
   - s: yin
     e: "呂祖謙引《晁氏易》"
     et: "Lü Zuqian citando o Yi de Chao (晁氏易)"
+    d: "séc. XII (呂祖謙, via 晁說之, séc. XI)"
     r: "脢"
     v: "脥"
     p: "[[Wang Huaping 2020]] p.228"
   - s: yin
     e: "呂祖謙引《晁氏易》"
     et: "Lü Zuqian citando o Yi de Chao (晁氏易)"
+    d: "séc. XII (呂祖謙, via 晁說之, séc. XI)"
     r: "脢"
     v: "膴"
     p: "[[Wang Huaping 2020]] p.228"

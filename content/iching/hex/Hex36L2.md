@@ -49,12 +49,14 @@ variants:
   - s: yin
     e: "博陵太守孔彪碑"
     et: "estela de Kong Biao (博陵太守孔彪碑, Han)"
+    d: "estela Han, 171 EC"
     r: "拯馬"
     v: "抍馬"
     p: "[[Wang Huaping 2020]] p.259"
   - s: yin
     e: "呂祖謙引《晁氏易》（九家）"
     et: "Lü Zuqian citando o Yi de Chao: as Nove Escolas (九家)"
+    d: "séc. XII (via 晁說之); lê os 九家 (Han)"
     r: "拯"
     v: "承"
     p: "[[Wang Huaping 2020]] p.259"

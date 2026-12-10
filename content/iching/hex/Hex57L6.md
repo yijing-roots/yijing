@@ -14,6 +14,7 @@ variants:
   - s: yin
     e: "漢書〈王莽傳下〉、〈敘傳〉（及顏師古注）"
     et: "Hanshu, biografia de Wang Mang e Xuzhuan, com o comentário de Yan Shigu"
+    d: "séc. I EC; nota de 顏師古, séc. VII"
     r: "資"
     v: "齊"
     p: "[[Wang Huaping 2020]] p.403"

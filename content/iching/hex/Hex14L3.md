@@ -20,6 +20,7 @@ variants:
   - s: yin
     e: "左傳（僖公二十五年）"
     et: "Zuozhuan (春秋左氏傳), duque 僖, ano 25 (635 AEC)"
+    d: "fato de 635 AEC; texto séc. IV AEC"
     r: "亨"
     v: "享"
     p: "[[Zuozhuan]] 僖公二十五年 · [[Citações antigas do Zhouyi]]"

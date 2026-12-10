@@ -23,6 +23,7 @@ variants:
   - s: yin
     e: "呂祖謙引《晁氏易》（翟）"
     et: "Lü Zuqian citando o Yi de Chao: Zhai Zixuan (翟)"
+    d: "séc. XII (via 晁說之); lê 翟玄 (Han-Wei)"
     r: "鼫"
     v: "碩"
     p: "[[Wang Huaping 2020]] p.254"

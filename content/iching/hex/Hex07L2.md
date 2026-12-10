@@ -23,6 +23,7 @@ variants:
   - s: yin
     e: "敦煌 伯2616"
     et: "manuscrito de Dunhuang P.2616 (伯2616)"
+    d: "manuscrito Tang (séc. VII-X)"
     r: "錫命"
     v: "錫命也"
     p: "[[Wang Huaping 2020]] p.58"

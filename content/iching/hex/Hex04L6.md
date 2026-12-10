@@ -19,6 +19,7 @@ variants:
   - s: yin
     e: "晁氏易（荀爽、一行）"
     et: "Yi de Chao: Xun Shuang, Yixing (晁氏易)"
+    d: "séc. XI (晁說之); lê 荀爽 (séc. II EC) e 一行"
     r: "擊"
     v: "繫"
     p: "[[Wang Huaping 2020]] p.39"
@@ -31,6 +32,7 @@ variants:
   - s: yin
     e: "蔡邕〈明堂月令論〉"
     et: "Cai Yong, Mingtang yueling lun (蔡邕 明堂月令論)"
+    d: "séc. II EC"
     r: "利禦寇"
     v: "利用禦寇"
     p: "[[Wang Huaping 2020]] p.39"

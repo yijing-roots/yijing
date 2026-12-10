@@ -26,6 +26,7 @@ variants:
   - s: yin
     e: "呂氏春秋〈慎大〉"
     et: "Lushi Chunqiu (呂氏春秋, c. 239 AEC), capítulo 慎大"
+    d: "c. 239 AEC"
     r: "履虎尾，愬愬終吉"
     v: "愬愬履虎尾，終吉"
     p: "[[Lushi Chunqiu]] 慎大 · [[Citações antigas do Zhouyi]]"

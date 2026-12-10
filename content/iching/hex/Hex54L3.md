@@ -13,6 +13,7 @@ variants:
   - s: yin
     e: "呂祖謙引《晁氏易》（子夏、孟、京）"
     et: "Lü Zuqian citando o Yi de Chao: Zixia, Meng Xi, Jing Fang"
+    d: "séc. XII (via 晁說之); lê 子夏傳, 孟喜, 京房"
     r: "須"
     v: "嫥"
     p: "[[Wang Huaping 2020]] p.378"

@@ -28,6 +28,7 @@ variants:
   - s: yin
     e: "一切經音義"
     et: "Yiqiejing yinyi (一切經音義, Tang)"
+    d: "séc. VII-IX (玄應, 慧琳)"
     r: "舍車而徒"
     v: "捨車而塗"
     p: "[[Wang Huaping 2020]] p.162"

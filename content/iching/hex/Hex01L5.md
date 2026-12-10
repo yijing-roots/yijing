@@ -16,6 +16,7 @@ variants:
   - s: yin
     e: "史記"
     et: "Shiji (史記)"
+    d: "c. 90 AEC"
     r: "飛"
     v: "蜚"
     p: "[[Wang Huaping 2020]] p.8"

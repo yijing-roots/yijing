@@ -14,6 +14,7 @@ variants:
   - s: yin
     e: "史記〈孝武本紀〉、〈封禪書〉、漢書〈郊祀志上〉"
     et: "Shiji e Hanshu (capítulos sobre os sacrifícios)"
+    d: "c. 90 AEC; 漢書 séc. I EC"
     r: "鴻漸于磐"
     v: "鴻漸于般"
     p: "[[Wang Huaping 2020]] p.368"

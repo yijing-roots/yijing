@@ -21,6 +21,7 @@ variants:
   - s: yin
     e: "漢書（顏師古注）"
     et: "Hanshu, comentário de Yan Shigu (漢書 顏師古注)"
+    d: "nota de 顏師古, séc. VII"
     r: "邅"
     v: "亶"
     p: "[[Wang Huaping 2020]] p.25"

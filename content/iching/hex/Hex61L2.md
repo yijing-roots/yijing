@@ -46,6 +46,7 @@ variants:
   - s: yin
     e: "朱震《漢上易傳》（子夏傳、陸績）"
     et: "Zhu Zhen, Hanshang Yizhuan, citando o Zixia zhuan e Lu Ji"
+    d: "séc. XII (朱震); lê 子夏傳 e 陸績 (séc. III EC)"
     r: "靡"
     v: "縻"
     p: "[[Wang Huaping 2020]] p.423"

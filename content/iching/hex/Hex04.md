@@ -67,12 +67,14 @@ variants:
   - s: yin
     e: "呂氏春秋（高誘注）"
     et: "Lüshi chunqiu, comentário de Gao You (呂氏春秋 高誘注)"
+    d: "c. 239 AEC; nota de 高誘, c. 200 EC"
     r: "童蒙求我"
     v: "童蒙來求我"
     p: "[[Wang Huaping 2020]] p.32"
   - s: yin
     e: "蔡邕〈處士圂叔則銘〉"
     et: "Cai Yong, epitáfio de Hun Shuze (蔡邕 處士圂叔則銘)"
+    d: "séc. II EC"
     r: "童蒙求我"
     v: "童蒙來求"
     p: "[[Wang Huaping 2020]] p.32"

@@ -18,6 +18,7 @@ variants:
   - s: yin
     e: "周禮（賈公彥疏）"
     et: "Zhouli, subcomentário de Jia Gongyan (周禮 賈公彥疏)"
+    d: "subcomentário de 賈公彥, séc. VII"
     r: "視"
     v: "眂"
     p: "[[Wang Huaping 2020]] p.199"
@@ -36,6 +37,7 @@ variants:
   - s: yin
     e: "漢書〈敘傳下〉"
     et: "Hanshu, Xuzhuan (漢書 敘傳下)"
+    d: "séc. I EC"
     r: "逐逐"
     v: "浟浟"
     p: "[[Wang Huaping 2020]] p.199"

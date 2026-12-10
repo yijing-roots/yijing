@@ -19,6 +19,7 @@ variants:
   - s: yin
     e: "淮南子〈泰族〉、論衡〈藝增〉"
     et: "Huainanzi e Lunheng"
+    d: "139 AEC; 論衡 séc. I EC"
     r: "闚"
     v: "窺"
     p: "[[Wang Huaping 2020]] p.389"

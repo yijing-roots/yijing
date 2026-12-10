@@ -14,6 +14,7 @@ variants:
   - s: yin
     e: "王逸《離騷注》"
     et: "Wang Yi, comentário ao Lisao (王逸 離騷注)"
+    d: "séc. II EC"
     r: "陂"
     v: "頗"
     p: "[[Wang Huaping 2020]] p.91"

@@ -14,12 +14,14 @@ variants:
   - s: yin
     e: "史記〈屈原列傳〉"
     et: "Shiji, biografia de Qu Yuan (史記 屈原列傳)"
+    d: "c. 90 AEC"
     r: "井渫"
     v: "井泄"
     p: "[[Wang Huaping 2020]] p.339"
   - s: yin
     e: "史記〈屈原列傳〉"
     et: "Shiji, biografia de Qu Yuan (史記 屈原列傳)"
+    d: "c. 90 AEC"
     r: "可用汲"
     v: "可以汲"
     p: "[[Wang Huaping 2020]] p.339"

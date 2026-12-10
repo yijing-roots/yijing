@@ -22,6 +22,7 @@ variants:
   - s: yin
     e: "京房、虞翻"
     et: "Jing Fang e Yu Fan (京房、虞翻)"
+    d: "séc. I AEC (京房) e séc. III EC (虞翻)"
     r: "德"
     v: "得"
     p: "[[Wang Huaping 2020]] p.78 · [[月幾望]]"

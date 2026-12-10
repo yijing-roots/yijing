@@ -14,6 +14,7 @@ variants:
   - s: yin
     e: "穀梁傳（范甯集解）"
     et: "Guliang zhuan, comentário de Fan Ning (穀梁傳 范甯集解)"
+    d: "nota de 范甯, séc. IV EC"
     r: "係"
     v: "繼"
     p: "[[Wang Huaping 2020]] p.214"

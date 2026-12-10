@@ -14,6 +14,7 @@ variants:
   - s: yin
     e: "呂祖謙《古易音訓》引《晁氏易》（劉、荀、陸、一行）"
     et: "Lü Zuqian citando o Yi de Chao: Liu Biao, Xun Shuang, Lu Ji, Yixing"
+    d: "séc. XII (呂祖謙, via 晁說之); lê edições Han-Tang"
     r: "否"
     v: "不"
     p: "[[Wang Huaping 2020]] p.57"

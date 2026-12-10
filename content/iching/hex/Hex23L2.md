@@ -15,6 +15,7 @@ variants:
   - s: yin
     e: "敦煌 伯2530"
     et: "manuscrito de Dunhuang P.2530 (伯2530)"
+    d: "manuscrito Tang (séc. VII-X)"
     r: "辨"
     v: "辯"
     p: "[[Wang Huaping 2020]] p.169"

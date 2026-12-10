@@ -33,6 +33,7 @@ variants:
   - s: yin
     e: "敦煌 斯6162"
     et: "manuscrito de Dunhuang S.6162 (斯6162)"
+    d: "manuscrito Tang (séc. VII-X)"
     r: "取"
     v: "娶"
     p: "[[Wang Huaping 2020]] p.224"

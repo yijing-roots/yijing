@@ -33,6 +33,7 @@ variants:
   - s: yin
     e: "史記〈春申君傳〉、新序〈善謀〉"
     et: "Shiji, biografia do senhor de Chunshen; Xinxu"
+    d: "c. 90 AEC; 新序 séc. I AEC"
     r: "小狐汔濟，濡其尾"
     v: "狐涉水，濡其尾"
     p: "[[Wang Huaping 2020]] p.440"

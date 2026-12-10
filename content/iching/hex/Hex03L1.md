@@ -25,6 +25,7 @@ variants:
   - s: yin
     e: "爾雅釋文"
     et: "Erya shiwen (爾雅釋文)"
+    d: "c. 583 (陸德明)"
     r: "磐"
     v: "般"
     p: "[[Wang Huaping 2020]] p.25"

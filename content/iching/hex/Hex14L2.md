@@ -23,6 +23,7 @@ variants:
   - s: yin
     e: "呂祖謙《古易音訓》引《晁氏易》（子夏傳）"
     et: "Lü Zuqian citando o Yi de Chao: Zixia zhuan (子夏傳)"
+    d: "séc. XII (呂祖謙, via 晁說之); lê o 子夏傳"
     r: "車"
     v: "輿"
     p: "[[Wang Huaping 2020]] p.110"

@@ -27,6 +27,7 @@ variants:
   - s: yin
     e: "呂祖謙《古易音訓》引《晁氏易》古文"
     et: "Lü Zuqian citando o Yi de Chao: escrita antiga (古文)"
+    d: "séc. XII (呂祖謙, via 晁說之); lê o \"texto antigo\""
     r: "隍"
     v: "皇"
     p: "[[Wang Huaping 2020]] p.94"

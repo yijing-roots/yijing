@@ -26,6 +26,7 @@ variants:
   - s: yin
     e: "朱震《漢上易傳》（干寶）"
     et: "Zhu Zhen, Hanshang Yizhuan, citando Gan Bao (干寶)"
+    d: "séc. XII (朱震); lê 干寶, séc. IV EC"
     r: "幕"
     v: "冂"
     p: "[[Wang Huaping 2020]] p.340"

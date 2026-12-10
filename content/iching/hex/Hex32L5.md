@@ -13,6 +13,7 @@ variants:
   - s: yin
     e: "禮記〈緇衣〉"
     et: "Liji, capítulo Ziyi (禮記 緇衣)"
+    d: "séc. IV AEC (tiras de Chu de c. 300 AEC têm o capítulo)"
     r: "貞"
     v: "偵"
     p: "[[Wang Huaping 2020]] p.235"

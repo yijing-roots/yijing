@@ -18,12 +18,14 @@ variants:
   - s: yin
     e: "文選〈長笛賦〉注"
     et: "Wenxuan, comentário ao Changdi fu (文選 長笛賦)"
+    d: "nota de 李善, séc. VII"
     r: "咨"
     v: "諮"
     p: "[[Wang Huaping 2020]] p.321"
   - s: yin
     e: "呂祖謙引《晁氏易》（陸希聲）"
     et: "Lü Zuqian citando o Yi de Chao: Lu Xisheng (陸希聲)"
+    d: "séc. XII (via 晁說之); lê 陸希聲, séc. IX"
     r: "咨"
     v: "資"
     p: "[[Wang Huaping 2020]] p.322"

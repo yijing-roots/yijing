@@ -23,6 +23,7 @@ variants:
   - s: yin
     e: "朱震《漢上易傳》（孟喜）"
     et: "Zhu Zhen, Hanshang Yizhuan, citando Meng Xi"
+    d: "séc. XII (朱震); lê 孟喜, séc. I AEC"
     r: "配"
     v: "妃"
     p: "[[Wang Huaping 2020]] p.385"

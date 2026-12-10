@@ -14,6 +14,7 @@ variants:
   - s: yin
     e: "晁氏易（京、一行）"
     et: "Yi de Chao: Jing Fang, Yixing (晁氏易)"
+    d: "séc. XI (晁說之); lê 京房 e 一行"
     r: "納"
     v: "內"
     p: "[[Wang Huaping 2020]] p.211"

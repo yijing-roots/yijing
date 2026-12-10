@@ -26,6 +26,7 @@ variants:
   - s: yin
     e: "晁氏易（鄭）"
     et: "Yi de Chao: Zheng Xuan (晁氏易)"
+    d: "séc. XI (晁說之); lê 鄭玄, séc. II EC"
     r: "嗃嗃"
     v: "熇熇"
     p: "[[Wang Huaping 2020]] p.266"
