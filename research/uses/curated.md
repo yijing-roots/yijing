@@ -1423,3 +1423,19 @@ d: {先號咷而後笑 @漢 卷99下}: citado como palavra do Yi ([[Hex13L5]]; v
 a: {鶴鳴于九皐，聲聞于野 @詩 小雅 鶴鳴}: "o grou canta no pântano mais fundo, e a voz se ouve no campo" (veja [[Hex61L2]]); {嚶其鳴矣，求其友聲 @詩 小雅 伐木}: "canta, buscando a voz de um amigo"; {肅雝和鳴，先祖是聽 @詩 周頌 有瞽}: "solenes e em harmonia, (os instrumentos) soam juntos, e os antepassados escutam".
 b: {雞鳴喈喈 @詩 國風 風雨}: "o galo canta, 喈喈".
 d: {鳴鶴在陰，其子和之 @淮 泰族訓}: citado como palavra do Yi ([[Hex61L2]]; veja "No Zhouyi", abaixo).
+
+## 道
+a: {周道如砥，其直如矢 @詩 小雅 大東}: "a estrada de 周 é lisa como a pedra de amolar, reta como uma flecha"; {行道遲遲，載渴載飢 @詩 小雅 采薇}: "ando pelo caminho devagar, com sede, com fome" (o soldado que volta).
+b: {溯洄從之，道阻且長 @詩 國風 蒹葭}: "subo o rio atrás dela: o caminho é difícil e longo"; {朝聞道，夕死可矣 @論 里仁}: "quem de manhã ouviu o caminho, à tarde pode morrer" (o 道 como o modo certo de viver).
+d: {故道可道，非常道 @淮 本經訓}: o começo do Laozi, citado: "o caminho que se pode dizer não é o caminho constante".
+
+## 陸
+b: {鴻飛遵陸，公歸不復 @詩 國風 九罭}: "o ganso voa ao longo do 陸; o senhor vai, e não volta" (veja [[Hex53L3]]); {考槃在陸，碩人之軸 @詩 國風 考槃}: "a cabana (do eremita) no alto plano; o homem grande ali fica"; {古者日在北陸而藏冰 @左 昭公 4}: o 陸 do céu: 北陸 e 西陸 são regiões de estrelas por onde passa o sol (o 爾雅 também: 北陸 = 虛, 西陸 = 昴).
+
+## 谷
+a: {出自幽谷，遷于喬木 @詩 小雅 伐木}: "(a ave) sai do vale escuro e sobe para a árvore alta"; {高岸為谷，深谷為陵 @詩 小雅 十月之交}: "a margem alta virou vale, o vale fundo virou colina" (o terremoto; o mundo virado); {人亦有言：進退維谷 @詩 大雅 桑柔}: "as pessoas dizem: avançar e recuar, tudo é vale" (estar encurralado).
+c: {吾聞出於幽谷、遷于喬木者，未聞下喬木而入於幽谷者 @孟 滕文公上}: "ouvi falar de quem sai do vale escuro e sobe à árvore alta; nunca de quem desce da árvore alta e entra no vale escuro" (veja [[Hex47L1]]).
+
+## 廟
+a: {於穆清廟，肅雝顯相 @詩 周頌 清廟}: "oh, o templo puro e profundo; solenes e em harmonia, os ilustres que ajudam (no rito)"; {雝雝在宮，肅肅在廟 @詩 大雅 思齊}: "harmoniosos na casa, reverentes no templo"; {奕奕寢廟，君子作之 @詩 小雅 巧言}: "grandes os aposentos e o templo, o senhor os construiu".
+b: {子入太廟，每事問 @論 八佾}: "o mestre entrou no grande templo e perguntou sobre cada coisa" (e disse: "isso é o rito").
