@@ -41,7 +41,7 @@ Ver também: [[Rituais e sacrifícios]], [[Vasos de bronze]], [[Western Zhou]], 
 * **O [[Lushi Chunqiu]]** (勿躬): 王冰作服牛, "王冰 inventou a atrelagem dos bois" (王冰 é lido como 王亥: de memória).
 * **A história** — 王亥 leva os seus rebanhos a 有易 (ou 易), é morto pelo senhor do lugar, por adultério ou por uma disputa de pastos, e perde os animais — vem do 楚辭 天問, do 山海經 e do 竹書紀年 ([[Rutt]], p.327). O 山海經 (大荒東經, texto do Wikisource) diz: 王亥托于有易、河伯僕牛。有易殺王亥，取僕牛, "王亥 confiou os seus bois a 有易 e a 河伯; 有易 matou 王亥 e tomou os bois" (sem dizer o motivo). O 天問 e o 竹書紀年 não foram lidos.
 * **顧頡剛** leu 易 nas duas linhas como 有易, e as linhas como a história de 王亥; 李鏡池 o seguiu ([[Wang Huaping 2020]], p.248; [[Rutt]], pp.29, 327, que lembra que o "carneiro" de 34 pode ter sido posto para combinar com as outras linhas de 34, que falam de carneiros).
-* **As leituras antigas de 易.** O [[Jingdian Shiwen]]: 鄭音亦，謂狡易也 (鄭玄 lê "descuido"); 陸作場，謂疆場也 (陸績 escreve 場, "a borda dos campos"). 王念孫: como em 同人于野, 同人于門, a última palavra é sempre um lugar ([[Wang Huaping 2020]], p.248).
+* **As leituras antigas de 易.** O [[Jingdian Shiwen]]: 鄭音亦，謂狡易也 (鄭玄 lê "descuido"); 陸作埸，謂壃埸也 (陸績 escreve 埸, "a borda dos campos"). 王念孫: como em 同人于野, 同人于門, a última palavra é sempre um lugar ([[Wang Huaping 2020]], p.248).
 * **A objeção.** 劉大鈞: se as duas linhas contam o mesmo fato, por que uma não tem do que se arrepender e a outra é nefasta? [[Wang Huaping 2020]] (pp.248-249) acha a objeção "bem lógica" e deixa a linha 34L5 sem explicação.
 
 ### Do fim de 殷 ao começo de Zhou: 箕子 e 康侯

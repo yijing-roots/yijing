@@ -2407,3 +2407,13 @@ b: {豈不爾思，畏子不敢 @詩 國風 大車}: "como não pensar em ti? ma
 ## 憧
 c: {今王憧憧，乃輦建信以與強秦角逐 @策 趙 三}: "agora o rei, indeciso (憧憧), leva 建信 (o favorito) a disputar com o poderoso 秦".
 d: {心憧憧若涉大川 @鹽 卷2}: "o coração inquieto, como quem atravessa um grande rio".
+
+## 易
+a: {天難忱斯，不易維王 @詩 大雅 大明}: "é difícil confiar no céu; não é fácil ser rei"; {爾時罔敢易法 @書 大誥}: "vocês então não ousavam mudar a lei".
+b: {以其所有，易其所無 @國 齊語}: os mercadores "trocam o que têm pelo que não têm"; {周易有之，在乾之姤 @左 昭公 29}: "o Zhouyi tem isto: em 乾 que se torna 姤" (e cita 潛龍勿用, sobre os dragões).
+c: {以羊易之 @孟 梁惠王上}: o rei, vendo um boi levado ao sacrifício: "troquem-no por um carneiro".
+
+## 山
+a: {天作高山，大王荒之 @詩 周頌 天作}: "o céu fez o monte alto (o 岐), o grande rei (大王) o desbravou"; {如山如阜，如岡如陵 @詩 小雅 天保}: "como o monte, como a colina, como o espinhaço, como o morro" (votos de vida longa ao rei).
+b: {錫之山川，土田附庸 @詩 魯頌 閟宮}: "deu-lhe montes e rios, terras e cidades vassalas"; {是歲也，三川竭，岐山崩 @國 周語上}: "naquele ano, os três rios secaram e o monte 岐 desabou" (no fim de Zhou do Oeste); {山有木，工則度之 @左 隱公 11}: um provérbio de Zhou: "o monte tem árvores, o carpinteiro as mede".
+c: {山林不童，而百姓有餘材也 @荀 王制}: "os montes e matas não ficam pelados, e o povo tem madeira de sobra".
