@@ -371,6 +371,7 @@ The user looks for these little by little (2026-12-08); most useful first. Put w
 
 
 ## Notes for future sessions
+* Coordination: read `notes/coordination.md` (who 元 is, how the work is shared with sub-agents, what is planned).
 Things learned while working that are not obvious from the files:
 * Never mention `srcmat` (paths, tools, "the copy in srcmat") in the content: it is for local use only and will not be available to readers (the user, 2026-12-09). Say "the Wikisource edition", "our PDF", "we have the book", or cite the source page instead. `grep -rn srcmat content` must list nothing. `charpage.py` was fixed accordingly.
 * Helper scripts live in `srcmat/tools/` (documented in `srcmat/tools/README.md`, which is git-ignored with the rest of srcmat). The session scratchpad is wiped between sessions, so put any tool worth keeping there. `srcmat/.tmp` holds temporary images and `srcmat/web` is the cache of zi.tools / CUHK pages.
