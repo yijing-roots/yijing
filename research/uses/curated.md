@@ -987,3 +987,17 @@ c: {量腹而食，度身而衣 @墨 魯問}: "comer medindo a barriga, vestir m
 ## 鼻
 c: {鼻之於臭也 @孟 盡心下}: os sentidos: "a boca para os sabores, os olhos para as cores, os ouvidos para os sons, o nariz para os cheiros"; {郢人堊漫其鼻端若蠅翼，使匠石斲之 @莊 徐無鬼}: "o homem de 郢 sujava a ponta do nariz com um pouco de cal, fino como a asa de uma mosca, e mandava o carpinteiro 石 tirá-lo com o machado" (e o machado tirava a cal sem ferir o nariz: 莊子 conta isso no túmulo do amigo 惠子, porque perdeu com quem falar).
 d: {若指之桑條以貫其鼻 @淮 主術訓}: com um ramo de amoreira passado pelo nariz, "uma criança pequena leva o boi pelos quatro mares": porque segue a natureza dele.
+
+## 牝
+b: {秉心塞淵，騋牝三千 @詩 國風 定之方中}: o duque que reconstruiu o país: "o seu coração é firme e fundo, e ele tem três mil éguas altas".
+c: {有父母而無牝牡者與 @荀 賦篇}: a adivinha do bicho-da-seda: "tem pai e mãe, mas não é fêmea nem macho?".
+d: {牝而驪 @淮 道應訓}: o avaliador de cavalos 九方皋 diz que achou "um macho amarelo"; vão buscá-lo, e é "uma fêmea negra". 伯樂 explica ao duque que ele olha o que importa no cavalo e esquece a cor e o sexo (牝牡) — e o cavalo era de fato excelente.
+
+## 羝
+a: {取蕭祭脂，取羝以軷 @詩 大雅 生民}: o sacrifício da colheita: "tomam a artemísia e a gordura, tomam um carneiro para o sacrifício 軷" (de memória, 軷 é o sacrifício aos caminhos).
+d: {使牧羝，羝乳乃得歸 @漢 卷54}: os Xiongnu mandam 蘇武 para o mar do Norte, "para pastorear carneiros machos: quando os machos derem leite, poderá voltar" (isto é, nunca).
+
+## 隼
+a: {鴥彼飛隼，載飛載止 @詩 小雅 沔水}: "rápido, o falcão voa: ora voa, ora pousa"; {鴥彼飛隼，其飛戾天，亦集爰止 @詩 小雅 采芑}: "rápido, o falcão voa, chega ao céu, e também desce e pousa".
+b: {有隼集于陳侯之庭而死，楛矢貫之 @國 魯語下}: "um falcão caiu morto no pátio do senhor de 陳, atravessado por uma flecha de 楛 (com ponta de pedra)"; o senhor manda perguntar a 孔子, que reconhece a flecha do povo 肅慎, do nordeste distante: "o falcão veio de longe".
+c: {鳥隼為旟 @周禮 春官宗伯}: os estandartes: "o do pássaro e do falcão se chama 旟".

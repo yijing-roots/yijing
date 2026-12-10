@@ -171,3 +171,6 @@
 腹: {jiaguwen: [0], jinwen: [], chuwenzi: [0, 6], qinwenzi: [0]}
 鼻: {jiaguwen: all, jinwen: [], chuwenzi: [0, 1], qinwenzi: [0]}
 自: {jiaguwen: [0, 12, 24, 38], jinwen: [0, 2, 5], chuwenzi: [0], qinwenzi: [0]}
+牝: {jiaguwen: [0, 4, 14, 18, 27, 33], jinwen: [], chuwenzi: [0], qinwenzi: [0]}
+羝: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+隹: {jiaguwen: [1, 15, 22, 30], jinwen: [2], chuwenzi: [0], qinwenzi: [0]}
