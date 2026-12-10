@@ -221,7 +221,8 @@ impl HexSource
     match self
     {
       Self::Mawangdui => Some("Zhang Zhenglang"), Self::Shanghai => Some("Shangbo III"),
-      Self::Tsinghua | Self::Wangjiatai | Self::MaGuohan => Some("Unearthing the Changes"),
+      Self::Tsinghua => Some("Tsinghua Biegua"),
+      Self::Wangjiatai | Self::MaGuohan => Some("Unearthing the Changes"),
       Self::Fuyang => Some("Fuyang"),
       Self::Xiping => Some("Xiping"), Self::Dunhuang => Some("Dunhuang"),
       Self::TsinghuaShifa => Some("Tsinghua Shifa"),
