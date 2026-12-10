@@ -353,3 +353,9 @@
 甕: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 雝: {jiaguwen: [13, 21], jinwen: [6, 9], chuwenzi: [], qinwenzi: [0]}
 繘: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+株: {jiaguwen: [], jinwen: [], chuwenzi: [0, 3], qinwenzi: []}
+朱: {jiaguwen: all, jinwen: [1, 4, 21], chuwenzi: [0], qinwenzi: [0]}
+葛: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+藟: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+紱: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+巿: {jiaguwen: [], jinwen: [0, 5, 21, 35], chuwenzi: [0], qinwenzi: []}

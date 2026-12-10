@@ -1768,3 +1768,19 @@ c: {鑿隧而入井，抱甕而出灌 @莊 天地}: o velho da horta "cavou um t
 
 ## 繘
 c: {管人汲，不說繘，屈之 @儀 士喪禮}: no rito do morto, "o servidor tira a água, não desamarra a corda (do jarro): enrola-a" (o mesmo no [[Liji]], 喪大記).
+
+## 株
+b: {匪適株林，從夏南 @詩 國風 株林}: "não vai a 株林 (um lugar); vai atrás de 夏南" (o senhor de 陳 que visitava a mãe de 夏南).
+c: {宋人有耕田者，田中有株，兔走觸株，折頸而死，因釋其耒而守株 @韓 五蠹}: "um homem de 宋 lavrava o campo; no campo havia um toco; uma lebre correu, bateu no toco, quebrou o pescoço e morreu; então ele largou o arado e ficou guardando o toco" (esperando outra lebre); {吾處身也，若橛株拘 @莊 達生}: o caçador de cigarras: "fico com o corpo como um toco de árvore".
+d: {枯木朽株盡為害矣 @史 卷117}: "as árvores secas e os tocos podres, tudo vira perigo" (para o imperador que caça nas montanhas).
+
+## 葛
+a: {糾糾葛屨，可以履霜 @詩 小雅 大東}: "sandálias de 葛, amarradas: com elas se pisa a geada" (o povo pobre do leste).
+b: {葛之覃兮，施于中谷，維葉莫莫，是刈是濩，為絺為綌 @詩 國風 葛覃}: "o 葛 se estende, espalha-se pelo meio do vale, as folhas cerradas: corto-o, cozinho-o, faço o pano fino e o pano grosso"; {彼采葛兮，一日不見，如三月兮 @詩 國風 采葛}: "ela colhe o 葛: um dia sem vê-la é como três meses"; {葛藟猶能庇其本根 @左 文公 7}: "até o 葛藟 consegue proteger as suas raízes" (o conselho de não afastar os parentes do senhor).
+
+## 藟
+a: {莫莫葛藟，施于條枚 @詩 大雅 旱麓}: "cerrados, o 葛 e o 藟 se estendem pelos galhos e troncos".
+b: {南有樛木，葛藟纍之 @詩 國風 樛木}: "no sul há uma árvore de galhos curvos; o 葛 e o 藟 se enrolam nela" (e a felicidade se prende ao homem nobre); {緜緜葛藟，在河之滸。終遠兄弟，謂他人父 @詩 國風 葛藟}: "sem fim, o 葛 e o 藟, na beira do rio; longe dos irmãos, chamo pai a um estranho".
+
+## 紱
+d: {黼衣朱紱，四牡龍旂 @漢 卷73}: o poema de 韋孟 sobre os antepassados: "a roupa bordada e o 紱 vermelho-vivo, os quatro cavalos e a bandeira de dragões"; {將率既至，授單于印紱 @漢 卷94下}: "os generais chegaram e entregaram ao 單于 o selo e a sua fita (紱)".
