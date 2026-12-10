@@ -882,3 +882,23 @@ c: {內行則姑姊妹之不嫁者七人 @荀 仲尼篇}: "em casa, (o duque 桓
 a: {綏萬邦，婁豐年 @詩 周頌 桓}: "pacifica os dez mil países, dá muitos anos de colheita farta (豐年)".
 c: {豐年大禾，臧獲不能惡也 @韓 喻老}: "no ano farto, o grão é grande: nem os servos conseguem estragá-lo".
 d: {豐年歲登，則儲積以備乏絕 @鹽 卷1}: "nos anos fartos, quando a colheita sobe, guarda-se para quando faltar".
+
+## 巽
+b: {《巽》，風也 @左 莊公 22}: na consulta 觀之否: "巽 é o vento" (o trigrama de cima do [[Hex20]]).
+c: {朕在位七十載，汝能庸命，巽朕位 @書 堯典}: 堯 a 四岳: "estou no trono há setenta anos; tu, que cumpres as ordens, queres receber (巽, 'ceder, entregar') o meu lugar?".
+d: {於易，巽為雞，雞有冠距文武之貌 @漢 卷27}: "no Yi, 巽 é o galo; o galo tem crista e esporão, a figura do letrado e do guerreiro".
+
+## 兌
+a: {柞棫拔矣，行道兌矣 @詩 大雅 緜}: "os carvalhos foram arrancados, os caminhos se abriram (兌)"; {帝省其山，柞棫斯拔，松柏斯兌 @詩 大雅 皇矣}: "o Senhor olhou o monte: os carvalhos arrancados, os pinheiros e ciprestes abertos, retos".
+c: {使之和豫通，而不失於兌 @莊 德充符}: "deixá-lo em harmonia, fluindo, sem perder a alegria (兌)"; {兌則若莫邪之利鋒 @荀 議兵篇}: "em ponta (兌, 'agudo'), é como o gume afiado da espada 莫邪".
+
+## 渙
+a: {將予就之，繼猶判渙 @詩 周頌 訪落}: o jovem rei: "quero seguir (o caminho do pai), mas o que herdo ainda está disperso (判渙)".
+b: {溱與洧，方渙渙兮 @詩 國風 溱洧}: "os rios 溱 e 洧 correm largos, cheios (渙渙)" (a festa da primavera à beira d'água).
+c: {事大敵堅，則渙然離耳 @荀 議兵篇}: "diante de um inimigo grande e firme, (o exército) se desfaz e se dispersa (渙然)"; {渙者，賢也；群者，眾也；元者，吉之始也 @呂 卷二十}: o adivinho 史默 cita o [[Hex59L4]] e o lê: "渙 é 'os sábios'; 群, 'a multidão'… quer dizer: (o senhor de 衛) tem muitos sábios que o ajudam" (e 趙簡子 desiste de atacar 衛).
+d: {君臣上下之間，渙然有離德者也 @新序 雜事 卷三}: "entre senhor e ministros, em cima e embaixo, (a virtude) se desfaz e se separa".
+
+## 節
+a: {節彼南山，維石巖巖 @詩 小雅 節南山}: "alta (節) a montanha do sul, as rochas escarpadas".
+c: {其生財密，其用之節也 @墨 七患}: "produzem riqueza com cuidado e a usam com medida (節)".
+d: {通動靜之機，明開塞之節 @淮 兵略訓}: "conhecer o momento de mover-se e de parar, a medida (節) de abrir e fechar".

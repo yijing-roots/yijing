@@ -164,3 +164,9 @@
 斬: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: [0]}
 妹: {jiaguwen: [0, 3, 6, 11, 12], jinwen: [0, 1, 3, 5, 7], chuwenzi: [], qinwenzi: []}
 豐: {jiaguwen: [0, 3, 5, 9, 15], jinwen: [0, 3, 8, 10, 19, 24, 31, 36], chuwenzi: [0, 2], qinwenzi: []}
+巽: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: []}
+兌: {jiaguwen: [0, 2, 5, 8], jinwen: [1, 2, 3], chuwenzi: [0, 4, 7, 10], qinwenzi: [0]}
+渙: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+奐: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+節: {jiaguwen: [], jinwen: [0, 2, 4, 6, 8], chuwenzi: all, qinwenzi: [0, 1]}
+即: {jiaguwen: [0, 1, 2, 3, 4], jinwen: [0, 1, 2], chuwenzi: [], qinwenzi: []}
