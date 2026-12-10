@@ -21,7 +21,7 @@ variants:
   - s: yin
     e: "何楷《古周易訂詁》引孟喜本"
     et: "edição de Meng Xi, citada por He Kai (孟喜本)"
-    d: "1630s (何楷); lê 孟喜, séc. I AEC"
+    d: "1633 (何楷); lê 孟喜, séc. I AEC"
     r: "需于沙"
     v: "需于沙衍"
     p: "[[Wang Huaping 2020]] p.44"

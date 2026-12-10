@@ -51,14 +51,14 @@ variants:
   - s: yin
     e: "呂祖謙《古易音訓》引《晁氏易》（九家、京、虞）"
     et: "Lü Zuqian citando o Yi de Chao: Nove Escolas, Jing Fang, Yu Fan"
-    d: "séc. XII (呂祖謙, via 晁說之, séc. XI); lê edições Han-Wei"
+    d: "séc. XII (呂祖謙, via 晁說之, 1059-1129); lê edições Han-Wei"
     r: "渥"
     v: "剭"
     p: "[[Wang Huaping 2020]] p.353"
   - s: yin
     e: "晁氏易（一行、陸希聲）"
     et: "Yi de Chao: Yixing e Lu Xisheng"
-    d: "séc. XI (晁說之); lê 一行 (séc. VIII) e 陸希聲 (séc. IX)"
+    d: "c. 1100 (晁說之, 1059-1129); lê 一行 (séc. VIII) e 陸希聲 (séc. IX)"
     r: "渥"
     v: "剭"
     p: "[[Wang Huaping 2020]] p.354"
