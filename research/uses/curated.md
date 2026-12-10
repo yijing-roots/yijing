@@ -859,3 +859,19 @@ a: {鳳皇于飛，翽翽其羽 @詩 大雅 卷阿}: "a fênix voa, as asas zuni
 b: {倉庚于飛，熠燿其羽 @詩 國風 東山}: "o papa-figos voa, as penas brilhando"; {蜉蝣之羽，衣裳楚楚 @詩 國風 蜉蝣}: "as asas do efêmero: as roupas bem-postas" (a beleza que dura um dia).
 c: {龠師：掌教國子舞羽吹龠 @周禮 春官宗伯}: o mestre da flauta "ensina os filhos da nobreza a dançar com as penas e a tocar a flauta 龠"; {白羽之白也，猶白雪之白 @孟 告子上}: "o branco da pena branca é como o branco da neve branca?".
 d: {皇十紀而鴻漸兮，有羽儀於上京 @漢 卷100上}: 班固, no capítulo sobre os seus antepassados: "como o ganso que avança, teve penas de rito (羽儀) na capital" (as palavras do [[Hex53L6]]).
+
+## 足
+a: {鹿斯之奔，維足伎伎 @詩 小雅 小弁}: "o cervo corre, os pés ligeiros"; {既霑既足，生我百穀 @詩 小雅 信南山}: "(a chuva) molhou, foi bastante: nascem os nossos cem grãos" (足, "o bastante", o outro sentido).
+b: {目以處義，足以步目 @國 周語下}: "os olhos para pôr (o corpo) no que é certo, os pés para andar por onde os olhos olham"; {室家不足 @詩 國風 行露}: "não é bastante para fazer uma casa (um casamento)".
+c: {譬之猶鼎之有足也，去一焉則必不立矣 @管 第18篇大匡}: "(nós três) somos como os pés do caldeirão: tirando um, ele não fica em pé"; {不知足而為屨，我知其不為蕢也 @孟 告子上}: "quem faz sandálias sem conhecer o pé, sei que não vai fazer um cesto" (os pés de todos se parecem).
+d: {其在易曰：「鼎折足，覆公餗。」夫鼎折足者，任非其人也 @繁露 卷3}: o [[Hex50L4]] citado: "o caldeirão que quebra o pé é confiar o cargo a quem não é a pessoa certa".
+
+## 股
+a: {赤芾在股，邪幅在下 @詩 小雅 采菽}: "o avental vermelho sobre as coxas, as perneiras embaixo" (os senhores que chegam à corte); {妹土嗣爾股肱，純其藝黍稷 @書 酒誥}: "gente da terra de 妹, continuai com as vossas coxas e braços (o vosso trabalho), plantai com cuidado o milhete".
+b: {五月斯螽動股，六月莎雞振羽 @詩 國風 七月}: "no quinto mês o gafanhoto mexe as coxas (e canta), no sexto o grilo sacode as asas".
+c: {股肱喜哉，元首起哉 @書 皐陶謨}: a canção: "os braços e as pernas se alegram, a cabeça se levanta" (os ministros e o soberano); {腓大於股，難以趣走 @韓 揚權}: "se a barriga da perna for maior que a coxa, é difícil correr" (compare o 腓 e o 股 do [[Hex31]]).
+d: {以股肱周室，輔翼成王 @淮 要略}: 周公 "foi as pernas e os braços da casa de Zhou, e as asas do rei 成".
+
+## 拇
+b: {有首領股肱，至于手拇毛脈 @國 楚語上}: (a cidade é como um corpo) "tem cabeça e pescoço, coxas e braços, até os polegares, os pelos e as veias".
+c: {駢拇枝指，出乎性哉，而侈於德 @莊 駢拇}: "o dedão grudado (ao dedo do lado) e o dedo a mais vêm da natureza, mas são mais do que é preciso" (o capítulo começa com 拇).

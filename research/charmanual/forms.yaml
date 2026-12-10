@@ -140,3 +140,6 @@
 床: {char: 牀, jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0]}
 雉: {jiaguwen: [0, 1, 2, 6, 11, 14, 19, 22, 33, 36, 38], jinwen: all, chuwenzi: all, qinwenzi: [0]}
 羽: {jiaguwen: [6, 13, 20, 45, 77, 91], jinwen: [0, 1], chuwenzi: [0, 2], qinwenzi: [0]}
+足: {jiaguwen: [], jinwen: [0, 1, 2, 3, 4, 8, 9], chuwenzi: [0, 4, 9], qinwenzi: [0]}
+股: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: all}
+拇: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
