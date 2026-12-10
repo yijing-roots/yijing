@@ -1032,3 +1032,14 @@ c: {主人在扱米，實於右，三，實一貝 @儀 士喪禮}: no funeral, o
 ## 帛
 b: {衛文公大布之衣、大帛之冠 @左 閔公 2}: o duque 文 de 衛, que reconstruiu o país, "vestia roupa de pano grosso e um gorro de seda simples"; {子女玉帛，則君有之 @左 僖公 23}: 重耳 ao rei de 楚: "mulheres, jade e seda, Vossa Alteza já tem".
 c: {主人酬賔，束帛、儷皮 @儀 士冠禮}: no rito do gorro (a maioridade), "o anfitrião retribui ao convidado com um feixe de seda e um par de peles de cervo"; {書於竹帛，鏤之金石 @墨 天志中}: "escrever no bambu e na seda, gravar no bronze e na pedra" (para que as gerações seguintes saibam).
+
+## 輹
+b: {車說其輹，火焚其旗，不利行師 @左 僖公 15}: na consulta sobre o casamento de 伯姬, o adivinho 史蘇 diz: "o carro solta o seu 輹, o fogo queima a sua bandeira: não é favorável mover o exército" (e anuncia uma derrota em 宗丘).
+
+## 棟
+b: {不厚其棟，不能任重。重莫如國，棟莫如德 @國 魯語上}: "quem não tem a cumeeira grossa não aguenta o peso. Nada pesa como um país, e não há cumeeira como a virtude"; {棟折榱崩，僑將厭焉 @左 襄公 31}: 子產 ao ministro 子皮: "(o senhor é a cumeeira do país de 鄭;) se a cumeeira quebra e os caibros caem, eu também ficarei esmagado".
+d: {上棟下宇，以蔽風雨 @淮 氾論訓}: os sábios "fizeram as casas com a cumeeira em cima e o beiral embaixo, para se proteger do vento e da chuva" (as palavras do 繫辭).
+
+## 囊
+a: {迺裹餱糧，于橐于囊 @詩 大雅 公劉}: o antepassado 公劉, ao partir com o seu povo: "embrulhou as provisões secas, nos sacos pequenos e nos grandes".
+c: {然而巨盜至，則負匱揭篋擔囊而趨，唯恐縢扃鐍之不固也 @莊 胠篋}: as pessoas amarram bem os baús e os sacos contra os ladrõezinhos; "mas quando chega o grande ladrão, ele leva nas costas os baús, as caixas e os sacos, e sai correndo, com medo apenas de que as cordas e as trancas não estejam bem firmes".

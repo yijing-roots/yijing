@@ -182,3 +182,6 @@
 霜: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 貝: {jiaguwen: [0, 4, 9, 11], jinwen: [0, 13, 33, 41], chuwenzi: [0], qinwenzi: [0]}
 帛: {jiaguwen: [0], jinwen: [0, 3, 10], chuwenzi: [0, 6], qinwenzi: [0]}
+輹: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: []}
+棟: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+囊: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
