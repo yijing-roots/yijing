@@ -9,5 +9,5 @@ title: Hex09L2 - contexto
     * 睆彼牽牛，不以服箱 ([[Shijing]], 小雅 大東): "brilha o Boiadeiro (a estrela 牽牛, 'o que puxa o boi'), mas não puxa nenhum carro".
 
 ## Comentários antigos
-* **崔覲** (via [[Zhouyi Jijie]], 卷3): com moderação, "puxado, volta" e se guarda.
+* **崔覲** (via [[Zhouyi Jijie]], 卷3): com moderação, lê 牽復 como ser puxado de volta e guardar-se.
 * **王弼** ([[Zhouyi Zhengyi]]): o seu par (linha 5) não o prende de vez: pode ser puxado e voltar.

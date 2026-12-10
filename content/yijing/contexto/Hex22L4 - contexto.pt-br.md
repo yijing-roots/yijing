@@ -14,7 +14,7 @@ title: Hex22L4 - contexto
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 皤 é, no 說文, "o jeito de um velho" (de cabelos brancos); **董遇**: o cavalo que anda de lado; **鄭玄** e **陸績** escrevem 燔, **荀爽** 波. 翰: **董遇** e **黃穎**: "o cavalo que ergue a cabeça bem alto"; **馬融** e **荀爽**: 高, "alto"; **鄭玄**: 白, "branco".
 * **陸績** (via [[Zhouyi Jijie]], 卷5): 震 é o cavalo e o branco.
-* **李鼎祚** (via [[Zhouyi Jijie]], 卷5): 皤亦白，素之貌也, "皤 também é branco, o jeito do não tingido".
+* **李鼎祚** ([[Zhouyi Jijie]], 卷5): 皤亦白，素之貌也, "皤 também é branco, o jeito do não tingido".
 * **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): o par (linha 1) está separado pela 3; parado, perde o par; avançando, teme a 3: "ora enfeitado, ora simples", lava e prepara o cavalo e espera.
 
 ## História e costumes

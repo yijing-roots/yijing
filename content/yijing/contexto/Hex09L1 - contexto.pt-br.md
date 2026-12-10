@@ -12,4 +12,4 @@ title: Hex09L1 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 乾稱道, "乾 se chama o caminho"; lê 復 como o hexagrama 復 (a volta).
-* **王弼** ([[Zhouyi Zhengyi]]): o yang de baixo sobe para o seu par (linha 4), que não o rejeita: volta pelo seu próprio caminho, "que falta comete?".
+* **王弼** ([[Zhouyi Zhengyi]]): o yang de baixo sobe para o seu par (linha 4), que não o rejeita: volta pelo seu próprio caminho, e por isso não há 咎.

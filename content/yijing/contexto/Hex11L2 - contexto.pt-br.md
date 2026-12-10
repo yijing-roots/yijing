@@ -16,4 +16,4 @@ title: Hex11L2 - contexto
 * **翟玄** (via [[Zhouyi Jijie]], 卷4): 荒，虛也, "vazio": a linha 5 é vazia (yin), e a 2 a envolve.
 * [[Jingdian Shiwen]]: 荒 também se escreve 㐬; **鄭玄** (nas notas aos ritos) o explica como 穢, "mato, sujeira", e aqui o lê como 康, "vazio"; o 說文: "água larga".
 * **荀爽** (via [[Zhouyi Jijie]], 卷4): o rio nasce em 乾 e corre pela terra: subir pelo rio "sem barco", do chão até o céu.
-* **王弼** ([[Zhouyi Zhengyi]]): "envolve o mato e a sujeira" e acolhe quem atravessa o rio a pé: o coração largo não rejeita os de longe; 尚 é "ser par"; 中行 é a linha 5.
+* **王弼** ([[Zhouyi Zhengyi]]): lê 包荒 como "envolver o mato e a sujeira", e acolhe quem atravessa o rio a pé: o coração largo não rejeita os de longe; 尚 é "ser par"; 中行 é a linha 5.

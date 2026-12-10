@@ -21,7 +21,10 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 坤 é o país; a linha 4 está na corte do rei e o serve como hóspede, e cita o [[Shijing]]: 莫敢不來享，莫敢不來王 (商頌 殷武; ele cita 莫敢不來賓).
 * **王弼** ([[Zhouyi Zhengyi]]): a linha mais perto do soberano: "conhece e pratica os ritos do país", por isso convém ser hóspede do rei.
 
+## Leituras
+* [[Peter Muller]] lê a linha como os sábios que andavam entre os países e só serviam o senhor bom; essa figura está no [[Lunyu]] (危邦不入，亂邦不居) e no [[Mengzi]], nos séc. V-III AEC.
+
 ## História e costumes
 * 以賓禮親邦國：春見曰朝…秋見曰覲 ([[Zhouli]], 春官, 大宗伯): as visitas dos senhores ao rei são o "rito dos hóspedes" (賓禮); no 覲禮 ([[Yili]]) o senhor traz os presentes da sua terra (庭實唯國所有). Nos ossos oraculares, 賓 é o rito de "receber como hóspede" o sol ou um ancestral ([[Allan 1991]], p.56).
 * 觀: 請觀於周樂, o príncipe 季札 de 吳 pede para ver a música de Zhou em 魯 ([[Zuozhuan]], 襄公 29).
-* Peter Muller ([[Peter Muller]]) lê a linha como os sábios que andavam entre os países e só serviam o senhor bom; essa figura está no [[Lunyu]] (危邦不入，亂邦不居) e no [[Mengzi]], nos séc. V-III AEC. Ver [[História e costumes no Zhouyi]].
+* Ver [[História e costumes no Zhouyi]].

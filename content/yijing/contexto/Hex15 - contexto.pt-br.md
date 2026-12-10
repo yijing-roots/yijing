@@ -21,4 +21,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷4): 艮 é a montanha, 坤 a terra: a montanha, alta, está debaixo da terra: "alto, sabe se pôr abaixo dos de baixo". 謙 é "rebaixar-se para ficar abaixo dos outros"; 亨 é "o rito dos bons encontros", em que a humildade é a principal.
 * **子夏傳** (via [[Jingdian Shiwen]]): escreve 嗛 e explica: 嗛，謙也. O [[Jingdian Shiwen]]: 謙 é "recuar e se abaixar, curvar-se diante dos outros".
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 艮 "termina as dez mil coisas" (do 說卦): por isso "tem fim".
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 艮 "termina as dez mil coisas" (do 說卦): por isso 有終.

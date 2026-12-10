@@ -13,7 +13,8 @@ title: Hex20 - contexto
 ## Comentários antigos
 * **馬融** (via [[Zhouyi Jijie]], 卷5): 盥者，進爵灌地，以降神也, "o 盥 é oferecer a taça e derramar (o vinho) na terra, para fazer descer os espíritos": é o auge do sacrifício; depois, a oferta das vítimas (薦) é simples e "não vale a pena olhar". Cita Confúcio: "no sacrifício 禘, do derramamento em diante, não quero mais olhar" (論語 八佾). 孚，信。顒，敬也: o povo, olhando de baixo, confia e respeita.
 * **鄭玄** (via [[Zhouyi Jijie]], 卷5): 坤 é a terra e a multidão, 巽 a madeira e o vento; dentro do hexagrama há 艮, que é "a porta dos espíritos" e o palácio: madeira sobre a terra, porta dos espíritos: "a imagem do templo dos antepassados do Filho do Céu".
-* **王弼** ([[Zhouyi Zhengyi]]): "do caminho do rei, o que mais se olha é o templo; do templo, o que mais se olha é o 盥". [[Jingdian Shiwen]]: **王肅** tem 盥而觀薦.
+* **王弼** ([[Zhouyi Zhengyi]]): "do caminho do rei, o que mais se olha é o templo; do templo, o que mais se olha é o 盥".
+* **王肅** (via [[Jingdian Shiwen]]): tem 盥而觀薦.
 
 ## Leituras
 * [[Wang Huaping 2020]] (pp.147-148): 盥 é derramar o vinho no chão para fazer descer os espíritos, 薦 é oferecer a vítima: 盥而不薦 é um rito incompleto, uma falta de respeito, e 顒若 seria o castigo severo que vem. Contra 馬融, que lê com o 論語 (禘自既灌而往者，吾不欲觀之矣). A seda tem 盥而不尊; 丁四新: 尊 por 奠.

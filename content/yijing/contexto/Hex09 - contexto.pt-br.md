@@ -19,5 +19,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * [[Jingdian Shiwen]]: 畜 (também escrito 蓄) é 積, 聚, "acumular, juntar".
 * **鄭玄** (via [[Jingdian Shiwen]]): o lê com outra pronúncia: 養, "criar, nutrir".
 * **崔覲** (via [[Zhouyi Jijie]], 卷3): as nuvens se acumulam no 郊 da cidade do oeste e não chovem: a chuva benfazeja ainda não passou.
-* **李鼎祚** ([[Zhouyi Jijie]], 卷3): nuvem e chuva são sopro yin; aqui há uma só linha yin contra cinco yang: basta para nuvens densas, não para chover. As linhas 2-4 formam 兌, que é o oeste: daí o "subúrbio do oeste".
+* **李鼎祚** ([[Zhouyi Jijie]], 卷3): nuvem e chuva são sopro yin; aqui há uma só linha yin contra cinco yang: basta para nuvens densas, não para chover. As linhas 2-4 formam 兌, que é o oeste: daí o 西郊.
 * **王弼** ([[Zhouyi Zhengyi]]): "não consegue reter o grande", só para por um tempo o forte.

@@ -13,4 +13,4 @@ title: Hex09L3 - contexto
 * **馬融** (via [[Jingdian Shiwen]]): o 輻 (também escrito 輹) é 車下縛, "a amarração debaixo do carro".
 * **鄭玄** (via [[Jingdian Shiwen]]): é o 伏菟, "a lebre deitada" (a peça que prende a caixa ao eixo). O [[Jingdian Shiwen]] lê 說 como 脫, "soltar".
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 巽 (a mulher) tem "muito branco nos olhos" (巽多白眼, do 說卦): o casal se olha de esguelha; e critica 馬融 e "os letrados vulgares", que fazem de 乾 o carro.
-* **王弼** ([[Zhouyi Zhengyi]]): o de cima retém com força: quem avança assim perde a peça do carro; o yang no extremo, preso pelo yin que cresce, é "marido e mulher de olhos virados".
+* **王弼** ([[Zhouyi Zhengyi]]): o de cima retém com força: quem avança assim perde a peça do carro; o yang no extremo, preso pelo yin que cresce: daí o 夫妻反目.

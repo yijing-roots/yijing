@@ -21,5 +21,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷10): o 艮 é a montanha: "as montanhas ficam cada uma no seu lugar, sem nunca se seguirem", como soberano em cima e ministro embaixo sem que o favor e o respeito passem de um ao outro. [[Jingdian Shiwen]]: 艮 é 止, "parar"; **鄭玄**: 艮之言很也, "艮 quer dizer teimoso, que não cede".
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): o 艮 "tem muitos nós (vértebras)": por isso "as costas"; o 艮 é o pátio, o 坎 o escondido.
-* **李鼎祚** (via [[Zhouyi Jijie]], 卷10): o 艮 é o portão; dois 艮, dois portões: entre eles, o pátio.
+* **李鼎祚** ([[Zhouyi Jijie]], 卷10): o 艮 é o portão; dois 艮, dois portões: entre eles, o pátio.
 * **王弼** ([[Zhouyi Zhengyi]]): parar nas costas, onde os olhos não veem: "o que não vê fica quieto por si"; de costas um para o outro, mesmo perto não se veem; quem força o parar faz nascer o torto.

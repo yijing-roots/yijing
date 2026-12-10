@@ -9,4 +9,4 @@ title: Hex18L2 - contexto
 
 ## Comentários antigos
 * **李鼎祚** ([[Zhouyi Jijie]], 卷5): posição yin, dentro: a imagem da mãe.
-* **王弼** ([[Zhouyi Zhengyi]]): dentro e no meio, cuida dos assuntos da mãe; "a natureza da mulher dificilmente é toda reta": convém dobrar a própria firmeza; por isso "não pode ser rígido" (不可貞).
+* **王弼** ([[Zhouyi Zhengyi]]): dentro e no meio, cuida dos assuntos da mãe; "a natureza da mulher dificilmente é toda reta": convém dobrar a própria firmeza: daí o 不可貞.

@@ -18,4 +18,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 濟，成也, "completar"; "as seis linhas estão todas fora do lugar"; 汔，幾也, "quase": a raposa quase atravessa e molha a cauda; "a raposa é o bicho de cauda comprida" (o 艮 é a raposa pequena; para **干寶**, o 坎).
 * **說文** (via [[Zhouyi Jijie]], 卷12, e [[Jingdian Shiwen]]): 汔，涸也, "a água secou" (**鄭玄**: 幾).
-* **李鼎祚** (via [[Zhouyi Jijie]], 卷12, e [[Jingdian Shiwen]]): "a raposa pequena, fraca, só atravessa quando a água seca; atravessa antes de secar: molha a cauda".
+* **李鼎祚** ([[Zhouyi Jijie]], 卷12, e [[Jingdian Shiwen]]): "a raposa pequena, fraca, só atravessa quando a água seca; atravessa antes de secar: molha a cauda".

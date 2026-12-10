@@ -4,7 +4,7 @@ title: Hex19 - contexto
 [[Hex19]]
 
 ## Ecos
-* [[Liji]], 玉藻: 至于八月不雨，君不舉, "se até o oitavo mês não chove, o senhor não faz banquete" ≈ o 至于八月 do julgamento (ver [[Citações antigas do Zhouyi]]).
+* [[Liji]], 玉藻: 至于八月不雨，君不舉, "se até o oitavo mês não chove, o senhor não faz banquete"; compare o 至于八月 do julgamento (ver [[Citações antigas do Zhouyi]]).
 
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷5): 臨，大也, "grande" (o 序卦 diz o mesmo, segundo o [[Jingdian Shiwen]]): o yang cresce pouco a pouco; mas "quando as paixões das pessoas estão no auge, vêm o luxo e o excesso, e depois a ruína": daí o aviso. 臨 é o mês 丑, o primeiro mês do calendário dos Shang; vai do 2º ao 7º mês dos Zhou, e no 8º vem 遯: um aviso aos Shang no tempo de 文王.

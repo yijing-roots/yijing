@@ -12,7 +12,7 @@ title: Hex11L4 - contexto
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: o texto dele tem 篇篇; o **子夏傳** e **向秀** escrevem 翩翩, "o jeito de se erguer leve" (voar); o texto antigo (古文): 偏偏.
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 離 é o voar; 坤 é vazio de yang: "não rico".
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 離 é o voar; 坤 é vazio de yang: daí o 不富.
 * **王弼** ([[Zhouyi Zhengyi]]): 乾 gosta de voltar para cima, 坤 para baixo: a linha 4, à frente do 坤, não se prende ao lugar e desce leve, com as vizinhas, sem precisar de aviso.
 
 ## Leituras

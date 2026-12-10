@@ -10,7 +10,8 @@ title: Hex21L4 - contexto
 * **乾**: ver [[Hex01 - contexto]] ("seco").
 
 ## Comentários antigos
-* **陸績** (via [[Zhouyi Jijie]], 卷5): 肉有骨，謂之胏, "a carne com osso se chama 胏"; 離 é a carne seca e as armas; "ouro e flecha" é o firme e o reto. [[Jingdian Shiwen]]: **馬融** igual; **鄭玄**: 簀, "esteira"; o **子夏傳**, **荀爽** e **董遇** escrevem 脯, "carne seca em tiras".
+* **陸績** (via [[Zhouyi Jijie]], 卷5): 肉有骨，謂之胏, "a carne com osso se chama 胏"; 離 é a carne seca e as armas; "ouro e flecha" é o firme e o reto.
+* [[Jingdian Shiwen]]: **馬融** explica 胏 do mesmo modo; **鄭玄**: 簀, "esteira"; o **子夏傳**, **荀爽** e **董遇** escrevem 脯, "carne seca em tiras".
 * **王弼** ([[Zhouyi Zhengyi]]): 金，剛也，矢，直也: ao morder a carne dura com osso, acha o firme e o reto.
 
 ## Leituras
