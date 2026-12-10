@@ -26,13 +26,16 @@ Desenho à mão do editor (à esquerda) e foto da tira (à direita), parte de ba
 * O mesmo verso em Mawangdui: [[⿰衤畟-mw]] (lido 昃 através de 稷); no texto recebido: 昃.
 
 ### Formas antigas
-Imagens do [[Zi Tools]].
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 
 * 昃:
     * Ossos oraculares (grupo 𠂤組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/昃-419_6_0-wbg.png) — [[Zi Tools]] 419_6_0. Uma pessoa inclinada ao lado do sol.
     * Ossos oraculares (grupo 賓組, mesmo período): ![ossos oraculares](/chinese/pict/hist/昃-420_0_2-wbg.png) — [[Zi Tools]] 420_0_2.
     * Ossos oraculares (grupo 無名組, c. 1150-1100 AEC): ![ossos oraculares](/chinese/pict/hist/昃-420_2_2-wbg.png) — [[Zi Tools]] 420_2_2.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/昃-xxt-jg5-wbg.png) — [[Xiaoxuetang]], 菁4.1 合10405 賓組.
+    * Bronze (Primaveras e Outonos, período final, c. 570-476 AEC): ![bronze](/chinese/pict/hist/昃-xxt-jw1-wbg.png) — [[Xiaoxuetang]], 火侯𣅔戈 春秋晚期 集成11123.
     * Tiras de Chu (包山, c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/昃-645_10_0-wbg.png) — [[Zi Tools]] 645_10_0. Um traço por cima e outro à esquerda (como 厂), e dentro o sol (日) com duas pernas.
+    * Escrita de Chu (包山, túmulo de c. 316 AEC): ![escrita de Chu](/chinese/pict/hist/昃-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.181.
     * 汗簡 (dicionário de formas antigas, séc. X): ![forma do Hanjian](/chinese/pict/hist/昃-644_4_0-wbg.png) — [[Zi Tools]] 644_4_0. Também o sol com pernas, sob um abrigo.
     * 集篆古文韻海 (dicionário Song, séc. XII): ![forma do Jizhuan guwen yunhai](/chinese/pict/hist/昃-644_4_1-wbg.png) — [[Zi Tools]] 644_4_1. O sol sobre uma pessoa inclinada.
 * O [[CUHK Lexis]] não foi consultado para esta página (o site estava fora do ar em 2026-12-09).

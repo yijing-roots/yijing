@@ -20,12 +20,15 @@ O nome do [[Hex44]] (姤) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex44]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
-* 繫: o [[Xiaoxuetang]] não dá formas antigas com este caractere (podem estar sob outro).
+* 繫:
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC, forma de 毄): ![tiras de Qin](/chinese/pict/hist/毄-87_0_1-wbg.png) — [[Zi Tools]] 87_0_1.
+    * O [[Xiaoxuetang]] não tem formas antigas deste caractere.
 * 系:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/系-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 鐵2.2 合11028 (20 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/系-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.179 (4 formas no total).
+    * Forma transmitida (汗簡, dinastia Song): ![forma transmitida](/chinese/pict/hist/系-1289_6_1-wbg.png) — [[Zi Tools]] 1289_6_1.
     * 《說文》：“系，繫也。从糸，丿聲。𣫦，系或从𣪠、處。𦃟，籀文系从爪、絲。”
 
 ### Na literatura

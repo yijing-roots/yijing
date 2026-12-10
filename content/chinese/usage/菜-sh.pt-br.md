@@ -21,12 +21,19 @@ No [[Hex25L5]] (无妄之疾，勿藥有喜, no texto recebido), onde o texto re
 * A linha do manuscrito: 九五亡忘又疾勿藥又菜. Mawangdui também tem 菜; só o texto recebido tem 喜.
 
 ### Formas antigas
-Imagens do [[Zi Tools]].
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 
 * 采:
     * Ossos oraculares (grupo 賓組, c. 1250-1190 AEC), a mão sobre a árvore: ![ossos oraculares](/chinese/pict/hist/采-383_5_3-wbg.png) — [[Zi Tools]] 383_5_3.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/采-xxt-jg4-wbg.png) — [[Xiaoxuetang]], 鐵242.1 合12424 賓組.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/采-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 遣卣 西周早期 集成5402.
     * Bronze (Zhou do Oeste, início, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/采-737_0_0-wbg.png) — [[Zi Tools]] 737_0_0.
-* 菜, tiras de Chu (上博): ![tiras de Chu](/chinese/pict/hist/菜-65_9_0-wbg.png) — [[Zi Tools]] 65_9_0.
+    * Escrita de Chu (郭店, túmulo de c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/采-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.性.45.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/采-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.秦179.
+* 菜:
+    * Bronze (Zhou do Oeste, período médio, c. 950-850 AEC): ![bronze](/chinese/pict/hist/菜-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 倗生簋 西周中期 集成4262.
+    * Tiras de Chu (上博): ![tiras de Chu](/chinese/pict/hist/菜-65_9_0-wbg.png) — [[Zi Tools]] 65_9_0.
+    * Escrita de Chu (上博, c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/菜-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 上(1).孔.17.
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.68-69 do livro (p.72-73 do PDF):

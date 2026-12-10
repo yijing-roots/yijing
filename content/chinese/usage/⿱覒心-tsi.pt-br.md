@@ -21,17 +21,22 @@ O nome do [[Hex17]] (隨) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex17]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 毛:
     * Bronze (dinastia Zhou): ![bronze](/chinese/pict/hist/毛-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 毛公旅方鼎 西周早期 集成2724 (19 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/毛-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 曾46 (21 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/毛-258_4_0-wbg.png) — [[Zi Tools]] 258_4_0.
     * 《說文》：“毛，眉髮之屬及獸毛也。象形。”
 * 見:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/見-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲2124 合339 賓組 (21 formas no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/見-1237_3_2-wbg.png) — [[Zi Tools]] 1237_3_2.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/見-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 馬1.1 (64 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/見-263_2_1-wbg.png) — [[Zi Tools]] 263_2_1.
     * 《說文》：“見，視也。从儿，从目。”
-* 隨: o [[Xiaoxuetang]] não dá formas antigas com este caractere (podem estar sob outro).
+* 隨:
+    * Forma transmitida (古文四聲韻, dinastia Song): ![forma transmitida](/chinese/pict/hist/隨-152_1_1-wbg.png) — [[Zi Tools]] 152_1_1.
+    * O [[Xiaoxuetang]] não tem formas antigas deste caractere.
 
 ### Na literatura
 * [[Tsinghua IV]], nota 28: Empréstimo pelo som para 隨. Ainda não lemos outros estudos sobre esta forma.

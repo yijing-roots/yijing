@@ -20,15 +20,19 @@ O nome do [[Hex49]] (革) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex49]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 戒:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/戒-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲2874 合35308 (6 formas no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/戒-291_1_0-wbg.png) — [[Zi Tools]] 291_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/戒-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 上(2).從(乙).1 (4 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/戒-73_2_0-wbg.png) — [[Zi Tools]] 73_2_0.
     * 《說文》：“戒，警也。从廾持戈，以戒不虞。”
 * 革:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/革-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 花474 (3 formas no total).
+    * Bronze (Reinos Combatentes, 475-221 AEC): ![bronze](/chinese/pict/hist/革-302_2_1-wbg.png) — [[Zi Tools]] 302_2_1.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/革-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 牌406.3 (40 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/革-76_3_0-wbg.png) — [[Zi Tools]] 76_3_0.
     * 《說文》：“革，獸皮治去其毛，革更之，象古文𠦶之形。𠦶，古文革，从三十，三十年為一世，而道更也。臼聲。”
 
 ### Na literatura

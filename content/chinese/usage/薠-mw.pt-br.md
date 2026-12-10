@@ -41,11 +41,12 @@ No [[Hex55L3]] (豐其沛, "abundante o seu 沛"), onde o texto recebido tem 沛
 * Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): como na foto de Zhang, 火 e 頁 se veem bem, com um traço grosso no alto da parte esquerda; não aparece um 艹 separado.
 
 ### Formas antigas
-Imagens do [[Zi Tools]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
 
-* 薠: o [[Zi Tools]] não tem formas antigas.
+* 薠: nem o [[Zi Tools]] nem o [[Xiaoxuetang]] têm formas antigas.
 * 煩:
     * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/煩-269_0_0-wbg.png) — [[Zi Tools]] 269_0_0.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/煩-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.日甲77.
     * Tiras de bambu de Han (張家山, túmulo de c. 186 AEC), 火 à esquerda e 頁 à direita, como na seda: ![tiras de Han](/chinese/pict/hist/煩-249_1_0-wbg.png) — [[Zi Tools]] 249_1_0.
 
 ### Na literatura

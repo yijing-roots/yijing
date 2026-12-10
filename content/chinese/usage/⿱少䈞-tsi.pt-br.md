@@ -27,15 +27,19 @@ O nome do [[Hex09]] (小畜) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de
 * Os outros textos: veja o [[Hex09]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 少:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/少-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 乙16 合20960 𠂤組 (6 formas no total).
+    * Bronze (Primaveras e Outonos, período final, c. 570-476 AEC): ![bronze](/chinese/pict/hist/少-84_1_0-wbg.png) — [[Zi Tools]] 84_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/少-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.3 (92 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/少-21_6_1-wbg.png) — [[Zi Tools]] 21_6_1.
     * 《說文》：“少，不多也。从小，丿聲。”
 * 竹:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/竹-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 乙4508 合22067 午組 (12 formas no total).
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/竹-503_2_0-wbg.png) — [[Zi Tools]] 503_2_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/竹-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.150 (4 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/竹-129_2_0-wbg.png) — [[Zi Tools]] 129_2_0.
     * 《說文》：“竹，冬生艸也。象形。下垂者，箁箬也。”
 
 ### Na literatura

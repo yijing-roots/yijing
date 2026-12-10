@@ -21,15 +21,17 @@ O nome do [[Hex34]] (大壯) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de
 * Os outros textos: veja o [[Hex34]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 臧:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/臧-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 菁8.1 合3297 賓組 (3 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/臧-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛丙8.1 (25 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/臧-86_3_1-wbg.png) — [[Zi Tools]] 86_3_1.
     * 《說文》：“臧，善也。从臣，戕聲。𡒥，籀文。”
 * 藏:
     * Bronze (dinastia Zhou): ![bronze](/chinese/pict/hist/藏-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 兆域圖銅版 戰國晚期 集成10478 (1 forma no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/藏-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 仰25.20 (4 formas no total).
+    * Forma transmitida (集篆古文韻海, dinastia Song): ![forma transmitida](/chinese/pict/hist/藏-70_1_3-wbg.png) — [[Zi Tools]] 70_1_3.
 
 ### Na literatura
 * [[Tsinghua IV]], nota 12: 大藏 = 大壯, pelo som. Ainda não lemos outros estudos sobre esta forma.

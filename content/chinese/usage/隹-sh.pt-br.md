@@ -21,11 +21,14 @@ No [[Hex48L2]], o Manuscrito de Xangai tem aqui um pássaro, 隹; os editores im
 * Até 2026-12-10 a nossa transcrição tinha 佳, como os editores; foi corrigida para 隹 pela foto. **A conferir**: a foto é pequena e o lado esquerdo está um pouco apagado.
 
 ### Formas antigas
-Imagens do [[Zi Tools]]. O [[CUHK Lexis]] estava fora do ar (2026-12-10).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. O [[CUHK Lexis]] estava fora do ar (2026-12-10).
 
 * 隹:
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), o pássaro de lado: ![ossos oraculares](/chinese/pict/hist/隹-254_3_1-wbg.png) — [[Zi Tools]] 254_3_1.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/隹-xxt-jg1-wbg.png) — [[Xiaoxuetang]], 甲111 合2344 賓組.
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/隹-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 戍B180鼎 商代晚期 集成2694.
     * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/隹-365_10_0-wbg.png) — [[Zi Tools]] 365_10_0.
+    * Escrita de Chu (楚帛書, c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/隹-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛甲4.9.
 * Nos textos antigos 隹 é muito usado pela palavra 唯 / 惟 ("só; que"), sem o 口 (citado de memória, a conferir).
 
 ### Na literatura

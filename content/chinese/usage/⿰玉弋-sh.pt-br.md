@@ -26,7 +26,22 @@ No [[Hex33L2]] (執之用黃牛之革, no texto recebido: "prende-o com o couro 
   ![Cópia à mão](/chinese/pict/⿰玉弋-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.304 do livro, tira 29]
 
 ### Formas antigas
-* ⿰玉弋: o [[Zi Tools]] não tem esta forma. O mesmo caractere está no 容成氏 (Xangai vol. 2, tira 38), segundo o [[Shangbo Jishi III]].
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]: nenhum dos dois tem ⿰玉弋; mostramos as duas partes.
+
+* 玉:
+    * Ossos oraculares (Shang, grupo 歷, c. 1200-1150 AEC): ![ossos oraculares](/chinese/pict/hist/玉-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 粹12 合34148 歷組.
+    * Ossos oraculares (grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/玉-39_5_0-wbg.png) — [[Zi Tools]] 39_5_0.
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/玉-48_5_0-wbg.png) — [[Zi Tools]] 48_5_0.
+    * Escrita de Chu (仰天湖, túmulo do séc. IV AEC): ![escrita de Chu](/chinese/pict/hist/玉-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 仰25.14.
+    * Tiras de Chu (郭店, túmulo de c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/玉-48_0_4-wbg.png) — [[Zi Tools]] 48_0_4.
+* 弋:
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/弋-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 乙807 合1763 賓組.
+    * Ossos oraculares (grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/弋-736_0_3-wbg.png) — [[Zi Tools]] 736_0_3.
+    * Bronze (Zhou do Oeste, período médio, c. 950-850 AEC): ![bronze](/chinese/pict/hist/弋-1685_5_0-wbg.png) — [[Zi Tools]] 1685_5_0.
+    * Escrita de Chu (郭店, túmulo de c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/弋-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.緇.5.
+    * Tiras de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/弋-1031_3_0-wbg.png) — [[Zi Tools]] 1031_3_0.
+* Comparação com a foto (interpretação nossa): à esquerda, o 玉 de Chu (três traços e um traço curto embaixo à direita, como em 仰天湖); à direita, o 弋 de Chu (um traço inclinado cortado por outro curto, como em 郭店 e 上博).
+* ⿰玉弋: nenhum dos dois sites tem esta forma. O mesmo caractere está no 容成氏 (Xangai vol. 2, tira 38), segundo o [[Shangbo Jishi III]].
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.93-95 do livro (p.97-99 do PDF):

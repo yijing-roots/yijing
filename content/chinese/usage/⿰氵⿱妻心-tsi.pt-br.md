@@ -19,14 +19,17 @@ O nome do [[Hex64]] (未濟) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de
 * Os outros textos: veja o [[Hex64]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 妻:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/妻-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 乙5162 合22049 午組 (7 formas no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/妻-1640_5_0-wbg.png) — [[Zi Tools]] 1640_5_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/妻-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛丙3.2 (12 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/妻-348_2_0-wbg.png) — [[Zi Tools]] 348_2_0.
     * 《說文》：“妻，婦與夫齊者也。从女，从屮，从又。又，持事，妻職也。𡜈，古文妻从𡭙、女。𡭙，古文貴字。”
 * 濟:
     * Bronze (dinastia Zhou): ![bronze](/chinese/pict/hist/濟-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 中山王昔壺 戰國晚期 集成9735 (1 forma no total).
+    * Tiras de Han (張家山, túmulo de c. 186 AEC): ![tiras de Han](/chinese/pict/hist/濟-293_6_0-wbg.png) — [[Zi Tools]] 293_6_0.
     * 《說文》：“濟，水。出常山房子贊皇山，東入泜。从水，齊聲。”
 
 ### Na literatura
