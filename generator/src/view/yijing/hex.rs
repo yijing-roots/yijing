@@ -28,6 +28,27 @@ fn mkdwn_inline(ctx: &mut Ctx, db: &DB, docs: &mut Document, s: &str, path: &str
   maud::PreEscaped(out.to_owned())
 }
 
+/** marks the structuring words (元亨利貞, 吉 凶 悔 吝 厲 无咎) of a Chinese text, see formula.rs */
+fn fw(m: Markup) -> Markup
+{
+  maud::PreEscaped(super::formula::mark(&m.into_string()))
+}
+
+/** the url of the page "HexNNLk - contexto" of a line page, if it exists and has content */
+fn context_page(ctx: &Ctx, db: &DB, page: &HexPage) -> Option<String>
+{
+  if page.seq.is_some() { return None; }
+  // the line's file name (Hex01L1), from the file being built
+  let file = std::path::Path::new(&ctx.file).file_name()?.to_str()?;
+  let stem = file.split('.').next()?;
+  match db.query_page(&format!("{} - contexto", stem))?
+  {
+    crate::db::PageOrRef::Page(p) if p.title.get(ctx.t.lang).is_some() =>
+      Some(crate::utils::absolute_adress_of_page(p, ctx.t.lang).replace(' ', "%20")),
+    _ => None,
+  }
+}
+
 /** the source's alias, linked to the page that explains it */
 fn source_cite(ctx: &Ctx, source: HexSource) -> Markup
 {
@@ -79,7 +100,7 @@ fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path:
               (source_cite(ctx, source))
               @if let Some(note) = msl.source_notes.get(&source) { (source_note(ctx, source, note)) }
             }
-            dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
+            dd lang="zh-Hant" translate="no" { (fw(mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path)))) }
           }
         }
       }
@@ -152,7 +173,7 @@ fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model
       {
         @let ppath = format!("{}.{}", path, pi);
         div.tr-row {
-          div.tr-zh lang="zh-Hant" translate="no" {
+          div.tr-zh lang="zh-Hant" translate="no" { (fw(html! {
             // a glossed character: its gloss is its tooltip
             @if !part.gloss.is_empty() && !part.original.contains('[') {
               @for c in part.original.chars() {
@@ -164,7 +185,7 @@ fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model
             } @else {
               (mkdwn_inline(ctx, db, docs, &part.original, &ppath))
             }
-          }
+          })) }
           div.tr-t {
             (mkdwn_inline(ctx, db, docs, &part.translation, &format!("{}.t", ppath)))
             @if let Some(d) = phrase_details(ctx, db, docs, part, &ppath) { " " (d) }
@@ -206,6 +227,12 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, drawn: bool) -> Markup
     // a heading only where there are other sections to tell it from (the name, on the hexagram page)
     @if page.name.is_some() { h2 { ("Zhou Yi") } }
     (msl(ctx, db, &mut docs, &page.zhouyi, "zhouyi"))
+
+    // a line's companion page (the ancient uses of its words, the echoes in other texts), when there is one
+    @if let Some(href) = context_page(ctx, db, page)
+    {
+      p.context-link { a href=(href) { (ctx.t.context_link) } }
+    }
 
     @if !page.variants.is_empty()
     {

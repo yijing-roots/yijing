@@ -65,6 +65,8 @@ pub struct Translations
 
   // translations
   pub transl_or: &'static str,
+  /** the link from a line page to its context page (HexNNLk - contexto) */
+  pub context_link: &'static str,
 }
 
 impl Translations
@@ -123,6 +125,7 @@ impl Translations
       seq_mw: "Sequência de Mǎwángduī",
 
       transl_or: "ou",
+      context_link: "contexto",
     }
   }
 
@@ -180,6 +183,7 @@ impl Translations
       seq_mw: "Mǎwángduī Sequence",
 
       transl_or: "or",
+      context_link: "context",
     }
   }
 }
