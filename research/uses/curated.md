@@ -884,3 +884,13 @@ c: {凡女拜，尚右手 @禮 內則}: "quando a mulher se inclina, põe a mão
 a: {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olha o meio da floresta (中林): quantos cervos!" (compare 惟入于林中, [[Hex03L3]]); {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo há uma cabana; nas bordas, melões".
 b: {各設中于乃心 @書 盤庚中}: "que cada um ponha um 中 no seu coração"; {晉侯作三行以禦狄，荀林父將中行 @左 僖公 28}: "o senhor de 晉 formou três colunas (行) contra os 狄; 荀林父 comandava a coluna do meio (中行)"; {及日中 @左 成公 10}: "chegado o meio-dia"; {及戰，射共王，中目 @左 成公 16}: "na batalha, atirou no rei 共 e acertou-lhe (中) o olho".
 c: {其大本擁腫而不中繩墨，其小枝卷曲而不中規矩 @莊 逍遙遊}: a grande árvore 樗: "o tronco é nodoso e não se ajusta (不中) ao fio de prumo; os galhos são tortos e não se ajustam ao compasso e ao esquadro" — inútil para o carpinteiro; e, responde 莊子, por isso nenhum machado a corta.
+
+## 明
+a: {明明在下，赫赫在上 @詩 大雅 大明}: "luminoso embaixo, resplandecente em cima" (a virtude do rei na terra, o mandato no céu); {祀事孔明，先祖是皇 @詩 小雅 信南山}: "o sacrifício é muito claro (bem feito): os antepassados o apreciam"; {用寧王遺我大寶龜，紹天明 @書 大誥}: "uso a grande tartaruga preciosa que o rei 寧 (文) nos deixou, que continua a luz do céu".
+b: {東方未明，顛倒衣裳 @詩 國風 東方未明}: "o leste ainda não clareou: vestimos a roupa de cabeça para baixo" (chamados pelo senhor).
+c: {欲是其所非而非其所是，則莫若以明 @莊 齊物論}: "se queremos afirmar o que os outros negam e negar o que afirmam, nada é melhor do que a claridade (以明)".
+
+## 未
+a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o antepassado 古公亶父 cavava abrigos e grutas: ainda não (未) havia casas"; {夜如何其？夜未央 @詩 小雅 庭燎}: "como vai a noite? A noite ainda não chegou ao meio".
+b: {周公曰：「未可以戚我先王。」 @書 金縢}: o rei está doente; os dois duques querem consultar a tartaruga, e 周公 diz: "ainda não (未) se pode afligir os nossos reis antepassados"; {曰予未有室家 @詩 國風 鴟鴞}: o pássaro cujo ninho foi destruído: "eu ainda não tenho casa".
+c: {有以爲未始有物者，至矣，盡矣 @莊 齊物論}: "houve os que pensavam que ainda não (未始) havia coisas: esses chegaram ao ponto mais alto, ao fim".
