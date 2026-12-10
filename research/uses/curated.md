@@ -2041,7 +2041,7 @@ d: {方居則若磐石之不可拔也 @外傳 卷第3}: "parado, (o exército) �
 ## 虞
 a: {質爾民人，謹爾侯度，用戒不虞 @詩 大雅 抑}: "endireita o teu povo, cuida das tuas regras de senhor, para te guardares do imprevisto" (不虞, "o que não se previu").
 b: {於虞人之箴曰：芒芒禹跡 @左 襄公 4}: "na advertência do 虞人 (o guarda das matas e da caça) se diz: 'vastos são os rastros de 禹'" (e segue: "os bichos têm o seu capim alto, cada um tem o seu lugar"); {于嗟乎騶虞 @詩 國風 騶虞}: "ah, o 騶虞!" (o animal do 說文, ou o guarda da caça real).
-c: {昔齊景公田，招虞人以旌，不至，將殺之 @孟 滕文公下}: "o duque 景 de 齊 foi caçar e chamou o 虞人 com uma bandeira; ele não veio, e o duque quis matá-lo" (porque o 虞人 se chama com o chapéu de pele, não com a bandeira); {有不虞之譽，有求全之毀 @孟 離婁上}: "há elogios que não se esperavam, e censuras para quem buscou ser perfeito".
+c: {昔齊景公田，招虞人以旌，不至，將殺之 @孟 滕文公下}: "o duque 景 de 齊 foi caçar e chamou o 虞人 com uma bandeira; ele não veio, e o duque quis matá-lo" (porque o 虞人 se chama com o chapéu de pele, não com a bandeira, como diz o [[Zuozhuan]], 昭公 20); {有不虞之譽，有求全之毀 @孟 離婁上}: "há elogios que não se esperavam, e censuras para quem buscou ser perfeito".
 
 ## 發
 a: {發彼小豝，殪此大兕 @詩 小雅 吉日}: "disparo contra aquele porquinho, abato aquele grande búfalo"; {實發實秀 @詩 大雅 生民}: "(o grão) brotou e espigou".
