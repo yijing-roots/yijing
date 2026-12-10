@@ -42,9 +42,13 @@ def clean_lines(raw, book):
     raw = re.sub(r'<[^>]+>', '', raw)
     raw = re.sub(r'（[^（）]*）', '', raw)
     out = []
+    # a few 詩經 pages (柏舟 (邶風)) write the poem without the ':' indent: keep their verse lines
+    plain = book == '詩經' and not re.search(r'^:', raw, re.M)
     for l in raw.split('\n'):
         if book == '詩經':
             if l.startswith(':') and '《' not in l: out.append(l[1:])
+            elif plain and re.search('[，。？！]', l) and not re.match(r'\s*(毛詩序|分類|Category)', l) and '《' not in l and '‧' not in l:
+                out.append(l.strip())
             continue
         if re.match(r'\s*(毛詩序|缩略图|分類|Category|\||\{|\}|__|案|\[\[)', l) or re.search('的|原作|整理|版本', l): continue
         out.append(l.lstrip(':').strip())
@@ -72,7 +76,7 @@ def load():
                 sec = head.split('‧')[0].strip()
                 if sec not in cfg['sections']: sec = '國風'      # 唐, 王, 鄭 and the poems without a header line
                 per = cfg['sections'].get(sec, 'b'); unc = sec in cfg.get('uncertain_sections', [])
-                label = f"{sec} {re.sub(r' ?[(（].*', '', st).replace('_', '')}"
+                label = f"{sec} {st.replace('_(', ' (').replace('_', '')}"   # 柏舟 (邶風) / 柏舟 (鄘風): two poems, one name
             elif b == '尚書':
                 unc = st in cfg.get('uncertain_chapters', [])
                 for p, lst in (cfg.get('chapters') or {}).items():
