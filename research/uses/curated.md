@@ -875,3 +875,21 @@ d: {以股肱周室，輔翼成王 @淮 要略}: 周公 "foi as pernas e os bra�
 ## 拇
 b: {有首領股肱，至于手拇毛脈 @國 楚語上}: (a cidade é como um corpo) "tem cabeça e pescoço, coxas e braços, até os polegares, os pelos e as veias".
 c: {駢拇枝指，出乎性哉，而侈於德 @莊 駢拇}: "o dedão grudado (ao dedo do lado) e o dedo a mais vêm da natureza, mas são mais do que é preciso" (o capítulo começa com 拇).
+
+## 木
+a: {伐木丁丁，鳥鳴嚶嚶。出自幽谷，遷于喬木 @詩 小雅 伐木}: "cortam árvores, toc-toc; os pássaros cantam, ying-ying: saem do vale escuro e passam para as árvores altas" (compare o [[Hex47L1]]); {溫溫恭人，如集于木 @詩 小雅 小宛}: "a pessoa gentil e respeitosa é como (um pássaro) pousado na árvore" (com cuidado; compare o [[Hex53L4]]).
+b: {山有木，工則度之 @左 隱公 11}: um ditado de Zhou: "o monte tem árvores, o carpinteiro as mede".
+c: {牛山之木嘗美矣 @孟 告子上}: "as árvores do monte 牛 já foram belas" (cortadas sem parar, o monte ficou nu; assim a bondade da pessoa); {田中有株，兔走觸株 @韓 五蠹}: "no campo havia um toco; uma lebre correu, bateu no toco" (e o lavrador ficou esperando outra; o 株 do [[Hex47L1]]).
+d: {水生木，木生火 @淮 天文訓}: as cinco fases: "a água gera a madeira, a madeira gera o fogo".
+
+## 石
+a: {節彼南山，維石巖巖 @詩 小雅 節南山}: "alta é a montanha do sul, as pedras empilhadas"; {有扁斯石，履之卑兮 @詩 小雅 白華}: "há uma pedra chata: quem pisa nela fica baixo"; {它山之石，可以攻玉 @詩 小雅 鶴鳴}: "a pedra de outro monte serve para lavrar o jade".
+b: {木石之怪曰夔、蝄蜽 @國 魯語下}: 孔子: "os seres estranhos da madeira e da pedra se chamam 夔 e 蝄蜽".
+c: {以其所書於竹帛，鏤於金石 @墨 兼愛下}: "pelo que escreveram no bambu e na seda e gravaram no bronze e na pedra" (para passar aos descendentes).
+d: {易曰：介如石，不終日，貞吉 @白 卷四}: o [[Hex16L2]] citado com 如 ("como a pedra"), junto da frase do Lunyu em que 孔子 parte quando o senhor não vem à corte por três dias (o 不終日: não esperar o dia acabar).
+
+## 楊
+a: {昔我往矣，楊柳依依 @詩 小雅 采薇}: "quando eu parti, os salgueiros balançavam" (e na volta caía a neve); {汎汎楊舟，載沈載浮 @詩 小雅 菁菁者莪}: "flutua o barco de choupo, ora afunda, ora boia".
+b: {東門之楊，其葉牂牂 @詩 國風 東門之楊}: "o choupo da porta do leste, as folhas espessas" (o encontro marcado ao entardecer); {阪有桑，隰有楊 @詩 國風 車鄰}: "na encosta, as amoreiras; na baixada úmida, os choupos".
+c: {今夫楊，橫樹之則生，倒樹之則生，折而樹之又生 @策 魏 二}: "o choupo: plantado deitado, brota; plantado de cabeça para baixo, brota; quebrado e plantado, brota de novo" (mas se um só o arranca, não cresce).
+d: {京房易傳曰：枯楊生稊，枯木復生，人君亡子 @漢 卷27}: o [[Hex28L2]] lido como presságio: "a árvore seca que volta a brotar: o soberano não tem filho" (registrado entre os prodígios).

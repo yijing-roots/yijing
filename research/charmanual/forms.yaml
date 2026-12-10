@@ -143,3 +143,6 @@
 足: {jiaguwen: [], jinwen: [0, 1, 2, 3, 4, 8, 9], chuwenzi: [0, 4, 9], qinwenzi: [0]}
 股: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: all}
 拇: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
+木: {jiaguwen: [0, 1, 3, 5, 9, 13, 18], jinwen: [0, 2, 5, 8, 9, 12, 14, 15], chuwenzi: [0, 6], qinwenzi: [0]}
+石: {jiaguwen: [0, 3, 8, 13, 15, 19], jinwen: [0, 1, 2, 3, 5], chuwenzi: [0, 2, 8], qinwenzi: [0]}
+楊: {jiaguwen: [], jinwen: all, chuwenzi: [0, 4], qinwenzi: [0]}
