@@ -14,7 +14,7 @@ No [[Hex31]], o texto recebido tem 咸其腓 ("tocar a panturrilha", [[Hex31L2]]
 ![Manuscrito](/chinese/pict/⿱肥足-mw-original-wbg.png)
 
 ::: figcaption
-[[Zhang Zhenglang]] \[p.20 do PDF, coluna 60上, no [[Hex31L3]], após 九三欽亓]
+[[Zhang Zhenglang]] \[p.20 do PDF, coluna 61上, no [[Hex31L3]], após 九三欽亓]
 :::
 
 :::

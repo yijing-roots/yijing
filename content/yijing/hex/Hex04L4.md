@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六四：困蒙，吝。
-    mw: …蒙閵
+    mw: …蒙[[閵-mw]]
     sh: |
       六四困[[尨-sh]]吝
     xp: …蒙吝
