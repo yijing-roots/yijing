@@ -1408,3 +1408,18 @@ d: {秦失其鹿，天下共逐之 @史 卷92}: "o 秦 perdeu o seu cervo, e tod
 ## 居
 a: {王事多難，不遑啟居 @詩 小雅 出車}: "o serviço do rei tem muitas dificuldades, não há tempo de se ajoelhar nem de se sentar" (啟 e 居, as duas maneiras de descansar); {我圖爾居，莫如南土 @詩 大雅 崧高}: "pensei na tua morada: nada melhor que a terra do sul".
 b: {維鵲有巢，維鳩居之 @詩 國風 鵲巢}: "a pega tem um ninho, e a pomba mora nele" (a noiva que chega à casa); {百歲之後，歸于其居 @詩 國風 葛生}: "depois dos cem anos, voltarei à sua morada" (a viúva, que irá juntar-se ao marido no túmulo); {居！吾語女 @論 陽貨}: "senta! vou te dizer" (孔子 a 子路).
+
+## 視
+a: {君子所履，小人所視 @詩 小雅 大東}: "(o caminho) que o nobre pisa, que a gente pequena olha"; {來視予卜，休，恒吉，我二人共貞 @書 洛誥}: "veio ver a minha adivinhação: é boa, sempre auspiciosa; nós dois juntos 貞" (o rei ao duque de 周, na fundação da cidade de 洛).
+b: {其母視之 @國 晉語八}: "a mãe olhou (o recém-nascido)" e leu no rosto dele o seu destino.
+c: {心不在焉，視而不見，聽而不聞 @禮 大學}: "se o coração não está ali, olha-se e não se vê, escuta-se e não se ouve" (視 e 見 distintos).
+
+## 笑
+a: {爰居爰處，爰笑爰語 @詩 小雅 斯干}: "aqui se mora, aqui se fica, aqui se ri, aqui se conversa" (a casa nova); {獻醻交錯，禮儀卒度，笑語卒獲 @詩 小雅 楚茨}: "os brindes vão e vêm, os ritos todos na medida, os risos e as conversas, todos acertados".
+b: {總角之宴，言笑晏晏 @詩 國風 氓}: "nas festas de quando éramos crianças, as conversas e os risos eram suaves"; {巧笑倩兮，美目盼兮 @詩 國風 碩人}: "o sorriso gracioso, que bonito; os belos olhos, o branco e o preto" (citado também no Lunyu, 八佾).
+d: {先號咷而後笑 @漢 卷99下}: citado como palavra do Yi ([[Hex13L5]]; veja "No Zhouyi", abaixo).
+
+## 鳴
+a: {鶴鳴于九皐，聲聞于野 @詩 小雅 鶴鳴}: "o grou canta no pântano mais fundo, e a voz se ouve no campo" (veja [[Hex61L2]]); {嚶其鳴矣，求其友聲 @詩 小雅 伐木}: "canta, buscando a voz de um amigo"; {肅雝和鳴，先祖是聽 @詩 周頌 有瞽}: "solenes e em harmonia, (os instrumentos) soam juntos, e os antepassados escutam".
+b: {雞鳴喈喈 @詩 國風 風雨}: "o galo canta, 喈喈".
+d: {鳴鶴在陰，其子和之 @淮 泰族訓}: citado como palavra do Yi ([[Hex61L2]]; veja "No Zhouyi", abaixo).
