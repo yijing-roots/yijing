@@ -685,3 +685,23 @@ c: {五家為鄰，五鄰為里 @周禮 地官司徒}: "cinco famílias fazem um
 ## 月
 a: {惟二月既望，越六日乙未 @書 召誥}: "no segundo mês, depois da lua cheia (既望), seis dias depois, no dia 乙未": as datas se contavam pelas fases da lua (veja [[月幾望]]); {如月之恆，如日之升 @詩 小雅 天保}: "como a lua que cresce, como o sol que sobe" (um voto ao senhor; veja [[恆]]); {彼月而微，此日而微 @詩 小雅 十月之交}: "aquela lua escureceu, este sol escureceu" (os eclipses, sinais de desordem).
 b: {七月流火，九月授衣 @詩 國風 七月}: "no sétimo mês a estrela do Fogo desce; no nono, dão-se as roupas (de inverno)": o calendário do ano agrícola, mês a mês.
+
+## 酒
+a: {祭以清酒，從以騂牡 @詩 小雅 信南山}: "sacrificam com vinho claro, depois um touro vermelho"; {為酒為醴，烝畀祖妣 @詩 周頌 豐年}: "(do grão) fazem vinho e vinho doce, para oferecer aos antepassados"; {尚克用文王教，不腆于酒 @書 酒誥}: os do oeste (os Zhou) "não se encharcam de vinho" (o aviso contra o vinho, que perdeu os Shang); {既醉以酒，既飽以德 @詩 大雅 既醉}: "bêbados de vinho, saciados de virtude".
+b: {叔于狩，巷無飲酒 @詩 國風 叔于田}: "o rapaz foi caçar, e na rua ninguém mais bebe (como ele)".
+c: {是由惡醉而強酒 @孟 離婁上}: "é como odiar a embriaguez e forçar-se a beber"; {紂爲肉圃，設炮烙，登糟丘，臨酒池 @韓 喻老}: o último rei Shang, com "o lago de vinho" e a colina de borra (a lenda da queda pelo excesso).
+
+## 茅
+a: {白華菅兮，白茅束兮 @詩 小雅 白華}: "a flor branca é o capim 菅, o capim branco se amarra em feixe".
+b: {野有死麕，白茅包之 @詩 國風 野有死麕}: "no campo, um cervo morto, embrulhado em capim branco" (o presente do rapaz à moça); {爾貢包茅不入，王祭不共，無以縮酒 @左 僖公 4}: "o teu tributo de capim em feixe não chegou; os sacrifícios do rei ficaram sem ele, não havia com que coar o vinho"; {晝爾于茅，宵爾索綯 @詩 國風 七月}: "de dia, (corta) o capim; de noite, torce as cordas" (para o telhado).
+c: {男巫：掌望祀、望衍，授號，旁招以茅 @周禮 春官宗伯}: o feiticeiro "chama (os espíritos) por todos os lados com o capim"; {堯之王天下也，茅茨不翦 @韓 五蠹}: 堯 "tinha o telhado de capim sem aparar".
+
+## 履
+a: {履帝武敏歆 @詩 大雅 生民}: a mãe de 后稷"pisou na pegada (no dedão) do deus e se comoveu" (e engravidou); {戰戰兢兢，如履薄冰 @詩 小雅 小宛}: "tremendo, cuidadosos, como quem pisa gelo fino"; {君子所履，小人所視 @詩 小雅 大東}: "a estrada que o senhor pisa, o povo (só) olha".
+b: {糾糾葛屨，可以履霜 @詩 國風 葛屨}: "sandálias de corda de cipó: dá para pisar a geada" (compare o [[Hex02L1]]); {賜我先君履，東至于海 @左 僖公 4}: "deu ao nosso antigo senhor (o direito de) pisar até o mar a leste" (o território).
+c: {夫迹，履之所出，而迹豈履哉 @莊 天運}: "a pegada sai do sapato, mas a pegada é o sapato?" (os livros são as pegadas dos sábios).
+
+## 角
+a: {彼童而角，實虹小子 @詩 大雅 抑}: "procurar chifres no (carneiro) sem chifres engana a gente" (童 = sem chifres); {爾羊來思，其角濈濈 @詩 小雅 無羊}: "os teus carneiros vêm, os chifres juntos"; {騂騂角弓，翩其反矣 @詩 小雅 角弓}: "o arco de chifre, bem esticado: solto, volta para trás".
+b: {總角之宴，言笑晏晏 @詩 國風 氓}: "quando éramos crianças de cabelo em chifres (總角, as duas tranças), brincávamos e ríamos"; {誰謂雀無角 @詩 國風 行露}: "quem diz que o pardal não tem chifre (bico)?".
+c: {甯戚飯牛居車下，望桓公而悲，擊牛角疾歌 @呂 卷十九}: 甯戚, que dava de comer aos bois, "bateu no chifre do boi e cantou" (e o duque o chamou para o seu serviço).
