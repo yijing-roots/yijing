@@ -1,0 +1,891 @@
+about: Navigation index for srcmat. All page numbers are PDF page numbers (1-based, as given to pdftoppm -f), NOT
+  printed page numbers.
+pdfs:
+  mw-sh-re-unicode.pdf:
+    what: 'biroco: received (simplified+traditional), Mawangdui (帛), Shanghai (竹)'
+    text_layer: true
+    notes:
+    - Hexagrams in King Wen order, see biroco_page per hexagram.
+    - 'Non-Unicode chars are inline images: pdftotext silently drops them (look for doubled spaces). Use pdfimages
+      -list to see which pages have them.'
+    - '[...] = lacuna filled with received text: never copy it, check the manuscript.'
+    - Punctuation is editorial (the manuscripts have none).
+  mawangdui-hi.pdf:
+    what: Mawangdui silk photographs, 300dpi grayscale scans
+    text_layer: false
+    printed_page: pdf - 11
+    zhouyi_pages:
+    - 14
+    - 25
+    layout: Silk split into upper (上) and lower (下) halves on facing pages. Columns read right-to-left, labeled
+      at the bottom (e.g. 一上 = column 1 upper half). Each hexagram starts a new column; hexagram figure at top of
+      column.
+    columns_by_page:
+      14: 1上-16上
+      15: 1下-16下
+      16: 17上-32上
+      17: 17下-31下
+      18: 32上-46上
+      19: 32下-46下
+      20: 47上-64上
+      21: 47下-64下
+      22: 65上-80上
+      23: 65下-80下
+      24: 81上-96上 (二三子問 starts col 16)
+      25: 81下-96下
+    commentaries_pages:
+    - 24
+    - 48
+  mawangdui-tudo.pdf:
+    what: low-res (128dpi color) copy of mawangdui-hi.pdf; ignore
+  mawangdui-jicheng.pdf:
+    what: '長沙馬王堆漢墓簡帛集成（參）: Mawangdui transcription + notes'
+    text_layer: false
+    zhouyi_pages:
+    - 15
+    - 41
+    layout: 'Hexagrams in MW order. Main text in large font with inline column markers (e.g. "2上" = end of column
+      2 upper half): use them to find a char on the silk. Numbered notes 〔一〕… follow each hexagram in smaller font.'
+    plates: 42
+  mawangdui-edward.pdf:
+    what: 'Shaughnessy, I Ching: The Classic of Changes (1996): MW transcription+translation'
+    text_layer: English only (Chinese OCR is garbage)
+    printed_page: pdf - 16
+    layout: 'MW order, 2 pages per hexagram: Chinese on 52+2n, English on 53+2n (n = mw_seq)'
+  edward-manuscripts.pdf:
+    what: 'Shaughnessy, Unearthing the Changes (2014): sh, tsi, fu, wj, ma'
+    text_layer: true
+    notes:
+    - 'Shanghai section pp.96-163: page with "(Strip N)" header is the manuscript; the NEXT page "(Hexagram N)"
+      is the RECEIVED text (do not copy as sh).'
+  bambu-shanghai.pdf:
+    what: 上海博物館藏戰國楚竹書（三）
+    text_layer: false
+    printed_page: pdf - 4
+    sections:
+      overview_photos:
+      - 7
+      - 14
+      zhouyi_strip_closeups:
+      - 17
+      - 74
+      zhouyi_discussion_釋文考釋:
+      - 135
+      - 218
+      comparison_table_附錄一:
+      - 220
+      - 254
+      symbols_附錄二:
+      - 255
+      - 263
+    layout: 'Close-ups: one strip per page (strip N ~ page 16+N, number at top), cut into ~5 segments read right-to-left
+      = top-to-bottom; editors'' transcription printed beside it. Discussion: each strip starts with 【第N簡】 + two
+      strip photos; strip 1 on p140, strip 58 on p218.'
+  The Origin and Early Development of the Zhou Changes - Edward.pdf:
+    what: Shaughnessy dissertation; text layer
+    text_layer: true
+  mawangdui apenas caracteres.pdf:
+    what: scanned, no text layer; not yet inspected
+hexagrams:
+- kingwen: 1
+  mw_seq: 1
+  name_re: 乾
+  name_mw: 键
+  biroco_page: 1
+  jicheng_page: 15
+  jicheng_page_next_hex: 16
+  shaughnessy_mw_pages:
+  - 54
+  - 55
+- kingwen: 2
+  mw_seq: 33
+  name_re: 坤
+  name_mw: 川
+  biroco_page: 2
+  jicheng_page: 28
+  jicheng_page_next_hex: 28
+  shaughnessy_mw_pages:
+  - 118
+  - 119
+- kingwen: 3
+  mw_seq: 23
+  name_re: 屯
+  name_mw: 屯
+  biroco_page: 3
+  jicheng_page: 24
+  jicheng_page_next_hex: 24
+  shaughnessy_mw_pages:
+  - 98
+  - 99
+- kingwen: 4
+  mw_seq: 13
+  name_re: 蒙
+  name_mw: 蒙
+  biroco_page: 4
+  jicheng_page: 20
+  jicheng_page_next_hex: 21
+  shaughnessy_mw_pages:
+  - 78
+  - 79
+  unearthing_sh_page: 96
+  sh_strips: '1'
+  bambu_photo_pages:
+  - 17
+- kingwen: 5
+  mw_seq: 18
+  name_re: 需
+  name_mw: 襦
+  biroco_page: 5
+  jicheng_page: 23
+  jicheng_page_next_hex: 23
+  shaughnessy_mw_pages:
+  - 88
+  - 89
+  unearthing_sh_page: 98
+  sh_strips: 2–3
+  bambu_photo_pages:
+  - 18
+  - 19
+- kingwen: 6
+  mw_seq: 5
+  name_re: 訟
+  name_mw: 訟
+  biroco_page: 6
+  jicheng_page: 17
+  jicheng_page_next_hex: 18
+  shaughnessy_mw_pages:
+  - 62
+  - 63
+  unearthing_sh_page: 100
+  sh_strips: 4–5–6
+  bambu_photo_pages:
+  - 20
+  - 21
+  - 22
+- kingwen: 7
+  mw_seq: 37
+  name_re: 師
+  name_mw: 師
+  biroco_page: 7
+  jicheng_page: 29
+  jicheng_page_next_hex: 30
+  shaughnessy_mw_pages:
+  - 126
+  - 127
+  unearthing_sh_page: 102
+  sh_strips: 7–8
+  bambu_photo_pages:
+  - 23
+  - 24
+- kingwen: 8
+  mw_seq: 19
+  name_re: 比
+  name_mw: 比
+  biroco_page: 8
+  jicheng_page: 23
+  jicheng_page_next_hex: 23
+  shaughnessy_mw_pages:
+  - 90
+  - 91
+  unearthing_sh_page: 104
+  sh_strips: 9–10
+  bambu_photo_pages:
+  - 25
+  - 26
+- kingwen: 9
+  mw_seq: 58
+  name_re: 小畜
+  name_mw: '少[[unk-char-shu]]
+
+    '
+  biroco_page: 9
+  jicheng_page: 39
+  jicheng_page_next_hex: 39
+  shaughnessy_mw_pages:
+  - 168
+  - 169
+- kingwen: 10
+  mw_seq: 4
+  name_re: 履
+  name_mw: 禮
+  biroco_page: 10
+  jicheng_page: 17
+  jicheng_page_next_hex: 17
+  shaughnessy_mw_pages:
+  - 60
+  - 61
+- kingwen: 11
+  mw_seq: 34
+  name_re: 泰
+  name_mw: 泰
+  biroco_page: 11
+  jicheng_page: 28
+  jicheng_page_next_hex: 28
+  shaughnessy_mw_pages:
+  - 120
+  - 121
+- kingwen: 12
+  mw_seq: 2
+  name_re: 否
+  name_mw: 婦
+  biroco_page: 12
+  jicheng_page: 16
+  jicheng_page_next_hex: 16
+  shaughnessy_mw_pages:
+  - 56
+  - 57
+- kingwen: 13
+  mw_seq: 6
+  name_re: 同人
+  name_mw: 同人
+  biroco_page: 13
+  jicheng_page: 18
+  jicheng_page_next_hex: 18
+  shaughnessy_mw_pages:
+  - 64
+  - 65
+- kingwen: 14
+  mw_seq: 50
+  name_re: 大有
+  name_mw: 大有
+  biroco_page: 14
+  jicheng_page: 35
+  jicheng_page_next_hex: 35
+  shaughnessy_mw_pages:
+  - 152
+  - 153
+  unearthing_sh_page: 106
+  sh_strips: '11'
+  bambu_photo_pages:
+  - 27
+- kingwen: 15
+  mw_seq: 35
+  name_re: 謙
+  name_mw: 嗛
+  biroco_page: 15
+  jicheng_page: 28
+  jicheng_page_next_hex: 29
+  shaughnessy_mw_pages:
+  - 122
+  - 123
+  unearthing_sh_page: 108
+  sh_strips: 12–13
+  bambu_photo_pages:
+  - 28
+  - 29
+- kingwen: 16
+  mw_seq: 27
+  name_re: 豫
+  name_mw: 余
+  biroco_page: 16
+  jicheng_page: 26
+  jicheng_page_next_hex: 26
+  shaughnessy_mw_pages:
+  - 106
+  - 107
+  unearthing_sh_page: 110
+  sh_strips: 14–15
+  bambu_photo_pages:
+  - 30
+  - 31
+- kingwen: 17
+  mw_seq: 47
+  name_re: 隨
+  name_mw: 隋
+  biroco_page: 17
+  jicheng_page: 34
+  jicheng_page_next_hex: 34
+  shaughnessy_mw_pages:
+  - 146
+  - 147
+  unearthing_sh_page: 112
+  sh_strips: 16–17
+  bambu_photo_pages:
+  - 32
+  - 33
+- kingwen: 18
+  mw_seq: 16
+  name_re: 蠱
+  name_mw: 箇
+  biroco_page: 18
+  jicheng_page: 22
+  jicheng_page_next_hex: 22
+  shaughnessy_mw_pages:
+  - 84
+  - 85
+  unearthing_sh_page: 114
+  sh_strips: '18'
+  bambu_photo_pages:
+  - 34
+- kingwen: 19
+  mw_seq: 36
+  name_re: 臨
+  name_mw: 林
+  biroco_page: 19
+  jicheng_page: 29
+  jicheng_page_next_hex: 29
+  shaughnessy_mw_pages:
+  - 124
+  - 125
+- kingwen: 20
+  mw_seq: 59
+  name_re: 觀
+  name_mw: 觀
+  biroco_page: 20
+  jicheng_page: 39
+  jicheng_page_next_hex: 39
+  shaughnessy_mw_pages:
+  - 170
+  - 171
+- kingwen: 21
+  mw_seq: 55
+  name_re: 噬嗑
+  name_mw: 筮嗑
+  biroco_page: 21
+  jicheng_page: 37
+  jicheng_page_next_hex: 38
+  shaughnessy_mw_pages:
+  - 162
+  - 163
+- kingwen: 22
+  mw_seq: 14
+  name_re: 賁
+  name_mw: 繁
+  biroco_page: 22
+  jicheng_page: 21
+  jicheng_page_next_hex: 21
+  shaughnessy_mw_pages:
+  - 80
+  - 81
+- kingwen: 23
+  mw_seq: 11
+  name_re: 剝
+  name_mw: 剝
+  biroco_page: 22
+  jicheng_page: 20
+  jicheng_page_next_hex: 20
+  shaughnessy_mw_pages:
+  - 74
+  - 75
+- kingwen: 24
+  mw_seq: 39
+  name_re: 復
+  name_mw: 復
+  biroco_page: 23
+  jicheng_page: 30
+  jicheng_page_next_hex: 30
+  shaughnessy_mw_pages:
+  - 130
+  - 131
+  unearthing_sh_page: 116
+  sh_strips: '19'
+  bambu_photo_pages:
+  - 35
+- kingwen: 25
+  mw_seq: 7
+  name_re: 无妄
+  name_mw: 无孟
+  biroco_page: 25
+  jicheng_page: 18
+  jicheng_page_next_hex: 18
+  shaughnessy_mw_pages:
+  - 66
+  - 67
+  unearthing_sh_page: 118
+  sh_strips: 20–21
+  bambu_photo_pages:
+  - 36
+  - 37
+- kingwen: 26
+  mw_seq: 10
+  name_re: 大畜
+  name_mw: 泰畜
+  biroco_page: 26
+  jicheng_page: 19
+  jicheng_page_next_hex: 20
+  shaughnessy_mw_pages:
+  - 72
+  - 73
+  unearthing_sh_page: 120
+  sh_strips: 22–23
+  bambu_photo_pages:
+  - 38
+  - 39
+- kingwen: 27
+  mw_seq: 15
+  name_re: 頤
+  name_mw: 頤
+  biroco_page: 27
+  jicheng_page: 21
+  jicheng_page_next_hex: 22
+  shaughnessy_mw_pages:
+  - 82
+  - 83
+  unearthing_sh_page: 122
+  sh_strips: 24–25
+  bambu_photo_pages:
+  - 40
+  - 41
+- kingwen: 28
+  mw_seq: 48
+  name_re: 大過
+  name_mw: 泰過
+  biroco_page: 28
+  jicheng_page: 34
+  jicheng_page_next_hex: 34
+  shaughnessy_mw_pages:
+  - 148
+  - 149
+- kingwen: 29
+  mw_seq: 17
+  name_re: 坎
+  name_mw: 贛
+  biroco_page: 29
+  jicheng_page: 22
+  jicheng_page_next_hex: 23
+  shaughnessy_mw_pages:
+  - 86
+  - 87
+- kingwen: 30
+  mw_seq: 49
+  name_re: 離
+  name_mw: 羅
+  biroco_page: 30
+  jicheng_page: 34
+  jicheng_page_next_hex: 35
+  shaughnessy_mw_pages:
+  - 150
+  - 151
+- kingwen: 31
+  mw_seq: 44
+  name_re: 咸
+  name_mw: 欽
+  biroco_page: 30
+  jicheng_page: 32
+  jicheng_page_next_hex: 33
+  shaughnessy_mw_pages:
+  - 140
+  - 141
+  unearthing_sh_page: 124
+  sh_strips: 26–27
+  bambu_photo_pages:
+  - 42
+  - 43
+- kingwen: 32
+  mw_seq: 32
+  name_re: 恆
+  name_mw: 恆
+  biroco_page: 31
+  jicheng_page: 27
+  jicheng_page_next_hex: 28
+  shaughnessy_mw_pages:
+  - 116
+  - 117
+  unearthing_sh_page: 126
+  sh_strips: 28–29
+  bambu_photo_pages:
+  - 44
+  - 45
+- kingwen: 33
+  mw_seq: 3
+  name_re: 遯
+  name_mw: 掾
+  biroco_page: 33
+  jicheng_page: 16
+  jicheng_page_next_hex: 17
+  shaughnessy_mw_pages:
+  - 58
+  - 59
+  unearthing_sh_page: 128
+  sh_strips: 30–31
+  bambu_photo_pages:
+  - 46
+  - 47
+- kingwen: 34
+  mw_seq: 26
+  name_re: 大壯
+  name_mw: 泰壯
+  biroco_page: 34
+  jicheng_page: 25
+  jicheng_page_next_hex: 26
+  shaughnessy_mw_pages:
+  - 104
+  - 105
+- kingwen: 35
+  mw_seq: 51
+  name_re: 晉
+  name_mw: 溍
+  biroco_page: 34
+  jicheng_page: 35
+  jicheng_page_next_hex: 36
+  shaughnessy_mw_pages:
+  - 154
+  - 155
+- kingwen: 36
+  mw_seq: 38
+  name_re: 明夷
+  name_mw: 明夷
+  biroco_page: 35
+  jicheng_page: 30
+  jicheng_page_next_hex: 30
+  shaughnessy_mw_pages:
+  - 128
+  - 129
+- kingwen: 37
+  mw_seq: 63
+  name_re: 家人
+  name_mw: 家人
+  biroco_page: 36
+  jicheng_page: 41
+  jicheng_page_next_hex: 41
+  shaughnessy_mw_pages:
+  - 178
+  - 179
+- kingwen: 38
+  mw_seq: 53
+  name_re: 睽
+  name_mw: 乖
+  biroco_page: 37
+  jicheng_page: 36
+  jicheng_page_next_hex: 37
+  shaughnessy_mw_pages:
+  - 158
+  - 159
+  unearthing_sh_page: 130
+  sh_strips: 32–32a–33–34
+  bambu_photo_pages:
+  - 48
+  - 49
+  - 50
+- kingwen: 39
+  mw_seq: 20
+  name_re: 蹇
+  name_mw: 䞿
+  biroco_page: 38
+  jicheng_page: 23
+  jicheng_page_next_hex: 24
+  shaughnessy_mw_pages:
+  - 92
+  - 93
+  unearthing_sh_page: 132
+  sh_strips: 35–36
+  bambu_photo_pages:
+  - 51
+  - 52
+- kingwen: 40
+  mw_seq: 30
+  name_re: 解
+  name_mw: 解
+  biroco_page: 39
+  jicheng_page: 27
+  jicheng_page_next_hex: 27
+  shaughnessy_mw_pages:
+  - 112
+  - 113
+  unearthing_sh_page: 134
+  sh_strips: '37'
+  bambu_photo_pages:
+  - 53
+- kingwen: 41
+  mw_seq: 12
+  name_re: 損
+  name_mw: 損
+  biroco_page: 40
+  jicheng_page: 20
+  jicheng_page_next_hex: 20
+  shaughnessy_mw_pages:
+  - 76
+  - 77
+- kingwen: 42
+  mw_seq: 64
+  name_re: 益
+  name_mw: 益
+  biroco_page: 41
+  jicheng_page: 41
+  jicheng_page_next_hex: null
+  shaughnessy_mw_pages:
+  - 180
+  - 181
+- kingwen: 43
+  mw_seq: 42
+  name_re: 夬
+  name_mw: 夬
+  biroco_page: 42
+  jicheng_page: 31
+  jicheng_page_next_hex: 32
+  shaughnessy_mw_pages:
+  - 136
+  - 137
+  unearthing_sh_page: 136
+  sh_strips: 38–39
+  bambu_photo_pages:
+  - 54
+  - 55
+- kingwen: 44
+  mw_seq: 8
+  name_re: 姤
+  name_mw: 狗
+  biroco_page: 43
+  jicheng_page: 18
+  jicheng_page_next_hex: 19
+  shaughnessy_mw_pages:
+  - 68
+  - 69
+  unearthing_sh_page: 138
+  sh_strips: 40–41
+  bambu_photo_pages:
+  - 56
+  - 57
+- kingwen: 45
+  mw_seq: 43
+  name_re: 萃
+  name_mw: 卒
+  biroco_page: 44
+  jicheng_page: 32
+  jicheng_page_next_hex: 32
+  shaughnessy_mw_pages:
+  - 138
+  - 139
+  unearthing_sh_page: 140
+  sh_strips: '42'
+  bambu_photo_pages:
+  - 58
+- kingwen: 46
+  mw_seq: 40
+  name_re: 升
+  name_mw: 登
+  biroco_page: 46
+  jicheng_page: 30
+  jicheng_page_next_hex: 31
+  shaughnessy_mw_pages:
+  - 132
+  - 133
+- kingwen: 47
+  mw_seq: 45
+  name_re: 困
+  name_mw: 困
+  biroco_page: 46
+  jicheng_page: 33
+  jicheng_page_next_hex: 33
+  shaughnessy_mw_pages:
+  - 142
+  - 143
+  unearthing_sh_page: 142
+  sh_strips: '43'
+  bambu_photo_pages:
+  - 59
+- kingwen: 48
+  mw_seq: 24
+  name_re: 井
+  name_mw: 井
+  biroco_page: 47
+  jicheng_page: 24
+  jicheng_page_next_hex: 25
+  shaughnessy_mw_pages:
+  - 100
+  - 101
+  unearthing_sh_page: 144
+  sh_strips: 44–45–46
+  bambu_photo_pages:
+  - 60
+  - 61
+  - 62
+- kingwen: 49
+  mw_seq: 46
+  name_re: 革
+  name_mw: 勒
+  biroco_page: 49
+  jicheng_page: 33
+  jicheng_page_next_hex: 34
+  shaughnessy_mw_pages:
+  - 144
+  - 145
+  unearthing_sh_page: 146
+  sh_strips: '47'
+  bambu_photo_pages:
+  - 63
+- kingwen: 50
+  mw_seq: 56
+  name_re: 鼎
+  name_mw: 鼎
+  biroco_page: 50
+  jicheng_page: 38
+  jicheng_page_next_hex: 38
+  shaughnessy_mw_pages:
+  - 164
+  - 165
+- kingwen: 51
+  mw_seq: 25
+  name_re: 震
+  name_mw: 辰
+  biroco_page: 50
+  jicheng_page: 25
+  jicheng_page_next_hex: 25
+  shaughnessy_mw_pages:
+  - 102
+  - 103
+- kingwen: 52
+  mw_seq: 9
+  name_re: 艮
+  name_mw: 根
+  biroco_page: 51
+  jicheng_page: 19
+  jicheng_page_next_hex: 19
+  shaughnessy_mw_pages:
+  - 70
+  - 71
+  unearthing_sh_page: 148
+  sh_strips: 48–49
+  bambu_photo_pages:
+  - 64
+  - 65
+- kingwen: 53
+  mw_seq: 60
+  name_re: 漸
+  name_mw: 漸
+  biroco_page: 52
+  jicheng_page: 39
+  jicheng_page_next_hex: 40
+  shaughnessy_mw_pages:
+  - 172
+  - 173
+  unearthing_sh_page: 150
+  sh_strips: '50'
+  bambu_photo_pages:
+  - 66
+- kingwen: 54
+  mw_seq: 29
+  name_re: 歸妹
+  name_mw: 歸妹
+  biroco_page: 53
+  jicheng_page: 26
+  jicheng_page_next_hex: 27
+  shaughnessy_mw_pages:
+  - 110
+  - 111
+- kingwen: 55
+  mw_seq: 31
+  name_re: 豐
+  name_mw: 豐
+  biroco_page: 54
+  jicheng_page: 27
+  jicheng_page_next_hex: 27
+  shaughnessy_mw_pages:
+  - 114
+  - 115
+  unearthing_sh_page: 152
+  sh_strips: 51–52
+  bambu_photo_pages:
+  - 67
+  - 68
+- kingwen: 56
+  mw_seq: 52
+  name_re: 旅
+  name_mw: 旅
+  biroco_page: 55
+  jicheng_page: 36
+  jicheng_page_next_hex: 36
+  shaughnessy_mw_pages:
+  - 156
+  - 157
+  unearthing_sh_page: 154
+  sh_strips: '53'
+  bambu_photo_pages:
+  - 69
+- kingwen: 57
+  mw_seq: 57
+  name_re: 巽
+  name_mw: 算
+  biroco_page: 56
+  jicheng_page: 38
+  jicheng_page_next_hex: 39
+  shaughnessy_mw_pages:
+  - 166
+  - 167
+- kingwen: 58
+  mw_seq: 41
+  name_re: 兌
+  name_mw: 奪
+  biroco_page: 57
+  jicheng_page: 31
+  jicheng_page_next_hex: 31
+  shaughnessy_mw_pages:
+  - 134
+  - 135
+- kingwen: 59
+  mw_seq: 62
+  name_re: 渙
+  name_mw: 渙
+  biroco_page: 58
+  jicheng_page: 40
+  jicheng_page_next_hex: 41
+  shaughnessy_mw_pages:
+  - 176
+  - 177
+  unearthing_sh_page: 156
+  sh_strips: 54–55
+  bambu_photo_pages:
+  - 70
+  - 71
+- kingwen: 60
+  mw_seq: 21
+  name_re: 節
+  name_mw: 節
+  biroco_page: 59
+  jicheng_page: 24
+  jicheng_page_next_hex: 24
+  shaughnessy_mw_pages:
+  - 94
+  - 95
+- kingwen: 61
+  mw_seq: 61
+  name_re: 中孚
+  name_mw: 中復
+  biroco_page: 60
+  jicheng_page: 40
+  jicheng_page_next_hex: 40
+  shaughnessy_mw_pages:
+  - 174
+  - 175
+- kingwen: 62
+  mw_seq: 28
+  name_re: 小過
+  name_mw: 少過
+  biroco_page: 61
+  jicheng_page: 26
+  jicheng_page_next_hex: 26
+  shaughnessy_mw_pages:
+  - 108
+  - 109
+  unearthing_sh_page: 158
+  sh_strips: '56'
+  bambu_photo_pages:
+  - 72
+- kingwen: 63
+  mw_seq: 22
+  name_re: 既濟
+  name_mw: 既濟
+  biroco_page: 62
+  jicheng_page: 24
+  jicheng_page_next_hex: 24
+  shaughnessy_mw_pages:
+  - 96
+  - 97
+  unearthing_sh_page: 160
+  sh_strips: '57'
+  bambu_photo_pages:
+  - 73
+- kingwen: 64
+  mw_seq: 54
+  name_re: 未濟
+  name_mw: 未濟
+  biroco_page: 63
+  jicheng_page: 37
+  jicheng_page_next_hex: 37
+  shaughnessy_mw_pages:
+  - 160
+  - 161
+  unearthing_sh_page: 162
+  sh_strips: '58'
+  bambu_photo_pages:
+  - 74

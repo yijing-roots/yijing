@@ -1,0 +1,38 @@
+#!/usr/bin/env python3
+"""Compose a character svg from glyph outlines of the site font (LXGW WenKai TC).
+usage: compose_svg.py OUT.svg PART [PART...]
+PART = CHAR:x0,y0,x1,y1[:clip=cy0,cy1]  (target box in a 1000x1000 em, y down;
+clip keeps only the glyph's vertical band cy0..cy1, as fractions of its bbox, top=0).
+Needs fontTools (unzip the py3-none-any wheel and set FT_PATH to it)."""
+import sys, os
+sys.path.insert(0, os.environ.get('FT_PATH', ''))
+from fontTools.ttLib import TTFont
+from fontTools.pens.svgPathPen import SVGPathPen
+from fontTools.pens.boundsPen import BoundsPen
+from fontTools.pens.transformPen import TransformPen
+FONT = os.path.join(os.path.dirname(__file__), '../../content/assets/LXGWWenKaiMonoTC-Regular.ttf')
+f = TTFont(FONT); gs = f.getGlyphSet(); cm = f.getBestCmap()
+out = sys.argv[1]; paths = []; defs = []
+for n, part in enumerate(sys.argv[2:]):
+    bits = part.split(':'); ch = bits[0]; x0, y0, x1, y1 = map(float, bits[1].split(','))
+    clip = None
+    if len(bits) > 2 and bits[2].startswith('clip='):
+        clip = tuple(map(float, bits[2][5:].split(',')))
+    g = gs[cm[ord(ch)]]
+    bp = BoundsPen(gs); g.draw(bp); bx0, by0, bx1, by1 = bp.bounds  # font units, y up
+    if clip:  # keep band from top
+        top = by1 - clip[0] * (by1 - by0); bot = by1 - clip[1] * (by1 - by0)
+        by0, by1 = bot, top
+    sx = (x1 - x0) / (bx1 - bx0); sy = (y1 - y0) / (by1 - by0)
+    # map font (x,y) -> svg (x0 + (x-bx0)*sx, y0 + (by1-y)*sy)
+    sp = SVGPathPen(gs)
+    tp = TransformPen(sp, (sx, 0, 0, -sy, x0 - bx0 * sx, y0 + by1 * sy))
+    g.draw(tp)
+    attr = ''
+    if clip:
+        defs.append(f'<clipPath id="c{n}"><rect x="{x0}" y="{y0}" width="{x1-x0}" height="{y1-y0}"/></clipPath>')
+        attr = f' clip-path="url(#c{n})"'
+    paths.append(f'<path d="{sp.getCommands()}"{attr}/>')
+svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -40 1080 1080" width="1em" height="1em">'
+       + (f'<defs>{"".join(defs)}</defs>' if defs else '') + ''.join(paths) + '</svg>\n')
+open(out, 'w').write(svg); print(out)

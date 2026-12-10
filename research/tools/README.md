@@ -1,0 +1,119 @@
+# Research tools
+
+Helper scripts for transcribing the manuscripts. Run from the repository root with
+`python3 -I research/tools/<script>`. Page numbers are PDF page numbers; region
+coordinates are page fractions (0..1). Python deps: pymupdf, Pillow, numpy, scipy,
+opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
+
+## Indexes
+- `build_index.py` -> `research/index.yaml`: for each hexagram (King Wen), its Mawangdui
+  number, names, and its page in every PDF (biroco, Jicheng, Shaughnessy 1996,
+  Unearthing strip page + strip numbers, Shanghai photo pages).
+- `parse_biroco.py` -> `srcmat/biroco.yaml` (`trad` / `bo` = 帛 / `zhu` = 竹 per statement,
+  keys J, L1..L7) + `srcmat/biroco_img/pNN_n.png` for characters biroco shows as images
+  (marked ⟨pNN_n⟩ in the text). biroco: `[ ]` = filled from received text, `<X>` =
+  correction, `□` = missing.
+- `srcmat/ocr/jicheng/pNN.txt`, `srcmat/ocr/shanghai/pNNN.txt`: tesseract OCR, ~85%
+  accurate, good for searching only.
+
+## Reading
+- `jcread.py MW_SEQ out.png [--notes] [--save L.N:file.png] [--height 64]`: a numbered
+  glyph sheet of Jicheng's text for one hexagram (or its notes). Start every hexagram
+  here. The segmenter can miss thin marks (＝, 三), so confirm a stretch with
+  `glyph.py ... --notrim` when in doubt. Indices change with --dpi.
+- `silk.py COL 上|下 [y0 y1] [--wide N] [--out f.png]`: crops a Mawangdui silk column
+  (mawangdui-hi). Column positions are approximate: confirm by content.
+- `segment.py PDF PAGE X0 Y0 X1 Y1 sheet.png [--dpi] [--gap] [--thr] [--ink] [--save N:f.png]`:
+  splits a vertical strip into glyphs, numbered top to bottom; --save prints the glyph's
+  page-fraction y. For the colour bamboo scan use `--thr 160 --ink 165`; for the silk
+  `--ink 120`. Find positions at ~120 dpi, then crop at native resolution with glyph.py.
+- `glyph.py PDF PAGE X0 Y0 X1 Y1 out.png [--dpi] [--notrim] [--ink] [--gray] [--height]`:
+  crops a region (colour by default; `--gray` for printed text) and trims to the ink.
+- `hexdet.py` / `jicheng.py`: hexagram-glyph positions in Jicheng (`jicheng_glyphs.json`).
+
+## Writing
+- `setsrc.py FILE KEY VALUE [--section zhouyi|name]`: sets one source key in a hexagram
+  file (`-` deletes it); values starting with `[[` are written as `|` blocks, and the file
+  is not written if its front matter would not parse.
+- `check_chars.py [HexNN]`: characters that no font (site font + OS fallbacks) renders and
+  that have no page, plus wikilinks to missing pages.
+- `audit_sh.py`: compares `sh` fields with Unearthing the Changes.
+
+## Lessons
+- Native resolutions: mawangdui-hi ~300 dpi grayscale; bambu-shanghai-2 ~390 dpi colour;
+  Jicheng ~380 dpi grayscale. Cropping above that adds nothing.
+- Count from an anchor character (九, 六, 四, column ends) before saving any crop.
+- Jicheng's column marker (e.g. `27上`) comes at the END of that column's text.
+- The Jicheng pages are printed sideways; Shaughnessy 1996's Chinese text layer is useless.
+
+## Shanghai strips (bambu-shanghai-2.pdf)
+- `shtool.py sheet PAGE OUT` : numbered glyph sheet of every strip piece on a photo page
+  (pieces numbered from the right, starting at 1; glyphs from 0, top to bottom).
+  `shtool.py crop PAGE PIECE GLYPH OUT` saves that glyph in colour (the `-sh-original.png`).
+  Pieces with damage can split or merge glyphs: always check the sheet first.
+- `edcols.py PDF PAGE` : x-ranges of the editors' printed (gray) columns beside the strips;
+  keep the narrow ones (`awk '$2-$1<0.045'`). `edsheet.sh PAGE OUT` segments them all.
+- `zz.sh PDF PAGE X0 X1 Y1 N OUT [DPI]` : the N-th printed glyph of an editors' column,
+  re-cropped at high dpi (for checking a printed form closely).
+- Strip N is on about p.16+N; the editors' notes on strip N are on about p.140+1.3*N.
+  `srcmat/ocr/shanghai/pNNN.txt` is good for finding the note page (search a nearby word).
+
+## Mawangdui
+- `silkseg.sh PAGE X0PX X1PX OUT [segment args]` : segment a silk column by the pixel
+  x-range that `silk.py` prints.
+
+## Reading and writing the hexagram files
+- `showsh.py HexNN [HexNN...]` : prints sh, sh2 and the name for each line, with Private Use
+  Area characters made visible as <EAxx>. ALWAYS use this before comparing with
+  Shaughnessy's `sh`: the terminal shows PUA glyphs as nothing, and they look "omitted".
+- `setsh2.py FILE.json` (`{"Hex16L3": "value"}`) and `setmw.py FILE.json`
+  (`{"Hex16L3": ["mw", "sh2"]}`) : set the values in the zhouyi section.
+
+## Historical forms (two references for every form)
+- `zt.py CHAR...` : forms from zi.tools (its JSON API, `https://zi.tools/api/zi/<char>`,
+  key `yi.tubrief`): oracle bones (jiaguwen), bronzes (jinwen), Chu/Qin/Han slips,
+  seal and transmitted forms, with period and group/site. Writes `srcmat/web/<char>-sheet.png`.
+  `zt.py --save CHAR ID OUT.png` saves one form (black on white, height 64) as
+  `content/chinese/pict/hist/<char>-<id>-wbg.png`.
+- `cuhk.py CHAR...` : the CUHK 漢語多功能字庫 page: forms with their references
+  (合集 numbers for oracle bones, CHANT numbers for bronzes, slip names), and the
+  形義通解 explanation. Writes `srcmat/web/<char>-cuhk-sheet.png`. Its images need a
+  Referer header (the script sends it).
+- Pages are cached in `srcmat/web/`. Nothing about the project is sent to these sites,
+  only the character being looked up.
+- `silk.py` can be off by one column: on p.19 (下, columns 32-46), `silk.py 42 下` returns the
+  column labelled 四三下 (43下), and `silk.py 43 下` returns 44下. Always read the printed label
+  at the bottom of the crop.
+
+NOTE (2026-12-08): sh and sh2 were merged. `sh` in the hexagram files is now OUR transcription (the old sh2);
+Shaughnessy's values are only in content/sources/Unearthing the Changes - Xangai.pt-br.md (and in
+scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names: pass "sh" where they say "sh2".
+
+## Books (OCR)
+- `ocrbook.py PDF OUTDIR DPI [LANG] [FIRST LAST]`: tesseract OCR of an image-only book, one `pNNN.txt` per PDF page (skips pages already done).
+- `srcmat/ocr/duben3/` (讀本 三, 300 dpi) and `srcmat/ocr/jishi3/` (集釋 vol. 3, 450 dpi; book page = PDF page - 4). OCR is rough: use it to find the page, then read the image.
+- `srcmat/ocr/jishi3/strips.txt`: strip N -> PDF page of the 集釋 where the hexagram holding strip N is listed (its readings follow).
+- `xangai_page.py > 'content/sources/Unearthing the Changes - Xangai.pt-br.md'`: regenerates the comparison of Shaughnessy's Shanghai text (`srcmat/sh_shaughnessy.json`) with ours. Run it after changing any `sh` value or a PUA pointer page.
+- `duben.py`: the 讀本 (printed page = PDF page - 8). `duben.py moz YE OUT` renders 頁YE of the 〈周易〉隸定及摹字 (季旭昇's hand tracings of every character, with the transcription beside; 頁一 = PDF p.321, read backwards; strip N on about 頁 N/2.8). `duben.py crop BOOKPAGE x0 y0 x1 y1 OUT` crops a page by fractions.
+- `wsget.py BOOK`: downloads a zh.wikisource book (raw wikitext, following `[[/sub]]` links; descends into a page only if it has fewer than 40 CJK characters) into `research/texts/BOOK/*.txt`.
+- `charpage.py C...`: builds `content/chinese/C.pt-br.md` from the template `research/charmanual/C.md`, replacing `@FORMS@` (the 小學堂 forms chosen in `research/charmanual/forms.yaml`, saved to `content/chinese/pict/hist/C-xxt-{jg,jw,ch,qi}N[-wbg].png` (rubbings without -wbg), + the CUHK references), `@FORMS:X@` (the forms of the component X), `@ZHOUYI@` (occurrences in the received text, and the 校釋 variants from the hexagram files whose received text contains C) and `@TEXTS@` (counts in the early texts of `research/texts`). `charpage.py --data C...` prints the forms, the CUHK 形義通解, the Zhouyi block, the counts and examples from each book, to write the template. Needs `srcmat/.tmp/chars/C.cuhk` and `C.zt` (from `cuhk.py C` and `zt.py C`; cuhk.py takes minutes per character).
+- `research/charmanual/forms.yaml`: for each character, which 小學堂 forms to show (index lists per database, or `all`), chosen by eye from the review sheets. `titles.tsv`: the page titles (a description of the drawing + "(a interpretar)"; only characters that need no interpretation, as 十 人 女 馬, keep a meaning).
+- `xxt.py C`: the 小學堂 (xiaoxue.iis.sinica.edu.tw) forms of C in the four databases (jiaguwen, jinwen, chuwenzi, qinwenzi), its 說文 and 相關解說; pages cached in `srcmat/web/xxt`. `xxt.py --save C DB N OUT.png` saves one form (black on white, height 64). In Python: `forms(c, db)`, `info(c)`, `img(code, font)`, `rubbing(code, font)`. dong-chinese.com shows the same forms but is behind Cloudflare.
+- `xxtreview.py C...`: writes `srcmat/web/xxt/C-review.png`, every form with its index (jg/jw/ch/qi + N, R = rubbing), to choose the forms for `forms.yaml`.
+- `symdict.py WORD [N]`: the entry WORD in the three symbol dictionaries (Cirlot and Chevalier & Gheerbrant from their epubs, unpacked in `srcmat/symbols/`, Chetwynd from the PDF), with the page. `research/symbols/pages.py` writes `content/symbols/*` (the summaries are in it); `research/symbols/list.tsv` and `digest*.txt` are the working lists.
+* iiif_get.py MANIFEST_URL OUTDIR [--half] [--canvases 1,2] : download a IIIF v3 manifest's images at native size (stitches BnF tiles; use openapi.bnf.fr manifests, gallica.bnf.fr is behind Cloudflare)
+
+## Mawangdui: the Hunan Museum photos (srcmat/web-found/mawangdui-hnmuseum)
+- `mwhn.py COL 上|下 [N] [--wide K] [--out F] [--sheet S]`: the column from the museum's 2009
+  colour photo (4080×5440, ~100-130 px a character), straightened, with a rough numbered glyph
+  sheet; with N, glyph N of the sheet. Column positions are approximate (silk_columns.json, p.24
+  corrected, in mwhn_cols.json; on pp.14 and 18-21 neighbouring keys can point to the same
+  column): confirm by the text.
+- `mwhn.py --side FILE X Y R`: the museum photo around X,Y beside the same region of
+  mawangdui-hi.pdf warped onto it (they line up to a few px): the quickest way to find and count.
+- `mwhn.py --find OLDCROP.png COL上|下`: finds an old mawangdui-hi crop (e.g. a usage page's
+  X-mw-original-wbg.png) in the museum photo and saves the same character. Check the match
+  score: below ~0.85 it is often the wrong character.
+- `mwhn.py --at FILE X Y SIZE --out F`: a square crop (trimmed to the ink) of a museum photo.
+- Which photo shows which columns: SOURCES.txt in that folder. Homographies: mwhn_hom.json.
+- Usage-page crops: `content/chinese/pict/<page>-hn.png`, `-hn-2.png`… (colour, no -wbg).
