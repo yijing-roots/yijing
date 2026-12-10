@@ -428,6 +428,11 @@ d: {煩擾之教 @淮 道應訓}: "um ensino que perturba".
 b: {王耕一墢，班三之 @國 周語上}: "o rei abre um sulco, e os oficiais, em ordem, três vezes mais"; {班爵同 @左 襄公 26}: 班爵, "a ordem dos postos" (também 國語, 魯語上); {辰嬴賤，班在九人 @左 文公 6}: "estava na nona posição"; {邢伯告中行伯曰：有班馬之聲 @左 襄公 18}: "ouve-se o som de cavalos que se separam" (o exército de 齊 fugia de noite; 杜預: 夜遁，馬不相見，故鳴。班，別也, "fugindo de noite, os cavalos não se veem e relincham; 班 é separar"; 春秋左傳正義, 卷33): compare o 乘馬班如 de [[Hex03L2]].
 c: {班瑞于群后 @書 舜典}: "distribuiu as tábuas de jade aos senhores" (舜典, a segunda metade do 堯典); {游牝別其群，則縶騰駒，班馬正 @呂 卷五}: "separar (os cavalos)" na época da cria.
 
+## 生
+a: {既霑既足，生我百穀 @詩 小雅 信南山}: a chuva "molhou bem, bastou: faz nascer (生) os nossos cem grãos"; {大任有身，生此文王 @詩 大雅 大明}: "大任 ficou grávida e deu à luz (生) este 文王".
+b: {未知生，焉知死 @論 先進}: "se ainda não se conhece a vida (生), como conhecer a morte?".
+c: {生，亦我所欲也；義，亦我所欲也 @孟 告子上}: "a vida (生) é o que quero; a justiça também é o que quero" (e, se não se pode ter os dois, larga-se a vida e fica-se com a justiça).
+
 ## 疾
 a: {天疾威 @詩 小雅 雨無正}: "o céu, impetuoso, terrível" (疾 = "rápido, violento"); {王其疾敬德 @書 召誥}: "depressa" (que o rei se apresse a respeitar a virtude); {心之憂矣，疢如疾首 @詩 小雅 小弁}: "como uma dor de cabeça".
 b: {既克商二年，王有疾，弗豫 @書 金縢}: "o rei estava doente, não estava bem" (veja acima, as tiras de 清華); {疾不可為也 @左 成公 10}: "a doença não tem cura" (veja [[膏]]).
@@ -522,6 +527,12 @@ a: {非我小國敢弋殷命 @書 多士}: "não fomos nós, um país pequeno, q
 b: {秋，禘而致哀姜焉，非禮也 @左 僖公 8}: 非禮, "não é conforme o rito", o julgamento mais repetido do Zuo zhuan.
 c: {是非之心，智之端也 @孟 公孫丑上}: 是非, "o certo e o errado"; {御非其馬之正，汝不恭命 @書 甘誓}: "se o cocheiro não conduz bem os cavalos, desobedece à ordem".
 d: {猿狖失木，而禽於狐狸，非其處也 @淮 主術訓}: "não é o seu lugar".
+
+## 飛
+a: {鳶飛戾天，魚躍于淵 @詩 大雅 旱麓}: "o milhafre voa (飛) até o céu, o peixe salta no abismo (淵)" (as mesmas imagens do [[Hex01L4]] e do [[Hex01L5]]: 躍在淵, 飛龍在天); {翩翩者鵻，載飛載下，集于苞栩 @詩 小雅 四牡}: "a rola esvoaça, voa (飛) e desce, pousa no carvalho cerrado".
+b: {雄雉于飛，泄泄其羽 @詩 國風 雄雉}: "o faisão macho vai voando, batendo as asas".
+c: {我決起而飛，槍榆枋 @莊 逍遙遊}: a cigarra e a rolinha riem do grande pássaro: "nós levantamos voo (飛) de um salto e chegamos aos olmos".
+d: {此鳥不飛則已，一飛沖天 @史 卷126}: "este pássaro, se não voa, (fica) quieto; quando voa (飛), sobe direto ao céu" (no mesmo trecho, 三年不蜚, com a escrita 蜚, como em Mawangdui).
 
 ## 馬
 a: {有客有客，亦白其馬 @詩 周頌 有客}: "o hóspede de cavalos brancos" (o descendente dos Shang, que tinham o branco por cor); {王遣申伯，路車乘馬 @詩 大雅 崧高}: 乘馬, "a parelha de quatro cavalos", presente do rei (veja [[乘]]); {君子之馬，既閑且馳 @詩 大雅 卷阿}: "os cavalos do senhor são bem treinados e velozes".
