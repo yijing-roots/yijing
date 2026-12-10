@@ -24,10 +24,13 @@ Desenho à mão do editor (à esquerda) e foto da tira (à direita), tira 201 (�
 * O mesmo verso em Mawangdui: 正 (勒…正凶); no [[Xiping]]: perdido; no texto recebido: 征.
 
 ### Formas antigas
-Imagens do [[Zi Tools]] (sob 征, que ele liga a 正 e a 𨒌).
+Imagens do [[Zi Tools]] (sob 征, que ele liga a 正 e a 𨒌) e do [[Xiaoxuetang]] (sob 正 e 征).
 
 * Ossos oraculares, 正 (grupo 何組, c. 1200-1150 AEC): ![ossos oraculares](/chinese/pict/hist/征-111_3_0-wbg.png) — [[Zi Tools]] 111_3_0. O pé sob a cidade.
+* Ossos oraculares, 正 (Shang, grupo 子, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/正-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲193 合22336 子組.
+* Ossos oraculares, 征 (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/征-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 續1.3.2 合15515 賓組.
 * Bronze, 𨒌 (辶 + 正; início dos Zhou do Oeste, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/征-170_2_0-wbg.png) — [[Zi Tools]] 170_2_0.
+* Bronze, 征 (Zhou do Oeste, período médio, c. 950-850 AEC): ![bronze](/chinese/pict/hist/征-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 追簋 西周中期 集成4221.
 * Seda de Chu, 𨒌 (子彈庫, c. 300 AEC): ![seda de Chu](/chinese/pict/hist/征-151_0_0-wbg.png) — [[Zi Tools]] 151_0_0.
 * Estela de pedra Han, 征 (熹平石經, 175-183 EC): ![estela Han](/chinese/pict/hist/征-32_25-wbg.png) — [[Zi Tools]] 32_25.
 * Nenhuma forma com 戈 foi encontrada no [[Zi Tools]]. O [[CUHK Lexis]] não foi consultado (o site estava fora do ar em 2026-12-09).

@@ -59,7 +59,7 @@ def xxt_line(c, db, k):
     elif db == 'jinwen':
         m = re.search(r'(商|西周|春秋|戰國)\S*', l)
         s = m.group(0) if m else ''
-        d = cp.BRONZE['商'] if s.startswith('商') else cp.BRONZE.get(s, s)
+        d = cp.BRONZE['商'] if re.fullmatch(r'商(代)?(晚期)?', s) else cp.BRONZE.get(s, s)
         d = d or 'Shang ou Zhou'
     else:
         tab = cp.CHU if db == 'chuwenzi' else cp.QIN

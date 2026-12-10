@@ -34,17 +34,23 @@ No [[Hex34L4]] (藩決不羸, "a cerca se abre, (o carneiro) não fica preso"), 
 * Xangai e Fuyang não têm esta linha.
 
 ### Formas antigas
-Imagens do [[Zi Tools]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
 
 * 块:
     * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/块-1141_2_0-wbg.png) — [[Zi Tools]] 1141_2_0. O [[Zi Tools]] não diz por qual palavra ele está ali (não verificado).
+    * Escrita de Chu (郭店, túmulo de c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/块-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.太.7.
 * 夬:
+    * Ossos oraculares (Shang): ![ossos oraculares](/chinese/pict/hist/夬-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 前4.1.2 合21367.
     * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/夬-277_6_0-wbg.png) — [[Zi Tools]] 277_6_0.
+    * Escrita de Chu (仰天湖, túmulo do séc. IV AEC): ![escrita de Chu](/chinese/pict/hist/夬-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 仰25.10.
     * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/夬-80_0_0-wbg.png) — [[Zi Tools]] 80_0_0.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/夬-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.雜27.
     * Tiras de bambu de Han (張家山, túmulo de c. 186 AEC): ![tiras de Han](/chinese/pict/hist/夬-80_7_0-wbg.png) — [[Zi Tools]] 80_7_0.
 * 決:
     * Tiras de bambu de Chu (上博): ![tiras de Chu](/chinese/pict/hist/決-944_2_0-wbg.png) — [[Zi Tools]] 944_2_0.
+    * Escrita de Chu (上博, c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/決-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 上(2).容.24-25.
     * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/決-320_7_0-wbg.png) — [[Zi Tools]] 320_7_0.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/決-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.雜6.
 
 ### Na literatura
 * [[Zhang Zhenglang]], 《六十四卦》校勘記 (notas sobre o [[Hex34]]; p.77 do livro; escrita à mão): não comenta o 块.

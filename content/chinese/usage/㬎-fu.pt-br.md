@@ -24,11 +24,12 @@ Desenho à mão do editor (à esquerda) e foto (à direita) da tira 32 (・九�
 * O [[Shuowen Jiezi]] explica 顯 como "o enfeite brilhante da cabeça" (頭明飾也), de 頁, com o som de 㬎. A entrada de 㬎 diz: "muitas coisas miúdas; de 日, ver os fios ao sol; o 古文 usa-o por 顯" (「衆微杪也。从日中視絲。古文以爲顯字。」), e continua: "ou: o aspecto de muitas bocas; lê-se como 唫; ou é 繭, os pequenos casulos que há no meio da seda bruta" (或曰衆口皃。讀若唫唫。或以爲繭；繭者，絮中往往有小繭也). Conferido no 說文 do Wikisource (卷7, e a edição 四部叢刊).
 
 ### Formas antigas
-Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não foi consultado (estava fora do ar em 2026-12-09).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. O [[CUHK Lexis]] não foi consultado (estava fora do ar em 2026-12-09).
 
 * 㬎:
-    * Pactos de 侯馬 (晉, c. 500 AEC), classificado em 顯: ![pactos de Houma](/chinese/pict/hist/㬎-468_1_1-wbg.png) — [[Zi Tools]] 468_1_1.
     * Bronze, Estados Combatentes final (c. 300-221 AEC): ![bronze](/chinese/pict/hist/㬎-856_5_0-wbg.png) — [[Zi Tools]] 856_5_0.
+    * Pactos de 侯馬 (晉, c. 500 AEC), classificado em 顯: ![pactos de Houma](/chinese/pict/hist/㬎-468_1_1-wbg.png) — [[Zi Tools]] 468_1_1.
+    * Escrita de Chu (天星觀, túmulo do séc. IV AEC): ![escrita de Chu](/chinese/pict/hist/㬎-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 天策.
 * Nos bronzes do Zhou do Oeste, a fórmula 丕顯 ("grandemente ilustre") é muito comum. Se ela se escreve com ou sem 頁 não foi conferido.
 
 ## Interpretações
