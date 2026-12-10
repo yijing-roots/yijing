@@ -1536,3 +1536,90 @@ c: {一曰五色亂目，使目不明 @莊 天地}: as cinco maneiras de perder 
 a: {南有嘉魚，烝然罩罩 @詩 小雅 南有嘉魚}: "no sul há bons peixes (嘉魚), pegos aos montes nas cestas"; {君子有酒，嘉賓式燕以樂 @詩 小雅 南有嘉魚}: "o senhor tem vinho; os bons hóspedes (嘉賓) festejam com alegria"; {令終有俶，公尸嘉告 @詩 大雅 既醉}: "o representante do morto anuncia o bom (嘉) presságio".
 b: {皇天嘉之，祚以天下 @國 周語下}: sobre 禹: "o augusto céu o aprovou (嘉) e lhe deu o mundo".
 c: {嘉爵速飲，後爵乃從 @書 耆夜}: no brinde de 耆夜 (tiras de 清華, c. 305 AEC): "bebei depressa a boa taça (嘉爵), a seguinte virá depois"; {歌《南有嘉魚》，笙《崇丘》 @儀 燕禮}: no rito do banquete, "canta-se 南有嘉魚 e toca-se no 笙 o 崇丘".
+## 腓
+a: {牛羊腓字之 @詩 大雅 生民}: o menino 后稷, abandonado no beco, é "abrigado e amamentado pelos bois e carneiros" (腓 lido "abrigar", de memória); {百卉具腓 @詩 小雅 四月}: no outono frio, "todas as plantas murcham" (腓 lido "murchar", de memória).
+c: {腓无胈，脛无毛 @莊 天下}: 禹 trabalhou tanto abrindo os rios que "a barriga da perna ficou sem carne (胈), a canela sem pelos"; {腓大於股，難以趣走 @韓 揚權}: "se a barriga da perna for maior que a coxa, é difícil correr".
+
+## 輔
+a: {其車既載，乃棄爾輔 @詩 小雅 正月}: "o carro já está carregado, e tu jogas fora os teus 輔" (as varas que seguram a carga; veja o [[CUHK Lexis]], acima).
+b: {輔車相依，脣亡齒寒 @左 僖公 5}: o provérbio que o ministro 宮之奇 lembra ao duque de 虞, para que não deixe o exército de 晉 passar para atacar o vizinho 虢: "o 輔 e o 車 dependem um do outro; perdidos os lábios, os dentes passam frio" (de memória, a nota de 杜預: 輔 é o osso da bochecha, 車 o maxilar que leva os dentes); {以夾輔周室 @左 僖公 4}: "para amparar dos dois lados (夾輔) a casa de Zhou".
+c: {輔之翼之 @孟 滕文公上}: "ajudá-los, dar-lhes asas" (as palavras do sábio 堯 sobre o povo).
+
+## 頰
+c: {麻朝相頰 @呂 卷二十}: entre os bons avaliadores de cavalos de antigamente, "麻朝 olhava as bochechas" (outros olhavam a boca e os dentes, os olhos, o peito…).
+d: {曼頰皓齒 @淮 脩務訓}: "as bochechas delicadas e os dentes brancos" das belas 西施 e 陽文, que não precisam de pó nem de perfume.
+
+## 舌
+a: {出納王命，王之喉舌 @詩 大雅 烝民}: o ministro 仲山甫 "recebe e transmite as ordens do rei: é a garganta e a língua do rei"; {莫捫朕舌，言不可逝矣 @詩 大雅 抑}: "ninguém segura a minha língua; (mas) a palavra dita não pode ser retirada"; {維南有箕，載翕其舌 @詩 小雅 大東}: "ao sul está a constelação 箕 (a Peneira), que recolhe a língua" (a forma das estrelas; a Peneira que não peneira).
+b: {而使舌人體委與之 @國 周語中}: os povos de fora, que trazem tributo, ficam do lado de fora da porta, "e se manda o 舌人 (o intérprete, 'o homem-língua') entregar-lhes" as carnes (體).
+c: {反舌無聲 @呂 卷五}: no quinto mês, "o 反舌 (um pássaro, 'a língua virada', que imita outros cantos) fica em silêncio".
+
+## 背
+a: {黃耇台背，以引以翼 @詩 大雅 行葦}: "os velhos de cabelo amarelado e costas de 台 (manchadas, como o peixe 鮐; veja o [[Erya]], acima), que são conduzidos e amparados" (o banquete dos anciãos).
+b: {焉得諼草？言樹之背 @詩 國風 伯兮}: a mulher cujo marido foi para a guerra: "onde achar a erva do esquecimento? Vou plantá-la atrás (da casa)" (de memória, os comentadores leem 背 como 北堂, a sala do lado norte); {背盟不祥 @左 成公 1}: "romper um juramento (virar-lhe as costas) traz desgraça".
+c: {睟然見於面、盎於背 @孟 盡心上}: a bondade do homem nobre "aparece clara no rosto, e cheia nas costas".
+
+## 腹
+a: {顧我、復我、出入腹我 @詩 小雅 蓼莪}: o filho que chora os pais: "olhavam por mim, voltavam para mim, entrando e saindo me levavam junto ao ventre (腹)".
+b: {赳赳武夫，公侯腹心 @詩 國風 兔罝}: "o guerreiro valente, barriga e coração do senhor" (o homem de confiança); {今予其敷心腹腎腸 @書 盤庚下}: o rei 盤庚 ao povo: "agora abro o coração, a barriga, os rins e as tripas" (digo tudo o que penso).
+c: {量腹而食，度身而衣 @墨 魯問}: "comer medindo a barriga, vestir medindo o corpo" (só o necessário).
+
+## 鼻
+c: {鼻之於臭也 @孟 盡心下}: os sentidos: "a boca para os sabores, os olhos para as cores, os ouvidos para os sons, o nariz para os cheiros"; {郢人堊漫其鼻端若蠅翼，使匠石斲之 @莊 徐無鬼}: "o homem de 郢 sujava a ponta do nariz com um pouco de cal, fino como a asa de uma mosca, e mandava o carpinteiro 石 tirá-lo com o machado" (e o machado tirava a cal sem ferir o nariz: 莊子 conta isso no túmulo do amigo 惠子, porque perdeu com quem falar).
+d: {若指之桑條以貫其鼻 @淮 主術訓}: com um ramo de amoreira passado pelo nariz, "uma criança pequena leva o boi pelos quatro mares": porque segue a natureza dele.
+
+## 牝
+b: {秉心塞淵，騋牝三千 @詩 國風 定之方中}: o duque que reconstruiu o país: "o seu coração é firme e fundo, e ele tem três mil éguas altas".
+c: {有父母而無牝牡者與 @荀 賦篇}: a adivinha do bicho-da-seda: "tem pai e mãe, mas não é fêmea nem macho?".
+d: {牝而驪 @淮 道應訓}: o avaliador de cavalos 九方皋 diz que achou "um macho amarelo"; vão buscá-lo, e é "uma fêmea negra". 伯樂 explica ao duque que ele olha o que importa no cavalo e esquece a cor e o sexo (牝牡) — e o cavalo era de fato excelente.
+
+## 羝
+a: {取蕭祭脂，取羝以軷 @詩 大雅 生民}: o sacrifício da colheita: "tomam a artemísia e a gordura, tomam um carneiro para o sacrifício 軷" (de memória, 軷 é o sacrifício aos caminhos).
+d: {使牧羝，羝乳乃得歸 @漢 卷54}: os Xiongnu mandam 蘇武 para o mar do Norte, "para pastorear carneiros machos: quando os machos derem leite, poderá voltar" (isto é, nunca).
+
+## 隼
+a: {鴥彼飛隼，載飛載止 @詩 小雅 沔水}: "rápido, o falcão voa: ora voa, ora pousa"; {鴥彼飛隼，其飛戾天，亦集爰止 @詩 小雅 采芑}: "rápido, o falcão voa, chega ao céu, e também desce e pousa".
+b: {有隼集于陳侯之庭而死，楛矢貫之 @國 魯語下}: "um falcão caiu morto no pátio do senhor de 陳, atravessado por uma flecha de 楛 (com ponta de pedra)"; o senhor manda perguntar a 孔子, que reconhece a flecha do povo 肅慎, do nordeste distante: "o falcão veio de longe".
+c: {鳥隼為旟 @周禮 春官宗伯}: os estandartes: "o do pássaro e do falcão se chama 旟".
+
+## 桑
+a: {維桑與梓，必恭敬止 @詩 小雅 小弁}: "a amoreira e a catalpa (que os pais plantaram), é preciso respeitá-las".
+b: {桑之未落，其葉沃若。于嗟鳩兮，無食桑葚 @詩 國風 氓}: "antes de a amoreira perder as folhas, elas são viçosas. Ah, pombas, não comam as amoras" (a moça que se arrepende de ter se entregado; no mesmo poema, ela consultou o casco e as varetas, 爾卜爾筮).
+c: {五畝之宅，樹之以桑，五十者可以衣帛矣 @孟 梁惠王上}: "uma casa de cinco 畝, com amoreiras plantadas: aos cinquenta anos, as pessoas poderão vestir seda".
+
+## 杞
+a: {陟彼北山，言采其杞 @詩 小雅 北山}: "subo a montanha do norte, colho o 杞" (o oficial que, a serviço do rei, não pode cuidar dos pais); {翩翩者鵻，載飛載止，集于苞杞 @詩 小雅 四牡}: "a pomba voa batendo as asas, ora voa, ora pousa, e pousa na moita de 杞".
+b: {夏禮，吾能言之，杞不足徵也 @論 八佾}: 孔子: "os ritos dos Xia, eu posso falar deles, mas 杞 (o país dos descendentes dos Xia) não dá provas suficientes".
+
+## 瓜
+a: {麻麥幪幪，瓜瓞唪唪 @詩 大雅 生民}: as plantações de 后稷: "o cânhamo e o trigo espessos, os melões grandes e pequenos fartos"; {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo há uma cabana, na beira dos campos há melões".
+b: {七月食瓜，八月斷壺 @詩 國風 七月}: "no sétimo mês, comemos os melões; no oitavo, cortamos as cabaças"; {瓜時而往 @左 莊公 8}: os dois oficiais mandados guardar a fronteira "partem no tempo dos melões", com a promessa de serem trocados no tempo dos melões do ano seguinte; {吾豈匏瓜也哉？焉能繫而不食 @論 陽貨}: 孔子: "por acaso sou uma cabaça? Como posso ficar pendurado sem ser comido?".
+
+## 冰
+a: {戰戰兢兢，如履薄冰 @詩 小雅 小宛}: "tremendo, com cuidado, como quem pisa gelo fino"; {誕寘之寒冰，鳥覆翼之 @詩 大雅 生民}: o menino 后稷 é deixado "sobre o gelo frio, e um pássaro o cobre com as asas".
+b: {二之日鑿冰沖沖，三之日納于凌陰 @詩 國風 七月}: "no segundo mês, corta-se o gelo, 'chong chong'; no terceiro, guarda-se na casa de gelo"; {古者日在北陸．而藏冰 @左 昭公 4}: "antigamente, quando o sol estava no 北陸 (no inverno), guardava-se o gelo" (e se tirava na primavera, para os sacrifícios; veja o [[弧]] que afasta as desgraças nesse rito); {士如歸妻，迨冰未泮 @詩 國風 匏有苦葉}: "se o rapaz quer levar a esposa para casa, que seja antes de o gelo derreter".
+
+## 霜
+a: {正月繁霜，我心憂傷 @詩 小雅 正月}: "no mês 正, geada abundante (fora do tempo): o meu coração se aflige".
+b: {糾糾葛屨，可以履霜 @詩 國風 葛屨}: "sandálias trançadas de 葛: servem para pisar a geada?" (as palavras 履霜 do [[Hex02L1]]); {九月肅霜，十月滌場 @詩 國風 七月}: "no nono mês, a geada fria; no décimo, varre-se a eira"; {蒹葭蒼蒼，白露為霜 @詩 國風 蒹葭}: "os juncos verde-escuros; o orvalho branco virou geada".
+c: {天寒旣至，霜雪旣降，吾是以知松柏之茂也 @莊 讓王}: "quando chega o frio e caem a geada e a neve, é que vejo como o pinheiro e o cipreste são viçosos".
+
+## 貝
+a: {萋兮斐兮，成是貝錦 @詩 小雅 巷伯}: "colorido, enfeitado, faz-se este brocado de conchas" (o caluniador que tece as suas mentiras como um tecido com desenho de conchas); {胤之舞衣，大貝、鼖鼓，在西房 @書 顧命}: nos funerais do rei 成, os tesouros expostos: "as roupas de dança de 胤, a grande concha, o grande tambor, na sala do oeste".
+b: {兹予有亂政同位，具乃貝玉 @書 盤庚中}: o rei 盤庚: "tenho ministros no governo que só juntam as suas conchas e o seu jade"; {公徒三萬，貝冑朱綅 @詩 魯頌 閟宮}: "os soldados do duque, trinta mil, capacetes de conchas com fios vermelhos".
+c: {主人在扱米，實於右，三，實一貝 @儀 士喪禮}: no funeral, o filho põe arroz na boca do morto, do lado direito, três vezes, "e põe uma concha".
+
+## 帛
+b: {衛文公大布之衣、大帛之冠 @左 閔公 2}: o duque 文 de 衛, que reconstruiu o país, "vestia roupa de pano grosso e um gorro de seda simples"; {子女玉帛，則君有之 @左 僖公 23}: 重耳 ao rei de 楚: "mulheres, jade e seda, Vossa Alteza já tem".
+c: {主人酬賔，束帛、儷皮 @儀 士冠禮}: no rito do gorro (a maioridade), "o anfitrião retribui ao convidado com um feixe de seda e um par de peles de cervo"; {書於竹帛，鏤之金石 @墨 天志中}: "escrever no bambu e na seda, gravar no bronze e na pedra" (para que as gerações seguintes saibam).
+
+## 輹
+b: {車說其輹，火焚其旗，不利行師 @左 僖公 15}: na consulta sobre o casamento de 伯姬, o adivinho 史蘇 diz: "o carro solta o seu 輹, o fogo queima a sua bandeira: não é favorável mover o exército" (e anuncia uma derrota em 宗丘).
+
+## 棟
+b: {不厚其棟，不能任重。重莫如國，棟莫如德 @國 魯語上}: "quem não tem a cumeeira grossa não aguenta o peso. Nada pesa como um país, e não há cumeeira como a virtude"; {棟折榱崩，僑將厭焉 @左 襄公 31}: 子產 ao ministro 子皮: "(o senhor é a cumeeira do país de 鄭;) se a cumeeira quebra e os caibros caem, eu também ficarei esmagado".
+d: {上棟下宇，以蔽風雨 @淮 氾論訓}: os sábios "fizeram as casas com a cumeeira em cima e o beiral embaixo, para se proteger do vento e da chuva" (as palavras do 繫辭).
+
+## 囊
+a: {迺裹餱糧，于橐于囊 @詩 大雅 公劉}: o antepassado 公劉, ao partir com o seu povo: "embrulhou as provisões secas, nos sacos pequenos e nos grandes".
+c: {然而巨盜至，則負匱揭篋擔囊而趨，唯恐縢扃鐍之不固也 @莊 胠篋}: as pessoas amarram bem os baús e os sacos contra os ladrõezinhos; "mas quando chega o grande ladrão, ele leva nas costas os baús, as caixas e os sacos, e sai correndo, com medo apenas de que as cordas e as trancas não estejam bem firmes".
