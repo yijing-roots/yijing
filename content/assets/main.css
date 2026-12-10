@@ -1120,3 +1120,23 @@ ul.entries .count {
 ul.page-list a {
   text-decoration-color: var(--half-color);
 }
+
+/* ideographic description characters (⿰, ⿱…): drawn as dashed boxes by the font; muted, so the parts
+ * they arrange stand out (the tooltip says how the parts are placed) */
+.zh-ids {
+  color: var(--muted);
+  cursor: help;
+}
+
+/* a character the font lacks, drawn as its image, in the big heading of its page */
+img.dict-glyph {
+  display: inline-block;
+  height: 0.9em;
+  width: auto;
+}
+
+img.dict-glyph[src*="-wbg"], img.title-glyph[src*="-wbg"] {
+  filter: invert(1) brightness(2.5);
+  mix-blend-mode: lighten;
+  opacity: 0.9;
+}

@@ -1,5 +1,5 @@
 use crate::model::{BasePage, Language, MultiLang};
-use std::{collections::HashMap, path::{Path, PathBuf}};
+use std::{collections::{HashMap, HashSet}, path::{Path, PathBuf}};
 
 #[derive(Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub enum DBStage
@@ -19,6 +19,17 @@ pub struct DB
 {
   stage: DBStage,
   pages: HashMap<String, PageOrRef>,
+  /** the characters our Chinese font draws (None: assume all) */
+  font_chars: Option<HashSet<char>>,
+}
+
+/** the usage-page suffixes, in the order we look for an image of a character */
+const USAGE_SUFFIXES: &[&str] = &["mw", "sh", "fu", "tsi", "xp", "dh", "wj", "ma"];
+
+/** escapes text for html */
+fn esc(s: &str) -> String
+{
+  s.replace('&', "&amp;").replace('<', "&lt;").replace('>', "&gt;").replace('"', "&quot;")
 }
 
 impl DB
@@ -28,7 +39,63 @@ impl DB
     Self {
       stage: DBStage::PopulatingPages,
       pages: HashMap::new(),
+      font_chars: None,
     }
+  }
+
+  /** reads the characters a font (ttf/otf) covers; characters outside it are drawn with images */
+  pub fn load_font_chars(&mut self, path: &Path) -> anyhow::Result<()>
+  {
+    use fontcull_skrifa::{FontRef, MetadataProvider};
+    let data = std::fs::read(path)?;
+    let font = FontRef::new(&data).map_err(|e| anyhow::anyhow!("{:?}", e))?;
+    let set: HashSet<char> = font.charmap().mappings().filter_map(|(cp, _)| char::from_u32(cp)).collect();
+    self.font_chars = Some(set);
+    Ok(())
+  }
+
+  /** whether the Chinese font draws this character */
+  pub fn covers(&self, c: char) -> bool
+  {
+    self.font_chars.as_ref().map_or(true, |s| s.contains(&c))
+  }
+
+  /** an image for a character: its own page's inline_img, else the one of a usage page (X-mw, X-sh…) */
+  pub fn glyph_image(&self, c: char) -> Option<(&str, &BasePage)>
+  {
+    let name = c.to_string();
+    if let Some(PageOrRef::Page(p)) = self.pages.get(&name)
+    {
+      if let Some(img) = &p.inline_img { return Some((img.as_str(), p)); }
+    }
+    for suf in USAGE_SUFFIXES
+    {
+      if let Some(PageOrRef::Page(p)) = self.pages.get(&format!("{}-{}", name, suf))
+      {
+        if let Some(img) = &p.inline_img { return Some((img.as_str(), p)); }
+      }
+    }
+    None
+  }
+
+  /** text as html, with the characters the font lacks drawn as their image (when we have one) */
+  pub fn text_with_glyphs(&self, text: &str, chars: &mut HashSet<char>) -> String
+  {
+    let mut out = String::new();
+    for c in text.chars()
+    {
+      if !self.covers(c)
+      {
+        if let Some((img, _)) = self.glyph_image(c)
+        {
+          out.push_str(&format!("<img class=\"inline-img\" src=\"{}\" alt=\"{}\" />", esc(img), c));
+          continue;
+        }
+      }
+      chars.insert(c);
+      out.push_str(&esc(&c.to_string()));
+    }
+    out
   }
 
   pub fn on_populated_pages(&mut self)

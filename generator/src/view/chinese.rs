@@ -3,15 +3,20 @@ use maud::{Markup, PreEscaped, html};
 use crate::{ctx::Ctx, db::DB, model::ChinesePage};
 
 
-pub fn body(ctx: &Ctx, _db: &DB, page: &ChinesePage, name: &str, html_body: String) -> Markup
+pub fn body(ctx: &mut Ctx, db: &DB, page: &ChinesePage, name: &str, html_body: String) -> Markup
 {
   html!
   {
     header.dict-head {
-      h1.dict lang="zh-Hant" { (name) }
+      h1.dict lang="zh-Hant" {
+        // a character the font lacks: its image, as large as the heading
+        @let missing = name.chars().next().filter(|c| name.chars().count() == 1 && !db.covers(*c));
+        @let img = missing.and_then(|c| page.base.inline_img.as_deref().or_else(|| db.glyph_image(c).map(|(i, _)| i)));
+        @if let Some(img) = img { img.dict-glyph src=(img) alt=""; } @else { (name) }
+      }
       p.dict-meta {
         @if let Some(pinyin) = &page.base.pinyin { span.pinyin { (pinyin) } }
-        span.dict-title { (page.base.title.get(ctx.t.lang).unwrap()) }
+        span.dict-title { (PreEscaped(db.text_with_glyphs(page.base.title.get(ctx.t.lang).unwrap(), &mut ctx.all_chars))) }
       }
     }
     (PreEscaped(html_body))

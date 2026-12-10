@@ -10,6 +10,27 @@ fn attr(s: &str) -> String
   s.replace('&', "&amp;").replace('"', "&quot;").replace('<', "&lt;").replace('>', "&gt;")
 }
 
+/** what an ideographic description character says about the placement of the parts */
+fn ids_description(c: char, lang: crate::model::Language) -> Option<&'static str>
+{
+  let pt = matches!(lang, crate::model::Language::PtBr);
+  Some(match c {
+    '⿰' => if pt { "descrição: à esquerda | à direita" } else { "description: left | right" },
+    '⿱' => if pt { "descrição: em cima / embaixo" } else { "description: above / below" },
+    '⿲' => if pt { "descrição: esquerda | meio | direita" } else { "description: left | middle | right" },
+    '⿳' => if pt { "descrição: em cima / no meio / embaixo" } else { "description: top / middle / bottom" },
+    '⿴' => if pt { "descrição: o primeiro rodeia o segundo" } else { "description: the first surrounds the second" },
+    '⿵' => if pt { "descrição: o primeiro rodeia o segundo por cima" } else { "description: the first surrounds the second from above" },
+    '⿶' => if pt { "descrição: o primeiro rodeia o segundo por baixo" } else { "description: the first surrounds the second from below" },
+    '⿷' => if pt { "descrição: o primeiro rodeia o segundo pela esquerda" } else { "description: the first surrounds the second from the left" },
+    '⿸' => if pt { "descrição: o primeiro cobre o segundo pelo alto e pela esquerda" } else { "description: the first covers the second from the top left" },
+    '⿹' => if pt { "descrição: o primeiro cobre o segundo pelo alto e pela direita" } else { "description: the first covers the second from the top right" },
+    '⿺' => if pt { "descrição: o primeiro cobre o segundo por baixo e pela esquerda" } else { "description: the first covers the second from the bottom left" },
+    '⿻' => if pt { "descrição: as duas partes se sobrepõem" } else { "description: the two parts overlap" },
+    _ => return None,
+  })
+}
+
 pub struct MarkdownMapper<'a>
 {
   deque: VecDeque<Event<'a>>,
@@ -225,8 +246,11 @@ impl<'a> MarkdownMapper<'a>
           {
             Some(PageOrRef::Page(page)) => {
 
+              // a character the font lacks: its page's image, or the one of a usage page (X-mw, X-sh…)
+              let img = page.inline_img.as_deref()
+                .or_else(|| if self.transformer.db.covers(chr) { None } else { self.transformer.db.glyph_image(chr).map(|(i, _)| i) });
               let (mut name, after) =
-                if let Some(inline_img) = &page.inline_img {
+                if let Some(inline_img) = img {
                   (format!("<img class=\"inline-img\" src=\"{}\" alt=\"\" />", inline_img), html! { span.hidden-text { (char_string.to_owned()) }})
                 } else {
                   (char_string.to_owned(), PreEscaped(String::new()))
@@ -251,7 +275,19 @@ impl<'a> MarkdownMapper<'a>
               self.deque.push_back(Event::InlineHtml(CowStr::Boxed(content.into_boxed_str())))
             }
             _ => {
-              self.deque.push_back(Event::InlineHtml(CowStr::Boxed(format!("<span lang=\"zh-Hant\" class=\"zh-elt {}\">{}</span>", cls, char_string).into_boxed_str())))
+              let db = self.transformer.db;
+              let html = if let (false, Some((img, page))) = (db.covers(chr), db.glyph_image(chr)) {
+                // no page of its own and not in the font: the image of its usage page, linked to it
+                let title = page.title.get(self.transformer.lang).unwrap_or("");
+                format!("<a class=\"zh-elt zh-img {}\" lang=\"zh-Hant\" href=\"{}\" data-tooltip=\"{}\"><img class=\"inline-img\" src=\"{}\" alt=\"\" /><span class=\"hidden-text\">{}</span></a>",
+                  cls, absolute_adress_of_page(page, self.transformer.lang), attr(title), attr(img), char_string)
+              } else if let Some(desc) = ids_description(chr, self.transformer.lang) {
+                // an ideographic description character (⿰, ⿱…): says how the parts are placed
+                format!("<span lang=\"zh-Hant\" class=\"zh-elt zh-ids {}\" data-tooltip=\"{}\">{}</span>", cls, desc, char_string)
+              } else {
+                format!("<span lang=\"zh-Hant\" class=\"zh-elt {}\">{}</span>", cls, char_string)
+              };
+              self.deque.push_back(Event::InlineHtml(CowStr::Boxed(html.into_boxed_str())))
             }
           }
         }
@@ -355,7 +391,7 @@ impl<'a> MarkdownMapper<'a>
               self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img\" data-tooltip=\"{}\"><img class=\"inline-img\" src=\"{}\" alt=\"\" /></span>", attr(&title), img).into()));
             } else if let Some(text) = &page.inline_text {
               self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt\" data-tooltip=\"{}\">", attr(&title)).into()));
-              self.deque.push_back(Event::Text(text.as_str().into()));
+              self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
               self.deque.push_back(Event::InlineHtml("</span>".into()));
             } else if should_include_title {
               self.deque.push_back(Event::Text(title));
@@ -380,7 +416,7 @@ impl<'a> MarkdownMapper<'a>
             self.consume_until_tag(TagEnd::Link, true);
           } else if let Some(text) = &page.inline_text {
             self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt\" data-tooltip=\"{}\" href=\"{}\">", attr(&title), dest_url).into()));
-            self.deque.push_back(Event::Text(text.as_str().into()));
+            self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
             self.consume_until_tag(TagEnd::Link, true);
           } else if should_include_title {
             self.deque.push_back(ev);

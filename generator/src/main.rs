@@ -22,6 +22,11 @@ use notify::Watcher;
 fn build_db() -> anyhow::Result<DB>
 {
   let mut db = DB::new();
+  // the characters our Chinese font lacks are drawn with their images (see DB::glyph_image)
+  if let Err(e) = db.load_font_chars(Path::new("../content/assets/LXGWWenKaiMonoTC-Regular.ttf"))
+  {
+    println!("Error: could not read the font's characters: {}", e);
+  }
   let matter = Matter::<YAML>::new();
   for entry in walkdir::WalkDir::new("../content").into_iter().filter_map(|e| e.ok())
   {
@@ -92,6 +97,8 @@ fn build_site(db: &DB) -> anyhow::Result<()>
         {
           let mut path = entry.path().to_path_buf();
           println!("building path {:?} for lang {} title {}", path, lang, title);
+          // the title is shown too (h1, tooltips, lists): keep its characters in the stripped font
+          ctx.all_chars.extend(title.chars());
           path.set_extension(format!("{}.md", lang.as_str()));
           if !fs::exists(&path)?
           {
@@ -121,7 +128,7 @@ fn build_site(db: &DB) -> anyhow::Result<()>
               name.set_extension("");
             }
 
-            (chinese::body(&ctx, db, &meta, name.file_name().unwrap().to_str().unwrap(), html_body), "dict")
+            (chinese::body(&mut ctx, db, &meta, name.file_name().unwrap().to_str().unwrap(), html_body), "dict")
           } else {
             // Type-safe metadata
             let mut transformer = Transformer::new(db, lang, &raw, entry.path().to_str().unwrap().to_owned(), parsed.orig.len() - parsed.content.len());
@@ -130,7 +137,7 @@ fn build_site(db: &DB) -> anyhow::Result<()>
             let body = if html_body.contains("<h1") { html_body } else {
               format!("{}{}", maud::html! {
                 @if let Some(img) = &page.inline_img { img.title-glyph src=(img) alt=""; }
-                h1.page-title { (title) }
+                h1.page-title { (PreEscaped(db.text_with_glyphs(title, &mut ctx.all_chars))) }
               }.into_string(), html_body)
             };
             (PreEscaped(body), "wiki")
