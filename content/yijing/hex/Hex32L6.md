@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       上六：振恆，凶。
-    mw: 尚六夐恆兇
+    mw: 尚六[[夐-mw]]恆兇
     sh: 上六㪫[[𠄨-sh]]貞凶[[sh-outer-black]]
 variants:
   - s: jj

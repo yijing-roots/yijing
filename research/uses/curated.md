@@ -16,7 +16,7 @@
 ## 丈
 b: {巡丈城 @左 襄公 9}: "medir" (as muralhas, em 丈); {遇丈人 @論 微子}: o ancião (veja acima).
 c: {彼丈夫也，我丈夫也 @孟 滕文公上}: "um homem (adulto, feito)"; {見一丈人 @莊 天地}: o velho que rega a horta com um jarro e recusa a máquina de tirar água.
-d: {樹表高一丈 @淮 天文訓}: a medida, "um 丈" (dez 尺, cerca de 2,3 m nos Han; de memória).
+d: {樹表高一丈 @淮 天文訓}: a medida, "um 丈" (丈：十尺也, "dez 尺": [[Shuowen Jiezi]]; cerca de 2,3 m nos Han, pelo tamanho do 尺 Han: não conferido).
 
 ## 不
 a: {不顯成康 @詩 周頌 執競}: 不 = 丕, "grande, glorioso", como nos bronzes (também {有周不顯 @詩 大雅 文王}); {予惟小子，不敢替上帝命 @書 大誥}: "não".
@@ -89,7 +89,7 @@ c: {其僕曰 @孟 離婁下}: o cocheiro; {我罔爲臣僕 @書 微子}: "servo
 d: {命太僕及七騶 @淮 時則訓}: 太僕, o ministro dos cavalos e dos carros do rei.
 
 ## 信
-a: {有客信信 @詩 周頌 有客}: "passar mais uma noite" (o hóspede fica; 毛傳: 再宿曰信, de memória); {申伯信邁 @詩 大雅 崧高}: "de fato (partiu)".
+a: {有客信信 @詩 周頌 有客}: "passar mais uma noite" (o hóspede fica; 毛傳: 一宿曰宿，再宿曰信, "uma noite é 宿, duas noites é 信"; 毛詩正義, 卷十九); {申伯信邁 @詩 大雅 崧高}: "de fato (partiu)".
 b: {忠信，禮之器也 @左 昭公 2}: "lealdade e confiança"; {大無信也 @詩 國風 蝃蝀}: "não cumpre a palavra" (a moça que foge para casar).
 c: {未言而信 @莊 德充符}: "inspirar confiança" (sem falar).
 d: {雉見而信之 @淮 人間訓}: "acreditar, confiar" (o faisão que confia no chamariz).
@@ -110,7 +110,7 @@ b: {君其勿許 @左 僖公 7}: "que (o senhor) não aceite", conselho.
 c: {知其性，則知天矣 @孟 盡心上}: "a sua (natureza)".
 
 ## 冓
-b: {牆有茨，不可埽也，中冓之言，不可道也 @詩 國風 牆有茨}: "as palavras do 中冓 não se podem dizer". O 中冓 costuma ser lido como "o interior da casa, o quarto" (a leitura, de memória).
+b: {牆有茨，不可埽也，中冓之言，不可道也 @詩 國風 牆有茨}: "as palavras do 中冓 não se podem dizer". O 毛傳 diz 中冓，內冓也, "o 冓 de dentro", e o 鄭箋 explica: as palavras tramadas dentro do palácio (宮中所冓成…之語); o 韓詩, citado no [[Jingdian Shiwen]], lê 中冓 como "meia-noite" (中冓，中夜) (毛詩正義, 卷三). A leitura "o interior da casa, o quarto", comum hoje, não foi conferida.
 d: {不窺人閨門之私，聽聞中冓之言 @漢 卷47}: aqui 中冓 vem junto de 閨門之私, "o privado dos aposentos": um uso Han que apoia a leitura "o interior da casa".
 
 ## 利
@@ -127,8 +127,8 @@ d: {以察吉凶 @淮 時則訓}: a adivinhação com a tartaruga e as varetas.
 
 ## 匪
 a: {夙夜匪解，以事一人 @詩 大雅 烝民}: = 非, "não"; {下民之孽，匪降自天 @詩 小雅 十月之交}: "não (vem do céu)".
-b: {有匪君子 @詩 國風 淇奧}: = 斐, "elegante, brilhante" (毛傳, de memória); 匪來貿絲 e 匪斧不克 (acima): "não".
-c: {以待匪頒 @周禮 天官冢宰}: 匪頒, "as distribuições" (de bens aos oficiais; 鄭玄 lê 匪 como 分, "repartir": de memória).
+b: {有匪君子 @詩 國風 淇奧}: "elegante, ornado" (毛傳: 匪，文章貌, "a aparência de quem tem belos ornamentos"; o [[Jingdian Shiwen]] diz que outra cópia escreve 斐; 毛詩正義, 卷三); 匪來貿絲 e 匪斧不克 (acima): "não".
+c: {以待匪頒 @周禮 天官冢宰}: 匪頒, "as distribuições" (de bens aos oficiais: na nota de 鄭玄 ao 大宰 (匪頒之式), 鄭司農 diz 匪，分也, "匪 é repartir", e lê 頒 como 班, "dar a cada um"; e 鄭玄: 王所分賜羣臣也, "o que o rei reparte entre os oficiais"; 周禮注疏, 卷二).
 d: {我心匪石，不可轉也 @外傳 卷第1}: "não" (citando o Shijing, 柏舟); {蹇蹇帝臣，匪躬之故 @漢 卷100下}: 班固 retoma, sem citar, o 王臣蹇蹇，匪躬之故 de [[Hex39L2]]: "não por causa de si mesmo".
 
 ## 十
@@ -160,7 +160,7 @@ c: {又厚葬久喪 @墨 公孟}: 厚葬, "o enterro rico", que 墨子 condena.
 d: {賞賜甚厚 @史 卷85}: "generosos" (os presentes).
 
 ## 又
-a: {天命不又 @詩 小雅 小宛}: "o mandato do céu não vem de novo" (又 = 復; outros leem 佑, "ajudar"; de memória); {彼有旨酒，又有嘉殽 @詩 小雅 正月}: "e também".
+a: {天命不又 @詩 小雅 小宛}: "o mandato do céu não vem de novo" (毛傳: 又，復也, 又 = 復, "de novo"; 毛詩正義, 卷十二; a leitura 佑, "ajudar", não foi conferida); {彼有旨酒，又有嘉殽 @詩 小雅 正月}: "e também".
 b: {又何求 @左 定公 5}: "e ainda (o que mais pedir?)".
 c: {我得天下而不義，不爲也，又況於楚國乎 @墨 魯問}: 又況, "quanto mais".
 
@@ -186,7 +186,7 @@ c: {爲之而屋壞 @韓 外儲說左上}: "a casa caiu".
 d: {敗壞城郭 @淮 時則訓}: "derrubar (as muralhas)", a água das cheias.
 
 ## 夙
-a: {載震載夙，載生載育 @詩 大雅 生民}: na gravidez de 姜嫄, a mãe de 后稷; 毛傳 lê 夙 como 肅, "recolher-se, guardar-se" (de memória).
+a: {載震載夙，載生載育 @詩 大雅 生民}: na gravidez de 姜嫄, a mãe de 后稷; o 毛傳 lê 夙 como 早, "cedo"; o 鄭箋 diz 夙之言肅也, 夙 = 肅, "recolher-se": grávida, ela se guardava (肅戒不復御) (毛詩正義, 卷十七).
 c: {夜寢夙興 @墨 尚賢中}: "levantar cedo" (o bom oficial).
 d: {湯夙興夜寐 @淮 脩務訓}: a mesma expressão do Shijing.
 
@@ -293,7 +293,7 @@ c: {求則得之，舍則失之 @孟 告子上}: o par 得/失, "obter/perder" (
 d: {處其位，得其宜 @淮 泰族訓}: "achar o que lhe convém".
 
 ## 復
-a: {古公亶父，陶復陶穴 @詩 大雅 緜}: 復 = 𥨍, "o abrigo cavado na terra", segundo uma leitura antiga (de memória), um sentido que se perdeu; {顧我、復我 @詩 小雅 蓼莪}: "voltar-se para mim, cuidar de mim" (os pais); {朕復子明辟 @書 洛誥}: "devolvo a ti, meu senhor, o governo" (o duque de Zhou ao rei 成); {爾不我畜，言歸斯復 @詩 小雅 我行其野}: "voltar" (para a minha terra).
+a: {古公亶父，陶復陶穴 @詩 大雅 緜}: o [[Shuowen Jiezi]] cita o verso com 𥨍, 地室也, "a casa debaixo da terra"; o 毛傳 diz 陶其土而復之, e o 鄭箋 explica 復者，復於土上，鑿地曰穴, "o 復 se faz sobre o chão; cavar a terra é 穴" (毛詩正義, 卷十六): um abrigo de terra amontoada, um sentido que se perdeu; {顧我、復我 @詩 小雅 蓼莪}: "voltar-se para mim, cuidar de mim" (os pais); {朕復子明辟 @書 洛誥}: "devolvo a ti, meu senhor, o governo" (o duque de Zhou ao rei 成); {爾不我畜，言歸斯復 @詩 小雅 我行其野}: "voltar" (para a minha terra).
 b: {鴻飛遵陸，公歸不復 @詩 國風 九罭}: "o ganso voa pela terra firme; o duque parte e não volta"; {復命 @左 成公 9}: "voltar para relatar a missão"; {使復其所 @左 僖公 6}: "devolver ao seu lugar".
 c: {大夫之驕我者，吾不復見 @荀 大略篇}: "não (ver) de novo".
 d: {弊而復新 @淮 俶真訓}: "gasto, e de novo novo": o retorno.
@@ -371,7 +371,7 @@ c: {故禮煩則不莊 @呂 卷十九}: "o rito complicado demais perde a gravid
 d: {煩擾之教 @淮 道應訓}: "um ensino que perturba".
 
 ## 班
-b: {王耕一墢，班三之 @國 周語上}: "o rei abre um sulco, e os oficiais, em ordem, três vezes mais"; {班爵同 @左 襄公 26}: 班爵, "a ordem dos postos" (também 國語, 魯語上); {辰嬴賤，班在九人 @左 文公 6}: "estava na nona posição"; {邢伯告中行伯曰：有班馬之聲 @左 襄公 18}: "ouve-se o som de cavalos que se separam" (o exército de 齊 fugia de noite; 杜預 lê 班 como 別, "separar": de memória): compare o 乘馬班如 de [[Hex03L2]].
+b: {王耕一墢，班三之 @國 周語上}: "o rei abre um sulco, e os oficiais, em ordem, três vezes mais"; {班爵同 @左 襄公 26}: 班爵, "a ordem dos postos" (também 國語, 魯語上); {辰嬴賤，班在九人 @左 文公 6}: "estava na nona posição"; {邢伯告中行伯曰：有班馬之聲 @左 襄公 18}: "ouve-se o som de cavalos que se separam" (o exército de 齊 fugia de noite; 杜預: 夜遁，馬不相見，故鳴。班，別也, "fugindo de noite, os cavalos não se veem e relincham; 班 é separar"; 春秋左傳正義, 卷33): compare o 乘馬班如 de [[Hex03L2]].
 c: {班瑞于群后 @書 舜典}: "distribuiu as tábuas de jade aos senhores" (舜典, a segunda metade do 堯典); {游牝別其群，則縶騰駒，班馬正 @呂 卷五}: "separar (os cavalos)" na época da cria.
 
 ## 疾
@@ -1105,7 +1105,7 @@ c: {膚祭三，取諸左膉上 @儀 士虞禮}: no rito do enterro, a oferenda:
 ## 臀
 b: {其母夢神規其臀以墨 @國 周語下}: "a mãe sonhou que um deus lhe desenhava com tinta (um sinal) nas nádegas" (o duque 黑臀 de 晉); {晉侯黑臀卒于扈 @左 宣公 9}: a morte do duque 黑臀.
 c: {其臀一寸，其實一豆 @周禮 冬官考工記}: o 臀, "o fundo" de um vaso (a medida de capacidade).
-d: {易曰：臀無膚，其行趑趄 @新序 雜事}: o [[Hex43L4]] citado; {當笞者笞臀 @漢 卷23}: "os condenados à vara apanham nas nádegas".
+d: {易曰：臀無膚，其行趑趄 @新序 雜事}: o [[Hex43L4]] citado.
 
 ## 入
 a: {韓侯入覲，以其介圭，入覲于王 @詩 大雅 韓奕}: "o senhor de 韓 entra para a audiência, com a sua grande tábua de jade (介圭), entra para ver o rei"; {出則銜恤，入則靡至 @詩 小雅 蓼莪}: o órfão: "ao sair, levo a tristeza; ao entrar, não há a quem chegar".
@@ -1151,7 +1151,7 @@ d: {皇十紀而鴻漸兮，有羽儀於上京 @漢 卷100上}: 班固, no capí
 a: {鹿斯之奔，維足伎伎 @詩 小雅 小弁}: "o cervo corre, os pés ligeiros"; {既霑既足，生我百穀 @詩 小雅 信南山}: "(a chuva) molhou, foi bastante: nascem os nossos cem grãos" (足, "o bastante", o outro sentido).
 b: {目以處義，足以步目 @國 周語下}: "os olhos para pôr (o corpo) no que é certo, os pés para andar por onde os olhos olham"; {室家不足 @詩 國風 行露}: "não é bastante para fazer uma casa (um casamento)".
 c: {譬之猶鼎之有足也，去一焉則必不立矣 @管 第18篇大匡}: "(nós três) somos como os pés do caldeirão: tirando um, ele não fica em pé"; {不知足而為屨，我知其不為蕢也 @孟 告子上}: "quem faz sandálias sem conhecer o pé, sei que não vai fazer um cesto" (os pés de todos se parecem).
-d: {其在易曰：「鼎折足，覆公餗。」夫鼎折足者，任非其人也 @繁露 卷3}: o [[Hex50L4]] citado: "o caldeirão que quebra o pé é confiar o cargo a quem não é a pessoa certa".
+d: {其在易曰：「鼎折足，覆公餗。」夫鼎折足者，任非其人也 @繁露 卷3}: o [[Hex50L4]] citado, e lido: 鼎折足 "é confiar o cargo a quem não é a pessoa certa".
 
 ## 股
 a: {赤芾在股，邪幅在下 @詩 小雅 采菽}: "o avental vermelho sobre as coxas, as perneiras embaixo" (os senhores que chegam à corte); {妹土嗣爾股肱，純其藝黍稷 @書 酒誥}: "gente da terra de 妹, continuai com as vossas coxas e braços (o vosso trabalho), plantai com cuidado o milhete".
@@ -1822,3 +1822,106 @@ b: {四牡有驕，朱幩鑣鑣，翟茀以朝 @詩 國風 碩人}: a chegada da
 a: {獻其貔皮，赤豹黃羆 @詩 大雅 韓奕}: os povos do norte "oferecem peles de 貔, leopardos vermelhos e ursos amarelos" ao senhor de 韓.
 b: {羔裘豹飾，孔武有力 @詩 國風 羔裘}: "o casaco de cordeiro com enfeite de leopardo: muito valente e forte".
 c: {馬四匹，攸勒、氍氈、羅纓、鈎膺、豹弁 @書 封許之命}: os presentes do rei ao senhor de 許 (nas tiras de 清華): "quatro cavalos, rédeas, mantas, borlas, peitorais e o chapéu de leopardo".
+## 宮
+a: {雝雝在宮，肅肅在廟 @詩 大雅 思齊}: "harmoniosos na casa, reverentes no templo"; {不殄禋祀，自郊徂宮 @詩 大雅 雲漢}: "não deixamos os sacrifícios, dos arredores (郊) até o 宮" (a oração do rei na seca: do altar fora da cidade ao templo dos antepassados); {亦惟在王宮、邦君室 @書 大誥}: "(a dificuldade) está também no 宮 do rei e na casa (室) dos senhores".
+b: {上入執宮功 @詩 國風 七月}: "subi (à aldeia) e fazei os trabalhos da casa" (os camponeses, depois da colheita, consertam as casas); {于以用之，公侯之宮 @詩 國風 采蘩}: "para que usá-la (a erva colhida)? no 宮 do senhor" (no templo); {立武宮 @左 成公 6}: "ergueu o 宮 do (duque) 武", um templo a um antepassado.
+c: {舍皆取諸其宮中而用之 @孟 滕文公上}: "tirar tudo de dentro da própria casa e usar" (a casa de um homem comum).
+d: {繕宮室 @淮 時則訓}: "consertar as casas" (uma das tarefas do outono).
+o: 宮人, "a gente do 宮": {宮人：掌王之六寢之修 @周禮 天官冢宰}: o cargo que "cuida dos seis aposentos do rei" (limpeza, água, banho); {出舊宮人 @左 昭公 18}: num incêndio, "tiraram os antigos 宮人" para longe do fogo.
+
+## 食
+a: {食之飲之 @詩 大雅 公劉}: "dava-lhes de comer, dava-lhes de beber" (食 = alimentar); {彼月而食 @詩 小雅 十月之交}: "aquela lua foi comida" (o eclipse; no mesmo poema, 日有食之, "o sol foi comido"); {惟洛食 @書 洛誥}: na escolha do lugar da nova cidade, "só o 洛 comeu": a resposta favorável da tartaruga (segundo o comentário 孔傳, a rachadura "come", segue, a linha de tinta traçada no casco; de memória).
+b: {七月食瓜 @詩 國風 七月}: "no sétimo mês come-se o melão"; {食我農夫 @詩 國風 七月}: "alimentamos os nossos lavradores"; {公賜之食，食舍肉 @左 隱公 1}: "o duque deu-lhe de comer; ele comeu e pôs de lado a carne" (潁考叔, que a guardava para a mãe).
+c: {食、色，性也 @孟 告子上}: "comer e o desejo são a natureza" (palavras de 告子, que 孟子 discute).
+d: {王者以民為天，而民以食為天 @漢 卷43}: "o rei tem o povo como o seu céu, e o povo tem a comida como o seu céu".
+
+## 至
+a: {庭燎之光，君子至止 @詩 小雅 庭燎}: "a luz das tochas do pátio: o senhor chegou" (de noite, ouvindo os guizos dos cavalos); {期逝不至，而多為恤 @詩 小雅 杕杜}: "o prazo passou e (ele) não chegou, e há muita aflição" (a mulher que espera o soldado; logo depois, 卜筮偕止, "a tartaruga e as varetas dizem juntas: está perto"); {如川之方至 @詩 小雅 天保}: "como o rio quando chega (a cheia)".
+b: {送子涉淇，至于頓丘 @詩 國風 氓}: "acompanhei-te, atravessando o 淇, até 頓丘"; {時不至，不可彊生 @國 越語下}: "se o tempo não chegou, não se pode forçar o nascimento".
+c: {在止於至善 @禮 大學}: "(o caminho do grande estudo) está em parar no bem extremo": 至 como "o mais alto"; {故至誠無息 @禮 中庸}: "por isso a sinceridade extrema não tem pausa".
+
+## 致
+a: {工祝致告，徂賚孝孫 @詩 小雅 楚茨}: "o sacerdote leva a mensagem (dos espíritos) e vai dar ao filho piedoso" (as bênçãos); {厥父母慶，自洗腆，致用酒 @書 酒誥}: "os pais se alegram; lava-se, prepara-se bem, e então se oferece o vinho".
+b: {豈不爾思，遠莫致之 @詩 國風 竹竿}: "como não pensar em ti? é longe, não posso fazer chegar (a ti)"; {而致孝乎鬼神 @論 泰伯}: "(禹) comia pouco, e levava a piedade até os espíritos".
+c: {欲誠其意者，先致其知。致知在格物 @禮 大學}: "quem quer tornar sincera a intenção, antes leva o saber até o fim; levar o saber até o fim está em chegar às coisas" (致 e 至 lado a lado no mesmo trecho: 物格而後知至).
+
+## 獲
+a: {躍躍毚兔，遇犬獲之 @詩 小雅 巧言}: "a lebre esperta salta, (mas) encontra o cão, que a apanha"; {執訊獲醜，薄言還歸 @詩 小雅 出車}: "pegaram os que interrogar, tomaram os inimigos, e voltaram para casa"; {笑語卒獲 @詩 小雅 楚茨}: "risos e conversas, todos acertados" (no banquete do sacrifício: 獲 como "atingir, acertar a medida").
+b: {求無不獲 @國 周語下}: "nada que se busque deixa de se obter"; {西狩獲麟 @左 哀公 14}: "na caça do oeste, apanharam o 麟" (o animal raro, a última notícia da crônica do 春秋).
+c: {四時之田用三焉，唯其所先得，一為乾豆，二為賓客，三為充君之庖 @穀 桓公}: "das caças das quatro estações, faz-se três usos: um para a carne seca do sacrifício, dois para os hóspedes, três para a cozinha do senhor" (veja [[Hex57L4]]).
+
+## 逐
+b: {齊師大敗，逐之，三周華不注之山 @國 晉語五}: "o exército de 齊 foi derrotado; perseguiram-no, e deram três voltas no monte 華不注"; {乃逐叔孫僑如 @國 周語下}: "então expulsou 叔孫僑如" (逐 como "expulsar", o sentido mais comum nas crônicas).
+c: {望之而不能見也，逐之而不能及也 @莊 天運}: "olha-se e não se vê, corre-se atrás e não se alcança" (a música do 黃帝, no 莊子).
+d: {秦失其鹿，天下共逐之 @史 卷92}: "o 秦 perdeu o seu cervo, e todo o mundo corre atrás dele" (o poder, como um cervo na caça).
+
+## 居
+a: {王事多難，不遑啟居 @詩 小雅 出車}: "o serviço do rei tem muitas dificuldades, não há tempo de se ajoelhar nem de se sentar" (啟 e 居, as duas maneiras de descansar); {我圖爾居，莫如南土 @詩 大雅 崧高}: "pensei na tua morada: nada melhor que a terra do sul".
+b: {維鵲有巢，維鳩居之 @詩 國風 鵲巢}: "a pega tem um ninho, e a pomba mora nele" (a noiva que chega à casa); {百歲之後，歸于其居 @詩 國風 葛生}: "depois dos cem anos, voltarei à sua morada" (a viúva, que irá juntar-se ao marido no túmulo); {居！吾語女 @論 陽貨}: "senta! vou te dizer" (孔子 a 子路).
+
+## 視
+a: {君子所履，小人所視 @詩 小雅 大東}: "(o caminho) que o nobre pisa, que a gente pequena olha"; {來視予卜，休，恒吉，我二人共貞 @書 洛誥}: "veio ver a minha adivinhação: é boa, sempre auspiciosa; nós dois juntos 貞" (o rei ao duque de 周, na fundação da cidade de 洛).
+b: {其母視之 @國 晉語八}: "a mãe olhou (o recém-nascido)" e leu no rosto dele o seu destino.
+c: {心不在焉，視而不見，聽而不聞 @禮 大學}: "se o coração não está ali, olha-se e não se vê, escuta-se e não se ouve" (視 e 見 distintos).
+
+## 笑
+a: {爰居爰處，爰笑爰語 @詩 小雅 斯干}: "aqui se mora, aqui se fica, aqui se ri, aqui se conversa" (a casa nova); {獻醻交錯，禮儀卒度，笑語卒獲 @詩 小雅 楚茨}: "os brindes vão e vêm, os ritos todos na medida, os risos e as conversas, todos acertados".
+b: {總角之宴，言笑晏晏 @詩 國風 氓}: "nas festas de quando éramos crianças, as conversas e os risos eram suaves"; {巧笑倩兮，美目盼兮 @詩 國風 碩人}: "o sorriso gracioso, que bonito; os belos olhos, o branco e o preto" (citado também no Lunyu, 八佾).
+d: {先號咷而後笑 @漢 卷99下}: citado como palavra do Yi ([[Hex13L5]]; veja "No Zhouyi", abaixo).
+
+## 鳴
+a: {鶴鳴于九皐，聲聞于野 @詩 小雅 鶴鳴}: "o grou canta no pântano mais fundo, e a voz se ouve no campo" (veja [[Hex61L2]]); {嚶其鳴矣，求其友聲 @詩 小雅 伐木}: "canta, buscando a voz de um amigo"; {肅雝和鳴，先祖是聽 @詩 周頌 有瞽}: "solenes e em harmonia, (os instrumentos) soam juntos, e os antepassados escutam".
+b: {雞鳴喈喈 @詩 國風 風雨}: "o galo canta, 喈喈".
+d: {鳴鶴在陰，其子和之 @淮 泰族訓}: citado como palavra do Yi ([[Hex61L2]]; veja "No Zhouyi", abaixo).
+
+## 道
+a: {周道如砥，其直如矢 @詩 小雅 大東}: "a estrada de 周 é lisa como a pedra de amolar, reta como uma flecha"; {行道遲遲，載渴載飢 @詩 小雅 采薇}: "ando pelo caminho devagar, com sede, com fome" (o soldado que volta).
+b: {溯洄從之，道阻且長 @詩 國風 蒹葭}: "subo o rio atrás dela: o caminho é difícil e longo"; {朝聞道，夕死可矣 @論 里仁}: "quem de manhã ouviu o caminho, à tarde pode morrer" (o 道 como o modo certo de viver).
+d: {故道可道，非常道 @淮 本經訓}: o começo do Laozi, citado: "o caminho que se pode dizer não é o caminho constante".
+
+## 陸
+b: {鴻飛遵陸，公歸不復 @詩 國風 九罭}: "o ganso voa ao longo do 陸; o senhor vai, e não volta" (veja [[Hex53L3]]); {考槃在陸，碩人之軸 @詩 國風 考槃}: "a cabana (do eremita) no alto plano; o homem grande ali fica"; {古者日在北陸而藏冰 @左 昭公 4}: o 陸 do céu: 北陸 e 西陸 são regiões de estrelas por onde passa o sol (o 爾雅 também: 北陸 = 虛, 西陸 = 昴).
+
+## 谷
+a: {出自幽谷，遷于喬木 @詩 小雅 伐木}: "(a ave) sai do vale escuro e sobe para a árvore alta"; {高岸為谷，深谷為陵 @詩 小雅 十月之交}: "a margem alta virou vale, o vale fundo virou colina" (o terremoto; o mundo virado); {人亦有言：進退維谷 @詩 大雅 桑柔}: "as pessoas dizem: avançar e recuar, tudo é vale" (estar encurralado).
+c: {吾聞出於幽谷、遷于喬木者，未聞下喬木而入於幽谷者 @孟 滕文公上}: "ouvi falar de quem sai do vale escuro e sobe à árvore alta; nunca de quem desce da árvore alta e entra no vale escuro" (veja [[Hex47L1]]).
+
+## 廟
+a: {於穆清廟，肅雝顯相 @詩 周頌 清廟}: "oh, o templo puro e profundo; solenes e em harmonia, os ilustres que ajudam (no rito)"; {雝雝在宮，肅肅在廟 @詩 大雅 思齊}: "harmoniosos na casa, reverentes no templo"; {奕奕寢廟，君子作之 @詩 小雅 巧言}: "grandes os aposentos e o templo, o senhor os construiu".
+b: {子入太廟，每事問 @論 八佾}: "o mestre entrou no grande templo e perguntou sobre cada coisa" (e disse: "isso é o rito").
+
+## 執
+a: {執訊獲醜，薄言還歸 @詩 小雅 出車}: "pegaram os que interrogar, tomaram os inimigos, e voltaram para casa"; {執競武王 @詩 周頌 執競}: "firme e forte, o rei 武".
+b: {執子之手，與子偕老 @詩 國風 擊鼓}: "segurar a tua mão, e envelhecer contigo"; {執轡如組 @詩 國風 大叔于田}: "segura as rédeas como fios de um tecido" (o cocheiro hábil); {上入執宮功 @詩 國風 七月}: "subi e fazei os trabalhos da casa" (執 como "pôr as mãos em, cuidar de").
+c: {執其兩端，用其中於民 @禮 中庸}: "segurava as duas pontas, e usava para o povo o meio" (sobre 舜).
+
+## 取
+a: {我取其陳，食我農人 @詩 小雅 甫田}: "tomo o grão velho (do celeiro) e dou de comer aos nossos lavradores".
+b: {取妻如之何？必告父母 @詩 國風 南山}: "como se toma uma esposa? é preciso avisar os pais"; {取妻如之何？匪媒不得 @詩 國風 南山}: "como se toma uma esposa? sem casamenteiro, não se consegue"; {不稼不穡，胡取禾三百廛兮 @詩 國風 伐檀}: "não semeias nem colhes: como tomas o grão de trezentas casas?"
+
+## 祭
+a: {祭以清酒，從以騂牡，享于祖考 @詩 小雅 信南山}: "oferece-se o vinho claro, depois o touro vermelho, para os antepassados"; {王在新邑烝祭，歲文王騂牛一，武王騂牛一 @書 洛誥}: "o rei, na cidade nova, fez a oferenda do inverno: um touro vermelho ao rei 文, um touro vermelho ao rei 武".
+b: {祭如在，祭神如神在 @論 八佾}: "oferecer como se estivessem presentes; oferecer aos espíritos como se os espíritos estivessem presentes".
+d: {東鄰殺牛，不如西鄰之禴祭 @說苑 卷20}: citado como palavra do Yi ([[Hex63L5]]; veja "No Zhouyi", abaixo).
+
+## 泣
+a: {其泣喤喤 @詩 小雅 斯干}: "o choro (do menino recém-nascido) é forte"; {鼠思泣血 @詩 小雅 雨無正}: "aflito, choro sangue".
+b: {不見復關，泣涕漣漣 @詩 國風 氓}: "não vejo 復關 (onde ele mora), e as lágrimas correm sem parar" (logo depois: 爾卜爾筮，體無咎言, "consultaste a tartaruga e as varetas, e o sinal não disse nada de mal"); {瞻望弗及，泣涕如雨 @詩 國風 燕燕}: "olho, e já não alcanço (a ver); as lágrimas caem como chuva".
+c: {泣血三年，未嘗見齒 @禮 檀弓上}: "chorou sangue (no luto) três anos, sem nunca mostrar os dentes" (sem sorrir).
+
+## 嗟
+a: {嗟嗟臣工，敬爾在公 @詩 周頌 臣工}: "ó, ó, oficiais: sede respeitosos no vosso serviço"; {嗟爾君子，無恆安處 @詩 小雅 小明}: "ó, senhores, não fiqueis sempre no descanso".
+b: {嗟我農夫，我稼既同 @詩 國風 七月}: "ó, nossos lavradores, a colheita já está reunida".
+c: {予唯不食嗟來之食，以至於斯也 @禮 檀弓下}: "foi por não comer a comida do 'ei, vem comer!' que cheguei a este ponto" (o faminto que recusa a esmola dada com desprezo).
+
+## 進
+a: {人亦有言：進退維谷 @詩 大雅 桑柔}: "as pessoas dizem: avançar e recuar, tudo é vale" (estar encurralado); {太保暨芮伯咸進，相揖 @書 康王之誥}: "o grande protetor e o senhor de 芮 avançaram juntos e se saudaram" (no rito de entronização).
+d: {知進而不知退 @史 卷104}: "saber avançar e não saber recuar" (o que leva à ruína).
+
+## 退
+a: {聽言則荅，譖言則退 @詩 小雅 雨無正}: "às palavras que agradam, respondem; às acusações, recuam"; {予小子其退即辟于周 @書 洛誥}: "eu, o pequeno, vou voltar e assumir o trono em 周".
+b: {退食自公，委蛇委蛇 @詩 國風 羔羊}: "retiram-se da corte para comer, devagar, à vontade"; {退而省其私 @論 爲政}: "(depois da conversa) retirava-se, e eu examinava o que fazia sozinho" (孔子 sobre 顏回).
+
+## 係
+b: {以朱絲係玉二榖而禱 @左 襄公 18}: "amarrou com fio vermelho dois pares de jade, e rezou" (antes de atravessar o rio com o exército); {係馬舌 @國 吳語}: "amarraram a língua dos cavalos" (para marchar de noite em silêncio).
+o: 繫, a outra escrita: {繫之絲木 @國 周語下}: "prende-se (o som) à seda e à madeira", as cordas dos instrumentos; {桓公與之繫馬三百 @國 齊語}: "o duque 桓 deu-lhes trezentos cavalos de amarrar" (cavalos de estábulo, a quem perdera tudo).

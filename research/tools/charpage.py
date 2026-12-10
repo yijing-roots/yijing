@@ -152,15 +152,59 @@ def default_sel(c):
     early = [k for k, f in enumerate(jw) if re.search(r'商|西周', f[2]) and not xxt.rubbing(f[0], f[1])]
     return {'jiaguwen': 'all', 'jinwen': early[:12] if early else list(range(min(3, len(jw)))), 'chuwenzi': [0, 1], 'qinwenzi': [0]}
 
+# forms.yaml entry of a page C, besides the 小學堂 selection (jiaguwen, jinwen, chuwenzi, qinwenzi: index lists or all):
+#   zt: {KIND: [[ID, LABEL], ...]}   zi.tools forms added by `addforms.py charfill`, kept here so that a rebuild keeps them;
+#                                    KIND is a zi.tools script (ZTHEAD), the image content/chinese/pict/hist/C-ID-wbg.png.
+#                                    A form goes at the end of the 小學堂 bullet of its script, or in a bullet of its own.
+#   comp: {X: {...}}                 for @FORMS:X@ on C's page: the 小學堂 selection of the component X for this page (else
+#                                    the entry X, shared with X's own page) and its zt forms (`addforms.py compfill`).
+ZTHEAD = [('jiaguwen', 'Ossos oraculares', 'Shang, c. 1250-1046 AEC'), ('jinwen', 'Bronzes', 'Shang e Zhou, c. 1200-221 AEC'),
+          ('chujian', 'Tiras de bambu e seda de Chu', 'séc. V-III AEC'), ('qinjian', 'Tiras de bambu de Qin', 'séc. III AEC'),
+          ('hanjian', 'Tiras de bambu de Han', 'séc. II AEC'), ('chuanchao', 'Formas transmitidas', 'dicionários e inscrições posteriores')]
+XXT2ZT = {'jiaguwen': 'jiaguwen', 'jinwen': 'jinwen', 'chuwenzi': 'chujian', 'qinwenzi': 'qinjian'}
+
+_sel = (None, None)
+def load_sel():
+    global _sel
+    if not os.path.exists(SEL): return {}
+    st = os.stat(SEL); k = (st.st_mtime_ns, st.st_size)
+    if _sel[0] != k: _sel = (k, yaml.load(open(SEL), Loader=getattr(yaml, 'CSafeLoader', yaml.SafeLoader)) or {})
+    return _sel[1]
+
+def set_sel(key, entry):
+    """write the entry of KEY in forms.yaml (one flow-style line; the other lines are kept as they are)"""
+    line = f'{key}: ' + yaml.safe_dump(entry, default_flow_style=True, allow_unicode=True, sort_keys=False, width=10 ** 6).strip()
+    ls = open(SEL).read().split('\n') if os.path.exists(SEL) else []
+    at = [k for k, l in enumerate(ls) if l.startswith(f'{key}: ')]
+    if not at:
+        while ls and not ls[-1]: ls.pop()
+        ls += [line, '']
+    else:   # YAML takes the last of duplicate keys: replace it, drop the dead earlier ones
+        ls[at[-1]] = line
+        for k in reversed(at[:-1]): del ls[k]
+    open(SEL, 'w').write('\n'.join(ls))
+    global _sel; _sel = (None, None)
+    assert load_sel()[key] == entry, key
+
+def zt_item(q, kind, i, lab, save=True):
+    fn = f'{q}-{i}-wbg.png'
+    if save and not os.path.exists(os.path.join(HIST, fn)):
+        subprocess.run([sys.executable, os.path.join(R, 'research/tools/zt.py'), '--save', q, str(i), os.path.join(HIST, fn)], capture_output=True, timeout=200)
+    return f'![{KIND.get(kind, ("forma transmitida",))[0]}](/chinese/pict/hist/{fn}) {lab} ([[Zi Tools]] {i})'
+
 def forms_block(c, save=True, comp=None):
     key = comp or c
-    sel = (yaml.safe_load(open(SEL)) or {}).get(key) if os.path.exists(SEL) else None
-    sel = sel or default_sel(key)
+    allsel = load_sel()
+    own = allsel.get(c) or {}
+    csel = ((own.get('comp') or {}).get(comp) or {}) if comp else own
+    sel = csel if any(db in csel for db in XXT2ZT) else (allsel.get(key) or {})
     heads = {'jiaguwen': ('ossos oraculares', 'Ossos oraculares', 'Shang, c. 1250-1046 AEC'),
              'jinwen': ('bronze', 'Bronzes', 'Shang e Zhou, c. 1200-221 AEC'),
              'chuwenzi': ('tiras de Chu', 'Tiras de bambu e seda de Chu', 'séc. V-III AEC'),
              'qinwenzi': ('tiras de Qin', 'Tiras de bambu de Qin', 'séc. III AEC')}
-    out = []
+    if not any(db in sel for db in heads): sel = {**default_sel(key), **sel}
+    zt = csel.get('zt') or {}
+    bullets = []   # [zi.tools kind, header, items]
     src = sel.get('char', key)
     for db, (alt, head, per) in heads.items():
         fs = xxt_forms(src, db); s = sel.get(db, [])
@@ -179,14 +223,29 @@ def forms_block(c, save=True, comp=None):
             items.append(f'![{alt}](/chinese/pict/hist/{fn}) {lab}')
         tot = f'{len(s)} de {len(fs)} formas' if len(s) < len(fs) else (f'todas as {len(fs)} formas' if len(fs) > 1 else '1 forma')
         o = f' (forma de {src})' if src != c else ''
-        out.append(f'* **{head}**{o} ({per}; {tot} do [[Xiaoxuetang]]):')
-        out.append('    * ' + ' · '.join(items))
+        bullets.append([XXT2ZT[db], f'* **{head}**{o} ({per}; {tot} do [[Xiaoxuetang]]', items])
+    order = [k for k, _, _ in ZTHEAD]
+    for kind, head, per in ZTHEAD:
+        new = [zt_item(key, kind, i, lab, save) for i, lab in zt.get(kind) or []]
+        if not new: continue
+        b = next((b for b in bullets if b[0] == kind), None)
+        if b:
+            b[1] += f'; {len(new)} do [[Zi Tools]]'; b[2] += new
+        else:
+            o = f' (forma de {comp})' if comp else ''
+            j = next((j for j, b in enumerate(bullets) if order.index(b[0]) > order.index(kind)), len(bullets))
+            bullets.insert(j, [kind, f'* **{head}**{o} ({per}; {len(new)} forma{"s" if len(new) > 1 else ""} do [[Zi Tools]]', new])
+    out = []
+    for kind, head, items in bullets: out += [head + '):', '    * ' + ' · '.join(items)]
     l = '' if comp else cuhk_line(c)
     if l: out.append(l)
     return '\n'.join(out)
 
+_zrows = None
 def zhouyi_rows():
-    rows = []
+    global _zrows
+    if _zrows is not None: return _zrows
+    rows = _zrows = []
     for f in sorted(glob.glob(os.path.join(R, 'content/yijing/hex/Hex*.md'))):
         y = yaml.safe_load(open(f).read().split('---')[1])
         s = (y.get('zhouyi') or {}).get('sources') or {}
@@ -200,7 +259,7 @@ def zhouyi_block(c, maxlist=20):
     if not hits: return '* Não aparece no texto recebido.'
     out = [f'* {tot} vez{"es" if tot > 1 else ""} no texto recebido, em {len(hits)} trecho{"s" if len(hits) > 1 else ""}.']
     if len(hits) <= maxlist:
-        for n, r in hits: out.append(f'    * [[{n}]]: ' + r.replace(c, f'**{c}**'))
+        for n, r in hits: out.append(f'    * [[{n}]]: ' + r.replace(c, f'**{c}**').replace('****', ''))
     else:
         cnt = collections.Counter()
         for n, r in hits:
@@ -277,7 +336,8 @@ def book_text(f, b):
     t = re.sub(r'（[^（）]*）', '', t)
     lines = t.split('\n')
     if b == '詩經':
-        lines = [l[1:] for l in lines if l.startswith(':') and '《' not in l]
+        if any(l.startswith(':') for l in lines): lines = [l[1:] for l in lines if l.startswith(':') and '《' not in l]
+        else: lines = [l.strip() for l in lines if re.search('[，。？！]', l) and '《' not in l and '‧' not in l and not l.startswith('毛詩序')]   # 柏舟 (邶風)
     else:
         lines = [l.lstrip(':') for l in lines if not re.match(r'\s*(毛詩序|缩略图|分類|Category|\||\{|__|案)', l) and not re.search('的|原作|整理|版本', l)]
     _cache[f] = '\n'.join(lines)
@@ -312,11 +372,25 @@ def examples(c, per=4, books=('詩經', '尚書', '春秋左氏傳', '國語', '
             if k >= per: break
     return out
 
+MARK = re.compile(r'@(FORMS|FORMS:.|ZHOUYI|TEXTS)@')
+
+def render_lines(c, save=True):
+    """the page for C as (line, n): n = the template line it comes from, None for the lines of a filled-in block"""
+    out = []
+    for n, l in enumerate(open(os.path.join(MAN, c + '.md')).read().split('\n')):
+        m = MARK.fullmatch(l)
+        if not m: out.append((l, n)); continue
+        k = m.group(1)
+        b = forms_block(c, save=save, comp=k[-1]) if k.startswith('FORMS:') else forms_block(c, save=save) if k == 'FORMS' else zhouyi_block(c) if k == 'ZHOUYI' else texts_block(c)
+        out += [(x, None) for x in b.split('\n')] if b else []   # an empty block takes its line with it
+    return out
+
+def render(c, save=True):
+    """the page text for C, from its template (research/tools/pagesync.py compares it with the page)"""
+    return '\n'.join(l for l, n in render_lines(c, save))
+
 def build(c):
-    t = open(os.path.join(MAN, c + '.md')).read()
-    t = re.sub(r'@FORMS:(.)@', lambda m: forms_block(c, comp=m.group(1)), t)
-    t = t.replace('@FORMS@', forms_block(c)).replace('@ZHOUYI@', zhouyi_block(c)).replace('@TEXTS@', texts_block(c))
-    open(os.path.join(R, 'content/chinese', c + '.pt-br.md'), 'w').write(t)
+    open(os.path.join(R, 'content/chinese', c + '.pt-br.md'), 'w').write(render(c))
     print('wrote', c)
 
 if __name__ == '__main__':

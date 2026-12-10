@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九二：輿說輹。
     fu: …也
-    mw: 九二車說緮乚
+    mw: 九二車說[[緮-mw]]乚
     sh: 九二車敓复
     dh: 九二輿說輹
   source_notes:
