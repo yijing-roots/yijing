@@ -174,3 +174,4 @@
 濟: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
 齊: {jiaguwen: [0, 2, 4, 6], jinwen: [0, 5, 10, 20], chuwenzi: [0, 5], qinwenzi: [0]}
 未: {jiaguwen: [0, 5, 10, 20], jinwen: [0, 5, 10, 15], chuwenzi: [0, 20, 40], qinwenzi: [0]}
+明: {jiaguwen: [0, 2, 4, 9, 14, 20], jinwen: [1, 3, 8, 13, 22, 31, 40], chuwenzi: [0, 4, 9], qinwenzi: all}

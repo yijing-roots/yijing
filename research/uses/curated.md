@@ -835,12 +835,12 @@ c: {助之長者，揠苗者也，非徒無益，而又害之 @孟 公孫丑上}
 d: {動而有益，則損隨之 @淮 繆稱訓}: "agir e ganhar: a perda vem atrás".
 
 ## 夬
-b: {其《夬》曰：『亢龍有悔 @左 昭公 29}: 蔡墨, falando dos dragões, cita o [[Hex01]] linha a linha pelo hexagrama em que cada linha muda: "no seu 夬 se diz: 'o dragão altivo tem arrependimento'" (a linha 6 do [[Hex01]], que muda em [[Hex43]]).
+b: {其《夬》曰：『亢龍有悔 @左 昭公 29}: 蔡墨, falando dos dragões, cita as linhas do [[Hex01]] pelo hexagrama em que cada uma muda: a linha 6 do [[Hex01]] (亢龍有悔), que muda em [[Hex43]], é chamada "o seu 夬".
 c: {夬心中央 @呂 卷二十六}: "abrir (夬) o meio (do campo)": nos sulcos, deixar passar o vento.
 d: {後世聖人易之以書契，百官以治，萬民以察，蓋取諸夬 @漢 卷30}: "depois, os sábios trocaram (os nós de corda) pela escrita entalhada…: tirado, talvez, do 夬" (citando o 繫辭).
 
 ## 姤
-b: {在《乾》之《姤》，曰：『潛龍勿用 @左 昭公 29}: o mesmo 蔡墨: "no 乾 que vai para o 姤 se diz: 'o dragão escondido: não agir'" (a linha 1 do [[Hex01]], que muda em [[Hex44]]).
+b: {在《乾》之《姤》，曰：『潛龍勿用 @左 昭公 29}: o mesmo 蔡墨 chama a linha 1 do [[Hex01]] (潛龍勿用), que muda em [[Hex44]], de "o 乾 que vai para o 姤".
 
 ## 萃
 b: {楚師方壯，若萃於我，吾師必盡 @左 宣公 12}: "o exército de 楚 está forte: se se juntar (萃) contra nós, o nosso exército acaba".
@@ -920,3 +920,9 @@ a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o velho duque 
 b: {今吳未有福，楚未有禍 @左 哀公 1}: "agora 吳 ainda não tem a fortuna, nem 楚 a desgraça".
 c: {雖疏食菜羹，未嘗不飽 @孟 萬章下}: "mesmo com arroz grosso e sopa de verduras, nunca deixava de se fartar".
 d: {君子修美，雖未有利，福將在後至 @淮 脩務訓}: "o nobre cultiva o belo: mesmo sem proveito ainda, a felicidade virá depois".
+
+## 明
+a: {明明在下，赫赫在上 @詩 大雅 大明}: "clara, clara (a virtude) embaixo; brilhante, brilhante (o mandato) em cima"; {惟乃丕顯考文王，克明德慎罰 @書 康誥}: "o teu grande e ilustre pai, o rei 文, soube tornar clara a virtude (明德) e ser cuidadoso nos castigos".
+b: {君子有九思：視思明，聽思聰 @論 季氏第十六}: "o nobre tem nove cuidados: ao olhar, ver claro (明); ao ouvir, ouvir bem…".
+c: {日月有明，容光必照焉 @孟 盡心上}: "o sol e a lua têm claridade: onde quer que a luz caiba, ela ilumina".
+d: {明年，伏郎尹而笞之三百 @淮 人間訓}: 明年, "o ano seguinte" (明日, "o dia seguinte": o dia que clareia depois).
