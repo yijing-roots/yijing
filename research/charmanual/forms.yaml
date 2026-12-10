@@ -299,3 +299,7 @@
 柔: {jiaguwen: [], jinwen: [], chuwenzi: [0, 2], qinwenzi: [0]}
 健: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 順: {jiaguwen: [0], jinwen: [0, 1, 3], chuwenzi: [0], qinwenzi: [0]}
+常: {jiaguwen: [], jinwen: [0], chuwenzi: [0, 2], qinwenzi: [0]}
+始: {jiaguwen: [], jinwen: [1, 3, 9], chuwenzi: [], qinwenzi: [0]}
+美: {jiaguwen: [0, 6, 14], jinwen: [1, 2], chuwenzi: [], qinwenzi: [0]}
+誰: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: all}

@@ -1563,3 +1563,19 @@ d: {貴壯健，賤老弱 @史 卷110}: sobre os 匈奴: "honram os fortes (壯�
 ## 順
 a: {不識不知，順帝之則 @詩 大雅 皇矣}: o Senhor do Alto ao rei 文: "sem saber, sem conhecer, segue a regra do Senhor"; {篤公劉，于胥斯原，既庶既繁，既順迺宣 @詩 大雅 公劉}: no lugar da nova terra: "o povo já é numeroso, já está em ordem (順) e à vontade".
 b: {知子之順之，雜佩以問之 @詩 國風 女曰鷄鳴}: "sei que és atencioso (順) com eles (os amigos), e te dou as pedras do meu cinto para lhes dar"; {名不正，則言不順 @論 子路}: "se os nomes não estão certos, as palavras não seguem (順)".
+
+## 常
+a: {乃生男子，載寢之牀，載衣之裳 @詩 小雅 斯干}: com 裳, a outra escrita de 常: "nasce um menino: deitam-no na cama, vestem-no com a saia (裳)"; {彼月而食，則維其常 @詩 小雅 十月之交}: "que a lua seja comida (o eclipse da lua), isso é o de sempre (常)" (o do sol, não).
+b: {綠衣黃裳 @詩 國風 綠衣}: "a túnica verde, a saia amarela (黃裳)", como no [[Hex02L5]]; {悠悠蒼天，曷其有常 @詩 國風 鴇羽}: "ó céu azul sem fim: quando haverá o de sempre (a vida normal)?"; {天六地五，數之常也 @國 周語下}: "o céu seis, a terra cinco: são os números constantes".
+
+## 始
+a: {經始靈臺，經之營之 @詩 大雅 靈臺}: "começou (經始) a torre do espírito, mediu-a e a construiu"; {其香始升，上帝居歆 @詩 大雅 生民}: no sacrifício: "o perfume começa a subir, e o Senhor do Alto se compraz".
+b: {九年春，王三月癸酉，大雨霖以震，書始也 @左 隱公 9}: "no nono ano, primavera, terceiro mês do rei, dia 癸酉: grande chuva e trovão. Registra-se o começo (da chuva)".
+
+## 美
+b: {有美一人，傷如之何 @詩 國風 澤陂}: "há uma pessoa bela: que dor, que fazer?"; {美哉 @左 襄公 29}: 季札, ouvindo as músicas dos países em 魯, diz a cada uma: "belo!" (美哉).
+c: {天地有大美而不言 @莊 知北遊}: "o céu e a terra têm uma grande beleza, e não falam"; {西施之沈，其美也 @墨 親士}: "西施 afogou-se por causa da sua beleza" (como o poço doce que seca primeiro: veja [[甘]]).
+
+## 誰
+a: {彼何人斯，其心孔艱。胡逝我梁，不入我門。伊誰云從 @詩 小雅 何人斯}: "quem é esse? o seu coração é muito difícil… a quem ele segue (誰)?".
+b: {誰能亨魚，溉之釜鬵 @詩 國風 匪風}: "quem (誰) sabe cozinhar (亨) o peixe? eu lavo a panela para ele"; {以此眾戰，誰能禦之 @左 僖公 4}: "lutando com esta multidão, quem (誰) poderia resistir?".
