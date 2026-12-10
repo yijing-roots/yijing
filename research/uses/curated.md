@@ -1925,3 +1925,6 @@ b: {退食自公，委蛇委蛇 @詩 國風 羔羊}: "retiram-se da corte para c
 ## 係
 b: {以朱絲係玉二榖而禱 @左 襄公 18}: "amarrou com fio vermelho dois pares de jade, e rezou" (antes de atravessar o rio com o exército); {係馬舌 @國 吳語}: "amarraram a língua dos cavalos" (para marchar de noite em silêncio).
 o: 繫, a outra escrita: {繫之絲木 @國 周語下}: "prende-se (o som) à seda e à madeira", as cordas dos instrumentos; {桓公與之繫馬三百 @國 齊語}: "o duque 桓 deu-lhes trezentos cavalos de amarrar" (cavalos de estábulo, a quem perdera tudo).
+
+## 簪
+c: {周主亡玉簪，令吏求之，三日不能得也 @韓 內儲說上七術}: "o senhor de 周 perdeu o grampo de jade; mandou os funcionários procurarem, e em três dias não acharam" (ele o achou num dia, e os funcionários passaram a temê-lo); {簪以爲父，管以爲母 @荀 賦篇}: o enigma da agulha: "o grampo é o seu pai, o estojo a sua mãe".
