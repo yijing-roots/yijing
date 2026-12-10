@@ -3,5 +3,12 @@ title: Hex17L6 - contexto
 ---
 [[Hex17L6]]
 
+## As palavras no seu tempo
+* **係 … 維**
+    * 皎皎白駒，食我場苗。縶之維之，以永今朝 ([[Shijing]], 小雅 白駒): "o potro branco come o broto do meu campo: amarro-o, prendo-o, para que esta manhã dure" (para o hóspede não partir).
+* **西山**
+    * 以其孥適西山，三月，虞乃亡 ([[Guoyu]], 晉語二): 宮之奇 "foi com a família para as montanhas do oeste; três meses depois, 虞 caiu".
+* **亨** (= 享, "oferecer"): ver 享.
+
 ## Leituras
 * [[Wang Huaping 2020]] (p.134): a tira, 係而敂之，從乃𥍋之, é mais regular que o texto recebido; com 孟蓬生, lê o último verbo como 解: "amarra-se o prisioneiro; quando se submete, solta-se". As duas versões fazem sentido; a da tira pode vir de outra tradição. Outras leituras em [[𥍋-sh]].
