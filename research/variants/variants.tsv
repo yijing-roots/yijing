@@ -51,7 +51,9 @@ Hex03L2	jd	宋本	邅	亶	25
 Hex03L2	jd	鄭	班	般	26
 Hex03L2	jd	本	媾	冓	26
 Hex03L2	jd	或本	媾	構	26
+Hex03L2	yin	鄭玄	媾	冓	[[Chen Bokuo 2009]] p.6
 Hex03L3	jd	王肅	鹿	麓	26
+Hex03L3	yin	鄭玄	幾	機	[[Chen Bokuo 2009]] p.6
 Hex03L1	jd	本	磐	盤	25
 Hex03L1	jd	又	磐	槃	25
 Hex03L1	yin	爾雅釋文	磐	般	25
@@ -130,6 +132,7 @@ Hex10L4	sw	虎部	愬愬	虩虩	83
 Hex10L4	jd	馬	愬愬	虩虩	83
 Hex10L6	jj		祥	詳	85
 Hex10L6	jd	本	祥	詳	85
+Hex10L6	yin	鄭玄	祥	詳	[[Chen Bokuo 2009]] p.7
 Hex11	mw-zl		泰	奈	87
 Hex11	mw-zl		泰	柰	87
 Hex11L1	jd	古文	彙	⿱艹胃	88
@@ -139,6 +142,7 @@ Hex11L2	ts		包	苞	89
 Hex11L2	sw	川部	荒	巟	89
 Hex11L2	jj		荒	巟	89
 Hex11L2	jd	本	荒	巟	90
+Hex11L2	yin	鄭玄	包	苞	[[Chen Bokuo 2009]] p.7
 Hex11L3	yin	王逸《離騷注》	陂	頗	91
 Hex11L3	sw	目部	恤	卹	91
 Hex11L4	jd		翩翩	篇篇	92
@@ -154,6 +158,7 @@ Hex12L5	mw-yao		苞	枹	99
 Hex12L5	jj		苞	包	99
 Hex12L5	jk	石經初刻	苞	包	99
 Hex12L5	jk	古本	繫于苞桑	繫苞桑	99
+Hex12L4	yin	鄭玄	疇	𠷎	[[Chen Bokuo 2009]] p.7
 Hex13L4	jd	鄭	墉	庸	105
 Hex13L5	mw-xc		咷	逃	106
 Hex13L5	mw-xc		笑	哭	106
@@ -192,6 +197,7 @@ Hex16L2	jd	古文	介	砎	123
 Hex16L2	jd	馬	介	扴	123
 Hex16L2	yin	白虎通〈諫諍〉	介于石	介如石	123
 Hex16L2	yin	中論〈智行〉	介于石	介於石	123
+Hex16L2	yin	鄭玄	介	砎	[[Chen Bokuo 2009]] p.7
 Hex16L3	jd	子夏	盱	紆	124
 Hex16L3	jd	京	盱	汙	124
 Hex16L3	jd	姚	盱	旴	124
@@ -268,6 +274,7 @@ Hex26L4	sw	告部	童	僮	190
 Hex26L4	jd	廣蒼	童	犝	190
 Hex26L4	sw	告部	牿	告	190
 Hex26L4	jd	九家	牿	告	190
+Hex26L4	yin	鄭玄	牿	梏	[[Chen Bokuo 2009]] p.7
 Hex27	jk	閩本、明監本、毛本	實	食	195
 Hex27L1	jd	京	朵	揣	196
 Hex27L2	jd	子夏傳	拂	弗	197
@@ -289,6 +296,8 @@ Hex29L3	jd	九家	枕	玷	210
 Hex29L3	jd	古文	枕	沈	210
 Hex29L4	yin	晁氏易（京、一行）	納	內	211
 Hex29L4	jd	陸	牖	誘	211
+Hex29L4	yin	鄭玄	樽	尊	[[Chen Bokuo 2009]] p.7
+Hex29L4	yin	鄭玄	納	內	[[Chen Bokuo 2009]] p.7
 Hex29L5	sw		祗	禔	213
 Hex29L5	jj		祗	禔	213
 Hex29L5	jd	京	祗	禔	213
@@ -306,6 +315,7 @@ Hex30L3	jd	蜀才	耋	咥	218
 Hex30L3	jj		嗟	差	218
 Hex30L3	jd	荀	嗟	差	218
 Hex30L3	jd	古文、鄭	嗟凶	嗟	218
+Hex30L3	yin	鄭玄	嗟	差	[[Chen Bokuo 2009]] p.7
 Hex30L4	jj		突	𠫓	219
 Hex30L4	ts		棄	弃	219
 Hex30L5	jd	荀	沱	池	220
@@ -441,6 +451,7 @@ Hex43L4	jd	說文、鄭	次	趑	306
 Hex43L4	jd	本	且	趄	306
 Hex43L4	jd	或	且	跙	306
 Hex43L4	jd	子夏	牽	掔	306
+Hex43L4	yin	鄭玄	且	趄	[[Chen Bokuo 2009]] p.8
 Hex43L5	jd	一本	莧	莞	307
 Hex43L5	jd	蜀才	陸	睦	307
 Hex44	mw-zh		姤	坸	310

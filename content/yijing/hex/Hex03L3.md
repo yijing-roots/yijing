@@ -17,6 +17,13 @@ variants:
     r: "鹿"
     v: "麓"
     p: "[[Wang Huaping 2020]] p.26"
+  - s: yin
+    e: "鄭玄"
+    et: "Zheng Xuan (鄭玄), sem dizer onde"
+    d: "séc. II EC"
+    r: "幾"
+    v: "機"
+    p: "[[Chen Bokuo 2009]] p.6"
 tuanzhuan: # commentary
   sources:
     re: |

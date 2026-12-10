@@ -36,6 +36,13 @@ variants:
     r: "介于石"
     v: "介於石"
     p: "[[Wang Huaping 2020]] p.123"
+  - s: yin
+    e: "鄭玄"
+    et: "Zheng Xuan (鄭玄), sem dizer onde"
+    d: "séc. II EC"
+    r: "介"
+    v: "砎"
+    p: "[[Chen Bokuo 2009]] p.7"
 tuanzhuan: # commentary
   sources:
     re: |

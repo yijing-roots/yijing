@@ -38,6 +38,13 @@ variants:
     r: "牿"
     v: "告"
     p: "[[Wang Huaping 2020]] p.190"
+  - s: yin
+    e: "鄭玄"
+    et: "Zheng Xuan (鄭玄), sem dizer onde"
+    d: "séc. II EC"
+    r: "牿"
+    v: "梏"
+    p: "[[Chen Bokuo 2009]] p.7"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -49,6 +49,13 @@ variants:
     r: "媾"
     v: "構"
     p: "[[Wang Huaping 2020]] p.26"
+  - s: yin
+    e: "鄭玄"
+    et: "Zheng Xuan (鄭玄), sem dizer onde"
+    d: "séc. II EC"
+    r: "媾"
+    v: "冓"
+    p: "[[Chen Bokuo 2009]] p.6"
 tuanzhuan: # commentary
   sources:
     re: |

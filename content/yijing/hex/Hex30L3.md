@@ -54,6 +54,13 @@ variants:
     r: "嗟凶"
     v: "嗟"
     p: "[[Wang Huaping 2020]] p.218"
+  - s: yin
+    e: "鄭玄"
+    et: "Zheng Xuan (鄭玄), sem dizer onde"
+    d: "séc. II EC"
+    r: "嗟"
+    v: "差"
+    p: "[[Chen Bokuo 2009]] p.7"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -135,3 +135,16 @@ Todas as ocorrências de 貞 no texto recebido (julgamentos e linhas, com 用九
 * [[Hex32L5]]: 六五：恆其德，**貞**，婦人吉，夫子凶。
 * [[Hex47]]: 困：亨，**貞**，大人吉，无咎，有言不信。
 * [[Hex56L2]]: 六二：旅即次，懷其資，得童僕**貞**。
+
+## Fora do Zhouyi: os registros de adivinhação de Chu (séc. IV AEC)
+Conferido no texto impresso pelos editores ([[Baoshan]], [[Wangshan]], [[Xincai]]); não vimos as fotos das tiras.
+
+* **A forma de um registro** (os editores de [[Wangshan]], pp.310-311; os de [[Xincai]], p.173: 前辭, 命辭, 占辭): a data (o ano, nomeado por um acontecimento, o mês, o dia); o adivinho e o instrumento, X 以 Y 為 Z 貞 (esquema nosso), "Fulano, com [o instrumento], fez a consulta por [o senhor]"; depois de 貞, o pedido (命辭), que quase sempre acaba em 尚毋有咎, "que não haja desgraça"; depois 占之, o veredito (占辭): 吉, 恆貞吉, 貞吉…, e o que ainda pesa ("há um pouco de preocupação…"). Segue 以其故敓之, "por isso faz-se o 說" (敓 = 說, uma das seis preces do 周禮 大祝, para afastar o mal: [[Baoshan]], nota 352), a lista das oferendas aos ancestrais e espíritos, e às vezes um segundo veredito, X 占之曰：吉.
+* **Exemplos** (as leituras entre parênteses dos editores aplicadas; … marca o que cortamos):
+    * [[Baoshan]], tiras 197-198 (p.364): 「盬吉以保家為左尹…貞：…出入事王，盡卒歲，躬身尚毋有咎。占之：恆貞吉，少有憂於躬身，且志事少遲得。以其故敓之。」 O adivinho 盬吉, com o 保家, consulta pelo dono do túmulo sobre o ano inteiro a serviço do rei: "que não haja desgraça para a sua pessoa". Veredito: 恆貞吉, com um pouco de preocupação, e os planos realizados com algum atraso; por isso o rito.
+    * [[Baoshan]], tira 207 (p.365): a consulta é sobre uma doença do ventre, 「尚毋有咎」; o veredito: 「占之：貞吉，少未已」, "a consulta: auspiciosa; [a doença] ainda não acaba de todo".
+    * [[Wangshan]], tira 22 (p.239): 「…貞：走趣事王、大夫，以其未有…，尚速得事。占之吉，將得事」: a consulta pergunta se o dono do túmulo, que ainda não tem cargo, logo terá um a serviço do rei; veredito: "auspicioso, terá".
+    * [[Xincai]], tira 甲一:12 (p.187): 「…為君貞：將逾取…，還返尚毋有咎」, "consulta pelo senhor: vai atravessar para buscar…; que na volta não haja desgraça".
+    * 貞 também é nome: 「為君卒歲之貞」, "a consulta do ano inteiro pelo senhor" ([[Xincai]], 乙四:102, p.208).
+* **O que os editores dizem de 貞**: 「貞，《說文》：『卜問也』。此處當為筮問」, "貞: o 說文 diz 'perguntar pela rachadura'; aqui deve ser perguntar pelo milefólio" ([[Baoshan]], nota 341, p.384); quando o instrumento é a tartaruga (靈), 「此貞為卜」, "aqui a consulta é pela rachadura" (nota 455, p.389). 恆貞 é o 永貞 do Zhouyi; citam 高亨: 「貞問長期之休咎謂之永貞」, "perguntar sobre o bem e o mal a longo prazo chama-se 永貞" (nota 348, p.385). Para os editores de [[Wangshan]] (p.310), 「"貞"字以下是記所問事項之辭」: depois de 貞 vem o que se pergunta. Num lugar o editor de [[Xincai]] lê 貞 como 占: 「定貞（占）之：恆貞無咎」 (甲一:24, p.187).
+* *(Interpretação nossa)* As palavras do Zhouyi 貞吉, 永貞 (= 恆貞) e 无咎 (= 無咎, 毋有咎) são, nestes registros, partes fixas da consulta: 貞 é o ato de perguntar (ou a pergunta), 吉 e 無咎 a resposta. Nos registros, 貞吉 vem depois de 占之, "o veredito": "a consulta [é] auspiciosa". Isto não decide o que 貞 quer dizer no Zhouyi, uns dois ou três séculos mais velho, mas mostra o uso vivo da palavra no tempo do manuscrito de Xangai.

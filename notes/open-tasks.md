@@ -17,3 +17,4 @@ A short list of what is not done yet, with pointers to the details elsewhere in 
 * Pages for the image-only characters used only in Shaughnessy's text and in tsi/wj/ma (see notes/milestones.md).
 * 元亨利貞: the user's own view is not written yet (the user asked to wait).
 * The "To check when translating" (notes/review.md) items, and the translations themselves.
+* Chu divination records (2026-12-10): read for 貞 and the numerical hexagrams; still open: the photos of the Baoshan slips (《包山楚簡》 plates) to check the six figures; the Xincai figures (illegible in our scan; the plates at the end of the book not looked at); the rest of the Wangshan 釋文 (pp.240-309) not read.

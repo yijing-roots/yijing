@@ -10,6 +10,14 @@ zhouyi: # judgement
     mw: 九四有命无咎檮羅齒乚
     sh: …
     xp: …嚋離…
+variants:
+  - s: yin
+    e: "鄭玄"
+    et: "Zheng Xuan (鄭玄), sem dizer onde"
+    d: "séc. II EC"
+    r: "疇"
+    v: "𠷎"
+    p: "[[Chen Bokuo 2009]] p.7"
 tuanzhuan: # commentary
   sources:
     re: |
