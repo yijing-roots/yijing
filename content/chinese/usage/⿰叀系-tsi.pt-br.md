@@ -35,4 +35,4 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 * [[Tsinghua IV]], nota 4: 繫; está por 姤. Ainda não lemos outros estudos sobre esta forma.
 
 ## Interpretações
-* O [[Hex44]] começa com "atar a um freio de metal" (繫于金柅, [[Hex44L1]]): o nome com o fio e o 繫 da linha 1 combinam. (interpretação nossa)
+* O [[Hex44L1]] começa com 繫于金柅 (繫, "atar"; 金柅, uma trava de metal): o nome com o fio e o 繫 da linha 1 combinam. (interpretação nossa)
