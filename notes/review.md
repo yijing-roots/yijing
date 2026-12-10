@@ -61,8 +61,8 @@ Doubts about what the manuscript shows, left open until the line is translated (
     * **De memória:** 紱: that 巿 (赤巿, 朱巿) is one of the investiture gifts listed in Western Zhou bronzes (the 小學堂 has 63 bronze forms of 巿, which supports it, but we did not read the inscriptions); 沙: 彤沙 as an ornament of a weapon in the same gift lists; 莧: the reading of 莧陸 as 萈 "the mountain goat" leaping (attributed vaguely to Qing scholars; source not found).
     * 瓶: two 信陽 slip forms that the 小學堂 files under 缾 seem to have 土 instead of 缶 (= 垪, the Mawangdui form); our observation on small images.
     * 甕: (interpretação nossa) the 隹 of Shanghai and 唯 of Mawangdui could be the remains of a damaged or shortened 雝/罋; only a hypothesis.
-    * 袂: Mawangdui writes the second 袂 of Hex54L5 as 快 (忄 + 夬): a candidate for a usage page 快-mw (photo not checked).
-    * 葛: Shanghai 䔞 (⿱艹率) has no usage page of its own (only mentioned on ⿳艹𤳳土-sh).
+    * 袂: Mawangdui writes the second 袂 of Hex54L5 as 快 (忄 + 夬): now the usage page 快-mw (photo checked, 2026-12-10, ws/images5).
+    * 葛: Shanghai 䔞 (⿱艹率): now the usage page 䔞-sh (2026-12-10, ws/images5).
     * 茹: the only 小學堂 form is a rubbing that xxt.py did not detect (shown without -wbg, written by hand in the template); 茀: the 小學堂 forms are dark rubbings, the zi.tools ones are shown instead.
     * Pages with no ancient form of their own (component forms shown or linked instead): 袂 稊 瓶 甕 繘 葛 藟 紱 蒺 蔾 牿 豶 簪 莧.
 * **Character pages, short glosses of line phrases (2026-12-10, editorial pass):** about 95 renderings of whole Zhouyi lines/clauses were removed from ~80 character pages. Very short glosses of two-word line phrases (e.g. 咸臨, 鳴豫, 遯尾, 允升, 反目, 左股) were kept as word glosses. Decide whether these count as translation and should go too.
