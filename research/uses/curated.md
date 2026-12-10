@@ -2212,3 +2212,33 @@ c: {今子有五石之瓠，何不慮以爲大樽，而浮乎江湖 @莊 逍遙�
 ## 斗
 a: {維北有斗，不可以挹酒漿 @詩 小雅 大東}: "ao norte há a Concha (a Ursa Maior), mas não serve para tirar vinho"; {酌以大斗，以祈黃耇 @詩 大雅 行葦}: "servem (o vinho) com a concha grande, pedindo vida longa".
 b: {斗筲之人，何足算也 @論 子路}: 孔子 sobre os governantes do seu tempo: "gente de 斗 e de cesto (de pouca medida): nem vale a pena contar".
+
+## 富
+a: {哿矣富人，哀此惸獨 @詩 小雅 正月}: "os ricos (富人) estão bem; tenho pena dos sozinhos e sem ninguém".
+b: {貧而無諂，富而無驕 @論 學而}: "pobre sem bajular, rico (富) sem soberba".
+c: {富歲，子弟多賴；兇歲，子弟多暴 @孟 告子上}: "nos anos fartos (富歲), os jovens são quase todos bons; nos anos maus, quase todos violentos" (富 da colheita, como 凶 do ano ruim).
+
+## 宜
+a: {宜民宜人，受祿于天 @詩 大雅 假樂}: o senhor "faz bem (宜) ao povo, faz bem às pessoas, e recebe a fortuna do céu".
+b: {之子于歸，宜其室家 @詩 國風 桃夭}: "esta moça vai para a casa do marido, fará bem (宜) à sua casa"; {子之欲歸，不亦宜乎 @左 僖公 22}: "que o senhor queira voltar, não é natural (宜)?".
+c: {天子將出，類乎上帝，宜乎社，造乎禰 @禮 王制}: antes de partir, o filho do céu faz o rito 類 ao deus do alto, o rito 宜 no altar da terra (社) e o 造 no templo do pai: 宜 como nome de uma oferenda.
+
+## 交
+a: {獻醻交錯 @詩 小雅 楚茨}: no banquete do sacrifício, "as taças oferecidas e devolvidas se cruzam (交錯)"; {交交桑扈，率場啄粟 @詩 小雅 小宛}: "o pássaro 桑扈 vai e vem (交交), passa pela eira bicando o grão".
+b: {晏平仲善與人交，久而敬之 @論 公冶長}: "晏平仲 sabia tratar (交) com as pessoas: com o tempo, o respeitavam ainda mais".
+c: {君子之戹於陳、蔡之間，無上下之交也 @孟 盡心下}: "o mestre ficou preso entre 陳 e 蔡 porque não tinha relações (交) com os de cima nem com os de baixo".
+
+## 成
+a: {肇禋。迄用有成，維周之禎 @詩 周頌 維清}: "começaram a oferenda da fumaça; até hoje teve bom fim (有成): é a fortuna de Zhou"; {維此六月，既成我服 @詩 小雅 六月}: "neste sexto mês, já estão prontas (既成) as nossas roupas (de guerra)".
+b: {惟敬五刑，以成三德 @書 呂刑}: "com cuidado nas cinco penas, para completar (成) as três virtudes".
+c: {犧牲不成，粢盛不潔，衣服不備，不敢以祭 @孟 滕文公下}: "se as vítimas não estão prontas (不成), o grão não está limpo e as roupas não estão completas, não se ousa fazer o sacrifício".
+
+## 白
+a: {皎皎白駒，食我場苗 @詩 小雅 白駒}: "o potro branco (白駒), brilhante, come os brotos da minha horta"; {有客有客，亦白其馬 @詩 周頌 有客}: "um hóspede, um hóspede, e os seus cavalos são brancos (白)" (o hóspede é lido como o senhor de 宋, descendente de 殷).
+b: {野有死麕，白茅包之 @詩 國風 野有死麕}: "no campo há uma corça morta, embrulhada no capim branco (白茅)".
+c: {殷人尚白，大事斂用日中，戎事乘翰，牲用白 @禮 檀弓上}: "o povo de 殷 preferia o branco (白): nos funerais, amortalhava ao meio-dia; na guerra, montava cavalos 翰; as vítimas eram brancas".
+
+## 帝
+a: {帝謂文王：無然畔援，無然歆羨 @詩 大雅 皇矣}: "帝 disse ao rei 文: não sejas inconstante, não sejas cobiçoso" (帝 fala ao rei, como uma pessoa).
+b: {帝命不違，至于湯齊 @詩 商頌 長發}: no hino dos descendentes de Shang, "a ordem de 帝 não foi desobedecida, até 湯 (o fundador)".
+c: {其日甲乙。其帝大皡，其神句芒 @禮 月令}: no primeiro mês da primavera (孟春), "os seus dias são 甲 e 乙; o seu 帝 é 大皡, o seu espírito é 句芒": um 帝 para cada estação e direção.
