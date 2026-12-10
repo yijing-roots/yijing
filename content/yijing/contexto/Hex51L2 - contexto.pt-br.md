@@ -11,4 +11,4 @@ title: Hex51L2 - contexto
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): 厲，危也; 億，惜辭也, "億 é uma palavra de lamento"; o 離 é a concha (貝); sob o 艮 (montanha): as colinas; o número do 震 é sete.
 * [[Jingdian Shiwen]]: 億 (também 噫) é uma exclamação; **鄭玄**: 十萬曰億, "cem mil", e o lê com outra pronúncia.
-* **王弼** ([[Zhouyi Zhengyi]]): 億，辭也。貝，資貨、糧用之屬也, "億 é exclamação; os 貝 são os bens, as provisões": perde as provisões e foge; mesmo subindo as colinas, sem comida, não passa de sete dias.
+* **王弼** ([[Zhouyi Zhengyi]]): 億，辭也。貝，資貨、糧用之屬也, "億 é exclamação; os 貝 são os bens, as provisões": lê 喪貝 como perder as provisões e fugir, e os 七日 como o limite de quem sobe as colinas sem comida.
