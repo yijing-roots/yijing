@@ -1492,3 +1492,23 @@ c: {是以甘井近竭，招木近伐 @墨 親士}: "por isso o poço de água d
 a: {心之憂矣，其毒大苦 @詩 小雅 小明}: "o meu coração está aflito: o veneno é muito amargo".
 b: {誰謂荼苦，其甘如薺 @詩 國風 谷風}: "quem diz que a serralha é amarga? é doce como a bolsa-de-pastor"; {匏有苦葉，濟有深涉 @詩 國風 匏有苦葉}: "a cabaça tem folhas amargas, o vau tem passagens fundas" (a cabaça seca servia de boia para atravessar o rio); {有子七人，母氏勞苦 @詩 國風 凱風}: "sete filhos, e a mãe trabalhou duro (勞苦)".
 c: {能少嘗之甘謂甘，多嘗謂苦 @墨 天志下}: "provar um pouco e chamar de doce, provar muito e chamar de amargo" (quem faz isso não sabe o que é doce e o que é amargo); {必先苦其心志，勞其筋骨 @孟 告子下}: "(o céu) primeiro amarga o coração e a vontade, cansa os músculos e os ossos" (de quem vai receber uma grande tarefa).
+
+## 和
+a: {喤喤厥聲，肅雝和鳴，先祖是聽 @詩 周頌 有瞽}: os instrumentos do templo: "forte é o som, grave e harmonioso (和鳴); os antepassados escutam"; {自作不和，爾惟和哉 @書 多方}: "vós mesmos criastes a discórdia: sede harmoniosos (和)".
+b: {和如羹焉 @左 昭公 20}: 晏子 explica ao duque a diferença entre 和 e 同 (igual): "o 和 é como uma sopa": água, fogo, vinagre, molhos, sal e ameixa, que o cozinheiro tempera (宰夫和之); {以他平他謂之和 @國 鄭語}: "equilibrar uma coisa com outra (diferente) chama-se 和"; {君子和而不同，小人同而不和 @論 子路}: "o senhor está em harmonia sem ser igual; o pequeno é igual sem estar em harmonia".
+c: {八音克諧，無相奪倫，神人以和 @書 堯典}: "os oito sons concordam, nenhum toma o lugar do outro: espíritos e homens ficam em harmonia".
+
+## 憂
+a: {心之憂矣，云如之何 @詩 小雅 小弁}: "o meu coração está aflito: que fazer?"; {王事靡盬，憂我父母 @詩 小雅 北山}: "o serviço do rei não tem fim, e me aflijo pelos meus pais"; {假寐永歎，維憂用老 @詩 小雅 小弁}: "deitado sem dormir, suspiro longamente: é a aflição que me envelhece".
+b: {出自北門，憂心殷殷 @詩 國風 北門}: "saio pela porta do norte, o coração aflito"; {外寧必有內憂 @左 成公 16}: "paz fora, e haverá certamente aflição dentro".
+c: {察乎盈虛，故得而不喜，失而不憂 @莊 秋水}: "quem conhece o cheio e o vazio, quando ganha não se alegra, quando perde não se aflige"; {有采薪之憂 @孟 公孫丑下}: "tem a aflição de quem colhe lenha", um modo polido de dizer "está doente".
+
+## 旬
+a: {要囚，服念五六日，至于旬時 @書 康誥}: sobre julgar um preso: "pensar nisso cinco, seis dias, até um 旬 (dez dias)"; {王命召虎，來旬來宣 @詩 大雅 江漢}: "o rei ordenou a 召虎: vai por toda parte (旬), vai espalhar (a ordem)", o 旬 do 說文 (徧, "por toda a volta").
+b: {春，楚子圍鄭，旬有七日 @左 宣公 12}: "na primavera, o senhor de 楚 cercou 鄭 por um 旬 e sete dias" (dezessete dias); {月會、旬修，日完不忘 @國 周語中}: "reunir a cada mês, rever a cada 旬, completar a cada dia, sem esquecer".
+c: {期三百有六旬有六日 @書 堯典}: "o ano tem trezentos e seis 旬 e seis dias" (366 dias).
+
+## 八
+a: {每懷靡及，四牡彭彭，八鸞鏘鏘 @詩 大雅 烝民}: "quatro cavalos a galope, oito guizos (鸞) tilintando"; {於粲洒埽，陳饋八簋 @詩 小雅 伐木}: "a casa varrida e brilhante: servem-se oito tigelas (簋)".
+b: {七月流火，八月萑葦 @詩 國風 七月}: "no sétimo mês a estrela do Fogo desce; no oitavo, (corta-se) o junco"; {遇艮之八 @左 襄公 9}: 穆姜 consulta o milefólio e "encontra o oito de 艮" (veja [[Linhas que mudam]]); {臣筮之，得泰之八 @國 晉語四}: "consultei o milefólio e obtive o oito de 泰".
+c: {百畝之糞，上農夫食九人，上次食八人 @孟 萬章下}: "cem 畝 adubados: o melhor lavrador alimenta nove pessoas, o seguinte oito"; {武王八年征伐耆 @書 耆夜}: "no oitavo ano, o rei 武 atacou 耆" (tiras de 清華, c. 305 AEC).
