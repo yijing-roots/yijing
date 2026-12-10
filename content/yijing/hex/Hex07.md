@@ -39,6 +39,7 @@ tuanzhuan: # commentary
     re: |
       師，眾也，貞正也，能以眾正，可以王矣。
       剛中而應，行險而順，以此毒天下，而民從之，吉又何咎矣。
+    xp: …以王矣剛中而應行險而順以此毒天下而民從…
 xiangzhuan: # image
   sources:
     re: 地中有水，師；君子以容民畜眾。

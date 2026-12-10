@@ -1,5 +1,5 @@
 # The 熹平石經 周易 stone of the Shanghai Museum (巽 to 未濟; not in the 集存), read by us from the
-# douban photo p100720770 (苏台栖乌, 2025-03-21). Only the Zhouyi columns; the 彖傳 columns that follow are not read.
+# douban photo p100720770 (苏台栖乌, 2025-03-21). Only the Zhouyi columns here; the 彖傳 columns are below, as comments (not aligned).
 # Partly visible characters at the top and bottom edges are left out; □ = a character we could not read.
 ## SHM | Shanghai Museum stone, face 1 | 巽 to 未濟
 小亨利□攸往利見
@@ -11,3 +11,9 @@
 ䷾既濟亨小利貞初吉終亂初九曳其輪濡其尾
 六濡其首厲䷿未濟亨小狐汔濟濡其尾无攸
 九有孚于飲酒无咎濡首有孚失是
+# 彖傳 columns of the same face (read 2026-12-10 from the same photo; written by hand into tuanzhuan.sources.xp of Hex01-07):
+# …成時乘六龍以御天乾道辯化各正性命保合…   (乾; 辯 for 變, the middle of 辯 is 言)
+# …攸行先迷失道後順得常西南得朋乃與類行…   (坤)
+# …而止蒙蒙亨以亨行時中也匪我求童蒙童蒙求…   (蒙; 屯 not on the stone)
+# …乎天位以正中也利涉大川往有功也・訟上剛…   (需, then 訟 after a round dot)
+# …以王矣剛中而應行險而順以此毒天下而民從…   (師)

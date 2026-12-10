@@ -5,13 +5,15 @@ As estelas de pedra Xiping (熹平石經): os clássicos confucianos gravados em
 
 ## Como lemos
 * Cada estela tem colunas de 73 caracteres (羅振玉: 「行均七十三字」); o texto é contínuo, sem pontuação. Cada hexagrama começa com o seu desenho (por exemplo ䷓) e o nome.
-* Nossa fonte `xp` vem da transcrição do [[Ma Heng Jicun]] (fragmentos 227-240, os do texto do Zhouyi), alinhada com o texto recebido por um programa nosso; `…` marca o que não sobreviveu e `�` um único caractere perdido. As formas incomuns do fragmento 234 (威止, 轝, 簠) foram conferidas no decalque (prancha 35); as outras seguem a transcrição do 集存.
+* Nossa fonte `xp` vem da transcrição do [[Ma Heng Jicun]] (fragmentos 227-240, os do texto do Zhouyi), alinhada com o texto recebido por um programa nosso; `…` marca o que não sobreviveu e `�` um único caractere perdido. Em 2026-12-10 conferimos a transcrição com os decalques do 集存 (pranchas 33-37 e 88: fragmentos 227-1, 228-232, 234, 236-240); os fragmentos 227-2, 227b, 233 e 235 não têm decalque no livro e seguem só a transcrição. Mudamos três coisas, onde o decalque é claro: 寋 por 蹇 no [[Hex39]], 劓劊 por 劓刖 no [[Hex47L6]], 攺 por 改 no [[Hex48]] (veja abaixo).
 * Outras referências: 羅振玉《漢熹平石經殘字集錄》 (as páginas escaneadas do [ctext.org](https://ctext.org/library.pl?if=gb&res=114009)); 屈萬里《漢石經周易殘字集證》 (1961; citado pelo [[Wang Huaping 2020]], não temos).
-* Ainda falta: a pedra do Museu de Xangai com o 巽 até o 未濟 (não está no 集存; temos uma foto de uma nota do douban).
+* A pedra do Museu de Xangai, com o 巽 até o 未濟, não está no 集存: lemos numa foto de uma nota do douban as nove colunas do Zhouyi e, na mesma face, cinco colunas do 彖傳 (do [[Hex01]] ao [[Hex07]]: 乾道辯化 por 變化, como 虎辯 no [[Hex49L5]]; um ponto ・ antes de 訟).
 
-**Comparação com 羅振玉 (2026-12-09).** O 《漢熹平石經殘字集錄》 de 羅振玉 (anos 1930) escreve à mão os fragmentos que ele conhecia: só uma parte dos que o [[Ma Heng Jicun]] reuniu depois. Comparamos cada fileira dele com os nossos valores de `xp`. Tudo concorda, exceto três pontos, que ficam para conferir nas fotos das pedras (os decalques) quando chegar o livro impresso do 集存:
-* [[Hex47L6]]: o 集存 imprime 劓刖; 羅振玉 escreve 劓劊 e diz que era também o texto de 京房 (o texto recebido tem 臲卼). Mantivemos 劓刖.
-* [[Hex51L2]]: o 集存 imprime 齊; 羅振玉 desenha 齊 com a parte da esquerda perdida (só o contorno) e lê 躋, como o texto recebido (躋于九陵, aqui sem 于). Mantivemos 齊.
-* [[Hex39]]: 羅振玉 diz que a pedra escreve os quatro 蹇 do hexagrama com outra forma; na impressão dele a diferença não fica clara. Mantivemos 蹇.
+**Comparação com 羅振玉 (2026-12-09) e com os decalques (2026-12-10).** O 《漢熹平石經殘字集錄》 de 羅振玉 (anos 1930) escreve à mão os fragmentos que ele conhecia: só uma parte dos que o [[Ma Heng Jicun]] reuniu depois. Comparamos cada fileira dele com os nossos valores de `xp`; tudo concorda, exceto três pontos, que depois conferimos nos decalques do 集存:
+* [[Hex47L6]]: o 集存 imprime 劓刖; 羅振玉 escreve 劓劊 e diz que era também o texto de 京房 (o texto recebido tem 臲卼). No decalque (prancha 88), o segundo caractere tem o teto de 亼 e as caixas empilhadas de 會, com 刂 ao lado: é 劊. Corrigimos para 劓劊.
+* [[Hex51L2]]: o 集存 imprime 齊; 羅振玉 escreve 濟 na fileira e lê 躋 na nota, como o texto recebido (躋于九陵, aqui sem 于). No decalque, a pedra está quebrada bem ali: só sobra a parte de baixo, à direita, de um caractere (traços que cabem no fim de 齊); a parte da esquerda, onde estaria 足 (躋) ou 氵 (濟), se perdeu. Mantivemos 齊, que é só o que se vê.
+* [[Hex39]]: 羅振玉 diz que a pedra escreve os 蹇 do hexagrama como 寋 (寒 abreviado sobre 㔾). O decalque confirma, nos seis: embaixo, uma pequena forma em gancho, não o 足 largo que a mesma pedra tem em 鼎折足 ([[Hex50L4]]). Corrigimos para 寋 (veja [[Hex39 - 蹇 e 謇]]).
 
-Ele também anota, nas mesmas pedras, 利用攸往 no [[Hex42]] (recebido: 利有攸往), 虎辯 no [[Hex49L5]] (recebido: 變) e 艮其止 no [[Hex52L1]] (recebido: 趾), que os nossos valores já têm.
+Também no decalque: no [[Hex48]], os dois 改 têm à esquerda uma forma fechada no alto, com o traço vertical descendo desde cima (巳, não 己): é 攺, a forma antiga de 改, como diz o [[Wang Huaping 2020]] (p.335). Corrigimos para 攺. No [[Hex06]], de 懫 só sobra o 忄 da esquerda (o resto se quebrou). No [[Hex39L5]], o 集存 imprime 崩來 (recebido: 朋來); no decalque não vemos o 山 por cima: vemos só a forma de 朋, como em 朋至 ([[Hex40L4]]), logo abaixo do 㔾 de 寋. Mantivemos 崩, a conferir.
+
+羅振玉 também anota, nas mesmas pedras, 利用攸往 no [[Hex42]] (recebido: 利有攸往), 虎辯 no [[Hex49L5]] (recebido: 變) e 艮其止 no [[Hex52L1]] (recebido: 趾), que os nossos valores já têm.

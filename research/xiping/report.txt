@@ -41,8 +41,7 @@
 233	天子小人弗克	天子小人弗克	Hex14L3..Hex14L3	score=18	start=1083
 233	五不富以其鄰	五不富以其鄰	Hex15L5..Hex15L5	score=18	start=1156
 233	六冥豫成有渝	六冥豫成有渝	Hex16L6..Hex16L6	score=18	start=1230
-233	六拘係之乃從維	六拘系之乃從維	Hex17L6..Hex17L6	score=16	start=1303
-   variant Hex17L6: 系 -> 係
+233	六拘係之乃從維	六拘係之乃從維	Hex17L6..Hex17L6	score=21	start=1303
 233	吝六五幹父之蠱	吝六五幹父之蠱	Hex18L4..Hex18L5	score=21	start=1376
 234	王用亨	王用亨	Hex17L6..Hex17L6	score=9	start=1311
 234	譽上九不	譽上九不	Hex18L5..Hex18L6	score=12	start=1384
@@ -66,8 +65,14 @@
 236	艱貞	艱貞	Hex36..Hex36	score=6	start=2601
 237	悔厲吉婦子嘻嘻終吝六四富家大吉九五王假有家勿恤吉上九有孚威如終吉䷥睽小事	悔厲吉婦子嘻嘻終吝六四富家大吉九五王假有家勿恤吉上九有孚威如終吉䷥睽小事	Hex37L3..Hex38	score=108	start=2721
 237	初有終九四睽孤遇元夫交孚厲无咎六五悔亡厥宗噬膚往何咎上九睽孤見豕負塗載	初有終九四睽孤遇元夫交孚厲无咎六五悔亡厥宗噬膚往何咎上九睽孤見豕負塗載	Hex38L3..Hex38L6	score=105	start=2795
-237	來譽六二王臣蹇蹇匪躬之故九三往蹇來反六四往蹇來連九五大蹇崩來上六往蹇	來譽六二王臣蹇蹇匪躬之故九三往蹇來反六四往蹇來連九五大蹇朋來上六往蹇	Hex39L1..Hex39L6	score=97	start=2869
+237	來譽六二王臣寋寋匪躬之故九三往寋來反六四往寋來連九五大寋崩來上六往寋	來譽六二王臣蹇蹇匪躬之故九三往蹇來反六四往蹇來連九五大蹇朋來上六往蹇	Hex39L1..Hex39L6	score=67	start=2869
+   variant Hex39L2: 蹇 -> 寋
+   variant Hex39L2: 蹇 -> 寋
+   variant Hex39L3: 蹇 -> 寋
+   variant Hex39L4: 蹇 -> 寋
+   variant Hex39L5: 蹇 -> 寋
    variant Hex39L5: 朋 -> 崩
+   variant Hex39L6: 蹇 -> 寋
 237	負且乘致寇至貞吝九四解而拇朋至斯孚六五君子維有解吉有孚于小人上六	負且乘致寇至貞吝九四解而拇朋至斯孚六五君子維有解吉有孚于小人上六	Hex40L3..Hex40L6	score=96	start=2944
 237	无咎酌損之九二利貞征凶弗損益之六三三人行則損一人一人行則得其友	无咎酌損之九二利貞征凶弗損益之六三三人行則損一人一人行則得其友	Hex41L1..Hex41L3	score=93	start=3018
 237	益利用攸往利涉大川初九利用為大作元吉无咎六二或益之十朋之龜	益利有攸往利涉大川初九利用為大作元吉无咎六二或益之十朋之龜	Hex42..Hex42L2	score=82	start=3093
@@ -80,11 +85,12 @@
    absent Hex46L2: 用
 237	入于幽谷三歲不覿九二困于酒食朱紱方來利用亨祀征	入于幽谷三歲不覿九二困于酒食朱紱方來利用享祀征	Hex47L1..Hex47L2	score=64	start=3541
    variant Hex47L2: 享 -> 亨
-237	困于葛藟于劓刖曰動悔有悔征吉䷯井改邑不改井无	困于葛藟于臲卼曰動悔有悔征吉䷯井改邑不改井无	Hex47L6..Hex48	score=56	start=3615
+237	困于葛藟于劓劊曰動悔有悔征吉䷯井攺邑不攺井无	困于葛藟于臲卼曰動悔有悔征吉䷯井改邑不改井无	Hex47L6..Hex48	score=46	start=3615
    variant Hex47L6: 臲 -> 劓
-   variant Hex47L6: 卼 -> 刖
-237	其福六四井甃无咎九五井洌寒泉食上六井收勿幕	其福六四井甃无咎九五井冽寒泉食上六井收勿幕	Hex48L3..Hex48L6	score=58	start=3690
-   variant Hex48L5: 冽 -> 洌
+   variant Hex47L6: 卼 -> 劊
+   variant Hex48: 改 -> 攺
+   variant Hex48: 改 -> 攺
+237	其福六四井甃无咎九五井洌寒泉食上六井收勿幕	其福六四井甃无咎九五井洌寒泉食上六井收勿幕	Hex48L3..Hex48L6	score=63	start=3690
 237	吉九五大人虎辯未占有孚上六君子豹辯小人革	吉九五大人虎變未占有孚上六君子豹變小人革	Hex49L4..Hex49L6	score=50	start=3766
    variant Hex49L5: 變 -> 辯
    variant Hex49L6: 變 -> 辯
@@ -133,7 +139,7 @@
 240	无咎弗	无咎弗	Hex62L4..Hex62L4	score=9	start=4792
 240	逐七日得	逐七日得	Hex63L2..Hex63L2	score=12	start=4865
 240	曳其輪	曳其輪	Hex64L2..Hex64L2	score=9	start=4938
-SHM	小亨□□攸往利見	小亨利有攸往利見	Hex57..Hex57	score=18	start=4405
+SHM	小亨利□攸往利見	小亨利有攸往利見	Hex57..Hex57	score=21	start=4405
 SHM	上九巽在牀下喪其齊斧貞凶䷹兌亨	上九巽在床下喪其資斧貞凶䷹兌亨	Hex57L6..Hex58	score=35	start=4473
    variant Hex57L6: 床 -> 牀
    variant Hex57L6: 資 -> 齊

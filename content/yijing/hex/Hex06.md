@@ -46,6 +46,7 @@ tuanzhuan: # commentary
       終凶；訟不可成也。
       利見大人；尚中正也。
       不利涉大川；入于淵也。
+    xp: ・訟上剛…
 xiangzhuan: # image
   sources:
     re: 天與水違行，訟；君子以作事謀始。

@@ -3,11 +3,12 @@ title:
   en: Hex39 - 蹇 and 謇 (notes on the variants)
   pt-br: Hex39 - 蹇 e 謇 (notas sobre as variantes)
 ---
-O nome do [[Hex39]] e o par 蹇蹇 do [[Hex39L2]] são escritos de quatro jeitos nas fontes antigas: com o pé (蹇), com o andar (䞿), com a fala (訐, 謇). Esta página reúne o que o [[Wang Huaping 2020]] (pp.278-281) registra e discute.
+O nome do [[Hex39]] e o par 蹇蹇 do [[Hex39L2]] são escritos de cinco jeitos nas fontes antigas: com o pé (蹇), sem o pé (寋, na pedra Han), com o andar (䞿), com a fala (訐, 謇). Esta página reúne o que o [[Wang Huaping 2020]] (pp.278-281) registra e discute.
 
 ## Fatos
 ### As grafias
-* **蹇** (足, "pé", + 寒 abreviado, o som): o texto recebido e a pedra de [[Xiping]]. O [[Shuowen Jiezi]]: "蹇，跛也" — "蹇 é mancar".
+* **蹇** (足, "pé", + 寒 abreviado, o som): o texto recebido. O [[Shuowen Jiezi]]: "蹇，跛也" — "蹇 é mancar".
+* **寋** (寒 abreviado, o som, sobre 㔾, sem o pé): a pedra de [[Xiping]], nos seis 蹇 do [[Hex39L2]] ao [[Hex39L6]]. Conferimos no decalque (prancha 88 do [[Ma Heng Jicun]], 2026-12-10): embaixo há só uma pequena forma em gancho, como 㔾 ou 巳, e não o 足 largo, com a perna estendida, que a mesma pedra tem em 鼎折足 ([[Hex50L4]]). 羅振玉 (《漢熹平石經殘字集錄》) já dizia que a pedra escreve todos os 蹇 deste hexagrama como 寋; a transcrição do 集存 normaliza para 蹇.
 * **䞿** (走, "andar, correr", + 蹇 abreviado): Mawangdui (o nome, e 䞿＝ no [[Hex39L2]]), o 衷 e o 二三子問 de Mawangdui ([[Mawangdui Yizhuan]]). O [[Shuowen Jiezi]] tem este caractere: "䞿，走皃。从走，蹇省聲" — "䞿 é o jeito de andar; tem 走, e 蹇 abreviado dá o som".
 * **訐** (言, "fala", + 干, o som): o manuscrito de Xangai (o nome e 訐＝ no [[Hex39L2]]). O [[Shuowen Jiezi]]: "訐，面相厈罪，相告訐也" — "訐 é acusar alguém na cara, denunciar".
 * **謇** (言 + 蹇 abreviado): as citações da época Han e depois:
