@@ -21,8 +21,6 @@ This file is for 元, the Claude who coordinates the work on this project, and f
 - Memory (`~/.claude/projects/-src-compartilhado-iching/memory/`): rules learned from the team (one file each, index in MEMORY.md).
 - `research/tools/README.md`: the helper scripts.
 
-## Planned (2026-12-10)
-- Split CLAUDE.md into smaller documents under `notes/` (sources catalogue, conventions, open tasks, review lists), keeping CLAUDE.md short with pointers.
-- Reorganise `srcmat`: separate what may go into git (public-domain texts, our scripts and data, public-domain images such as the BnF Dunhuang photos) from the copyrighted books.
-- Remove the "do usuário" / "nossa" distinction in the content (one voice: "nossa").
-- Later: word pages built from the ancient texts (and a search for indirect quotations of the Yi).
+## Done and planned
+- Done (2026-12-10): CLAUDE.md split into `notes/`; our scripts, data, classical texts and public-domain images moved into `research/` (tracked); `srcmat/` keeps the copyrighted material; one voice ("nossa") on the site; iching → yijing; the private cast page.
+- Next: word pages built from the ancient texts (research/texts), with a search for indirect quotations of the Yi; the translations, together.
