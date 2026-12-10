@@ -14,6 +14,7 @@ name:
     fu: 艮
     ma: 狠
     sh: 艮
+    tsi-sf: "艮"
     mw-ezw: "根"
     mw-zh: "謹"
 

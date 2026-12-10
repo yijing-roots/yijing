@@ -15,6 +15,7 @@ name:
     ma: 兌
     sh: …
     xp: 兌
+    tsi-sf: "兌"
     mw-zh: "說"
 
 zhouyi: # judgement

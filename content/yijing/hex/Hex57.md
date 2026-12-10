@@ -13,6 +13,7 @@ name:
     mw: �
     ma: 巽
     sh: …
+    tsi-sf: "[[巺-tsi]]"
     sw: "顨"
 
 zhouyi: # judgement
