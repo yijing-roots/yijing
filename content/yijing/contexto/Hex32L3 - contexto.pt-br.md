@@ -16,3 +16,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **二三子問** ([[Ersanzi wen]], col. 31上-31下; [[Jicheng III]] p.57 do PDF): cita 不恆亓德，或承之憂，貞藺 (憂 onde o nosso mw tem 羞). Confúcio: "fala do homem pequeno que conhece o bem e não o faz", que avança sem parar e larga tudo no primeiro prejuízo.
 * **繆和** ([[Miao He]], col. 53上-54上; [[Jicheng III]] p.142 do PDF): cita 不恆亓德，或承之羞，貞閵 (o nosso mw tem [[𢪻-mw]] onde o 繆和 tem 承). "Fala da conduta sem constância": então não se distingue o próximo do distante.
+
+## Comentários antigos
+* **荀爽** (via [[Zhouyi Jijie]], 卷7): quer a linha 1, a 2 o separa; quer alegrar a 5, a 4 o separa: "a intenção não tem onde se firmar".
+* [[Jingdian Shiwen]]: 或 é 有, "haver", ou 常, "sempre"; **鄭玄** escreve 咸承.
+* **王弼** ([[Zhouyi Zhengyi]]): nem em cima nem embaixo nem no meio: "a sua parte não se fixa"; a conduta sem constância se contradiz.

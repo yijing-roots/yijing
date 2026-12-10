@@ -18,3 +18,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **衷** ([[Yi zhi yi]], col. 26上; [[Jicheng III]] p.102 do PDF): 或鑵在淵 (o mw tem um caractere raro, [[⿰魚龠-mw]]) é "esconder-se e conseguir ficar quieto".
 * **衷** ([[Yi zhi yi]], col. 32下-33上; [[Jicheng III]] p.105 do PDF): quem não mergulha não salta; cita 或鑵在淵，无咎, e Confúcio acrescenta: "saltar sempre é perigoso" (恆鑵則凶).
+
+## Comentários antigos
+* **干寶** (via [[Zhouyi Jijie]], 卷1): 躍者，暫起之言, "saltar é erguer-se por um instante": já não está na terra e ainda não voa no céu; o 淵 ("abismo") é a linha 1, de onde o dragão sobe; 或 é dúvida. Para ele, 武王 que avança até 孟津 e recua.
+* [[Jingdian Shiwen]]: o 廣雅 explica 躍 como 上, "subir".

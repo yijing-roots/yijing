@@ -15,3 +15,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **二三子問** ([[Ersanzi wen]], col. 34下-35下; [[Jicheng III]] p.59 do PDF): cita 豐，亨。王叚之，勿憂，宜日中. Confúcio: 豐 é "grande…"; 勿憂 é usar os capazes sem os prejudicar; o sol do meio-dia está no auge; 黃帝 teve quatro ajudantes e 堯 três ministros: o auge dos grandes reis dura muito, por isso 宜日中.
 * **衷** ([[Yi zhi yi]], col. 21下-22下; [[Jicheng III]] p.101 do PDF): o "vazio e cheio" de 豐 (酆 no 衷) é um dos "cinco textos" da falha do firme.
+
+## Comentários antigos
+* [[Jingdian Shiwen]]: 豐 é 大, "grande"; "o sentido de espesso, brilhante e grande"; **鄭玄**: "豐 quer dizer 倎, a ideia de cheio". Diz também que a forma certa é 豐, e que escrever 豆 embaixo seria 禮 (豊): "as pessoas confundem há muito tempo". 假 é 至; **馬融**: 大.
+* **干寶** (via [[Zhouyi Jijie]], 卷11): o 坎 é a noite, o 離 o dia; o 離 chega ao lugar do céu: "o sol a pino"; "o sábio de grande virtude e coração pequeno", no alto, não afrouxa o cuidado; e cita o [[Shijing]]: 上帝臨女，無貳爾心 (大雅 大明).
+* **王弼** ([[Zhouyi Zhengyi]]): 豐 é "abrir o pequeno e fazer passar o escondido": senhor do mundo, deve, como o sol do meio-dia, iluminar tudo.

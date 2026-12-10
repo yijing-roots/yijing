@@ -20,5 +20,11 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **衷** ([[Yi zhi yi]], col. 13上-14下; [[Jicheng III]] p.98 do PDF): cita, junto com o 虎視 de [[Hex27L4]], o 毋虞 de 肫 (肫 por 屯; o nosso mw tem 毋華). A frase que explica os dois está perdida.
 
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 即，就也, "ir atrás"; 虞 é 虞人, "o guarda que cuida das aves e feras" (da caça, nos montes e bosques); 山足稱麓, "o pé do monte se chama 麓"; 幾 é 近, "perto"; 舍 é 置, "largar".
+* **王肅** (via [[Jingdian Shiwen]]): escreve 麓 em vez de 鹿 ("ir ao pé do monte", não "ir atrás do veado"); **鄭玄** (ibid.) escreve 機 em vez de 幾: 弩牙也, "o gatilho da besta".
+* **孔穎達** ([[Zhouyi Zhengyi]]): na caçada, quem vai atrás do veado precisa do 虞 que estude o terreno; sem ele, entra à toa no bosque e não pega nada. 王弼 lê 幾 como uma partícula (辭).
+* **馬融** (via [[Jingdian Shiwen]]): 吝 é 恨, "pesar".
+
 ## História e costumes
 * O 山虞 do [[Zhouli]] (地官) cuida das matas e, na grande caçada, prepara o terreno e reúne a caça (若大田獵，則萊山田之野). Ver [[História e costumes no Zhouyi]].

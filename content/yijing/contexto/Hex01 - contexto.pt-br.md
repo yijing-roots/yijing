@@ -20,3 +20,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 3上-4上; [[Jicheng III]] p.44-45 do PDF): continua sobre o dragão: ele se transforma em ave, inseto e peixe sem perder a forma própria; o nome de "senhor" (君子) cabe a quem tem essa virtude; e diz que as palavras 黃常 ([[Hex02L5]]) e 不習 ([[Hex02L2]]) "chegam perto disso".
 * **衷** ([[Yi zhi yi]], col. 29上-30上; [[Jicheng III]] p.104 do PDF): 鍵 (o nome do hexagrama na seda) é "o mais velho dos oito trigramas", e o nove (九) "o maior dos traços". E descreve o desenho: "a forma do 九: cabeça inclinada para baixo, corpo de cobra, curvado: é da família do dragão"; por isso o dragão "mora embaixo e chega em cima": embaixo é 潛, em cima é 亢. Uma leitura do próprio desenho do caractere 九, de cerca de 190 AEC.
 * **衷** ([[Yi zhi yi]], col. 1上-1下; [[Jicheng III]] p.90 do PDF) e (col. 28上-28下, p.102-103): seis traços firmes sem nenhum flexível são "o grande yang", o sentido do céu; a virtude máxima de 鍵 é "firme e capaz de ceder" (剛而能讓).
+
+## Comentários antigos
+* **子夏傳** (via [[Zhouyi Jijie]], 卷1): 元，始也。亨，通也。利，和也。貞，正也: 元 é "começo", 亨 "passar, comunicar", 利 "harmonia", 貞 "retidão". É a leitura das "quatro virtudes" (四德) que toda a tradição seguiu.
+* **孔穎達** ([[Zhouyi Zhengyi]]): o hexagrama se chama 乾 e não 天 ("céu") porque 天 é o nome do corpo e 乾 o do seu agir: o 說卦 diz 乾，健也, "vigor".

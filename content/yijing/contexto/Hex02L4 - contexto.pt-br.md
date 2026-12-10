@@ -20,3 +20,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 13上-14下; [[Jicheng III]] p.48 do PDF): cita 聒囊，無咎無譽 (聒 por 括; aqui o nosso mw está perdido). Confúcio: "fala de fechar a boca do homem pequeno": quem fala muito erra muito. Os discípulos perguntam se o sábio também deve fechar a boca; Confúcio: a fala do sábio é "a cabeça da virtude".
 * **衷** ([[Yi zhi yi]], col. 27上; [[Jicheng III]] p.102 do PDF): 聒囊，无咎 é "falar sem som".
 * **衷** ([[Yi zhi yi]], col. 39下-40下; [[Jicheng III]] p.108 do PDF): o senhor fala do que está fora da culpa; quando não é hora, fecha-se e observa. Cita 聒囊，无咎, e Confúcio diz: "é não falar"; e calar também não traz louvor.
+
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 括，結也, "amarrar": o saco amarrado com corda.
+* [[Jingdian Shiwen]]: 括 é 結; o 方言: 閉, "fechar"; o 廣雅: 塞, "tapar".
+* **干寶** (via [[Zhouyi Jijie]], 卷2): o 8º mês: céu e terra vão se fechar, o sábio se esconde e espera.

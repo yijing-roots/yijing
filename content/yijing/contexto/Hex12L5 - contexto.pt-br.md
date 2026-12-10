@@ -16,3 +16,9 @@ title: Hex12L5 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **要** ([[Yao]], col. 8下-9下; [[Jicheng III]] p.117 do PDF): o senhor em paz não esquece o perigo, e o que vive não esquece a ruína; por isso o país se mantém. Cita 亓亡亓亡，毄于枹桑 (o nosso mw tem 擊于枹𦶿). O mesmo trecho está no 繫辭下 recebido, mas não no 繫辭 da seda.
+
+## Comentários antigos
+* [[Jingdian Shiwen]]: 休 é 美, "belo", ou 息, "parar, descansar".
+* **京房** (via [[Zhouyi Jijie]], 卷4): 桑有衣食人之功, "a amoreira tem o mérito de vestir e alimentar as pessoas" (as folhas criam o bicho-da-seda), como o sábio cobre e sustenta como o céu e a terra. **陸績** (ibid.): 包，本也, "raiz": firme como amarrado com a corda do 巽. **荀爽** (ibid.): a amoreira é "escura em cima, amarela embaixo", como céu e terra.
+* **鄭玄** (via [[Zhouyi Jijie]], 卷4): é como quando 紂 prendeu 文王 em 羑里, e quatro ministros ofereceram coisas raras e preciosas, e ele enfim escapou.
+* **李鼎祚** ([[Zhouyi Jijie]], 卷4): 其亡其亡 é "o suspiro de quem está perto da morte"; 其 é como 幾, "quase"; montanha e terra (as linhas 2-4) são o campo, e madeira (巽) no campo, "nada melhor que a amoreira".

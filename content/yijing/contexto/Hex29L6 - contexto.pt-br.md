@@ -9,5 +9,10 @@ title: Hex29L6 - contexto
 * **三歲**
     * 自我徂爾，三歲食貧 ([[Shijing]], 國風 氓): "desde que fui para a tua casa, três anos comendo pobreza".
 
+## Comentários antigos
+* **劉** (via [[Jingdian Shiwen]]): 三股曰徽，兩股曰纆, "três fios é 徽, dois é 纆": nomes de cordas; **虞翻** (via [[Zhouyi Jijie]], 卷6): 徽纆，黑索也, "corda preta"; 寘，置也.
+* **虞翻** (via [[Zhouyi Jijie]], 卷6): "fora da prisão se plantavam nove jujubeiras espinhosas": por isso a "mata de espinhos". [[Jingdian Shiwen]]: **劉** escreve 示 por 寘 ("deliberar diante de todos debaixo dos nove espinheiros"); o **子夏傳** 湜, **姚信** 寔.
+* **王弼** ([[Zhouyi Zhengyi]]): no extremo do perigo; três anos é o tempo em que o caminho perigoso se aplana.
+
 ## História e costumes
 * 叢棘: as jujubeiras espinhosas que cercavam o lugar onde se julgava e se prendia ([[Zhouli]], 秋官, 朝士; 虞翻). Ver [[História e costumes no Zhouyi]].

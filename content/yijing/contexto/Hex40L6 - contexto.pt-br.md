@@ -16,3 +16,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **二三子問** ([[Ersanzi wen]], col. 32上-32下; [[Jicheng III]] p.58 do PDF): cita 公用射鵻于高庸之上，无不利, sem o 獲之 do nosso mw (獾之). Confúcio: fala do governante de alto propósito que procura os capazes; achando-os no alto, aproveita a sua posição.
 * **繫辭** ([[Mawangdui Xici]], col. 40下-41下; [[Jicheng III]] p.82 do PDF): cita a linha com 獲之. Confúcio: o pássaro é a caça, o arco é a ferramenta, quem atira é o homem; o senhor guarda a ferramenta consigo e espera a hora de agir. É o texto do 繫辭下 recebido.
+
+## Comentários antigos
+* [[Jingdian Shiwen]]: 隼 é, no comentário de 毛詩 sobre plantas e bichos, o 鷂 (o gavião); **馬融**: 墉 é 城, "a muralha". O texto do [[Zhouyi Jijie]] tem 庸.
+* **虞翻** (via [[Zhouyi Jijie]], 卷8): o 公 é a linha 3; 離 é o gavião. **李鼎祚** (ibid.): 艮 é a montanha e o palácio; a 3, no meio da montanha, é o muro alto.
+* **王弼** ([[Zhouyi Zhengyi]]): o muro não é lugar de gavião, nem o alto é lugar da linha 3: no extremo do desatar, tira-se a desordem; "agir só no extremo, levantar-se só com tudo pronto": por isso pega.

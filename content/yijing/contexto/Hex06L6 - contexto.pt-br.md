@@ -11,3 +11,9 @@ title: Hex06L6 - contexto
     * 鄭伯之享王也，王以后之鞶鑒予之 ([[Zuozhuan]], 莊公 21, 673 AEC): o rei dá ao senhor de 鄭 "o cinto com espelho da rainha"; o senhor de 虢 recebe uma taça, e 鄭 se ofende: o presente mede a honra.
 * **終朝**
     * 終朝采綠，不盈一匊 ([[Shijing]], 小雅 采綠): "a manhã inteira colhendo capim verde, e não encho as duas mãos".
+
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 錫 é o dom feito pelo rei com a sua ordem; 鞶帶，大帶, "a faixa grande", e 男子鞶革, "os homens têm a faixa de couro". **荀爽** (ibid.): o 鞶帶 é "a roupa do templo dos antepassados".
+* **馬融** (via [[Jingdian Shiwen]]): 鞶 é 大, "grande"; 終朝 é "da aurora à hora da refeição" (a manhã); 王肅 escreve 槃 por 鞶 e explica 褫 como 解, "desatar"; **鄭玄** escreve 拕, "puxar".
+* **翟玄** (via [[Zhouyi Jijie]], 卷3): as linhas firmes brigam pela faixa, e numa só manhã cada uma a toma uma vez: três vezes.
+* **王弼** ([[Zhouyi Zhengyi]]): ganhou o processo, mas "a honra ganha num processo, como guardá-la?".

@@ -12,3 +12,8 @@ title: Hex24L1 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **要** ([[Yao]], col. 10上-10下; [[Jicheng III]] p.118 do PDF): "o filho da família 顏 (o discípulo 顏回) quase chegou lá": quando havia algo errado, sempre o via, e nunca o repetia. Cita 不遠復，无墓誨，元吉 (o nosso mw tem 无提悔). O mesmo trecho está no 繫辭下 recebido, mas não no 繫辭 da seda.
+
+## Comentários antigos
+* [[Jingdian Shiwen]]: 祗 é palavra vazia (辭), assim também **馬融**; **韓康伯**: 大, "grande"; **鄭玄**: 病, "doença"; **王肅** escreve 禔, e **陸績** explica 禔 como 安, "tranquilo"; o **九家易** escreve 㩼.
+* **崔覲** (via [[Zhouyi Jijie]], 卷6): do 坤 volta-se ao 震 mudando esta linha: "não longe, volta".
+* **王弼** ([[Zhouyi Zhengyi]]): quem não volta depressa se perde; voltar logo, "perto do arrependimento, volta atrás": assim os males ficam longe.

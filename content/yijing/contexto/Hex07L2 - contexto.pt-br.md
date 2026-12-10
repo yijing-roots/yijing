@@ -14,3 +14,9 @@ title: Hex07L2 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **昭力** ([[Zhao Li]], col. 7上-9下; [[Jicheng III]] p.153 do PDF): 昭力 pergunta se o Yi tem um sentido para o governante; a resposta: o 王參賜命 de 師, o 王參毆 de 比 ([[Hex08L5]]) e o 自邑告命 de 泰 ([[Hex11L6]]). O governante dá pessoalmente aos seus 大夫 e os 大夫 aos funcionários: são os "três chamados" (參詔); perder o país é culpa do governante que não conhece os seus 大夫. O 昭力 escreve 參賜 onde o nosso mw tem 三湯.
+
+## Comentários antigos
+* **荀爽** (via [[Zhouyi Jijie]], 卷3): três é o número em que a virtude yang se completa.
+* **李鼎祚** ([[Zhouyi Jijie]], 卷3): cita o 周禮: 一命受職，再命受服，三命受位, "na primeira nomeação se recebe o cargo, na segunda as roupas, na terceira a posição".
+* **九家易** (via [[Zhouyi Jijie]], 卷3): 武王, que já recebera o mandato mas ainda não subira ao trono, no meio do exército.
+* [[Jingdian Shiwen]]: 鄭玄 escreve 賜 (dar) por 錫; no 象, 鄭玄 explica 寵 como 光耀, "brilho", e 王肅 escreve 龍.

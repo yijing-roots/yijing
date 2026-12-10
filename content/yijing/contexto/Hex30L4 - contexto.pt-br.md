@@ -8,5 +8,10 @@ title: Hex30L4 - contexto
     * 旱魃為虐，如惔如焚 ([[Shijing]], 大雅 雲漢): "o demônio da seca faz o seu mal, como chama, como incêndio".
     * 武王親釋其縛。受其璧而祓之，焚其櫬 ([[Zuozhuan]], 僖公 6, 654 AEC): quando 微子 se rendeu, 武王 "desatou ele mesmo as suas cordas, recebeu o seu jade, purificou-o e queimou o caixão (que o vencido trazia)".
 
+## Comentários antigos
+* [[Jingdian Shiwen]]: 突: o 字林: "sair de repente".
+* **荀爽** (via [[Zhouyi Jijie]], 卷6): o yang sobe, "a chama se espalha": 突如; o yin desce, "cinza e carvão caindo": 其來如; queima, entra no 坎 (morre), o fogo se apaga e a cinza se perde (é jogada fora).
+* **王弼** ([[Zhouyi Zhengyi]]): é a passagem da luz: "o escuro começa a clarear"; a chama cresce e quer queimar o de cima: não dura; sem par e sem apoio, "ninguém o aceita".
+
 ## Leituras
 * [[Wang Huaping 2020]] (pp.219-220) segue 曾憲通: 出 é "dar à luz" (Fuyang tem 其出如，其來如); 焚 = 僨, "cair"; 死如, 棄如: um parto súbito, o bebê morto e abandonado. O 說文 explica 突 (o 子 de cabeça para baixo) citando 突如其來如.

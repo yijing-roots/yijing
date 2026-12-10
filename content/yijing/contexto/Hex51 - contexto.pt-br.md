@@ -14,3 +14,8 @@ title: Hex51 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
 
 * **衷** ([[Yi zhi yi]], col. 11下-12下; [[Jicheng III]] p.98 do PDF): cita 辰驚百里 (辰, como o nosso mw): "serve de aviso".
+
+## Comentários antigos
+* **鄭玄** (via [[Zhouyi Jijie]], 卷10): o trovão é "o sopro que move as coisas"; "o som do trovão se ouve a cem 里: é a imagem dos senhores feudais antigos" (cada um com o seu país); 匕 e 鬯: "no sacrifício, o soberano só tira com a colher (匕) a carne da vítima e oferece o 鬯; o resto não faz ele mesmo": "a vítima sobe à mesa, o soberano a tira com a colher, os ministros a carregam"; 鬯 é o vinho de painço negro (秬), "de perfume que se espalha (暢)", daí o nome.
+* **馬融** (via [[Jingdian Shiwen]]): 虩虩 é "o jeito de quem tem medo" (assim também **鄭玄**; **荀爽** escreve 愬愬, como em [[Hex10L4]]); 啞啞 é "o som do riso" (**鄭玄**: 樂, "alegria").
+* **王弼** ([[Zhouyi Zhengyi]]): o trovão sacode os preguiçosos e endireita os descuidados; 匕，所以載鼎實；鬯，香酒, "a colher é o que tira o conteúdo do 鼎; o 鬯 é o vinho perfumado", o melhor do templo.

@@ -20,6 +20,11 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **昭力** ([[Zhao Li]], col. 7上-9下; [[Jicheng III]] p.153 do PDF): um dos "três sentidos do governante" (ver [[Hex07L2]]).
 * **昭力** ([[Zhao Li]], col. 9下-11上; [[Jicheng III]] p.154 do PDF): o governante sábio trata o povo com largueza, ensina a justiça e previne com as penas; "o que se perde na frente serve de aviso para os de trás": é ensinar e avisar. Cita 王參毆，失前禽，邑人不戒，吉.
 
+## Comentários antigos
+* **馬融** (via [[Jingdian Shiwen]]): 三驅 são as três finalidades da caçada: carne seca para as oferendas (乾豆), para os hóspedes, para a cozinha do senhor; **鄭玄** (ibid.) escreve 敺.
+* **王弼** ([[Zhouyi Zhengyi]]): no rito das três batidas, o animal que vem na direção do caçador é poupado e o que foge é flechado: por isso sempre se "perde a presa da frente". **褚氏** e outros (via 孔穎達): as batidas vêm de três lados (esquerda, direita, atrás), deixando a frente aberta.
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 震 é o veado que se assusta e foge.
+
 ## História e costumes
 * 天子不合圍，諸侯不掩羣 ([[Liji]], 王制): o Filho do Céu não fecha o cerco por todos os lados. A rede de 湯, aberta de três lados: 不用命，乃入吾網 ([[Shiji]], 殷本紀; [[Lushi Chunqiu]], 異用).
 * O 繆和 de Mawangdui (séc. II AEC) já explica a linha com a rede de 湯 ([[Wang Huaping 2020]], pp.71-72).
