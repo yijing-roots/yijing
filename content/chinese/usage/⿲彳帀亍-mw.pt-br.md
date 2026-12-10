@@ -3,13 +3,24 @@ title: ⿲彳帀亍 por 衛 (manuscrito de Mawangdui)
 ---
 No [[Hex26L3]] (曰閑輿衛, "pratica diariamente a condução do carro e a defesa"), onde o texto recebido tem 衛 ("guardar, defender"), o Manuscrito de Mawangdui tem, segundo os editores, uma forma de 衛 sem o 韋 do meio, só com 帀 entre 彳 e 亍:
 
+![Foto do Museu de Hunan](/chinese/pict/⿲彳帀亍-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 11上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿲彳帀亍-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 11上, após 九三良馬遂利根貞曰闌車]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): aqui o caractere se lê melhor que na foto de [[Zhang Zhenglang]], onde está borrado: três partes lado a lado, 彳 à esquerda, 亍 à direita e, no meio, uma parte com traços horizontais e verticais (o 帀 da transcrição).
 * [[Jicheng III]] imprime o caractere assim e o marca como erro por 衛 (⿲彳帀亍〈衛〉), sem nota:
 
   ![Transcrito](/chinese/pict/⿲彳帀亍-mw-transcr-wbg.png) — [[Jicheng III]]

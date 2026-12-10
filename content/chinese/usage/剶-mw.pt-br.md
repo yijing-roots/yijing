@@ -3,13 +3,24 @@ title: 剶 por 剝 (manuscrito de Mawangdui)
 ---
 No [[Hex23]], onde o texto recebido tem 剝 ("descascar, arrancar a casca"), o Manuscrito de Mawangdui escreve sempre 剶: 彖 à esquerda (em vez de 彔) e 刂 (faca) à direita. Aparece no nome do hexagrama e nas linhas [[Hex23L1]], [[Hex23L2]], [[Hex23L3]], [[Hex23L4]] e [[Hex23L6]].
 
+![Foto do Museu de Hunan](/chinese/pict/剶-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 11上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/剶-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 11上, nome do hexagrama, logo após o desenho do hexagrama]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (2009), o alto do painel (a linha dos nomes dos hexagramas) está gasto: do caractere restam traços fracos. Na foto de [[Zhang Zhenglang]] (abaixo) ele se lê melhor.
 * [[Jicheng III]] transcreve 剶 e lê 剥 (forma de 剝):
 
   ![Transcrito](/chinese/pict/剶-mw-transcr-wbg.png) — [[Jicheng III]] \[p.20 do PDF]

@@ -3,13 +3,24 @@ title: 允 por 由 (manuscrito de Mawangdui)
 ---
 No [[Hex16L4]], onde o texto recebido tem 由豫 ("a alegria/hesitação de onde [tudo] vem"), o Manuscrito de Mawangdui tem 允餘:
 
+![Foto do Museu de Hunan](/chinese/pict/允-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 34上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/允-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.18 do PDF, coluna 34上, último caractere legível antes de 餘 — a seda está danificada]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): uma rachadura vertical atravessa o caractere. Embaixo, à direita, a perna longa com o gancho (儿) é clara; em cima não se vê a tampa (冖) de 冘.
 * [[Jicheng III]] transcreve 允 e lê 由:
 
   ![Transcrito](/chinese/pict/允-mw-transcr-wbg.png) — [[Jicheng III]] \[p.26 do PDF]

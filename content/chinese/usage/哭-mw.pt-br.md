@@ -3,10 +3,20 @@ title: 哭 por 豶 (manuscrito de Mawangdui)
 ---
 No [[Hex26L5]], onde o texto recebido tem 豶豕之牙 ("o dente do porco castrado"), o Manuscrito de Mawangdui escreve 哭豨之牙. 哭 é hoje o caractere de "chorar": dois 口 (bocas) sobre 犬 (cão).
 
+![Foto do Museu de Hunan](/chinese/pict/哭-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 11下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/哭-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.15 do PDF, coluna 11下, após 六五]
+:::
+
 :::
 
 ## Fatos

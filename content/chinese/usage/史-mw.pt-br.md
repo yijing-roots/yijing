@@ -3,10 +3,20 @@ title: 史 por 夬 (manuscrito de Mawangdui)
 ---
 No [[Hex10L5]], onde o texto recebido tem 夬履 ("pisar decidido"), o caractere no Manuscrito de Mawangdui tem exatamente a forma de 史 (escriba, registro):
 
+![Foto do Museu de Hunan](/chinese/pict/史-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 4下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/史-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.15 do PDF, coluna 4下, após 九五]
+:::
+
 :::
 
 ## Fatos

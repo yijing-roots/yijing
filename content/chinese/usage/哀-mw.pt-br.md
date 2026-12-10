@@ -3,6 +3,14 @@ title: 哀 por 中 (manuscrito de Mawangdui)
 ---
 No julgamento do [[Hex06]], no Manuscrito Mawangdui, vê-se:
 
+![Foto do Museu de Hunan](/chinese/pict/哀-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 5上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/哀-mw-original-wbg.png)
 
 ::: figcaption
@@ -15,9 +23,12 @@ No julgamento do [[Hex06]], no Manuscrito Mawangdui, vê-se:
 [[Jicheng I]] \[p.23 do PDF, coluna 5上, foto colorida]
 :::
 
+:::
+
 onde o texto recebido tem 中 em 窒惕中吉 (e o Manuscrito de Xangai também tem 中).
 
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): 衣 em cima e embaixo; no meio, uma caixa. Não se vê um traço vertical que atravesse a caixa pelo meio, como em 中 (衷); só o lado direito da caixa sobe um pouco acima dela. A foto inclina para 口 (哀), mas a foto deste painel é menos nítida que as outras e não exclui 中.
 * O [[Jicheng III]] transcreve como 哀〈充(中)〉: o caractere escrito parece 哀, seria um erro por 充, que por sua vez se lê 中.
 
   ![Transcrito](/chinese/pict/哀-mw-transcr-wbg.png) — [[Jicheng III]] \[p.17 do PDF]

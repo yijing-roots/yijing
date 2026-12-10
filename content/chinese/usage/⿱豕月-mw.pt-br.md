@@ -3,10 +3,20 @@ title: ⿱豕月 por 豚 (manuscrito de Mawangdui)
 ---
 No julgamento do [[Hex61]] (豚魚吉, "leitões e peixes: favorável"), onde o texto recebido tem 豚 ("leitão"), o Manuscrito de Mawangdui escreve 豕 (porco) em cima de 月 (carne), em vez de lado a lado:
 
+![Foto do Museu de Hunan](/chinese/pict/⿱豕月-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 88上, [[Hex61]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿱豕月-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.24 do PDF, coluna 88上, no [[Hex61]], após 中復]
+:::
+
 :::
 
 ## Fatos

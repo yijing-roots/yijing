@@ -3,10 +3,20 @@ title: ⿺走耳 por 顒 (manuscrito de Mawangdui)
 ---
 No julgamento do [[Hex20]], onde o texto recebido tem 有孚顒若, o Manuscrito de Mawangdui escreve 有復 seguido de um caractere formado por 走 (andar, correr), que envolve 耳 (orelha) pela esquerda e por baixo:
 
+![Foto do Museu de Hunan](/chinese/pict/⿺走耳-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 85上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿺走耳-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.24 do PDF, coluna 85上, após 有復]
+:::
+
 :::
 
 ## Fatos

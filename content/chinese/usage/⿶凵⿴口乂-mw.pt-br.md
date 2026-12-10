@@ -3,10 +3,20 @@ title: ⿶凵⿴口乂 por 禽 (manuscrito de Mawangdui)
 ---
 No [[Hex32L4]] (田无禽, "na caçada, não há presa"), onde o texto recebido tem 禽 ("presa, animal de caça"), o Manuscrito de Mawangdui escreve uma caixa marcada com um X (⿴口乂) com uma curva embaixo (凵), sem o 今 que o [[Jicheng III]] imprime em cima:
 
+![Foto do Museu de Hunan](/chinese/pict/⿶凵⿴口乂-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 43下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿶凵⿴口乂-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.19 do PDF, coluna 43下, após 九四田无]
+:::
+
 :::
 
 ## Fatos
