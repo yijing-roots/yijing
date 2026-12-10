@@ -23,7 +23,7 @@ use crate::model::{BasePage, ChinesePage, Language};
 use crate::utils::relative_adress_of_page;
 use crate::view::chinese;
 use crate::view::iching::{hex, nav};
-use crate::view::{guide, index};
+use crate::view::{cast, guide, index};
 use crate::view::main::layout;
 use crate::{error, info, warn};
 
@@ -215,6 +215,8 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
     write_page("index.html", ctx.t.home_title, "home", body, &ctx)?;
     let body = nav::hex_index(&mut ctx, &hexes);
     write_page("iching/hex/index.html", ctx.t.hex_index_title, "hexindex", body, &ctx)?;
+    let body = cast::body(&mut ctx, &hexes);
+    write_page("cast/index.html", cast::title(lang), "cast", body, &ctx)?;
     let body = guide::body(&mut ctx);
     write_page("guide.html", guide::title(lang), "wiki guide", body, &ctx)?;
     for (folder, title, _) in index::sections(&ctx)
@@ -226,6 +228,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
 
   // the site root: go to the reader's language
   fs::write(dist.join("index.html"), ROOT_INDEX)?;
+  write(&dist.join("cast/index.html"), cast::CAST_ROOT)?;
   println!("Done!");
   built.chars = std::mem::take(&mut ctx.all_chars);
   Ok(built)

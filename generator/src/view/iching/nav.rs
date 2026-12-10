@@ -82,8 +82,8 @@ pub fn parse_stem(stem: &str) -> Option<(u8, Option<u8>)>
   Some((num, Some(l)))
 }
 
-fn hex_url(lang: Language, n: u8) -> String { format!("/{}/iching/hex/Hex{:02}.html", lang.as_str(), n) }
-fn line_url(lang: Language, n: u8, l: u8) -> String
+pub fn hex_url(lang: Language, n: u8) -> String { format!("/{}/iching/hex/Hex{:02}.html", lang.as_str(), n) }
+pub fn line_url(lang: Language, n: u8, l: u8) -> String
 {
   if l == 7 { format!("/{}/iching/hex/Hex{:02}_ALL.html", lang.as_str(), n) } else { format!("/{}/iching/hex/Hex{:02}L{}.html", lang.as_str(), n, l) }
 }
