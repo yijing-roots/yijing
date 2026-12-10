@@ -3,13 +3,24 @@ title: ⿱萑冏 (巂) por 維 (manuscrito de Mawangdui)
 ---
 No [[Hex17L6]] (乃從維之, "e então o prende/segue"), onde o texto recebido tem 維, o Manuscrito de Mawangdui escreve uma forma de 巂, impressa pelos editores com 艹 sobre 隹 e 冏:
 
+![Foto do Museu de Hunan](/chinese/pict/⿱萑冏-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 67上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿱萑冏-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.22 do PDF, primeiro caractere da coluna 67上; a coluna 66下 termina em 乃從]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (2009), o alto da coluna está gasto: no lugar do caractere restam só alguns fios escuros. Na foto de [[Zhang Zhenglang]] (abaixo) ele ainda se lê.
 * [[Jicheng III]] imprime o caractere assim e o lê como 巂, isto é, 維:
 
   ![Transcrito](/chinese/pict/⿱萑冏-mw-transcr-wbg.png) — [[Jicheng III]]

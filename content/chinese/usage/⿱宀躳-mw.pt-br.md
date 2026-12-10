@@ -5,30 +5,70 @@ Em quatro linhas, onde o texto recebido tem 躬 ("o corpo, a si mesmo") ou 身 (
 
 * [[Hex52L4]]:
 
+![Foto do Museu de Hunan](/chinese/pict/⿱宀躳-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 10下, [[Hex52L4]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿱宀躳-mw-original-3-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[p.15 do PDF, coluna 10下, no [[Hex52L4]], após 大四根亓]
 :::
 
+:::
+
 * [[Hex04L3]] (parcialmente escrito; a seda está danificada):
+
+![Foto do Museu de Hunan](/chinese/pict/⿱宀躳-mw-hn-2.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 15下, [[Hex04L3]]
+:::
+
+::: older-photos
 
 ![Manuscrito](/chinese/pict/⿱宀躳-mw-original-4-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[p.15 do PDF, coluna 15下, no [[Hex04L3]], após 夫不有]
 :::
 
+:::
+
 * [[Hex59L3]]:
+
+![Foto do Museu de Hunan](/chinese/pict/⿱宀躳-mw-hn-3.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 90上, [[Hex59L3]]
+:::
+
+::: older-photos
 
 ![Manuscrito](/chinese/pict/⿱宀躳-mw-original-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[p.24 do PDF, coluna 90上, no [[Hex59L3]], após 六三渙亓]
 :::
 
+:::
+
 * [[Hex51L6]]:
+
+![Foto do Museu de Hunan](/chinese/pict/⿱宀躳-mw-hn-4.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 32上, [[Hex51L6]]
+:::
+
+::: older-photos
 
 ![Manuscrito](/chinese/pict/⿱宀躳-mw-original-2-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[p.18 do PDF, coluna 32上, no [[Hex51L6]], após 辰不于亓]
+:::
+
 :::
 
 ## Fatos

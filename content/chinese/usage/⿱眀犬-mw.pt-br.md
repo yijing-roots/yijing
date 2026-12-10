@@ -3,13 +3,24 @@ title: ⿱眀犬 por 闃 (manuscrito de Mawangdui)
 ---
 No [[Hex55L6]] (闃其無人, "silêncio, ninguém lá dentro"), onde o texto recebido tem 闃 ("silencioso, vazio"), o Manuscrito de Mawangdui escreve um caractere com 眀 (olho e lua) sobre 犬 (cão):
 
+![Foto do Museu de Hunan](/chinese/pict/⿱眀犬-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 42上, [[Hex55L6]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿱眀犬-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.18 do PDF, coluna 42上, no [[Hex55L6]], após 閨亓戶]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): em cima, um retângulo largo com traços horizontais dentro; parece haver uma divisão no meio (duas partes lado a lado, como 目 e 月), mas ela não é nítida; embaixo, 大, e o ponto de 犬 no alto, à direita do caractere.
 * [[Jicheng III]] imprime o caractere assim e o lê como 闃:
 
   ![Transcrito](/chinese/pict/⿱眀犬-mw-transcr-wbg.png) — [[Jicheng III]]

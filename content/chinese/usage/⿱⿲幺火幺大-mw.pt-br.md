@@ -3,13 +3,24 @@ title: ⿱⿲幺火幺大 por 嗃 (manuscrito de Mawangdui)
 ---
 No [[Hex37L3]] (家人嗃嗃, "na família, gritos severos"), onde o texto recebido tem 嗃嗃, o Manuscrito de Mawangdui escreve um caractere com 火 (fogo) entre dois 幺 (fios), sobre 大, seguido da marca de repetição ＝:
 
+![Foto do Museu de Hunan](/chinese/pict/⿱⿲幺火幺大-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 91上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿱⿲幺火幺大-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.24 do PDF, coluna 91上, após 九三家人]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): três partes lado a lado: 幺 (uma alça dupla), no meio uma parte com duas pernas abertas embaixo (火 ou 大), e outro 幺. Não se vê um 大 separado embaixo das três; logo abaixo, à direita, vem o ＝.
 * [[Jicheng III]] imprime o caractere assim e o chama de 樊 (樊＝, lido 嗃嗃):
 
   ![Transcrito](/chinese/pict/⿱⿲幺火幺大-mw-transcr-wbg.png) — [[Jicheng III]]

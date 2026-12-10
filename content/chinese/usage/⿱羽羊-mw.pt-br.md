@@ -3,10 +3,20 @@ title: ⿱羽羊 (翔) por 祥 (manuscrito de Mawangdui)
 ---
 No [[Hex10L6]] (視履考祥, "observa os passos e examina os sinais"), onde o texto recebido tem 祥 ("sinal, presságio"), o Manuscrito de Mawangdui escreve 羽 (asas, penas) sobre 羊 (carneiro):
 
+![Foto do Museu de Hunan](/chinese/pict/⿱羽羊-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 4下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿱羽羊-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.15 do PDF, coluna 4下, após 尚九視禮巧]
+:::
+
 :::
 
 ## Fatos

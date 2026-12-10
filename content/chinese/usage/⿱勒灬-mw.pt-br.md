@@ -3,10 +3,20 @@ title: ⿱勒灬 por 陸 (manuscrito de Mawangdui)
 ---
 No [[Hex43L5]] (莧陸夬夬, "o 莧 e o 陸, arrancados com decisão"), onde o texto recebido tem 陸, o Manuscrito de Mawangdui escreve um caractere com 勒 (革, couro, e 力, força) sobre 灬 (fogo):
 
+![Foto do Museu de Hunan](/chinese/pict/⿱勒灬-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 58上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿱勒灬-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.20 do PDF, coluna 58上, após 九五莧]
+:::
+
 :::
 
 ## Fatos

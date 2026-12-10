@@ -5,6 +5,20 @@ O Manuscrito de Mawangdui escreve o mesmo caractere, com 夂 sobre 禸, em dois 
 * no [[Hex14L1]] (无交害, "sem contato com o que faz mal"), onde o texto recebido tem 害 ("dano");
 * no julgamento do [[Hex41]] (曷之用，二簋可用享, "de que serve? duas tigelas bastam para a oferenda"), onde o texto recebido tem 曷 ("o quê, de que").
 
+![Foto do Museu de Hunan](/chinese/pict/⿱夂禸-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 70上, [[Hex14L1]]
+:::
+
+![Foto do Museu de Hunan](/chinese/pict/⿱夂禸-mw-hn-2.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 13上, [[Hex41]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿱夂禸-mw-original-wbg.png)
 
 ::: figcaption
@@ -29,8 +43,11 @@ O Manuscrito de Mawangdui escreve o mesmo caractere, com 夂 sobre 禸, em dois 
 [[Jicheng I]] \[p.23 do PDF, coluna 13上, no [[Hex41]], foto colorida]
 :::
 
+:::
+
 
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): nos dois lugares, o alto é um traço que desce para a esquerda e outro que vai para a direita e desce, como ⺈ (o alto de 夂), sobre um traço horizontal longo. Não se vê um traço vertical cortado por dois ou três horizontais (丰). Fica mais perto de 夂 que do 害 antigo com 丰, mas a tinta é espessa e a diferença é pequena.
 * [[Jicheng III]] imprime o caractere da mesma forma nos dois lugares, e o lê por meio de 䡇: como 害 no [[Hex14L1]] e como 曷 no [[Hex41]]:
 
   ![Transcrito](/chinese/pict/⿱夂禸-mw-transcr-wbg.png) — [[Jicheng III]]

@@ -3,10 +3,20 @@ title: ⿱艹播 por 藩 (manuscrito de Mawangdui)
 ---
 No [[Hex34L4]] (藩決不羸, "a cerca se rompe, e [o carneiro] não fica preso"), onde o texto recebido tem 藩 ("cerca, sebe"), o Manuscrito de Mawangdui escreve um caractere com 扌 (mão) no lugar de 氵 (água):
 
+![Foto do Museu de Hunan](/chinese/pict/⿱艹播-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 33下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/⿱艹播-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.19 do PDF, coluna 33下, após 九四貞吉悔亡]
+:::
+
 :::
 
 ## Fatos
