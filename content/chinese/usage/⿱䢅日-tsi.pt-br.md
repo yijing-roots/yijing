@@ -25,11 +25,13 @@ Uma das duas formas do nome do trigrama 震 ([[Hex51]]) no [[Tsinghua Shifa]] (o
 * Os outros textos: veja o [[Hex51]] (Mawangdui tem 辰).
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]].
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 晨:
     * Ossos oraculares (dinastia Shang, grupo 出組, c. 1190-1150 AEC): ![ossos oraculares](/chinese/pict/hist/晨-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲96 合25178.
     * Escrita de Chu (tiras de 包山, século IV AEC): ![escrita de Chu](/chinese/pict/hist/晨-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.186.
+    * Escrita de Chu (包山; o [[Zi Tools]] a põe sob 晨): ![escrita de Chu](/chinese/pict/hist/晨-1233_0_0-wbg.png) — [[Zi Tools]] 1233_0_0.
+    * Escrita de Qin (睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/晨-202_4_0-wbg.png) — [[Zi Tools]] 202_4_0.
 * 震:
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/震-xxt-jg1-wbg.png) — [[Xiaoxuetang]], 拾4.9 合17361.
     * 《說文》：“震，劈歷振物者。从雨，辰聲。” (citado do [[Xiaoxuetang]])

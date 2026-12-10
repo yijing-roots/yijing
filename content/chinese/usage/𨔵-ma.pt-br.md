@@ -15,5 +15,8 @@ No nome do [[Hex33]], o [[Guicang]] reunido por 馬國翰 (玉函山房輯佚書
     * 彖: um porco (豕) com a cabeça desenhada em cima; o [[Shuowen Jiezi]]: 彖，豕走也 ("o porco que corre").
 * Veja [[𨔵-wj]].
 
+### Formas antigas
+* Veja [[𨔵-wj]] (a mesma forma).
+
 ## Interpretações
 * Veja [[𨔵-wj]].

@@ -1,0 +1,14 @@
+---
+title: Hex59L2 - contexto
+---
+[[Hex59L2]]
+
+## As palavras no seu tempo
+* **机** (o apoio, o banco baixo)
+    * 設机而不倚，爵盈而不飲 ([[Zuozhuan]], 昭公 5, 537 AEC): os ritos da corte: "põe-se o apoio (机), mas não se encosta; enche-se a taça, mas não se bebe".
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **繆和** ([[Miao He]], col. 1上-4上; [[Jicheng III]] p.125 do PDF): é o começo do 繆和: o discípulo 繆和 cita 渙賁亓階，每亡 (每 por 悔; o nosso mw tem 渙賁亓階[[悔-mw]]亡) e diz que duvida muito dessas palavras. Resposta: 渙 é "espalhar"; 賁階 (lido 奔机) é "o momento": os senhores antigos avançavam quando a sorte vinha e cediam quando ia; correr atrás do momento faz o arrependimento sumir.

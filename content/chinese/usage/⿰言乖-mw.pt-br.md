@@ -31,7 +31,9 @@ O nome do [[Hex38]] (睽) no 繫辭 de Mawangdui (o "Grande Tratado", um dos com
 ### Formas antigas
 * 言:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/言-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 合集 30697.
+    * Ossos oraculares (grupo 賓組): ![ossos oraculares](/chinese/pict/hist/言-154_5_2-wbg.png) — [[Zi Tools]] 154_5_2.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/言-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 信1.03.
+    * Escrita de Chu (包山): ![escrita de Chu](/chinese/pict/hist/言-209_10_0-wbg.png) — [[Zi Tools]] 209_10_0.
 * 乖 (o [[Xiaoxuetang]] não tem formas de ossos, bronzes nem de Chu):
     * Tiras de Han (張家山): ![tiras de Han](/chinese/pict/hist/乖-151_4_0-wbg.png) — [[Zi Tools]] 151_4_0.
     * 《說文》：“𦮃，戾也。从𦫳而兆；兆，古文別。”

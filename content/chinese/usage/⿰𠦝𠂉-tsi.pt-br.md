@@ -25,11 +25,12 @@ O nome do trigrama e do hexagrama 乾 ([[Hex01]]) no [[Tsinghua Shifa]] (o 《�
 * Os outros textos: veja o [[Hex01]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]].
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 倝:
     * Bronze (Primavera e Outono, início, c. 770-700 AEC): ![bronze](/chinese/pict/hist/倝-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 曾子倝鼎, 集成2757.
     * Escrita de Chu (Reinos Combatentes, tiras de 包山, século IV AEC): ![escrita de Chu](/chinese/pict/hist/倝-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.75.
+    * Escrita de Chu (包山 e 上博), como no 筮法: 𠦝 com o traço da bandeira, sem 人: ![escrita de Chu](/chinese/pict/hist/倝-649_9_0-wbg.png) — [[Zi Tools]] 649_9_0; ![escrita de Chu](/chinese/pict/hist/倝-649_9_2-wbg.png) — [[Zi Tools]] 649_9_2.
 * 乾:
     * Escrita de Qin (tiras de 睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/乾-xxt-qi1-wbg.png) — [[Xiaoxuetang]], 睡.日甲39背.
     * 《說文》：“乾，上出也。从乙。乙，物之達也。倝聲。” (citado do [[Xiaoxuetang]])

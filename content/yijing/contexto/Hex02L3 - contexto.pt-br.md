@@ -17,3 +17,12 @@ title: Hex02L3 - contexto
 
 ## Ecos
 * [[Huainanzi]], 繆稱訓: cita 含章可貞.
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **二三子問** ([[Ersanzi wen]], col. 20上-21上; [[Jicheng III]] p.51 do PDF): cita 含章可貞，或從王事，無成有終 (o nosso mw tem 合章, e perdeu um caractere). A explicação está quase toda perdida: "含 também é belo…".
+* **衷** ([[Yi zhi yi]], col. 27上; [[Jicheng III]] p.102 do PDF): 含章可貞 "fala da beleza dos sentimentos" (言美情); 或從王事，无成有終 é "aprender e conseguir mostrar".
+* **衷** ([[Yi zhi yi]], col. 38下; [[Jicheng III]] p.107 do PDF): cita 含章可貞，吉 (com 吉, que não está no nosso mw): "é falar da beleza dos sentimentos".
+* **衷** ([[Yi zhi yi]], col. 38下-39下; [[Jicheng III]] p.108 do PDF): o letrado, quando age, nas coisas pequenas agrada, nas grandes obedece, e busca a brandura. Cita 或從王事，无成有終, e Confúcio diz: "fala dos 詩 e dos 書" (o Clássico dos Poemas e o dos Documentos).

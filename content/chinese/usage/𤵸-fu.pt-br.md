@@ -22,7 +22,13 @@ Em [[Hex13L3]], depois do texto da linha, as tiras de Fuyang trazem uma adivinha
 * As imagens do livro são pequenas: o desenho e a foto só permitem conferir a forma geral (observação nossa, 2026-12-10).
 
 ### Formas antigas
-Ainda não consultadas para esta página (o [[CUHK Lexis]] estava fora do ar em 2026-12-10).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
+* 𤵸 (疒 com 夅, sem o 阝 e o 生 de 隆):
+    * Escrita de Qin (tiras de 睡虎地, c. 217 AEC), a mesma forma de Fuyang: ![escrita de Qin](/chinese/pict/hist/𤵸-231_4_0-wbg.png) — [[Zi Tools]] 231_4_0; ![escrita de Qin](/chinese/pict/hist/癃-xxt-yb3-wbg.png) — [[Xiaoxuetang]], 睡虎地簡29.32.
+    * A forma "籀文" do 說文 (a escrita de Zhou citada por 許慎): ![forma zhouwen do Shuowen](/chinese/pict/hist/癃-xxt-yb1-wbg.png) — [[Xiaoxuetang]], 說文籀文.
+* 癃, tiras de Han (張家山, c. 186 AEC): ![tiras de Han](/chinese/pict/hist/癃-211_3_0-wbg.png) — [[Zi Tools]] 211_3_0.
+* 《說文》：“癃，罷病也。从疒，隆聲。𤵸，籀文癃省。” — o próprio 說文 dá 𤵸 como a forma 籀文, abreviada, de 癃 (citado do [[Xiaoxuetang]]).
+* O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura
 * [[Fuyang]], nota ③ (p.96 do PDF): 𤵸 é uma forma alternativa (或字) de 癃; o [[Shuowen Jiezi]]: 癃，罷病也 ("doença que deixa sem forças"); o 素問 (宣明五氣篇): 膀胱不利爲癃 ("quando a bexiga não funciona, é 癃").

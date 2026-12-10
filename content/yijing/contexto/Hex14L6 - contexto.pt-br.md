@@ -10,3 +10,10 @@ title: Hex14L6 - contexto
 ## Ecos
 * [[Hanshu]], 卷63: cita (易曰) 君子履信思順，自天祐之，吉無不利, a frase do 繫辭 que comenta esta linha.
 * [[Qianfu Lun]], 卷6: retoma 自天祐之.
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **繫辭** ([[Mawangdui Xici]], col. 4上; [[Jicheng III]] p.65 do PDF): o senhor, parado, observa as imagens e saboreia as palavras; em movimento, observa as mudanças e saboreia os oráculos: por isso 自天右之，吉无不利 (右, como o nosso mw).
+* **繫辭** ([[Mawangdui Xici]], col. 25下-26上; [[Jicheng III]] p.75 do PDF): 右 "é ajudar": o céu ajuda quem obedece, as pessoas ajudam quem é de confiança.

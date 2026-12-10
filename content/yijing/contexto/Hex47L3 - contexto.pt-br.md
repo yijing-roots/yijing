@@ -1,0 +1,20 @@
+---
+title: Hex47L3 - contexto
+---
+[[Hex47L3]]
+
+## As palavras no seu tempo
+* **不見其**
+    * 我聞其聲，不見其身 ([[Shijing]], 小雅 何人斯): "ouço a sua voz, não vejo o seu corpo".
+    * 吾見師之出，而不見其入也 ([[Zuozhuan]], 僖公 32, 628 AEC): 蹇叔 chora diante do exército de 秦: "vejo o exército sair, não o verei entrar".
+
+## Ecos
+* [[Zuozhuan]], 襄公 25 (548 AEC): 崔杼 quer casar com a viúva 棠姜, consulta e obtém 困之大過; 陳文子 cita esta linha para dizer que o casamento traz desgraça (de memória: este ano falta no nosso texto do Zuozhuan, não foi conferido).
+* [[Hanshi Waizhuan]], 卷6: 易曰：「困于石，據于蒺藜，入于其宮，不見其妻，凶。」此言困而不見據賢者也, "isto diz: em apuro, não se apoiar nos sábios"; e dá exemplos de reis que, em apuro, se apoiaram em bons conselheiros (秦繆公, 晉文公, 句踐, 齊桓公) (ver [[Citações antigas do Zhouyi]]).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **繫辭** ([[Mawangdui Xici]], col. 40上-40下; [[Jicheng III]] p.81 do PDF): cita 困于石，據于疾利；入于亓宮，不見亓妻，凶 (疾利 por 蒺藜; o nosso mw tem 號于疾莉). Confúcio: quem fica preso onde não devia perde o nome; quem se apoia onde não devia põe a vida em perigo; com a morte perto, como veria a mulher? É o texto do 繫辭下 recebido.
+* **繆和** ([[Miao He]], col. 7上-11上; [[Jicheng III]] p.127 do PDF): 繆和, ainda jovem e sem força, pergunta pela linha. A resposta é muito lacunar; lê 疾 como "doença" e 莉 como "proveito" (莉, como o nosso mw).

@@ -22,7 +22,12 @@ Em [[Hex28L2]] (枯楊生稊, "o choupo seco dá brotos"), o texto recebido escr
 * As imagens do livro são pequenas: o desenho e a foto só permitem conferir a forma geral (observação nossa, 2026-12-10).
 
 ### Formas antigas
-Ainda não consultadas para esta página (o [[CUHK Lexis]] estava fora do ar em 2026-12-10).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]] (nenhum dos dois tem formas antigas de 𦯔 ou de 稊; mostramos 弟).
+* 弟:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, c. 1250-1190 AEC), a corda enrolada na estaca: ![ossos oraculares](/chinese/pict/hist/弟-373_0_3-wbg.png) — [[Zi Tools]] 373_0_3; grupo 子組: ![ossos oraculares](/chinese/pict/hist/弟-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 乙484 合21722.
+    * Bronze (Zhou do Oeste, início): ![bronze](/chinese/pict/hist/弟-713_5_0-wbg.png) — [[Zi Tools]] 713_5_0.
+    * Escrita de Chu (包山): ![escrita de Chu](/chinese/pict/hist/弟-534_10_0-wbg.png) — [[Zi Tools]] 534_10_0; ![escrita de Chu](/chinese/pict/hist/弟-xxt-ch1-wbg.png) — [[Xiaoxuetang]], 包2.80.
+* O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura
 * [[Unearthing the Changes]] escreve 𦯔, como o 釋文.

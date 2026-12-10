@@ -12,3 +12,11 @@ title: Hex02L4 - contexto
 * [[Huainanzi]], 詮言訓: cita a linha.
 * [[Yantielun]], 卷10 (também [[Hanshu]], 卷66): 括囊不言，容身而去, o ministro que "amarrou o saco e não falou" para se salvar.
 * [[Qianfu Lun]], 卷1: 鉗口結舌，括囊共默, "a boca fechada, a língua presa, o saco amarrado, todos calados".
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **二三子問** ([[Ersanzi wen]], col. 13上-14下; [[Jicheng III]] p.48 do PDF): cita 聒囊，無咎無譽 (聒 por 括; aqui o nosso mw está perdido). Confúcio: "fala de fechar a boca do homem pequeno": quem fala muito erra muito. Os discípulos perguntam se o sábio também deve fechar a boca; Confúcio: a fala do sábio é "a cabeça da virtude".
+* **衷** ([[Yi zhi yi]], col. 27上; [[Jicheng III]] p.102 do PDF): 聒囊，无咎 é "falar sem som".
+* **衷** ([[Yi zhi yi]], col. 39下-40下; [[Jicheng III]] p.108 do PDF): o senhor fala do que está fora da culpa; quando não é hora, fecha-se e observa. Cita 聒囊，无咎, e Confúcio diz: "é não falar"; e calar também não traz louvor.

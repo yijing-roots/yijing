@@ -24,6 +24,8 @@ the site content: the pages cite the source pages in `content/sources`.
 - `charmanual/`: the hand-written templates of the character pages (`tools/charpage.py`), `forms.yaml`, `titles.tsv`.
 - `symbols/`: `pages.py` (our summaries; writes `content/symbols`), `china.py`, `list.tsv`, and two search
   helpers (`kw.py`, `allan.py`) that read the plain texts of the books in `srcmat/symbols/`.
+- `mawangdui/commentaries.tsv`: every passage of the Mawangdui silk commentaries (二三子問, 繫辭, 衷, 要, 繆和,
+  昭力) that quotes a line or a judgment: commentary, column, hexagram/line, the passage as printed in Jicheng III, PDF page.
 - `tsinghua/`: scripts and our texts (`data.py`) for the -tsi usage pages (and some Mawangdui photo-matching scripts).
 - `images/`: public-domain or freely licensed images, each folder with its `SOURCES.txt`:
   - `dunhuang/`: BnF Pelliot chinois photos (Gallica IIIF; rightsstatements.org NoC-NC: no copyright,

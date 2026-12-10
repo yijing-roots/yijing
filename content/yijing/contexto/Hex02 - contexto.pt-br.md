@@ -19,3 +19,13 @@ title: Hex02 - contexto
 
 ## Ecos
 * [[Hanshu]], 卷21 e 卷26: 東北喪朋 é lido pelos pontos cardeais (o calendário, a estrela 箕 "do nordeste").
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
+
+* **衷** ([[Yi zhi yi]], col. 1上-2下 e 28上; [[Jicheng III]] p.90-91, 102-103 do PDF): seis traços flexíveis sem nenhum firme são "o sentido da terra"; a virtude máxima de 川 (o nome do hexagrama na seda) é "flexível, mas volta ao quadrado (方)".
+* **衷** ([[Yi zhi yi]], col. 22下-23上; [[Jicheng III]] p.101 do PDF): o 牝馬 de 川 é o primeiro dos "cinco textos" que mostram a falha do yin: ficar quieto sem conseguir se mover.
+* **衷** ([[Yi zhi yi]], col. 26上-26下; [[Jicheng III]] p.102 do PDF): os seis traços flexíveis de 川, seguindo-se uns aos outros, são "o máximo do refinamento (文)"; 先迷後得主 é "aprender com os outros" (學人), e 東北喪崩，西南得崩 é "buscar os capazes". O 衷 escreve 喪崩 onde o nosso mw tem 亡朋.
+* **衷** ([[Yi zhi yi]], col. 35下-36下; [[Jicheng III]] p.106 do PDF): 川 é "o caminho da fêmea"; o 牝馬 é um animal manso, da família de 川: o bom cavalo é largo na frente e redondo atrás, recebe de cima e obedece, e fica quieto embaixo: é a virtude do refinamento (文德). 先迷後得主 é de novo "aprender com os outros".
+* **衷** ([[Yi zhi yi]], col. 37上-38上; [[Jicheng III]] p.107 do PDF): o ano começa no nordeste e se completa no sudoeste; o senhor vê o começo e não o contraria. Cita 東北喪崩，西南得崩，吉, e Confúcio diz: "não é uma pedra da sorte" (非吉石); é a sinceridade com os capazes: o guerreiro tem quem o corrija, o letrado tem quem o ajude.

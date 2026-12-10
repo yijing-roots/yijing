@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九四：解而拇，朋至斯孚。
     mw: 九四解亓栂傰至此復乚
-    sh: 九四繲丌拇…
+    sh: 九四繲丌[[unk-拇-sh]]…
     xp: 九四解而拇朋至斯孚
     dh: 九四解而栂朋至斯孚
   source_notes:

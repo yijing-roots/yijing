@@ -11,3 +11,9 @@ title: Hex13L5 - contexto
 * **相遇**
     * 邂逅相遇，適我願兮 ([[Shijing]], 國風 野有蔓草): "encontramo-nos por acaso: era o que eu queria".
 * **號咷**: ver [[Hex56L6]] (先笑後號咷, a ordem inversa).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **繫辭** ([[Mawangdui Xici]], col. 13下-14上; [[Jicheng III]] p.69 do PDF): cita 同人，先號逃而後哭 (o [[Jicheng III]] lê 哭 como erro por 笑; o nosso mw tem 號桃後芺). Confúcio: o caminho do senhor é sair ou ficar, calar ou falar; duas pessoas com um só coração cortam o metal, e as suas palavras cheiram como a orquídea. É o texto do 繫辭 recebido.

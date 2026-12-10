@@ -14,5 +14,11 @@ title: Hex03L3 - contexto
 * [[Huainanzi]], 繆稱訓: cita a linha inteira (易曰).
 * [[Zhuangzi]] (達生) e [[Zhanguo Ce]] (燕 二) têm 于林中, sem relação clara com a linha.
 
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **衷** ([[Yi zhi yi]], col. 13上-14下; [[Jicheng III]] p.98 do PDF): cita, junto com o 虎視 de [[Hex27L4]], o 毋虞 de 肫 (肫 por 屯; o nosso mw tem 毋華). A frase que explica os dois está perdida.
+
 ## História e costumes
 * O 山虞 do [[Zhouli]] (地官) cuida das matas e, na grande caçada, prepara o terreno e reúne a caça (若大田獵，則萊山田之野). Ver [[História e costumes no Zhouyi]].

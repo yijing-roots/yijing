@@ -17,6 +17,10 @@ opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
   accurate, good for searching only.
 
 ## Reading
+- `jcmain.py A B OUT [28] [half]`: for the Mawangdui silk commentaries (二三子問 to 昭力,
+  [[Jicheng III]] PDF pp.43-155, printed sideways): renders the pages upright, keeps only the
+  main-text lines (drops the notes) and stacks them into readable sheets (`half` splits them
+  in two). The tesseract OCR is unusable on these pages; this is the way we read them.
 - `jcread.py MW_SEQ out.png [--notes] [--save L.N:file.png] [--height 64]`: a numbered
   glyph sheet of Jicheng's text for one hexagram (or its notes). Start every hexagram
   here. The segmenter can miss thin marks (＝, 三), so confirm a stretch with

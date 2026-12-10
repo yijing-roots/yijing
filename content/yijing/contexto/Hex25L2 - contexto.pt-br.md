@@ -12,3 +12,9 @@ title: Hex25L2 - contexto
 
 ## Ecos
 * [[Liji]], 坊記: 易曰：『不耕穫，不菑畬，凶。』, com 凶 no fim, contra o 則利有攸往 do texto recebido (ver [[Citações antigas do Zhouyi]]).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **昭力** ([[Zhao Li]], col. 12下-14上; [[Jicheng III]] p.155 do PDF): 昭力 pergunta se o Yi também fala das pessoas comuns. Resposta: os 62 hexagramas "cobrem tudo entre os seis lados"; o 不耕而穫 de 无孟 (o nome do hexagrama) é "o sentido do lavrador". O 昭力 tem 而, que não está no nosso mw (不耕穫).

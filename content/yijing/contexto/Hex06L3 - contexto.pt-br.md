@@ -11,3 +11,9 @@ title: Hex06L3 - contexto
 
 ## Ecos
 * [[Qianfu Lun]], 卷4: retoma 食舊德.
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **繆和** ([[Miao He]], col. 50上-52下; [[Jicheng III]] p.141 do PDF): cita 食舊德，貞厲，終吉。或從王事，无成 (a citação está quase toda restaurada pelos editores; o nosso mw tem 食售德). 食舊德 é "gostar do bem e seguir…", alimentar-se da virtude antiga para se manter firme (trecho lacunar).

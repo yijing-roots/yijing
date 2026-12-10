@@ -11,3 +11,9 @@ title: Hex10 - contexto
 
 ## Ecos
 * [[Xinxu]], 雜事: 易曰「履虎尾」，詩曰「如履薄冰」，不亦危乎, o perigo de quem governa o povo, juntando esta linha e o verso de [[Hex02L1 - contexto]].
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
+
+* **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude (o 繫辭下 recebido tem uma lista parecida, com 巽 no lugar de 渙): 履 é "a base da virtude".

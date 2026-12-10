@@ -1,0 +1,10 @@
+---
+title: Hex15L1 - contexto
+---
+[[Hex15L1]]
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **繆和** ([[Miao He]], col. 33上-38上; [[Jicheng III]] p.134-135 do PDF): o discípulo 莊但 cita 嗛嗛君子，用涉大川，吉, como o nosso mw. Resposta: "o 初六 de 謙 é o 明夷 de 謙": lê a linha pelo hexagrama que surge quando ela muda (com 離 embaixo e 坤, "obedecer", em cima). E diz que 舜 tomou o mundo "correspondendo a este hexagrama". É um dos raros exemplos antigos dessa leitura pela linha que muda.

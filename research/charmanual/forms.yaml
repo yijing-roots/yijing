@@ -90,3 +90,25 @@
 履: {jiaguwen: all, jinwen: [0, 2, 4, 6, 8, 9, 12, 13], chuwenzi: [0, 5, 6], qinwenzi: [0]}
 泰: {jiaguwen: [], jinwen: [], chuwenzi: [0, 4, 5, 7], qinwenzi: [0]}
 否: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: []}
+見: {jiaguwen: [0, 1, 3, 5, 7, 10, 12, 15, 18], jinwen: [3, 4, 8, 9, 12, 14, 17, 21, 23, 26, 31], chuwenzi: [0, 4], qinwenzi: [0]}
+王: {jiaguwen: [0, 2, 6, 9, 15, 19, 23, 29, 31, 35, 40], jinwen: [0, 2, 6, 16, 18, 20, 24, 35, 47, 66, 80, 93], chuwenzi: [0, 11], qinwenzi: [0]}
+征: {jiaguwen: [0, 1, 2], jinwen: [0, 3, 8, 9, 11, 12, 14, 15, 17, 19, 21, 24], chuwenzi: [0], qinwenzi: []}
+涉: {jiaguwen: [0, 1, 3, 5, 8, 9, 11, 14, 17, 19, 21, 24], jinwen: all, chuwenzi: [0, 1, 5, 6], qinwenzi: []}
+牛: {jiaguwen: all, jinwen: [0, 1, 2, 4, 7, 8, 9, 11, 13, 15], chuwenzi: [0, 2], qinwenzi: [0]}
+羊: {jiaguwen: [0, 1, 3, 4, 7, 9, 10, 11, 14, 16, 18, 21, 24, 27, 28, 29], jinwen: [0, 2, 3, 4, 6, 9, 10, 11, 12, 15], chuwenzi: [0, 4], qinwenzi: [0]}
+豕: {jiaguwen: [0, 1, 2, 4, 7, 9, 12, 14, 16, 17, 20, 22, 26, 28, 32, 36], jinwen: [0, 1, 2, 4], chuwenzi: [0, 4], qinwenzi: [0]}
+虎: {jiaguwen: [0, 1, 2, 4, 7, 9, 10, 11, 14, 15, 18, 20, 22, 24, 26, 30, 32], jinwen: [0, 1, 3, 4, 8, 9, 11, 13, 14, 15, 18, 22, 24], chuwenzi: [0, 2, 6], qinwenzi: [0]}
+魚: {jiaguwen: [0, 1, 2, 4, 7, 8, 9, 13, 16, 19], jinwen: [2, 3, 4, 5, 6, 7, 13, 14, 22, 26, 30, 33, 46, 49, 56, 70], chuwenzi: [0, 11], qinwenzi: [0]}
+鳥: {jiaguwen: [0, 1, 2, 3, 4, 7, 9, 10, 12, 13, 18, 19, 20, 21, 23, 26, 29], jinwen: [2, 3, 4], chuwenzi: [0, 1], qinwenzi: [0]}
+鴻: {jiaguwen: all, jinwen: [], chuwenzi: [], qinwenzi: []}
+歸: {jiaguwen: [0, 2, 3, 5, 9, 12, 16, 19, 22, 25], jinwen: [0, 2, 3, 4, 5, 9, 10, 11, 13, 18], chuwenzi: [0, 2, 8], qinwenzi: [0]}
+家: {jiaguwen: [0, 2, 4, 5, 7, 10, 12, 14, 16], jinwen: [1, 3, 5, 7, 9, 11, 16, 19, 22, 31, 38], chuwenzi: [0, 2, 3], qinwenzi: [0]}
+龜: {jiaguwen: [0, 1, 2, 4, 5, 7, 10, 13, 15, 18, 22, 23, 27, 28, 29], jinwen: [0, 4, 5, 6], chuwenzi: [0, 3], qinwenzi: []}
+尾: {jiaguwen: all, jinwen: [0], chuwenzi: [0], qinwenzi: [0]}
+血: {jiaguwen: all, jinwen: [], chuwenzi: [0, 3], qinwenzi: [0]}
+耳: {jiaguwen: all, jinwen: [1, 2, 4, 7, 8, 9, 10, 11, 13], chuwenzi: [0, 5], qinwenzi: [0]}
+心: {jiaguwen: all, jinwen: [1, 3, 4, 5, 7, 9, 10, 11, 12, 18, 19], chuwenzi: [0, 10], qinwenzi: [0]}
+邑: {jiaguwen: [0, 1, 3, 6, 8, 11, 13, 15, 17], jinwen: [1, 3, 4, 7, 9, 13, 17, 21, 25, 33, 40], chuwenzi: [0, 1], qinwenzi: [0]}
+國: {jiaguwen: [], jinwen: all, chuwenzi: [0, 1, 3, 4], qinwenzi: [0]}
+田: {jiaguwen: [0, 1, 4, 6, 7, 11, 15, 18], jinwen: [0, 5, 7, 11, 14, 18, 21, 33, 44, 53], chuwenzi: [0, 2], qinwenzi: [0]}
+門: {jiaguwen: [0, 1, 3, 4, 6, 9, 12, 15], jinwen: [0, 1, 2, 5, 7, 10, 16, 19, 26], chuwenzi: [0, 6], qinwenzi: [0]}

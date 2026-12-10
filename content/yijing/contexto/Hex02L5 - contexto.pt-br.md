@@ -11,3 +11,11 @@ title: Hex02L5 - contexto
 
 ## Ecos
 * [[Zuozhuan]], 昭公 12 (530 AEC): 南蒯 obtém 坤之比 e lê 黃裳元吉 como "grande fortuna" para a sua revolta. 子服惠伯 explica: 黃，中之色也；裳，下之飾也, "o amarelo é a cor do meio; a saia é o enfeite de baixo", e diz que a resposta só vale para quem é leal (ver [[Citações antigas do Zhouyi]]).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **二三子問** ([[Ersanzi wen]], col. 21上-21下; [[Jicheng III]] p.52 do PDF): cita 黃常元吉 (常 por 裳, como o nosso mw). Confúcio: "元 é o começo do bem"; o resto está perdido.
+* **衷** ([[Yi zhi yi]], col. 27上; [[Jicheng III]] p.102 do PDF): 黃常元吉 é "ter e não mostrar".
+* **衷** ([[Yi zhi yi]], col. 40下-41下; [[Jicheng III]] p.108 do PDF): cita 黃常，元吉. Confúcio: "é o refinamento denso que não se mostra" (尉文而不發): o letrado guarda a sua luz dentro e é malhado por fora; não usa a sua brancura para mostrar a negrura dos outros, e assim o seu refinamento brilha cada vez mais.

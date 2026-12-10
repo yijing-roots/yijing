@@ -18,3 +18,11 @@ title: Hex01L1 - contexto
 * [[Zuozhuan]], 昭公 29 (513 AEC): "um dragão apareceu perto de 絳" (龍見于絳郊). 蔡墨 diz que 龍，水物也, "o dragão é um ser da água", e cita esta linha e as outras de 乾 e de 坤 como prova de que antes os dragões eram vistos: 若不朝夕見，誰能物之, "se não fossem vistos de manhã e à tarde, quem poderia descrevê-los?". Citação explícita.
 * [[Huainanzi]], 人間訓: 易曰「潛龍勿用」者，言時之不可以行也, "quer dizer que o tempo não permite agir".
 * [[Qianfu Lun]], 卷1: 或潛龍未用，或亢龍在天, "uns são dragões escondidos, ainda não usados; outros, dragões altos no céu" (o mérito e a posição não andam juntos).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **二三子問** ([[Ersanzi wen]], col. 4下-5上; [[Jicheng III]] p.45 do PDF): cita 寑龍勿用 (o nosso mw tem 濅). Confúcio: o dragão está escondido e não se mostra; o tempo chegou e ele ainda não sai: isso é 寑. O grande homem fica em paz e não vai à corte; seu modo de agir está apagado e não pode ser usado.
+* **衷** ([[Yi zhi yi]], col. 25下; [[Jicheng III]] p.102 do PDF): 潛蠪勿用 "é esconder-se" (匿).
+* **衷** ([[Yi zhi yi]], col. 30下-31下; [[Jicheng III]] p.104 do PDF): cita 潛龍勿用 duas vezes: quando a virtude escondida (陰德) de alguém não age, seu lado visível (陽) perde o seu lugar; e, junto com 亢龍有悔 ([[Hex01L6]]), "fala dos excessos".

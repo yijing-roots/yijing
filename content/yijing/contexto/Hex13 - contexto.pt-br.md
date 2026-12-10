@@ -10,3 +10,9 @@ title: Hex13 - contexto
 
 ## Ecos
 * [[Huainanzi]], 繆稱訓: 同人於野，利涉大川, sem 亨 (ver [[Citações antigas do Zhouyi]]).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
+
+* **二三子問** ([[Ersanzi wen]], col. 23下-24上; [[Jicheng III]] p.53 do PDF): "fala da grande virtude que gosta do longe": vai longe, une muita gente, e assim faz grandes coisas.

@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       九五，咸其脢，无悔。
     mw: 九五欽亓[[股-mw]]无[[悔-mw]]乚
-    sh: 九五欽丌拇亡[[𢘓-sh]]
+    sh: 九五欽丌[[unk-拇-sh]]亡[[𢘓-sh]]
 variants:
   - s: yin
     e: "呂祖謙引《晁氏易》"

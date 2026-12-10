@@ -561,3 +561,137 @@ a: {國雖靡止，或聖或否 @詩 小雅 小旻}: "embora o país não seja g
 b: {聽則進，否則退 @國 晉語九}: "se (o senhor) escuta, avança; se não, retira-se".
 c: {否，我四十不動心 @孟 公孫丑上}: "não: aos quarenta anos eu já não deixava o coração se agitar" (否 como resposta, "não").
 d: {故易有否泰 @漢 卷36}: "por isso o Yi tem 否 e 泰" (os [[Hex12]] e [[Hex11]]), e logo depois {否者，閉而亂也 @漢 卷36}: "否 é fechado e em desordem", enquanto 泰 é "aberto e em ordem" (通而治); {別然否 @史 卷128}: "distinguir o sim e o não", dito dos adivinhos (o capítulo das tartarugas e dos 筮).
+## 君
+a: {越庶伯、君子 @書 酒誥}: os 君子 numa lista de chefes e oficiais: "os senhores", gente da casa governante; {君婦莫莫，為豆孔庶 @詩 小雅 楚茨}: 君婦, "a senhora (da casa)", que prepara as travessas do sacrifício; {君曰卜爾，萬壽無疆 @詩 小雅 天保}: "o senhor diz: consulto (a sorte) por ti: dez mil anos sem fim".
+b: {君子喻於義，小人喻於利 @論 里仁}: "o 君子 entende o que é justo, o 小人 entende o que dá lucro": o 君子 já é uma qualidade da pessoa, não só do nascimento; {寡君使克也 @國 晉語五}: 寡君, "o meu senhor (o soberano do meu país)", na fala de um enviado.
+c: {無君子莫治野人，無野人莫養君子 @孟 滕文公上}: "sem os 君子 ninguém governaria a gente do campo; sem a gente do campo ninguém sustentaria os 君子": 君子 ainda é também a classe dos que governam.
+d: {君子之德風也，小人之德屮也 @漢 卷56}: "a virtude do 君子 é o vento; a do 小人, a erva" (palavras de 孔子, citadas por 董仲舒; o 論語 também as tem).
+
+## 見
+a: {既見君子，我心則降 @詩 小雅 出車}: "ver" (o senhor que volta): "quando vi o 君子, meu coração se acalmou"; {載見辟王，曰求厥章 @詩 周頌 載見}: "vêm à presença do soberano" (a audiência dos senhores na corte); {率見昭考，以孝以享 @詩 周頌 載見}: "apresentar-se ao pai ilustre (o ancestral), para servi-lo e oferecer".
+b: {其《同人》曰：『見龍在田。』 @左 昭公 29}: a linha do Zhouyi citada numa conversa sobre os dragões ([[Hex01L2]]); {今其冑見，神之見也 @國 周語上}: 見 = "aparecer, manifestar-se" (um espírito apareceu no país de 虢).
+c: {見乎蓍龜，動乎四體 @禮 中庸}: "(os sinais) aparecem nas varetas e na tartaruga, movem-se nos quatro membros"; {吾乃今於是乎見龍 @莊 天運}: 孔子, depois de encontrar 老聃: "agora vi um dragão".
+d: {天垂象，見吉凶 @說苑 卷18}: "o céu pendura as imagens e mostra o bom e o mau agouro" (uma citação do 繫辭).
+
+## 王
+a: {王事多難，維其棘矣 @詩 小雅 出車}: 王事, "o serviço do rei" (a campanha), como 從王事 no Zhouyi; {禴祠烝嘗，于公先王 @詩 小雅 天保}: os sacrifícios das quatro estações, oferecidos "aos senhores e aos reis antepassados".
+b: {春，王正月 @左 僖公 1}: "o primeiro mês do rei": a crônica conta os meses pelo calendário do rei de Zhou, mesmo nos países dos senhores.
+c: {以德行仁者王 @孟 公孫丑上}: 王 como verbo, "ser rei, reinar" (pela virtude, e não pela força); {祭王父曰「皇祖考」，王母曰「皇祖妣」 @禮 曲禮下}: no sacrifício, o avô (王父) e a avó (王母) recebem os nomes de 皇祖考 e 皇祖妣 (veja o 王母 do [[Hex35L2]]).
+d: {古之造文者，三畫而連其中，謂之王 @繁露 卷11}: "os que criaram a escrita chamaram 王 os três traços ligados pelo meio" (céu, terra e homem): a leitura que o 說文 cita.
+
+## 征
+a: {王于出征，以匡王國 @詩 小雅 六月}: "o rei sai em campanha, para pôr em ordem o país do rei" (o 王用出征 do [[Hex30L6]]); {我日斯邁，而月斯征 @詩 小雅 小宛}: "eu avanço dia após dia, e mês após mês sigo (o caminho)": 征 é também só "ir, seguir viagem"; {哀我征夫 @詩 小雅 何草不黃}: "pobres de nós, homens em marcha".
+b: {肅肅宵征，夙夜在公 @詩 國風 小星}: "apressados, seguimos de noite; de manhã e à noite, no serviço do senhor"; {書焚室而寬其征 @左 昭公 18}: 征, "o tributo, o imposto" (cobrado na estrada e no mercado), outro sentido.
+c: {征者，上伐下也，敵國不相征也 @孟 盡心下}: "征 é o superior que ataca o inferior; países iguais não se 征 uns aos outros": a expedição punitiva, que tem razão.
+d: {以征不義 @淮 時則訓}: no outono, o soberano manda os generais "para corrigir os injustos".
+
+## 涉
+a: {予惟小子，若涉淵水，予惟往求朕攸濟 @書 大誥}: "eu, o pequeno, sou como quem atravessa uma água funda: vou buscar por onde passar" (涉, 往, 攸, 濟: as palavras do Zhouyi juntas); {涉渭為亂 @詩 大雅 公劉}: 公劉 "atravessa o rio 渭" para buscar pedras, ao fundar a terra dos Zhou.
+b: {匏有苦葉，濟有深涉，深則厲，淺則揭 @詩 國風 匏有苦葉}: "a cabaça tem folhas amargas; o 濟 tem um vau fundo: se fundo, atravessa-se com a roupa (厲); se raso, erguendo a roupa (揭)"; {卜徒父筮之，吉：「涉河，侯車敗。」 @左 僖公 15}: numa consulta com as varetas, a resposta: "atravessar o rio: o carro do senhor (inimigo) é derrotado" (o hexagrama era [[Hex18]], que tem 利涉大川).
+c: {歲十一月徒杠成，十二月輿梁成，民未病涉也 @孟 離婁下}: "no 11.º mês a ponte de pedestres pronta, no 12.º a ponte de carros: o povo não sofre para atravessar" (a passagem a vau no frio).
+d: {故《易》曰：「同人於野，利涉大川。」 @淮 繆稱訓}: a linha do [[Hex13]] citada; {涉水而欲無濡，不可得也 @淮 繆稱訓}: "atravessar a água a vau sem se molhar: impossível".
+
+## 川
+a: {今在予小子旦，若游大川，予往暨汝奭其濟 @書 君奭}: 周公 a 奭: "eu, o pequeno 旦, sou como quem nada num grande rio: vou contigo, 奭, e atravessaremos" (大川 e 濟, como no Zhouyi); {百川沸騰，山冡崒崩 @詩 小雅 十月之交}: "os cem rios fervem, os picos desabam" (o terremoto, entre os sinais de desordem); {如山之苞，如川之流 @詩 大雅 常武}: o exército do rei, "firme como a montanha, corrente como o rio".
+b: {是歲也，三川竭，岐山崩 @國 周語上}: "nesse ano os três rios secaram e o monte 岐 desabou" (780 AEC): sinal do fim dos Zhou do Oeste, onze anos depois; {夫民心之慍也，若防大川焉 @國 楚語下}: "o rancor do povo é como um grande rio represado".
+c: {望于山川，徧于羣神 @書 堯典}: 望, o sacrifício "olhando de longe" aos montes e rios; {爲髙必因丘陵，爲下必因川澤 @孟 離婁上}: "para fazer algo alto, apoiar-se nas colinas; para algo baixo, nos rios e lagos".
+
+## 牛
+a: {乃社于新邑，牛一、羊一、豕一 @書 召誥}: o sacrifício à terra na cidade nova: "um boi, um carneiro, um porco"; {肇牽車牛，遠服賈 @書 酒誥}: "puxar as carroças de boi e ir longe comerciar"; {爾牛來思，其耳濕濕 @詩 小雅 無羊}: "os teus bois vêm, as orelhas abanando".
+b: {牽牛以蹊人之田，而奪之牛 @左 宣公 11}: um provérbio: "alguém leva o boi pelo campo de outro, e (o dono) lhe toma o boi" (o castigo pesado demais); {鼷鼠食郊牛，改卜牛 @左 哀公 1}: "um rato roeu o boi do sacrifício 郊; consultaram de novo (o oráculo) por outro boi".
+c: {王見之，曰：牛何之 @孟 梁惠王上}: "o rei o viu e disse: aonde vai o boi?": o rei que não suporta ver o boi ir para o sacrifício e manda trocá-lo por um carneiro.
+d: {虻走牛羊 @淮 人間訓}: "os moscardos fazem correr bois e carneiros" (as coisas pequenas que movem as grandes).
+
+## 羊
+a: {我將我享，維羊維牛 @詩 周頌 我將}: "eu trago, eu ofereço: carneiro e boi"; {牂羊墳首 @詩 小雅 苕之華}: "a ovelha de cabeça enorme" (no corpo magro: a fome); {爾羊來思，其角濈濈 @詩 小雅 無羊}: "os teus carneiros vêm, os chifres juntos".
+b: {士刲羊，亦無衁也 @左 僖公 15}: o texto do [[Hex54L6]] numa consulta de casamento (晉 e 秦); {雞棲于塒，日之夕矣，羊牛下來 @詩 國風 君子于役}: "as galinhas no poleiro, o sol se pondo, carneiros e bois descem (do pasto)"; {必自射牛、刲羊、擊豕 @國 楚語下}: o senhor "mata ele mesmo o boi com a flecha, fere o carneiro, abate o porco".
+c: {何可廢也？以羊易之 @孟 梁惠王上}: "troca-o por um carneiro" (veja [[牛]]).
+d: {虻走牛羊 @淮 人間訓}: (veja [[牛]]).
+
+## 豕
+a: {乃造其曹，執豕于牢 @詩 大雅 公劉}: "pegam o porco no chiqueiro" (para o banquete da fundação); {有豕白蹢，烝涉波矣 @詩 小雅 漸漸之石}: "porcos de patas brancas atravessam as ondas" (o poema segue com a lua e a chuva forte).
+b: {見大豕 @左 莊公 8}: o duque vê um grande porco, que os criados dizem ser o fantasma de 彭生; atirado, "o porco se ergue como um homem e grita" (豕人立而啼); {狄，封豕豺狼也 @國 周語中}: "os 狄 são grandes javalis e lobos" (insaciáveis).
+c: {舜之居深山之中，與木石居，與鹿豕游 @孟 盡心上}: 舜 vivia na montanha "entre árvores e pedras, com cervos e porcos"; {豕與亥相似 @呂 卷二十二}: "豕 e 亥 se parecem" (um erro de cópia: 三豕 por 己亥).
+d: {下圈刺豕，正中其心 @史 卷121}: um letrado mandado à jaula para enfrentar o javali "acertou-o no coração".
+
+## 虎
+a: {進厥虎臣，闞如虓虎 @詩 大雅 常武}: "avançam os servidores-tigre, rugindo como tigres"; {有熊有羆，有貓有虎 @詩 大雅 韓奕}: os animais das terras de 韓; {不敢暴虎，不敢馮河 @詩 小雅 小旻}: "não ousam enfrentar o tigre de mãos nuas, nem atravessar o rio a pé"; {師氏、虎臣、百尹 @書 顧命}: os 虎臣, a guarda do rei.
+b: {子車鍼虎 @詩 國風 黃鳥}: um dos três nobres enterrados vivos com o duque de 秦.
+c: {汝不知夫養虎者乎 @莊 人間世}: "não conheces o tratador de tigres?": não lhe dá animais vivos nem inteiros, para não despertar a fúria de matar e despedaçar; {故易曰：愬愬履虎尾，終吉 @呂 卷十五}: o [[Hex10L4]] citado; {苛政猛於虎也 @禮 檀弓下}: "o governo cruel é mais feroz que o tigre".
+d: {易曰：履虎尾 @新序 雜事}: governar o povo "como quem segura cavalos a galope com uma corda podre".
+
+## 魚
+a: {牧人乃夢，衆維魚矣 @詩 小雅 無羊}: "o pastor sonhou: muitos peixes"; o adivinho lê: "muitos peixes: um ano de fartura" (衆維魚矣，實維豐年); {鳶飛戾天，魚躍于淵 @詩 大雅 旱麓}: "o gavião voa até o céu, o peixe salta no abismo"; {魚潛在淵，或在于渚 @詩 小雅 鶴鳴}: "o peixe se esconde no fundo, ou fica junto à ilhota".
+b: {敝笱在梁，其魚魴鰥 @詩 國風 敝笱}: "a nassa rota na barragem, os peixes (escapam)"; {吾其魚乎 @左 昭公 1}: "(sem 禹) seríamos peixes" (afogados na grande cheia).
+c: {數罟不入洿池，魚鼈不可勝食也 @孟 梁惠王上}: "se não se põem redes finas nos lagos, haverá peixes e tartarugas demais para comer".
+d: {臨淵羨魚，不如歸而結網 @漢 卷22}: "olhar o abismo desejando peixes não vale voltar para casa e fazer a rede".
+
+## 鳥
+a: {誕寘之寒冰，鳥覆翼之 @詩 大雅 生民}: o menino 后稷, abandonado no gelo, "os pássaros o cobriram com as asas"; {伐木丁丁，鳥鳴嚶嚶 @詩 小雅 伐木}: "o machado bate na árvore, os pássaros cantam: procuram a voz de um amigo".
+b: {天命玄鳥，降而生商 @詩 商頌 玄鳥}: "o céu mandou o pássaro negro descer e gerar os Shang"; {鳥之將死，其鳴也哀 @論 泰伯}: "quando o pássaro vai morrer, o seu canto é triste".
+c: {鳥窮則啄，獸窮則攫 @荀 哀公篇}: "o pássaro encurralado bica, a fera encurralada agarra".
+d: {易曰：鳥焚其巢 @漢 卷27}: um pássaro queima o ninho no monte 泰山 (ano 28 AEC); o 漢書 o lê como presságio e cita o [[Hex56L6]].
+
+## 鴻
+a: {鴻鴈于飛，肅肅其羽 @詩 小雅 鴻鴈}: "os gansos voam, as asas batendo" (os trabalhadores longe de casa).
+b: {鴻飛遵渚，公歸無所 @詩 國風 九罭}: "o ganso voa ao longo da ilhota: o senhor parte e não tem onde ficar"; {魚網之設，鴻則離之 @詩 國風 新臺}: "armaram a rede de peixe, e foi um ganso que se prendeu nela" (離 = "prender-se", como no [[Hex62L6]]).
+c: {一心以為有鴻鵠將至，思援弓繳而射之 @孟 告子上}: o aluno distraído "pensa num ganso que vai chegar e em atirar nele com a flecha de corda"; {獺祭魚，鴻鴈來 @禮 月令}: "a lontra oferece os peixes, os gansos chegam" (o primeiro mês da primavera).
+d: {為鴻鵠者，則可以矰繳加也 @淮 兵略訓}: "o que é ganso pode ser apanhado com a flecha de corda".
+
+## 歸
+a: {曰歸曰歸，歲亦莫止 @詩 小雅 采薇}: o soldado longe de casa: "voltar, voltar! e o ano já acaba"; {以歸肇祀 @詩 大雅 生民}: "levar (o grão) para casa e começar o sacrifício".
+b: {之子于歸，遠送于野 @詩 國風 燕燕}: "esta moça vai (casar-se): acompanho-a longe, até os campos"; {伯姬歸於杞 @左 莊公 25}: "伯姬 casou-se em 杞": a fórmula da crônica para o casamento de uma filha do senhor (歸, "ir para a casa do marido"); {杞叔姬卒。來歸自杞 @左 成公 8}: 來歸, "voltar (para a casa dos pais)": a mulher repudiada, que volta.
+c: {民歸之，由水之就下 @孟 梁惠王上}: "o povo se volta para ele (o bom soberano) como a água desce".
+
+## 家
+a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: os antepassados dos Zhou "moravam em covas e grutas cavadas na terra: ainda não tinham casas"; {若作室家，既勤垣墉，惟其塗墍茨 @書 梓材}: "como quem faz uma casa: depois de erguer os muros, falta rebocar e cobrir com palha"; {保乂王家 @書 康王之誥}: 王家, "a casa do rei", a linhagem que governa.
+b: {宜其家室 @詩 國風 桃夭}: "(a moça vai casar-se:) que traga bem à sua casa" (veja [[歸]]); {牝雞之晨，惟家之索 @書 牧誓}: "a galinha que canta de manhã: é a ruína da casa" (um provérbio).
+c: {天下之本在國，國之本在家，家之本在身 @孟 離婁上}: "a base do mundo é o país; a do país, a casa; a da casa, a pessoa".
+
+## 龜
+a: {王遺我大寶龜，紹天明 @書 大誥}: "o rei (文王) me deixou a grande tartaruga preciosa, para continuar a luz do céu"; {我龜既厭，不我告猶 @詩 小雅 小旻}: "a nossa tartaruga está farta, já não nos diz os planos" (de tanto ser consultada); {維龜正之，武王成之 @詩 大雅 文王有聲}: "a tartaruga decidiu, o rei 武 realizou".
+b: {汝則從、龜從、筮從 @書 洪範}: a grande concordância: "tu concordas, a tartaruga concorda, o milefólio concorda"; {龜，象也；筮，數也 @左 僖公 15}: "a tartaruga dá imagens; o milefólio dá números"; {元龜象齒 @詩 魯頌 泮水}: "grandes tartarugas e marfim", tributo dos povos do sul.
+c: {此龜者，寧其死爲留骨而貴乎 @莊 秋水}: a tartaruga sagrada, morta e guardada no templo: "preferiria estar morta e ter os ossos venerados", ou viva, "arrastando o rabo na lama"?; {凡國大貞，卜立君，卜大封，則視高作龜 @周禮 春官宗伯}: nas grandes consultas do país, "olha-se o alto (da carapaça) e trabalha-se a tartaruga".
+d: {鑽靈龜，卜吉日 @淮 兵略訓}: antes da guerra, "furar a tartaruga espiritual e consultar o dia propício".
+
+## 尾
+a: {魚在在藻，有莘其尾 @詩 小雅 魚藻}: "o peixe nas algas, de rabo comprido".
+b: {狼跋其胡，載疐其尾 @詩 國風 狼跋}: "o lobo pisa na papada, tropeça no rabo"; {丙之晨，龍尾伏辰 @左 僖公 5}: "na manhã do dia 丙, o rabo do Dragão se esconde (no sol)" (uma canção que marca a data de uma batalha).
+c: {吾將曳尾於塗中 @莊 秋水}: "vou arrastar o rabo na lama" (veja [[龜]]); {尾生，與女子期於梁下 @莊 盜跖}: 尾生, que esperou a moça debaixo da ponte e morreu afogado.
+d: {易曰：小狐汔濟，濡其尾 @外傳 卷第8}: o [[Hex64]] citado.
+
+## 血
+a: {執其鸞刀，以啟其毛，取其血膋 @詩 小雅 信南山}: "com a faca de guizos abrem o pelo (da vítima), tiram o sangue e a gordura"; {鼠思泣血 @詩 小雅 雨無正}: "aflito, choro sangue" (como o 泣血 do [[Hex03L6]]).
+b: {宵，坎血加書 @左 僖公 25}: "de noite, (cavaram) uma cova, (puseram) o sangue e, por cima, o texto (do pacto)"; {口血未乾而背之 @左 襄公 9}: "o sangue (do juramento) ainda não secou nos lábios, e já o traem"; {抑社稷實不血食 @左 莊公 6}: "os altares do país não receberiam mais sangue" (o país acabaria).
+c: {以至仁伐至不仁，而何其血之流杵也 @孟 盡心下}: "se o mais bondoso atacou o mais cruel, como o sangue correu a ponto de fazer boiar os pilões?".
+d: {夫刻肌膚，鑱皮革，被創流血，至難也 @淮 泰族訓}: "cortar a pele, ferir, sangrar: é o mais difícil".
+
+## 耳
+a: {匪面命之，言提其耳 @詩 大雅 抑}: "não só te ensinei cara a cara: puxei-te pela orelha"; {君子無易由言，耳屬于垣 @詩 小雅 小弁}: "o senhor não fala à toa: há orelhas encostadas no muro".
+b: {耳以聽名者也 @國 周語下}: "a orelha é para ouvir os nomes (as ordens)"; 在泮獻馘 ([[Shijing]], 魯頌 泮水): os guerreiros "oferecem as orelhas (cortadas dos inimigos)" no salão do rito (馘, a orelha cortada, com 首 no lugar de 耳).
+c: {耳之於聲也，有同聽焉 @孟 告子上}: "as orelhas, diante dos sons, ouvem do mesmo modo" (todos os homens).
+
+## 心
+a: {維此文王，小心翼翼 @詩 大雅 大明}: "este rei 文, de coração cuidadoso, reverente"; {往盡乃心 @書 康誥}: "vai e põe nisso todo o teu coração"; {心之憂矣，云如之何 @詩 小雅 小弁}: "o coração aflito: o que fazer?".
+b: {仲氏任只，其心塞淵 @詩 國風 燕燕}: "a irmã 仲 é confiável: o seu coração é pleno e profundo"; {我心之憂，日月逾邁 @書 秦誓}: "a aflição do meu coração: os dias e os meses passam".
+c: {心之官則思 @孟 告子上}: "o ofício do coração é pensar; pensando, alcança; sem pensar, não alcança".
+d: {故心者，形之主也；而神者，心之寶也 @淮 精神訓}: "o coração é o senhor do corpo, e o espírito é o tesouro do coração".
+
+## 邑
+a: {今朕作大邑于兹洛 @書 多士}: "agora faço uma grande cidade aqui, no 洛" (a nova capital dos Zhou); {肆予敢求爾于天邑商 @書 多士}: 天邑商, "a cidade celeste de Shang", a capital vencida; {于邑于謝 @詩 大雅 崧高}: 邑 como verbo, "fundar a cidade em 謝".
+b: {鄖人軍其郊，必不誡，且日虞四邑之至也 @左 桓公 11}: "a gente de 鄖 acampa nos seus arredores (郊): não estará de guarda (不誡), e cada dia espera as tropas das quatro cidades" (compare 邑人不誡 no [[Hex08L5]]); {十室之邑，必有忠信如丘者焉 @論 公冶長}: "num povoado de dez casas haverá alguém tão leal e sincero quanto eu" (孔子): o 邑 pode ser bem pequeno.
+c: {九夫為井，四井為邑，四邑為丘 @周禮 地官司徒}: "nove famílias fazem um 井 (um campo dividido), quatro 井 um 邑, quatro 邑 um 丘": a divisão ideal da terra (compare 改邑不改井 no [[Hex48]]).
+
+## 國
+a: {昔先王受命，有如召公，日辟國百里，今也日蹙國百里 @詩 大雅 召旻}: "antes, com 召公, o país se alargava cem 里 por dia; hoje encolhe cem 里 por dia"; {皇天既付中國民 @書 梓材}: 中國, "o país do centro" (as terras dos Zhou, entre os povos de fora), ainda não "a China".
+b: {國之大事，在祀與戎 @左 成公 13}: "as grandes coisas do país são o sacrifício e a guerra"; {是謂「觀國之光，利用賓于王。」 @左 莊公 22}: numa consulta com as varetas, a linha [[Hex20L4]] é lida como "ter um país" (o menino consultado terá um país, não este, mas outro).
+c: {國人皆曰賢，然後察之 @孟 梁惠王下}: 國人, "a gente da capital", cuja opinião o soberano deve ouvir.
+
+## 田
+a: {田車既好，四牡孔阜 @詩 小雅 吉日}: 田車, "o carro de caça": "o carro de caça está pronto, os quatro cavalos são fortes"; {薄言采芑，于彼新田，于此菑畝 @詩 小雅 采芑}: "colhemos a erva no campo novo (de dois anos) e no campo recém-aberto (菑, de um ano)" (os nomes do 爾雅); {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo, uma cabana; na borda, melões".
+b: {邧子田，見之，懼而歸 @左 宣公 4}: "o senhor de 邧 foi caçar, viu-o (o menino amamentado por uma tigresa) e voltou com medo".
+c: {今王田獵於此，百姓聞王車馬之音 @孟 梁惠王下}: 田獵, "caçar": "o rei caça aqui, e o povo ouve o som dos carros e cavalos".
+
+## 門
+a: {廼立皐門，皐門有伉。廼立應門，應門將將 @詩 大雅 緜}: os antepassados dos Zhou, ao fundar a cidade, "ergueram a porta de fora, alta; ergueram a porta do palácio, majestosa"; {諸侯出廟門俟 @書 顧命}: "os senhores saem pela porta do templo e esperam" (no funeral do rei 成).
+b: {出其東門，有女如雲 @詩 國風 出其東門}: "saio pela porta do leste: há moças como nuvens"; {門于陽州 @左 定公 8}: 門 como verbo, "atacar a porta (da cidade de 陽州)".
