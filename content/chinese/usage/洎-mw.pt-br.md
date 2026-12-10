@@ -31,7 +31,7 @@ No [[Hex45L6]], onde o texto recebido tem 齎咨涕洟 (涕 "lágrimas", 洟 "mu
 :::
 
 ### Formas antigas
-* O usuário observou (2026-12-09) que, na evolução do caractere 洎 no Dong Chinese (dong-chinese.com), uma forma da escrita clerical (隸書, Han) tem exatamente o desenho visto na seda. Não conferido por nós (o site bloqueia o acesso automático).
+* 洎 na escrita clerical (隸書) dos Han do Oeste (202 AEC - 9 EC), na evolução do caractere do Dong Chinese (dong-chinese.com; captura de tela do usuário, 2026-12-09): ![escrita clerical](/chinese/pict/hist/洎-dong-clerical-wbg.png) — o site não diz de qual texto vem a forma. Os três traços de 氵 e, à direita, 自 com um só traço curto em cima: o mesmo desenho da seda (observação do usuário; comparamos lado a lado e concordamos).
 Imagens do [[Zi Tools]]. O [[CUHK Lexis]] estava fora do ar quando esta página foi escrita: as referências dele ainda faltam.
 
 * 旨:
