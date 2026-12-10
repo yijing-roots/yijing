@@ -1,0 +1,154 @@
+# Conventions (details)
+
+Moved from CLAUDE.md on 2026-12-10. The core rules stay in CLAUDE.md.
+
+## Hexagram and line front matter
+These currently are defined entirely by front matter. Here's an example:
+
+```yaml
+title:
+  pt-br: Hex04 - Encobrimento
+  en: Hex04
+seq: # the sequence number
+  kingwen: 4
+  fuxi: 17
+  utf: ䷃
+  # mw is a shorthand for Mawangdui
+  mw: 13
+name:
+  sources:
+    # re = received
+    re: 蒙
+    # sh = Shanghai Museum Manuscript (our own transcription; until 2026-12-08 this was `sh2`,
+    # and `sh` held Shaughnessy's, now kept in content/sources/Unearthing the Changes - Xangai.pt-br.md)
+    sh: 尨
+    # Tsinghua Bie Gua (note that we support our markdown extensions on all these fields)
+    tsi: |
+      [[unk-char-mang]]
+    # Mǎwángduī Manuscripts
+    mw: 蒙
+    # Fuyang Zhou Yi Manuscript
+    fu: 蒙
+    # Ma Guohan Gui Cang
+    ma: 蒙
+    # not contained here: wj for Wangjiatai Gui Cang, sg for our suggested version
+  translations:
+    pt-br:
+      -
+        # translations' o means original, and t means translation
+        - o: 蒙
+          t: Encobrimento
+
+zhouyi: # judgement
+  sources:
+    re: |
+      蒙：亨。
+      匪我求童蒙，童蒙求我。
+      初筮告，再三瀆，瀆則不告。
+      利貞。
+    # mw/sh follow the manuscript exactly: no punctuation, ＝ is the silk's ditto mark,
+    # 乚 is a mark written on the silk, … marks lost text, and there are some `-mw` pages that
+    # reference usages specific to this manuscript
+    mw: …求童＝蒙＝求我初筮吉再參[[擯-mw]]＝即不吉利貞乚
+    # (sh is … here: this part of the Shanghai strips is lost)
+    fu:
+      …我求童蒙求我…三瀆則不…
+  translations:
+    pt-br:
+      # please disregard this translation - this is old and the effort has greatly improved since then
+      - - o: 蒙：亨
+          t: "Encoberto: bênçãos"
+        - o: 匪我求童蒙
+          t: O ego não busca a cegueira encoberta,
+        - o: 童蒙求我。
+          t: A cegueira encoberta `[é o que]` busca o ego
+        - o: 初筮告
+          t: Na primeira vez, a divinação é solene
+        - o: 再三瀆
+          t: Na segunda, terceira - profanação `[tornar o sagrado mundano]`.
+        - o: 瀆則不告。
+          t: Nesse caso, não é solene
+        - o: 利貞。
+          t: É benéfico `[manter a]` firmeza aos preceitos da natureza.
+tuanzhuan: # commentary
+  sources:
+    re:
+      蒙，山下有險，險而止，蒙。蒙亨，以亨行時中也。
+      匪我求童蒙，童蒙求我，志應也。初噬告，以剛中也。
+      再三瀆，瀆則不告，瀆蒙也。
+      蒙以養正，聖功也。
+xiangzhuan: # image
+  sources:
+    re: 山下出泉，蒙；君子以果行育德。
+```
+
+Here's an example of a line:
+
+```yaml
+title:
+  en: Hexagram 04 Line 1
+  pt-br: Hexagrama 04 Linha 1
+
+zhouyi: # judgement
+  sources:
+    re: |
+      初六：發蒙，利用刑人，用說桎梏，以往吝。
+    mw: 初六廢蒙利用㓝人乚用說桎梏巳往閵
+tuanzhuan: # commentary
+  sources:
+    re: |
+      利用刑人，以正法也。
+```
+
+Source notes (2026-12-10): `source_notes:` next to `sources:` (under `name`, `zhouyi`, …) gives a short note for a source, shown after its alias as "dh · P.2530", e.g.
+
+```yaml
+zhouyi:
+  sources:
+    dh: 初九賁其趾舍車而徒
+  source_notes:
+    dh: P.2530
+```
+
+When the source has a page (`HexSource::page()`) and a heading of that page contains the note, the note links to that section (e.g. [[Dunhuang]] "Pelliot chinois 2530 (P.2530)"). Every `dh` value has one (which Dunhuang manuscript), written by `srcmat/dunhuang/notes.py` from the `p*.tsv` lists (it only inserts the two lines; lines from Hex61L3 on are marked P.3872 B, as the 校釋 cites them). The same field can carry fragment numbers for `xp` or strip numbers for `sh`.
+
+Translations (`translations:` under `name`, `zhouyi`, … ; one list per language, each item one translation). An item is either the old plain list of phrases (`- - o: … t: …`, still read) or, preferably, a map with `phrases:` and optional `by`, `date`, `note` (about the whole translation). Each phrase has `o` (the Chinese) and `t` (the translation, markdown; words the translator adds go in backticks with brackets: `` `[é o que]` ``), and optionally `g` (glosses of single characters: shown as the tooltip of that character; a multi-character key is shown only in the details), `alt` (other readings, one or a list), `note`. The page shows only the Chinese and the translation, phrase by phrase; glossed characters are dotted-underlined, and `g`/`alt`/`note` are behind a ※ (hover / tap). Two items in the same language are shown one after the other, separated by "ou". Example:
+
+```yaml
+  translations:
+    pt-br:
+      - by: Fulano
+        date: 2026-12
+        note: Uma nota sobre a tradução inteira.
+        phrases:
+          - o: 匪我求童蒙
+            t: Não sou eu que busco o jovem `[ainda]` encoberto
+            g: {童: jovem, 蒙: encoberto}
+            alt: [Não é o ego que busca a cegueira]
+            note: 匪 pode ser lido 非.
+```
+
+## Notes for future sessions
+Things learned while working that are not obvious from the files:
+* Conflicting identifications (the user, 2026-12-08): when scholars read a form differently, fetch historical images of the basic components each reading proposes (e.g. 勹 / 司 / 乳 / 夗 for ⿹勹子-sh), put them under Formas antigas, and compare them with the photo in a short note ("Comparação com a foto").
+* Page titles ("X por Y (manuscrito …)") are placeholders: later they will be replaced by the meaning in our interpretation, because the title is shown as a tooltip over the character in the texts, which helps reading and translating a passage (the user, 2026-12-07).
+* Shaughnessy's Private Use Area characters (`content/chinese/custom`): the svg images are much more legible in the text than png crops (the user). When a PUA glyph is the same form as an sh2 usage page, the `sh` value links the usage page, the usage page's `inline_img` is the PUA svg, and the PUA page only points to the usage page (done for 50 codepoints, 2026-12-07). Not merged, because the forms differ: EA45 (now merged with ⿱竺土-sh: the photo has 土 below), EA6F (⿱青示-sh: his 示 is on the right, the photo has it below), EA74 (⿺辶复), EB0B (⿲𠂤水𠂤), EB14 (⿱化止), EA87 (𫏡: the photo shows 豫). The PUAs whose sh2 is a Unicode character were not looked at.
+* The image-only pages that are still used only in Shaughnessy's text (now on the page `Unearthing the Changes - Xangai`) or in the tsi/wj/ma/fu sources are listed under the "Usage pages" milestone (notes/milestones.md). The sh2 page of the same character usually already names Shaughnessy's form.
+* Character images in the texts: prefer svg. For a form that is not in Unicode, compose one from the site font with `srcmat/tools/compose_svg.py OUT.svg CHAR:x0,y0,x1,y1[:clip=a,b] ...` (needs fontTools: unzip its py3-none-any wheel and set FT_PATH). Done for ⿱宀躳-mw and ⿱𦣻九-sh. The user remembers some CSS/JS that composed IDS automatically; it was not found in content/assets or the generator (2026-12-08).
+* The historical-form images are kept in the repository (decided by the user, 2026-12-07), so they survive if zi.tools goes offline. Always cite their source.
+
+* Styling (2026-12-09): the CSS is `content/assets/main.css` (dark theme only; `-wbg` images are inverted; inline character images get `invert + brightness(2.5)` with `mix-blend-mode: lighten`, because many crops are light grey on white). Tooltips are one `position: fixed` box made by `content/assets/script.js` (from `data-tooltip`, or the `.tip-body` html of a `.has-tip` element, e.g. the ※ references of the variants), so they never widen the page. "Formas antigas" sections are turned into a grid of image cards by `generator/src/input/markdown/forms.rs` (each image + the text after it, separators ` · ` / ` — ` dropped; one image per bullet or many per bullet both work). The pages have `<meta name="viewport">` (2026-12-09): the base CSS sizes are for phones, with media queries at 700px and 1024px; test at 390px and 1280px. Screenshots: `firefox --headless --screenshot` works (no Chrome / playwright on the machine).
+* Characters the font lacks (2026-12-09): the generator reads which characters `LXGWWenKaiMonoTC-Regular.ttf` covers (`DB::load_font_chars`); a character it lacks is drawn with its page's `inline_img`, or else with the `inline_img` of a usage page `X-mw` / `X-sh` / `X-fu`… (`DB::glyph_image`), in the texts, in `inline_text` links and in page titles. Characters the font has are never replaced. Page titles are added to the stripped font's character set. The IDS characters (⿰⿱…) are in the font (drawn as dashed boxes, which is their normal look); they are muted and have a tooltip saying how the parts are placed.
+* Generated pages (not in `content`, made in `main.rs` after the page loop): the home page `/<lang>/index.html` (texts in `ctx.rs`, `home_intro`), the hexagram index `/<lang>/yijing/hex/index.html` and the lists `/<lang>/{studies,tradition,history,sources}/index.html` (`view/index.rs`); `/index.html` sends the reader to pt-br or en. The navigation bar of the hexagram and line pages is `view/yijing/nav.rs`. Do not add a `content/index.md`: `[[index]]` is used for `symbols/index` and would become ambiguous.
+* `cargo test` passes (the `wikilink_empty` test was fixed 2026-12-10).
+* Line pages show the hexagram drawn with html bars (`nav::line_figure`, css `.hexfig`), sized to match the font glyph of the hexagram page. Yang/yin comes from the label of each line's `re` text (九 / 六), so a line page whose `re` does not start with its label (初九, 六二…) makes the figure disappear for the whole hexagram. Checked 2026-12-09: all 64 are distinct.
+* The hexagram pages draw the figure with the same bars (the glyph stays in a hidden h1 for screen readers); each line links to its page, its tooltip says where it leads (初九 · 乾之姤 · 44). Line pages show, small, beside the figure, the hexagram the line leads to (之卦, the 左傳's way of naming a line), linked; 用九/用六 lead to 坤/乾 (`nav::zhi`, 2026-12-10).
+* Explanations live on the generated page `/<lang>/guide.html` (`view/guide.rs`; linked by the "?" in the header): sources, signs (� … 〔〕 ＝ 乚 ・ ⿰ ※ → [ ]), figures, variants. Keep the text pages free of help text; add new explanations there (2026-12-10).
+* The cast page `/<lang>/cast/` (`view/cast.rs` + `content/assets/cast.js`; `/cast/` sends to the reader's language): the team's casting code (draws unchanged), with the state only in the URL fragment (`#l=…&c=…&d=…&q=…`, never sent to the server); no external requests; old `?lines=&changing=` links are moved into the fragment. The result links to our hexagram and line pages. The site is "Yi Jing" (yiji.ng): paths and code say `yijing` (renamed from `iching` 2026-12-10; the repository folder keeps its name).
+* Quiet hexagram/line pages (2026-12-10, end of main.css): section headings are small spaced labels; the line pages have no visible title (hidden h1) and no "Zhou Yi" heading; no "wen #" (the number is in the nav); linked characters and source aliases show their underline only on hover (the dotted gloss underline stays). Only one weight of Crimson Pro (800) is loaded, so it cannot set running text.
+* Headless Firefox screenshots: the profile cached old html, so new elements were missing from the shots. `user.js` in the screenshot profile now turns the cache off.
+* maud: `span.a class=(x)` writes two `class` attributes (the browser uses only the first). Write `span class=(format!("a {}", x))` instead.
+* Rare characters as svg (2026-12-10): `srcmat/tools/compose_ids.py IDS OUT.svg [r=0.4] [in=x0,y0,x1,y1]` composes a character from its IDS with glyphs of the site font, on the font's em box (viewBox `0 -880 1000 1000`), so the svg sits on the line like a font character (CSS `img.inline-img[src$=".svg"]`: height 1em, `vertical-align: -0.12em`, `filter: invert(80%)` for the text colour). Parts missing from the font are expanded through its `EXPAND` table. 80 -mw/-sh usage pages now use such an svg (`content/chinese/pict/<page>-wbg.svg`); their png crops stay on the pages. Compare every new svg with the editors' print before using it: ⿺走耳-mw, ⿰尢也-sh, 杲-sh (the photo differs from the print), 巂-mw, 𪊬-sh, 𢼸-sh (𡵂 not in the font), ⿰糸𠄨-sh (𠄨 not in the font) were left as png, and so were the -fu pages, `custom/` (Shaughnessy's PUA) and the `pict/unk-char-*` pages.
+* Copy and paste of rare characters: an image that stands for a character is followed by a `span.hidden-text` with the character (or the IDS of the page name: `DB::copy_text`), transparent and laid over the image, so selecting and copying a line gives complete Chinese text.
+* Taps on phones (`script.js`, `interceptsTap`): a tap on a Chinese character, an IDS mark, ※, "?" or any element whose tooltip is not a link shows the tooltip in the bottom bar (with » to the character's page); every other link (navigation, source names, lines of the figure) opens directly. Tested with a copy of the page with `isTouchDevice = true` and synthetic `touchend` events.
+* (Fixed by 2026-12-10: 𢷺 and 𫅪 are shown as their `inline_img`.)

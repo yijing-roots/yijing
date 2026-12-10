@@ -16,7 +16,8 @@ This file is for 元, the Claude who coordinates the work on this project, and f
 - Simplicity, in the spirit of the Yi (the team, 2026-12-10): the less is written, the less is on the screen, the more a thing explains itself, the better. Pass this on in every site and content prompt: essential first, details only on demand, no explanatory text where the layout can speak.
 
 ## Where things are
-- CLAUDE.md: the project, the conventions, the sources (srcmat), the milestones, the open tasks, "To check on the printed books", "To check when translating", "Pending review by the user".
+- CLAUDE.md: the project, its premises and the core conventions (short; loaded in every session), with an index of the notes.
+- notes/conventions.md: front-matter formats and the detailed and technical notes; notes/sources.md: the srcmat catalogue and "Books to look for"; notes/milestones.md: milestones and current work; notes/open-tasks.md: the open tasks; notes/review.md: "To check on the printed books", "To check when translating", "Pending review by the user".
 - Memory (`~/.claude/projects/-src-compartilhado-iching/memory/`): rules learned from the team (one file each, index in MEMORY.md).
 - `srcmat/tools/README.md`: the helper scripts.
 
