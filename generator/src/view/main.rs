@@ -18,7 +18,7 @@ pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language
                 header.site {
                     a.site-title href=(format!("/{}/index.html", lang)) { "Yi Jing" span.site-sub { " · Studies Project" } }
                     nav {
-                        a href=(format!("/{}/iching/hex/index.html", lang)) { (ctx.t.nav_hexagrams) }
+                        a href=(format!("/{}/yijing/hex/index.html", lang)) { (ctx.t.nav_hexagrams) }
                         a href=(format!("/{}/symbols/index.html", lang)) { (ctx.t.nav_symbols) }
                         a href=(format!("/{}/cast/", lang)) { (crate::view::cast::title(ctx.t.lang)) }
                         a.guide-link href=(format!("/{}/guide.html", lang)) title=(crate::view::guide::title(ctx.t.lang)) aria-label=(crate::view::guide::title(ctx.t.lang)) { "?" }

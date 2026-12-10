@@ -3,7 +3,7 @@ use std::collections::HashMap;
 
 use serde::Deserialize;
 
-use crate::model::{BasePage, MultiLang, iching::{sources::MultiSourceLang, variants::Variant}};
+use crate::model::{BasePage, MultiLang, yijing::{sources::MultiSourceLang, variants::Variant}};
 
 #[derive(Deserialize, Debug)]
 pub struct HexPage

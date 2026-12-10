@@ -1,4 +1,4 @@
-pub mod iching;
+pub mod yijing;
 
 use serde::Deserialize;
 use std::collections::HashMap;

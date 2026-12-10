@@ -445,23 +445,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2304e00983f87ffb38b55b444b5e3b60a884b5d30c0fca7d82fe33449bbe55ea"
 
 [[package]]
-name = "iching"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "fontcull",
- "fontcull-skrifa",
- "gray_matter",
- "maud",
- "notify",
- "pulldown-cmark",
- "serde",
- "serde_json",
- "serde_path_to_error",
- "walkdir",
-]
-
-[[package]]
 name = "indexmap"
 version = "2.12.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1074,6 +1057,23 @@ dependencies = [
  "arraydeque",
  "encoding_rs",
  "hashlink",
+]
+
+[[package]]
+name = "yijing"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "fontcull",
+ "fontcull-skrifa",
+ "gray_matter",
+ "maud",
+ "notify",
+ "pulldown-cmark",
+ "serde",
+ "serde_json",
+ "serde_path_to_error",
+ "walkdir",
 ]
 
 [[package]]

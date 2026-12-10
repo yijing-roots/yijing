@@ -1,5 +1,5 @@
 use maud::{html, Markup};
-use crate::{ctx::Ctx, db::DB, input::markdown::{Document, Transformer}, model::iching::{HexSource, MultiSourceLang, hex::HexPage}};
+use crate::{ctx::Ctx, db::DB, input::markdown::{Document, Transformer}, model::yijing::{HexSource, MultiSourceLang, hex::HexPage}};
 
 fn add_or(first: &mut bool, ctx: &Ctx) -> &'static str
 {
@@ -98,7 +98,7 @@ fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path:
 }
 
 /** the details of a phrase (glosses, other readings, note), shown on hover / tap behind a ※ */
-fn phrase_details(ctx: &mut Ctx, db: &DB, docs: &mut Document, part: &crate::model::iching::Translation, path: &str) -> Option<Markup>
+fn phrase_details(ctx: &mut Ctx, db: &DB, docs: &mut Document, part: &crate::model::yijing::Translation, path: &str) -> Option<Markup>
 {
   // the glosses in the order of the phrase
   let mut glosses: Vec<(String, &String)> = Vec::new();
@@ -130,9 +130,9 @@ fn phrase_details(ctx: &mut Ctx, db: &DB, docs: &mut Document, part: &crate::mod
 }
 
 /** a translation, phrase by phrase: the Chinese on the left, the translation on the right (stacked on phones) */
-fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model::iching::TranslationEntry, path: &str) -> Markup
+fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model::yijing::TranslationEntry, path: &str) -> Markup
 {
-  use crate::model::iching::TranslationEntry;
+  use crate::model::yijing::TranslationEntry;
   html!
   {
     @if let TranslationEntry::Full(f) = entry
@@ -250,9 +250,9 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, drawn: bool) -> Markup
   }
 }
 /** the variants with the same received text and variant, in order of first appearance */
-fn group_variants(vs: &[crate::model::iching::variants::Variant]) -> Vec<(String, String, Vec<(usize, &crate::model::iching::variants::Variant)>)>
+fn group_variants(vs: &[crate::model::yijing::variants::Variant]) -> Vec<(String, String, Vec<(usize, &crate::model::yijing::variants::Variant)>)>
 {
-  let mut out: Vec<(String, String, Vec<(usize, &crate::model::iching::variants::Variant)>)> = Vec::new();
+  let mut out: Vec<(String, String, Vec<(usize, &crate::model::yijing::variants::Variant)>)> = Vec::new();
   for (i, v) in vs.iter().enumerate()
   {
     match out.iter_mut().find(|(r, x, _)| *r == v.r && *x == v.v)

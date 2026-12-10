@@ -5,7 +5,7 @@ use maud::{Markup, html};
 
 use crate::ctx::Ctx;
 use crate::model::Language;
-use crate::model::iching::HexSource;
+use crate::model::yijing::HexSource;
 
 /** the sources that are transcribed line by line (the others appear only in the variants) */
 const MAIN: &[HexSource] = &[

@@ -4,7 +4,7 @@ use std::path::Path;
 use maud::{Markup, html};
 use gray_matter::{Matter, engine::YAML};
 
-use crate::{ctx::Ctx, model::{Language, iching::hex::HexPage}};
+use crate::{ctx::Ctx, model::{Language, yijing::hex::HexPage}};
 
 pub struct HexInfo
 {
@@ -38,7 +38,7 @@ fn read_line(path: &Path) -> Option<(Option<bool>, String, crate::model::BasePag
   Some((yang, label, page.base))
 }
 
-/** reads content/iching/hex/HexNN.md for the 64 hexagrams (King Wen order) */
+/** reads content/yijing/hex/HexNN.md for the 64 hexagrams (King Wen order) */
 pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
 {
   let matter = Matter::<YAML>::new();
@@ -82,10 +82,10 @@ pub fn parse_stem(stem: &str) -> Option<(u8, Option<u8>)>
   Some((num, Some(l)))
 }
 
-pub fn hex_url(lang: Language, n: u8) -> String { format!("/{}/iching/hex/Hex{:02}.html", lang.as_str(), n) }
+pub fn hex_url(lang: Language, n: u8) -> String { format!("/{}/yijing/hex/Hex{:02}.html", lang.as_str(), n) }
 pub fn line_url(lang: Language, n: u8, l: u8) -> String
 {
-  if l == 7 { format!("/{}/iching/hex/Hex{:02}_ALL.html", lang.as_str(), n) } else { format!("/{}/iching/hex/Hex{:02}L{}.html", lang.as_str(), n, l) }
+  if l == 7 { format!("/{}/yijing/hex/Hex{:02}_ALL.html", lang.as_str(), n) } else { format!("/{}/yijing/hex/Hex{:02}L{}.html", lang.as_str(), n, l) }
 }
 
 /** 用九 / 用六 */

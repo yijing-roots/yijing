@@ -1,5 +1,5 @@
 use serde::Deserialize;
-use crate::model::iching::sources::HexSource;
+use crate::model::yijing::sources::HexSource;
 
 /** A variant reading from a source we do not transcribe in full (the sources are HexSource values). */
 #[derive(Deserialize, Debug)]

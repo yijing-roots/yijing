@@ -6,7 +6,7 @@ use maud::{Markup, PreEscaped, html};
 
 use crate::ctx::Ctx;
 use crate::model::Language;
-use crate::view::iching::nav::{self, HexInfo};
+use crate::view::yijing::nav::{self, HexInfo};
 
 pub fn title(lang: Language) -> &'static str { if lang == Language::PtBr { "Consulta" } else { "Cast" } }
 

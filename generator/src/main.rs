@@ -1,8 +1,8 @@
 //! The site generator. `cargo run` builds the site into `../dist` and rebuilds it when `../content` changes;
 //! `cargo run -- --check` builds once, prints a summary of the problems and fails when there are errors.
 
-use iching::build::{self, check, fonts::FontWorker};
-use iching::{config, report};
+use yijing::build::{self, check, fonts::FontWorker};
+use yijing::{config, report};
 use notify::{RecursiveMode, Watcher};
 use std::path::PathBuf;
 use std::time::Duration;

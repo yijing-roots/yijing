@@ -55,7 +55,7 @@ pub fn home(ctx: &mut Ctx, db: &DB, n_hex: usize) -> Markup
     // the list speaks for itself: its heading only for screen readers
     h2.home-explore.vh { (ctx.t.home_explore) }
     ul.entries {
-      li { a href=(format!("/{}/iching/hex/index.html", lang)) { span.entry-title { (ctx.t.hex_index_title) } span.entry-desc { (ctx.t.hex_index_desc) } } span.count { (n_hex) } }
+      li { a href=(format!("/{}/yijing/hex/index.html", lang)) { span.entry-title { (ctx.t.hex_index_title) } span.entry-desc { (ctx.t.hex_index_desc) } } span.count { (n_hex) } }
       li { a href=(format!("/{}/symbols/index.html", lang)) { span.entry-title { (ctx.t.nav_symbols) } span.entry-desc { (ctx.t.symbols_desc) } } }
       @for (f, t, d, n) in &secs
       {

@@ -18,11 +18,11 @@ use crate::config;
 use crate::ctx::Ctx;
 use crate::db::DB;
 use crate::input::markdown::{Document, Transformer};
-use crate::model::iching::hex::HexPage;
+use crate::model::yijing::hex::HexPage;
 use crate::model::{BasePage, ChinesePage, Language};
 use crate::utils::relative_adress_of_page;
 use crate::view::chinese;
-use crate::view::iching::{hex, nav};
+use crate::view::yijing::{hex, nav};
 use crate::view::{cast, guide, index};
 use crate::view::main::layout;
 use crate::{error, info, warn};
@@ -161,7 +161,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
   let matter = Matter::<YAML>::new();
   let mut ctx = Ctx::new(Language::PtBr);
   let mut built = Built { chars: HashSet::new(), ttfs: Vec::new(), pages: Vec::new() };
-  let hexes = nav::load_hexagrams(&config::content().join("iching/hex"))?;
+  let hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
   for (li, &lang) in Language::ALL.iter().enumerate()
   {
     ctx = ctx.with_lang(lang);
@@ -214,7 +214,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
     let body = index::home(&mut ctx, db, hexes.len());
     write_page("index.html", ctx.t.home_title, "home", body, &ctx)?;
     let body = nav::hex_index(&mut ctx, &hexes);
-    write_page("iching/hex/index.html", ctx.t.hex_index_title, "hexindex", body, &ctx)?;
+    write_page("yijing/hex/index.html", ctx.t.hex_index_title, "hexindex", body, &ctx)?;
     let body = cast::body(&mut ctx, &hexes);
     write_page("cast/index.html", cast::title(lang), "cast", body, &ctx)?;
     let body = guide::body(&mut ctx);
