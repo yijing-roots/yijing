@@ -632,8 +632,8 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     let mut db = DB::new();
     let mut page = BasePage::default();
     page.title = crate::model::MultiLang::Single("some title".to_owned());
-    page.is_empty = true;
-    db.add_page(&mut PathBuf::from("page"), page, false);
+    // add_page sets is_empty from its argument (a page whose body is empty)
+    db.add_page(&mut PathBuf::from("page"), page, true);
     db.on_populated_pages();
 
     do_with_mapper_nodb!("a [[page]] b", mapper, db, {
