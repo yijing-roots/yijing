@@ -840,3 +840,6 @@ b: {冬，十有一月，己巳，朔，宋公及楚人戰于泓 @左 僖公 22}
 a: {我龜既厭，不我告猶 @詩 小雅 小旻}: "a nossa tartaruga já se cansou: não nos diz (告) o plano" — a consulta repetida demais deixa de responder, como no [[Hex04]] (再三瀆，瀆則不告); {孝孫徂位，工祝致告 @詩 小雅 楚茨}: no sacrifício, "o neto vai ao seu lugar; o oficiante transmite a mensagem (dos espíritos)"; {令終有俶，公尸嘉告 @詩 大雅 既醉}: "o representante do morto (尸) anuncia o bom presságio".
 b: {閏月不告朔，非禮也 @左 文公 6}: 告朔, "anunciar (no templo) o primeiro dia do mês": deixar de fazê-lo no mês intercalar é contra o rito.
 c: {《詩》云：「我龜既厭，不我告猶。」 @禮 緇衣}: o mesmo verso, citado depois de "nem a tartaruga e as varetas podem saber (o que o homem inconstante fará)".
+
+## 百
+a: {昔先王受命，有如召公，日辟國百里，今也日蹙國百里 @詩 大雅 召旻}: "outrora, (com ministros) como o duque de 召, o país crescia cem 里 por dia; hoje encolhe cem 里 por dia"; {羣黎百姓，徧為爾德 @詩 小雅 天保}: 百姓, "as cem famílias", todo o povo.
