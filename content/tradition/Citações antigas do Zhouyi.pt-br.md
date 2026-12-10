@@ -25,7 +25,7 @@ Os anos são os dos fatos narrados, não os da escrita: o [[Zuozhuan]] e o [[Guo
 Aqui o Zhouyi é citado como autoridade ("o Yi diz: …"), sem consulta. Só as frases do texto das linhas e dos julgamentos; as citações dos comentários (象, 彖, 繫辭, 文言) não estão listadas.
 * [[Liji]] (compilado no séc. I AEC; os capítulos são mais antigos):
     * 表記: "初筮告，再三瀆，瀆則不告" = [[Hex04]]; "不家食，吉" = [[Hex26]]; "不事王侯，高尚其事" = [[Hex18L6]]. Todas iguais.
-    * 坊記: "東鄰殺牛，不如西鄰之禴祭，寔受其福" ≈ [[Hex63L5]] (寔 por 實); **"不耕穫，不菑畬，凶"** ≈ [[Hex25L2]], onde o texto recebido termina com 則利有攸往 ("então é favorável ter aonde ir"): o 坊記 conhecia a linha com o sentido oposto.
+    * 坊記: "東鄰殺牛，不如西鄰之禴祭，寔受其福" ≈ [[Hex63L5]] (寔 por 實); **"不耕穫，不菑畬，凶"** ≈ [[Hex25L2]], onde o texto recebido termina com 則利有攸往 (com 利, "favorável", e não 凶): o 坊記 conhecia a linha com o veredito oposto.
     * 緇衣: "不恆其德，或承之羞" = [[Hex32L3]], e "恆其德偵，婦人吉，夫子凶" ≈ [[Hex32L5]] (偵 por 貞; ver [[偵]]). Os 緇衣 das tiras de 郭店 (c. 300 AEC) e do 上博 não têm esta citação (ver abaixo, "O que não foi conferido").
     * 經解: "君子慎始，差若豪氂，繆以千里" é dado como palavra do 易, mas não está no Zhouyi nem nos comentários que conhecemos ([[Shuoyuan]], 建本, cita algo parecido).
 * [[Xunzi]] (séc. III AEC), 大略: "復自道，何其咎" = [[Hex09L1]] (sem o 吉 final); 非相: "括囊，無咎無譽" = [[Hex02L4]], dito do "letrado podre" (腐儒) que se cala.
