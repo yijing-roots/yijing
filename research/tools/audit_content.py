@@ -8,6 +8,8 @@ Categories:
    characters (no glyph in the site fonts of content/assets nor in the common OS CJK
    fonts) in a `sources:` value of content/yijing/hex/*.md, not inside a [[link]],
    that have no page of their own. LINKPAGE: a usage page X-<src> exists, link it.
+   VARIANT: the same in the `v:` of the variants lists (readings quoted from books; no photo).
+   An IDS that is the decomposition of an encoded character (srcmat/ids.txt) shows "= U+XXXX c".
  2 BROKENLINK: a [[link]] in a hexagram file to a page that does not exist.
    ORPHAN: a usage page (X-sh, X-mw, X-tsi, X-tsi-sf, X-fu…) that no hexagram file links
    (a bare X with an X-<src> page whose inline_img draws it counts as a use: see USEDBARE).
@@ -138,6 +140,22 @@ if os.path.exists(idsf):
         if len(p) >= 3 and not line.startswith('#'):
             IDS[p[1]] = [re.sub(r'\[.*?\]', '', x) for x in p[2:]]
 
+NORM = str.maketrans({'𧾷': '足', '⻊': '足', '⺼': '月', '⺾': '艹', '⺿': '艹', '艸': '艹', '⻌': '辶', '⻍': '辶'})
+REV = {}
+for ch, seqs in IDS.items():
+    for q in seqs:
+        if any(is_idc(c) for c in q[:1]):
+            REV.setdefault(q.translate(NORM), ch)
+
+
+def unicode_of(item):
+    """' = U+XXXX c' when the IDS is the decomposition of an encoded character (CJKVI ids.txt)."""
+    ch = REV.get(item.translate(NORM))
+    if not ch:
+        return ''
+    return f' = U+{ord(ch):X} {ch} ({"a font has it" if has_glyph(ch) else "no font has it"})'
+
+
 LINK = re.compile(r'\[\[([^\]|]+)(?:\|[^\]]*)?\]\]')
 
 
@@ -154,6 +172,20 @@ def walk_sources(fm):
                 else:
                     rec(v, path + [str(k)])
     rec(fm, [])
+    return out
+
+
+def walk_variants(fm):
+    """(source, value) for every variants: v value."""
+    out = []
+    def rec(d):
+        if isinstance(d, dict):
+            for k, v in d.items():
+                if k == 'variants' and isinstance(v, list):
+                    out.extend((str(x.get('s')), str(x['v'])) for x in v if isinstance(x, dict) and x.get('v'))
+                else:
+                    rec(v)
+    rec(fm)
     return out
 
 
@@ -181,6 +213,19 @@ def main():
             out('1', 'YAMLERR', name); continue
         for m in LINK.finditer(raw.split('\n---', 2)[0] if raw.startswith('---') else raw):
             linked.setdefault(m.group(1).strip(), set()).add(name)
+        for src, val in walk_variants(fm):
+            bare = LINK.sub(' ', val)
+            i = 0
+            while i < len(bare):
+                if is_idc(bare[i]):
+                    j = parse_ids(bare, i) or i + 1
+                elif is_rare(bare[i]):
+                    j = i + 1
+                else:
+                    i += 1; continue
+                item = bare[i:j]; i = j
+                if item not in PAGES and item not in by_base:
+                    out('1', 'VARIANT', f'{name} variant {src}: {item}{unicode_of(item)} (no page; a variant quoted from a book)')
         for sec, key, val in walk_sources(fm):
             where = f'{name} {sec}.{key}'
             bare = LINK.sub(' ', val)
@@ -211,7 +256,7 @@ def main():
                 if cands:
                     out('1', 'LINKPAGE', f'{where}: {tag}{item} -> [[{"]] / [[".join(cands)}]]')
                 else:
-                    out('1', 'NEEDPAGE', f'{where}: {tag}{item}')
+                    out('1', 'NEEDPAGE', f'{where}: {tag}{item}{unicode_of(item)}')
             # 4: placeholders
             if key == 're':
                 continue
