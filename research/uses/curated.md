@@ -1471,3 +1471,7 @@ d: {知進而不知退 @史 卷104}: "saber avançar e não saber recuar" (o que
 ## 退
 a: {聽言則荅，譖言則退 @詩 小雅 雨無正}: "às palavras que agradam, respondem; às acusações, recuam"; {予小子其退即辟于周 @書 洛誥}: "eu, o pequeno, vou voltar e assumir o trono em 周".
 b: {退食自公，委蛇委蛇 @詩 國風 羔羊}: "retiram-se da corte para comer, devagar, à vontade"; {退而省其私 @論 爲政}: "(depois da conversa) retirava-se, e eu examinava o que fazia sozinho" (孔子 sobre 顏回).
+
+## 係
+b: {以朱絲係玉二榖而禱 @左 襄公 18}: "amarrou com fio vermelho dois pares de jade, e rezou" (antes de atravessar o rio com o exército); {係馬舌 @國 吳語}: "amarraram a língua dos cavalos" (para marchar de noite em silêncio).
+o: 繫, a outra escrita: {繫之絲木 @國 周語下}: "prende-se (o som) à seda e à madeira", as cordas dos instrumentos; {桓公與之繫馬三百 @國 齊語}: "o duque 桓 deu-lhes trezentos cavalos de amarrar" (cavalos de estábulo, a quem perdera tudo).
