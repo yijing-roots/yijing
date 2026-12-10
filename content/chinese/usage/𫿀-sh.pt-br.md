@@ -45,4 +45,4 @@ Segundo o [[Shangbo Jishi III]], p.127-128 do livro (p.131-132 do PDF), sobre o 
 
 ## Interpretações
 * (Editores, 季旭昇, 李零) 就, com 攴 acrescentado.
-* *(Interpretação nossa)* Com 攵 (a mão que age) ao lado do 就 (subir ao terraço do templo, completar), o desenho pode marcar o ato de levar algo a termo: 革言三就, "a palavra da mudança se cumpre três vezes", seria a mudança anunciada e executada.
+* *(Interpretação nossa)* Com 攵 (a mão que age) ao lado do 就 (subir ao terraço do templo, completar), o desenho pode marcar o ato de levar algo a termo: o 就 de 革言三就 seria a mudança anunciada e levada a termo.

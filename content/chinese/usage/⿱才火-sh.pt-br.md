@@ -1,7 +1,7 @@
 ---
 title: ⿱才火 por 災 (manuscrito de Xangai)
 ---
-No [[Hex62L6]] (是謂災眚, "isso se chama desgraça e falta"), onde o texto recebido tem 災 ("desgraça, calamidade"), o Manuscrito de Xangai escreve 才 sobre 火 (fogo):
+No [[Hex62L6]] (是謂災眚), onde o texto recebido tem 災 ("desgraça, calamidade"), o Manuscrito de Xangai escreve 才 sobre 火 (fogo):
 
 ![Manuscrito](/chinese/pict/⿱才火-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: ⿲彳帀亍 por 衛 (manuscrito de Mawangdui)
 ---
-No [[Hex26L3]] (曰閑輿衛, "pratica diariamente a condução do carro e a defesa"), onde o texto recebido tem 衛 ("guardar, defender"), o Manuscrito de Mawangdui tem, segundo os editores, uma forma de 衛 sem o 韋 do meio, só com 帀 entre 彳 e 亍:
+No [[Hex26L3]] (曰閑輿衛), onde o texto recebido tem 衛 ("guardar, defender"), o Manuscrito de Mawangdui tem, segundo os editores, uma forma de 衛 sem o 韋 do meio, só com 帀 entre 彳 e 亍:
 
 ![Foto do Museu de Hunan](/chinese/pict/⿲彳帀亍-mw-hn.png)
 

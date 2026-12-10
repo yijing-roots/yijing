@@ -1,7 +1,7 @@
 ---
 title: ⿲𠂤水𠂤 por 干 (manuscrito de Xangai)
 ---
-No [[Hex53L1]] (鴻漸于干, "o ganso selvagem avança até a margem"), onde o texto recebido tem 干 ("margem") e o Manuscrito de Mawangdui tem 淵 ("abismo, águas fundas"), o Manuscrito de Xangai escreve um caractere com água (水) entre dois 𠂤 (montes de terra):
+No [[Hex53L1]] (鴻漸于干), onde o texto recebido tem 干 ("margem") e o Manuscrito de Mawangdui tem 淵 ("abismo, águas fundas"), o Manuscrito de Xangai escreve um caractere com água (水) entre dois 𠂤 (montes de terra):
 
 ![Manuscrito](/chinese/pict/⿲𠂤水𠂤-sh-original.png)
 

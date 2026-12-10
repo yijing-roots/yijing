@@ -1,7 +1,7 @@
 ---
 title: ⿰亻⿱不貝 por 負 (manuscrito de Xangai)
 ---
-Onde o texto recebido tem 負 ("carregar nas costas"), no [[Hex38L6]] (見豕負塗, "vê um porco coberto de lama") e no [[Hex40L3]] (負且乘), o Manuscrito de Xangai escreve uma pessoa (亻) ao lado de 不 sobre 貝 (concha):
+Onde o texto recebido tem 負 ("carregar nas costas"), no [[Hex38L6]] (見豕負塗) e no [[Hex40L3]] (負且乘), o Manuscrito de Xangai escreve uma pessoa (亻) ao lado de 不 sobre 貝 (concha):
 
 ![Manuscrito](/chinese/pict/⿰亻⿱不貝-sh-original.png)
 

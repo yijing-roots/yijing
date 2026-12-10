@@ -1,7 +1,7 @@
 ---
 title: 𫅪 (翡) por 飛 (manuscrito de Mawangdui)
 ---
-No [[Hex01L5]] (飛龍在天, "o dragão voa no céu"), onde o texto recebido tem 飛 ("voar"), o Manuscrito de Mawangdui escreve 𫅪: 羽 (asas, penas) sobre 非:
+No [[Hex01L5]] (飛龍在天), onde o texto recebido tem 飛 ("voar"), o Manuscrito de Mawangdui escreve 𫅪: 羽 (asas, penas) sobre 非:
 
 ![Foto do Museu de Hunan](/chinese/pict/𫅪-mw-hn.png)
 

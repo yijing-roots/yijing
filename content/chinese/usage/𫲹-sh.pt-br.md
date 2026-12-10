@@ -1,7 +1,7 @@
 ---
 title: 𫲹 por 中 (manuscrito de Xangai)
 ---
-No [[Hex07L2]] (在師中吉, "estar no meio do exército: favorável"), onde o texto recebido tem 中 ("meio, centro"), o Manuscrito de Xangai escreve 中 sob um teto (宀):
+No [[Hex07L2]] (在師中吉), onde o texto recebido tem 中 ("meio, centro"), o Manuscrito de Xangai escreve 中 sob um teto (宀):
 
 ![Manuscrito](/chinese/pict/𫲹-sh-original.png)
 

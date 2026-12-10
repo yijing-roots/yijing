@@ -1,7 +1,7 @@
 ---
 title: 沂 por 惕 (manuscrito de Mawangdui)
 ---
-No [[Hex01L3]] (夕惕若厲, "à tarde, cauteloso: perigo"), onde o texto recebido tem 惕, o Manuscrito de Mawangdui escreve um caractere com a água (氵) à esquerda, transcrito 沂:
+No [[Hex01L3]] (夕惕若厲), onde o texto recebido tem 惕 ("cautela, temor"), o Manuscrito de Mawangdui escreve um caractere com a água (氵) à esquerda, transcrito 沂:
 
 ![Foto do Museu de Hunan](/chinese/pict/沂-mw-hn.png)
 

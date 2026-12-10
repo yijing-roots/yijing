@@ -1,7 +1,7 @@
 ---
 title: ⿰石⿱萬土 por 厲 (manuscrito de Xangai)
 ---
-No [[Hex26L1]] (有厲利已, "há perigo; convém parar"), o Manuscrito de Xangai escreve 厲 com 石 (pedra) e 萬 (escorpião) sobre 土 (terra):
+No [[Hex26L1]] (有厲利已), o Manuscrito de Xangai escreve 厲 ("perigo") com 石 (pedra) e 萬 (escorpião) sobre 土 (terra):
 
 ![Manuscrito](/chinese/pict/⿰石⿱萬土-sh-original.png)
 
@@ -46,4 +46,4 @@ Segundo o [[Shangbo Jishi III]], p.70-71 do livro (p.74-75 do PDF), sobre o [[He
 ## Interpretações
 * (于茀) 癘, "epidemia".
 * (Editores) É uma forma de 厲, "perigo".
-* *(Interpretação nossa, a verificar)* Com 土 embaixo, o escorpião (萬) está entre a pedra e a terra: escondido no chão, debaixo da pedra. É a imagem mais concreta do perigo que não se vê, e o [[Hex26]] (大畜, "a grande contenção") começa por ela: parar antes de pisar.
+* *(Interpretação nossa, a verificar)* Com 土 embaixo, o escorpião (萬) está entre a pedra e a terra: escondido no chão, debaixo da pedra. É a imagem mais concreta do perigo que não se vê, e o [[Hex26]] (大畜) começa por ela: parar antes de pisar.

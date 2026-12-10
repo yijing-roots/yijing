@@ -20,7 +20,7 @@ O Manuscrito de Mawangdui escreve este caractere (肉 "carne" + 父) em duas lin
 
 :::
 
-* No [[Hex31L6]] (咸其輔頰舌, "a influência chega às mandíbulas, às bochechas e à língua"):
+* No [[Hex31L6]] (咸其輔頰舌):
 
 ![Foto do Museu de Hunan](/chinese/pict/⿰肉父-mw-hn-2.png)
 

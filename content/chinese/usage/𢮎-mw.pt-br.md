@@ -1,7 +1,7 @@
 ---
 title: 𢮎 por 號 (manuscrito de Mawangdui)
 ---
-No [[Hex56L6]] (旅人先笑後號咷, "o viajante primeiro ri, depois grita e chora"), onde o texto recebido tem 號 ("gritar, chamar"), o Manuscrito de Mawangdui escreve 扌 (mão) ao lado de 虎 (tigre):
+No [[Hex56L6]] (旅人先笑後號咷), onde o texto recebido tem 號 ("gritar, chamar"), o Manuscrito de Mawangdui escreve 扌 (mão) ao lado de 虎 (tigre):
 
 ![Foto do Museu de Hunan](/chinese/pict/𢮎-mw-hn.png)
 

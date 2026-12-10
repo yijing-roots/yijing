@@ -2,8 +2,8 @@
 title: ⿱夂禸 (䡇) por 害 e 曷 (manuscrito de Mawangdui)
 ---
 O Manuscrito de Mawangdui escreve o mesmo caractere, com 夂 sobre 禸, em dois lugares:
-* no [[Hex14L1]] (无交害, "sem contato com o que faz mal"), onde o texto recebido tem 害 ("dano");
-* no julgamento do [[Hex41]] (曷之用，二簋可用享, "de que serve? duas tigelas bastam para a oferenda"), onde o texto recebido tem 曷 ("o quê, de que").
+* no [[Hex14L1]] (无交害), onde o texto recebido tem 害 ("dano");
+* no julgamento do [[Hex41]] (曷之用，二簋可用享), onde o texto recebido tem 曷 ("o quê, de que").
 
 ![Foto do Museu de Hunan](/chinese/pict/⿱夂禸-mw-hn.png)
 
@@ -105,6 +105,6 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 ## Interpretações
 * (Zhang Zhenglang) Forma abreviada de 䡇 (o pino do eixo), usada pelo som por 害 e por 曷.
 * ([[Ding Sixin 2011]], seguindo 劉釗) A forma é o caractere antigo de 害 ("dano"), como nas tiras de 郭店; no [[Hex41]] é usado por 曷, pelo som. Se for assim, a parte de cima não seria um pé (夂), mas o 丰 do 害 antigo; isto deve ser conferido na foto.
-* *(Interpretação nossa, a verificar)* O pino do eixo é a peça pequena que segura a roda no lugar; sem ele, o carro se desfaz. No [[Hex14]], a linha seguinte fala de um grande carro carregado (大車以載, [[Hex14L2]]): se o desenho for mesmo o pino, a imagem do "dano" seria a de uma roda que se solta. No [[Hex41]] (損, "diminuir"), a pergunta 曷之用 ("de que serve?") é respondida com o mínimo: duas tigelas simples bastam; o pino também é uma peça mínima, mas essencial.
+* *(Interpretação nossa, a verificar)* O pino do eixo é a peça pequena que segura a roda no lugar; sem ele, o carro se desfaz. No [[Hex14]], a linha seguinte fala de um grande carro carregado (大車以載, [[Hex14L2]]): se o desenho for mesmo o pino, a imagem do "dano" seria a de uma roda que se solta. No [[Hex41]] (損), a pergunta 曷之用 ("de que serve?") é respondida com o mínimo: duas tigelas simples bastam; o pino também é uma peça mínima, mas essencial.
 * *(Interpretação nossa, a verificar)* O [[Jicheng III]] remete ao artigo de 裘錫圭 《釋「蚩」》. Em 蚩, um pé (之) fica sobre uma cobra (虫); na seda, um pé (夂) fica sobre 禸, que é parecido com 虫 (compare as formas acima, mas a semelhança é só aproximada). Se o desenho for o de um pé sobre uma cobra, ele mostra o próprio "dano" (害) do [[Hex14L1]]: pisar na cobra, o perigo que as pessoas se desejavam evitar ("無它乎", veja acima). Isso precisa ser conferido no artigo de 裘錫圭.
 * *(Comparação com a foto, interpretação nossa, a verificar)* O 害 comum das outras sedas de Mawangdui (veja [[Wang Guiyuan 1999]]) não se parece com a forma do Zhouyi: não tem o teto (宀) nem a boca (口). Se a forma do Zhouyi é o 害 antigo (丁四新, 侯乃峰), o escriba do Zhouyi copiava uma forma mais antiga, que os escribas dos outros textos do mesmo túmulo já não usavam. Isso combina com a ideia de que ele copiava um modelo antigo, mas não decide entre 害 antigo e 䡇.

@@ -1,7 +1,7 @@
 ---
 title: ⿰力可 por 何 (manuscrito de Xangai)
 ---
-No [[Hex26L6]] (何天之衢, "que estrada do céu!" ou "carregar a estrada do céu"), o Manuscrito de Xangai escreve 何 com 力 (força) e 可:
+No [[Hex26L6]] (何天之衢), o Manuscrito de Xangai escreve 何 ("que?"; ou "carregar", o seu sentido original) com 力 (força) e 可:
 
 ![Manuscrito](/chinese/pict/⿰力可-sh-original.png)
 
@@ -41,4 +41,4 @@ Segundo o [[Shangbo Jishi III]], p.76 do livro (p.80 do PDF): os editores leem �
 * (黃沛榮, citado por 廖名春) 荷, "carregar nos ombros".
 * (Editores) É 抲, usado por 何 ou 荷.
 * 何 desenha originalmente uma pessoa carregando algo no ombro (confirmado pelo [[CUHK Lexis]]): o sentido "carregar" (hoje 荷) é o original, e "que? como?" veio depois, pelo som.
-* *(Interpretação nossa, a verificar)* Com 力 (força), o manuscrito puxa a leitura para "carregar": "carrega a estrada do céu", e não "que estrada do céu!". No fim do [[Hex26]] (大畜, "a grande contenção"), o que foi contido e acumulado agora pode ser levado adiante.
+* *(Interpretação nossa, a verificar)* Com 力 (força), o manuscrito puxa a leitura para "carregar": "carrega a estrada do céu", e não "que estrada do céu!". No fim do [[Hex26]] (大畜), o que foi contido e acumulado agora pode ser levado adiante.

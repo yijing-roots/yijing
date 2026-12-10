@@ -1,7 +1,7 @@
 ---
 title: 𨲎 por 錫 (manuscrito de Mawangdui)
 ---
-No julgamento do [[Hex35]] (康侯用錫馬蕃庶, "o marquês de Kang é presenteado com cavalos em abundância"), onde o texto recebido tem 錫 ("conceder, presentear"), o Manuscrito de Mawangdui escreve 𨲎, 镸 (cabelo longo) ao lado de 易:
+No julgamento do [[Hex35]] (康侯用錫馬蕃庶), onde o texto recebido tem 錫 ("conceder, presentear"), o Manuscrito de Mawangdui escreve 𨲎, 镸 (cabelo longo) ao lado de 易:
 
 ![Foto do Museu de Hunan](/chinese/pict/𨲎-mw-hn.png)
 

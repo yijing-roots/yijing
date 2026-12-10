@@ -1,7 +1,7 @@
 ---
 title: ⿱畐貝 por 富 (manuscrito de Xangai)
 ---
-No [[Hex15L5]] (不富以其鄰, "não ser rico, com os seus vizinhos"), onde o texto recebido tem 富 ("rico, riqueza"), o Manuscrito de Xangai escreve 貝 (a concha, o dinheiro) e 畐 (o jarro cheio):
+No [[Hex15L5]] (不富以其鄰), onde o texto recebido tem 富 ("rico, riqueza"), o Manuscrito de Xangai escreve 貝 (a concha, o dinheiro) e 畐 (o jarro cheio):
 
 ![Manuscrito](/chinese/pict/⿱畐貝-sh-original.png)
 

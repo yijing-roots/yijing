@@ -1,7 +1,7 @@
 ---
 title: ⿱穴𬐘 por 寧 (manuscrito de Xangai)
 ---
-No [[Hex08]] (不寧方來, "os que não estão em paz chegam de todos os lados"), onde o texto recebido tem 寧 ("paz, sossego"), o Manuscrito de Xangai escreve um caractere com 穴 em cima, 心 (o coração) no meio e 皿 (o vaso) embaixo:
+No [[Hex08]] (不寧方來), onde o texto recebido tem 寧 ("paz, sossego"), o Manuscrito de Xangai escreve um caractere com 穴 em cima, 心 (o coração) no meio e 皿 (o vaso) embaixo:
 
 ![Manuscrito](/chinese/pict/⿱穴𬐘-sh-original.png)
 

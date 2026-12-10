@@ -1,7 +1,7 @@
 ---
 title: ⿳艹𤳳土 por 藟 (manuscrito de Xangai)
 ---
-No [[Hex47L6]] (困于葛藟, "preso nas trepadeiras"), onde o texto recebido tem 藟 ("trepadeira, cipó"), o Manuscrito de Xangai escreve um caractere com 艹 (planta) sobre quatro 田 (campos) e 土 (terra):
+No [[Hex47L6]] (困于葛藟), onde o texto recebido tem 藟 ("trepadeira, cipó"), o Manuscrito de Xangai escreve um caractere com 艹 (planta) sobre quatro 田 (campos) e 土 (terra):
 
 ![Manuscrito](/chinese/pict/⿳艹𤳳土-sh-original.png)
 

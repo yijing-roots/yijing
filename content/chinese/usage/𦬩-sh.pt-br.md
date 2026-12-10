@@ -1,7 +1,7 @@
 ---
 title: 𦬩 por 陸 (manuscrito de Xangai)
 ---
-No [[Hex43L5]] (莧陸夬夬, "o 莧 e o 陸, arrancados com decisão"), onde o texto recebido tem 陸, o Manuscrito de Xangai escreve 𦬩: 艹 (planta) sobre 六:
+No [[Hex43L5]] (莧陸夬夬), onde o texto recebido tem 陸, o Manuscrito de Xangai escreve 𦬩: 艹 (planta) sobre 六:
 
 ![Manuscrito](/chinese/pict/𦬩-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: ⿺尢乚 por 喪, e por 亡 e 喪 (manuscrito de Xangai)
 ---
-No [[Hex38L1]] (悔亡，喪馬勿逐, "o arrependimento some; perde o cavalo, não o persiga"), o Manuscrito de Xangai escreve 亡 ("sumir") e 喪 ("perder") num só caractere, seguido da marca ＝:
+No [[Hex38L1]] (悔亡，喪馬勿逐), o Manuscrito de Xangai escreve 亡 ("sumir") e 喪 ("perder") num só caractere, seguido da marca ＝:
 
 ![Manuscrito](/chinese/pict/⿺尢乚-sh-original.png)
 
@@ -9,7 +9,7 @@ No [[Hex38L1]] (悔亡，喪馬勿逐, "o arrependimento some; perde o cavalo, n
 [[Shangbo III]] \[p.48 do PDF, tira 32, 2º pedaço, no [[Hex38L1]], após 初九𢘓]
 :::
 
-O mesmo desenho aparece sozinho, sem a marca ＝, no [[Hex43L4]] (牽羊悔亡, "conduz o carneiro, e o arrependimento some"), onde o texto recebido tem 牽 e os editores leem 喪:
+O mesmo desenho aparece sozinho, sem a marca ＝, no [[Hex43L4]] (牽羊悔亡), onde o texto recebido tem 牽 ("puxar, conduzir") e os editores leem 喪:
 
 ![Manuscrito](/chinese/pict/⿺尢乚-sh-original-2.png)
 
@@ -28,7 +28,7 @@ O mesmo desenho aparece sozinho, sem a marca ＝, no [[Hex43L4]] (牽羊悔亡, 
     * Embaixo, 亡 (uma lâmina quebrada, ou uma pessoa escondida num canto): "perder, não ter"; dá o som.
     * 喪 antigo: a amoreira (桑) com várias bocas (口) entre os galhos, o choro do luto; e 亡 embaixo.
 * No [[Hex43L4]], os editores imprimem o mesmo caractere, sem ＝, e o leem só como 喪 (⿺尢乚羊𢘓亡, lido 喪羊悔亡); a nota da tira 38 conta "43 caracteres, entre eles um 重文" (o 夬＝ do [[Hex43L3]]), sem 合文 ([[Shangbo III]], p.191 do PDF). O Manuscrito de Mawangdui tem ali 桒 (lido 桑, isto é, 喪), e o texto recebido 牽 ("puxar, conduzir").
-* No julgamento do [[Hex48]] (无喪无得, "nada se perde, nada se ganha"), os editores imprimem o mesmo caractere, lido 喪: 亡⿺尢乚亡⿱目又 ([[Shangbo III]], p.200 do PDF).
+* No julgamento do [[Hex48]] (无喪无得), os editores imprimem o mesmo caractere, lido 喪: 亡⿺尢乚亡⿱目又 ([[Shangbo III]], p.200 do PDF).
 * O nome ⿺尢乚 só descreve a forma impressa; o caractere não existe no Unicode.
 * Mawangdui tem 亡＝馬 (a marca ＝ repete 亡: 悔亡，亡馬), e o texto recebido 悔亡，喪馬.
 * O [[Shuowen Jiezi]] explica 喪 como "亾也。从哭从亾。會意。亾亦聲" ("perder; de 哭 (chorar) e 亡 (sumir); 亡 também dá o som"), e 亡 como "逃也。从入从乚" ("fugir; de 入 (entrar) e 乚 (um canto escondido)").
@@ -58,7 +58,7 @@ Segundo o [[Shangbo Jishi III]], p.96-97 do livro (p.100-101 do PDF), sobre o [[
 * 李守奎, 曲冰 e 孫偉龍 (2007-12, p.66): o 屮 de cima é 桑 abreviado.
 * Os organizadores (按): pela forma, transcrever 芒; é um erro pela forma da tira 44 (que reaparece na tira 53), isto é, 喪 abreviado. Como 合文, lê-se 亡 e 喪.
 
-* No [[Hex43L4]] (喪羊悔亡; o texto recebido tem 牽羊, "puxar o carneiro"), p.109-110 do livro (p.113-114 do PDF): os editores leem 喪. 李學勤 (2004-01): 喪羊 veio por engano do 喪羊于易 do [[Hex34L5]]. 黃錫全 (2004-04-29; 2006-01): 喪羊悔亡 = "o carneiro fugiu, o arrependimento não adianta". 劉大鈞 (2004-06): 牽 do texto recebido = o carneiro levado por outro. 范常喜 (2006-03-14): é 喪 abreviado; o caractere de Mawangdui é 桑, lido 喪; o 牽 recebido veio de alguém que leu 桑 como 牽. 李零 (2006-04): 牽 seria erro por 喪; os organizadores concordam. 何琳儀 (2007-11): lido 亡羊, como 牽羊. 禤健聰 (2009-08): forma simples de 喪. 陳龍東 (2011-05): 亡 e 桑 dão os dois o som.
+* No [[Hex43L4]] (喪羊悔亡; o texto recebido tem 牽羊, com 牽, "puxar"), p.109-110 do livro (p.113-114 do PDF): os editores leem 喪. 李學勤 (2004-01): 喪羊 veio por engano do 喪羊于易 do [[Hex34L5]]. 黃錫全 (2004-04-29; 2006-01): 喪羊悔亡 = "o carneiro fugiu, o arrependimento não adianta". 劉大鈞 (2004-06): 牽 do texto recebido = o carneiro levado por outro. 范常喜 (2006-03-14): é 喪 abreviado; o caractere de Mawangdui é 桑, lido 喪; o 牽 recebido veio de alguém que leu 桑 como 牽. 李零 (2006-04): 牽 seria erro por 喪; os organizadores concordam. 何琳儀 (2007-11): lido 亡羊, como 牽羊. 禤健聰 (2009-08): forma simples de 喪. 陳龍東 (2011-05): 亡 e 桑 dão os dois o som.
 
 * No julgamento do [[Hex48]] (无喪无得), p.118-120 do livro (p.122-124 do PDF): os editores transcrevem 亾 (Mawangdui 亡, o texto recebido 喪). 李零 (2006-04): é 喪 abreviado. 陳龍東 (2011-05): 亡 e 桑 abreviado dão os dois o som; o 屮 em cima de 亡 é 桑 abreviado e deformado. 陳樹 (2015-12-15): de 又 e de 亡 (亾), "perder". Os organizadores: o mesmo caractere aparece na tira 53; é 喪 abreviado.
 * [[Li Xueqin 2006]] (p.287, lido na imagem da página): no [[Hex43L4]], o texto recebido e a seda têm 牽羊, e as tiras 「喪羊」, lido como erro: 「這可能是因大壯六五喪羊于易而誤」 — "talvez um erro trazido do 喪羊于易 do [[Hex34L5]]".

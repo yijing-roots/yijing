@@ -1,7 +1,7 @@
 ---
 title: 𧠹 por 闚 (manuscrito de Mawangdui)
 ---
-No [[Hex20L2]] (闚觀, "observar espiando"), onde o texto recebido tem 闚 ("espiar pela porta"), o Manuscrito de Mawangdui escreve 𧠹: 圭 ao lado de 見 (ver):
+No [[Hex20L2]] (闚觀), onde o texto recebido tem 闚 ("espiar pela porta"), o Manuscrito de Mawangdui escreve 𧠹: 圭 ao lado de 見 (ver):
 
 ![Foto do Museu de Hunan](/chinese/pict/𧠹-mw-hn.png)
 

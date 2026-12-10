@@ -1,7 +1,7 @@
 ---
 title: 卣 por 攸 (manuscrito de Fuyang)
 ---
-Onde o texto recebido tem 攸 (em 有攸往 "ter aonde ir", 无攸利 "nada a que seja favorável"), o 釋文 do editor das tiras de Fuyang (韓自強) imprime uma forma parecida com 函: um gancho por cima e, embaixo, uma caixa aberta em cima (凵) com um X dentro. Nós a escrevemos 卣, a palavra que o manuscrito de Xangai também usa no lugar de 攸 (ver [[卣]]). Mawangdui escreve 攸, como o texto recebido. Até 2026-12-09, o nosso `fu` tinha 攸, copiado de Shaughnessy.
+Onde o texto recebido tem 攸 ("lugar, aonde"; em 有攸往 e 无攸利), o 釋文 do editor das tiras de Fuyang (韓自強) imprime uma forma parecida com 函: um gancho por cima e, embaixo, uma caixa aberta em cima (凵) com um X dentro. Nós a escrevemos 卣, a palavra que o manuscrito de Xangai também usa no lugar de 攸 (ver [[卣]]). Mawangdui escreve 攸, como o texto recebido. Até 2026-12-09, o nosso `fu` tinha 攸, copiado de Shaughnessy.
 
 Desenho à mão do editor (à esquerda) e foto (à direita) da tira 21 (有 ⿰身宮 无 卣 利, [[Hex04L3]]); 卣 é o quarto caractere:
 

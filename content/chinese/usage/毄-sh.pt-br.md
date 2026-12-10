@@ -1,7 +1,7 @@
 ---
 title: 毄 por 擊 (manuscrito de Xangai)
 ---
-No [[Hex04L6]] (擊蒙, "golpear a ignorância"), onde o texto recebido tem 擊 ("golpear"), o Manuscrito de Xangai escreve uma forma de 毄, sem a mão (手) de 擊:
+No [[Hex04L6]] (擊蒙), onde o texto recebido tem 擊 ("golpear"), o Manuscrito de Xangai escreve uma forma de 毄, sem a mão (手) de 擊:
 
 ![Manuscrito](/chinese/pict/毄-sh-original.png)
 

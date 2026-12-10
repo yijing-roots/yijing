@@ -1,7 +1,7 @@
 ---
 title: ⿰糸𠄨 por 恆 (manuscrito de Xangai)
 ---
-No [[Hex32L3]] (不恆其德, "não manter constante a sua virtude") e no [[Hex32L5]] (恆其德), o Manuscrito de Xangai escreve 恆 com 糸 (fio) à esquerda de 𠄨:
+No [[Hex32L3]] (不恆其德) e no [[Hex32L5]] (恆其德), o Manuscrito de Xangai escreve 恆 ("constante, manter") com 糸 (fio) à esquerda de 𠄨:
 
 ![Manuscrito](/chinese/pict/⿰糸𠄨-sh-original.png)
 

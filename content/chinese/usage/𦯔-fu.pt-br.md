@@ -1,7 +1,7 @@
 ---
 title: 𦯔 por 稊 (manuscrito de Fuyang)
 ---
-Em [[Hex28L2]] (枯楊生稊, "o choupo seco dá brotos"), o texto recebido escreve 稊 ("broto"). A tira 141 de Fuyang escreve 𦯔: 艹 ("plantas") sobre 弟. É o segundo caractere da tira (生𦯔老夫得):
+Em [[Hex28L2]] (枯楊生稊), o texto recebido escreve 稊 ("broto"). A tira 141 de Fuyang escreve 𦯔: 艹 ("plantas") sobre 弟. É o segundo caractere da tira (生𦯔老夫得):
 
 ![Tira 141 de Fuyang, desenho e foto](/chinese/pict/𦯔-fu-context-wbg.png)
 

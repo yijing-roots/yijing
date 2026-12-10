@@ -1,7 +1,7 @@
 ---
 title: 陸 por 隨 (manuscrito de Xangai)
 ---
-No [[Hex17L4]] (隨有獲, "seguir e obter"), onde o texto recebido tem 隨 ("seguir"), o Manuscrito de Xangai escreve 阝 com 坴, sem o 又 que aparece no nome do hexagrama (veja [[陵-sh]]):
+No [[Hex17L4]] (隨有獲), onde o texto recebido tem 隨 ("seguir"), o Manuscrito de Xangai escreve 阝 com 坴, sem o 又 que aparece no nome do hexagrama (veja [[陵-sh]]):
 
 ![Manuscrito](/chinese/pict/陸-sh-original.png)
 

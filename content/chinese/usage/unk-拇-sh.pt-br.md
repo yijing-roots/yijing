@@ -1,7 +1,7 @@
 ---
 title: 母 com uma parte à direita por 拇 (manuscrito de Xangai)
 ---
-O 拇 ("o dedão do pé") do manuscrito de Xangai, nas três vezes em que aparece: [[Hex31L1]] (咸其拇), [[Hex31L5]] (onde o texto recebido tem 脢, "as costas") e [[Hex40L4]] (解而拇). As três têm o mesmo desenho, e nenhuma é a forma comum 扌 + 母.
+O 拇 ("o dedão do pé") do manuscrito de Xangai, nas três vezes em que aparece: [[Hex31L1]] (咸其拇), [[Hex31L5]] (onde o texto recebido tem 脢) e [[Hex40L4]] (解而拇). As três têm o mesmo desenho, e nenhuma é a forma comum 扌 + 母.
 
 ![Manuscrito](/chinese/pict/unk-拇-sh-original.png)
 

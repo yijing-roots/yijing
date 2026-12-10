@@ -2,8 +2,8 @@
 title: 𢷺 por 瀆 e 覿 (manuscrito de Mawangdui)
 ---
 O Manuscrito de Mawangdui escreve 𢷺 (扌, a mão, ao lado de 賣) em dois lugares onde o texto recebido tem caracteres diferentes, mas com o mesmo componente de som (賣):
-* no julgamento do [[Hex04]] (再三瀆，瀆則不告, "na segunda e na terceira vez, é profanação"), por 瀆;
-* no [[Hex47L1]] (三歲不覿, "três anos sem ver"), por 覿.
+* no julgamento do [[Hex04]] (再三瀆，瀆則不告), por 瀆 ("desrespeitar, profanar");
+* no [[Hex47L1]] (三歲不覿), por 覿 ("ver, encontrar").
 
 ![Foto do Museu de Hunan](/chinese/pict/𢷺-mw-hn.png)
 

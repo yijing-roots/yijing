@@ -1,7 +1,7 @@
 ---
 title: 㓹 por 列 (manuscrito de Xangai)
 ---
-No [[Hex52L3]] (艮其限，列其夤, "para nos quadris, rasga a carne das costas"), onde o texto recebido tem 列 ("cortar, separar"), o Manuscrito de Xangai escreve um caractere com 刂 (faca) ao lado de uma moldura com 炎 dentro:
+No [[Hex52L3]] (艮其限，列其夤), onde o texto recebido tem 列 ("cortar, separar"), o Manuscrito de Xangai escreve um caractere com 刂 (faca) ao lado de uma moldura com 炎 dentro:
 
 ![Manuscrito](/chinese/pict/㓹-sh-original.png)
 

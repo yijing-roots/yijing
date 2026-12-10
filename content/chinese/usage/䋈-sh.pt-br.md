@@ -1,7 +1,7 @@
 ---
 title: 䋈 por 袽 (manuscrito de Xangai)
 ---
-No [[Hex63L4]] (繻有衣袽, "a seda fina tem trapos"), onde o texto recebido tem 袽 ("trapo, estopa"), o Manuscrito de Xangai escreve 奴 sobre 糸 (fio):
+No [[Hex63L4]] (繻有衣袽), onde o texto recebido tem 袽 ("trapo, estopa"), o Manuscrito de Xangai escreve 奴 sobre 糸 (fio):
 
 ![Manuscrito](/chinese/pict/䋈-sh-original.png)
 

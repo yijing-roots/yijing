@@ -1,7 +1,7 @@
 ---
 title: 𦖞 por 聞 (manuscrito de Xangai)
 ---
-No [[Hex43L4]] (聞言不信, "ouve as palavras, mas não acredita"), onde o texto recebido tem 聞 ("ouvir"), o Manuscrito de Xangai escreve 𦖞: 昏 (o anoitecer) ao lado de 耳 (orelha):
+No [[Hex43L4]] (聞言不信), onde o texto recebido tem 聞 ("ouvir"), o Manuscrito de Xangai escreve 𦖞: 昏 (o anoitecer) ao lado de 耳 (orelha):
 
 ![Manuscrito](/chinese/pict/𦖞-sh-original.png)
 

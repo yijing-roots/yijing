@@ -1,7 +1,7 @@
 ---
 title: 巧 por 簋 (manuscrito de Mawangdui)
 ---
-No julgamento do [[Hex41]] (二簋可用享, "dois 簋 podem ser usados na oferenda"), onde o texto recebido tem 簋, o vaso de grãos das oferendas, o Manuscrito de Mawangdui escreve 巧 ("hábil"):
+No julgamento do [[Hex41]] (二簋可用享), onde o texto recebido tem 簋, o vaso de grãos das oferendas, o Manuscrito de Mawangdui escreve 巧 ("hábil"):
 
 ![Foto do Museu de Hunan](/chinese/pict/巧-mw-hn.png)
 

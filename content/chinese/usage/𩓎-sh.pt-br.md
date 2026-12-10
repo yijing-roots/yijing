@@ -1,7 +1,7 @@
 ---
 title: 𩓎 por 疑 (manuscrito de Xangai)
 ---
-No [[Hex16L4]] (勿疑, "não duvide"), onde o texto recebido tem 疑 ("dúvida"), o Manuscrito de Xangai escreve 矣 ao lado de 頁 (a cabeça):
+No [[Hex16L4]] (勿疑), onde o texto recebido tem 疑 ("dúvida"), o Manuscrito de Xangai escreve 矣 ao lado de 頁 (a cabeça):
 
 ![Manuscrito](/chinese/pict/𩓎-sh-original.png)
 

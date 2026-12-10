@@ -1,7 +1,7 @@
 ---
 title: 豫 por 舍 (manuscrito de Xangai)
 ---
-No [[Hex27L1]] (舍爾靈龜, "deixas a tua tartaruga sagrada"), onde o texto recebido tem 舍 ("largar, deixar"), o Manuscrito de Xangai escreve 豫: 予 (escrito com 八 sobre dois círculos) ao lado de 象 (elefante). Os editores leem a parte da esquerda como um pé (𧾷) e transcrevem 𫏡:
+No [[Hex27L1]] (舍爾靈龜), onde o texto recebido tem 舍 ("largar, deixar"), o Manuscrito de Xangai escreve 豫: 予 (escrito com 八 sobre dois círculos) ao lado de 象 (elefante). Os editores leem a parte da esquerda como um pé (𧾷) e transcrevem 𫏡:
 
 ![Manuscrito](/chinese/pict/豫-sh-original.png)
 

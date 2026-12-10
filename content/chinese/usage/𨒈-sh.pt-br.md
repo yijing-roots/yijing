@@ -1,7 +1,7 @@
 ---
 title: 𨒈 por 遲 (manuscrito de Xangai)
 ---
-No [[Hex16L3]] (遲有悔, "demorar traz arrependimento"), onde o texto recebido tem 遲 ("lento, demorar"), o Manuscrito de Xangai escreve 辶 (andar) com 𡰥 (尸 e 二):
+No [[Hex16L3]] (遲有悔), onde o texto recebido tem 遲 ("lento, demorar"), o Manuscrito de Xangai escreve 辶 (andar) com 𡰥 (尸 e 二):
 
 ![Manuscrito](/chinese/pict/𨒈-sh-original.png)
 

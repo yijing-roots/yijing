@@ -1,7 +1,7 @@
 ---
 title: 𫳝 por 廟 (manuscrito de Xangai)
 ---
-No julgamento do [[Hex45]] (王假有廟, "o rei vai ao templo dos ancestrais"), onde o texto recebido tem 廟 ("templo ancestral"), o Manuscrito de Xangai escreve 𫳝: 宀 (o teto) sobre 苗 (broto):
+No julgamento do [[Hex45]] (王假有廟), onde o texto recebido tem 廟 ("templo ancestral"), o Manuscrito de Xangai escreve 𫳝: 宀 (o teto) sobre 苗 (broto):
 
 ![Manuscrito](/chinese/pict/𫳝-sh-original.png)
 

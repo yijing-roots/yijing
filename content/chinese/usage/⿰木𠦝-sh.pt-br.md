@@ -1,7 +1,7 @@
 ---
 title: ⿰木𠦝 por 幹 (manuscrito de Xangai)
 ---
-No [[Hex18L1]] (幹父之蠱, "cuidar da corrupção do pai"), no [[Hex18L2]] e no [[Hex18L3]], onde o texto recebido tem 幹 (gàn, "tronco; dar conta de, cuidar de"), o Manuscrito de Xangai escreve 木 (a árvore) ao lado de 𠦝:
+No [[Hex18L1]] (幹父之蠱), no [[Hex18L2]] e no [[Hex18L3]], onde o texto recebido tem 幹 (gàn, "tronco; dar conta de, cuidar de"), o Manuscrito de Xangai escreve 木 (a árvore) ao lado de 𠦝:
 
 ![Manuscrito](/chinese/pict/⿰木𠦝-sh-original.png)
 

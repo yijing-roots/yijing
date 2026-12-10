@@ -1,7 +1,7 @@
 ---
 title: ⿰𠤕子 por 疑 (manuscrito de Mawangdui)
 ---
-No [[Hex55L2]] (往得疑疾, "ao ir, recebe desconfiança e rancor"), onde o texto recebido tem 疑 ("dúvida, desconfiança"), o Manuscrito de Mawangdui escreve um caractere com 𠤕 (a parte esquerda de 疑) e 子 (criança).
+No [[Hex55L2]] (往得疑疾), onde o texto recebido tem 疑 ("dúvida, desconfiança"), o Manuscrito de Mawangdui escreve um caractere com 𠤕 (a parte esquerda de 疑) e 子 (criança).
 
 ## Fatos
 * Na foto do [[Hunan Museum]] (2009), a coluna 41下 também começa em 有復: o pedaço de seda com este caractere não está montado neste painel, e não há recorte.

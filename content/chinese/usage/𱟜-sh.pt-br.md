@@ -1,7 +1,7 @@
 ---
 title: 𱟜 por 侵 (manuscrito de Xangai)
 ---
-No [[Hex15L5]] (利用侵伐, "é favorável invadir e atacar"), onde o texto recebido tem 侵 ("invadir"), o Manuscrito de Xangai escreve 戈 (a alabarda) no lugar de 人 (a pessoa), ao lado do 帚 (a vassoura) de 侵:
+No [[Hex15L5]] (利用侵伐), onde o texto recebido tem 侵 ("invadir"), o Manuscrito de Xangai escreve 戈 (a alabarda) no lugar de 人 (a pessoa), ao lado do 帚 (a vassoura) de 侵:
 
 ![Manuscrito](/chinese/pict/𱟜-sh-original.png)
 

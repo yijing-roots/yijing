@@ -1,7 +1,7 @@
 ---
 title: ⿱宀⿺元戈 por 寇 (manuscrito de Xangai)
 ---
-No [[Hex40L3]] (致寇至, "atrai os ladrões") e no [[Hex38L6]] (匪寇婚媾, "não são ladrões, é um casamento"), o Manuscrito de Xangai escreve 寇 com uma arma (戈) no lugar da mão que bate (攴):
+No [[Hex40L3]] (致寇至) e no [[Hex38L6]] (匪寇婚媾), o Manuscrito de Xangai escreve 寇 ("ladrão, invasor") com uma arma (戈) no lugar da mão que bate (攴):
 
 ![Manuscrito](/chinese/pict/⿱宀⿺元戈-sh-original.png)
 

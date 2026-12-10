@@ -1,7 +1,7 @@
 ---
 title: 𢵦 por 朵 (manuscrito de Mawangdui)
 ---
-No [[Hex27L1]] (觀我朵頤, "olhar o meu queixo que mastiga"), onde o texto recebido tem 朵 ("pender, mexer-se"), o Manuscrito de Mawangdui escreve 𢵦: 扌 (a mão) ao lado de 短 ("curto": 矢, a flecha, com 豆, o vaso de comida com pé):
+No [[Hex27L1]] (觀我朵頤), onde o texto recebido tem 朵 ("pender, mexer-se"), o Manuscrito de Mawangdui escreve 𢵦: 扌 (a mão) ao lado de 短 ("curto": 矢, a flecha, com 豆, o vaso de comida com pé):
 
 ![Foto do Museu de Hunan](/chinese/pict/𢵦-mw-hn.png)
 

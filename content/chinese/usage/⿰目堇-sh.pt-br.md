@@ -1,7 +1,7 @@
 ---
 title: ⿰目堇 por 限 (manuscrito de Xangai)
 ---
-No [[Hex52L3]] (艮其限, "parar na cintura"), onde o texto recebido tem 限, o Manuscrito de Xangai escreve um olho (目) no alto à direita e, à esquerda e embaixo, 堇:
+No [[Hex52L3]] (艮其限), onde o texto recebido tem 限 ("limite"; aqui, a cintura), o Manuscrito de Xangai escreve um olho (目) no alto à direita e, à esquerda e embaixo, 堇:
 
 ![Manuscrito](/chinese/pict/⿰目堇-sh-original.png)
 

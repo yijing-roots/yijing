@@ -1,7 +1,7 @@
 ---
 title: ⿱啇心 por 惕 (manuscrito de Xangai)
 ---
-No julgamento do [[Hex06]] (有孚窒惕，中吉, "há confiança; contida e cautelosa, no meio é favorável"), onde o texto recebido tem 惕 ("cautela, temor"), o Manuscrito de Xangai escreve 啇 sobre 心 (coração):
+No julgamento do [[Hex06]] (有孚窒惕，中吉), onde o texto recebido tem 惕 ("cautela, temor"), o Manuscrito de Xangai escreve 啇 sobre 心 (coração):
 
 ![Manuscrito](/chinese/pict/⿱啇心-sh-original.png)
 

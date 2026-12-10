@@ -1,7 +1,7 @@
 ---
 title: ⿱𦣻九 (頄) por 頄 (manuscrito de Xangai)
 ---
-No [[Hex43L3]] (壯于頄, "força nas maçãs do rosto"), onde o texto recebido tem 頄 ("maçã do rosto"), o Manuscrito de Xangai escreve a cabeça de 頁 (𦣻) com 九 embaixo: o próprio 頄 (九 + 頁), com os dois componentes um sobre o outro. Os editores leem a parte de baixo como 儿 e imprimem 𩑋, uma forma de 頁 (a cabeça):
+No [[Hex43L3]] (壯于頄), onde o texto recebido tem 頄 ("maçã do rosto"), o Manuscrito de Xangai escreve a cabeça de 頁 (𦣻) com 九 embaixo: o próprio 頄 (九 + 頁), com os dois componentes um sobre o outro. Os editores leem a parte de baixo como 儿 e imprimem 𩑋, uma forma de 頁 (a cabeça):
 
 ![Manuscrito](/chinese/pict/⿱𦣻九-sh-original.png)
 

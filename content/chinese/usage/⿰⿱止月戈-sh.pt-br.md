@@ -1,7 +1,7 @@
 ---
 title: ⿰⿱止月戈 por 歲 (manuscrito de Xangai)
 ---
-No [[Hex55L6]] (三歲不覿, "três anos sem ver ninguém"), onde o texto recebido e o Manuscrito de Mawangdui têm 歲 ("ano"), o Manuscrito de Xangai escreve 止 (pé) sobre 月 (lua), ao lado de 戈 (alabarda):
+No [[Hex55L6]] (三歲不覿), onde o texto recebido e o Manuscrito de Mawangdui têm 歲 ("ano"), o Manuscrito de Xangai escreve 止 (pé) sobre 月 (lua), ao lado de 戈 (alabarda):
 
 ![Manuscrito](/chinese/pict/⿰⿱止月戈-sh-original.png)
 

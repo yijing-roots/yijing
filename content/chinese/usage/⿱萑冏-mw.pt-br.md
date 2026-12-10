@@ -1,7 +1,7 @@
 ---
 title: ⿱萑冏 (巂) por 維 (manuscrito de Mawangdui)
 ---
-No [[Hex17L6]] (乃從維之, "e então o prende/segue"), onde o texto recebido tem 維, o Manuscrito de Mawangdui escreve uma forma de 巂, impressa pelos editores com 艹 sobre 隹 e 冏:
+No [[Hex17L6]] (乃從維之), onde o texto recebido tem 維 ("corda, amarrar"), o Manuscrito de Mawangdui escreve uma forma de 巂, impressa pelos editores com 艹 sobre 隹 e 冏:
 
 ![Foto do Museu de Hunan](/chinese/pict/⿱萑冏-mw-hn.png)
 

@@ -1,7 +1,7 @@
 ---
 title: 𠄨 por 恆 (manuscrito de Xangai)
 ---
-O nome do [[Hex32]] (恆, "constância") é escrito no Manuscrito de Xangai sem o coração (忄): só o componente 𠄨, uma lua (夕/月) entre dois traços horizontais:
+O nome do [[Hex32]] (恆) é escrito no Manuscrito de Xangai sem o coração (忄): só o componente 𠄨, uma lua (夕/月) entre dois traços horizontais:
 
 ![Manuscrito](/chinese/pict/𠄨-sh-original.png)
 
@@ -22,7 +22,7 @@ O nome do [[Hex32]] (恆, "constância") é escrito no Manuscrito de Xangai sem 
 * No mesmo hexagrama, quando 恆 é verbo ("manter constante", [[Hex32L3]], [[Hex32L5]]), o manuscrito escreve [[⿰糸𠄨-sh]], com 糸 (fio) ao lado.
 * O Manuscrito de Mawangdui escreve 恆 com o coração, como o texto recebido.
 * Aparece em: [[Hex32]] (nome e julgamento), [[Hex32L1]] e [[Hex32L6]].
-* Também no [[Hex05L1]] (利用恆, "é favorável usar a constância"), escrito 利用𠄨 ([[Shangbo III]], p.18 do PDF, tira 2), e no [[Hex16L5]] (恆不死, "sempre, sem morrer"), escrito 𠄨不死 ([[Shangbo III]], p.31 do PDF, tira 15); o mesmo caractere com que os editores escrevem o nome do [[Hex32]] (恆).
+* Também no [[Hex05L1]] (利用恆), escrito 利用𠄨 ([[Shangbo III]], p.18 do PDF, tira 2), e no [[Hex16L5]] (恆不死), escrito 𠄨不死 ([[Shangbo III]], p.31 do PDF, tira 15); o mesmo caractere com que os editores escrevem o nome do [[Hex32]] (恆).
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

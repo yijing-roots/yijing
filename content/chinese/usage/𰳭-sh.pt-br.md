@@ -1,7 +1,7 @@
 ---
 title: 𰳭 por 帥 (manuscrito de Xangai)
 ---
-No [[Hex07L5]] (長子帥師, "o filho mais velho comanda o exército"), onde o texto recebido tem 帥 ("comandar, conduzir"), o Manuscrito de Xangai escreve 行 (o cruzamento de caminhos) envolvendo 幺 (o fio) sobre 止 (o pé):
+No [[Hex07L5]] (長子帥師), onde o texto recebido tem 帥 ("comandar, conduzir"), o Manuscrito de Xangai escreve 行 (o cruzamento de caminhos) envolvendo 幺 (o fio) sobre 止 (o pé):
 
 ![Manuscrito](/chinese/pict/𰳭-sh-original.png)
 

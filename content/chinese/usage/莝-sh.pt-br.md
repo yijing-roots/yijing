@@ -1,7 +1,7 @@
 ---
 title: 莝 (萊) por 來 (manuscrito de Xangai)
 ---
-No [[Hex55L5]] (來章, "vem a beleza"), onde o texto recebido e o Manuscrito de Mawangdui têm 來 ("vir"), o Manuscrito de Xangai escreve um caractere com 艹 (plantas) em cima:
+No [[Hex55L5]] (來章), onde o texto recebido e o Manuscrito de Mawangdui têm 來 ("vir"), o Manuscrito de Xangai escreve um caractere com 艹 (plantas) em cima:
 
 ![Manuscrito](/chinese/pict/莝-sh-original.png)
 

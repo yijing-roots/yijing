@@ -1,7 +1,7 @@
 ---
 title: ⿱⿲口幺口⿵冂又 por 亂 (manuscrito de Xangai)
 ---
-No [[Hex45L1]] (乃亂乃萃, "então há desordem, então há reunião"), onde o texto recebido tem 亂 ("desordem"), o Manuscrito de Xangai escreve um caractere com 幺 (fio) entre duas bocas (口), sobre 又 (mão):
+No [[Hex45L1]] (乃亂乃萃), onde o texto recebido tem 亂 ("desordem"), o Manuscrito de Xangai escreve um caractere com 幺 (fio) entre duas bocas (口), sobre 又 (mão):
 
 ![Manuscrito](/chinese/pict/⿱⿲口幺口⿵冂又-sh-original.png)
 

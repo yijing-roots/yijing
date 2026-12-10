@@ -1,7 +1,7 @@
 ---
 title: ⿱宀朿 por 次 (manuscrito de Xangai)
 ---
-No [[Hex07L4]] (師左次, "o exército acampa à esquerda"), onde o texto recebido tem 次 ("acampar, parada"), o Manuscrito de Xangai escreve 朿 (espinho) sob um teto (宀):
+No [[Hex07L4]] (師左次), onde o texto recebido tem 次 ("acampar, parada"), o Manuscrito de Xangai escreve 朿 (espinho) sob um teto (宀):
 
 ![Manuscrito](/chinese/pict/⿱宀朿-sh-original.png)
 
@@ -9,7 +9,7 @@ No [[Hex07L4]] (師左次, "o exército acampa à esquerda"), onde o texto receb
 [[Shangbo III]] \[p.23 do PDF, tira 7, 5º pedaço, no [[Hex07L4]], após 六四帀左]
 :::
 
-A mesma forma reaparece duas vezes na tira 53, no [[Hex56L2]] (旅既次, "o viajante chega à pousada") e no [[Hex56L3]] (焚其次, "queima a pousada"):
+A mesma forma reaparece duas vezes na tira 53, no [[Hex56L2]] (旅既次) e no [[Hex56L3]] (焚其次):
 
 ![Manuscrito, Hex56L2](/chinese/pict/⿱宀朿-sh-original-2.png)
 

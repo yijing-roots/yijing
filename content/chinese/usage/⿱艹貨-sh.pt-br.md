@@ -1,7 +1,7 @@
 ---
 title: ⿱艹貨 por 撝 (manuscrito de Xangai)
 ---
-No [[Hex15L4]] (无不利，撝謙, "nada que não seja favorável; 撝 a humildade"), onde o texto recebido tem 撝 (huī, "agitar, espalhar com a mão, conduzir"), o Manuscrito de Xangai escreve 艹 (as plantas) sobre 貨 (os bens):
+No [[Hex15L4]] (无不利，撝謙), onde o texto recebido tem 撝 (huī, "agitar, espalhar com a mão, conduzir"), o Manuscrito de Xangai escreve 艹 (as plantas) sobre 貨 (os bens):
 
 ![Manuscrito](/chinese/pict/⿱艹貨-sh-original.png)
 

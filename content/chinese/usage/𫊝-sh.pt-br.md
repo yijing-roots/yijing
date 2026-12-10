@@ -2,10 +2,10 @@
 title: 𫊝 (唬) por 號 (manuscrito de Xangai)
 ---
 Onde o texto recebido tem 號 ("gritar, clamar"), o Manuscrito de Xangai escreve um caractere com 虍 (a cabeça do tigre) sobre 口 (boca):
-* no [[Hex43L2]] (惕號, "grita de alarme"), escrito 啻𫊝;
-* no [[Hex43L6]] (无號, "sem gritar"), escrito 忘𫊝;
-* no [[Hex45L1]] (若號, "como quem grita"), escrito 若𫊝;
-* no [[Hex59L5]] (渙汗其大號, "dispersa o seu grande grito"), escrito 丌大𫊝.
+* no [[Hex43L2]] (惕號), escrito 啻𫊝;
+* no [[Hex43L6]] (无號), escrito 忘𫊝;
+* no [[Hex45L1]] (若號), escrito 若𫊝;
+* no [[Hex59L5]] (渙汗其大號), escrito 丌大𫊝.
 
 ![Manuscrito](/chinese/pict/𫊝-sh-original.png)
 
@@ -67,4 +67,4 @@ Segundo o [[Shangbo Jishi III]], p.107 e 110 do livro (p.111 e 114 do PDF):
 ## Interpretações
 * (Editores) Forma de 唬, usada por 號.
 * ([[Zi Tools]], [[CUHK Lexis]]) A mesma forma é usada por 虐 ("crueldade, desgraça") em outros textos de Chu. Nas linhas do Zhouyi, os textos paralelos têm 號, o que apoia a leitura dos editores.
-* *(Interpretação nossa, a verificar)* O desenho é a boca (口) sob a cabeça do tigre (虍): o rugido. 號 também tem o tigre (虎) ao lado de 号 (grito). No [[Hex43]] (夬, "romper, decidir"), o grito aparece duas vezes: na L2, o alarme dado à noite, que afasta o medo; na L6, a falta do grito (忘𫊝, "esquecer/não ter o grito"), que termina mal.
+* *(Interpretação nossa, a verificar)* O desenho é a boca (口) sob a cabeça do tigre (虍): o rugido. 號 também tem o tigre (虎) ao lado de 号 (grito). No [[Hex43]] (夬), o grito aparece duas vezes: na L2, o alarme dado à noite, que afasta o medo; na L6, a falta do grito (忘𫊝, "esquecer/não ter o grito"), que termina mal.

@@ -1,7 +1,7 @@
 ---
 title: ⿱艹播 por 藩 (manuscrito de Mawangdui)
 ---
-No [[Hex34L4]] (藩決不羸, "a cerca se rompe, e [o carneiro] não fica preso"), onde o texto recebido tem 藩 ("cerca, sebe"), o Manuscrito de Mawangdui escreve um caractere com 扌 (mão) no lugar de 氵 (água):
+No [[Hex34L4]] (藩決不羸), onde o texto recebido tem 藩 ("cerca, sebe"), o Manuscrito de Mawangdui escreve um caractere com 扌 (mão) no lugar de 氵 (água):
 
 ![Foto do Museu de Hunan](/chinese/pict/⿱艹播-mw-hn.png)
 
@@ -27,7 +27,7 @@ No [[Hex34L4]] (藩決不羸, "a cerca se rompe, e [o carneiro] não fica preso"
 * **Composição:** ⿱艹播
     * 艹: as plantas.
     * 播: 扌 (a mão) com 番 (a pegada de animal sobre o campo, que dá o som): "semear, espalhar".
-* No mesmo hexagrama, o [[Hex34L3]] e o [[Hex34L6]] (羝羊觸藩, "o carneiro bate na cerca") têm 藩 escrito normalmente na seda.
+* No mesmo hexagrama, o [[Hex34L3]] e o [[Hex34L6]] (羝羊觸藩) têm 藩 escrito normalmente na seda.
 * Na foto, o 扌 e o 番 são claros; o 艹 em cima está apagado.
 * O caractere não existe no Unicode. O Manuscrito de Xangai não tem esse trecho.
 

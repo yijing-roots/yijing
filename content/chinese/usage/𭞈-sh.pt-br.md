@@ -1,7 +1,7 @@
 ---
 title: 𭞈 por 威 (manuscrito de Xangai)
 ---
-No [[Hex14L5]] (厥孚交如威如, "a sua confiança: próxima, imponente"), onde o texto recebido tem 威 ("majestade, imponência"), o Manuscrito de Xangai escreve 韋 sobre 心 (coração):
+No [[Hex14L5]] (厥孚交如威如), onde o texto recebido tem 威 ("majestade, imponência"), o Manuscrito de Xangai escreve 韋 sobre 心 (coração):
 
 ![Manuscrito](/chinese/pict/𭞈-sh-original.png)
 

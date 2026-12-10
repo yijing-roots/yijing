@@ -1,7 +1,7 @@
 ---
 title: ⿺辶旅 por 旅 (manuscrito de Xangai)
 ---
-No [[Hex56]] (旅, "o viajante, a viagem"), o Manuscrito de Xangai escreve o nome do hexagrama com 辶 (andar, caminho) em volta de 旅:
+No [[Hex56]] (旅), o Manuscrito de Xangai escreve o nome do hexagrama com 辶 (andar, caminho) em volta de 旅:
 
 ![Manuscrito](/chinese/pict/⿺辶旅-sh-original.png)
 

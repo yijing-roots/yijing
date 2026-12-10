@@ -1,7 +1,7 @@
 ---
 title: ⿰亻⿱丵臣 por 僕 (manuscrito de Xangai)
 ---
-No [[Hex56L2]] e no [[Hex56L3]] (童僕, "jovem servo"), onde o texto recebido tem 僕 ("servo"), o Manuscrito de Xangai escreve 亻 (pessoa) ao lado de um componente com 臣 (servo, vassalo) embaixo:
+No [[Hex56L2]] e no [[Hex56L3]] (童僕), onde o texto recebido tem 僕 ("servo"), o Manuscrito de Xangai escreve 亻 (pessoa) ao lado de um componente com 臣 (servo, vassalo) embaixo:
 
 ![Manuscrito](/chinese/pict/⿰亻⿱丵臣-sh-original.png)
 

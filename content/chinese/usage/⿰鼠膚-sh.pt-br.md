@@ -1,7 +1,7 @@
 ---
 title: ⿰鼠膚 por 甃 (manuscrito de Xangai)
 ---
-No [[Hex48L4]] (井甃, "revestir o poço de tijolos"), onde o texto recebido tem 甃, o Manuscrito de Xangai escreve um caractere com 鼠 (rato) ao lado de 膚 (pele):
+No [[Hex48L4]] (井甃), onde o texto recebido tem 甃, o Manuscrito de Xangai escreve um caractere com 鼠 (rato) ao lado de 膚 (pele):
 
 ![Manuscrito](/chinese/pict/⿰鼠膚-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: ⿱隹𠬪 por 獲 (manuscrito de Xangai)
 ---
-No [[Hex17L4]] (隨有獲, "seguir e obter presa"), onde o texto recebido tem 獲 ("capturar"), o Manuscrito de Xangai escreve um pássaro (隹) sobre duas mãos (𠬪, 爫 sobre 又):
+No [[Hex17L4]] (隨有獲), onde o texto recebido tem 獲 ("capturar"), o Manuscrito de Xangai escreve um pássaro (隹) sobre duas mãos (𠬪, 爫 sobre 又):
 
 ![Manuscrito](/chinese/pict/⿱隹𠬪-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: ⿱⺈豕 por 家 (manuscrito de Xangai)
 ---
-No [[Hex55L6]] (蔀其家, "cobre a sua casa"), onde o texto recebido e o Manuscrito de Mawangdui têm 家 ("casa, família"), o Manuscrito de Xangai escreve 豕 (porco) com um traço em cima, sem o 宀 (telhado):
+No [[Hex55L6]] (蔀其家), onde o texto recebido e o Manuscrito de Mawangdui têm 家 ("casa, família"), o Manuscrito de Xangai escreve 豕 (porco) com um traço em cima, sem o 宀 (telhado):
 
 ![Manuscrito](/chinese/pict/⿱⺈豕-sh-original.png)
 
@@ -40,7 +40,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e nos bronzes, 家 é 宀 (a casa) com 豕 (o porco), ou com 豭 (o porco macho, que dá o som): os animais criados dentro da casa. Os 苗 de 雲南 e 貴州 ainda moram em casas onde as pessoas vivem em cima e os bois, carneiros e porcos embaixo (segue 李濟 e 衛聚賢).
     * Nos ossos, 家 é também o templo e a família; nos bronzes, "a casa do rei" e as famílias de servos ("二百家", "duzentas famílias", 麥尊).
-* Também no [[Hex07L6]] (開國承家, "abrir o reino e manter a casa"), por 家: 啓邦丞⿱⺈豕 ([[Shangbo III]], p.24 do PDF, tira 8); [[Unearthing the Changes]] usa ali o mesmo U+EA55.
+* Também no [[Hex07L6]] (開國承家), por 家: 啓邦丞⿱⺈豕 ([[Shangbo III]], p.24 do PDF, tira 8); [[Unearthing the Changes]] usa ali o mesmo U+EA55.
 
 ### Na literatura
 * O [[Shangbo Duben III]] (惠玲案, p.23 do livro, p.31 do PDF): o caractere 「即楚系"家"字特有之寫法」, "é a maneira de escrever 家 própria de Chu".

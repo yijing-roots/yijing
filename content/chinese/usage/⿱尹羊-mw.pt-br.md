@@ -1,7 +1,7 @@
 ---
 title: ⿱尹羊 por 群 (manuscrito de Mawangdui)
 ---
-No [[Hex59L4]] (渙其群, "dispersa o seu grupo"), onde o texto recebido tem 群 ("rebanho, grupo"), o Manuscrito de Mawangdui escreve 尹 sobre 羊 (carneiro):
+No [[Hex59L4]] (渙其群), onde o texto recebido tem 群 ("rebanho, grupo"), o Manuscrito de Mawangdui escreve 尹 sobre 羊 (carneiro):
 
 ![Foto do Museu de Hunan](/chinese/pict/⿱尹羊-mw-hn.png)
 

@@ -1,7 +1,7 @@
 ---
 title: 㝑 por 賓 (manuscrito de Xangai)
 ---
-No [[Hex44L2]] (不利賓, "não é favorável aos hóspedes"), onde o texto recebido tem 賓 ("hóspede, visitante"), o Manuscrito de Xangai escreve 㝑: 宀 (o teto, a casa) sobre 方:
+No [[Hex44L2]] (不利賓), onde o texto recebido tem 賓 ("hóspede, visitante"), o Manuscrito de Xangai escreve 㝑: 宀 (o teto, a casa) sobre 方:
 
 ![Manuscrito](/chinese/pict/㝑-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: 呣 por 悔 (manuscrito de Xangai)
 ---
-No julgamento do [[Hex49]] (悔亡, "o arrependimento desaparece"), onde Xangai escreve em outros lugares [[𢘓-sh]] (母 sobre 心), os editores leem 呣: 母 com 口 (a boca) em vez do coração. É o único lugar.
+No julgamento do [[Hex49]] (悔亡), onde Xangai escreve em outros lugares [[𢘓-sh]] (母 sobre 心), os editores leem 呣: 母 com 口 (a boca) em vez do coração. É o único lugar.
 
 ![Manuscrito](/chinese/pict/呣-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: ⿰𦎫⿱虫虫 por 眈 (manuscrito de Xangai)
 ---
-No [[Hex27L4]] (虎視眈眈, "o tigre olha fixamente"), o Manuscrito de Xangai escreve 眈 com 𦎫 e dois 虫 (insetos, vermes), seguido da marca de repetição ＝:
+No [[Hex27L4]] (虎視眈眈), o Manuscrito de Xangai escreve 眈 ("olhar fixo") com 𦎫 e dois 虫 (insetos, vermes), seguido da marca de repetição ＝:
 
 ![Manuscrito](/chinese/pict/⿰𦎫⿱虫虫-sh-original.png)
 
@@ -39,7 +39,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 Segundo o [[Shangbo Jishi III]], p.82-84 do livro (p.86-88 do PDF):
 
-* Os editores: transcrevem a forma (𦎫 com dois 虫), talvez 蜳, de som próximo a 眈; 虎視眈眈, "o tigre olha fixo".
+* Os editores: transcrevem a forma (𦎫 com dois 虫), talvez 蜳, de som próximo a 眈.
 * 廖名春 (2004-04-16): transcreve 融, que tem som próximo de 眈.
 * 徐在國 (2004-04-24), 孟蓬生 (2005-02-15) e 曹建國 (2005-12-05): é 融, que se troca com o 眈 do texto recebido.
 * 蘇建洲 (2004-05-08; 2005-11; 2009-03): tem 㐬 (o filho nascendo, de cabeça para baixo) dando o som; o círculo da cabeça foi escrito como 口; transcreve com 㐬.

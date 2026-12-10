@@ -1,7 +1,7 @@
 ---
 title: ⿱侃䖵 por 衎 (manuscrito de Xangai)
 ---
-No [[Hex53L2]] (飲食衎衎, "come e bebe com alegria"), onde o texto recebido tem 衎衎 ("contente, à vontade"), o Manuscrito de Xangai escreve um caractere seguido da marca de repetição (＝):
+No [[Hex53L2]] (飲食衎衎), onde o texto recebido tem 衎衎 ("contente, à vontade"), o Manuscrito de Xangai escreve um caractere seguido da marca de repetição (＝):
 
 ![Manuscrito](/chinese/pict/⿱侃䖵-sh-original.png)
 

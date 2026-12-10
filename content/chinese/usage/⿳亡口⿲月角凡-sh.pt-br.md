@@ -1,7 +1,7 @@
 ---
 title: ⿳亡口⿲月角凡 por 羸 (manuscrito de Xangai)
 ---
-No [[Hex44L1]] (羸豕孚蹢躅, "o porco magro/preso fica inquieto"), onde o texto recebido tem 羸 ("magro, fraco"), o Manuscrito de Xangai escreve um caractere com 角 (chifre) no lugar do 羊 (carneiro) de 羸:
+No [[Hex44L1]] (羸豕孚蹢躅), onde o texto recebido tem 羸 ("magro, fraco"), o Manuscrito de Xangai escreve um caractere com 角 (chifre) no lugar do 羊 (carneiro) de 羸:
 
 ![Manuscrito](/chinese/pict/⿳亡口⿲月角凡-sh-original.png)
 
@@ -38,8 +38,8 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 角 desenha um chifre curvo de animal, com as estrias no meio. Nas tiras: "角麃" (freio feito de chifre, 望山), "角弓" (arco enfeitado com chifre, 石鼓文 e 《詩經》).
 
-* Também no julgamento do [[Hex48]] (羸其瓶, "quebra o seu jarro"), escrito ⿳亡口⿲月角凡丌缾; ali os editores leem 羸 como "fraco, estragado" ([[Shangbo III]], p.200 do PDF). O Manuscrito de Mawangdui tem 纍 nesse lugar.
-* E no [[Hex56L1]] (旅瑣瑣, "o viajante, mesquinho"), sem marca de repetição (＝) depois (a nossa transcrição tinha um ＝ ali até 2026-12-08, que não está nem na foto nem na impressão dos editores), onde o texto recebido e o Manuscrito de Mawangdui têm 瑣瑣 ("miúdo, mesquinho"). Ali os editores dizem ([[Shangbo III]], p.212 do PDF): "repetido; de 角, com o som de 羸; pode-se ler 瑣 (羸 e 瑣 estão no mesmo grupo de rima, 歌部): miúdo, insignificante". Citam o 《抱朴子·守堉》: "fica com a areia miúda (瑣沙) e joga fora as joias de 隋 e de 和"; 瑣瑣 é como "pequeno, pequeno".
+* Também no julgamento do [[Hex48]] (羸其瓶), escrito ⿳亡口⿲月角凡丌缾; ali os editores leem 羸 como "fraco, estragado" ([[Shangbo III]], p.200 do PDF). O Manuscrito de Mawangdui tem 纍 nesse lugar.
+* E no [[Hex56L1]] (旅瑣瑣), sem marca de repetição (＝) depois (a nossa transcrição tinha um ＝ ali até 2026-12-08, que não está nem na foto nem na impressão dos editores), onde o texto recebido e o Manuscrito de Mawangdui têm 瑣瑣 ("miúdo, mesquinho"). Ali os editores dizem ([[Shangbo III]], p.212 do PDF): "repetido; de 角, com o som de 羸; pode-se ler 瑣 (羸 e 瑣 estão no mesmo grupo de rima, 歌部): miúdo, insignificante". Citam o 《抱朴子·守堉》: "fica com a areia miúda (瑣沙) e joga fora as joias de 隋 e de 和"; 瑣瑣 é como "pequeno, pequeno".
 
 ![Manuscrito](/chinese/pict/⿳亡口⿲月角凡-sh-original-2.png)
 

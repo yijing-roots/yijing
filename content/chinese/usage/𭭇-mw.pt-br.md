@@ -1,7 +1,7 @@
 ---
 title: 𭭇 por 咨 (manuscrito de Mawangdui)
 ---
-No [[Hex45L6]] (齎咨涕洟, "suspiros e lamentos, lágrimas e ranho"), onde o texto recebido tem 咨 ("suspirar, lamentar"), o Manuscrito de Mawangdui escreve um caractere com 欠 (pessoa de boca aberta) à direita:
+No [[Hex45L6]] (齎咨涕洟), onde o texto recebido tem 咨 ("suspirar, lamentar"), o Manuscrito de Mawangdui escreve um caractere com 欠 (pessoa de boca aberta) à direita:
 
 ![Foto do Museu de Hunan](/chinese/pict/𭭇-mw-hn.png)
 

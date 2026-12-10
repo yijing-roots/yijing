@@ -1,7 +1,7 @@
 ---
 title: 备 por 原 (manuscrito de Xangai)
 ---
-No julgamento do [[Hex08]] (原筮, "consultar de novo os talos" ou "consultar desde a origem"; o sentido de 原 aqui é discutido), onde o texto recebido tem 原, o Manuscrito de Xangai escreve 备:
+No julgamento do [[Hex08]] (原筮; o sentido de 原 aqui é discutido), onde o texto recebido tem 原, o Manuscrito de Xangai escreve 备:
 
 ![Manuscrito](/chinese/pict/备-sh-original.png)
 
@@ -44,4 +44,4 @@ Segundo o [[Shangbo Jishi III]], pp.39-40 do livro (pp.43-44 do PDF):
 * (朱熹) "consultar de novo".
 * (尚秉和) 野筮, "consultar no campo aberto": é a leitura que mais se aproxima do desenho de 备 (o pé no campo).
 * (廖名春) 原 = 諒, "confiar".
-* *(Interpretação nossa)* O pé que chega ao campo: ir até o campo aberto. Combinado com [[箁-sh]], pode ser "ir ao campo consultar os talos", e o 比 ("juntar-se") do hexagrama seria o encontro das pessoas que vêm ao lugar da consulta (不寧方來, "os que não estão em paz vêm de todas as partes").
+* *(Interpretação nossa)* O pé que chega ao campo: ir até o campo aberto. Combinado com [[箁-sh]], pode ser "ir ao campo consultar os talos", e o 比 ("juntar-se") do hexagrama seria o encontro das pessoas que vêm ao lugar da consulta (不寧方來, com 來, "vir").

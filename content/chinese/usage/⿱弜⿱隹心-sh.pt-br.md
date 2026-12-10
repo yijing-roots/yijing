@@ -1,7 +1,7 @@
 ---
 title: ⿱弜⿱隹心 por 拂 (manuscrito de Xangai)
 ---
-No [[Hex27L2]] e no [[Hex27L5]] (拂經, "contrariar a norma") e no [[Hex27L3]] (拂頤, "contrariar o nutrir"), onde o texto recebido tem 拂, o Manuscrito de Xangai escreve 弜 (dois arcos) sobre 隹 (pássaro) e 心 (coração):
+No [[Hex27L2]] e no [[Hex27L5]] (拂經) e no [[Hex27L3]] (拂頤), onde o texto recebido tem 拂, o Manuscrito de Xangai escreve 弜 (dois arcos) sobre 隹 (pássaro) e 心 (coração):
 
 ![Manuscrito](/chinese/pict/⿱弜⿱隹心-sh-original.png)
 

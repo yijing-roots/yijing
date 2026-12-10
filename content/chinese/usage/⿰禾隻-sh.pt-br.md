@@ -1,7 +1,7 @@
 ---
 title: ⿰禾隻 por 穫 (manuscrito de Xangai)
 ---
-No [[Hex25L2]] (不耕穫, "colher sem ter arado"), o Manuscrito de Xangai escreve 穫 ("colher") com 禾 (o cereal) e 隻 (uma mão segurando um pássaro):
+No [[Hex25L2]] (不耕穫), o Manuscrito de Xangai escreve 穫 ("colher") com 禾 (o cereal) e 隻 (uma mão segurando um pássaro):
 
 ![Manuscrito](/chinese/pict/⿰禾隻-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: 苿 por 沫 (manuscrito de Mawangdui)
 ---
-No [[Hex55L3]] (日中見沫, "ao meio-dia, vê o brilho fraco"), onde o texto recebido tem 沫, o Manuscrito de Mawangdui escreve 艹 sobre 未:
+No [[Hex55L3]] (日中見沫), onde o texto recebido tem 沫, o Manuscrito de Mawangdui escreve 艹 sobre 未:
 
 ![Foto do Museu de Hunan](/chinese/pict/苿-mw-hn.png)
 

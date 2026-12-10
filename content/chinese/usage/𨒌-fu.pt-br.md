@@ -1,7 +1,7 @@
 ---
 title: 𨒌 por 正 (manuscrito de Fuyang)
 ---
-No julgamento do [[Hex25]] (其匪正有眚, "se não for 正, há desgraça"), o texto recebido escreve 正. A tira 125 de Fuyang escreve 𨒌: 辶 ("andar") com 正. É o nono caractere da tira (貞其非𨒌有眚):
+No julgamento do [[Hex25]] (其匪正有眚), o texto recebido escreve 正 ("correto"). A tira 125 de Fuyang escreve 𨒌: 辶 ("andar") com 正. É o nono caractere da tira (貞其非𨒌有眚):
 
 ![Tira 125 de Fuyang, desenho e foto](/chinese/pict/𨒌-fu-context-wbg.png)
 

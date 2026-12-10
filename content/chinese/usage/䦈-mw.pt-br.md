@@ -1,7 +1,7 @@
 ---
 title: 䦈 por 嗟 (manuscrito de Mawangdui)
 ---
-No [[Hex45L3]] (萃如嗟如, "reunir-se, e suspirar"), onde o texto recebido tem 嗟 ("ai!, suspirar"), o Manuscrito de Mawangdui escreve 䦈: 長 (na forma 镸) com 左 ("esquerda"). Até 2026-12-10 esta página se chamava ⿰馬左, uma leitura errada da impressão (veja em Fatos).
+No [[Hex45L3]] (萃如嗟如), onde o texto recebido tem 嗟 ("ai!, suspirar"), o Manuscrito de Mawangdui escreve 䦈: 長 (na forma 镸) com 左 ("esquerda"). Até 2026-12-10 esta página se chamava ⿰馬左, uma leitura errada da impressão (veja em Fatos).
 
 ![Foto do Museu de Hunan](/chinese/pict/䦈-mw-hn.png)
 

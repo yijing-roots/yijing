@@ -1,7 +1,7 @@
 ---
 title: 床 por 戶 (manuscrito de Xangai)
 ---
-No [[Hex55L6]] (闚其戶, "espia pela sua porta"), onde o texto recebido e o Manuscrito de Mawangdui têm 戶 ("porta de uma folha"), o Manuscrito de Xangai escreve 戶 com 木 (madeira) dentro:
+No [[Hex55L6]] (闚其戶), onde o texto recebido e o Manuscrito de Mawangdui têm 戶 ("porta de uma folha"), o Manuscrito de Xangai escreve 戶 com 木 (madeira) dentro:
 
 ![Manuscrito](/chinese/pict/床-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: 𪊬 por 褫 (manuscrito de Xangai)
 ---
-No [[Hex06L6]] (終朝三褫之, "numa só manhã, três vezes lhe é tirado"), onde o texto recebido tem 褫 ("despir, tirar"), o Manuscrito de Xangai escreve um caractere com 衣 (roupa) envolvendo outro elemento:
+No [[Hex06L6]] (終朝三褫之), onde o texto recebido tem 褫 ("despir, tirar"), o Manuscrito de Xangai escreve um caractere com 衣 (roupa) envolvendo outro elemento:
 
 ![Manuscrito](/chinese/pict/𪊬-sh-original.png)
 

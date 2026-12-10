@@ -1,7 +1,7 @@
 ---
 title: ⿰豕丰 por 鮒 (manuscrito de Xangai)
 ---
-No [[Hex48L2]] (井谷射鮒, "no fundo do poço, atira-se nos peixinhos"), onde o texto recebido tem 鮒 ("peixinho, carpa pequena"), o Manuscrito de Xangai escreve um caractere com 豕 (o porco) ao lado de 丰:
+No [[Hex48L2]] (井谷射鮒), onde o texto recebido tem 鮒 ("peixinho, carpa pequena"), o Manuscrito de Xangai escreve um caractere com 豕 (o porco) ao lado de 丰:
 
 ![Manuscrito](/chinese/pict/⿰豕丰-sh-original.png)
 

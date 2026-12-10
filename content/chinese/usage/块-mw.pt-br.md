@@ -1,7 +1,7 @@
 ---
 title: 块 por 決 (manuscrito de Mawangdui)
 ---
-No [[Hex34L4]] (藩決不羸, "a cerca se abre, (o carneiro) não fica preso"), onde o texto recebido tem 決 ("romper-se", com a água 氵), o Manuscrito de Mawangdui escreve 块, com a terra (土):
+No [[Hex34L4]] (藩決不羸), onde o texto recebido tem 決 ("romper-se", com a água 氵), o Manuscrito de Mawangdui escreve 块, com a terra (土):
 
 ![Foto do Museu de Hunan](/chinese/pict/块-mw-hn.png)
 

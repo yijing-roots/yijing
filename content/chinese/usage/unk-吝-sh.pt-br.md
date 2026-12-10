@@ -1,7 +1,7 @@
 ---
 title: caractere danificado por 吝 (manuscrito de Xangai)
 ---
-No [[Hex64L1]] (濡其尾，吝, "molha a cauda: pesar"), o alto da tira 58 está quebrado; do primeiro caractere sobra só a parte de baixo:
+No [[Hex64L1]] (濡其尾，吝), o alto da tira 58 está quebrado; do primeiro caractere sobra só a parte de baixo:
 
 ![Manuscrito](/chinese/pict/unk-吝-sh-original.png)
 

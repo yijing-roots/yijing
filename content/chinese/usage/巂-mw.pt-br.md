@@ -1,7 +1,7 @@
 ---
 title: 巂 por 維 (manuscrito de Mawangdui)
 ---
-No julgamento do [[Hex29]] (有孚，維心亨, "há confiança; só o coração atravessa"), onde o texto recebido tem 維, o Manuscrito de Mawangdui escreve uma forma de 巂: uma cabeça de pássaro sobre 冏:
+No julgamento do [[Hex29]] (有孚，維心亨), onde o texto recebido tem 維 ("corda, amarrar"; também uma partícula, "só, é"), o Manuscrito de Mawangdui escreve uma forma de 巂: uma cabeça de pássaro sobre 冏:
 
 ![Foto do Museu de Hunan](/chinese/pict/巂-mw-hn.png)
 

@@ -1,7 +1,7 @@
 ---
 title: ⿱亞口 por 惡 (manuscrito de Xangai)
 ---
-No [[Hex38L1]] (見惡人，无咎, "encontrar um homem mau, sem culpa"), o Manuscrito de Xangai escreve 惡 com 亞 sobre 口 (boca), em vez de 亞 sobre 心 (coração):
+No [[Hex38L1]] (見惡人，无咎), o Manuscrito de Xangai escreve 惡 ("mau") com 亞 sobre 口 (boca), em vez de 亞 sobre 心 (coração):
 
 ![Manuscrito](/chinese/pict/⿱亞口-sh-original.png)
 
@@ -35,7 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, 亞 é um cargo e "o segundo"; **nos textos em bambu e em seda, 亞 é muito usado por 惡** ("好亞(惡)", "gostar e detestar", 郭店; 老子 de Mawangdui). O mesmo uso aparece no Mawangdui desta linha.
 
 ### Na literatura
-Segundo o [[Shangbo Jishi III]], p.97 do livro (p.101 do PDF): só a leitura dos editores (= 亞 ou 啞, lido 惡: 見惡人, "ver um homem mau").
+Segundo o [[Shangbo Jishi III]], p.97 do livro (p.101 do PDF): só a leitura dos editores (= 亞 ou 啞, lido 惡, "mau").
 
 ## Interpretações
 * (Editores) É 亞 (ou 啞), usado pelo som por 惡.

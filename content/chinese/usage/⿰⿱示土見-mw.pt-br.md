@@ -1,7 +1,7 @@
 ---
 title: ⿰⿱示土見 por 寘 (manuscrito de Mawangdui)
 ---
-No [[Hex29L6]] (寘于叢棘, "colocado no meio dos espinheiros"), onde o texto recebido tem 寘 ("colocar, pôr"), o Manuscrito de Mawangdui escreve 視 (示 + 見) com 土 (terra) embaixo do 示:
+No [[Hex29L6]] (寘于叢棘), onde o texto recebido tem 寘 ("colocar, pôr"), o Manuscrito de Mawangdui escreve 視 (示 + 見) com 土 (terra) embaixo do 示:
 
 ![Foto do Museu de Hunan](/chinese/pict/⿰⿱示土見-mw-hn.png)
 

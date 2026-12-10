@@ -1,7 +1,7 @@
 ---
 title: ⿱⿰⿱亠口攵日 por 噬 (manuscrito de Xangai)
 ---
-No [[Hex38L5]] (厥宗噬膚, "o seu clã morde a carne"), onde o texto recebido tem 噬 ("morder"), o Manuscrito de Xangai tem um caractere ainda não identificado com segurança:
+No [[Hex38L5]] (厥宗噬膚), onde o texto recebido tem 噬 ("morder"), o Manuscrito de Xangai tem um caractere ainda não identificado com segurança:
 
 ![Manuscrito](/chinese/pict/⿱⿰⿱亠口攵日-sh-original.png)
 

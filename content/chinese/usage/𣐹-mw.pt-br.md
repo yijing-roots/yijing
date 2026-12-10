@@ -1,7 +1,7 @@
 ---
 title: 𣐹 por 甃 (manuscrito de Mawangdui)
 ---
-No [[Hex48L4]] (井甃, "revestir o poço de tijolos"), onde o texto recebido tem 甃 ("parede de tijolos do poço"), o Manuscrito de Mawangdui escreve 𣐹: 木 (árvore, madeira) ao lado de 尗 (o feijão):
+No [[Hex48L4]] (井甃), onde o texto recebido tem 甃 ("parede de tijolos do poço"), o Manuscrito de Mawangdui escreve 𣐹: 木 (árvore, madeira) ao lado de 尗 (o feijão):
 
 ![Foto do Museu de Hunan](/chinese/pict/𣐹-mw-hn.png)
 

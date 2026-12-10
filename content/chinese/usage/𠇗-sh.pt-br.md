@@ -1,7 +1,7 @@
 ---
 title: 𠇗 por 孤 (manuscrito de Xangai)
 ---
-No [[Hex38L4]] e no [[Hex38L6]] (睽孤, "separado e sozinho"), onde o texto recebido tem 孤 ("órfão, sozinho"), o Manuscrito de Xangai escreve 𠇗, uma pessoa (亻) ao lado de 瓜 (cabaça):
+No [[Hex38L4]] e no [[Hex38L6]] (睽孤), onde o texto recebido tem 孤 ("órfão, sozinho"), o Manuscrito de Xangai escreve 𠇗, uma pessoa (亻) ao lado de 瓜 (cabaça):
 
 ![Manuscrito](/chinese/pict/𠇗-sh-original.png)
 
@@ -39,4 +39,4 @@ Segundo o [[Shangbo Jishi III]], p.98-99 do livro (p.102-103 do PDF): os editore
 ## Interpretações
 * ([[CUHK Lexis]]) Nos bronzes, 瓜 sozinho já era usado por 孤: a leitura dos editores tem paralelo antigo.
 * (Editores) 𠇗 por 孤 (pelo som, com 瓜), ou no sentido de 乖, "afastado, em desacordo".
-* *(Interpretação nossa, a verificar)* O desenho é uma pessoa e uma cabaça: uma cabaça pendurada sozinha no pé, separada do resto. No [[Hex38]] (睽, "oposição, olhar de lados diferentes"), a pessoa 𠇗 é ao mesmo tempo a "sozinha" (孤) e a "em desacordo" (乖); o manuscrito permite as duas leituras.
+* *(Interpretação nossa, a verificar)* O desenho é uma pessoa e uma cabaça: uma cabaça pendurada sozinha no pé, separada do resto. No [[Hex38]] (睽), a pessoa 𠇗 é ao mesmo tempo a "sozinha" (孤) e a "em desacordo" (乖); o manuscrito permite as duas leituras.

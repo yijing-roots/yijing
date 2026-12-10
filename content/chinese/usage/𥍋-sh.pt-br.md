@@ -1,7 +1,7 @@
 ---
 title: 𥍋 por 維 (manuscrito de Xangai)
 ---
-No [[Hex17L6]] (乃從維之, "e então o amarra"), onde o texto recebido tem 維 ("amarrar, corda"), o Manuscrito de Xangai escreve 目 (olho) ao lado de 巂:
+No [[Hex17L6]] (乃從維之), onde o texto recebido tem 維 ("amarrar, corda"), o Manuscrito de Xangai escreve 目 (olho) ao lado de 巂:
 
 ![Manuscrito](/chinese/pict/𥍋-sh-original.png)
 

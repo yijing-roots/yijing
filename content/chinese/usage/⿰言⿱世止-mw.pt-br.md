@@ -1,7 +1,7 @@
 ---
 title: ⿰言⿱世止 por 曳 / 掣 (manuscrito de Mawangdui)
 ---
-No [[Hex38L3]] (見輿曳，其牛掣, "vê o carro sendo arrastado, o seu boi detido"), o Manuscrito de Mawangdui escreve 見車恝，亓牛 e, depois, um caractere com 言 (palavra) e 世 sobre 止:
+No [[Hex38L3]] (見輿曳，其牛掣), onde o texto recebido tem 掣 ("puxar, deter"), o Manuscrito de Mawangdui escreve 見車恝，亓牛 e, depois, um caractere com 言 (palavra) e 世 sobre 止:
 
 ![Foto do Museu de Hunan](/chinese/pict/⿰言⿱世止-mw-hn.png)
 

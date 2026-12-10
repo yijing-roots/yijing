@@ -1,7 +1,7 @@
 ---
 title: ⿱𥫗吝 por 鄰 (manuscrito de Xangai)
 ---
-No [[Hex63L5]] (東鄰殺牛，不如西鄰之禴祭, "o vizinho do leste mata um boi; não é como a oferenda simples do vizinho do oeste"), onde o texto recebido tem 鄰 ("vizinho"), o Manuscrito de Xangai escreve duas vezes um caractere com 𥫗 (bambu) sobre 吝:
+No [[Hex63L5]] (東鄰殺牛，不如西鄰之禴祭), onde o texto recebido tem 鄰 ("vizinho"), o Manuscrito de Xangai escreve duas vezes um caractere com 𥫗 (bambu) sobre 吝:
 
 ![Manuscrito](/chinese/pict/⿱𥫗吝-sh-original.png)
 

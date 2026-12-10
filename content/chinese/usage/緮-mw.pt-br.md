@@ -1,7 +1,7 @@
 ---
 title: 緮 por 輹 (manuscrito de Mawangdui)
 ---
-Onde o texto recebido tem 輹 (uma peça do carro: 車 com 复), o Manuscrito de Mawangdui escreve 緮, com 糸 ("o fio, a corda") no lugar de 車, nas três linhas em que a palavra aparece: [[Hex09L3]] (車說緮; o texto recebido tem ali 輻, "o raio da roda"), [[Hex26L2]] (車說緮) e [[Hex34L4]] (泰車之緮).
+Onde o texto recebido tem 輹 (uma peça do carro: 車 com 复), o Manuscrito de Mawangdui escreve 緮, com 糸 ("o fio, a corda") no lugar de 車, nas três linhas em que a palavra aparece: [[Hex09L3]] (車說緮; o texto recebido tem ali 輻), [[Hex26L2]] (車說緮) e [[Hex34L4]] (泰車之緮).
 
 ![Foto do Museu de Hunan](/chinese/pict/緮-mw-hn.png)
 

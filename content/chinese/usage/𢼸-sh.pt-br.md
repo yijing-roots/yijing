@@ -1,7 +1,7 @@
 ---
 title: 𢼸 por 朵 (manuscrito de Xangai)
 ---
-No [[Hex27L1]] (觀我朵頤, "olhar o meu queixo que mastiga"), onde o texto recebido tem 朵 ("pender, mexer"), o Manuscrito de Xangai escreve 𢼸 (𡵂 com 攵, a mão que age):
+No [[Hex27L1]] (觀我朵頤), onde o texto recebido tem 朵 ("pender, mexer"), o Manuscrito de Xangai escreve 𢼸 (𡵂 com 攵, a mão que age):
 
 ![Manuscrito](/chinese/pict/𢼸-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: 𡌆 por 塗 (manuscrito de Xangai)
 ---
-No [[Hex38L6]] (見豕負塗, "vê um porco coberto de lama"), onde o texto recebido tem 塗 ("lama"), o Manuscrito de Xangai escreve 𡌆, 余 sobre 土 (terra), sem a água (氵):
+No [[Hex38L6]] (見豕負塗), onde o texto recebido tem 塗 ("lama"), o Manuscrito de Xangai escreve 𡌆, 余 sobre 土 (terra), sem a água (氵):
 
 ![Manuscrito](/chinese/pict/𡌆-sh-original.png)
 

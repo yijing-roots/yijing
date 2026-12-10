@@ -1,7 +1,7 @@
 ---
 title: 鼔 por 鼓 (manuscrito de Mawangdui)
 ---
-No [[Hex30L3]] (不鼓缶而歌, "não toca o jarro e canta") e no [[Hex61L3]] (或鼓或罷, "ora toca o tambor, ora para"), onde o texto recebido tem 鼓, o Manuscrito de Mawangdui escreve o tambor (壴) com 攴 à direita, a mão que segura a vara:
+No [[Hex30L3]] (不鼓缶而歌) e no [[Hex61L3]] (或鼓或罷), onde o texto recebido tem 鼓 ("tambor; tocar, bater"), o Manuscrito de Mawangdui escreve o tambor (壴) com 攴 à direita, a mão que segura a vara:
 
 ![Foto do Museu de Hunan](/chinese/pict/鼔-mw-hn.png)
 

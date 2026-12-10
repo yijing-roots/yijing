@@ -1,7 +1,7 @@
 ---
 title: 圠 por 泥 (manuscrito de Xangai)
 ---
-No [[Hex05L3]] (需于泥, "esperar na lama"), onde o texto recebido tem 泥 ("lama"), o Manuscrito de Xangai escreve 土 (a terra) ao lado de uma caixa aberta:
+No [[Hex05L3]] (需于泥), onde o texto recebido tem 泥 ("lama"), o Manuscrito de Xangai escreve 土 (a terra) ao lado de uma caixa aberta:
 
 ![Manuscrito](/chinese/pict/圠-sh-original.png)
 

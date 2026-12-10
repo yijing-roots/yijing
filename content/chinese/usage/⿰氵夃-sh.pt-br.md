@@ -29,7 +29,7 @@ No [[Hex08L1]] (有孚盈缶, no texto recebido: "há confiança, enche o jarro"
 
   ![Cópia à mão, tira 9](/chinese/pict/⿰氵夃-sh-duben-wbg.png) — [[Shangbo Duben III]] \[p.311 do livro, tira 9]
 
-* No [[Hex56L2]] (旅即次, "o viajante chega à hospedaria"), na tira 53, os editores e o [[Shangbo Duben III]] transcrevem 㳄 (氵 com 欠), mas os organizadores do [[Shangbo Jishi III]] dizem que pode ser este mesmo caractere. Na cópia à mão do [[Shangbo Duben III]], a parte direita não tem a forma de 欠 (uma pessoa de boca aberta), e sim um traço horizontal, um vertical e um traço cruzado, parecido com a parte direita da tira 9 (nossa comparação, 2026-12-08):
+* No [[Hex56L2]] (旅即次), na tira 53, os editores e o [[Shangbo Duben III]] transcrevem 㳄 (氵 com 欠), mas os organizadores do [[Shangbo Jishi III]] dizem que pode ser este mesmo caractere. Na cópia à mão do [[Shangbo Duben III]], a parte direita não tem a forma de 欠 (uma pessoa de boca aberta), e sim um traço horizontal, um vertical e um traço cruzado, parecido com a parte direita da tira 9 (nossa comparação, 2026-12-08):
 
   ![Cópia à mão, tira 53](/chinese/pict/⿰氵夃-sh-duben-2-wbg.png) — [[Shangbo Duben III]] \[p.295 do livro, tira 53]
 

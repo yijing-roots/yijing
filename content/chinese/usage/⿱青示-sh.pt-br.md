@@ -1,7 +1,7 @@
 ---
 title: ⿱青示 por 眚 (manuscrito de Xangai)
 ---
-No [[Hex06L2]], no [[Hex25]] (其匪正有眚, "se não for correto, haverá falta") e no [[Hex25L6]] (行有眚), onde o texto recebido tem 眚 ("falha, desgraça"), o Manuscrito de Xangai tem um caractere com 示 (o altar):
+No [[Hex06L2]], no [[Hex25]] (其匪正有眚) e no [[Hex25L6]] (行有眚), onde o texto recebido tem 眚 ("falha, desgraça"), o Manuscrito de Xangai tem um caractere com 示 (o altar):
 
 ![Manuscrito](/chinese/pict/⿱青示-sh-original.png)
 

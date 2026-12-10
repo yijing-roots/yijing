@@ -1,7 +1,7 @@
 ---
 title: 𦈼 por 垂 (manuscrito de Mawangdui)
 ---
-No [[Hex36L1]] (明夷于飛，垂其翼, "o faisão ferido voa, baixando as asas"), onde o texto recebido tem 垂 ("pender, baixar"), o Manuscrito de Mawangdui escreve um caractere com 垂 em cima e um elemento embaixo:
+No [[Hex36L1]] (明夷于飛，垂其翼), onde o texto recebido tem 垂 ("pender, baixar"), o Manuscrito de Mawangdui escreve um caractere com 垂 em cima e um elemento embaixo:
 
 ![Foto do Museu de Hunan](/chinese/pict/𦈼-mw-hn.png)
 

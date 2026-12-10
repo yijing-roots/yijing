@@ -1,7 +1,7 @@
 ---
 title: 𥎦 por 侯 (manuscrito de Xangai)
 ---
-No julgamento do [[Hex16]] (利建侯行師, "é favorável estabelecer senhores e mover o exército"), onde o texto recebido tem 侯 ("senhor feudal"), o Manuscrito de Xangai escreve 矢 (flecha) sob 厂:
+No julgamento do [[Hex16]] (利建侯行師), onde o texto recebido tem 侯 ("senhor feudal"), o Manuscrito de Xangai escreve 矢 (flecha) sob 厂:
 
 ![Manuscrito](/chinese/pict/𥎦-sh-original.png)
 

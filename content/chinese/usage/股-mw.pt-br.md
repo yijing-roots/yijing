@@ -1,7 +1,7 @@
 ---
 title: 股 (ou 服?) por 脢 (manuscrito de Mawangdui)
 ---
-No [[Hex31L5]] (咸其脢, "sente nas costas"), onde o texto recebido tem 脢 ("a carne das costas"), os editores do Manuscrito de Mawangdui leem 股 ("a coxa"):
+No [[Hex31L5]] (咸其脢), onde o texto recebido tem 脢 ("a carne das costas"), os editores do Manuscrito de Mawangdui leem 股 ("a coxa"):
 
 ![Foto do Museu de Hunan](/chinese/pict/股-mw-hn.png)
 

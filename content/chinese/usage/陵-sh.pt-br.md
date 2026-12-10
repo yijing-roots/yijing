@@ -1,7 +1,7 @@
 ---
 title: 陵 por 隨 (manuscrito de Xangai)
 ---
-No nome do [[Hex17]] (隨, "seguir"), no julgamento e no [[Hex17L3]] (隨有求得), onde o texto recebido tem 隨, o Manuscrito de Xangai escreve 阝 (o monte, a escada de terra) com 坴 e, embaixo, 又 (a mão):
+No nome do [[Hex17]] (隨), no julgamento e no [[Hex17L3]] (隨有求得), onde o texto recebido tem 隨, o Manuscrito de Xangai escreve 阝 (o monte, a escada de terra) com 坴 e, embaixo, 又 (a mão):
 
 ![Manuscrito](/chinese/pict/陵-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: ⿱巩女 por 鞏 (manuscrito de Xangai)
 ---
-No [[Hex49L1]] (鞏用黃牛之革, "amarra-se com o couro de um boi amarelo"), onde o texto recebido tem 鞏 ("amarrar firme com couro"), o Manuscrito de Xangai escreve um caractere com 巩 sobre 女 (mulher):
+No [[Hex49L1]] (鞏用黃牛之革), onde o texto recebido tem 鞏 ("amarrar firme com couro"), o Manuscrito de Xangai escreve um caractere com 巩 sobre 女 (mulher):
 
 ![Manuscrito](/chinese/pict/⿱巩女-sh-original.png)
 
@@ -41,4 +41,4 @@ Segundo o [[Shangbo Jishi III]], p.127 do livro (p.131 do PDF), sobre o [[Hex49L
 ## Interpretações
 * (Editores) Lido 鞏, pelo som de 巩.
 * ([[CUHK Lexis]], [[Shuowen Jiezi]]) 巩 desenha uma pessoa que segura algo com as mãos (丮), com 工 dando o som (veja as formas antigas acima).
-* *(Interpretação nossa, a verificar)* Com 女 embaixo, o desenho pode ser só uma variante pelo som; mas a mesma frase aparece no [[Hex33L2]] (執之用黃牛之革, "prende-o com o couro do boi amarelo"), e lá se trata de segurar alguém com firmeza. No hexagrama 革 ("couro; mudança"), a linha 1 é a de quem ainda está bem amarrado, antes da mudança.
+* *(Interpretação nossa, a verificar)* Com 女 embaixo, o desenho pode ser só uma variante pelo som; mas a mesma frase aparece no [[Hex33L2]] (執之用黃牛之革), e lá se trata de segurar alguém com firmeza. No hexagrama 革 ("couro; mudança"), a linha 1 é a de quem ainda está bem amarrado, antes da mudança.

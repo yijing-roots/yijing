@@ -1,7 +1,7 @@
 ---
 title: ⿱宀躳 por 躬 (manuscrito de Mawangdui)
 ---
-Em quatro linhas, onde o texto recebido tem 躬 ("o corpo, a si mesmo") ou 身 ("o corpo"), o Manuscrito de Mawangdui escreve um teto (宀) que cobre 身 (corpo) e um segundo componente (呂 ou 巳): no [[Hex52L4]] (艮其身), no [[Hex04L3]] (不有躬), no [[Hex59L3]] (渙其躬, "dispersa o seu próprio corpo") e no [[Hex51L6]] (震不于其躬).
+Em quatro linhas, onde o texto recebido tem 躬 ("o corpo, a si mesmo") ou 身 ("o corpo"), o Manuscrito de Mawangdui escreve um teto (宀) que cobre 身 (corpo) e um segundo componente (呂 ou 巳): no [[Hex52L4]] (艮其身), no [[Hex04L3]] (不有躬), no [[Hex59L3]] (渙其躬) e no [[Hex51L6]] (震不于其躬).
 
 * [[Hex52L4]]:
 

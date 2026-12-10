@@ -42,7 +42,7 @@ Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
     * Ossos oraculares (grupo 賓組, c. 1250-1190 AEC), 凡 (uma bacia vista de lado) com 攴 (a mão com um bastão): ![ossos oraculares](/chinese/pict/hist/般-525_1_0-wbg.png) — [[Zi Tools]] 525_1_0.
     * Bronze (dinastia Shang), já parecido com 舟 (o barco) e 殳: ![bronze](/chinese/pict/hist/般-1217_2_0-wbg.png) — [[Zi Tools]] 1217_2_0.
 * Segundo o [[CUHK Lexis]]:
-    * 半: nos bronzes das Primaveras e Outonos, 八 com 牛, "dividir o boi em duas metades"; 八 também dá o som. É a forma original de 判 ("cortar ao meio") (segue 何琳儀). Nos Reinos Combatentes, o 牛 às vezes é trocado por 斗 ou 升 (medidas de grão): "meio 斗, meio 升" (segue 張光裕, que vê nisso uma unidade de troca). **O [[CUHK Lexis]] nota que Mawangdui usa 半 por 磐 no [[Hex03L1]] (半遠 = 磐桓, "andar em círculos, hesitar").**
+    * 半: nos bronzes das Primaveras e Outonos, 八 com 牛, "dividir o boi em duas metades"; 八 também dá o som. É a forma original de 判 ("cortar ao meio") (segue 何琳儀). Nos Reinos Combatentes, o 牛 às vezes é trocado por 斗 ou 升 (medidas de grão): "meio 斗, meio 升" (segue 張光裕, que vê nisso uma unidade de troca). **O [[CUHK Lexis]] nota que Mawangdui usa 半 por 磐 no [[Hex03L1]] (半遠 = 磐桓).**
     * 般: nos ossos, 凡 (a bacia, origem de 槃 e 盤) com 攴; nos bronzes virou 舟 e 殳 (segue 郭沫若). Nos textos antigos, 般 também quer dizer "girar, andar em volta" (般旋, 般桓), e às vezes está no lugar de 班, "distribuir".
 
 ### Na literatura

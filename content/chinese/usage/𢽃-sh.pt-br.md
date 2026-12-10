@@ -1,7 +1,7 @@
 ---
 title: 𢽃 por 往 (manuscrito de Xangai)
 ---
-No [[Hex38L5]] (往何咎, "ir, que culpa haveria?"), o Manuscrito de Xangai escreve 往 com 攴 (a mão com bastão) em vez do caminho (彳 ou 辶):
+No [[Hex38L5]] (往何咎), o Manuscrito de Xangai escreve 往 ("ir") com 攴 (a mão com bastão) em vez do caminho (彳 ou 辶):
 
 ![Manuscrito](/chinese/pict/𢽃-sh-original.png)
 

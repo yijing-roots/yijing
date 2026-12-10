@@ -1,7 +1,7 @@
 ---
 title: 𡥹 por 闃 (manuscrito de Xangai)
 ---
-No [[Hex55L6]] (闃其無人, "silêncio, ninguém lá dentro"), onde o texto recebido tem 闃 ("silencioso, vazio"), o Manuscrito de Xangai escreve 享 (oferenda, templo) ao lado de 夬:
+No [[Hex55L6]] (闃其無人), onde o texto recebido tem 闃 ("silencioso, vazio"), o Manuscrito de Xangai escreve 享 (oferenda, templo) ao lado de 夬:
 
 ![Manuscrito](/chinese/pict/𡥹-sh-original.png)
 

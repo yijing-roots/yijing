@@ -1,7 +1,7 @@
 ---
 title: ⿱癶月 por 腓 (manuscrito de Xangai)
 ---
-No [[Hex31L2]] (咸其腓, "sentir na barriga da perna") e no [[Hex31L3]], onde o texto recebido tem 腓 ("a panturrilha") e 股 ("a coxa"), o Manuscrito de Xangai escreve 癶 (dois pés) sobre 月 (肉, carne, parte do corpo):
+No [[Hex31L2]] (咸其腓) e no [[Hex31L3]], onde o texto recebido tem 腓 ("a panturrilha") e 股 ("a coxa"), o Manuscrito de Xangai escreve 癶 (dois pés) sobre 月 (肉, carne, parte do corpo):
 
 ![Manuscrito](/chinese/pict/⿱癶月-sh-original.png)
 
@@ -49,4 +49,4 @@ Outras leituras:
 ## Interpretações
 * (廖名春, 季旭昇, 陳斯鵬, 徐寶貴, 李零) Variante de 腓, "a barriga da perna": 肉 (o corpo) com 發 dando o som.
 * (Editores) Provavelmente 腓, "a panturrilha"; ou 臀, ou 股.
-* *(Interpretação nossa, a verificar)* 癶 são dois pés, o passo; 月 marca uma parte do corpo. O desenho seria "a parte do corpo que faz andar", a perna. O [[Hex31]] (咸, "o sentir") sobe pelo corpo, linha a linha: o dedão do pé (拇), a perna, a coxa, as costas, até as bochechas e a língua; nos dois manuscritos, as duas linhas do meio usam a mesma palavra para a perna.
+* *(Interpretação nossa, a verificar)* 癶 são dois pés, o passo; 月 marca uma parte do corpo. O desenho seria "a parte do corpo que faz andar", a perna. O [[Hex31]] (咸) sobe pelo corpo, linha a linha: o dedão do pé (拇), a perna, a coxa, as costas, até as bochechas e a língua; nos dois manuscritos, as duas linhas do meio usam a mesma palavra para a perna.

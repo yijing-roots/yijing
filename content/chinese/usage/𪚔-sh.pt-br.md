@@ -1,7 +1,7 @@
 ---
 title: 𪚔 por 繘 (manuscrito de Xangai)
 ---
-No julgamento do [[Hex48]] (汔至亦未繘井, "quase chegando, ainda não desceu a corda no poço"), onde o texto recebido tem 繘 ("corda do balde do poço"), o Manuscrito de Xangai escreve um caractere com 龍 (dragão) em cima:
+No julgamento do [[Hex48]] (汔至亦未繘井), onde o texto recebido tem 繘 ("corda do balde do poço"), o Manuscrito de Xangai escreve um caractere com 龍 (dragão) em cima:
 
 ![Manuscrito](/chinese/pict/𪚔-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: ⿱丷犮 por 說 (manuscrito de Xangai)
 ---
-No [[Hex33L2]] (莫之勝說, "ninguém consegue soltá-lo"), onde o texto recebido tem 說 (aqui no sentido de 脫, "soltar"), o Manuscrito de Xangai tem um caractere ainda não identificado com segurança:
+No [[Hex33L2]] (莫之勝說), onde o texto recebido tem 說 (aqui no sentido de 脫, "soltar"), o Manuscrito de Xangai tem um caractere ainda não identificado com segurança:
 
 ![Manuscrito](/chinese/pict/⿱丷犮-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: 𢻹 por 比 (manuscrito de Xangai)
 ---
-No [[Hex08L4]] (外比之, "unir-se a ele de fora"), onde o texto recebido tem 比 ("juntar-se, aproximar-se"), o Manuscrito de Xangai escreve 比 com 攵 (a mão que age):
+No [[Hex08L4]] (外比之), onde o texto recebido tem 比 ("juntar-se, aproximar-se"), o Manuscrito de Xangai escreve 比 com 攵 (a mão que age):
 
 ![Manuscrito](/chinese/pict/𢻹-sh-original.png)
 

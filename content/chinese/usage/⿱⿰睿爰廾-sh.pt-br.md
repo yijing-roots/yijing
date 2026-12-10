@@ -1,7 +1,7 @@
 ---
 title: ⿱⿰睿爰廾 por 渙 (manuscrito de Xangai)
 ---
-No nome do [[Hex59]] (渙, "dispersar, dissolver"), o Manuscrito de Xangai escreve um caractere com 爰 à direita, uma parte parecida com 睿 à esquerda e 廾 (duas mãos) embaixo:
+No nome do [[Hex59]] (渙), o Manuscrito de Xangai escreve um caractere com 爰 à direita, uma parte parecida com 睿 à esquerda e 廾 (duas mãos) embaixo:
 
 ![Manuscrito](/chinese/pict/⿱⿰睿爰廾-sh-original.png)
 

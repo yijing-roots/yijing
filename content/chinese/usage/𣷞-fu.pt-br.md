@@ -1,7 +1,7 @@
 ---
 title: 𣷞 por 曳 (manuscrito de Fuyang)
 ---
-Em [[Hex38L3]] (見輿曳其牛, "vê a carroça puxada, o seu boi…"), o texto recebido escreve 曳 ("puxar, arrastar"). A tira 178 de Fuyang escreve 𣷞: 氵 ("água") com 枼. É o segundo caractere da tira (車𣷞其牛):
+Em [[Hex38L3]] (見輿曳其牛), o texto recebido escreve 曳 ("puxar, arrastar"). A tira 178 de Fuyang escreve 𣷞: 氵 ("água") com 枼. É o segundo caractere da tira (車𣷞其牛):
 
 ![Tira 178 de Fuyang, desenho e foto](/chinese/pict/𣷞-fu-context-wbg.png)
 

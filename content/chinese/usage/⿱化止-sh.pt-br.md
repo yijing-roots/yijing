@@ -1,7 +1,7 @@
 ---
 title: ⿱化止 por 過 (manuscrito de Xangai)
 ---
-No [[Hex62L6]] (弗遇過之, "não o encontra, passa além dele"), onde o texto recebido tem 過 ("passar, ultrapassar"), o Manuscrito de Xangai escreve 化 (transformar) sobre 止 (pé):
+No [[Hex62L6]] (弗遇過之), onde o texto recebido tem 過 ("passar, ultrapassar"), o Manuscrito de Xangai escreve 化 (transformar) sobre 止 (pé):
 
 ![Manuscrito](/chinese/pict/⿱化止-sh-original.png)
 

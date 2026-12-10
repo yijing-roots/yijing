@@ -1,7 +1,7 @@
 ---
 title: ⿺辶真 por 顛 (manuscrito de Xangai)
 ---
-No [[Hex27L2]] e no [[Hex27L4]] (顛頤, "virar o queixo, alimentar-se ao contrário"), onde o texto recebido tem 顛, o Manuscrito de Xangai escreve 真 dentro de 辶 (andar):
+No [[Hex27L2]] e no [[Hex27L4]] (顛頤), onde o texto recebido tem 顛, o Manuscrito de Xangai escreve 真 dentro de 辶 (andar):
 
 ![Manuscrito](/chinese/pict/⿺辶真-sh-original.png)
 
@@ -50,4 +50,4 @@ Segundo o [[Shangbo Jishi III]], p.80-82 e 86-87 do livro (p.84-86 e 90-91 do PD
 * (廖名春) 慎, "cuidar".
 * (Editores) 填頤, "encher a boca"; ou, como no texto recebido, 顛頤, "o queixo virado".
 * ([[CUHK Lexis]]) A parte de som de 真 (𠂈) já desenhava uma pessoa de cabeça para baixo, "cair": com 辶, o desenho junta a queda e o caminho.
-* *(Interpretação nossa, a verificar)* 顛 tem 頁 (cabeça): a cabeça de cabeça para baixo, cair. Com 辶, o manuscrito põe o movimento no lugar da cabeça: "andar atrás do alimento". O [[Hex27]] (頤, "a boca, o nutrir") pergunta de onde vem o alimento: buscar com as próprias pernas ou depender de outro.
+* *(Interpretação nossa, a verificar)* 顛 tem 頁 (cabeça): a cabeça de cabeça para baixo, cair. Com 辶, o manuscrito põe o movimento no lugar da cabeça: "andar atrás do alimento". O [[Hex27]] (頤) pergunta de onde vem o alimento: buscar com as próprias pernas ou depender de outro.

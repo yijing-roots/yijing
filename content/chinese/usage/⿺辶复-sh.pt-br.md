@@ -60,6 +60,6 @@ Segundo o [[Shangbo Jishi III]], nas linhas onde aparece ([[Hex06L4]], [[Hex24L5
 ## Interpretações
 * (Editores) É uma forma de 復.
 * 复 é tradicionalmente lido como um pé (夂) indo e voltando de um lugar (para o [[CUHK Lexis]], a casa escavada na terra com o pé que entra e sai); com 彳 ou 辶 a ideia de caminho fica explícita: "voltar pelo caminho".
-* *(Interpretação nossa, a verificar)* Com 辶, o desenho insiste no percurso feito para voltar. No [[Hex24L5]] (敦復, "retorno sincero"), um dos poucos trechos do [[Hex24]] que sobreviveram em Xangai, o retorno aparece assim, com o caminho desenhado.
+* *(Interpretação nossa, a verificar)* Com 辶, o desenho insiste no percurso feito para voltar. No [[Hex24L5]] (敦復), um dos poucos trechos do [[Hex24]] que sobreviveram em Xangai, o retorno aparece assim, com o caminho desenhado.
 
 No [[Hex06L4]], [[Unearthing the Changes]] usa U+EA74 (辶 com 幺 e 夂, a forma de [[𨒥-sh]]), e os editores imprimem ⿺辶复. Na foto (a segunda acima, conferida em 2026-12-08), há 彳 e, à direita, uma forma quadrada sobre 夂, como 复; não há as voltas de 幺 de [[𨒥-sh]]. A cópia à mão do [[Shangbo Duben III]] também tem 复. A forma é a dos editores.

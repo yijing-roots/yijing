@@ -1,7 +1,7 @@
 ---
 title: ⿰尢也 por 喪 (manuscrito de Xangai)
 ---
-No [[Hex56L3]] (喪其童僕, "perde o seu jovem servo"), onde o texto recebido tem 喪 ("perder; luto"), o Manuscrito de Xangai escreve um caractere com 尢 à esquerda e 也 à direita:
+No [[Hex56L3]] (喪其童僕), onde o texto recebido tem 喪 ("perder; luto"), o Manuscrito de Xangai escreve um caractere com 尢 à esquerda e 也 à direita:
 
 ![Manuscrito](/chinese/pict/⿰尢也-sh-original.png)
 

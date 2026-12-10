@@ -1,7 +1,7 @@
 ---
 title: ⿱吅各 por 假 (manuscrito de Xangai)
 ---
-No julgamento do [[Hex45]] (王假有廟, "o rei vai ao templo dos ancestrais"), onde o texto recebido tem 假 ("chegar"), o Manuscrito de Xangai escreve um caractere com 吅 (duas bocas) sobre 各:
+No julgamento do [[Hex45]] (王假有廟), onde o texto recebido tem 假 ("chegar"), o Manuscrito de Xangai escreve um caractere com 吅 (duas bocas) sobre 各:
 
 ![Manuscrito](/chinese/pict/⿱吅各-sh-original.png)
 

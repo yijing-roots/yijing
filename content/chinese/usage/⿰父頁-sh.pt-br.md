@@ -1,7 +1,7 @@
 ---
 title: ⿰父頁 por 輔 (manuscrito de Xangai)
 ---
-No [[Hex31L6]] (咸其輔頰舌, "sentir nas bochechas, nas maçãs do rosto e na língua"), onde o texto recebido tem 輔 ("o osso da bochecha, o maxilar"), o Manuscrito de Xangai escreve 父 ao lado de 頁 (cabeça):
+No [[Hex31L6]] (咸其輔頰舌), onde o texto recebido tem 輔 ("o osso da bochecha, o maxilar"), o Manuscrito de Xangai escreve 父 ao lado de 頁 (cabeça):
 
 ![Manuscrito](/chinese/pict/⿰父頁-sh-original.png)
 

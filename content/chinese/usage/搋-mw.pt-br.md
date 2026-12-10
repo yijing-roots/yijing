@@ -1,7 +1,7 @@
 ---
 title: 搋 por 褫 (manuscrito de Mawangdui)
 ---
-No [[Hex06L6]] (終朝三褫之, "antes do fim da manhã, é tirado três vezes"), onde o texto recebido tem 褫 ("despir, tirar a roupa ou o cinto"), o Manuscrito de Mawangdui escreve 扌 (a mão) ao lado de 虒:
+No [[Hex06L6]] (終朝三褫之), onde o texto recebido tem 褫 ("despir, tirar a roupa ou o cinto"), o Manuscrito de Mawangdui escreve 扌 (a mão) ao lado de 虒:
 
 ![Foto do Museu de Hunan](/chinese/pict/搋-mw-hn.png)
 
@@ -52,4 +52,4 @@ Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
 
 ## Interpretações
 * (張政烺, [[Jicheng III]]) 搋, emprestado por 褫 ("tirar").
-* *(Interpretação nossa)* A mão (扌) junto do animal (虒) pode desenhar a mão que arranca ou bate, o que combina com o sentido de 褫, "arrancar o cinto": 終朝三褫之, "três vezes, antes do fim da manhã, o cinto lhe é arrancado".
+* *(Interpretação nossa)* A mão (扌) junto do animal (虒) pode desenhar a mão que arranca ou bate, o que combina com o sentido de 褫, "arrancar o cinto".

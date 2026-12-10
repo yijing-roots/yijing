@@ -1,7 +1,7 @@
 ---
 title: ⿱丗止 por 渫 (manuscrito de Mawangdui)
 ---
-No [[Hex48L3]] (井渫不食, "o poço está limpo, mas ninguém bebe"), onde o texto recebido tem 渫 ("limpar, tirar o lodo"), o Manuscrito de Mawangdui escreve um caractere com 世 (ou 丗) sobre 止 (pé):
+No [[Hex48L3]] (井渫不食), onde o texto recebido tem 渫 ("limpar, tirar o lodo"), o Manuscrito de Mawangdui escreve um caractere com 世 (ou 丗) sobre 止 (pé):
 
 ![Foto do Museu de Hunan](/chinese/pict/⿱丗止-mw-hn.png)
 

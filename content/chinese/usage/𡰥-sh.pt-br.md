@@ -1,7 +1,7 @@
 ---
 title: 𡰥 por 夷 (manuscrito de Xangai)
 ---
-No [[Hex55L4]] (遇其夷主, "encontra o seu senhor igual"), onde o texto recebido e o Manuscrito de Mawangdui têm 夷, o Manuscrito de Xangai escreve 尸 com 二 dentro:
+No [[Hex55L4]] (遇其夷主), onde o texto recebido e o Manuscrito de Mawangdui têm 夷 ("plano, igual"; também os povos do leste), o Manuscrito de Xangai escreve 尸 com 二 dentro:
 
 ![Manuscrito](/chinese/pict/𡰥-sh-original.png)
 

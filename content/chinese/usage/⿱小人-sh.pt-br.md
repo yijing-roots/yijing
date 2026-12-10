@@ -1,7 +1,7 @@
 ---
 title: ⿱小人 por 小人 (manuscrito de Xangai, 合文)
 ---
-No [[Hex33L4]] (君子吉，小人否, "para o nobre, auspicioso; para o homem pequeno, não"), o Manuscrito de Xangai escreve 小人 ("o homem pequeno, o comum") como um só caractere, 小 sobre 人, seguido da marca ＝:
+No [[Hex33L4]] (君子吉，小人否), o Manuscrito de Xangai escreve 小人 ("o homem pequeno, o comum") como um só caractere, 小 sobre 人, seguido da marca ＝:
 
 ![Manuscrito](/chinese/pict/⿱小人-sh-original.png)
 
@@ -22,7 +22,7 @@ No [[Hex33L4]] (君子吉，小人否, "para o nobre, auspicioso; para o homem p
 * A mesma marca ＝ é usada nos manuscritos para repetir um caractere (重文); aqui ela indica a leitura dupla do bloco.
 * Mawangdui escreve 小人不 e o texto recebido 小人否.
 
-* Também no fim do [[Hex07L6]] (小人勿用, "o homem pequeno não deve ser empregado"), escrito ⿱小人＝勿用 ([[Shangbo III]], p.24 do PDF, tira 8).
+* Também no fim do [[Hex07L6]] (小人勿用), escrito ⿱小人＝勿用 ([[Shangbo III]], p.24 do PDF, tira 8).
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

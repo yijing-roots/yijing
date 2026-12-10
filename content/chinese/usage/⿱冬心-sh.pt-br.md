@@ -1,7 +1,7 @@
 ---
 title: ⿱冬心 por 終 (manuscrito de Xangai)
 ---
-No [[Hex15]] (君子有終, "o nobre tem um fim / leva até o fim"), onde o texto recebido tem 終 ("fim, até o fim"), o Manuscrito de Xangai escreve 冬 sobre 心 (o coração):
+No [[Hex15]] (君子有終), onde o texto recebido tem 終 ("fim, até o fim"), o Manuscrito de Xangai escreve 冬 sobre 心 (o coração):
 
 ![Manuscrito](/chinese/pict/⿱冬心-sh-original.png)
 

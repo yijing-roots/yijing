@@ -1,7 +1,7 @@
 ---
 title: 欽 por 含 (manuscrito de Xangai)
 ---
-No [[Hex44L5]] (含章, "guardar a beleza dentro"), onde o texto recebido tem 含 ("ter na boca, conter"), o Manuscrito de Xangai escreve um caractere que os editores imprimem como 欽:
+No [[Hex44L5]] (含章), onde o texto recebido tem 含 ("ter na boca, conter"), o Manuscrito de Xangai escreve um caractere que os editores imprimem como 欽:
 
 ![Manuscrito](/chinese/pict/欽-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: ⿱啇土 por 簪 (manuscrito de Xangai)
 ---
-No [[Hex16L4]] (勿疑，朋盍簪, "não duvides: os amigos se juntam"), onde o texto recebido tem 簪 (zān, "grampo de cabelo"; aqui lido como "juntar-se depressa"), o Manuscrito de Xangai escreve 啇 sobre 土 (a terra):
+No [[Hex16L4]] (勿疑，朋盍簪), onde o texto recebido tem 簪 (zān, "grampo de cabelo"; aqui lido como "juntar-se depressa"), o Manuscrito de Xangai escreve 啇 sobre 土 (a terra):
 
 ![Manuscrito](/chinese/pict/⿱啇土-sh-original.png)
 

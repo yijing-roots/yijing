@@ -1,7 +1,7 @@
 ---
 title: 𢍜 por 樽 (manuscrito de Mawangdui)
 ---
-No [[Hex29L4]] (樽酒簋貳, "um jarro de vinho, duas tigelas"), onde o texto recebido tem 樽 ("jarro de vinho"), o Manuscrito de Mawangdui escreve 𢍜: 酋 (jarro de vinho) sobre 廾 (duas mãos):
+No [[Hex29L4]] (樽酒簋貳), onde o texto recebido tem 樽 ("jarro de vinho"), o Manuscrito de Mawangdui escreve 𢍜: 酋 (jarro de vinho) sobre 廾 (duas mãos):
 
 ![Foto do Museu de Hunan](/chinese/pict/𢍜-mw-hn.png)
 

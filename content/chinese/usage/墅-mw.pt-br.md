@@ -27,7 +27,7 @@ O [[Jicheng III]] transcreve:
 [[Jicheng III]] \[p.28 do PDF]
 :::
 
-lendo-o como 野 (yě, campo aberto, terras selvagens fora da cidade), que é o caractere do texto recebido: 龍戰于野 — "dragões lutam no campo aberto".
+lendo-o como 野 (yě, campo aberto, terras selvagens fora da cidade), que é o caractere do texto recebido (龍戰于野).
 
 ## Fatos
 * Na foto do [[Hunan Museum]] (observação nossa): como na foto de [[Zhang Zhenglang]], o alto do caractere se perdeu; vê-se embaixo uma parte quadrada (田 ou 日) ao lado de 土, e acima dela um traço solto.
@@ -36,7 +36,7 @@ lendo-o como 野 (yě, campo aberto, terras selvagens fora da cidade), que é o 
     * 野: o campo: 里 (o povoado, 田 com 土) com 予 dando o som.
     * 土: a terra.
 * A transcrição em unicode de biroco normaliza para 野. Seguimos o [[Jicheng III]].
-* O mesmo 墅 aparece no julgamento do [[Hex13]] (同人于墅, "reunir-se com os outros no campo aberto"; [[Jicheng III]] p.18 do PDF; na seda, coluna 6上, o caractere está borrado de tinta). Ali o Manuscrito de Fuyang escreve 壄.
+* O mesmo 墅 aparece no julgamento do [[Hex13]] (同人于墅; [[Jicheng III]] p.18 do PDF; na seda, coluna 6上, o caractere está borrado de tinta). Ali o Manuscrito de Fuyang escreve 壄.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

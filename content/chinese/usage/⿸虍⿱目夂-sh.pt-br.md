@@ -1,7 +1,7 @@
 ---
 title: ⿸虍⿱目夂 por 且 (manuscrito de Xangai)
 ---
-No [[Hex40L3]] (負且乘，致寇至, "carregando às costas e montado num carro, atrai os ladrões") e no [[Hex38L3]] (其人天且劓), onde o texto recebido tem 且, o Manuscrito de Xangai tem um caractere da família de 虘 (虍, o tigre, em cima):
+No [[Hex40L3]] (負且乘，致寇至) e no [[Hex38L3]] (其人天且劓), onde o texto recebido tem 且 ("e, ao mesmo tempo"), o Manuscrito de Xangai tem um caractere da família de 虘 (虍, o tigre, em cima):
 
 ![Manuscrito](/chinese/pict/⿸虍⿱目夂-sh-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: 𡠦 por 執 (manuscrito de Xangai)
 ---
-No [[Hex31L3]] (執其隨, "segura o que segue"), onde o texto recebido tem 執 ("segurar"), o Manuscrito de Xangai escreve 𡠦, 埶 sobre 女 (mulher):
+No [[Hex31L3]] (執其隨), onde o texto recebido tem 執 ("segurar"), o Manuscrito de Xangai escreve 𡠦, 埶 sobre 女 (mulher):
 
 ![Manuscrito](/chinese/pict/𡠦-sh-original.png)
 
@@ -28,7 +28,7 @@ No [[Hex31L3]] (執其隨, "segura o que segue"), onde o texto recebido tem 執 
 * 𡠦 existe no Unicode (U+21826, ⿱埶女), mas nenhuma das fontes que usamos o desenha.
 * 埶 desenha uma pessoa ajoelhada plantando uma muda (é a forma antiga de 藝, "cultivar"); é também o componente de 勢 e de 熱.
 * Mawangdui e o texto recebido têm 執 ("segurar"), que tem forma parecida com 埶.
-* Também no [[Hex07L5]] (利執言, "é favorável capturar"), escrito 利𡠦言 ([[Shangbo III]], p.24 do PDF, tira 8; a segunda foto acima). Ali, à esquerda há a pilha de 坴 e, à direita, a mão de 丮; embaixo, à direita, um cruzamento de traços (乂) que pode ser o 女 ou as pernas da pessoa ajoelhada de 丮 (observação nossa).
+* Também no [[Hex07L5]] (利執言), escrito 利𡠦言 ([[Shangbo III]], p.24 do PDF, tira 8; a segunda foto acima). Ali, à esquerda há a pilha de 坴 e, à direita, a mão de 丮; embaixo, à direita, um cruzamento de traços (乂) que pode ser o 女 ou as pernas da pessoa ajoelhada de 丮 (observação nossa).
 
 * O [[Shangbo Duben III]] transcreve aqui (no [[Hex07L5]]) 執, e não 𡠦. A cópia à mão (摹字, de 季旭昇) tem 坴 à esquerda e, à direita, 丮 com o cruzamento embaixo, sem um 女 separado:
 
@@ -53,4 +53,4 @@ Segundo o [[Shangbo Jishi III]], p.87-88 do livro (p.91-92 do PDF), sobre o [[He
 * (Editores) Lido 勢.
 * (Mawangdui, texto recebido) 執, "segurar, agarrar".
 * ([[CUHK Lexis]]) O 女 embaixo de 埶 e de 執 é, nos bronzes, um pé (止) deformado: 𡠦 pode ser só uma forma de 埶 com esse pé. Isso enfraquece a leitura abaixo.
-* *(Interpretação nossa, a verificar)* Com 女 embaixo, o desenho pode ser lido como alguém que cuida, que cultiva (埶) junto a uma mulher. O [[Hex31]] é o hexagrama do namoro e do casamento (取女吉, "tomar uma esposa é auspicioso"): "segurar o que segue" ganharia aqui o sentido de cultivar a relação, e não só de agarrar.
+* *(Interpretação nossa, a verificar)* Com 女 embaixo, o desenho pode ser lido como alguém que cuida, que cultiva (埶) junto a uma mulher. O [[Hex31]] é o hexagrama do namoro e do casamento (取女吉, com 取女, "tomar esposa"): 執 ("segurar") ganharia aqui o sentido de cultivar a relação, e não só de agarrar.

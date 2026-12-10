@@ -1,7 +1,7 @@
 ---
 title: 薠 por 沛 (manuscrito de Mawangdui)
 ---
-No [[Hex55L3]] (豐其沛, "abundante o seu 沛"), onde o texto recebido tem 沛, o Manuscrito de Mawangdui escreve 薠, uma planta (艹 sobre 煩):
+No [[Hex55L3]] (豐其沛), onde o texto recebido tem 沛, o Manuscrito de Mawangdui escreve 薠, uma planta (艹 sobre 煩):
 
 ![Foto do Museu de Hunan](/chinese/pict/薠-mw-hn.png)
 

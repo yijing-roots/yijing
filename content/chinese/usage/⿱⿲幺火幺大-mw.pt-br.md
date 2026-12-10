@@ -1,7 +1,7 @@
 ---
 title: ⿱⿲幺火幺大 por 嗃 (manuscrito de Mawangdui)
 ---
-No [[Hex37L3]] (家人嗃嗃, "na família, gritos severos"), onde o texto recebido tem 嗃嗃, o Manuscrito de Mawangdui escreve um caractere com 火 (fogo) entre dois 幺 (fios), sobre 大, seguido da marca de repetição ＝:
+No [[Hex37L3]] (家人嗃嗃), onde o texto recebido tem 嗃嗃 ("gritos severos"), o Manuscrito de Mawangdui escreve um caractere com 火 (fogo) entre dois 幺 (fios), sobre 大, seguido da marca de repetição ＝:
 
 ![Foto do Museu de Hunan](/chinese/pict/⿱⿲幺火幺大-mw-hn.png)
 
@@ -51,6 +51,6 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Zhang Zhenglang) Uma forma de 爍 ("queimar"), usada por 嗃 pelo som.
 * (鄭玄, via 《釋文》) 嗃嗃: "sofrer com o calor".
 * *(Interpretação nossa, a verificar)* Se a forma impressa é um 爍 abreviado, o 火 de 爍 subiu para o lugar do 白 de 樂, entre os fios, e o 木 de baixo virou 大.
-* *(Interpretação nossa, a verificar)* O desenho tem o fogo no centro, entre fios (幺), sobre uma pessoa (大): alguém sob um calor que aperta. A linha do [[Hex37]] (家人, "a família") opõe dois climas da casa: o calor severo (嗃嗃), em que "há arrependimento, perigo, mas é auspicioso", e as risadas (嘻嘻) de mulheres e crianças, que terminam mal.
+* *(Interpretação nossa, a verificar)* O desenho tem o fogo no centro, entre fios (幺), sobre uma pessoa (大): alguém sob um calor que aperta. A linha do [[Hex37]] (家人) opõe dois climas da casa: o calor severo (嗃嗃), em que "há arrependimento, perigo, mas é auspicioso", e as risadas (嘻嘻) de mulheres e crianças, que terminam mal.
 * (侯乃峰, [[Hou Naifeng 2009]]) O caractere é 爍 ("brilhar, queimar"), com 火, usado por 嗃 pelo som; o fogo combinaria com o "calor amargo" de 鄭玄.
 * (趙建偉, [[Zhao Jianwei 2000]]) 嗃嗃 e o caractere da seda = 嗷嗷 (ou 勞勞): a casa aflita e preocupada, que passa pelo perigo e chega ao bom fim.

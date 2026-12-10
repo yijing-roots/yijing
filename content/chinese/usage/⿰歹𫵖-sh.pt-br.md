@@ -1,7 +1,7 @@
 ---
 title: ⿰歹𫵖 por 尸 (manuscrito de Xangai)
 ---
-No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸, "o exército talvez carregue cadáveres"), onde o texto recebido tem 尸 ("cadáver"), o Manuscrito de Xangai escreve 歹 (osso, morte) ao lado de 𫵖 (尸 sobre 示):
+No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸), onde o texto recebido tem 尸 ("cadáver"), o Manuscrito de Xangai escreve 歹 (osso, morte) ao lado de 𫵖 (尸 sobre 示):
 
 ![Manuscrito](/chinese/pict/⿰歹𫵖-sh-original.png)
 

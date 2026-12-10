@@ -1,7 +1,7 @@
 ---
 title: ⿵門夢 por 婚 (manuscrito de Mawangdui)
 ---
-No [[Hex38L6]] (匪寇婚媾, "não são ladrões, é um casamento"), onde o texto recebido tem 婚 ("casamento"), o Manuscrito de Mawangdui escreve um caractere com 門 (porta) por fora e 夢 (sonho) por dentro:
+No [[Hex38L6]] (匪寇婚媾), onde o texto recebido tem 婚 ("casamento"), o Manuscrito de Mawangdui escreve um caractere com 門 (porta) por fora e 夢 (sonho) por dentro:
 
 ![Foto do Museu de Hunan](/chinese/pict/⿵門夢-mw-hn.png)
 

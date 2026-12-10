@@ -1,7 +1,7 @@
 ---
 title: ⿰⿱夂心頁 por 羞 (manuscrito de Xangai)
 ---
-No [[Hex32L3]] (或承之羞, "talvez receba a vergonha"), o Manuscrito de Xangai escreve 羞 com um caractere que tem 頁 (cabeça), 心 (coração) e 夂 (pé), como 憂 ("preocupação"):
+No [[Hex32L3]] (或承之羞), o Manuscrito de Xangai escreve 羞 ("vergonha") com um caractere que tem 頁 (cabeça), 心 (coração) e 夂 (pé), como 憂 ("preocupação"):
 
 ![Manuscrito](/chinese/pict/⿰⿱夂心頁-sh-original.png)
 

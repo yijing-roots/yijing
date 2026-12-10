@@ -1,7 +1,7 @@
 ---
 title: 𰻔 por 失 (manuscrito de Xangai)
 ---
-No [[Hex17L2]] (係小子，失丈夫, "prende-se ao menino, perde o homem feito") e no [[Hex17L3]] (係丈夫，失小子), onde o texto recebido tem 失 ("perder"), o Manuscrito de Xangai escreve 辶 (andar) com 方 e, sob o alto da bandeira, 羊 (o carneiro). O mesmo caractere está no [[Hex08L5]] (王三驅失前禽):
+No [[Hex17L2]] (係小子，失丈夫) e no [[Hex17L3]] (係丈夫，失小子), onde o texto recebido tem 失 ("perder"), o Manuscrito de Xangai escreve 辶 (andar) com 方 e, sob o alto da bandeira, 羊 (o carneiro). O mesmo caractere está no [[Hex08L5]] (王三驅失前禽):
 
 ![Manuscrito](/chinese/pict/𰻔-sh-original.png)
 

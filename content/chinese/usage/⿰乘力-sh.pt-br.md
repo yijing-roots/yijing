@@ -1,7 +1,7 @@
 ---
 title: ⿰乘力 por 勝 (manuscrito de Xangai)
 ---
-No [[Hex33L2]] (莫之勝說, "ninguém consegue soltá-lo"), o Manuscrito de Xangai escreve 勝 ("conseguir, vencer") com 乘 e 力 (força):
+No [[Hex33L2]] (莫之勝說), o Manuscrito de Xangai escreve 勝 ("conseguir, vencer") com 乘 e 力 (força):
 
 ![Manuscrito](/chinese/pict/⿰乘力-sh-original.png)
 
@@ -34,7 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos ossos, 望乘 é o nome de um general de 武丁 (合集 171).
 
 ### Na literatura
-Segundo o [[Shangbo Jishi III]], p.93-95 do livro (p.97-99 do PDF): os editores leem 勝 ("vencer, conseguir"): 莫之勝說, "ninguém consegue soltar". Os organizadores remetem a uma forma igual no 從政 (Xangai vol. 2, 乙 3), que pode ser transcrita ⿰乘力, ou, seguindo 李守奎, 曲冰 e 孫偉龍 (2007-12), com os componentes um sobre o outro.
+Segundo o [[Shangbo Jishi III]], p.93-95 do livro (p.97-99 do PDF): os editores leem 勝 ("vencer, conseguir"). Os organizadores remetem a uma forma igual no 從政 (Xangai vol. 2, 乙 3), que pode ser transcrita ⿰乘力, ou, seguindo 李守奎, 曲冰 e 孫偉龍 (2007-12), com os componentes um sobre o outro.
 
 ## Interpretações
 * (Editores) É 勝, com 乘 dando o som.

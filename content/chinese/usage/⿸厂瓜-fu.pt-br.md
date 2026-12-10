@@ -43,4 +43,4 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 ## Interpretações
 * A forma de Fuyang se parece muito com a de Chu (包山): um abrigo (厂) e, dentro, o sol com pernas. O que o editor imprime como 瓜 pode ser esse sol com pernas, desenhado de modo mais solto pelo copista de Fuyang. Seria então uma forma do próprio 昃, e não outra palavra (interpretação nossa, a conferir numa foto melhor).
 * O desenho mais antigo (ossos oraculares) mostra uma pessoa inclinada ao lado do sol: a sombra que se alonga e se inclina à tarde. Nas formas mais tardias, a pessoa inclinada é que fica sob o "abrigo" ou a "encosta": é a pessoa que se deita, ou o sol que desce atrás da encosta (interpretação nossa).
-* Se o 瓜 for mesmo uma cabaça, ela lembraria o 缶 (o pote de barro) do mesmo verso, 不鼓缶而歌, "sem bater no pote, cantar"; mas nada na forma obriga a essa leitura (interpretação nossa, pouco provável).
+* Se o 瓜 for mesmo uma cabaça, ela lembraria o 缶 (o pote de barro) do mesmo verso, 不鼓缶而歌; mas nada na forma obriga a essa leitura (interpretação nossa, pouco provável).

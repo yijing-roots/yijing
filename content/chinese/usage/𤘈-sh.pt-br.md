@@ -1,7 +1,7 @@
 ---
 title: 𤘈 por 牙 (manuscrito de Xangai)
 ---
-No [[Hex26L5]] (豶豕之牙, "o dente do porco castrado"), o Manuscrito de Xangai escreve 牙 ("dente, presa") como 𤘈, com um elemento embaixo:
+No [[Hex26L5]] (豶豕之牙), o Manuscrito de Xangai escreve 牙 ("dente, presa") como 𤘈, com um elemento embaixo:
 
 ![Manuscrito](/chinese/pict/𤘈-sh-original.png)
 

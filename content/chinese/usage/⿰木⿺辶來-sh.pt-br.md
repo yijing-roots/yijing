@@ -1,7 +1,7 @@
 ---
 title: ⿰木⿺辶來 por 來 (manuscrito de Xangai)
 ---
-No [[Hex39L5]] (大蹇朋來, "grande dificuldade; os amigos vêm"), o Manuscrito de Xangai escreve 來 ("vir") com 木 (árvore) ao lado e 辶 (andar) em volta:
+No [[Hex39L5]] (大蹇朋來), o Manuscrito de Xangai escreve 來 ("vir") com 木 (árvore) ao lado e 辶 (andar) em volta:
 
 ![Manuscrito](/chinese/pict/⿰木⿺辶來-sh-original.png)
 

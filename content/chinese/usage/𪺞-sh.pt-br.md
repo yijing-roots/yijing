@@ -1,7 +1,7 @@
 ---
 title: 𪺞 por 臧 (manuscrito de Xangai)
 ---
-No [[Hex07L1]] (師出以律，否臧凶, "o exército sai em ordem; sem disciplina, desgraça"), onde o texto recebido tem 臧 ("bom; guardar"), o Manuscrito de Xangai escreve 爿 ao lado de 言 (palavra):
+No [[Hex07L1]] (師出以律，否臧凶), onde o texto recebido tem 臧 ("bom; guardar"), o Manuscrito de Xangai escreve 爿 ao lado de 言 (palavra):
 
 ![Manuscrito](/chinese/pict/𪺞-sh-original.png)
 

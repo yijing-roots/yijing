@@ -1,7 +1,7 @@
 ---
 title: 𨒥 por 後 (manuscrito de Xangai)
 ---
-No [[Hex08]] (後夫凶, "quem vem por último: infortúnio") e no [[Hex18]] (後甲三日, "três dias depois do dia 甲"), onde o texto recebido tem 後 ("depois, atrás"), o Manuscrito de Xangai escreve 後 com 辵 (o caminho e o pé) no lugar de 彳 (o caminho):
+No [[Hex08]] (後夫凶) e no [[Hex18]] (後甲三日), onde o texto recebido tem 後 ("depois, atrás"), o Manuscrito de Xangai escreve 後 com 辵 (o caminho e o pé) no lugar de 彳 (o caminho):
 
 ![Manuscrito](/chinese/pict/𨒥-sh-original.png)
 

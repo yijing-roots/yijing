@@ -1,7 +1,7 @@
 ---
 title: 𪴿 por 輿 (manuscrito de Xangai)
 ---
-No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸, "o exército talvez carregue cadáveres"), onde o texto recebido tem 輿 ("carro; carregar"), o Manuscrito de Xangai escreve 與 sobre 止 (pé):
+No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸), onde o texto recebido tem 輿 ("carro; carregar"), o Manuscrito de Xangai escreve 與 sobre 止 (pé):
 
 ![Manuscrito](/chinese/pict/𪴿-sh-original.png)
 

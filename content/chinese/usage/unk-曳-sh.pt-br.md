@@ -1,7 +1,7 @@
 ---
 title: caractere não identificado por 曳 (manuscrito de Xangai)
 ---
-No [[Hex64L2]] (曳其輪, "puxa as suas rodas"), onde o texto recebido tem 曳 ("arrastar, puxar"), o Manuscrito de Xangai tem um caractere ainda não identificado:
+No [[Hex64L2]] (曳其輪), onde o texto recebido tem 曳 ("arrastar, puxar"), o Manuscrito de Xangai tem um caractere ainda não identificado:
 
 ![Manuscrito](/chinese/pict/unk-曳-sh-original.png)
 

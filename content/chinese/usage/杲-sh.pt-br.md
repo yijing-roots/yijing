@@ -1,7 +1,7 @@
 ---
 title: 杲 por 冥 (manuscrito de Xangai)
 ---
-No [[Hex16L6]] (冥豫成, "a alegria escura se completa"), onde o texto recebido tem 冥 ("escuro"), o Manuscrito de Xangai escreve 木 (a árvore) com um disco em cima, metade claro e metade preto:
+No [[Hex16L6]] (冥豫成), onde o texto recebido tem 冥 ("escuro"), o Manuscrito de Xangai escreve 木 (a árvore) com um disco em cima, metade claro e metade preto:
 
 ![Manuscrito](/chinese/pict/杲-sh-original.png)
 
