@@ -386,7 +386,10 @@ Things learned while working that are not obvious from the files:
 * Line pages show the hexagram drawn with html bars (`nav::line_figure`, css `.hexfig`), sized to match the font glyph of the hexagram page. Yang/yin comes from the label of each line's `re` text (九 / 六), so a line page whose `re` does not start with its label (初九, 六二…) makes the figure disappear for the whole hexagram. Checked 2026-12-09: all 64 are distinct.
 * Headless Firefox screenshots: the profile cached old html, so new elements were missing from the shots. `user.js` in the screenshot profile now turns the cache off.
 * maud: `span.a class=(x)` writes two `class` attributes (the browser uses only the first). Write `span class=(format!("a {}", x))` instead.
-* Generator bug, for later (the user noticed, 2026-12-07): the characters 𢷺 and 𫅪 are not shown as their `inline_img` in the html, although their pages (`𢷺-mw.md`, `𫅪-mw.md`) define it.
+* Rare characters as svg (2026-12-10): `srcmat/tools/compose_ids.py IDS OUT.svg [r=0.4] [in=x0,y0,x1,y1]` composes a character from its IDS with glyphs of the site font, on the font's em box (viewBox `0 -880 1000 1000`), so the svg sits on the line like a font character (CSS `img.inline-img[src$=".svg"]`: height 1em, `vertical-align: -0.12em`, `filter: invert(80%)` for the text colour). Parts missing from the font are expanded through its `EXPAND` table. 80 -mw/-sh usage pages now use such an svg (`content/chinese/pict/<page>-wbg.svg`); their png crops stay on the pages. Compare every new svg with the editors' print before using it: ⿺走耳-mw, ⿰尢也-sh, 杲-sh (the photo differs from the print), 巂-mw, 𪊬-sh, 𢼸-sh (𡵂 not in the font), ⿰糸𠄨-sh (𠄨 not in the font) were left as png, and so were the -fu pages, `custom/` (Shaughnessy's PUA) and the `pict/unk-char-*` pages.
+* Copy and paste of rare characters: an image that stands for a character is followed by a `span.hidden-text` with the character (or the IDS of the page name: `DB::copy_text`), transparent and laid over the image, so selecting and copying a line gives complete Chinese text.
+* Taps on phones (`script.js`, `interceptsTap`): a tap on a Chinese character, an IDS mark, ※, "?" or any element whose tooltip is not a link shows the tooltip in the bottom bar (with » to the character's page); every other link (navigation, source names, lines of the figure) opens directly. Tested with a copy of the page with `isTouchDevice = true` and synthetic `touchend` events.
+* (Fixed by 2026-12-10: 𢷺 and 𫅪 are shown as their `inline_img`.)
 
 ## Open tasks (summary, 2026-12-09)
 A short list of what is not done yet, with pointers to the details elsewhere in this file. Keep it current.
@@ -401,7 +404,6 @@ A short list of what is not done yet, with pointers to the details elsewhere in 
 * The full read of the Shanghai books (集釋, 讀本, 考釋) phrase by phrase, and the character-by-character pass (see Milestones).
 * Pages for the image-only characters used only in Shaughnessy's text and in tsi/wj/ma (see Milestones).
 * 元亨利貞: the user's own view is not written yet (the user asked to wait).
-* Generator bug: 𢷺 and 𫅪 not shown as their `inline_img`.
 * The "To check when translating" items, and the translations themselves.
 
 ## To check on the printed books

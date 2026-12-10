@@ -523,6 +523,22 @@ a.zh-img:hover img.inline-img {
   opacity: 1;
 }
 
+/* a character composed as svg from the font (black on transparent, drawn on the font's em box): exactly one
+ * character high, on the baseline, in the colour of the text */
+img.inline-img[src$=".svg"] {
+  height: 1em;
+  vertical-align: -0.12em;
+  margin-inline: 0;
+  filter: invert(80%);
+  mix-blend-mode: normal;
+  opacity: 1;
+}
+
+/* an image standing for a character outside a .zh-elt: holds the hidden text (for copy and paste) */
+.zh-glyph {
+  position: relative;
+}
+
 img[src*="-wbg"] {
   filter: invert(96%);
 }

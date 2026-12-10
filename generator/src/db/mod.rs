@@ -78,6 +78,31 @@ impl DB
     None
   }
 
+  /**
+   * the text to copy for a page drawn as an image: its name without the manuscript suffix
+   * (𢷺-mw → 𢷺, ⿰扌賣-mw → ⿰扌賣), when that name is only Chinese characters or IDS
+   */
+  pub fn copy_text(page: &BasePage) -> Option<String>
+  {
+    let stem = page.path.last()?.trim_end_matches(".md");
+    let stem = stem.split('.').next().unwrap_or(stem);
+    let name = match stem.rsplit_once('-') {
+      Some((n, suf)) if USAGE_SUFFIXES.contains(&suf) => n,
+      _ => stem,
+    };
+    if name.is_empty() || name.chars().any(|c| c.is_ascii()) { return None; }
+    Some(name.to_owned())
+  }
+
+  /** an image standing for a character, with its text hidden over it (for copy and paste) */
+  pub fn glyph_html(img: &str, copy: Option<&str>) -> String
+  {
+    match copy {
+      Some(t) => format!("<img class=\"inline-img\" src=\"{}\" alt=\"\" /><span class=\"hidden-text\">{}</span>", esc(img), esc(t)),
+      None => format!("<img class=\"inline-img\" src=\"{}\" alt=\"\" />", esc(img)),
+    }
+  }
+
   /** text as html, with the characters the font lacks drawn as their image (when we have one) */
   pub fn text_with_glyphs(&self, text: &str, chars: &mut HashSet<char>) -> String
   {
@@ -88,7 +113,8 @@ impl DB
       {
         if let Some((img, _)) = self.glyph_image(c)
         {
-          out.push_str(&format!("<img class=\"inline-img\" src=\"{}\" alt=\"{}\" />", esc(img), c));
+          // the hidden text lies over the image, so selecting and copying the line gives the character
+          out.push_str(&format!("<span class=\"zh-glyph\"><img class=\"inline-img\" src=\"{}\" alt=\"\" /><span class=\"hidden-text\">{}</span></span>", esc(img), c));
           continue;
         }
       }

@@ -2,5 +2,5 @@
 title:
   en: ⿲彳帀亍 for 衛 (mawangdui manuscript)
 pinyin: wèi
-inline_img: "/chinese/pict/⿲彳帀亍-mw-transcr-wbg.png"
+inline_img: "/chinese/pict/⿲彳帀亍-mw-wbg.svg"
 ---

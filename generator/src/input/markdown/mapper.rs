@@ -2,7 +2,7 @@ use std::{collections::{HashSet, VecDeque}, ops::Range};
 use maud::{PreEscaped, html};
 use pulldown_cmark::{CowStr, Event, LinkType, OffsetIter, Tag, TagEnd};
 
-use crate::{db::PageOrRef, error, input::markdown::{Transformer, document::Document, ext::{MarkdownExt, MarkdownExtIter}}, utils::absolute_adress_of_page};
+use crate::{db::{PageOrRef, DB}, error, input::markdown::{Transformer, document::Document, ext::{MarkdownExt, MarkdownExtIter}}, utils::absolute_adress_of_page};
 
 /** escapes a value for an html attribute */
 fn attr(s: &str) -> String
@@ -388,7 +388,7 @@ impl<'a> MarkdownMapper<'a>
           {
             if let Some(img) = &page.inline_img
             {
-              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img\" data-tooltip=\"{}\"><img class=\"inline-img\" src=\"{}\" alt=\"\" /></span>", attr(&title), img).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img\" data-tooltip=\"{}\">{}</span>", attr(&title), DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
             } else if let Some(text) = &page.inline_text {
               self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt\" data-tooltip=\"{}\">", attr(&title)).into()));
               self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
@@ -412,7 +412,7 @@ impl<'a> MarkdownMapper<'a>
           if let Some(img) = &page.inline_img
           {
             // a character drawn as an image: same tooltip and colour as the other characters
-            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt zh-img\" data-tooltip=\"{}\" href=\"{}\"><img class=\"inline-img\" src=\"{}\" alt=\"\" />", attr(&title), dest_url, img).into()));
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt zh-img\" data-tooltip=\"{}\" href=\"{}\">{}", attr(&title), dest_url, DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
             self.consume_until_tag(TagEnd::Link, true);
           } else if let Some(text) = &page.inline_text {
             self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt\" data-tooltip=\"{}\" href=\"{}\">", attr(&title), dest_url).into()));

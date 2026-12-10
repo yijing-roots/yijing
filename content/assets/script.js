@@ -104,11 +104,26 @@ if (isTouchDevice)
   captionLink = caption.appendChild(a);
 }
 
+/*
+ * On a phone, a tap on something whose tooltip is the point (a glossed character, ※, an IDS mark, a label
+ * with an explanation) shows the tooltip in the bar at the bottom. A Chinese character with a page shows its
+ * tooltip too, with » to open the page (the tooltip says what the character is, which is what one wants
+ * while reading). Every other link (navigation, sources, lines of the figure…) simply opens on tap.
+ */
+function interceptsTap(ev)
+{
+  const a = ev.target.closest('a');
+  const tooltip = tipTarget(ev.target);
+  if (!tooltip) return false;
+  if (!a || !a.href) return true;
+  return !!ev.target.closest('.zh-elt');
+}
+
 function handleTooltip(ev)
 {
   const a = ev.target.closest('a');
   const tooltip = tipTarget(ev.target);
-  if (isTouchDevice && ev.type === 'touchend' && !ev.target.closest('.link-data') && ((a && a.href) || tooltip))
+  if (isTouchDevice && ev.type === 'touchend' && !ev.target.closest('.link-data') && interceptsTap(ev))
   {
     // prevent the a click on the first time
     ev.preventDefault();
@@ -164,7 +179,7 @@ function handleZhHover(ev)
   const isExpanded = el.classList.contains('zh-selected');
   if (!isExpanded)
   {
-    if (isTouchDevice && ev.type === 'touchend' && (el.href || el.dataset.tooltip))
+    if (isTouchDevice && ev.type === 'touchend' && el.dataset.tooltip)
     {
       handleTooltip(ev);
     } else if (caption && !ev.target.closest('.link-data')) {
