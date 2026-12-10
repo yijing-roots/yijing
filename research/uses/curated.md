@@ -866,3 +866,19 @@ d: {雷震之聲，可以鼓鐘寫也 @淮 本經訓}: "o som do trovão pode se
 ## 艮
 b: {遇艮之八 @左 襄公 9}: na consulta de 穆姜, que o adivinho leu como [[Hex17]] (隨).
 d: {《易》曰：「艮其限，列其 @外傳 卷第2}: o [[Hex52L3]] citado depois de uma fala de 孔子 sobre como conter (educar) os desejos da boca, do coração, dos olhos e dos ouvidos: 艮 lido como "parar, conter".
+
+## 漸
+a: {漸漸之石，維其高矣 @詩 小雅 漸漸之石}: "as rochas escarpadas (漸漸), como são altas!".
+b: {淇水湯湯，漸車帷裳 @詩 國風 氓}: "o rio 淇 corre cheio, molha (漸) as cortinas da carroça" (a moça que volta para casa).
+c: {聽戒朕言，漸之於乃心 @書 傅說之命中}: o rei 武丁 ao ministro: "ouve as minhas palavras e deixa-as penetrar (漸) no teu coração".
+d: {不愛民之漸，乃至於死亡 @繁露 卷6}: "o (pouco a pouco) de não amar o povo chega até à morte".
+
+## 妹
+a: {大邦有子，俔天之妹 @詩 大雅 大明}: sobre a noiva do rei 文: "o grande país tem uma filha, como a irmã mais nova do céu".
+b: {齊侯之子，衛侯之妻，東宮之妹 @詩 國風 碩人}: "filha do senhor de 齊, esposa do senhor de 衛, irmã mais nova do herdeiro".
+c: {內行則姑姊妹之不嫁者七人 @荀 仲尼篇}: "em casa, (o duque 桓 de 齊) tinha sete tias e irmãs que não casou".
+
+## 豐
+a: {綏萬邦，婁豐年 @詩 周頌 桓}: "pacifica os dez mil países, dá muitos anos de colheita farta (豐年)".
+c: {豐年大禾，臧獲不能惡也 @韓 喻老}: "no ano farto, o grão é grande: nem os servos conseguem estragá-lo".
+d: {豐年歲登，則儲積以備乏絕 @鹽 卷1}: "nos anos fartos, quando a colheita sobe, guarda-se para quando faltar".

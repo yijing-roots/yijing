@@ -160,3 +160,7 @@
 震: {jiaguwen: [0, 3, 5, 9, 13], jinwen: [], chuwenzi: [], qinwenzi: all}
 辰: {jiaguwen: [0, 1, 2, 3, 4], jinwen: [0, 1, 2, 3], chuwenzi: [0], qinwenzi: [0]}
 艮: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
+漸: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+斬: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: [0]}
+妹: {jiaguwen: [0, 3, 6, 11, 12], jinwen: [0, 1, 3, 5, 7], chuwenzi: [], qinwenzi: []}
+豐: {jiaguwen: [0, 3, 5, 9, 15], jinwen: [0, 3, 8, 10, 19, 24, 31, 36], chuwenzi: [0, 2], qinwenzi: []}
