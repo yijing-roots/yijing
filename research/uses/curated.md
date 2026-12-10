@@ -894,3 +894,13 @@ c: {欲是其所非而非其所是，則莫若以明 @莊 齊物論}: "se querem
 a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o antepassado 古公亶父 cavava abrigos e grutas: ainda não (未) havia casas"; {夜如何其？夜未央 @詩 小雅 庭燎}: "como vai a noite? A noite ainda não chegou ao meio".
 b: {周公曰：「未可以戚我先王。」 @書 金縢}: o rei está doente; os dois duques querem consultar a tartaruga, e 周公 diz: "ainda não (未) se pode afligir os nossos reis antepassados"; {曰予未有室家 @詩 國風 鴟鴞}: o pássaro cujo ninho foi destruído: "eu ainda não tenho casa".
 c: {有以爲未始有物者，至矣，盡矣 @莊 齊物論}: "houve os que pensavam que ainda não (未始) havia coisas: esses chegaram ao ponto mais alto, ao fim".
+
+## 九
+a: {鶴鳴于九皐，聲聞于野 @詩 小雅 鶴鳴}: "a garça canta nos nove pântanos (九皐, os mais distantes), e a voz se ouve no campo"; {肆高宗之享國，五十有九年 @書 無逸}: "高宗 (o rei 武丁, o mesmo de [[Hex63L3]]) reinou cinquenta e nove anos".
+b: {七月流火，九月授衣 @詩 國風 七月}: "no sétimo mês a estrela do Fogo desce; no nono, dão-se as roupas (de inverno)".
+c: {八年而不知死、不知生，九年而大妙 @莊 寓言}: os degraus do aprendizado: "no oitavo ano, não sabia da morte nem da vida; no nono, o grande mistério".
+
+## 六
+a: {整我六師，以脩我戎 @詩 大雅 常武}: "ordenei os meus seis exércitos, preparei as minhas armas" (os seis exércitos do rei de Zhou); {我馬維駒，六轡如濡 @詩 小雅 皇皇者華}: "os meus cavalos são potros, as seis rédeas lustrosas".
+b: {五月斯螽動股，六月莎雞振羽 @詩 國風 七月}: "no quinto mês, o gafanhoto mexe as pernas; no sexto, o grilo vibra as asas".
+c: {六合之外，聖人存而不論 @莊 齊物論}: "o que está fora das seis direções (六合: os quatro lados, o alto e o baixo), o sábio deixa existir e não discute".

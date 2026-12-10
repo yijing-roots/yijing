@@ -147,3 +147,5 @@
 中: {jiaguwen: [0, 2, 8, 13, 15, 18, 21, 24], jinwen: [0, 10, 36, 59, 65, 87], chuwenzi: [0, 4], qinwenzi: [0]}
 明: {jiaguwen: [0, 2, 9, 15, 20], jinwen: [0, 3, 9, 22, 31], chuwenzi: [0, 4], qinwenzi: [0]}
 未: {jiaguwen: [0, 3, 7, 13, 21, 31], jinwen: [0, 6, 8, 12, 22], chuwenzi: [0, 3], qinwenzi: [0]}
+九: {jiaguwen: [0, 1, 4, 6, 9, 11], jinwen: [0, 3, 7, 12, 22, 44], chuwenzi: [0, 3], qinwenzi: [0]}
+六: {jiaguwen: [0, 3, 7, 10, 13, 17], jinwen: [0, 4, 9, 24, 31, 44], chuwenzi: [0, 3], qinwenzi: [0]}
