@@ -800,3 +800,24 @@ c: {吾又守之，七日而後能外物 @莊 大宗師}: "guardei-o mais, e em 
 ## 東
 a: {東有啟明，西有長庚 @詩 小雅 大東}: "no leste, a estrela da manhã; no oeste, a 長庚 (a estrela da tarde)"; {東人之子，職勞不來。西人之子，粲粲衣服 @詩 小雅 大東}: "os filhos da gente do leste só trabalham, sem recompensa; os filhos da gente do oeste, de roupas brilhantes" (o leste dos Shang vencidos e o oeste dos Zhou).
 b: {我東曰歸，我心西悲 @詩 國風 東山}: "no leste, (quando) disseram 'voltar', o meu coração se entristeceu para o oeste"; {嘒彼小星，三五在東 @詩 國風 小星}: "as estrelas pequenas, três, cinco, no leste".
+
+## 狐
+a: {有芃者狐，率彼幽草 @詩 小雅 何草不黃}: "a raposa de pelo espesso anda pelo capim escuro"; {彼都人士，狐裘黃黃 @詩 小雅 都人士}: "os da capital, com as suas peles de raposa amarelas".
+b: {狐裘尨茸，一國三公，吾誰適從 @左 僖公 5}: "a pele de raposa toda desgrenhada: um país, três senhores; a quem vou seguir?".
+c: {虎求百獸而食之，得狐 @策 楚 一}: o tigre pega a raposa, e ela o convence de que os outros bichos fogem dela (a raposa que se vale do tigre); {易曰：狐濡其尾。此言始之易，終之難也 @策 秦 四}: o [[Hex64]] citado.
+d: {朕狐疑，皆止朕 @史 卷10}: 狐疑, "a dúvida da raposa", a hesitação.
+
+## 鹿
+a: {呦呦鹿鳴，食野之苹 @詩 小雅 鹿鳴}: "uu-uu, os cervos chamam, comendo as artemísias do campo" (a canção do banquete); {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olho o meio da floresta: os cervos em bando" (compare o 入于林中 do [[Hex03L3]]); {鹿斯之奔，維足伎伎 @詩 小雅 小弁}: "o cervo corre, os pés ligeiros".
+b: {築鹿囿 @左 成公 18}: "construíram o parque dos cervos".
+c: {王立於沼上，顧鴻雁麋鹿 @孟 梁惠王上}: o rei no seu parque, "olhando os gansos e os cervos".
+
+## 膚
+a: {殷士膚敏，祼將于京 @詩 大雅 文王}: "os nobres de 殷, grandes e ágeis, servem a libação na capital (dos Zhou)" (膚 = "grande, belo"); {薄伐玁狁，以奏膚公 @詩 小雅 六月}: "atacamos os 玁狁 e cumprimos um grande feito".
+b: {手如柔荑，膚如凝脂 @詩 國風 碩人}: "as mãos como brotos macios, a pele como gordura coalhada" (a beleza da noiva); {膚受之愬 @論 顏淵}: "as queixas que entram pela pele" (as calúnias que ferem de perto).
+c: {豕脀：臂一、脊一、胁一、肤三 @儀 有司}: no rito, as carnes do porco: "um braço, um lombo, uma costela, três de 膚" (a carne com a pele); {餓其體膚 @孟 告子下}: "faz passar fome o seu corpo e a sua pele" (o céu, antes de dar uma grande tarefa).
+
+## 臀
+b: {其母夢神規其臀以墨 @國 周語下}: "a mãe sonhou que um deus lhe desenhava com tinta (um sinal) nas nádegas" (o duque 黑臀 de 晉); {晉侯黑臀卒于扈 @左 宣公 9}: a morte do duque 黑臀.
+c: {其臀一寸，其實一豆 @周禮 冬官考工記}: o 臀, "o fundo" de um vaso (a medida de capacidade).
+d: {易曰：臀無膚，其行趑趄 @新序 雜事}: o [[Hex43L4]] citado; {當笞者笞臀 @漢 卷23}: "os condenados à vara apanham nas nádegas".
