@@ -449,3 +449,6 @@
 擊: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['319_5_0', '張家山, túmulo de c. 186 AEC']]}}
 禦: {jiaguwen: all, jinwen: [0, 1, 4], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['33_2_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}}
 敬: {jiaguwen: [], jinwen: [0, 5, 11, 21, 39], chuwenzi: [0, 3], qinwenzi: [0], zt: {jinwen: [['1332_0_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['815_10_0', '上博, c. 300 AEC']], qinjian: [['275_0_1', '睡虎地, túmulo de c. 217 AEC']]}}
+舊: {jiaguwen: [0, 7, 20], jinwen: [0, 5], chuwenzi: [1, 6], qinwenzi: [], zt: {jiaguwen: [['261_2_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['444_2_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['369_3_1', '郭店, túmulo de c. 300 AEC']]}}
+尸: {jiaguwen: [0, 5], jinwen: [0, 7, 21], chuwenzi: [], qinwenzi: [0], zt: {jiaguwen: [['521_6_3', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1197_5_0', 商]], qinjian: [['258_5_0', '睡虎地, túmulo de c. 217 AEC']]}}
+寧: {jiaguwen: [0, 9, 24], jinwen: [0, 3, 12], chuwenzi: [], qinwenzi: [0], zt: {jinwen: [['553_3_0', 商]], qinjian: [['136_7_0', '睡虎地, túmulo de c. 217 AEC']]}}

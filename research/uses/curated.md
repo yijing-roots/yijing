@@ -2076,3 +2076,16 @@ c: {保民而王，莫之能禦也 @孟 梁惠王上}: "quem cuida do povo e rei
 ## 敬
 a: {敬之敬之，天維顯思 @詩 周頌 敬之}: "respeitai, respeitai: o céu é claro (vê tudo)"; {敬天之怒，無敢戲豫 @詩 大雅 板}: "respeita a ira do céu, não ouses brincar e descansar".
 b: {禮，國之幹也；敬，禮之輿也 @左 僖公 11}: "os ritos são o tronco do país; o respeito é o carro dos ritos"; {至於犬馬，皆能有養；不敬，何以別乎 @論 爲政}: "até cães e cavalos são alimentados; sem respeito, que diferença há?" (o cuidado com os pais).
+
+## 舊
+a: {周雖舊邦，其命維新 @詩 大雅 文王}: "周 é um país antigo, mas o seu mandato é novo"; {不愆不忘，率由舊章 @詩 大雅 假樂}: "não erra, não esquece: segue as regras antigas".
+b: {吾聞夫犬戎樹惇，帥舊德而守終純固 @國 周語上}: "ouvi dizer que os 犬戎 são firmes e simples: seguem a virtude antiga e a guardam até o fim, pura e sólida" (por isso o rei não devia atacá-los); {其新孔嘉，其舊如之何 @詩 國風 東山}: "quando nova (recém-casada) era tão bela; e agora, depois de tanto tempo, como será?" (o soldado que volta para casa).
+
+## 尸
+a: {令終有俶，公尸嘉告 @詩 大雅 既醉}: "um bom fim tem um bom começo: o 尸 do senhor anuncia as boas palavras" (o 尸, a pessoa que, no sacrifício, se senta no lugar do antepassado e fala por ele); {神具醉止，皇尸載起 @詩 小雅 楚茨}: "os espíritos estão todos saciados, e o augusto 尸 se levanta".
+b: {宗室牖下，誰其尸之 @詩 國風 采蘋}: "no templo da família, junto à janela, quem preside (a oferenda)?"; {乃使取申胥之尸，盛以鴟夷，而投之於江 @國 吳語}: "mandou pegar o cadáver de 申胥, pô-lo num saco de couro e jogá-lo no rio".
+d: {苟有至者，則必貪而尸祿者也 @說苑 卷8}: "se alguém viesse, seria um ganancioso, que só ocupa o posto e come o salário" (尸祿, "estar sentado no salário", sem fazer nada).
+
+## 寧
+a: {濟濟多士，文王以寧 @詩 大雅 文王}: "muitos e dignos são os oficiais: com eles 文王 está em paz"; {喪亂既平，既安且寧 @詩 小雅 常棣}: "a morte e a desordem já passaram, há segurança e paz"; {治民祗懼，不敢荒寧 @書 無逸}: "governava o povo com respeito e temor, e não ousava se largar no descanso".
+b: {害澣害否，歸寧父母 @詩 國風 葛覃}: "o que lavar e o que não lavar? (vou) voltar para visitar os meus pais" (歸寧, a visita da moça casada à casa dos pais); {自子之行，晉無寧歲 @國 晉語四}: "desde que partiste, 晉 não teve um ano de paz".
