@@ -1,0 +1,18 @@
+{{header
+| title    = ../
+| section  = -{卷}-第二十
+| override_author  = 韓非
+| previous = -{卷}-第十九
+| next     = 
+| notes    = 
+}}
+
+忠孝第五十一
+
+人主第五十二
+
+飭令第五十三
+
+心度第五十四
+
+制分第五十五
