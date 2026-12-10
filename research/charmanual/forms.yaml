@@ -97,3 +97,5 @@
 心: {jiaguwen: all, jinwen: [1, 3, 4, 5, 7, 9, 10, 11, 12, 18, 19], chuwenzi: [0, 10], qinwenzi: [0]}
 邑: {jiaguwen: [0, 1, 3, 6, 8, 11, 13, 15, 17], jinwen: [1, 3, 4, 7, 9, 13, 17, 21, 25, 33, 40], chuwenzi: [0, 1], qinwenzi: [0]}
 國: {jiaguwen: [], jinwen: all, chuwenzi: [0, 1, 3, 4], qinwenzi: [0]}
+田: {jiaguwen: [0, 1, 4, 6, 7, 11, 15, 18], jinwen: [0, 5, 7, 11, 14, 18, 21, 33, 44, 53], chuwenzi: [0, 2], qinwenzi: [0]}
+門: {jiaguwen: [0, 1, 3, 4, 6, 9, 12, 15], jinwen: [0, 1, 2, 5, 7, 10, 16, 19, 26], chuwenzi: [0, 6], qinwenzi: [0]}

@@ -632,3 +632,12 @@ c: {九夫為井，四井為邑，四邑為丘 @周禮 地官司徒}: "nove fam�
 a: {昔先王受命，有如召公，日辟國百里，今也日蹙國百里 @詩 大雅 召旻}: "antes, com 召公, o país se alargava cem 里 por dia; hoje encolhe cem 里 por dia"; {皇天既付中國民 @書 梓材}: 中國, "o país do centro" (as terras dos Zhou, entre os povos de fora), ainda não "a China".
 b: {國之大事，在祀與戎 @左 成公 13}: "as grandes coisas do país são o sacrifício e a guerra"; {是謂「觀國之光，利用賓于王。」 @左 莊公 22}: numa consulta com as varetas, a linha [[Hex20L4]] é lida como "ter um país" (o menino consultado terá um país, não este, mas outro).
 c: {國人皆曰賢，然後察之 @孟 梁惠王下}: 國人, "a gente da capital", cuja opinião o soberano deve ouvir.
+
+## 田
+a: {田車既好，四牡孔阜 @詩 小雅 吉日}: 田車, "o carro de caça": "o carro de caça está pronto, os quatro cavalos são fortes"; {薄言采芑，于彼新田，于此菑畝 @詩 小雅 采芑}: "colhemos a erva no campo novo (de dois anos) e no campo recém-aberto (菑, de um ano)" (os nomes do 爾雅); {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo, uma cabana; na borda, melões".
+b: {邧子田，見之，懼而歸 @左 宣公 4}: "o senhor de 邧 foi caçar, viu-o (o menino amamentado por uma tigresa) e voltou com medo".
+c: {今王田獵於此，百姓聞王車馬之音 @孟 梁惠王下}: 田獵, "caçar": "o rei caça aqui, e o povo ouve o som dos carros e cavalos".
+
+## 門
+a: {廼立皐門，皐門有伉。廼立應門，應門將將 @詩 大雅 緜}: os antepassados dos Zhou, ao fundar a cidade, "ergueram a porta de fora, alta; ergueram a porta do palácio, majestosa"; {諸侯出廟門俟 @書 顧命}: "os senhores saem pela porta do templo e esperam" (no funeral do rei 成).
+b: {出其東門，有女如雲 @詩 國風 出其東門}: "saio pela porta do leste: há moças como nuvens"; {門于陽州 @左 定公 8}: 門 como verbo, "atacar a porta (da cidade de 陽州)".
