@@ -3,10 +3,20 @@ title: 𫵖 por 尸 (manuscrito de Mawangdui)
 ---
 No [[Hex07L3]] e no [[Hex07L5]], onde o texto recebido tem 輿尸, o Manuscrito de Mawangdui escreve 尸 com 示 (altar, culto aos espíritos) embaixo: 𫵖 (⿸尸示).
 
+![Foto do Museu de Hunan](/chinese/pict/𫵖-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 50上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/𫵖-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.20 do PDF, coluna 50上, Hex07L3]
+:::
+
 :::
 
 ## Fatos

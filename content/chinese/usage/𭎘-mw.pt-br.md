@@ -3,10 +3,20 @@ title: 𭎘 por 缶 (manuscrito de Mawangdui)
 ---
 No [[Hex30L3]], onde o texto recebido tem 缶 (um jarro de barro de boca estreita), o Manuscrito de Mawangdui escreve 缶 com 土 ("terra") ao lado esquerdo:
 
+![Foto do Museu de Hunan](/chinese/pict/𭎘-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 69上, [[Hex30L3]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/𭎘-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.22 do PDF, coluna 69上, no [[Hex30L3]], após 不鼔]
+:::
+
 :::
 
 ## Fatos

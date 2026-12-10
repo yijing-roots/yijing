@@ -3,10 +3,20 @@ title: 𦳢 por 彙 (manuscrito de Mawangdui)
 ---
 No [[Hex12L1]] (拔茅茹以其彙, "ao arrancar o capim, as raízes vêm juntas, com o seu tufo"), onde o texto recebido tem 彙 ("grupo, tufo"), o Manuscrito de Mawangdui escreve 𦳢: 艹 (planta) sobre 胃:
 
+![Foto do Museu de Hunan](/chinese/pict/𦳢-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 2上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/𦳢-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 2上, após 初六犮茅茹以亓]
+:::
+
 :::
 
 ## Fatos

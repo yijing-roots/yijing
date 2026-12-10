@@ -3,10 +3,20 @@ title: 𭙿 por 厲 (manuscrito de Mawangdui)
 ---
 Onde o texto recebido tem 厲 ("perigo, aspereza"), o Manuscrito de Mawangdui escreve 萬 debaixo de 广 (um abrigo, um teto apoiado numa parede), e não de 厂 (um penhasco):
 
+![Foto do Museu de Hunan](/chinese/pict/𭙿-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 3上, [[Hex33L1]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/𭙿-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.14 do PDF, coluna 3上, no [[Hex33L1]], após 初六掾尾]
+:::
+
 :::
 
 ## Fatos

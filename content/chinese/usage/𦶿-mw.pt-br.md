@@ -3,10 +3,20 @@ title: 𦶿 por 桑 (manuscrito de Mawangdui)
 ---
 No [[Hex12L5]], onde o texto recebido tem 繫于苞桑 ("amarrado à amoreira frondosa"), o Manuscrito de Mawangdui escreve 桑 (amoreira) com 艹 (plantas) em cima: 𦶿 (⿱艹桑).
 
+![Foto do Museu de Hunan](/chinese/pict/𦶿-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 2下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/𦶿-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.15 do PDF, coluna 2下, após 枹]
+:::
+
 :::
 
 ## Fatos

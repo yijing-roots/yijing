@@ -3,10 +3,20 @@ title: 𫻲 por 仇 (manuscrito de Mawangdui)
 ---
 No [[Hex50L2]] (我仇有疾, "meu companheiro está doente"), onde o texto recebido tem 仇 ("companheiro; inimigo"), o Manuscrito de Mawangdui escreve um caractere com 求 e 戈 (a alabarda):
 
+![Foto do Museu de Hunan](/chinese/pict/𫻲-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 80上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/𫻲-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.22 do PDF, coluna 80上, após 九二鼎有實我]
+:::
+
 :::
 
 ## Fatos
