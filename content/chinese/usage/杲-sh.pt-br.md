@@ -55,6 +55,10 @@ Segundo o [[Shangbo Duben III]] (陳惠玲, pp.43-44):
 * 陳惠玲 segue 徐在國. O mesmo componente aparece nas tiras de 包山 (2.143) e de 曾侯乙 (65, 201); 李零 (〈讀《楚系簡帛文字編》〉, p.147) já o tinha lido 榠.
 * Sobre o disco do 容成氏 37: os editores daquele texto não o transcreveram. 何琳儀 vê no preto e branco a ideia de "confuso" (variante de 幻); 劉釗, a forma original de 眇 ("ver mal"); 徐在國, 冥. 季旭昇 (num texto ainda não publicado em 2005) vê a forma original de 瞑: um lado pintado de preto para mostrar o olho que não vê bem.
 
+Outras leituras:
+
+* [[Hou Naifeng 2009]] (p.154): a parte preta foi pintada de propósito; o motivo ainda não tem explicação.
+
 ## Interpretações
 * (徐在國, 李零, [[Shangbo Duben III]], [[Shangbo Jishi III]]) 榠, lido 冥, "escuro".
 * (Editores) 杲, lido 明, "claro"; ou o contrário, 杳, "escuro". (黃德寬) Variante de 杳.

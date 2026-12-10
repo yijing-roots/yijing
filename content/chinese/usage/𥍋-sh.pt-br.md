@@ -47,6 +47,10 @@ Segundo o [[Shangbo Jishi III]], p.60-62 do livro (p.64-66 do PDF):
 * Os organizadores (按): 纗 é "amarrar", 維 também; podem ser sinônimos que se trocam.
 * [[Li Xueqin 2006]] (p.286, lido na imagem da página): imprime o caractere das tiras como uma forma com 巂 à direita (o lado esquerdo é pequeno demais na impressão para ler com segurança; a nossa leitura da foto está acima); a seda escreveu a metade de cima de 巂 como 萑, e o 維 do texto recebido 「估計是纗字的殘脫」, "deve ser o que restou de 纗".
 
+Outras leituras:
+
+* [[Wang Huaping 2020]] (p.134): segue 孟蓬生 (解, "soltar"); a frase da tira (係而敂之，從乃𥍋之) é mais regular que a recebida, e pode vir de outra tradição.
+
 ## Interpretações
 * (鄭玉姍, 陳惠玲) 攜, "levar consigo".
 * (孟蓬生) 解, "soltar" o prisioneiro.

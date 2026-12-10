@@ -42,6 +42,10 @@ Segundo o [[Shangbo Jishi III]], p.86-88 do livro (p.90-92 do PDF):
 * 何琳儀 (2007-11): o 股 recebido do [[Hex31L3]] veio por engano do [[Hex31L5]].
 * 陳斯鵬 (2005): o 股 recebido seria um erro de cópia posterior.
 
+Outras leituras:
+
+* [[Wang Huaping 2020]] (p.227): Xangai e Mawangdui têm a panturrilha também no [[Hex31L3]]; o 股 do texto recebido viria de um arranjo posterior, para que as linhas subissem pelo corpo em ordem.
+
 ## Interpretações
 * (廖名春, 季旭昇, 陳斯鵬, 徐寶貴, 李零) Variante de 腓, "a barriga da perna": 肉 (o corpo) com 發 dando o som.
 * (Editores) Provavelmente 腓, "a panturrilha"; ou 臀, ou 股.

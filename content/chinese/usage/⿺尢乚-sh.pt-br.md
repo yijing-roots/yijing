@@ -63,6 +63,10 @@ Segundo o [[Shangbo Jishi III]], p.96-97 do livro (p.100-101 do PDF), sobre o [[
 * No julgamento do [[Hex48]] (无喪无得), p.118-120 do livro (p.122-124 do PDF): os editores transcrevem 亾 (Mawangdui 亡, o texto recebido 喪). 李零 (2006-04): é 喪 abreviado. 陳龍東 (2011-05): 亡 e 桑 abreviado dão os dois o som; o 屮 em cima de 亡 é 桑 abreviado e deformado. 陳樹 (2015-12-15): de 又 e de 亡 (亾), "perder". Os organizadores: o mesmo caractere aparece na tira 53; é 喪 abreviado.
 * [[Li Xueqin 2006]] (p.287, lido na imagem da página): no [[Hex43L4]], o texto recebido e a seda têm 牽羊, e as tiras 「喪羊」, lido como erro: 「這可能是因大壯六五喪羊于易而誤」 — "talvez um erro trazido do 喪羊于易 do [[Hex34L5]]".
 
+Outras leituras:
+
+* [[Wang Huaping 2020]] (pp.270-271): concorda com 李零 (e 季旭昇): 喪 abreviado, que serve duas vezes graças ao ＝.
+
 ## Interpretações
 * (李零, 李守奎 e outros, os organizadores do [[Shangbo Jishi III]]) 喪 abreviado: a amoreira (桑) sobre 亡.
 * (Editores) Um só desenho vale por 亡 e por 喪: os dois têm som parecido, e 喪 é escrito com 亡 nas formas antigas.

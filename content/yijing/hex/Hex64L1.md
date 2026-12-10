@@ -8,7 +8,8 @@ zhouyi: # judgement
     re: |
       初六：濡其尾，吝。
     mw: 初六濡亓尾閵乚
-    sh: …閵
+    sh: |
+      …[[unk-吝-sh]]
 tuanzhuan: # commentary
   sources:
     re: |
