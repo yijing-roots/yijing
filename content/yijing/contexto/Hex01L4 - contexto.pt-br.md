@@ -11,3 +11,10 @@ title: Hex01L4 - contexto
 
 ## Ecos
 * [[Zuozhuan]], 昭公 19 (523 AEC): 龍鬥于時門之外洧淵, "dragões lutaram no poço fundo do rio 洧, fora da porta 時" (de 鄭); o povo quer um sacrifício, 子產 recusa: 吾無求於龍，龍亦無求於我, "nada peço aos dragões, e eles nada me pedem". Dragão e 淵 juntos, sem o Yi.
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **衷** ([[Yi zhi yi]], col. 26上; [[Jicheng III]] p.102 do PDF): 或鑵在淵 (o mw tem um caractere raro, [[⿰魚龠-mw]]) é "esconder-se e conseguir ficar quieto".
+* **衷** ([[Yi zhi yi]], col. 32下-33上; [[Jicheng III]] p.105 do PDF): quem não mergulha não salta; cita 或鑵在淵，无咎, e Confúcio acrescenta: "saltar sempre é perigoso" (恆鑵則凶).

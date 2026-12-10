@@ -11,3 +11,12 @@ title: Hex01 - contexto
 
 ## Ecos
 * [[Zuozhuan]], 襄公 9 (564 AEC): a senhora 穆姜 explica 元, 亨, 利, 貞 com as mesmas palavras do 文言 deste hexagrama (元，體之長也…); ver [[Citações antigas do Zhouyi]].
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
+
+* **二三子問** ([[Ersanzi wen]], col. 1上-3上; [[Jicheng III]] p.43-44 do PDF): os discípulos perguntam por que o Yi fala tanto do dragão. Confúcio: o dragão é grande; muda de forma, sobe como hóspede do Senhor do alto (帝) e mostra a virtude dos sábios e dos espíritos; desce às águas fundas e os peixes e as cobras o seguem: é a virtude do alto e a do fundo ao mesmo tempo.
+* **二三子問** ([[Ersanzi wen]], col. 3上-4上; [[Jicheng III]] p.44-45 do PDF): continua sobre o dragão: ele se transforma em ave, inseto e peixe sem perder a forma própria; o nome de "senhor" (君子) cabe a quem tem essa virtude; e diz que as palavras 黃常 ([[Hex02L5]]) e 不習 ([[Hex02L2]]) "chegam perto disso".
+* **衷** ([[Yi zhi yi]], col. 29上-30上; [[Jicheng III]] p.104 do PDF): 鍵 (o nome do hexagrama na seda) é "o mais velho dos oito trigramas", e o nove (九) "o maior dos traços". E descreve o desenho: "a forma do 九: cabeça inclinada para baixo, corpo de cobra, curvado: é da família do dragão"; por isso o dragão "mora embaixo e chega em cima": embaixo é 潛, em cima é 亢. Uma leitura do próprio desenho do caractere 九, de cerca de 190 AEC.
+* **衷** ([[Yi zhi yi]], col. 1上-1下; [[Jicheng III]] p.90 do PDF) e (col. 28上-28下, p.102-103): seis traços firmes sem nenhum flexível são "o grande yang", o sentido do céu; a virtude máxima de 鍵 é "firme e capaz de ceder" (剛而能讓).

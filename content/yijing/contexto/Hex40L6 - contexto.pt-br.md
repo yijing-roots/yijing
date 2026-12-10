@@ -9,3 +9,10 @@ title: Hex40L6 - contexto
     * 仲尼在陳，有隼集于陳侯之庭而死，楛矢貫之 ([[Guoyu]], 魯語下): "孔子 estava em 陳: um falcão caiu morto no pátio do senhor de 陳, atravessado por uma flecha de 楛". 孔子 reconhece a flecha dos 肅慎, um povo distante que a dera a 武王 como tributo.
 * **墉** (o muro)
     * 以爾鉤援，與爾臨衝，以伐崇墉 ([[Shijing]], 大雅 皇矣): "com as escadas de gancho e os carros de assalto, ataquem os muros (墉) de 崇".
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **二三子問** ([[Ersanzi wen]], col. 32上-32下; [[Jicheng III]] p.58 do PDF): cita 公用射鵻于高庸之上，无不利, sem o 獲之 do nosso mw (獾之). Confúcio: fala do governante de alto propósito que procura os capazes; achando-os no alto, aproveita a sua posição.
+* **繫辭** ([[Mawangdui Xici]], col. 40下-41下; [[Jicheng III]] p.82 do PDF): cita a linha com 獲之. Confúcio: o pássaro é a caça, o arco é a ferramenta, quem atira é o homem; o senhor guarda a ferramenta consigo e espera a hora de agir. É o texto do 繫辭下 recebido.

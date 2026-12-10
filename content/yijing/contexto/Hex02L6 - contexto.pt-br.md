@@ -17,3 +17,11 @@ title: Hex02L6 - contexto
 
 ## Ecos
 * [[Zuozhuan]], 昭公 29 (513 AEC): 坤之剝曰「龍戰于野」, citada com as linhas de 乾 (ver [[Hex01L1 - contexto]]).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **二三子問** ([[Ersanzi wen]], col. 6上-7上; [[Jicheng III]] p.46 do PDF): cita 龍戰于墅，亓血玄黃 (墅 por 野, como o nosso mw). Confúcio: "fala do grande homem que espalha a virtude e ensina o povo"; 亓血玄黃 "é mostrar o refinamento (文)".
+* **衷** ([[Yi zhi yi]], col. 27下; [[Jicheng III]] p.102 do PDF): 龍單于墅 (單 por 戰) é "refinado e capaz de chegar ao fim".
+* **衷** ([[Yi zhi yi]], col. 41下-42下; [[Jicheng III]] p.109 do PDF): cita 蠪單于墅，亓血玄黃. Confúcio: o refinamento escondido e quieto acaba aparecendo; "o dragão muda setenta vezes e não consegue perder o seu desenho (文)".

@@ -10,6 +10,13 @@ title: Hex20L4 - contexto
 ## Ecos
 * [[Zuozhuan]], 莊公 22 (672 AEC): um historiador de Zhou consulta para o menino 敬仲 de 陳 e obtém 觀之否: 是謂「觀國之光，利用賓于王」. Ele explica: 庭實旅百，奉之以玉帛, "os presentes enchem o pátio, oferecidos com jade e seda" ao rei, e prevê que a família terá um país, não ali, mas noutro (ver [[Citações antigas do Zhouyi]]).
 
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **繆和** ([[Miao He]], col. 70上-71下; [[Jicheng III]] p.149 do PDF): 趙簡子 quer atacar 衛 e manda o adivinho 史墨 ver; 史墨 volta atrasado e diz: em 衛 estão 蘧伯玉, 子路, 孔子, 子貢…, homens capazes de governar o mundo: como atacar? Cita 觀國之光，利用賓于王 (com 利, onde o nosso mw perdeu um caractere).
+* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 觀國之光 mostra "a clareza (明) que alcança".
+
 ## História e costumes
 * 以賓禮親邦國：春見曰朝…秋見曰覲 ([[Zhouli]], 春官, 大宗伯): as visitas dos senhores ao rei são o "rito dos hóspedes" (賓禮); no 覲禮 ([[Yili]]) o senhor traz os presentes da sua terra (庭實唯國所有). Nos ossos oraculares, 賓 é o rito de "receber como hóspede" o sol ou um ancestral ([[Allan 1991]], p.56).
 * 觀: 請觀於周樂, o príncipe 季札 de 吳 pede para ver a música de Zhou em 魯 ([[Zuozhuan]], 襄公 29).

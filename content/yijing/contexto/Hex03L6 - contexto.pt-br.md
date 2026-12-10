@@ -14,3 +14,9 @@ title: Hex03L6 - contexto
 
 ## Ecos
 * [[Huainanzi]], 繆稱訓: cita 乘馬班如，泣血漣如 (易曰).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **衷** ([[Yi zhi yi]], col. 22下-23上; [[Jicheng III]] p.101 do PDF): o 泣血 de 肫 é um dos "cinco textos" da falha do yin (quieto sem conseguir se mover). O 衷 escreve 泣血, como o texto recebido; o nosso mw tem 汲血.

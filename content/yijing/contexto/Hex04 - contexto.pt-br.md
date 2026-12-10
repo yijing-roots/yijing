@@ -19,3 +19,9 @@ title: Hex04 - contexto
 * [[Liji]], 表記: cita 初筮告，再三瀆，瀆則不告 (易曰), a propósito de não tratar os outros com familiaridade sem respeito.
 * [[Guoyu]], 晉語四: 筮告我曰「利建侯」, "o milefólio me respondeu (告)": o mesmo 告 da consulta (ver [[Hex03 - contexto]]).
 * [[Huainanzi]], 齊俗訓: 古者，民童蒙不知東西, "antigamente, o povo era 童蒙 e não distinguia leste e oeste": a inocência das origens, louvada (ver 童).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
+
+* **繆和** ([[Miao He]], col. 24下-29下; [[Jicheng III]] p.132 do PDF): o discípulo 呂昌 cita o julgamento como 蒙，亯，非我求童蒙，童蒙求我。初筮吉，再參讀，讀則不吉。利貞: como o nosso mw, 吉 onde o texto recebido tem 告, e 讀 onde tem 瀆. A resposta está em boa parte perdida: fala dos cavalos e dos cervos de antes e de agora; 蒙 é "ser ignorante, jovem, ainda sem saber", e 初筮吉 é conhecer o fim pelo começo (resumo nosso de um trecho lacunar).

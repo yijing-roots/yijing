@@ -14,3 +14,11 @@ title: Hex02L1 - contexto
 * [[Huainanzi]], 齊俗訓: cita a linha (易曰): 聖人之見終始微言, "o sábio vê o começo e o fim nas palavras pequenas".
 * [[Yantielun]], 卷9: cita a linha: a geada do outono anuncia o tempo dos castigos.
 * [[Lunheng]], 42: 履霜以知堅冰必至，天之道也, "pisando a geada, sabe-se que o gelo duro virá: é o caminho do céu" (sem dizer que é do Yi).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **二三子問** ([[Ersanzi wen]], col. 17下-19上; [[Jicheng III]] p.50 do PDF): cita 履霜，堅冰至 (o nosso mw tem 禮霜). Confúcio: fala do tempo do céu, que avança aos poucos, e avisa para guardar o que é constante: o ano começa no nordeste… (lacunas); quem segue os cinco elementos (五行) tem descendentes honrados e a linhagem não cai.
+* **衷** ([[Yi zhi yi]], col. 26下; [[Jicheng III]] p.102 do PDF): 履霜，堅冰至 é "prevenir" (豫); o resto está perdido.
+* **衷** ([[Yi zhi yi]], col. 36下-37上; [[Jicheng III]] p.106 do PDF): quando o céu age com medida, o frio não congela e o calor não queima; cita 履霜，堅冰至, e Confúcio diz: "é seguir com humildade" (孫從).

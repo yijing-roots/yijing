@@ -18,3 +18,11 @@ title: Hex01L3 - contexto
 ## Ecos
 * [[Huainanzi]], 人間訓: cita a linha (易曰) e explica: 終日乾乾，以陽動也；夕惕若厲，以陰息也, "o dia todo 乾乾: mover-se com o yang; à noite, 惕: repousar com o yin".
 * [[Baihutong]], 卷8: 雖終日乾乾，亦不離其處也, "mesmo 終日乾乾, não sai do seu lugar" (o céu que gira).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **二三子問** ([[Ersanzi wen]], col. 15下-16下; [[Jicheng III]] p.49 do PDF): cita 君子終日鍵鍵，夕沂若，厲，无咎 (como o mw; o [[Jicheng III]] corrige 沂 para 泥). Confúcio: fala do senhor que cuida do tempo (務時): quando o tempo chega, age com toda a força, como quem corre a cavalo; quando o tempo acaba, para e descansa.
+* **衷** ([[Yi zhi yi]], col. 25下-26上; [[Jicheng III]] p.102 do PDF): a primeira metade da linha "é agir" (用), a segunda (夕沂若…) "é descansar" (息).
+* **衷** ([[Yi zhi yi]], col. 32上-32下; [[Jicheng III]] p.105 do PDF): o senhor se mostra todo dia e espera ser chamado: chamado, age; não chamado, fica quieto. Confúcio: "é saber descansar: que culpa há nisso?"

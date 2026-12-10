@@ -10,3 +10,9 @@ title: Hex54L6 - contexto
 
 ## Ecos
 * [[Zuozhuan]], 僖公 15 (645 AEC): a fala de 史蘇 para 歸妹之睽: 士刲羊，亦無衁也；女承筐，亦無貺也, "o homem fura o carneiro e não há sangue; a mulher segura o cesto e não há presente". Quase a mesma linha, numa fala de 645 AEC (ver [[Hex38 - contexto]] e [[Citações antigas do Zhouyi]]).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **繆和** ([[Miao He]], col. 43上-47下; [[Jicheng III]] p.139 do PDF): o discípulo 李羊 cita 女承匡无實，士封〈刲〉羊无血，无攸利 (承 onde o nosso mw tem [[𢪻-mw]]). Resposta: "fala do que se pedem o governante e os súditos": 女 é o de baixo, 士 o de cima, 匡 o lugar, 刲 é o de cima pedir ao de baixo, 羊 é a multidão, 血 é "cuidar" (恤), 攸 é "onde". O governante sábio dá cargos com conteúdo; o governante da desordem, não.

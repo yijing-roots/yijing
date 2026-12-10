@@ -8,3 +8,9 @@ title: Hex32L5 - contexto
     * 亂匪降自天，生自婦人 ([[Shijing]], 大雅 瞻卬): "a desordem não desce do céu, nasce da mulher" (contra a rainha 褒姒).
     * 婦人送迎不出門，見兄弟不踰閾 ([[Zuozhuan]], 僖公 22, 638 AEC): o juízo do 君子: "a mulher, ao receber e despedir, não passa da porta; ao ver os irmãos, não cruza a soleira".
 * **恆其德**: ver [[Hex32L3 - contexto]] (論語).
+
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
+
+* **繆和** ([[Miao He]], col. 54下-55下; [[Jicheng III]] p.143 do PDF): cita 恆亓德，貞婦人吉，夫子凶 (o 吉 está onde o nosso mw perdeu um caractere). A virtude da mulher é a de uma pessoa só, que não pode ter outro; o homem deve dar a cada um o que lhe cabe: por isso, sozinho e constante, tem azar.
