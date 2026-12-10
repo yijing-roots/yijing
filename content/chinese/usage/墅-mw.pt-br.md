@@ -3,10 +3,20 @@ title: 墅 por 野 (manuscrito de Mawangdui)
 ---
 No [[Hex02L6]], no Manuscrito Mawangdui, vê-se (o alto do caractere se perdeu num dano da seda; a parte de baixo, com 土, é visível):
 
+![Foto do Museu de Hunan](/chinese/pict/墅-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 45上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/墅-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.18 do PDF, coluna 45上]
+:::
+
 :::
 
 O [[Jicheng III]] transcreve:
@@ -20,6 +30,7 @@ O [[Jicheng III]] transcreve:
 lendo-o como 野 (yě, campo aberto, terras selvagens fora da cidade), que é o caractere do texto recebido: 龍戰于野 — "dragões lutam no campo aberto".
 
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): como na foto de [[Zhang Zhenglang]], o alto do caractere se perdeu; vê-se embaixo uma parte quadrada (田 ou 日) ao lado de 土, e acima dela um traço solto.
 * O caractere é 野 com 土 (terra) embaixo (⿱野土). Hoje 墅 se lê shù e significa "casa de campo", mas aqui é apenas uma forma antiga de escrever 野 — assim como 壄 e 埜, outras grafias antigas de 野 que também usam 土 (terra) ou 林 (floresta) + 土.
 * **Composição:** ⿱野土
     * 野: o campo: 里 (o povoado, 田 com 土) com 予 dando o som.

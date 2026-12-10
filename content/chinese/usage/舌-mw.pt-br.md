@@ -3,10 +3,20 @@ title: 舌 por 告 (manuscrito de Mawangdui)
 ---
 No [[Hex11L6]], onde o texto recebido tem 自邑告命 ("da cidade, anunciar a ordem"), o caractere no Manuscrito de Mawangdui tem a forma de 舌 (língua), e não de 告 (anunciar):
 
+![Foto do Museu de Hunan](/chinese/pict/舌-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 47上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/舌-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.20 do PDF, coluna 47上, entre 邑 e 命]
+:::
+
 :::
 
 ## Fatos

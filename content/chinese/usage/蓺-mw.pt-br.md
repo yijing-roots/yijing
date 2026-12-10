@@ -3,10 +3,20 @@ title: 蓺 por 畜 (manuscrito de Mawangdui)
 ---
 No nome do [[Hex09]], onde o texto recebido tem 小畜, o Manuscrito de Mawangdui tem 少蓺: 蓺 (艹 "planta" + 埶 "pessoa segurando uma muda") no lugar de 畜 (criar animais, acumular).
 
+![Foto do Museu de Hunan](/chinese/pict/蓺-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 84上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/蓺-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.24 do PDF, coluna 84上, 2º caractere após o hexagrama]
+:::
+
 :::
 
 ## Fatos

@@ -3,6 +3,26 @@ title: 股 (ou 服?) por 脢 (manuscrito de Mawangdui)
 ---
 No [[Hex31L5]] (咸其脢, "sente nas costas"), onde o texto recebido tem 脢 ("a carne das costas"), os editores do Manuscrito de Mawangdui leem 股 ("a coxa"):
 
+![Foto do Museu de Hunan](/chinese/pict/股-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 61下, [[Hex31L5]]
+:::
+
+![Para comparar](/chinese/pict/股-mw-hn-cmp-1.png)
+
+::: figcaption
+Para comparar: 服 do [[Hex13L3]] — [[Hunan Museum]], foto de 2009, coluna 7上
+:::
+
+![Para comparar](/chinese/pict/股-mw-hn-cmp-2.png)
+
+::: figcaption
+Para comparar: 擊 do [[Hex12L5]], com 殳 à direita — [[Hunan Museum]], foto de 2009, coluna 2下
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/股-mw-original-wbg.png)
 
 ::: figcaption
@@ -15,7 +35,10 @@ No [[Hex31L5]] (咸其脢, "sente nas costas"), onde o texto recebido tem 脢 ("
 [[Jicheng I]] \[p.30 do PDF, coluna 61下, no [[Hex31L5]], foto colorida]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): a parte direita tem um traço vertical longo à esquerda, um gancho fechado em cima (卩) e 又 embaixo. É a mesma forma da parte direita do 服 do [[Hex13L3]] (coluna 7上), e não o 殳 do 擊 do [[Hex12L5]] (coluna 2下), que tem em cima um 几 pequeno, sem o traço longo (os dois recortes estão no alto da página). Nesta foto, o caractere parece 服.
 * [[Jicheng III]] imprime 股〈脢〉 ("股, erro por 脢"):
 
   ![Transcrito](/chinese/pict/股-mw-transcr-wbg.png) — [[Jicheng III]] \[p.32 do PDF]

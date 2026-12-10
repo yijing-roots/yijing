@@ -3,6 +3,14 @@ title: 洎 por 洟 (manuscrito de Mawangdui)
 ---
 No [[Hex45L6]], onde o texto recebido tem 齎咨涕洟 (涕 "lágrimas", 洟 "muco do nariz"), o Manuscrito de Mawangdui escreve 栥[[𭭇-mw]]涕 e, no lugar de 洟, 洎 (氵 "água" ao lado de 自 "nariz"):
 
+![Foto do Museu de Hunan](/chinese/pict/洎-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 60上, [[Hex45L6]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/洎-mw-original-wbg.png)
 
 ::: figcaption
@@ -15,7 +23,10 @@ No [[Hex45L6]], onde o texto recebido tem 齎咨涕洟 (涕 "lágrimas", 洟 "mu
 [[Jicheng I]] \[p.29 do PDF, coluna 60上, no [[Hex45L6]], foto colorida]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): a parte direita tem em cima só um traço curto inclinado e, embaixo, uma caixa com dois traços horizontais dentro (目): é a forma de 自; não se vê o 匕 separado de 旨.
 * [[Jicheng III]] imprime ⿰氵旨 (氵 ao lado de 旨):
 
   ![Transcrito](/chinese/pict/洎-mw-transcr-wbg.png) — [[Jicheng III]] \[p.32 do PDF]

@@ -3,10 +3,20 @@ title: 搋 por 褫 (manuscrito de Mawangdui)
 ---
 No [[Hex06L6]] (終朝三褫之, "antes do fim da manhã, é tirado três vezes"), onde o texto recebido tem 褫 ("despir, tirar a roupa ou o cinto"), o Manuscrito de Mawangdui escreve 扌 (a mão) ao lado de 虒:
 
+![Foto do Museu de Hunan](/chinese/pict/搋-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 6上
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/搋-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.14 do PDF, fim da coluna 6上]
+:::
+
 :::
 
 ## Fatos

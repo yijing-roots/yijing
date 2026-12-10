@@ -3,6 +3,14 @@ title: 沂 por 惕 (manuscrito de Mawangdui)
 ---
 No [[Hex01L3]] (夕惕若厲, "à tarde, cauteloso: perigo"), onde o texto recebido tem 惕, o Manuscrito de Mawangdui escreve um caractere com a água (氵) à esquerda, transcrito 沂:
 
+![Foto do Museu de Hunan](/chinese/pict/沂-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 1上, [[Hex01L3]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/沂-mw-original-wbg.png)
 
 ::: figcaption
@@ -15,7 +23,10 @@ No [[Hex01L3]] (夕惕若厲, "à tarde, cauteloso: perigo"), onde o texto receb
 [[Jicheng I]] \[p.23 do PDF, coluna 1上, no [[Hex01L3]], foto colorida]
 :::
 
+:::
+
 ## Fatos
+* Na foto do [[Hunan Museum]] (observação nossa): a água, à esquerda, são três traços curtos. A parte direita tem em cima um traço horizontal que vira para baixo, como o alto de 尸, e depois um traço longo que desce para a esquerda e outro que se abre para a direita; não se veem os dois traços curtos e separados do alto de 斤. A forma lembra mais 尺 ou 尼 que 斤. O canto de baixo, à direita, não está danificado.
 * [[Jicheng III]] imprime 沂〈泥〉: pela convenção do livro, "沂, escrito por engano em lugar de 泥" \[p.15 do PDF]:
 
   ![Transcrito](/chinese/pict/沂-mw-transcr-wbg.png) — [[Jicheng III]]

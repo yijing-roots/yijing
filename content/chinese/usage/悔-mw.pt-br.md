@@ -3,16 +3,36 @@ title: ⿱每心 por 悔 (manuscrito de Mawangdui)
 ---
 No [[Hex01L6]], no Manuscrito de Mawangdui:
 
+![Foto do Museu de Hunan](/chinese/pict/悔-mw-hn.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 1下, [[Hex01L6]]
+:::
+
+::: older-photos
+
 ![Manuscrito](/chinese/pict/悔-mw-original-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[pp.14-15 do PDF, [[Hex01L6]]]
 :::
 
+:::
+
 No [[Hex13L6]]:
+
+![Foto do Museu de Hunan](/chinese/pict/悔-mw-hn-2.png)
+
+::: figcaption
+[[Hunan Museum]] — foto de 2009, coluna 7下, [[Hex13L6]]
+:::
+
+::: older-photos
 
 ![Manuscrito](/chinese/pict/悔-2-mw-original-wbg.png)
 ::: figcaption
 [[Zhang Zhenglang]] \[pp.14-15 do PDF, [[Hex13L6]]]
+:::
+
 :::
 
 ## Fatos
