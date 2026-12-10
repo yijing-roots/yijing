@@ -2201,6 +2201,178 @@ c: {周主亡玉簪，令吏求之，三日不能得也 @韓 內儲說上七術}
 ## 莧
 c: {葉下於𩏴，𩏴下於莧，莧下於蒲 @管 第58篇地員}: a ordem das plantas, da terra mais alta para a mais úmida: "o 葉 fica abaixo do 𩏴, o 𩏴 abaixo do 莧, o 莧 abaixo do 蒲 (a taboa)".
 
+## 含
+a: {不啻不敢含怒 @書 無逸}: "não só não ousavam guardar a raiva" (os reis antigos, quando o povo os insultava).
+b: {惟汝含德 @書 盤庚上}: "sois vós que guardais (para vós) a virtude" (盤庚 aos nobres); {王使榮叔歸含 @左 文公 5}: "o rei mandou 榮叔 levar o 含" (o jade ou a pérola posta na boca do morto); {國君含垢，天之道也 @左 宣公 15}: "o senhor de um país engole a sujeira: é o caminho do céu" (um provérbio).
+c: {生不布施，死何含珠爲 @莊 外物}: "vivo, não deu nada; morto, para que a pérola na boca?" (o poema dos letrados que roubam um túmulo).
+
+## 迷
+a: {天子是毗，俾民不迷 @詩 小雅 節南山}: "que o Filho do Céu o tenha como apoio, para que o povo não se perca"; {無若殷王受之迷亂，酗于酒德哉 @書 無逸}: "não sejas como 受, o rei de 殷, perdido na desordem, afundado no vinho".
+b: {周易有之，在復之頤曰：迷復凶 @左 襄公 28}: "o Zhouyi tem, no 復 que se torna 頤: 迷復凶" (子大叔, falando do rei de 楚; veja "No Zhouyi"); {宵迷 @左 哀公 2}: "de noite, perderam-se (do caminho)"; {懷其寶而迷其邦，可謂仁乎 @論 陽貨}: "guardar o seu tesouro e deixar o seu país perdido: pode-se chamar isso de bondade?".
+c: {觀於濁水而迷於清淵 @莊 山木}: "olhando a água turva, perdi-me do poço claro".
+
+## 磐
+c: {磐石千里，不可謂富 @韓 顯學}: "mil 里 de rochas grandes não se podem chamar riqueza" (terra que não se cultiva).
+d: {方居則若磐石之不可拔也 @外傳 卷第3}: "parado, (o exército) é como uma grande rocha, que não se arranca".
+
+## 虞
+a: {質爾民人，謹爾侯度，用戒不虞 @詩 大雅 抑}: "endireita o teu povo, cuida das tuas regras de senhor, para te guardares do imprevisto" (不虞, "o que não se previu").
+b: {於虞人之箴曰：芒芒禹跡 @左 襄公 4}: "na advertência do 虞人 (o guarda das matas e da caça) se diz: 'vastos são os rastros de 禹'" (e segue: "os bichos têm o seu capim alto, cada um tem o seu lugar"); {于嗟乎騶虞 @詩 國風 騶虞}: "ah, o 騶虞!" (o animal do 說文, ou o guarda da caça real).
+c: {昔齊景公田，招虞人以旌，不至，將殺之 @孟 滕文公下}: "o duque 景 de 齊 foi caçar e chamou o 虞人 com uma bandeira; ele não veio, e o duque quis matá-lo" (porque o 虞人 se chama com o chapéu de pele, não com a bandeira, como diz o [[Zuozhuan]], 昭公 20); {有不虞之譽，有求全之毀 @孟 離婁上}: "há elogios que não se esperavam, e censuras para quem buscou ser perfeito".
+
+## 發
+a: {發彼小豝，殪此大兕 @詩 小雅 吉日}: "disparo contra aquele porquinho, abato aquele grande búfalo"; {實發實秀 @詩 大雅 生民}: "(o grão) brotou e espigou".
+b: {不憤不啟，不悱不發 @論 述而}: "a quem não se esforça, não abro; a quem não luta para dizer, não faço sair (a palavra)".
+c: {塗有餓莩而不知發 @孟 梁惠王上}: "nas estradas há mortos de fome, e (o rei) não sabe abrir (os celeiros)"; {君子引而不發，躍如也 @孟 盡心上}: "o nobre puxa (o arco) e não dispara: fica como quem vai saltar".
+
+## 納
+a: {出納王命，王之喉舌 @詩 大雅 烝民}: "leva para fora e traz para dentro as ordens do rei: é a garganta e a língua do rei" (o ministro 仲山甫).
+b: {乃歸女而納幣 @國 晉語四}: "devolveu a moça (à casa dela) e entregou os presentes (do noivado)" (納幣, um passo do casamento); {君實不察其罪，被此名也以出，人誰納我 @左 僖公 4}: "o senhor não examinou a culpa; saindo com essa fama, quem me receberá?".
+c: {泄柳閉門而不納 @孟 滕文公下}: "泄柳 fechou a porta e não (o) deixou entrar" (o príncipe que vinha visitá-lo).
+
+## 筮
+a: {卜筮偕止，會言近止，征夫邇止 @詩 小雅 杕杜}: "a tartaruga e os talos concordam, todos dizem que está perto: o soldado está chegando"; {若卜筮，罔不是孚 @書 君奭}: "como a tartaruga e os talos: não há quem não confie".
+b: {爾卜爾筮，體無咎言 @詩 國風 氓}: "consultaste a tartaruga, consultaste os talos: o sinal não tinha palavra de desgraça" (a moça que se casa); {公曰：筮之 @左 僖公 25}: "o duque disse: 'consultai os talos'" (e saiu o 大有 que se torna 睽).
+c: {能无卜筮而知吉凶乎 @莊 庚桑楚}: "consegues saber o que é bom e o que é mau sem a tartaruga e sem os talos?".
+d: {陳厲公使以周易筮之 @史 卷36}: "o duque 厲 de 陳 mandou consultar os talos pelo Zhouyi" (sobre o filho recém-nascido).
+
+## 瀆
+b: {今楚內棄其民，而外絕其好，瀆齊盟 @左 成公 16}: "agora 楚, por dentro, abandona o seu povo; por fora, rompe as amizades e suja os juramentos solenes"; {自經於溝瀆，而莫之知也 @論 憲問}: "enforcar-se numa vala, sem que ninguém saiba" (a fidelidade estreita, que 孔子 não queria para 管仲).
+c: {中古之世，天下大水，而鯀、禹決瀆 @韓 五蠹}: "nos tempos do meio, houve a grande inundação, e 鯀 e 禹 abriram os canais"; {女有家，男有室，無相瀆也，謂之有禮 @管 第18篇大匡}: "a mulher tem a sua família, o homem a sua casa; não se misturam: isso se chama ter os ritos".
+
+## 擊
+a: {琴瑟擊鼓，以御田祖 @詩 小雅 甫田}: "com as cítaras e batendo os tambores, recebemos o ancestral dos campos".
+b: {坎其擊鼓，宛丘之下 @詩 國風 宛丘}: "tum, batem o tambor ao pé do monte 宛丘".
+c: {予擊石拊石，百獸率舞 @書 堯典}: "bato na pedra (sonora), toco a pedra, e os cem animais dançam juntos" (夔, o músico de 舜); {是猶荷轅而擊蛾也 @墨 公孟}: "é como levantar o varal do carro para bater numa mariposa".
+
+## 禦
+a: {兄弟鬩于牆，外禦其務 @詩 小雅 常棣}: "os irmãos brigam dentro dos muros, mas, de fora, juntos afastam o insulto"; {不侮矜寡，不畏彊禦 @詩 大雅 烝民}: "não despreza as viúvas e os sem-ninguém, não teme os fortes e duros".
+b: {舞則選兮，射則貫兮，四矢反兮，以禦亂兮 @詩 國風 猗嗟}: "na dança, escolhido; no tiro, acerta: as quatro flechas no mesmo ponto; assim se afasta a desordem".
+c: {保民而王，莫之能禦也 @孟 梁惠王上}: "quem cuida do povo e reina, ninguém o pode deter".
+
+## 敬
+a: {敬之敬之，天維顯思 @詩 周頌 敬之}: "respeitai, respeitai: o céu é claro (vê tudo)"; {敬天之怒，無敢戲豫 @詩 大雅 板}: "respeita a ira do céu, não ouses brincar e descansar".
+b: {禮，國之幹也；敬，禮之輿也 @左 僖公 11}: "os ritos são o tronco do país; o respeito é o carro dos ritos"; {至於犬馬，皆能有養；不敬，何以別乎 @論 爲政}: "até cães e cavalos são alimentados; sem respeito, que diferença há?" (o cuidado com os pais).
+
+## 舊
+a: {周雖舊邦，其命維新 @詩 大雅 文王}: "周 é um país antigo, mas o seu mandato é novo"; {不愆不忘，率由舊章 @詩 大雅 假樂}: "não erra, não esquece: segue as regras antigas".
+b: {吾聞夫犬戎樹惇，帥舊德而守終純固 @國 周語上}: "ouvi dizer que os 犬戎 são firmes e simples: seguem a virtude antiga e a guardam até o fim, pura e sólida" (por isso o rei não devia atacá-los); {其新孔嘉，其舊如之何 @詩 國風 東山}: "quando nova (recém-casada) era tão bela; e agora, depois de tanto tempo, como será?" (o soldado que volta para casa).
+
+## 尸
+a: {令終有俶，公尸嘉告 @詩 大雅 既醉}: "um bom fim tem um bom começo: o 尸 do senhor anuncia as boas palavras" (o 尸, a pessoa que, no sacrifício, se senta no lugar do antepassado e fala por ele); {神具醉止，皇尸載起 @詩 小雅 楚茨}: "os espíritos estão todos saciados, e o augusto 尸 se levanta".
+b: {宗室牖下，誰其尸之 @詩 國風 采蘋}: "no templo da família, junto à janela, quem preside (a oferenda)?"; {乃使取申胥之尸，盛以鴟夷，而投之於江 @國 吳語}: "mandou pegar o cadáver de 申胥, pô-lo num saco de couro e jogá-lo no rio".
+d: {苟有至者，則必貪而尸祿者也 @說苑 卷8}: "se alguém viesse, seria um ganancioso, que só ocupa o posto e come o salário" (尸祿, "estar sentado no salário", sem fazer nada).
+
+## 寧
+a: {濟濟多士，文王以寧 @詩 大雅 文王}: "muitos e dignos são os oficiais: com eles 文王 está em paz"; {喪亂既平，既安且寧 @詩 小雅 常棣}: "a morte e a desordem já passaram, há segurança e paz"; {治民祗懼，不敢荒寧 @書 無逸}: "governava o povo com respeito e temor, e não ousava se largar no descanso".
+b: {害澣害否，歸寧父母 @詩 國風 葛覃}: "o que lavar e o que não lavar? (vou) voltar para visitar os meus pais" (歸寧, a visita da moça casada à casa dos pais); {自子之行，晉無寧歲 @國 晉語四}: "desde que partiste, 晉 não teve um ano de paz".
+
+## 牽
+a: {睆彼牽牛，不以服箱 @詩 小雅 大東}: "brilha aquela (estrela do) Boiadeiro (牽牛), mas não puxa a carroça"; {肇牽車牛，遠服賈用，孝養厥父母 @書 酒誥}: "puxai os carros e os bois, ide longe comerciar, e sustentai com respeito os vossos pais".
+b: {鄭伯肉袒牽羊以逆 @左 宣公 12}: "o senhor de 鄭, de peito nu, puxando um carneiro, foi ao encontro (do rei de 楚)" (o gesto de quem se rende e se oferece).
+c: {有牽牛而過堂下者，王見之，曰：牛何之 @孟 梁惠王上}: "alguém passava embaixo do salão puxando um boi; o rei o viu e disse: 'aonde vai o boi?'" (o boi do sacrifício, de que o rei teve pena).
+
+## 去
+a: {風雨攸除，鳥鼠攸去 @詩 小雅 斯干}: "o vento e a chuva ficam de fora, os pássaros e os ratos vão embora" (a casa nova); {鳥乃去矣，后稷呱矣 @詩 大雅 生民}: "os pássaros então se foram, e 后稷 chorou" (o menino abandonado no gelo, que os pássaros cobriam com as asas).
+b: {逝將去女，適彼樂土 @詩 國風 碩鼠}: "vou-me embora, deixar-te, e ir para aquela terra feliz" (o povo ao rato grande, o senhor que come tudo); {子貢欲去吿朔之餼羊 @論 八佾}: "子貢 queria tirar o carneiro oferecido no anúncio da lua nova" (e 孔子: "tu amas o carneiro; eu amo o rito").
+
+## 攣
+c: {且古者嘗有紩衣攣領而王天下者 @晏 卷二}: "na antiguidade houve quem reinasse sob o céu com a roupa cosida e a gola amarrada" (com roupa simples).
+d: {膝攣 @史 卷79}: "os joelhos encolhidos" (a cara feia de 蔡澤, descrita pelo fisionomista); {上所以攣攣顧念我者，乃以平生容貌也 @漢 卷97上}: "se o imperador se prende tanto a mim, é pela minha aparência de sempre" (a dama 李, que não quis ser vista doente).
+
+## 密
+a: {遡其過澗，止旅乃密 @詩 大雅 公劉}: "subindo o vale do 過, os que pararam ali se assentaram, juntos" (o povo de 公劉); {成王不敢康，夙夜基命宥密 @詩 周頌 昊天有成命}: "o rei 成 não ousava descansar: dia e noite firmava o mandato, generoso e cuidadoso".
+b: {以魯之密邇於齊，而又小國也 @國 魯語下}: "porque 魯 fica bem junto de 齊, e é um país pequeno".
+c: {二十有八載，放勛乃殂落，百姓如喪考妣，三載，四海遏密八音 @書 堯典}: "no vigésimo oitavo ano, 放勛 (堯) morreu; o povo ficou como quem perde o pai e a mãe, e por três anos, entre os quatro mares, os oito sons ficaram fechados, em silêncio".
+
+## 雲
+a: {倬彼雲漢，為章于天 @詩 大雅 棫樸}: "brilhante é aquele rio de nuvens (a Via Láctea), que faz um desenho no céu"; {上天同雲，雨雪雰雰 @詩 小雅 信南山}: "o céu, todo de uma nuvem só; cai a neve em flocos"; {英英白雲，露彼菅茅 @詩 小雅 白華}: "brancas, leves, as nuvens molham de orvalho o capim".
+b: {出其東門，有女如雲 @詩 國風 出其東門}: "saio pela porta do leste: há moças como nuvens"; {凡分、至、啟、閉，必書雲物，為備故也 @左 僖公 5}: "nos equinócios, nos solstícios, no começo e no fim (das estações), sempre se anotam as nuvens e as cores do céu, para estar preparado".
+
+## 坦
+b: {君子坦蕩蕩，小人長戚戚 @論 述而}: "o nobre é plano e largo; o pequeno vive sempre aflito".
+c: {明乎坦塗，故生而不悅，死而不禍 @莊 秋水}: "quem entende o caminho plano não se alegra com a vida, nem vê desgraça na morte".
+d: {大道坦坦，去身不遠 @淮 原道訓}: "o grande caminho é plano, plano, e não está longe de nós".
+
+## 眇
+a: {眇眇予末小子，其能而亂四方 @書 顧命}: "eu, tão pequeno, o último dos filhos, poderei pôr em ordem as quatro direções?" (o rei 康, ao receber o reino).
+c: {之馬之目眇，則爲之馬眇；之馬之目大，而不謂之馬大 @墨 小取}: "se os olhos deste cavalo são 眇 (falhos), dizemos que o cavalo é 眇; se os olhos são grandes, não dizemos que o cavalo é grande".
+
+## 跛
+b: {立無跛，視無還 @國 周語下}: "de pé, não se apoiava numa perna só; olhando, não virava os olhos para os lados" (o jovem bem-educado).
+c: {故蹞步而不休，跛鼈千里 @荀 修身篇}: "por isso, de meio passo em meio passo, sem parar, a tartaruga manca anda mil 里".
+d: {近塞之人，死者十九，此獨以跛之故，父子相保 @淮 人間訓}: "da gente da fronteira, morreram nove em dez; só ele, por ser manco, ficou, e pai e filho se salvaram" (o velho da fronteira, cujo filho caiu do cavalo).
+
+## 咥
+b: {兄弟不知，咥其笑矣 @詩 國風 氓}: "os irmãos não sabem, e riem às gargalhadas (de mim)" (a mulher abandonada).
+
+## 愬
+b: {薄言往愬，逢彼之怒 @詩 國風 柏舟}: "fui me queixar, e encontrei a sua raiva"; {浸潤之譖，膚受之愬，不行焉，可謂明也已矣 @論 顏淵}: "a calúnia que se infiltra como água, a queixa que fere a pele: se não pegam em ti, podes ser chamado lúcido".
+c: {故易曰：愬愬履虎尾，終吉 @呂 卷十五}: "por isso o 易 diz: 愬愬履虎尾，終吉" (o [[Hex10L4]], com a ordem trocada; o rei 武, depois de vencer 殷, com medo e cuidado).
+
+## 武
+a: {履帝武敏歆 @詩 大雅 生民}: "pisou no dedão da pegada (武) do Senhor do Alto, e se comoveu" (姜嫄, que assim concebeu 后稷; 武 = "pegada", como no 爾雅); {武人東征，不皇朝矣 @詩 小雅 漸漸之石}: "os 武人 vão para o leste, nem têm tempo de ver a manhã".
+b: {夫文，止戈為武 @左 宣公 12}: "na escrita, 止 (parar) e 戈 (a alabarda) fazem 武" (o rei 莊 de 楚, que se recusa a erguer um monumento à vitória).
+
+## 考
+a: {畀我尸賓，壽考萬年 @詩 小雅 信南山}: "dai (a bênção) ao nosso 尸 e aos hóspedes: vida longa, até a velhice, por dez mil anos"; {乃穆考文王，肇國在西土 @書 酒誥}: "o teu respeitável pai, o rei 文, fundou o país na terra do oeste"; {考卜維王，宅是鎬京 @詩 大雅 文王有聲}: "examinou a tartaruga, o rei, e se instalou em 鎬京".
+b: {考槃在澗，碩人之寬 @詩 國風 考槃}: "completou a cabana no vale: o homem grande está à vontade".
+
+## 拔
+a: {帝省其山，柞棫斯拔，松柏斯兌 @詩 大雅 皇矣}: "o Senhor do Alto olhou aquele monte: os carvalhos foram arrancados, os pinheiros e os ciprestes abriram caminho".
+b: {天大雷電以風，禾盡偃，大木斯拔 @書 金縢}: "o céu deu grandes trovões e raios, com vento; o grão deitou todo, as grandes árvores foram arrancadas"; {拔本塞原 @左 昭公 9}: "arrancar a raiz, tapar a fonte".
+
+## 彙
+* Não aparece nos textos que temos antes dos Han, a não ser citando o Zhouyi.
+d: {在下位，則思與其類俱進，易曰：拔茅茹以其彙，征吉 @漢 卷36}: "estando embaixo, pensa em avançar junto com os da sua espécie; o 易 diz: 拔茅茹以其彙，征吉" (劉向, num memorial ao imperador: 彙 lido como 類, "a espécie, os semelhantes").
+
+## 遺
+a: {彼有遺秉，此有滯穗，伊寡婦之利 @詩 小雅 大田}: "ali há feixes deixados, aqui espigas esquecidas: são o ganho das viúvas"; {周餘黎民，靡有孑遺 @詩 大雅 雲漢}: "do povo que restou de 周, não sobrou nem um só" (a seca); {用寧王遺我大寶龜 @書 大誥}: "o rei 寧 (文) me deixou a grande tartaruga preciosa".
+b: {古之遺直也 @左 昭公 14}: "(叔向) é a retidão que os antigos deixaram" (palavras de 孔子).
+
+## 平
+a: {神之聽之，終和且平 @詩 小雅 伐木}: "os espíritos escutam: por fim, harmonia e paz"; {脩之平之，其灌其栵 @詩 大雅 皇矣}: "podaram, aplainaram: os arbustos, as árvores tortas"; {赫赫師尹，不平謂何 @詩 小雅 節南山}: "o grande mestre 尹, tão ilustre: por que não é justo (平, 'nivelado')?".
+
+## 翩
+a: {翩翩者鵻，烝然來思 @詩 小雅 南有嘉魚}: "esvoaçando, as rolas chegam em bando"; {四牡騤騤，旟旐有翩 @詩 大雅 桑柔}: "os quatro cavalos, fortes; as bandeiras tremulam".
+b: {翩彼飛鴞，集于泮林 @詩 魯頌 泮水}: "esvoaça aquela coruja, e pousa no bosque do 泮".
+
+## 乙
+a: {以至于帝乙，罔不明德慎罰 @書 多方}: "(de 成湯) até 帝乙, nenhum deixou de tornar clara a virtude e de ser cuidadoso nos castigos"; {予惟乙卯，朝至于洛師 @書 洛誥}: "no dia 乙卯, de manhã, cheguei a 洛" (周公).
+b: {冬，十有二月，乙亥，齊侯小白卒 @左 僖公 17}: "no inverno, no décimo segundo mês, no dia 乙亥, morreu 小白, o senhor de 齊" (os dias contados pelo ciclo de sessenta).
+
+## 咷
+c: {庶舊鰥寡，號咷無告也 @墨 明鬼下}: "os velhos, os viúvos e as viúvas gritavam e choravam, e não tinham a quem se queixar" (no tempo do rei 紂).
+d: {故易稱：先號咷而後笑 @漢 卷99下}: "por isso o 易 diz: 先號咷而後笑" (citando o [[Hex13L5]]).
+
+## 威
+a: {威儀抑抑，德音秩秩 @詩 大雅 假樂}: "a sua dignidade é grave, a sua fala virtuosa é ordenada"; {死喪之威，兄弟孔懷 @詩 小雅 常棣}: "no terror da morte e do luto, os irmãos pensam muito uns nos outros"; {旻天疾威，天篤降喪 @詩 大雅 召旻}: "o céu de outono é duro e terrível, o céu manda a desgraça".
+b: {威儀棣棣，不可選也 @詩 國風 柏舟}: "a minha dignidade é inteira, não se pode escolher (o que dela tirar)".
+
+## 遲
+a: {春日遲遲，卉木萋萋 @詩 小雅 出車}: "os dias de primavera são lentos, longos; a erva e as árvores, viçosas"; {或棲遲偃仰，或王事鞅掌 @詩 小雅 北山}: "uns descansam à vontade, deitados ou de pé; outros se matam no serviço do rei".
+b: {衡門之下，可以棲遲 @詩 國風 衡門}: "debaixo da porta de uma trave só, pode-se descansar"; {子若欲戰，則吾退舍，子濟而陳，遲速唯命 @左 僖公 33}: "se queres combater, recuo um dia de marcha; atravessa o rio e forma (as tropas): devagar ou depressa, como mandares".
+
+## 由
+a: {不愆不忘，率由舊章 @詩 大雅 假樂}: "não erra, não esquece: segue, por inteiro, as regras antigas" (由, "seguir, ir por"); {王麻冕黼裳，由賓階隮 @書 顧命}: "o rei, de chapéu de cânhamo e saia bordada, subiu pela escada dos hóspedes".
+b: {由是得罪 @左 哀公 11}: "por isso, ofendeu (o senhor)" (由, "a partir de, por causa de").
+
+## 冥
+a: {無將大車，維塵冥冥 @詩 小雅 無將大車}: "não empurres o carro grande: só há poeira, escura, escura".
+b: {冥勤其官而水死 @國 魯語上}: "冥 trabalhou no seu cargo e morreu na água" (冥, um antepassado dos 商, cuidando das águas; por isso recebia sacrifício).
+c: {至道之精，窈窈冥冥 @莊 在宥}: "a essência do caminho perfeito é funda, funda, escura, escura".
+
+## 裕
+a: {此令兄弟，綽綽有裕 @詩 小雅 角弓}: "estes bons irmãos são largos, generosos, têm folga"; {若德裕乃身，不廢在王命 @書 康誥}: "como a virtude, alarga a tua pessoa, e não falharás no mandato do rei".
+b: {叔父若能光裕大德 @國 周語中}: "se tu, tio, puderes tornar clara e larga a grande virtude".
+
+## 闚
+b: {譬之宮牆，賜之牆也及肩，闚見室家之好 @論 子張}: "compara com o muro de uma casa: o meu muro chega ao ombro, e espiando se vê o que há de bom na casa" (子貢 falando de si, diante do muro alto de 孔子).
+c: {鳥鵲之巢可攀援而闚 @莊 馬蹄}: "(no tempo antigo) podia-se subir e espiar os ninhos das pegas"; {宋元君夜夢丈夫被髮闚阿門 @莊 外物}: "o senhor 元 de 宋 sonhou de noite com um homem de cabelos soltos, que espiava pela porta lateral" (a tartaruga sagrada).
+
+## 厥
+a: {噫嘻成王，既昭假爾，率時農夫，播厥百穀 @詩 周頌 噫嘻}: "ah, o rei 成 já chegou (ao céu); conduz os lavradores a semear os seus cem grãos" (厥, "o seu"); {厥德不回，以受方國 @詩 大雅 大明}: "a sua virtude não se desviou, e assim recebeu os países das quatro direções".
+
 ## 桷
 b: {松桷有梴 @詩 商頌 殷武}: o templo de 殷: "os caibros de pinho são longos" (as madeiras cortadas no monte 景山); {刻桓宮桷 @左 莊公}: "entalharam os caibros do templo de 桓" (o duque 莊 de 魯; o 左傳 diz que era "contra os ritos").
 c: {天子之桷，斲之礱之，加密石焉 @穀 莊公}: "os caibros do Filho do Céu são talhados, polidos e ainda passados na pedra fina" (os dos senhores só talhados e polidos; os dos oficiais só talhados).
