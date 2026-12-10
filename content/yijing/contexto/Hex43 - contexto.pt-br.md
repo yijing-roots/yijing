@@ -13,4 +13,4 @@ title: Hex43 - contexto
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷9): 夬，決也, "decidir, romper (como o dique)": o yang cresce até a linha 5, como o sábio que acumula virtude e afasta os pequenos aos poucos até receber o mandato; 揚，越也, "passar por cima": a linha yin está acima do soberano, "e os crimes do pequeno chegam aos ouvidos da corte do sábio".
 * **虞翻** (via [[Zhouyi Jijie]], 卷9): 乾 é o erguer (揚) e o rei; o 艮 (do hexagrama par, 剝) é o pátio (庭); 離 são as armas (戎).
-* **王弼** ([[Zhouyi Zhengyi]]): 夬 é o contrário de 剝: lá o brando gasta o firme, aqui o firme corta o brando; "erguer na corte do rei" é fazer às claras: "o seu caminho é público".
+* **王弼** ([[Zhouyi Zhengyi]]): 夬 é o contrário de 剝: lá o brando gasta o firme, aqui o firme corta o brando; o 揚于王庭 é fazer às claras: "o seu caminho é público".

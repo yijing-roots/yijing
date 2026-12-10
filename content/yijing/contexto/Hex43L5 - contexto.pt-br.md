@@ -9,7 +9,8 @@ title: Hex43L5 - contexto
 * **中行**: ver [[Hex24L4 - contexto]].
 
 ## Comentários antigos
-* **莧陸**: o **子夏傳** (via [[Zhouyi Zhengyi]]): "raiz de árvore, caule de erva: duro embaixo, mole em cima"; **馬融**, **鄭玄** e **王肅** (ibid., e [[Jingdian Shiwen]]): "莧陸, também chamado 商陸" (uma só planta).
+* **子夏傳** (via [[Zhouyi Zhengyi]]): 莧陸 é "raiz de árvore, caule de erva: duro embaixo, mole em cima".
+* **馬融**, **鄭玄** e **王肅** (via [[Zhouyi Zhengyi]] e [[Jingdian Shiwen]]): "莧陸, também chamado 商陸" (uma só planta).
 * **宋衷** (via [[Zhouyi Zhengyi]]): 莧 é o amaranto, 陸 o 商陸.
 * **荀爽** (via [[Zhouyi Jijie]], 卷9): duas plantas de folha mole e raiz dura e vermelha, figurando a linha 5 e a 3.
 * **虞翻** (via [[Zhouyi Jijie]], 卷9): 莧 é "alegre", como em "o Mestre sorriu" (莧爾而笑, 論語), e lê 睦, "harmonia", em vez de 陸 (como **蜀才**, [[Jingdian Shiwen]]): "as plantas são erro de escrita; 馬融 e 荀爽 seguiram o vulgar".

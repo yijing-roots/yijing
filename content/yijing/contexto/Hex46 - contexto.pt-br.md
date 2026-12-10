@@ -9,6 +9,7 @@ title: Hex46 - contexto
 * **勿恤**: ver [[Hex35L5 - contexto]].
 
 ## Comentários antigos
-* **鄭玄** (via [[Zhouyi Jijie]], 卷9): 升，上也, "subir": 坤 é a terra, 巽 a madeira: "a árvore nasce dentro da terra e a cada dia cresce para cima", como o sábio entre os senhores, cuja virtude clara fica cada dia mais alta. [[Jingdian Shiwen]]: **鄭玄** escreve 昇; **馬融**: 高, "alto".
-* **虞翻** (via [[Zhouyi Jijie]], 卷9): o 離 é o trigrama do sul: "ir para o sul".
+* **鄭玄** (via [[Zhouyi Jijie]], 卷9): 升，上也, "subir": 坤 é a terra, 巽 a madeira: "a árvore nasce dentro da terra e a cada dia cresce para cima", como o sábio entre os senhores, cuja virtude clara fica cada dia mais alta.
+* [[Jingdian Shiwen]]: **鄭玄** escreve 昇; **馬融**: 高, "alto".
+* **虞翻** (via [[Zhouyi Jijie]], 卷9): o 離 é o trigrama do sul: daí o 南征.
 * **王弼** ([[Zhouyi Zhengyi]]): ir com brandura para o sul "é prender-se à grande luz".
