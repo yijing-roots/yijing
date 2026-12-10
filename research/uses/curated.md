@@ -927,3 +927,14 @@ d: {椎牛而祭墓，不如雞豚逮親存也 @外傳 卷第7}: "matar um boi p
 a: {風雨攸除，鳥鼠攸去，君子攸芋 @詩 小雅 斯干}: (a casa nova) "dela se afastam o vento e a chuva, dela vão embora os pássaros e os ratos: aqui o senhor se abriga".
 b: {碩鼠碩鼠，食我黍 @詩 國風 碩鼠}: "rato grande, rato grande, que comes o meu milhete!" (outras edições: 無食我黍, "não comas"; os senhores que comem o trabalho do povo; compare a variante 碩鼠 do [[Hex35L4]]); {相鼠有皮，人而無儀 @詩 國風 相鼠}: "olha o rato: tem pele; uma pessoa sem compostura…"; {夫鼠晝伏夜動 @左 襄公 23}: "o rato se esconde de dia e se mexe de noite".
 c: {梧鼠五技而窮 @荀 勸學}: "o rato 梧 tem cinco habilidades e fica sem saída" (a nota da edição diz que 梧鼠 deve ser 鼫鼠; compare o Shuowen, acima, e o [[Hex35L4]]).
+
+## 目
+a: {有靦面目，視人罔極 @詩 小雅 何人斯}: "tens rosto e olhos (como gente), mas o teu olhar sobre os outros não tem fundo".
+b: {巧笑倩兮，美目盼兮 @詩 國風 碩人}: "o sorriso gracioso, as covinhas; os olhos belos, o branco e o preto bem nítidos"; {夫耳目，心之樞機也 @國 周語下}: "os ouvidos e os olhos são os eixos do coração".
+c: {耳目之官不思，而蔽於物 @孟 告子上}: "os órgãos do ouvido e do olho não pensam, e as coisas os encobrem" (o coração é que pensa); {古之人目短於自見，故以鏡觀面 @韓 觀行}: "os antigos: o olho não alcança ver a si mesmo, por isso olhavam o rosto no espelho".
+
+## 口
+a: {誕實匍匐，克岐克嶷，以就口食 @詩 大雅 生民}: o menino 后稷 "engatinhava, e já sabia se firmar e se levantar, para buscar a comida da boca" (compare o 自求口實 do [[Hex27]]); {好言自口，莠言自口 @詩 小雅 正月}: "as palavras boas saem da boca, as palavras ruins saem da boca".
+b: {防民之口，甚於防川 @國 周語上}: "represar a boca do povo é pior do que represar um rio"; {若不恤其患，而以為口實 @左 襄公 22}: "se não cuidar dos males (do país pequeno) e fizer disso 口實 (o assunto da boca, o pretexto)…".
+c: {臣君者，豈為其口實 @晏 卷五}: 晏子: "quem serve o senhor, é para o 口實 (o sustento da boca)?".
+d: {貨財曰賻，水被曰襚，口實曰唅 @說苑 卷19}: nos presentes para os mortos, "o que se põe na boca (口實) se chama 唅".
