@@ -403,3 +403,8 @@
 處: {jiaguwen: [], jinwen: [0, 3, 8, 12, 13], chuwenzi: [], qinwenzi: [0, 1], zt: {jinwen: [['1958_0_0', 'Zhou do Oeste médio, c. 950-850 AEC, forma de 処']], qinjian: [['394_0_0', '睡虎地, túmulo de c. 217 AEC']]}}
 盥: {jiaguwen: all, jinwen: [0, 3, 9, 13, 15, 17], chuwenzi: [], qinwenzi: [], zt: {jinwen: [['615_3_0', 'Primaveras e Outonos inicial, c. 770-670 AEC']]}}
 薦: {jiaguwen: [], jinwen: [0, 2, 4, 7], chuwenzi: all, qinwenzi: [0], zt: {jiaguwen: [['585_1_0', 'grupo 何, c. 1150-1100 AEC']], chujian: [['860_4_0', '上博, c. 300 AEC']], qinjian: [['292_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
+淵: {jiaguwen: all, jinwen: [0, 1, 2, 4], chuwenzi: all, qinwenzi: [], zt: {jiaguwen: [['645_3_0', 'grupo 無名, c. 1150-1100 AEC']], jinwen: [['1514_0_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], qinjian: [['319_5_0', '嶽麓書院, c. 220 AEC']]}}
+巷: {jiaguwen: [], jinwen: [], chuwenzi: [0, 2, 4], qinwenzi: [0], zt: {qinjian: [['195_0_0', '睡虎地, túmulo de c. 217 AEC']]}}
+牖: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['208_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
+屋: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: [0], zt: {chujian: [['781_3_0', '郭店, túmulo de c. 300 AEC']], qinjian: [['259_5_1', '睡虎地, túmulo de c. 217 AEC']]}}
+衢: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['184_7_0', '汗簡, dinastia Song']]}}

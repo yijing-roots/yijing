@@ -1905,3 +1905,23 @@ d: {盥去手垢 @衡 70}: "o 盥 tira a sujeira das mãos".
 ## 薦
 a: {於薦廣牡，相予肆祀 @詩 周頌 雝}: "oferece-se o macho grande, e ajudam-me a dispor o sacrifício"; {醓醢以薦，或燔或炙 @詩 大雅 行葦}: "o molho de carne é oferecido, uns assam, outros grelham".
 b: {君賜腥，必熟而薦之 @論 鄉黨}: "se o senhor lhe dava carne crua, cozinhava-a e a oferecia (aos antepassados)".
+
+## 淵
+a: {鳶飛戾天，魚躍于淵 @詩 大雅 旱麓}: "o milhafre voa até o céu, o peixe salta no 淵"; {魚潛在淵，或在于渚 @詩 小雅 鶴鳴}: "o peixe mergulha no 淵, ou fica junto à ilhota"; {戰戰兢兢，如臨深淵，如履薄冰 @詩 小雅 小旻}: "tremendo, com cuidado, como à beira de um 淵 fundo, como andando sobre gelo fino".
+b: {秉心塞淵 @詩 國風 定之方中}: "guarda o coração sincero e fundo".
+
+## 巷
+a: {誕寘之隘巷，牛羊腓字之 @詩 大雅 生民}: "puseram-no (o menino 后稷) numa ruela estreita, e os bois e os carneiros o protegeram e o amamentaram".
+b: {子之丰兮，俟我乎巷兮 @詩 國風 丰}: "tu, tão belo, esperavas por mim na ruela"; {一簞食，一瓢飮，在陋巷 @論 雍也}: "um cesto de comida, uma cabaça de água, numa ruela pobre" (顏回).
+
+## 牖
+a: {天之牖民，如壎如篪 @詩 大雅 板}: "o céu abre (o entendimento d)o povo como a ocarina e a flauta (se respondem)".
+b: {綢繆牖戶 @詩 國風 鴟鴞}: "amarro bem a janela e a porta" (o pássaro, que conserta o ninho antes da chuva); {伯牛有疾，子問之，自牖執其手 @論 雍也}: "伯牛 estava doente; o mestre foi visitá-lo, e pela janela lhe segurou a mão".
+
+## 屋
+a: {相在爾室，尚不愧于屋漏 @詩 大雅 抑}: "olha-te no teu quarto: que não te envergonhes nem no canto mais escondido da casa"; {瞻烏爰止，于誰之屋 @詩 小雅 正月}: "olha o corvo: onde vai pousar? No telhado de quem?".
+b: {晝爾于茅，宵爾索綯，亟其乘屋，其始播百穀 @詩 國風 七月}: "de dia, ao capim; de noite, torcer as cordas; depressa, subir ao telhado (para cobri-lo), que logo se semeiam os cem grãos".
+
+## 衢
+b: {詛于五父之衢 @左 定公 6}: "fizeram o juramento (com maldição) na encruzilhada de 五父"; {馬及衢而騁 @左 定公 8}: "o cavalo, chegando à encruzilhada, disparou".
+d: {寧戚飯牛，康衢擊車輻而歌 @說苑 卷11}: "寧戚, dando de comer ao boi, na grande encruzilhada batia nos raios da roda e cantava" (e o duque 桓 o ouviu e o chamou).
