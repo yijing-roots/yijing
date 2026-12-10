@@ -91,6 +91,7 @@ opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
   seal and transmitted forms, with period and group/site. Writes `srcmat/web/<char>-sheet.png`.
   `zt.py --save CHAR ID OUT.png` saves one form (black on white, height 64) as
   `content/chinese/pict/hist/<char>-<id>-wbg.png`.
+- `addforms.py`: adds the second reference to a Formas antigas section: `addforms.py zt C [ID...] [--as S]` / `xxt C [jg:N ...]` save the forms (default: one per script, oracle bones 賓組 first, the oldest bronze, a Chu and a Qin slip) and print the sub-bullets; `merge PAGE C SRC` (stdin) puts them into the bullet `* C:` ordered by script; `fill PAGE...` does the whole thing for a usage page with only 小學堂 (zi.tools forms of the scripts not yet shown); `charfill C...` / `compfill C X...` do it for the character pages (charpage.py format; X = a component shown as "(forma de X)"); `sheet OUT.png FILES` to check the images by eye (a dark, rubbing-like zi.tools image is better swapped for another form).
 - `cuhk.py CHAR...` : the CUHK 漢語多功能字庫 page: forms with their references
   (合集 numbers for oracle bones, CHANT numbers for bronzes, slip names), and the
   形義通解 explanation. Writes `srcmat/web/<char>-cuhk-sheet.png`. Its images need a
