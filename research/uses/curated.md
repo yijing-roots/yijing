@@ -893,3 +893,15 @@ a: {昔我往矣，楊柳依依 @詩 小雅 采薇}: "quando eu parti, os salgue
 b: {東門之楊，其葉牂牂 @詩 國風 東門之楊}: "o choupo da porta do leste, as folhas espessas" (o encontro marcado ao entardecer); {阪有桑，隰有楊 @詩 國風 車鄰}: "na encosta, as amoreiras; na baixada úmida, os choupos".
 c: {今夫楊，橫樹之則生，倒樹之則生，折而樹之又生 @策 魏 二}: "o choupo: plantado deitado, brota; plantado de cabeça para baixo, brota; quebrado e plantado, brota de novo" (mas se um só o arranca, não cresce).
 d: {京房易傳曰：枯楊生稊，枯木復生，人君亡子 @漢 卷27}: o [[Hex28L2]] lido como presságio: "a árvore seca que volta a brotar: o soberano não tem filho" (registrado entre os prodígios).
+
+## 衣
+a: {載衣之裳，載弄之璋 @詩 小雅 斯干}: (nasce um menino) "vestem-no com a saia, dão-lhe um cetro de jade para brincar" (衣, "vestir"); {絲衣其紑 @詩 周頌 絲衣}: "a roupa de seda, clara" (no sacrifício).
+b: {無衣無褐，何以卒歲 @詩 國風 七月}: "sem roupa, sem manta de lã: como passar o fim do ano?"; {衣敝縕袍，與衣狐貉者立，而不恥者，其由也與 @論 子罕}: "vestido com uma túnica gasta, recheada de fios velhos, de pé ao lado de quem veste pele de raposa, sem vergonha: esse é 由 (子路)".
+c: {五畝之宅，樹之以桑，五十者可以衣帛矣 @孟 梁惠王上}: "numa casa de cinco 畝, plantem amoreiras, e os de cinquenta anos poderão vestir seda".
+d: {貧困饑寒，衣敝，履不完 @史 卷126}: o letrado 東郭 esperando o chamado da corte, "pobre, com fome e frio, a roupa gasta, os sapatos furados".
+
+## 玉
+a: {瑟彼玉瓚，黃流在中 @詩 大雅 旱麓}: "brilha a concha de jade, com o licor amarelo dentro" (o vinho do sacrifício); {生芻一束，其人如玉 @詩 小雅 白駒}: "um feixe de capim fresco (para o cavalo): aquela pessoa é como jade".
+b: {彼其之子，美如玉 @詩 國風 汾沮洳}: "aquela pessoa, bela como o jade".
+c: {夫昔者君子比德於玉焉：温潤而澤，仁也 @禮 聘義}: 孔子: "antigamente, o senhor comparava a virtude ao jade: morno, liso e brilhante, é a bondade" (e segue: cada qualidade do jade é uma virtude); {玉在山而草木潤 @荀 勸學}: "o jade no monte, e as plantas ficam viçosas"; {玉不琢，不成器 @禮 學記}: "jade não lapidado não vira vaso" (a pessoa sem estudo não conhece o caminho).
+d: {家有千金之玉，不知治，猶之貧也 @外傳 卷第2}: "ter em casa um jade de mil peças de ouro e não saber lavrá-lo é o mesmo que ser pobre".
