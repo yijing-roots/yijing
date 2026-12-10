@@ -55,11 +55,18 @@ content/chinese/中.pt-br.md	12	OK	說文解字		中，內也。从口、丨，�
 content/chinese/中.pt-br.md	14	OK	爾雅		殷、齊，中也	爾雅
 content/chinese/中.pt-br.md	32	OK	詩經	大雅 桑柔	瞻彼中林，甡甡其鹿	大雅 桑柔
 content/chinese/中.pt-br.md	32	OK	詩經	小雅 信南山	中田有廬，疆埸有瓜	小雅 信南山
+content/chinese/中.pt-br.md	32	OK	詩經	小雅 彤弓	我有嘉賓，中心貺之	小雅 彤弓
+content/chinese/中.pt-br.md	32	OK	尚書	梓材	皇天既付中國民	梓材
 content/chinese/中.pt-br.md	33	OK	尚書	盤庚中	各設中于乃心	盤庚中
+content/chinese/中.pt-br.md	33	OK	詩經	國風 清人	左旋右抽，中軍作好	國風 清人
 content/chinese/中.pt-br.md	33	OK	春秋左氏傳	僖公 28	晉侯作三行以禦狄，荀林父將中行	僖公 28 (632 AEC)
 content/chinese/中.pt-br.md	33	OK	春秋左氏傳	成公 16	及戰，射共王，中目	成公 16 (575 AEC)
+content/chinese/中.pt-br.md	33	OK	論語	堯曰第二十	咨！爾舜！天之曆數在爾躬，允執其中	堯曰第二十
+content/chinese/中.pt-br.md	33	OK	論語	雍也第六	中庸之爲德也，其至矣乎	雍也第六
 content/chinese/中.pt-br.md	34	OK	莊子	逍遙遊	其大本擁腫而不中繩墨，其小枝卷曲而不中規矩	逍遙遊
-content/chinese/中.pt-br.md	64	OK	尚書	盤庚, acima	各設中于乃心	盤庚中
+content/chinese/中.pt-br.md	34	OK	孟子	萬章下	君一位，卿一位，大夫一位，上士一位，中士一位，下士一位	萬章下
+content/chinese/中.pt-br.md	35	OK	淮南子	俶真訓	一身之中，神之分離剖判	俶真訓
+content/chinese/中.pt-br.md	67	OK	尚書	盤庚, acima	各設中于乃心	盤庚中
 content/chinese/乃.pt-br.md	9	OK	說文解字		乃，曳詞之難也。象气之出難	05
 content/chinese/乃.pt-br.md	12	OK	爾雅		郡、臻、仍、迺、侯，乃也	爾雅
 content/chinese/乃.pt-br.md	32	OK	尚書	康誥	往盡乃心	康誥
@@ -755,7 +762,7 @@ content/chinese/左.pt-br.md	10	OK	說文解字		左，手相左助也。从𠂇
 content/chinese/左.pt-br.md	12	OK	爾雅		詔、相、導、左、右、助，勴也	爾雅
 content/chinese/左.pt-br.md	28	OK	詩經	大雅 緜	廼慰廼止，廼左廼右	大雅 緜
 content/chinese/左.pt-br.md	28	OK	尚書	顧命	先輅在左塾之前，次輅在右塾之前	顧命
-content/chinese/左.pt-br.md	29	OK	詩經	國風 關雎	參差荇菜，左右流之	國風 關雎
+content/chinese/左.pt-br.md	29	OK	詩經	國風 關雎	參差荇菜，左右采之	國風 關雎
 content/chinese/左.pt-br.md	29	OK	春秋左氏傳	昭公 12	左史倚相趨過	昭公 12 (530 AEC)
 content/chinese/左.pt-br.md	30	OK	禮記	少儀	軍尚左，卒尚右	少儀
 content/chinese/左.pt-br.md	30	OK	禮記	檀弓上	二三子皆尚左	檀弓上
@@ -1010,12 +1017,16 @@ content/chinese/日.pt-br.md	30	OK	莊子	齊物論	昔者十日並出，萬物�
 content/chinese/日.pt-br.md	30	OK	戰國策	秦 三	日中則移，月滿則虧	秦 三
 content/chinese/日.pt-br.md	31	OK	淮南子	本經訓	逮至堯之時，十日並出，焦禾稼	本經訓
 content/chinese/日.pt-br.md	64	OK	淮南子	精神訓	日中有踆烏	精神訓
-content/chinese/明.pt-br.md	10	OK	說文解字		朙，照也。从月，从囧。明，古文朙，从日	in the 小學堂 說文
-content/chinese/明.pt-br.md	28	OK	詩經	大雅 大明	明明在下，赫赫在上	大雅 大明
-content/chinese/明.pt-br.md	28	OK	詩經	小雅 信南山	祀事孔明，先祖是皇	小雅 信南山
-content/chinese/明.pt-br.md	28	OK	尚書	大誥	用寧王遺我大寶龜，紹天明	大誥
-content/chinese/明.pt-br.md	29	OK	詩經	國風 東方未明	東方未明，顛倒衣裳	國風 東方未明
-content/chinese/明.pt-br.md	30	OK	莊子	齊物論	欲是其所非而非其所是，則莫若以明	齊物論
+content/chinese/明.pt-br.md	12	OK	說文解字		朙，照也。从月，从囧。明，古文朙，从日	in the 小學堂 說文
+content/chinese/明.pt-br.md	31	OK	詩經	大雅 大明	明明在下，赫赫在上	大雅 大明
+content/chinese/明.pt-br.md	31	OK	詩經	小雅 信南山	祀事孔明，先祖是皇	小雅 信南山
+content/chinese/明.pt-br.md	31	OK	尚書	康誥	惟乃丕顯考文王，克明德慎罰	康誥
+content/chinese/明.pt-br.md	31	OK	尚書	大誥	用寧王遺我大寶龜，紹天明	大誥
+content/chinese/明.pt-br.md	32	OK	詩經	國風 東方未明	東方未明，顛倒衣裳	國風 東方未明
+content/chinese/明.pt-br.md	32	OK	論語	季氏第十六	君子有九思：視思明，聽思聰	季氏第十六
+content/chinese/明.pt-br.md	33	OK	莊子	齊物論	欲是其所非而非其所是，則莫若以明	齊物論
+content/chinese/明.pt-br.md	33	OK	孟子	盡心上	日月有明，容光必照焉	盡心上
+content/chinese/明.pt-br.md	34	OK	淮南子	人間訓	明年，伏郎尹而笞之三百	人間訓
 content/chinese/晉.pt-br.md	12	OK	說文解字		㬜，進也，日出萬物進。从日，从臸	in the 小學堂 說文
 content/chinese/晉.pt-br.md	16	OK	爾雅		肅、延、誘、薦、餤、晉、寅、藎，進也	爾雅
 content/chinese/晉.pt-br.md	17	OK	釋名	劉熙, c. 200 EC	晉，進也。其土在北，有事於中國，則進而南也	卷二
@@ -1050,11 +1061,16 @@ content/chinese/木.pt-br.md	27	OK	孟子	告子上	牛山之木嘗美矣	告子
 content/chinese/木.pt-br.md	27	OK	韓非子	五蠹	田中有株，兔走觸株	五蠹
 content/chinese/木.pt-br.md	28	OK	淮南子	天文訓	水生木，木生火	天文訓
 content/chinese/未.pt-br.md	10	OK	說文解字		未，味也，六月滋味也。五行，木老於未，象木重枝葉也	14
-content/chinese/未.pt-br.md	29	OK	詩經	大雅 緜	古公亶父，陶復陶穴，未有家室	大雅 緜
-content/chinese/未.pt-br.md	29	OK	詩經	小雅 庭燎	夜如何其？夜未央	小雅 庭燎
-content/chinese/未.pt-br.md	30	OK	尚書	金縢	周公曰：「未可以戚我先王。」	金縢
-content/chinese/未.pt-br.md	30	OK	詩經	國風 鴟鴞	曰予未有室家	國風 鴟鴞
-content/chinese/未.pt-br.md	31	OK	莊子	齊物論	有以爲未始有物者，至矣，盡矣	齊物論
+content/chinese/未.pt-br.md	14	OK	釋名	劉熙, c. 200 EC	未，昧也，日中則昃，向幽昧也	卷一
+content/chinese/未.pt-br.md	30	OK	詩經	大雅 緜	古公亶父，陶復陶穴，未有家室	大雅 緜
+content/chinese/未.pt-br.md	30	OK	詩經	小雅 庭燎	夜如何其？夜未央	小雅 庭燎
+content/chinese/未.pt-br.md	30	OK	詩經	小雅 出車	未見君子，憂心忡忡	小雅 出車
+content/chinese/未.pt-br.md	31	OK	尚書	金縢	周公曰：「未可以戚我先王。」	金縢
+content/chinese/未.pt-br.md	31	OK	詩經	國風 鴟鴞	曰予未有室家	國風 鴟鴞
+content/chinese/未.pt-br.md	31	OK	春秋左氏傳	哀公 1	今吳未有福，楚未有禍	哀公 1 (494 AEC)
+content/chinese/未.pt-br.md	32	OK	莊子	齊物論	有以爲未始有物者，至矣，盡矣	齊物論
+content/chinese/未.pt-br.md	32	OK	孟子	萬章下	雖疏食菜羹，未嘗不飽	萬章下
+content/chinese/未.pt-br.md	33	OK	淮南子	脩務訓	君子修美，雖未有利，福將在後至	脩務訓
 content/chinese/東.pt-br.md	9	OK	說文解字		東，動也。从木。官溥說，从日在木中	06
 content/chinese/東.pt-br.md	11	OK	爾雅		東風謂之谷風	爾雅
 content/chinese/東.pt-br.md	27	OK	詩經	小雅 大東	東有啟明，西有長庚	小雅 大東
@@ -1415,7 +1431,7 @@ content/chinese/膚.pt-br.md	23	OK	詩經	大雅 文王	殷士膚敏，祼將于
 content/chinese/膚.pt-br.md	23	OK	詩經	小雅 六月	薄伐玁狁，以奏膚公	小雅 六月
 content/chinese/膚.pt-br.md	24	OK	詩經	國風 碩人	手如柔荑，膚如凝脂	國風 碩人
 content/chinese/膚.pt-br.md	24	OK	論語	顏淵	膚受之愬	顏淵第十二
-content/chinese/膚.pt-br.md	25	OK	儀禮	有司	豕脀：臂一、脊一、胁一、肤三	有司
+content/chinese/膚.pt-br.md	25	OK	儀禮	士虞禮	膚祭三，取諸左膉上	士虞禮
 content/chinese/膚.pt-br.md	25	OK	孟子	告子下	餓其體膚	告子下
 content/chinese/臀.pt-br.md	9	OK	說文解字		𡱂，髀也。从尸下丌居几	in the 小學堂 說文
 content/chinese/臀.pt-br.md	11	OK	釋名		臀，殿也，高厚有殿遌也	卷二

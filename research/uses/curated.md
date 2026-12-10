@@ -979,9 +979,9 @@ c: {其生財密，其用之節也 @墨 七患}: "produzem riqueza com cuidado e
 d: {通動靜之機，明開塞之節 @淮 兵略訓}: "conhecer o momento de mover-se e de parar, a medida (節) de abrir e fechar".
 
 ## 中
-a: {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olho o meio da mata: os cervos, em bando"; {我有嘉賓，中心貺之 @詩 小雅 彤弓}: "tenho bons hóspedes: do fundo do coração (中心) os presenteio"; {皇天既付中國民 @書 梓材}: "o Céu Augusto entregou (ao rei) o povo do país do meio (中國)".
-b: {左旋右抽，中軍作好 @詩 國風 清人}: "giram à esquerda, sacam à direita: o exército do centro (中軍) se exibe"; {咨！爾舜！天之曆數在爾躬，允執其中 @論 堯曰第二十}: 堯 a 舜: "a ordem do céu está em ti: segura de verdade o meio (中)"; {中庸之爲德也，其至矣乎 @論 雍也第六}: "a virtude do meio constante (中庸) é a mais alta".
-c: {君一位，卿一位，大夫一位，上士一位，中士一位，下士一位 @孟 萬章下}: os graus: "…o 士 de cima, o do meio (中), o de baixo".
+a: {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olha o meio da floresta (中林): quantos cervos!" (compare 惟入于林中, [[Hex03L3]]); {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo há uma cabana; nas bordas, melões"; {我有嘉賓，中心貺之 @詩 小雅 彤弓}: "tenho bons hóspedes: do fundo do coração (中心) os presenteio"; {皇天既付中國民 @書 梓材}: "o Céu Augusto entregou (ao rei) o povo do país do meio (中國)".
+b: {各設中于乃心 @書 盤庚中}: "que cada um ponha um 中 no seu coração"; {左旋右抽，中軍作好 @詩 國風 清人}: "giram à esquerda, sacam à direita: o exército do centro (中軍) se exibe"; {晉侯作三行以禦狄，荀林父將中行 @左 僖公 28}: "o senhor de 晉 formou três colunas (行) contra os 狄; 荀林父 comandava a coluna do meio (中行)"; {及日中 @左 成公 10}: "chegado o meio-dia"; {及戰，射共王，中目 @左 成公 16}: "na batalha, atirou no rei 共 e acertou-lhe (中) o olho"; {咨！爾舜！天之曆數在爾躬，允執其中 @論 堯曰第二十}: 堯 a 舜: "a ordem do céu está em ti: segura de verdade o meio (中)"; {中庸之爲德也，其至矣乎 @論 雍也第六}: "a virtude do meio constante (中庸) é a mais alta".
+c: {其大本擁腫而不中繩墨，其小枝卷曲而不中規矩 @莊 逍遙遊}: a grande árvore 樗: "o tronco é nodoso e não se ajusta (不中) ao fio de prumo; os galhos são tortos e não se ajustam ao compasso e ao esquadro" — inútil para o carpinteiro; e, responde 莊子, por isso nenhum machado a corta; {君一位，卿一位，大夫一位，上士一位，中士一位，下士一位 @孟 萬章下}: os graus: "…o 士 de cima, o do meio (中), o de baixo".
 d: {一身之中，神之分離剖判 @淮 俶真訓}: "dentro de um só corpo, o espírito se divide e se parte".
 
 ## 濟
@@ -991,16 +991,17 @@ c: {越人善遊矣，而溺者不濟矣 @韓 難勢}: "os de 越 nadam bem, mas
 d: {《詩》曰：「濟濟多士，文王以寧 @外傳 卷第10}: "numerosos (濟濟) os oficiais: o rei 文 tem paz".
 
 ## 未
-a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o velho duque 亶父 cavava abrigos e grutas: ainda não (未) havia casas"; {未見君子，憂心忡忡 @詩 小雅 出車}: "ainda não vi o meu senhor: o coração inquieto".
-b: {今吳未有福，楚未有禍 @左 哀公 1}: "agora 吳 ainda não tem a fortuna, nem 楚 a desgraça".
-c: {雖疏食菜羹，未嘗不飽 @孟 萬章下}: "mesmo com arroz grosso e sopa de verduras, nunca deixava de se fartar".
+a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o antepassado 古公亶父 cavava abrigos e grutas: ainda não (未) havia casas"; {夜如何其？夜未央 @詩 小雅 庭燎}: "como vai a noite? A noite ainda não chegou ao meio"; {未見君子，憂心忡忡 @詩 小雅 出車}: "ainda não vi o meu senhor: o coração inquieto".
+b: {周公曰：「未可以戚我先王。」 @書 金縢}: o rei está doente; os dois duques querem consultar a tartaruga, e 周公 diz: "ainda não (未) se pode afligir os nossos reis antepassados"; {曰予未有室家 @詩 國風 鴟鴞}: o pássaro cujo ninho foi destruído: "eu ainda não tenho casa"; {今吳未有福，楚未有禍 @左 哀公 1}: "agora 吳 ainda não tem a fortuna, nem 楚 a desgraça".
+c: {有以爲未始有物者，至矣，盡矣 @莊 齊物論}: "houve os que pensavam que ainda não (未始) havia coisas: esses chegaram ao ponto mais alto, ao fim"; {雖疏食菜羹，未嘗不飽 @孟 萬章下}: "mesmo com arroz grosso e sopa de verduras, nunca deixava de se fartar".
 d: {君子修美，雖未有利，福將在後至 @淮 脩務訓}: "o nobre cultiva o belo: mesmo sem proveito ainda, a felicidade virá depois".
 
 ## 明
-a: {明明在下，赫赫在上 @詩 大雅 大明}: "clara, clara (a virtude) embaixo; brilhante, brilhante (o mandato) em cima"; {惟乃丕顯考文王，克明德慎罰 @書 康誥}: "o teu grande e ilustre pai, o rei 文, soube tornar clara a virtude (明德) e ser cuidadoso nos castigos".
-b: {君子有九思：視思明，聽思聰 @論 季氏第十六}: "o nobre tem nove cuidados: ao olhar, ver claro (明); ao ouvir, ouvir bem…".
-c: {日月有明，容光必照焉 @孟 盡心上}: "o sol e a lua têm claridade: onde quer que a luz caiba, ela ilumina".
+a: {明明在下，赫赫在上 @詩 大雅 大明}: "luminoso embaixo, resplandecente em cima" (a virtude do rei na terra, o mandato no céu); {祀事孔明，先祖是皇 @詩 小雅 信南山}: "o sacrifício é muito claro (bem feito): os antepassados o apreciam"; {惟乃丕顯考文王，克明德慎罰 @書 康誥}: "o teu grande e ilustre pai, o rei 文, soube tornar clara a virtude (明德) e ser cuidadoso nos castigos"; {用寧王遺我大寶龜，紹天明 @書 大誥}: "uso a grande tartaruga preciosa que o rei 寧 (文) nos deixou, que continua a luz do céu".
+b: {東方未明，顛倒衣裳 @詩 國風 東方未明}: "o leste ainda não clareou: vestimos a roupa de cabeça para baixo" (chamados pelo senhor); {君子有九思：視思明，聽思聰 @論 季氏第十六}: "o nobre tem nove cuidados: ao olhar, ver claro (明); ao ouvir, ouvir bem…".
+c: {欲是其所非而非其所是，則莫若以明 @莊 齊物論}: "se queremos afirmar o que os outros negam e negar o que afirmam, nada é melhor do que a claridade (以明)"; {日月有明，容光必照焉 @孟 盡心上}: "o sol e a lua têm claridade: onde quer que a luz caiba, ela ilumina".
 d: {明年，伏郎尹而笞之三百 @淮 人間訓}: 明年, "o ano seguinte" (明日, "o dia seguinte": o dia que clareia depois).
+
 ## 天
 a: {悠悠昊天，曰父母且 @詩 小雅 巧言}: "imenso céu, a quem chamamos pai e mãe"; {天不可信，我道惟寧〈文〉王德 @書 君奭}: 周公: "não se pode confiar no Céu (que o mandato dure); o nosso caminho é a virtude do rei 文"; {敢敬告天子 @書 康王之誥}: 天子, "o filho do Céu", o rei.
 b: {天道遠，人道邇 @左 昭公 18}: 子產, recusando um sacrifício pedido por um adivinho: "o caminho do Céu é distante, o caminho dos homens é próximo".
@@ -1099,7 +1100,7 @@ c: {王立於沼上，顧鴻雁麋鹿 @孟 梁惠王上}: o rei no seu parque, "
 ## 膚
 a: {殷士膚敏，祼將于京 @詩 大雅 文王}: "os nobres de 殷, grandes e ágeis, servem a libação na capital (dos Zhou)" (膚 = "grande, belo"); {薄伐玁狁，以奏膚公 @詩 小雅 六月}: "atacamos os 玁狁 e cumprimos um grande feito".
 b: {手如柔荑，膚如凝脂 @詩 國風 碩人}: "as mãos como brotos macios, a pele como gordura coalhada" (a beleza da noiva); {膚受之愬 @論 顏淵}: "as queixas que entram pela pele" (as calúnias que ferem de perto).
-c: {豕脀：臂一、脊一、胁一、肤三 @儀 有司}: no rito, as carnes do porco: "um braço, um lombo, uma costela, três de 膚" (a carne com a pele); {餓其體膚 @孟 告子下}: "faz passar fome o seu corpo e a sua pele" (o céu, antes de dar uma grande tarefa).
+c: {膚祭三，取諸左膉上 @儀 士虞禮}: no rito do enterro, a oferenda: "três (pedaços) de 膚 (a carne com a pele), tirados do alto do pescoço, do lado esquerdo"; {餓其體膚 @孟 告子下}: "faz passar fome o seu corpo e a sua pele" (o céu, antes de dar uma grande tarefa).
 
 ## 臀
 b: {其母夢神規其臀以墨 @國 周語下}: "a mãe sonhou que um deus lhe desenhava com tinta (um sinal) nas nádegas" (o duque 黑臀 de 晉); {晉侯黑臀卒于扈 @左 宣公 9}: a morte do duque 黑臀.
@@ -1400,28 +1401,13 @@ c: {天地與我並生，萬物與我爲一 @莊 齊物論}: "o céu e a terra n
 
 ## 左
 a: {廼慰廼止，廼左廼右 @詩 大雅 緜}: os Zhou chegam à planície de 周原: "então se assentaram, então ficaram; então (dividiram) à esquerda e à direita"; {先輅在左塾之前，次輅在右塾之前 @書 顧命}: no funeral do rei 成, "o primeiro carro diante do pavilhão da esquerda, o segundo diante do da direita".
-b: {參差荇菜，左右流之 @詩 國風 關雎}: "as plantas aquáticas desiguais: à esquerda e à direita (se colhem)"; {左史倚相趨過 @左 昭公 12}: 左史, "o escriba da esquerda", um cargo.
+b: {參差荇菜，左右采之 @詩 國風 關雎}: "as plantas aquáticas desiguais: à esquerda e à direita (se colhem)"; {左史倚相趨過 @左 昭公 12}: 左史, "o escriba da esquerda", um cargo.
 c: {軍尚左，卒尚右 @禮 少儀}: "o exército honra a esquerda; os soldados a pé, a direita"; {二三子皆尚左 @禮 檀弓上}: 孔子, de luto pela irmã, cruza as mãos com a direita por cima, e os discípulos o imitam; ele explica que é por causa do luto, e "os discípulos todos puseram a esquerda por cima".
 
 ## 右
 a: {伊嘏文王，既右饗之 @詩 周頌 我將}: "o grande rei 文 aceitou (a oferenda) e nos ajuda (右)"; {既右烈考，亦右文母 @詩 周頌 雝}: "ajudou (右) o pai glorioso, e também a mãe culta"; {保右命之，自天申之 @詩 大雅 假樂}: "protege-o, ajuda-o (右), dá-lhe o mandato; do céu isso se repete" (compare 自天祐之, [[Hex14L6]]).
 b: {太子遂行，狐突御戎，先友為右 @國 晉語一}: no carro de guerra, "狐突 conduzia, e 先友 era o da direita" (車右, o lanceiro que ia à direita).
 c: {凡女拜，尚右手 @禮 內則}: "quando a mulher se inclina, põe a mão direita por cima".
-
-## 中
-a: {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olha o meio da floresta (中林): quantos cervos!" (compare 惟入于林中, [[Hex03L3]]); {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo há uma cabana; nas bordas, melões".
-b: {各設中于乃心 @書 盤庚中}: "que cada um ponha um 中 no seu coração"; {晉侯作三行以禦狄，荀林父將中行 @左 僖公 28}: "o senhor de 晉 formou três colunas (行) contra os 狄; 荀林父 comandava a coluna do meio (中行)"; {及日中 @左 成公 10}: "chegado o meio-dia"; {及戰，射共王，中目 @左 成公 16}: "na batalha, atirou no rei 共 e acertou-lhe (中) o olho".
-c: {其大本擁腫而不中繩墨，其小枝卷曲而不中規矩 @莊 逍遙遊}: a grande árvore 樗: "o tronco é nodoso e não se ajusta (不中) ao fio de prumo; os galhos são tortos e não se ajustam ao compasso e ao esquadro" — inútil para o carpinteiro; e, responde 莊子, por isso nenhum machado a corta.
-
-## 明
-a: {明明在下，赫赫在上 @詩 大雅 大明}: "luminoso embaixo, resplandecente em cima" (a virtude do rei na terra, o mandato no céu); {祀事孔明，先祖是皇 @詩 小雅 信南山}: "o sacrifício é muito claro (bem feito): os antepassados o apreciam"; {用寧王遺我大寶龜，紹天明 @書 大誥}: "uso a grande tartaruga preciosa que o rei 寧 (文) nos deixou, que continua a luz do céu".
-b: {東方未明，顛倒衣裳 @詩 國風 東方未明}: "o leste ainda não clareou: vestimos a roupa de cabeça para baixo" (chamados pelo senhor).
-c: {欲是其所非而非其所是，則莫若以明 @莊 齊物論}: "se queremos afirmar o que os outros negam e negar o que afirmam, nada é melhor do que a claridade (以明)".
-
-## 未
-a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o antepassado 古公亶父 cavava abrigos e grutas: ainda não (未) havia casas"; {夜如何其？夜未央 @詩 小雅 庭燎}: "como vai a noite? A noite ainda não chegou ao meio".
-b: {周公曰：「未可以戚我先王。」 @書 金縢}: o rei está doente; os dois duques querem consultar a tartaruga, e 周公 diz: "ainda não (未) se pode afligir os nossos reis antepassados"; {曰予未有室家 @詩 國風 鴟鴞}: o pássaro cujo ninho foi destruído: "eu ainda não tenho casa".
-c: {有以爲未始有物者，至矣，盡矣 @莊 齊物論}: "houve os que pensavam que ainda não (未始) havia coisas: esses chegaram ao ponto mais alto, ao fim".
 
 ## 九
 a: {鶴鳴于九皐，聲聞于野 @詩 小雅 鶴鳴}: "a garça canta nos nove pântanos (九皐, os mais distantes), e a voz se ouve no campo"; {肆高宗之享國，五十有九年 @書 無逸}: "高宗 (o rei 武丁, o mesmo de [[Hex63L3]]) reinou cinquenta e nove anos".
