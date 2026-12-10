@@ -86,3 +86,7 @@
 需: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: []}
 訟: {jiaguwen: [], jinwen: all, chuwenzi: [0, 8], qinwenzi: [0]}
 比: {jiaguwen: all, jinwen: [0, 1, 3, 4, 7], chuwenzi: [0, 2], qinwenzi: [0]}
+畜: {jiaguwen: all, jinwen: [0, 2, 3, 4], chuwenzi: [0, 2, 4], qinwenzi: [0]}
+履: {jiaguwen: all, jinwen: [0, 2, 4, 6, 8, 9, 12, 13], chuwenzi: [0, 5, 6], qinwenzi: [0]}
+泰: {jiaguwen: [], jinwen: [], chuwenzi: [0, 4, 5, 7], qinwenzi: [0]}
+否: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: []}

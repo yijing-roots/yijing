@@ -538,3 +538,26 @@ a: {王此大邦，克順克比 @詩 大雅 皇矣}: "reinou sobre este grande p
 b: {擇善而從之曰比 @左 昭公 28}: comentando o mesmo poema (皇矣): "escolher o bem e segui-lo chama-se 比"; {君子周而不比，小人比而不周 @論 爲政第二}: "o nobre se liga a todos e não forma grupo (比); o mesquinho forma grupo e não se liga a todos" (aqui 比 é a parcialidade).
 c: {取食之重者與禮之輕者而比之 @孟 告子下}: "comparar" (pôr lado a lado).
 d: {聾之比於人也 @淮 泰族訓}: "comparado a (比於)": quem não estuda, comparado a quem estuda, é como o surdo-mudo comparado às outras pessoas.
+
+## 畜
+a: {拊我畜我 @詩 小雅 蓼莪}: "(meu pai me gerou, minha mãe me nutriu,) me acariciou, me criou (畜)"; {爾不我畜，復我邦家 @詩 小雅 我行其野}: "tu não me sustentas: volto à minha terra" (a mulher abandonada).
+b: {君賜生，必畜之 @論 鄉黨}: "quando o senhor lhe dava um animal vivo, ele o criava"; {六畜玩好必從 @國 楚語下}: 六畜, "os seis animais domésticos" (cavalo, boi, carneiro, porco, cão, galinha).
+c: {雞豚狗彘之畜，無失其時 @孟 梁惠王上}: "criar galinhas, leitões, cães e porcos, sem perder as épocas certas"; {畜積在外 @墨 雜守}: 畜積 (= 蓄積), "as reservas (de grão) ficam fora (dos muros)".
+d: {毋收六畜 @淮 兵略訓}: "não tomeis os animais (do povo)", ordem a um exército.
+
+## 履
+a: {如履薄冰 @詩 小雅 小宛}: "como quem pisa gelo fino"; {糾糾葛屨，可以履霜 @詩 小雅 大東}: "sandálias de cânhamo trançado, para pisar a geada" (as mesmas palavras 履霜 do [[Hex02L1]]).
+b: {福履綏之 @詩 國風 樛木}: 福履, "a felicidade, as bênçãos" (o [[Erya]]: 履，祿也); {如臨深淵，如履薄冰 @左 僖公 22}: a citação do Shijing, "como à beira de um abismo, como pisando gelo fino".
+c: {夫迹，履之所出，而迹豈履哉 @莊 天運}: "as pegadas saem dos sapatos; mas as pegadas são os sapatos?"; {君子所履，小人所視 @孟 萬章下}: "o (caminho) que o nobre pisa, o povo olha" (citando o Shijing).
+d: {待履而行地 @淮 人間訓}: "precisam do sapato para andar na terra".
+
+## 泰
+b: {臣筮之，得泰之八。曰：是謂天地配亨，小往大來 @國 晉語四}: uma consulta: "obtive o 泰 (o [[Hex11]]) com o oito; diz: 'céu e terra se unem e passam; o pequeno vai, o grande vem'" (as palavras do julgamento do [[Hex11]]); {君子泰而不驕；小人驕而不泰 @論 子路}: "o nobre é sereno (泰), sem arrogância; o mesquinho é arrogante, sem serenidade"; {季氏旅於泰山 @論 八佾}: 泰山, a grande montanha do leste.
+c: {輕用則侈泰 @韓 六反}: "gastar sem cuidado leva ao excesso" (泰 = demais, além da medida).
+d: {天一，地一，泰一 @史 卷12}: 泰一, "o Grande Um", o deus supremo do culto dos Han.
+
+## 否
+a: {國雖靡止，或聖或否 @詩 小雅 小旻}: "embora o país não seja grande, há uns que são sábios, outros não".
+b: {聽則進，否則退 @國 晉語九}: "se (o senhor) escuta, avança; se não, retira-se".
+c: {否，我四十不動心 @孟 公孫丑上}: "não: aos quarenta anos eu já não deixava o coração se agitar" (否 como resposta, "não").
+d: {故易有否泰 @漢 卷36}: "por isso o Yi tem 否 e 泰" (os [[Hex12]] e [[Hex11]]), e logo depois {否者，閉而亂也 @漢 卷36}: "否 é fechado e em desordem", enquanto 泰 é "aberto e em ordem" (通而治); {別然否 @史 卷128}: "distinguir o sim e o não", dito dos adivinhos (o capítulo das tartarugas e dos 筮).
