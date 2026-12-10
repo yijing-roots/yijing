@@ -441,6 +441,11 @@ c: {挫鍼治繲，足以餬口 @莊 人間世}: o aleijado 支離疏 ganha a vi
 ## 肫
 c: {羹飪，升左肩、臂、臑、肫、胳 @儀 士虞禮}: um dos cortes da perna do animal do sacrifício (acima); {繆繆肫肫，其事不可循 @荀 哀公篇}: 肫肫, "profundo, insondável", dito do grande sábio (perto do 肫肫其仁 do 中庸).
 
+## 能
+a: {握粟出卜，自何能穀 @詩 小雅 小宛}: "com um punhado de grão na mão, saio para consultar a sorte: de onde poderei (能) ter o bem?"; {柔遠能邇，以定我王 @詩 大雅 民勞}: "acalmar os de longe, saber lidar (能) com os de perto, para firmar o nosso rei".
+b: {能近取譬，可謂仁之方也已 @論 雍也}: "saber (能) tomar o exemplo do que está perto: esse é o caminho do 仁".
+c: {人之所不學而能者，其良能也 @孟 盡心上}: "o que a pessoa sabe fazer (能) sem aprender é a sua capacidade boa, de nascença".
+
 ## 膏
 b: {疾不可為也，在肓之上，膏之下 @左 成公 10}: 膏, a gordura junto ao coração; a doença do duque se esconde "acima do 肓, abaixo do 膏", onde nenhum remédio chega (daí 病入膏肓); {如百穀之仰膏雨焉 @左 襄公 19}: 膏雨, "a chuva que nutre os grãos".
 c: {膏腴之地也 @策 秦 四}: 膏腴, "terra gorda, fértil".
@@ -482,6 +487,11 @@ a: {人亦有言，靡哲不愚 @詩 大雅 抑}: "há um ditado"; {無言不讎
 b: {仲可懷也，父母之言，亦可畏也 @詩 國風 將仲子}: "as palavras dos pais"; {乃流言於國 @書 金縢}: 流言, "boatos".
 c: {天不言，以行與事示之而已矣 @孟 萬章上}: "o céu não fala: mostra pelos atos e acontecimentos".
 d: {不言之辯，不道之道 @淮 本經訓}: "a eloquência sem palavras".
+
+## 說
+a: {未見君子，憂心弈弈；既見君子，庶幾說懌 @詩 小雅 頍弁}: "sem ver o senhor, o coração aflito; ao vê-lo, enfim contentes (說懌)" (說 = 悅, "alegre").
+b: {學而時習之，不亦說乎 @論 學而}: "aprender e praticar no tempo certo: não é uma alegria (說)?".
+c: {我將見楚王，說而罷之 @孟 告子下}: "vou ver o rei de 楚 e convencê-lo (說) a parar (a guerra)" (說 = "persuadir").
 
 ## 資
 a: {喪亂蔑資，曾莫惠我師 @詩 大雅 板}: (acima).
