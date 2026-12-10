@@ -869,3 +869,18 @@ c: {名者，實之賓也 @莊 逍遙遊}: "o nome é o hóspede da realidade (�
 a: {媚茲一人，應侯順德 @詩 大雅 下武}: 一人, "o homem único", o rei; {人知其一，莫知其他 @詩 小雅 小旻}: "as pessoas sabem uma coisa e não sabem as outras".
 b: {一之日觱發，二之日栗烈 @詩 國風 七月}: no calendário do 七月, "nos dias do (mês) um, o vento gelado; nos dias do dois, o frio cortante"; {夫戰，勇氣也。一鼓作氣，再而衰，三而竭 @左 莊公 10}: "a batalha é coragem: ao primeiro tambor ela se levanta, ao segundo enfraquece, ao terceiro se esgota".
 c: {天地與我並生，萬物與我爲一 @莊 齊物論}: "o céu e a terra nasceram comigo, e as dez mil coisas e eu somos um".
+
+## 左
+a: {廼慰廼止，廼左廼右 @詩 大雅 緜}: os Zhou chegam à planície de 周原: "então se assentaram, então ficaram; então (dividiram) à esquerda e à direita"; {先輅在左塾之前，次輅在右塾之前 @書 顧命}: no funeral do rei 成, "o primeiro carro diante do pavilhão da esquerda, o segundo diante do da direita".
+b: {參差荇菜，左右之 @詩 國風 關雎}: "as plantas aquáticas desiguais: à esquerda e à direita (se colhem)"; {左史倚相趨過 @左 昭公 12}: 左史, "o escriba da esquerda", um cargo.
+c: {軍尚左，卒尚右 @禮 少儀}: "o exército honra a esquerda; os soldados a pé, a direita"; {二三子皆尚左 @禮 檀弓上}: 孔子, de luto pela irmã, cruza as mãos com a direita por cima, e os discípulos o imitam; ele explica que é por causa do luto, e "os discípulos todos puseram a esquerda por cima".
+
+## 右
+a: {伊嘏文王，既右饗之 @詩 周頌 我將}: "o grande rei 文 aceitou (a oferenda) e nos ajuda (右)"; {既右烈考，亦右文母 @詩 周頌 雝}: "ajudou (右) o pai glorioso, e também a mãe culta"; {保右命之，自天申之 @詩 大雅 假樂}: "protege-o, ajuda-o (右), dá-lhe o mandato; do céu isso se repete" (compare 自天祐之, [[Hex14L6]]).
+b: {太子遂行，狐突御戎，先友為右 @國 晉語一}: no carro de guerra, "狐突 conduzia, e 先友 era o da direita" (車右, o lanceiro que ia à direita).
+c: {凡女拜，尚右手 @禮 內則}: "quando a mulher se inclina, põe a mão direita por cima".
+
+## 中
+a: {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olha o meio da floresta (中林): quantos cervos!" (compare 惟入于林中, [[Hex03L3]]); {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo há uma cabana; nas bordas, melões".
+b: {各設中于乃心 @書 盤庚中}: "que cada um ponha um 中 no seu coração"; {晉侯作三行以禦狄，荀林父將中行 @左 僖公 28}: "o senhor de 晉 formou três colunas (行) contra os 狄; 荀林父 comandava a coluna do meio (中行)"; {及日中 @左 成公 10}: "chegado o meio-dia"; {及戰，射共王，中目 @左 成公 16}: "na batalha, atirou no rei 共 e acertou-lhe (中) o olho".
+c: {其大本擁腫而不中繩墨，其小枝卷曲而不中規矩 @莊 逍遙遊}: a grande árvore 樗: "o tronco é nodoso e não se ajusta (不中) ao fio de prumo; os galhos são tortos e não se ajustam ao compasso e ao esquadro" — inútil para o carpinteiro; e, responde 莊子, por isso nenhum machado a corta.
