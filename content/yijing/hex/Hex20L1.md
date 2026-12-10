@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       初六：童觀，小人无咎，君子吝。
     fu: …六童觀…小人无咎…君子吝卜次…
-    mw: 初六童觀小人无咎君子閵
+    mw: 初六童觀小人无咎君子[[閵-mw]]
     sh: …
 tuanzhuan: # commentary
   sources:

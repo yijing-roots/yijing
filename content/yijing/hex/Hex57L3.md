@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九三：頻巽，吝。
-    mw: 九三編筭閵乚
+    mw: 九三編筭[[閵-mw]]乚
     sh: …
     xp: …顯巽吝
 variants:

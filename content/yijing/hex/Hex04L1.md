@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初六：發蒙，利用刑人，用說桎梏，以往吝。
-    mw: 初六廢蒙利用㓝人乚用說桎梏巳往閵
+    mw: 初六廢蒙利用㓝人乚用說桎梏巳往[[閵-mw]]
     sh: …
     xp: …六…
 variants:

@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       九四：來徐徐，困于金車，吝，有終。
-    mw: 九四來徐＝困于�車閵有終乚
+    mw: 九四來徐＝困于�車[[閵-mw]]有終乚
     sh: …
 variants:
   - s: jd

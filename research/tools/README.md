@@ -26,7 +26,7 @@ opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
   here. The segmenter can miss thin marks (＝, 三), so confirm a stretch with
   `glyph.py ... --notrim` when in doubt. Indices change with --dpi.
 - `silk.py COL 上|下 [y0 y1] [--wide N] [--out f.png]`: crops a Mawangdui silk column
-  (mawangdui-hi). Column positions are approximate: confirm by content.
+  (mawangdui-hi), centred on the column's mid-height x (`mwhn_cols.json`): confirm by content.
 - `segment.py PDF PAGE X0 Y0 X1 Y1 sheet.png [--dpi] [--gap] [--thr] [--ink] [--save N:f.png]`:
   splits a vertical strip into glyphs, numbered top to bottom; --save prints the glyph's
   page-fraction y. For the colour bamboo scan use `--thr 160 --ink 165`; for the silk
@@ -98,9 +98,10 @@ opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
   Referer header (the script sends it).
 - Pages are cached in `srcmat/web/`. Nothing about the project is sent to these sites,
   only the character being looked up.
-- `silk.py` can be off by one column: on p.19 (下, columns 32-46), `silk.py 42 下` returns the
-  column labelled 四三下 (43下), and `silk.py 43 下` returns 44下. Always read the printed label
-  at the bottom of the crop.
+- `silk.py` uses the same map (`mwhn_cols.json`, since 2026-12-10; the old label-based
+  `silk_columns.json` is kept in `mwcols/silk_columns_old.json`). Before that it could be off by
+  one column (on p.19 `silk.py 42 下` returned 43下). The printed label at the bottom of a crop
+  is not proof: Zhang's labels drift against the silk on some pages.
 
 NOTE (2026-12-08): sh and sh2 were merged. `sh` in the hexagram files is now OUR transcription (the old sh2);
 Shaughnessy's values are only in content/sources/Unearthing the Changes - Xangai.pt-br.md (and in
@@ -129,9 +130,19 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
 ## Mawangdui: the Hunan Museum photos (srcmat/web-found/mawangdui-hnmuseum)
 - `mwhn.py COL 上|下 [N] [--wide K] [--out F] [--sheet S]`: the column from the museum's 2009
   colour photo (4080×5440, ~100-130 px a character), straightened, with a rough numbered glyph
-  sheet; with N, glyph N of the sheet. Column positions are approximate (silk_columns.json, p.24
-  corrected, in mwhn_cols.json; on pp.14 and 18-21 neighbouring keys can point to the same
-  column): confirm by the text.
+  sheet; with N, glyph N of the sheet. Column map: `mwhn_cols.json`, `{"37u": [page, x at
+  mid-height, slope dx/dy]}` (page fractions of mawangdui-hi.pdf; a 4th item "no text found"
+  marks a half-column with no ink on Zhang's photo, its x interpolated). Rebuilt 2026-12-10: the
+  old map (from the printed labels, snapped to the darkest nearby column) sent two keys to one
+  column in 61 places (6/7上, 37/38上, 36-46下, 49-64下, 81-94下…), so crops near them were of
+  the neighbouring column. The new one tracks each text column down the page
+  (`mwcols/seedtrack.py`), numbers them right to left, and on the lower halves (where whole
+  half-columns are lost or empty) fixes the numbering by content: a hexagram that ends in the
+  upper half leaves its lower half empty, and characters of known lines (the usage-page crops,
+  e.g. Hex45L3 䦈 in 59下, Hex07L3 in 50上, Hex36L1 in 51上, Hex21L5 in 79下) sit in the right
+  column (`mwcols/build.py` holds the numbering; `mwcols/hexcheck.py` checks every -mw crop
+  against the hexagram order). The printed labels under the columns are not reliable for this:
+  on several pages they are shifted by up to one column. Still confirm a crop by its text.
 - `mwhn.py --side FILE X Y R`: the museum photo around X,Y beside the same region of
   mawangdui-hi.pdf warped onto it (they line up to a few px): the quickest way to find and count.
 - `mwhn.py --find OLDCROP.png COL上|下`: finds an old mawangdui-hi crop (e.g. a usage page's

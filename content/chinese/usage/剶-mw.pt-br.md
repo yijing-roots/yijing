@@ -6,7 +6,7 @@ No [[Hex23]], onde o texto recebido tem 剝 ("descascar, arrancar a casca"), o M
 ![Foto do Museu de Hunan](/chinese/pict/剶-mw-hn.png)
 
 ::: figcaption
-[[Hunan Museum]] — foto de 2009, coluna 11上
+[[Hunan Museum]] — foto de 2009, coluna 12上
 :::
 
 ::: older-photos
@@ -14,7 +14,7 @@ No [[Hex23]], onde o texto recebido tem 剝 ("descascar, arrancar a casca"), o M
 ![Manuscrito](/chinese/pict/剶-mw-original-wbg.png)
 
 ::: figcaption
-[[Zhang Zhenglang]] \[p.14 do PDF, coluna 11上, nome do hexagrama, logo após o desenho do hexagrama]
+[[Zhang Zhenglang]] \[p.14 do PDF, coluna 12上, nome do hexagrama, logo após o desenho do hexagrama]
 :::
 
 :::

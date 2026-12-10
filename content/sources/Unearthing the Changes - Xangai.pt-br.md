@@ -76,8 +76,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 其 → 丌;  → [[⿱青示-sh]]
 * [[Hex06L3]]
     * Shaughnessy: 六晶飤舊㥁貞礪冬吉或從王事亡成
-    * Nosso: 六晶飤舊悳貞礪冬吉或從王事亡成
-    * Diferenças: 㥁 → 悳
+    * Nosso: 六晶飤舊悳貞[[𥖣-sh]]冬吉或從王事亡成
+    * Diferenças: 㥁 → 悳; 礪 → [[𥖣-sh]]
 * [[Hex06L4]]
     * Shaughnessy: 九四不克訟即令愈安貞吉
     * Nosso: 九四不克訟[[⿺辶复-sh]]即[[令-sh]]愈安貞吉
@@ -401,7 +401,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 尔 → [[豫-sh]]尒
 * [[Hex27L2]]
     * Shaughnessy: 六二曰[[⿺辶真-sh]]頤[[⿱弜⿱隹心-sh]]經于北洍征凶
-    * Nosso: 六二曰[[⿺辶真-sh]]頤[[⿱弜⿱隹心-sh]]經于北洍征凶
+    * Nosso: 六二曰[[⿺辶真-sh]]頤[[⿱弜⿱隹心-sh]]經于[[北-sh]]洍征凶
     * Sem diferenças.
 * [[Hex27L3]]
     * Shaughnessy: 六晶[[⿱弜⿱隹心-sh]]頤貞凶十年勿用亡卣
@@ -452,7 +452,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 其拇 → 丌[[unk-拇-sh]]
 * [[Hex31L6]]
     * Shaughnessy: 上六欽[[⿰父頁-sh]]夹䏦[[sh-outer-black]]
-    * Nosso: 上六欽[[⿰父頁-sh]]夾䏦[[sh-outer-black]]
+    * Nosso: 上六欽[[⿰父頁-sh]]夾[[䏦-sh]][[sh-outer-black]]
     * Diferenças: 夹 → 夾
 
 ## [[Hex32]]
@@ -757,8 +757,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex49]] (texto)
     * Shaughnessy: 革[[sh-outer-black]]攺日廼孚元羕貞𥝢貞𠳨亡
-    * Nosso: 革[[sh-outer-black]]攺日卤孚元羕貞[[𥝢-sh]]貞呣亡
-    * Diferenças: 廼 → 卤; 𠳨 → 呣
+    * Nosso: 革[[sh-outer-black]]攺日卤孚元羕貞[[𥝢-sh]]貞[[呣-sh]]亡
+    * Diferenças: 廼 → 卤; 𠳨 → [[呣-sh]]
 * [[Hex49L1]]
     * Shaughnessy: 初九[[⿱巩女-sh]]用黃牛之革
     * Nosso: 初九[[⿱巩女-sh]]用黃牛之革
@@ -780,7 +780,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex52]] (texto)
     * Shaughnessy: 艮[[sh-outer-black]]其伓不蒦其身行其廷不…
-    * Nosso: 艮[[sh-outer-black]]丌伓不[[⿱隹𠬪-sh]]丌身行丌廷不…
+    * Nosso: 艮[[sh-outer-black]]丌[[伓-sh]]不[[⿱隹𠬪-sh]]丌身行丌廷不…
     * Diferenças: 其 → 丌; 蒦其 → [[⿱隹𠬪-sh]]丌; 其 → 丌
 * [[Hex52L1]]
     * Shaughnessy: …其止亡咎𥝢羕貞
@@ -950,8 +950,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 如 → 女
 * [[Hex63L6]]
     * Shaughnessy: 上六需其首礪[[sh-solid-red-inner-black]]
-    * Nosso: 上六需丌首礪[[sh-solid-red-inner-black]]
-    * Diferenças: 其 → 丌
+    * Nosso: 上六需丌首[[𥖣-sh]][[sh-solid-red-inner-black]]
+    * Diferenças: 其 → 丌; 礪 → [[𥖣-sh]]
 
 ## [[Hex64]]
 
