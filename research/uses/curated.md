@@ -2148,3 +2148,18 @@ b: {天大雷電以風，禾盡偃，大木斯拔 @書 金縢}: "o céu deu gran
 ## 彙
 * Não aparece nos textos que temos antes dos Han, a não ser citando o Zhouyi.
 d: {在下位，則思與其類俱進，易曰：拔茅茹以其彙，征吉 @漢 卷36}: "estando embaixo, pensa em avançar junto com os da sua espécie; o 易 diz: 拔茅茹以其彙，征吉" (劉向, num memorial ao imperador: 彙 lido como 類, "a espécie, os semelhantes").
+
+## 遺
+a: {彼有遺秉，此有滯穗，伊寡婦之利 @詩 小雅 大田}: "ali há feixes deixados, aqui espigas esquecidas: são o ganho das viúvas"; {周餘黎民，靡有孑遺 @詩 大雅 雲漢}: "do povo que restou de 周, não sobrou nem um só" (a seca); {用寧王遺我大寶龜 @書 大誥}: "o rei 寧 (文) me deixou a grande tartaruga preciosa".
+b: {古之遺直也 @左 昭公 14}: "(叔向) é a retidão que os antigos deixaram" (palavras de 孔子).
+
+## 平
+a: {神之聽之，終和且平 @詩 小雅 伐木}: "os espíritos escutam: por fim, harmonia e paz"; {脩之平之，其灌其栵 @詩 大雅 皇矣}: "podaram, aplainaram: os arbustos, as árvores tortas"; {赫赫師尹，不平謂何 @詩 小雅 節南山}: "o grande mestre 尹, tão ilustre: por que não é justo (平, 'nivelado')?".
+
+## 翩
+a: {翩翩者鵻，烝然來思 @詩 小雅 南有嘉魚}: "esvoaçando, as rolas chegam em bando"; {四牡騤騤，旟旐有翩 @詩 大雅 桑柔}: "os quatro cavalos, fortes; as bandeiras tremulam".
+b: {翩彼飛鴞，集于泮林 @詩 魯頌 泮水}: "esvoaça aquela coruja, e pousa no bosque do 泮".
+
+## 乙
+a: {以至于帝乙，罔不明德慎罰 @書 多方}: "(de 成湯) até 帝乙, nenhum deixou de tornar clara a virtude e de ser cuidadoso nos castigos"; {予惟乙卯，朝至于洛師 @書 洛誥}: "no dia 乙卯, de manhã, cheguei a 洛" (周公).
+b: {冬，十有二月，乙亥，齊侯小白卒 @左 僖公 17}: "no inverno, no décimo segundo mês, no dia 乙亥, morreu 小白, o senhor de 齊" (os dias contados pelo ciclo de sessenta).
