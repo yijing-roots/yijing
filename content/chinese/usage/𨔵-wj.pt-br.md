@@ -18,6 +18,15 @@ No nome do [[Hex33]] (遯, "retirar-se", ou "o leitão" na leitura de Shaughness
 * 遯 tem 豚 ("leitão") no lugar de 彖: os dois desenham o porco.
 * Até 2026-12-10 o nosso `wj` tinha 𨔡 (U+28521, outro caractere do Unicode), mas a imagem e o livro de Shaughnessy mostram 𨔵 (U+28535, ⿺辶彖). Corrigido.
 
+### Formas antigas
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]] (nenhum dos dois tem formas antigas de 𨔵; de 遯 só há formas de Han).
+* 彖 (o porco):
+    * Ossos oraculares (dinastia Shang, grupo 賓組, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/彖-575_4_1-wbg.png) — [[Zi Tools]] 575_4_1.
+    * Bronze (Zhou do Oeste, início): ![bronze](/chinese/pict/hist/彖-1367_2_1-wbg.png) — [[Zi Tools]] 1367_2_1; ![bronze](/chinese/pict/hist/彖-xxt-jw1-wbg.png) — [[Xiaoxuetang]], 作周公簋, 集成4241.
+    * Escrita de Chu (tiras de 信陽): ![escrita de Chu](/chinese/pict/hist/彖-848_4_0-wbg.png) — [[Zi Tools]] 848_4_0; ![escrita de Chu](/chinese/pict/hist/彖-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 信2.01.
+* 《說文》：“彖，豕走也。从彑从豕省。” e “遯，逃也。从辵，从豚。” (citados do [[Xiaoxuetang]])
+* O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
+
 ## Interpretações
 * (Shaughnessy) "Piglet", o leitão, como em 遯.
 * *(Interpretação nossa)* O desenho é o porco que corre pelo caminho: o leitão que foge, "retirar-se".

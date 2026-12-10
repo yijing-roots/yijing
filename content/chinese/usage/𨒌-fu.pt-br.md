@@ -23,7 +23,11 @@ No julgamento do [[Hex25]] (其匪正有眚, "se não for 正, há desgraça"), 
 * As imagens do livro são pequenas: o desenho e a foto só permitem conferir a forma geral (observação nossa, 2026-12-10).
 
 ### Formas antigas
-Ainda não consultadas para esta página (o [[CUHK Lexis]] estava fora do ar em 2026-12-10).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
+* 𨒌 (ir, com 正):
+    * Ossos oraculares (dinastia Shang, grupo 賓組, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/𨒌-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 續1.3.2 合15515.
+    * Bronze (Zhou do Oeste, meio): ![bronze](/chinese/pict/hist/𨒌-171_4_0-wbg.png) — [[Zi Tools]] 171_4_0; ![bronze](/chinese/pict/hist/𨒌-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 追簋, 集成4221.
+* O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura
 * [[Unearthing the Changes]] escreve 𨒌, como o 釋文.

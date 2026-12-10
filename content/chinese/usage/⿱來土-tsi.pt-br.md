@@ -24,7 +24,12 @@ Uma das duas formas do nome do trigrama 震 ([[Hex51]]) no [[Tsinghua Shifa]] (o
 * Os outros textos: veja o [[Hex51]] (o 歸藏 de 馬國翰, `ma`, tem 釐).
 
 ### Formas antigas
-* 來: veja as formas em [[⿱來土-sh]] (ossos oraculares, bronze, Chu).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]; mais formas em [[⿱來土-sh]].
+* 來:
+    * Ossos oraculares (dinastia Shang, grupo 賓組, c. 1250-1190 AEC), o pé de trigo com as raízes: ![ossos oraculares](/chinese/pict/hist/來-366_4_1-wbg.png) — [[Zi Tools]] 366_4_1.
+    * Bronze (Zhou do Oeste, início): ![bronze](/chinese/pict/hist/來-707_1_0-wbg.png) — [[Zi Tools]] 707_1_0.
+    * Escrita de Chu (九店): ![escrita de Chu](/chinese/pict/hist/來-524_10_0-wbg.png) — [[Zi Tools]] 524_10_0.
+    * Escrita de Chu com um traço a mais embaixo, como no 筮法 (包山 e as tiras de adivinhação de 天星觀): ![escrita de Chu](/chinese/pict/hist/來-xxt-ch2-wbg.png) — [[Xiaoxuetang]], 包2.132反; ![escrita de Chu](/chinese/pict/hist/來-xxt-ch3-wbg.png) — [[Xiaoxuetang]], 天卜.
 * O [[CUHK Lexis]] estava fora do ar quando esta página foi feita (2026-12-10).
 
 ### Na literatura

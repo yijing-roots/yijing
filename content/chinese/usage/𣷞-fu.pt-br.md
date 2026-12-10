@@ -22,7 +22,12 @@ Em [[Hex38L3]] (見輿曳其牛, "vê a carroça puxada, o seu boi…"), o texto
 * As imagens do livro são pequenas: o desenho e a foto só permitem conferir a forma geral (observação nossa, 2026-12-10).
 
 ### Formas antigas
-Ainda não consultadas para esta página (o [[CUHK Lexis]] estava fora do ar em 2026-12-10).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
+* 𣷞, nos 石鼓文 (os "tambores de pedra" de Qin, Primavera e Outono): ![tambores de pedra](/chinese/pict/hist/𣷞-11_27-wbg.png) — [[Zi Tools]] 11_27.
+* 枼 (a árvore com as folhas):
+    * Ossos oraculares (dinastia Shang, grupo 賓組, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/枼-384_5_3-wbg.png) — [[Zi Tools]] 384_5_3.
+    * Bronze (Zhou do Oeste, início): ![bronze](/chinese/pict/hist/枼-738_1_0-wbg.png) — [[Zi Tools]] 738_1_0; (Primavera e Outono, meio): ![bronze](/chinese/pict/hist/枼-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 𦅫鎛, 集成271.
+* O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura
 * [[Unearthing the Changes]] escreve 𣷞, como o 釋文.

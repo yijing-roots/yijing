@@ -23,10 +23,12 @@ O nome do trigrama 坎 ([[Hex29]]) no [[Tsinghua Shifa]] (o 《筮法》 das tir
 * Mawangdui, no comentário 衷, também tem 勞 (veja o [[Hex29]]).
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]].
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 勞:
+    * Ossos oraculares (dinastia Shang, grupo 出組, c. 1190-1150 AEC), 衣 com pequenos traços em cima (fogo?): ![ossos oraculares](/chinese/pict/hist/勞-791_5_0-wbg.png) — [[Zi Tools]] 791_5_0.
     * Bronze (Primavera e Outono, meio): ![bronze](/chinese/pict/hist/勞-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 𦅫鎛, 集成271.
+    * Bronze (Primavera e Outono, fim): ![bronze](/chinese/pict/hist/勞-1910_2_0-wbg.png) — [[Zi Tools]] 1910_2_0.
     * Escrita de Chu (tiras de 郭店, c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/勞-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.尊.24.
     * Escrita de Qin (tiras de 睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/勞-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.為12.
     * 《說文》：“勞，劇也。从力，熒省。熒火燒冂，用力者勞。” (citado do [[Xiaoxuetang]])

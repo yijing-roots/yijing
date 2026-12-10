@@ -22,7 +22,11 @@ Em [[Hex28L2]], a adivinhação das tiras de Fuyang termina em 有罪而𠨧徙 
 * As imagens do livro são pequenas: o desenho e a foto só permitem conferir a forma geral (observação nossa, 2026-12-10).
 
 ### Formas antigas
-Ainda não consultadas para esta página (o [[CUHK Lexis]] estava fora do ar em 2026-12-10).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
+* 𠨧:
+    * Textos de aliança de 侯馬 (侯馬盟書, Primavera e Outono, fim, séc. V AEC), as duas mãos que levantam algo sobre a pessoa ajoelhada: ![textos de aliança de Houma](/chinese/pict/hist/𠨧-452_1_0-wbg.png) — [[Zi Tools]] 452_1_0.
+* 遷, escrita de Chu (com 辶): ![escrita de Chu](/chinese/pict/hist/遷-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 望1.13 (tiras de 望山); ![escrita de Chu](/chinese/pict/hist/遷-xxt-ch1-wbg.png) — [[Xiaoxuetang]], 郭.五.32 (郭店, 五行).
+* O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura
 * [[Fuyang]], nota ⑥ (p.96 do PDF): 𠨧 (e 䙴) é hoje escrito 遷. O [[Shuowen Jiezi]]: 䙴，升高也 ("subir"). Nas adivinhações, 遷 tem três sentidos: subir de cargo (處官者遷), mudar de casa (家必遷) e ser banido (有罪而遷徙, como aqui).

@@ -17,5 +17,11 @@ O [[Guicang]] reunido por 馬國翰 (玉函山房輯佚書) tem um hexagrama cha
     * 昕: 日 (o sol) com 斤 (o machado, que dá o som): "a aurora".
 * 霽 ("a chuva para, o céu abre") tem o mesmo som (jì) e também 雨 em cima. "Jinyi" (岑𩃟) e "Jiji" (既濟) soam parecido: isso pode explicar a Tabela 5.1 (observação nossa).
 
+### Formas antigas
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. Nenhum dos dois tem 𩃟 (o 歸藏 de 馬國翰 é uma reunião de citações, feita no séc. XIX: a forma não vem de um manuscrito antigo).
+* 岑, escrita de Qin (tiras de 睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/岑-277_1_0-wbg.png) — [[Zi Tools]] 277_1_0; ![escrita de Qin](/chinese/pict/hist/岑-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.為48.
+* 《說文》：“岑，山小而高。从山，今聲。” (citado do [[Xiaoxuetang]])
+* O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
+
 ## Interpretações
 * *(Interpretação nossa, a verificar)* Se 𩃟 é 霽, 岑𩃟 seria "o céu abre sobre o pico", o que combina melhor pelo som com 既濟 ("já atravessado") do que com 賁 ("enfeitado").

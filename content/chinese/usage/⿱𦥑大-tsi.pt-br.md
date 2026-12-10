@@ -26,11 +26,12 @@ O nome do trigrama e do hexagrama 坤 ([[Hex02]]) no [[Tsinghua Shifa]] (o 《�
 * Os outros textos: veja o [[Hex02]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (o 小學堂 não tem formas antigas de 坤 nas suas quatro coleções).
+Imagens do [[Xiaoxuetang]] (o 小學堂 não tem formas antigas de 坤 nas suas quatro coleções) e do [[Zi Tools]].
 
 * 臾:
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/臾-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 乙6370 合1107.
     * Bronze (Zhou do Oeste, início): ![bronze](/chinese/pict/hist/臾-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 尹臾鼎, 集成1351.
+    * Escrita de Qin (tiras de 睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/臾-422_0_0-wbg.png) — [[Zi Tools]] 422_0_0 (o [[Zi Tools]] não tem 臾 de Chu).
 * O [[CUHK Lexis]] estava fora do ar quando esta página foi feita (2026-12-10).
 
 ### Na literatura

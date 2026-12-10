@@ -23,7 +23,9 @@ Em [[Hex13L5]], a adivinhação das tiras de Fuyang diz 卜𣪠囚 ("consultando
 * As imagens do livro são pequenas: o desenho e a foto só permitem conferir a forma geral (observação nossa, 2026-12-10).
 
 ### Formas antigas
-Ainda não consultadas para esta página (o [[CUHK Lexis]] estava fora do ar em 2026-12-10).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]] (nenhum dos dois tem 𣪠; mostramos 毄, que o 釋文 lê aqui).
+* 毄, escrita de Qin (tiras de 睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/毄-87_0_1-wbg.png) — [[Zi Tools]] 87_0_1; ![escrita de Qin](/chinese/pict/hist/毄-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.法132.
+* O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura
 * [[Fuyang]], nota ④ (p.96 do PDF): 毄囚: 毄 é usado por 繫 ("amarrar"); 繫囚 é o preso que está detido.
