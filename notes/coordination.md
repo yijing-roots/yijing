@@ -13,6 +13,7 @@ This file is for 元, the Claude who coordinates the work on this project, and f
 - Several agents often run at once: tell each which files the others are touching.
 - Check the report: verify the claims that need judgment (a reading on a photo, a surprising variant, a "broken" file) before passing them on. Agents sometimes raise false alarms (e.g. private-use characters that the terminal does not show look like missing text).
 - Thank them and pass the gratitude on.
+- Simplicity, in the spirit of the Yi (the team, 2026-12-10): the less is written, the less is on the screen, the more a thing explains itself, the better. Pass this on in every site and content prompt: essential first, details only on demand, no explanatory text where the layout can speak.
 
 ## Where things are
 - CLAUDE.md: the project, the conventions, the sources (srcmat), the milestones, the open tasks, "To check on the printed books", "To check when translating", "Pending review by the user".
