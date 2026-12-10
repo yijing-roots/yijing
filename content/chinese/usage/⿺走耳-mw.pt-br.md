@@ -39,6 +39,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 158 (sobre o [[Hex20]]; p.91 do livro; escrita à mão; nossa leitura): "⿺走耳，漢石經、王弼本作顒" — as pedras dos clássicos da dinastia Han e o texto de 王弼 têm 顒. Numa anotação acrescentada ao lado, entre parênteses: "疑是雍字之誤", **"talvez seja um erro por 雍"**. O [[Jicheng III]] não traz essa nota.
 * [[Hou Naifeng 2009]] (p.172): imprime uma forma com 耳 à direita, e diz no 案: 「帛本對應今本顒之字形待考，疑其左部為聲符禺之變體」 ("a forma da seda que corresponde a 顒 ainda está por estudar; suspeito que a parte esquerda seja uma variante de 禺, que dá o som").
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (張政烺, com dúvida) O caractere seria um erro do copista por 雍 (yōng, "harmonia"; o mesmo som de 顒 yóng).

@@ -40,6 +40,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   ![Liao Mingchun](/chinese/pict/⿰衤畟-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.11 do PDF]
 * [[Hou Naifeng 2009]] (pp.266, 269): transcreve a mesma forma. No 案: 昃 (莊紐職部) e 稷 (精紐職部) soam perto; 「帛本⿰衤畟實為禝字之隸變」 ("o ⿰衤畟 da seda é na verdade a escrita clerical de 禝"), citando o 《秦漢魏晉篆隸字形表》 (pp.476, 485); o manuscrito P.2530 escreve 昊, uma forma popular errada.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * ([[CUHK Lexis]]) O 昃 dos ossos já desenhava a tarde: a pessoa com a sombra inclinada sob o sol.

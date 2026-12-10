@@ -40,6 +40,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Ding Sixin 2011]], p.406: "股，《〈六十四卦〉校勘記》云：帛書誤。何琳儀說：帛本股疑服之形訛，……拇、服、脢聲母同屬邦組，韻母同屬之部。何說可從。股即服字之譌，服、拇均通脢" — cita 何琳儀 (〈帛書《周易》校記〉, 《周易研究》 2007, n.1, p.4): **o 股 da seda seria uma deformação de 服**; 拇 (Xangai), 服 e 脢 tinham iniciais e rimas iguais. 丁四新 concorda: 股 é 服 escrito errado, e 服 e 拇 se leem 脢.
 * [[Hou Naifeng 2009]] (pp.279-281): transcreve 股 (欽亓股). Cita 何琳儀 (2006): 股 seria um erro de forma por 服 (文字編 pp.160, 359). No 案: a leitura de 廖名春 (股 = 脫) é forçada; 服 é possível pela forma, mas 欽其服 quase não faz sentido; a de 張立文 (股 = corrupção de 脢) é 「極有可能」 ("muito provável"); 趙平安 (〈關於夃的形義來源〉, 簡帛網, 2007-01-23): 夃 é o 股 original, e o ⿰氵夃 de Chu do [[Hex08L1]] mostra que 股 podia confundir-se com 脢.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (張政烺) Erro do copista: a seda deveria ter 脢.

@@ -36,6 +36,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.14 do PDF].
 * [[Hou Naifeng 2009]] (p.466): imprime 羣, a forma comum; não comenta a forma. Na mesma linha, ele imprime 渙□□，□娣所思, onde nós temos 渙�丘�如所思 (a conferir na foto).
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) 羣, "rebanho, grupo".

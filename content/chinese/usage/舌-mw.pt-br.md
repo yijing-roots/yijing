@@ -36,6 +36,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 告 \[p.8 do PDF].
 * [[Hou Naifeng 2009]] (p.114): imprime 告; não comenta a forma.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) Erro de cópia: a intenção era 告.

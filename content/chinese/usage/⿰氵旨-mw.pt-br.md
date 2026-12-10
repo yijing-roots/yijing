@@ -42,6 +42,7 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] estava fora do ar quando esta página 
 * [[Wang Huaping 2020]] (p.321, nota 2) diz que 張政烺 e 于豪亮 (《馬王堆帛書〈周易〉釋文校注》, 2013, p.86) transcrevem 洎 e o leem 洟. Mas 劉洪濤, no artigo 〈釋尹灣漢簡〈神烏賦〉讀爲「豈弟」之「弟」的「旨」字〉 (簡帛網, 2007-11-17, http://www.bsm.org.cn/show_article.php?id=750; não lido por nós), mostra que, nas sedas e tiras de Mawangdui, 自 e 旨 como componentes são muito parecidos mas se distinguem, e que o caractere lido como 洎 tem na verdade 旨. A transcrição de 陳劍 no [[Jicheng III]] (p.29 do livro) segue 劉洪濤, e o 王化平 acha que ele "evidentemente tem razão".
 * O título do artigo de 劉洪濤 diz que, no 神烏賦 (tiras de 尹灣, Han), 旨 é usado pela palavra 弟 de 豈弟 (o som próximo de 弟).
 * [[Hou Naifeng 2009]] (p.370): imprime 洎 (como 張政烺, 于豪亮 e 丁四新). No 案 segue 于豪亮 (《文物》 1984, p.19): 洎 é 水 com 自 ("nariz"), a palavra original para "muco do nariz"; 泗 e 洟 seriam empréstimos; 「通過帛書的涕洎，我們才能認識洎字的本義」 ("só pelo 涕洎 da seda conhecemos o sentido original de 洎").
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * ([[Jicheng III]], 劉洪濤) O caractere é ⿰氵旨, lido como 洟 ("muco"), como o texto recebido.

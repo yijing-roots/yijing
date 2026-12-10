@@ -35,6 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 藩, a forma do texto recebido \[p.6 do PDF].
 * [[Hou Naifeng 2009]] (p.302): transcreve a mesma forma (⿱艹播); o 案 só trata de 輹/腹.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) Erro do copista por 藩, "cerca".

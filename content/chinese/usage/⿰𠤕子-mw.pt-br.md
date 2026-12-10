@@ -34,6 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.6 do PDF].
 * [[Hou Naifeng 2009]] (pp.138, 141): transcreve a mesma forma. Cita 廖名春 (2004): ⿰𠤕子 é 疑 abreviado, sem o 止.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) 疑, "duvidar, desconfiar".

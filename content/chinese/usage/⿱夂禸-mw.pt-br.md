@@ -66,6 +66,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 
   porque nas tiras de 郭店 (尊德義, tira 38: "轉而大有害者有之") 害 é escrito com essa forma sobre 心, e 劉釗 diz que essa forma "é o caractere original de 害". O [[Hex14L1]] (无交害 no texto recebido) seria a prova; 害 e 曷 tinham o mesmo som (匣紐月部) e se trocam também em outros textos (孟子: 時日害喪; 尚書: 曷).
 * [[Hou Naifeng 2009]] (pp.120-121, 340): imprime 害 no [[Hex14L1]], e diz no 案: 「帛本害原作⿱夂禸形，即傷害之害的本字」 ("na seda, 害 é escrito ⿱夂禸, a forma original do 害 de 'ferir'"), citando 裘錫圭〈釋「蚩」〉 (《古文字論集》, 1992, pp.11-16). No [[Hex41]] repete que é o 害 original, e que ali é lido 曷 pelo som.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Zhang Zhenglang) Forma abreviada de 䡇 (o pino do eixo), usada pelo som por 害 e por 曷.

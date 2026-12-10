@@ -42,8 +42,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   Ele também pula o [[Hex23L2]] inteiro (veja [[蔕-mw]]).
 * [[Hou Naifeng 2009]] (p.185): imprime 剝, a forma comum; não comenta a forma (no 案 do nome lembra que no [[Hex56]] a seda escreve 童剝 por 童僕).
+* [[Zhao Jianwei 2000]] (p.52): diz que o nome do hexagrama na seda é "o mesmo" (帛本同), ou seja, não distingue 剶 de 剝. Lê 剝 como "corroer" e também, como o 仆 de Fuyang, "tombar" (說文: "仆，頓也"); nota que a seda escreve 臧 em todos os 床 ("a cama") do hexagrama.
 
 ## Interpretações
 * (Jicheng) 剶 é só uma outra forma de escrever 剝, por causa da semelhança e do som próximo.
 * ([[CUHK Lexis]]) 彖 é o porco abatido (atingido por uma flecha, ou amarrado); 彔 é a roldana do poço com as gotas de água.
 * *(Interpretação nossa, a verificar)* Pelo desenho: 彖 é um porco e 刂 é uma faca. A imagem seria a de esfolar ou esquartejar um porco, isto é, tirar-lhe a pele, o que combina com o sentido de "descascar, despir" do hexagrama. Já 彔 mostra um líquido escorrendo de um saco ou de um poço, e 剝 seria "raspar, descascar".
+* (趙建偉, [[Zhao Jianwei 2000]]) 剝 (e o 仆 de Fuyang): a montanha que se ergue sobre a terra é corroída e acaba tombando.

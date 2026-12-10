@@ -54,6 +54,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   ![Liao Mingchun](/chinese/pict/𢵦-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.3 do PDF]
 * [[Hou Naifeng 2009]] (pp.233-236): transcreve a mesma forma (□我𢵦頤). Cita 陳偉 (2004), 廖名春 (2004: 𢵦 perto de 揣, a palavra original, como em 京房), 黃人二 (2005), 何琳儀 (2006: 朵 e 𢵦/端 trocam-se pelo som) e 孟蓬生 (2006). No 案 concorda com a leitura do caractere de Chu como 敳 = 揣.
+* [[Zhao Jianwei 2000]] (p.59): escreve que a seda tem 短 (sem o 扌) e Fuyang 端; 短 e 端 (inicial 端, rima 元) soavam perto de 朵 (inicial 端, rima 歌), e por isso os dois estão por 朵. 朵 é o pender das flores e folhas (說文: "朵，樹木垂朵朵也"); aqui, o abrir e fechar dos maxilares (李鼎祚, 周易集解: "朵，頤垂下動之貌"). A forma que ele dá (短) difere da do [[Jicheng III]] e de [[Ding Sixin 2011]] (𢵦); talvez normalize (não conferido).
 
 ## Interpretações
 * (張政烺) 𢵦 é a forma com que a escrita de Mawangdui escreve 揣 (como no 老子 B); a seda concorda com o texto de 京房 (揣). Lido 朵, "mexer-se".

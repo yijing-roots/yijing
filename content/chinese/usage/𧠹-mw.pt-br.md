@@ -38,6 +38,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
 * [[Hou Naifeng 2009]] (p.173): transcreve a mesma forma. No 案: tem 圭 como som, e 圭 tinha o mesmo som antigo (見紐支部) que 規, o componente fonético de 闚.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) Usado por 闚, "espiar".

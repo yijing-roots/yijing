@@ -36,6 +36,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
 * [[Hou Naifeng 2009]] (p.104): transcreve a mesma forma; não a comenta.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Tradicional) 眇 = cego de um olho, ou de visão fraca; a linha fala de alguém com uma deficiência que tenta agir como se não a tivesse ("o caolho consegue ver, o manco consegue andar").

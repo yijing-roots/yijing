@@ -34,6 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.14 do PDF].
 * [[Hou Naifeng 2009]] (pp.317-318): transcreve a mesma forma. No 案: 「從火，樂省聲」 ("tem 火 e, pelo som, 樂 abreviado"), ou seja, é 爍; 爍 e 嗃 tinham a mesma rima (藥部). O 火 talvez ecoe a leitura de 鄭玄 ("calor amargo") e o 熇 de 劉.
+* [[Zhao Jianwei 2000]] (p.80): descreve o caractere da seda como "com 火 e, pelo som, 樂 abreviado" (antes de [[Hou Naifeng 2009]]) e o lê, como o 嗃嗃 do texto recebido, 嗷嗷 (as rimas 宵 e 藥 eram próximas), "aflito" (程頤; 說文: "嗷，眾口愁也", "嗷, muitas bocas que se lamentam"), ou 勞勞, "preocupado".
 
 ## Interpretações
 * (Zhang Zhenglang) Uma forma de 爍 ("queimar"), usada por 嗃 pelo som.
@@ -41,3 +42,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * *(Interpretação nossa, a verificar)* Se a forma impressa é um 爍 abreviado, o 火 de 爍 subiu para o lugar do 白 de 樂, entre os fios, e o 木 de baixo virou 大.
 * *(Interpretação nossa, a verificar)* O desenho tem o fogo no centro, entre fios (幺), sobre uma pessoa (大): alguém sob um calor que aperta. A linha do [[Hex37]] (家人, "a família") opõe dois climas da casa: o calor severo (嗃嗃), em que "há arrependimento, perigo, mas é auspicioso", e as risadas (嘻嘻) de mulheres e crianças, que terminam mal.
 * (侯乃峰, [[Hou Naifeng 2009]]) O caractere é 爍 ("brilhar, queimar"), com 火, usado por 嗃 pelo som; o fogo combinaria com o "calor amargo" de 鄭玄.
+* (趙建偉, [[Zhao Jianwei 2000]]) 嗃嗃 e o caractere da seda = 嗷嗷 (ou 勞勞): a casa aflita e preocupada, que passa pelo perigo e chega ao bom fim.

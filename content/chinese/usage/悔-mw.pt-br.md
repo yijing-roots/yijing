@@ -42,6 +42,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma (每 sobre 心) em quase todos os lugares; no [[Hex50L3]] escreve o 悔 comum \[p.13 do PDF].
 * [[Hou Naifeng 2009]] (p.12): imprime 悔 e avisa no 案: 「帛本悔字，原作⿱每心形，以下皆同」 ("na seda, 悔 é escrito com 每 sobre 心, e assim em todo o texto").
+* [[Zhao Jianwei 2000]] não comenta a forma. Sobre o texto: no [[Hex35L1]] (p.76) a seda tem 悔亡孚浴 (ele escreve 孚; nós, 復): o 悔 estaria a mais, e 亡 é 罔 escrito pelo som. No [[Hex47L6]] (p.97) a seda tem 曰悔夷有悔，貞吉, que também faz sentido: 夷 = 遲, "tarde", como no 悔，遲有悔 do [[Hex16L3]]; o primeiro 悔 é o arrependimento, o segundo a desgraça (p.39: "有悔之悔謂咎吝、患害").
 
 ## Interpretações
 * (Jicheng) É 悔, escrito com o coração embaixo.

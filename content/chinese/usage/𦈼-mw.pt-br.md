@@ -36,6 +36,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 垂 \[p.9 do PDF].
 * [[Hou Naifeng 2009]] (p.309): imprime 垂, a forma comum; não comenta a forma.
+* [[Zhao Jianwei 2000]] (p.77): escreve a seda como 垂其左翼 (não comenta a forma de 𦈼) e diz que o 左 está a mais, vindo do 詩 (鴛鴦, 白華: 戢其左翼, "recolhe a asa esquerda"), que fala do pássaro pousado, não do pássaro em voo.
 
 ## Interpretações
 * (Jicheng) É 𦈼, usado por 垂.

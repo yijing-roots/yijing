@@ -37,6 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve o que parece a mesma forma (a impressão é pequena) \[p.12 do PDF].
 * [[Hou Naifeng 2009]] (pp.322, 326): transcreve a mesma forma (亓牛⿰言⿱世止). Cita 饒宗頤 (1997, 〈在開拓中的訓詁學〉): ⿰言⿱世止 e 恝 estariam trocados de lugar na seda: ⿰言⿱世止 = 抴, que se troca com 曳 ("arrastar"); 恝 seria o 㓞 do 說文. Hou: 「校以阜本，此說是也」 ("comparando com Fuyang, isto está certo"), e 韓自強 diz o mesmo.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Zhang Zhenglang) Usado por 曳, "arrastar"; posição trocada com 掣.

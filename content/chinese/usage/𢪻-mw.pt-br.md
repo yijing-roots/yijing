@@ -61,9 +61,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 承 (o caractere do texto recebido) nos quatro lugares ([[Hex07L6]], [[Hex12L2]], [[Hex32L3]], [[Hex54L6]]) \[pp.1, 7, 9 do PDF], como a equipe de edição original.
 * [[Hou Naifeng 2009]] (pp.81, 116, 286): imprime 承, a forma comum ([[Hex07L6]], [[Hex12L2]], [[Hex32L3]]); não comenta a forma.
+* [[Zhao Jianwei 2000]] não comenta a forma da seda. No [[Hex12L2]] (p.31), lê o 承 do texto recebido como 脀 (ou 烝), "carne crua" (segue 高亨), e 包 como 庖, "a cozinha".
 
 ## Interpretações
 * (Jicheng) Forma de 拯, usada por 承.
 * ([[CUHK Lexis]]) 丞 desenha duas mãos tirando uma pessoa de um buraco (凵), e é a forma original de 拯; 承 desenha mãos que erguem uma pessoa ajoelhada (veja as formas antigas acima).
 * *(Interpretação nossa, a verificar)* 𢪻 de Mawangdui tem a mão (手) embaixo de 氶: o mesmo caminho de 拯, que juntou mais uma mão ao desenho de 丞. O escriba de Mawangdui escreve 承 com a imagem de "salvar", e o de Xangai com 丞, a forma mais antiga dessa imagem.
 * *(Interpretação nossa, a verificar)* Os três manuscritos guardam a mesma imagem de levantar alguém com as mãos. No [[Hex07L6]], 承家 seria "erguer, sustentar a casa" (receber um feudo); no [[Hex12L2]], 包承 é "envolver e sustentar"; no [[Hex32L3]], 或承之羞 é "talvez receber (carregar) a vergonha".
+* (趙建偉, [[Zhao Jianwei 2000]], seguindo 高亨) No [[Hex12L2]], 包承 = 庖脀, "na cozinha há carne crua".

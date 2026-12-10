@@ -45,6 +45,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 禽 \[p.7 do PDF].
 * [[Hou Naifeng 2009]] (p.289): imprime 禽, a forma comum; não comenta a forma.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) Erro do copista por 禽.

@@ -38,6 +38,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 厲 (a forma comum) em todos os lugares. No [[Hex49L3]], porém, ele põe 厲 (e o 革 seguinte) entre colchetes, como perdidos (貞[厲；革]言三) \[p.11 do PDF], enquanto o [[Jicheng III]] imprime 𭙿 e 勒 como legíveis. **A conferir:** na foto (coluna 63).
 * [[Hou Naifeng 2009]] (por exemplo p.168, [[Hex18L1]]): imprime sempre 厲, a forma comum; não comenta a forma da seda.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) É uma forma de 厲; 广 e 厂 se trocam com facilidade na escrita.

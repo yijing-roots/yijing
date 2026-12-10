@@ -39,6 +39,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
   ![Liao Mingchun](/chinese/pict/⿰⿱示土見-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.4 do PDF]
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 46 (p.74 do livro; escrita à mão): ele escreve a frase como 親之于繱勒 e só observa que o texto de 王弼 não tem o 之. Ou seja, nas notas dele o caractere ainda é 親, a leitura antiga que o [[Jicheng III]] depois abandonou (veja acima).
 * [[Hou Naifeng 2009]] (pp.264-265): imprime 親, e diz no 案 que o 親 da seda e o 寘 do texto recebido e de Fuyang tinham a mesma rima (真部).
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) De 土, com o som de 視; usado por 寘, "colocar".

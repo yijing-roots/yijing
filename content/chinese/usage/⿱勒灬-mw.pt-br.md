@@ -44,6 +44,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.10 do PDF].
 * [[Hou Naifeng 2009]] (pp.353, 355): transcreve a mesma forma. Cita 何琳儀 (2006): o caractere seria 剌 com 灬, uma variante de 烈, e não teria 勒 em cima (o lado direito não tem 力 e o esquerdo difere de 革). No 案, Hou compara as formas de 勒 do 文字編 (p.110) com outros caracteres com 革 da seda e acha 「很有可能」 que a forma tenha 勒; 勒 (來紐職部) também é mais perto de 陸 (來紐覺部) pelo som do que 剌.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Zhang Zhenglang) De 火, com o som de 勒; usado por 陸.

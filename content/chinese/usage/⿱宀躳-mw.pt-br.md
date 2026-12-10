@@ -112,6 +112,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   ![Liao Mingchun](/chinese/pict/⿱宀躳-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.2 do PDF]
 * [[Hou Naifeng 2009]] (pp.34-35, 466): imprime 竆 (穴 sobre 躳) no [[Hex04L3]] e no [[Hex59L3]]. Cita 廖名春 (2004, 〈楚簡《周易》校釋記（一）〉): a forma de Mawangdui no [[Hex04L3]] está danificada embaixo à direita, talvez 竆 ou ⿱穴⿰身邑; e no [[Hex59L3]] a seda escreve ⿱穴⿰身邑 (citando 傅舉有、陳松長《馬王堆漢墓文物》, 1992, p.11).
+* [[Zhao Jianwei 2000]] (p.107): sobre o [[Hex52L4]], diz que a seda escreve 躬 (normalizando a forma) no lugar de 身, por engano, sob a influência do 象傳 (艮其身，止諸躬也), e que lhe falta 无咎. Não comenta as outras três linhas.
 
 ## Interpretações
 * (Jicheng) Variante de 竆 / 窮, lido como 躬.

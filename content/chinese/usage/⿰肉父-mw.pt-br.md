@@ -88,6 +88,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.2 do PDF].
 * [[Hou Naifeng 2009]] (pp.281-283): transcreve a mesma forma. Cita 徐在國 (2004, 〈上博竹書（三）周易釋文補正〉): a forma da seda se lê 脯, usado por 輔 ("as maçãs do rosto"); 黃人二 (2005): 父 e 甫 trocam-se; e 何琳儀 (2006).
+* [[Zhao Jianwei 2000]] (p.70): sobre o [[Hex31L6]], diz só que a seda é igual ao texto recebido (帛本同); não distingue a forma. Lê 輔頰 como "a boca, a fala".
 
 ## Interpretações
 * (Jicheng) Usado por 輔, pelo som (父 dá o som de 甫 e de 輔).

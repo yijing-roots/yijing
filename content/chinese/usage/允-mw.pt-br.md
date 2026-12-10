@@ -39,6 +39,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
   ![Liao Mingchun](/chinese/pict/允-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.6 do PDF]
 * [[Ding Sixin 2011]], p.319 e nota 1 (sobre o [[Hex16L4]]): cita o 校勘記 de 張政烺 ("允餘即冘豫…": 允餘 é 冘豫, "hesitar") e responde: "案：據圖版，帛本仍當隸作允，不作冘" — **"pela fotografia, o caractere da seda deve ser transcrito 允, e não 冘"**. Ele lê 允 como 由 (o 由豫 do texto recebido), pelo som: 允 tem o som de 以, próximo de 由.
 * [[Hou Naifeng 2009]] (pp.138, 141-142): transcreve 允. Cita 廖名春 (2004, 〈楚簡《周易》豫卦再釋〉): o 整理小組 (《文物》 1984) tomou 允 por um erro de 冘, e ele concorda; 冘 seria como 由/猶 (朱駿聲), e tudo isso = 尤豫, "censurar a arrogância". 黃人二 (2005) e 何琳儀 (2006) explicam 允 ~ 由 pelo som.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng e a maioria) 允 = 由 pelo som: "a alegria vinda de [si]", ou 猶豫 "hesitação".

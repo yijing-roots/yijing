@@ -61,6 +61,7 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] não tem 𧶠, 𢷺, 覿 nem 𡍬; par
 
   Na foto da seda do [[Hex47L1]] (acima), o lado esquerdo também parece 彳: dois traços curtos inclinados e um vertical (nossa observação, 2026-12-08). **A conferir:** 扌 ou 彳 no [[Hex47L1]].
 * [[Hou Naifeng 2009]] (pp.29, 31, 374): transcreve ⿰扌賣 no [[Hex04]] e (na impressão pequena, aparentemente a mesma forma) no [[Hex47L1]]. No 案 do [[Hex04]] só observa que o 繆和 da seda escreve 讀 no lugar de 瀆.
+* [[Zhao Jianwei 2000]] não comenta a forma: no [[Hex04]] (pp.15-16) trata só do 瀆 do texto recebido (repetir a consulta é profanar); no [[Hex47L1]] (p.96) diz apenas que a seda usa caracteres emprestados (借字) para 臀, 幽谷 e 覿, sem dizer quais, e que tem 凶 depois deles.
 
 ## Interpretações
 * (張政烺) 𢷺 é uma variante de 黷, "segurar a sujeira", "profanar".

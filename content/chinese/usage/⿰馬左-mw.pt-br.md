@@ -36,6 +36,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.10 do PDF].
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 108 (sobre o [[Hex45L3]]; p.79 do livro; escrita à mão; nossa leitura): "⿰馬左，王弼本作嗟。《爾雅·釋詁》『嗟、咨，𧨅也』。《釋文》云『本或作⿰馬左』。…字林…皆古嗟字" — o texto de 王弼 tem 嗟 ("ai!"); o 經典釋文 (séc. VII) registra que **outro texto do Yijing também escrevia ⿰馬左**; e (citando o 字林) seriam formas antigas de 嗟. Ou seja, a forma da seda não é só um erro do copista: ela circulava em outras versões.
 * [[Hou Naifeng 2009]] (p.369): **imprime 足 à esquerda** (⿰足左), não 馬; não comenta a forma. Talvez seja só uma troca de fonte: a conferir com a foto e o [[Jicheng III]].
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (張政烺) Forma antiga de 嗟, registrada também pelo 經典釋文 em outro texto do Yijing.

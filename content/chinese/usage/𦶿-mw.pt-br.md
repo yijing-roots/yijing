@@ -36,6 +36,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
 * [[Hou Naifeng 2009]] (pp.117-118): transcreve a mesma forma (枹𦶿). No 案: uma forma parecida aparece no 雜療方 da seda (陳松長《馬王堆簡帛文字編》 p.250); se ela for lida 桑, o caractere da seda que corresponde a 牽 no [[Hex43L4]] também é 桑 (文字編 p.609). Cita 范常喜 (簡帛網, 2006-03-14; 《周易研究》 2006 n.4, pp.39-42): o 牽 do texto recebido seria uma corrupção de 桑 (lido 喪, "perder"); Hou acha isso 「很有道理」 ("muito razoável").
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Tradicional) 苞桑 = amoreira de raízes profundas, ou um tufo de amoreiras: algo firme a que se amarra; "talvez pereça, talvez pereça — amarrado à amoreira" é a imagem de quem se mantém seguro pensando no perigo.

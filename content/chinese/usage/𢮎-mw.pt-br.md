@@ -34,6 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve o que parece a mesma forma (扌 com 號; a impressão é pequena) \[p.12 do PDF].
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 135 (sobre o [[Hex56L6]]; p.88 do livro; escrita à mão; nossa leitura): ele escreve a frase da seda como 後𢮎桃 e anota só "𢮎桃，王弼本作號咷" (o texto de 王弼 tem 號咷, "chorar alto"), com 號 escrito ao lado; não comenta a forma.
 * [[Hou Naifeng 2009]] (p.456): transcreve a mesma forma (後𢮎桃); não a comenta.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) Erro de escrita por 號.

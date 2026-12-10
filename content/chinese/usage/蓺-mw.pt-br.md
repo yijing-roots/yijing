@@ -35,6 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 蓺 ou 蓻 (não se distingue nesta impressão) \[p.13 do PDF].
 * [[Hou Naifeng 2009]] (p.93): transcreve a mesma forma (少蓺); o 案 só trata dos nomes do 歸藏; não comenta 蓺.
+* [[Zhao Jianwei 2000]] (pp.5-6): chama o hexagrama da seda de 少孰 (孰, não 蓺); diz que 孰 e 畜 soavam igual, e 毒 e 孰 também (no 老子, em 亭之毒之, os textos de 河上公 e de 嚴遵 têm 孰), e que o nome do 歸藏, 小毒畜, junta o 少孰 da seda e o 小畜 recebido. **Difere da nossa transcrição** (蓺, como o [[Jicheng III]]); talvez siga uma transcrição mais antiga (não conferido).
 
 ## Interpretações
 * (Tradicional) Lido como 畜: "o pequeno acúmulo / a pequena domesticação" — reter, conter, criar.

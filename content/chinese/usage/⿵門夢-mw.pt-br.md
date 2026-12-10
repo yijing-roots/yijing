@@ -37,6 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve o que parece a mesma forma (a impressão é pequena) \[p.12 do PDF].
 * [[Hou Naifeng 2009]] (pp.330-331): imprime uma forma com 門 por fora (a impressão é pequena demais para ver o interior). Cita 黃人二 (2005): o caractere tem 門 como som (rima 文部, como 昏), e 厚 / 媾 têm o mesmo som; 「古娶必以夜，故曰昏」 ("antigamente se casava à noite, por isso 'anoitecer'").
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Jicheng) Usado por 婚.

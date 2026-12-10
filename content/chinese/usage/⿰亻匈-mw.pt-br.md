@@ -38,6 +38,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.5 do PDF].
 * [[Hou Naifeng 2009]] (pp.334-335): transcreve a mesma forma (大蹇⿰亻匈來). Cita 李零 (2006): o caractere de Mawangdui tem 人 e 匈 (som), e o recebido 朋 troca-se com o 不 de Xangai; e 何琳儀 (2006): ⿰亻匈 seria 倗 mal escrito. No 案, Hou aceita (「可信」) e compara a forma com o 朋 de 西南得朋 na mesma seda: 「朋和匈很有可能字形訛混」 ("朋 e 匈 podem muito bem ter sido confundidos pela forma"); o 讀本 (季旭昇) concorda.
+* [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
 * (Zhang Zhenglang) Usado por 朋, pelo som.

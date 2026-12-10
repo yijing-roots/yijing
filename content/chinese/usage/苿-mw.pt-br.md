@@ -33,6 +33,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * [[Liao Mingchun Mawangdui]] escreve 苿 ou 茉 (a diferença, o traço de cima mais curto ou mais longo, não se vê nesta impressão) \[p.7 do PDF].
 * [[Ding Sixin 2011]], p.345 (sobre o [[Hex55L3]]): transcreve 茉 (艹 + 末, como a primeira edição) e o lê 昧, junto com o 茇 de Xangai ([[茇-sh]]). Cita 何琳儀 (〈帛書《周易》校記〉, 《周易研究》 2007, n.1, p.6): "pela seda, o texto recebido deveria ter 沫 e o de 鄭玄 昧…: 沫 (明紐月部) e 茇 (並紐月部) têm a mesma rima; com 沬 (明紐物部) a rima não fecha". Ele próprio entende 昧 como **a pequena estrela atrás da cabeça da Ursa Maior** (斗杓後星, a leitura dos Han: 虞翻, 九家易), e não como "luz fraca" (王弼), porque as linhas vizinhas falam de "ver a Ursa Maior ao meio-dia" (日中見斗).
 * [[Hou Naifeng 2009]] (pp.440, 442-443): transcreve 艹 sobre 未/末 (na impressão não se distingue). Cita 研究 (黃人二, 2005): 苿 se lê 昧 ("escuro"); 何琳儀 (2006) e 李銳 também ligam, pelo som, a forma da seda ao 沫 do texto recebido e ao 昧 do texto de 鄭玄. O 案 de Hou trata só de 薠/沛.
+* [[Zhao Jianwei 2000]] (p.114): não comenta a forma da seda; lê o 沫 do texto recebido como "uma estrela pequena" (segue o 六十四卦經解 de 朱駿聲: "沫，斗杓後小星也。星之小者如魚沫，故名", "a estrela pequena atrás do cabo da Ursa; pequena como a espuma do peixe").
 
 ## Interpretações
 * ([[Ding Sixin 2011]], com os comentadores Han) 昧 = uma pequena estrela junto da Ursa Maior: "ao meio-dia, vê a pequena estrela".
