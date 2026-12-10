@@ -259,3 +259,7 @@
 失: {jiaguwen: [], jinwen: [4, 12, 19], chuwenzi: [0, 6], qinwenzi: [0, 2]}
 從: {jiaguwen: all, jinwen: [0, 4, 12, 26, 41, 62, 76], chuwenzi: [0, 7], qinwenzi: [0]}
 求: {jiaguwen: [0, 3, 8, 13, 21, 33], jinwen: [0, 19, 21, 25, 27], chuwenzi: [0, 4], qinwenzi: [1]}
+宮: {jiaguwen: [0, 1, 5, 13, 16, 23, 24, 25], jinwen: [0, 1, 3, 6, 7, 10, 13, 20, 46], chuwenzi: [0, 4], qinwenzi: [0]}
+食: {jiaguwen: [0, 1, 4, 5, 7, 10, 13, 14, 15, 18], jinwen: [0, 1, 2, 4], chuwenzi: [0, 3, 6], qinwenzi: [0]}
+至: {jiaguwen: [0, 2, 6, 9, 13, 16, 19, 26], jinwen: [0, 1, 3, 7, 11, 16, 25, 26], chuwenzi: [0, 5], qinwenzi: [0]}
+致: {jiaguwen: [], jinwen: [0, 1, 2], chuwenzi: [], qinwenzi: [0]}

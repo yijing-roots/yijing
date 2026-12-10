@@ -1371,3 +1371,26 @@ c: {從其大體為大人，從其小體為小人 @孟 告子上}: "quem segue a
 a: {嚶其鳴矣，求其友聲 @詩 小雅 伐木}: "o pássaro canta, ying, ying: procura a voz do amigo"; {乃求千斯倉，乃求萬斯箱 @詩 小雅 甫田}: "pedimos mil celeiros, pedimos dez mil carroças" (de grão, para a colheita).
 b: {君子求諸己，小人求諸人 @論 衞靈公}: 孔子: "o nobre procura em si mesmo; o pequeno procura nos outros".
 c: {求則得之，舍則失之 @孟 告子上}: "quem procura, obtém; quem larga, perde".
+
+## 宮
+a: {雝雝在宮，肅肅在廟 @詩 大雅 思齊}: "harmoniosos na casa, reverentes no templo"; {不殄禋祀，自郊徂宮 @詩 大雅 雲漢}: "não deixamos os sacrifícios, dos arredores (郊) até o 宮" (a oração do rei na seca: do altar fora da cidade ao templo dos antepassados); {亦惟在王宮、邦君室 @書 大誥}: "(a dificuldade) está também no 宮 do rei e na casa (室) dos senhores".
+b: {上入執宮功 @詩 國風 七月}: "subi (à aldeia) e fazei os trabalhos da casa" (os camponeses, depois da colheita, consertam as casas); {于以用之，公侯之宮 @詩 國風 采蘩}: "para que usá-la (a erva colhida)? no 宮 do senhor" (no templo); {立武宮 @左 成公 6}: "ergueu o 宮 do (duque) 武", um templo a um antepassado.
+c: {舍皆取諸其宮中而用之 @孟 滕文公上}: "tirar tudo de dentro da própria casa e usar" (a casa de um homem comum).
+d: {繕宮室 @淮 時則訓}: "consertar as casas" (uma das tarefas do outono).
+o: 宮人, "a gente do 宮": {宮人：掌王之六寢之修 @周禮 天官冢宰}: o cargo que "cuida dos seis aposentos do rei" (limpeza, água, banho); {出舊宮人 @左 昭公 18}: num incêndio, "tiraram os antigos 宮人" para longe do fogo.
+
+## 食
+a: {食之飲之 @詩 大雅 公劉}: "dava-lhes de comer, dava-lhes de beber" (食 = alimentar); {彼月而食 @詩 小雅 十月之交}: "aquela lua foi comida" (o eclipse; no mesmo poema, 日有食之, "o sol foi comido"); {惟洛食 @書 洛誥}: na escolha do lugar da nova cidade, "só o 洛 comeu": a resposta favorável da tartaruga (segundo o comentário 孔傳, a rachadura "come", segue, a linha de tinta traçada no casco; de memória).
+b: {七月食瓜 @詩 國風 七月}: "no sétimo mês come-se o melão"; {食我農夫 @詩 國風 七月}: "alimentamos os nossos lavradores"; {公賜之食，食舍肉 @左 隱公 1}: "o duque deu-lhe de comer; ele comeu e pôs de lado a carne" (潁考叔, que a guardava para a mãe).
+c: {食、色，性也 @孟 告子上}: "comer e o desejo são a natureza" (palavras de 告子, que 孟子 discute).
+d: {王者以民為天，而民以食為天 @漢 卷43}: "o rei tem o povo como o seu céu, e o povo tem a comida como o seu céu".
+
+## 至
+a: {庭燎之光，君子至止 @詩 小雅 庭燎}: "a luz das tochas do pátio: o senhor chegou" (de noite, ouvindo os guizos dos cavalos); {期逝不至，而多為恤 @詩 小雅 杕杜}: "o prazo passou e (ele) não chegou, e há muita aflição" (a mulher que espera o soldado; logo depois, 卜筮偕止, "a tartaruga e as varetas dizem juntas: está perto"); {如川之方至 @詩 小雅 天保}: "como o rio quando chega (a cheia)".
+b: {送子涉淇，至于頓丘 @詩 國風 氓}: "acompanhei-te, atravessando o 淇, até 頓丘"; {時不至，不可彊生 @國 越語下}: "se o tempo não chegou, não se pode forçar o nascimento".
+c: {在止於至善 @禮 大學}: "(o caminho do grande estudo) está em parar no bem extremo": 至 como "o mais alto"; {故至誠無息 @禮 中庸}: "por isso a sinceridade extrema não tem pausa".
+
+## 致
+a: {工祝致告，徂賚孝孫 @詩 小雅 楚茨}: "o sacerdote leva a mensagem (dos espíritos) e vai dar ao filho piedoso" (as bênçãos); {厥父母慶，自洗腆，致用酒 @書 酒誥}: "os pais se alegram; lava-se, prepara-se bem, e então se oferece o vinho".
+b: {豈不爾思，遠莫致之 @詩 國風 竹竿}: "como não pensar em ti? é longe, não posso fazer chegar (a ti)"; {而致孝乎鬼神 @論 泰伯}: "(禹) comia pouco, e levava a piedade até os espíritos".
+c: {欲誠其意者，先致其知。致知在格物 @禮 大學}: "quem quer tornar sincera a intenção, antes leva o saber até o fim; levar o saber até o fim está em chegar às coisas" (致 e 至 lado a lado no mesmo trecho: 物格而後知至).
