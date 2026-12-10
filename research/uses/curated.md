@@ -1387,11 +1387,6 @@ b: {重怒難任，陵人不祥 @左 僖公 15}: 陵, "passar por cima (dos outr
 c: {莊周遊乎雕陵之 @莊 山木}: "莊周 passeava pelo monte de 雕陵 (cercado)", e viu uma pega estranha, de asas largas, pousar num bosque de castanheiros.
 d: {霸陵山川因其故，毋有所改 @史 卷10}: o imperador 文 pede, no testamento: "em 霸陵 (o seu túmulo), que os montes e os rios fiquem como são, sem mudar nada" (mandou fazê-lo só com louça de barro, sem levantar um monte de terra).
 
-a: {節彼南山，維石巖巖 @詩 小雅 節南山}: "alta é a montanha do sul, e as pedras se amontoam"; {有扁斯石，履之卑兮 @詩 小雅 白華}: "é chata esta pedra, e baixa para pisar" (o degrau de pedra).
-b: {木石之怪曰夔、蝄蜽 @國 魯語下}: 孔子: "os seres estranhos das árvores e das pedras se chamam 夔 e 蝄蜽".
-c: {以其所書於竹帛，鏤於金石 @墨 兼愛下}: "pelo que escreveram no bambu e na seda, e gravaram no metal e na pedra" (é assim que se conhecem os antigos).
-d: {及都官吏千石以下夫婦在官者 @繁露 卷16}: 石 como medida de grão e de salário: "os oficiais de mil 石 para baixo, marido e mulher que estão no cargo" (no rito para parar a chuva longa demais).
-
 ## 泥
 a: {蓼彼蕭斯，零露泥泥 @詩 小雅 蓼蕭}: "alta é a artemísia, e o orvalho caído a deixa toda molhada" (泥泥, "encharcado").
 b: {微君之躬，胡為乎泥中 @詩 國風 式微}: "se não fosse por ti, por que estaríamos na lama?"; {致遠恐泥 @論 子張}: "para ir longe, (os caminhos pequenos) atolam" (泥, "ficar preso").
@@ -1622,4 +1617,4 @@ d: {上棟下宇，以蔽風雨 @淮 氾論訓}: os sábios "fizeram as casas co
 
 ## 囊
 a: {迺裹餱糧，于橐于囊 @詩 大雅 公劉}: o antepassado 公劉, ao partir com o seu povo: "embrulhou as provisões secas, nos sacos pequenos e nos grandes".
-c: {然而巨盜至，則負匱揭篋擔囊而趨，唯恐縢扃鐍之不固也 @莊 胠篋}: as pessoas amarram bem os baús e os sacos contra os ladrõezinhos; "mas quando chega o grande ladrão, ele leva nas costas os baús, as caixas e os sacos, e sai correndo, com medo apenas de que as cordas e as trancas não estejam bem firmes".
+c: {然而巨盜至，則負匱揭篋擔囊而趨，唯恐緘縢扃鐍之不固也 @莊 胠篋}: as pessoas amarram bem os baús e os sacos contra os ladrõezinhos; "mas quando chega o grande ladrão, ele leva nas costas os baús, as caixas e os sacos, e sai correndo, com medo apenas de que as cordas e as trancas não estejam bem firmes".
