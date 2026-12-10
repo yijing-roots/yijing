@@ -6,7 +6,7 @@ title: Hex35L2 - contexto
 ## As palavras no seu tempo
 * **介福** (a grande bênção)
     * 祀事孔明，先祖是皇。報以介福，萬壽無疆 ([[Shijing]], 小雅 信南山): "o sacrifício é perfeito, os ancestrais vêm em glória e retribuem com a grande bênção (介福): dez mil anos sem fim".
-* **王母**: nos textos mais antigos que temos, 王母 aparece só em 王母弟, "irmão da mesma mãe do rei" ([[Zuozhuan]], 昭公 12, 530 AEC: 晉及魯衛，王母弟也). O 爾雅 (釋親) chama 王母 a avó paterna (de memória).
+* **王母**: nos textos mais antigos que temos, 王母 aparece só em 王母弟, "irmão da mesma mãe do rei" ([[Zuozhuan]], 昭公 12, 530 AEC: 晉及魯衛，王母弟也). O [[Erya]] (釋親) chama 王母 a avó paterna: 父之妣爲王母.
 
 ## Nos comentários de Mawangdui
 
@@ -16,5 +16,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: **鄭玄** lê 愁 com outra pronúncia: "o jeito de quem muda de cor"; 介 é 大, "grande" (assim também **馬融**; **虞翻**, via [[Zhouyi Jijie]], 卷7, igual).
-* **虞翻** (via [[Zhouyi Jijie]], 卷7): 乾 é o rei, 坤 a mãe: a "mãe-rainha".
-* **王弼** ([[Zhouyi Zhengyi]]): avança sem par, a sua virtude não brilha: triste; mas reta no escuro, como "a garça que canta na sombra, e o filhote responde" (do 中孚, Hex61L2): 母者，處內而成德者也, "a mãe é quem, dentro, completa a virtude".
+* **虞翻** (via [[Zhouyi Jijie]], 卷7): 乾 é o rei, 坤 a mãe: daí o 王母.
+* **王弼** ([[Zhouyi Zhengyi]]): avança sem par, a sua virtude não brilha: triste; mas reta no escuro, como "a garça que canta na sombra, e o filhote responde" (do 中孚, [[Hex61L2]]): 母者，處內而成德者也, "a mãe é quem, dentro, completa a virtude".

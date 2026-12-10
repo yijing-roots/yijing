@@ -16,9 +16,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 28上; [[Jicheng III]] p.102 do PDF): o 用黃牛 de 遯 é "refinado e sabe vencer".
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷7): 艮 é a mão (segurar) e a pele; o 坤 é o boi amarelo; a pele molhada (坎) e seca ao sol (離): o couro; 莫，無也。勝，能。說，解也, "ninguém consegue desatar"; 巽 é a corda.
+* **虞翻** (via [[Zhouyi Jijie]], 卷7): 艮 é a mão (segurar) e a pele; o 坤 é o boi amarelo; a pele molhada (坎) e seca ao sol (離): o couro; 莫，無也。勝，能。說，解也 ("não ter; poder; desatar"); 巽 é a corda.
 * [[Jingdian Shiwen]]: **王肅** e o mestre leem 說 como "desatar".
-* **王弼** ([[Zhouyi Zhengyi]]): todos fogem dela; segurando-os com o caminho do meio, espesso e dócil (o amarelo, o boi), ninguém consegue soltá-los.
+* **王弼** ([[Zhouyi Zhengyi]]): todos fogem dela; segurando-os com o caminho do meio, espesso e dócil (o amarelo, o boi).
 
 ## Leituras
 * [[Wang Huaping 2020]] (p.240): o último da fila é pego e amarrado com couro de boi amarelo; ninguém consegue soltá-lo (說 = 脫). Para o último caractere da tira (奪, 撥, 拔 ou 判), ver [[⿱丷犮-sh]].

@@ -18,7 +18,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 11上-13上; [[Jicheng III]] p.48 do PDF): cita 康侯用錫馬番庶，晝日三接 (o nosso mw tem [[𨲎-mw]] e 緁). Confúcio: "fala do rei sábio que pacifica o mundo": 錫馬 e 番庶 têm cada um a sua explicação, e 三接 lembra que o rei sábio tem três duques e três ministros.
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷7): 晉，進也, "avançar"; 康，安也, "tranquilo"; 震 é o senhor (侯) e o cavalo; o sol (離) em cima: "de dia"; as três linhas yin embaixo: "três recepções". [[Jingdian Shiwen]]: **孟喜** escreve 齊 por 晉.
+* **虞翻** (via [[Zhouyi Jijie]], 卷7): 晉，進也, "avançar"; 康，安也, "tranquilo"; 震 é o senhor (侯) e o cavalo; o sol (離) em cima: daí o 晝日; as três linhas yin embaixo: daí o 三接.
+* **孟喜** (via [[Jingdian Shiwen]]): escreve 齊 por 晉.
 * [[Jingdian Shiwen]]: 康 é "nome do belo"; **馬融**: 安; **鄭玄**: 尊, 廣, "honrado, largo"; **陸績**: 安, 樂. **鄭玄** lê 蕃庶 com outras pronúncias: "cercar e deter a caça" (蕃遮禽), e 接 como 捷, "vencer".
 
 ## Leituras

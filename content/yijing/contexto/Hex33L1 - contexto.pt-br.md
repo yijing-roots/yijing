@@ -9,5 +9,5 @@ title: Hex33L1 - contexto
 * **遯**: ver [[Hex33 - contexto]].
 
 ## Comentários antigos
-* **陸績** (via [[Zhouyi Jijie]], 卷7): o yin já chegou à linha 2, e a 1 fica atrás: "a cauda da fuga"; quem foge do perigo deve ir à frente.
+* **陸績** (via [[Zhouyi Jijie]], 卷7): o yin já chegou à linha 2, e a 1 fica atrás: daí o 遯尾; quem foge do perigo deve ir à frente.
 * **王弼** ([[Zhouyi Zhengyi]]): 尾之為物，最在體後者也, "a cauda é o que fica mais atrás no corpo": fugir só quando o perigo chega, "como escapar?".
