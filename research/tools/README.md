@@ -137,3 +137,4 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
 - `mwhn.py --at FILE X Y SIZE --out F`: a square crop (trimmed to the ink) of a museum photo.
 - Which photo shows which columns: SOURCES.txt in that folder. Homographies: mwhn_hom.json.
 - Usage-page crops: `content/chinese/pict/<page>-hn.png`, `-hn-2.png`… (colour, no -wbg).
+- `ctxcheck.py [-v] [FILES]`: checks the context pages (`content/yijing/contexto`): the link to the line first, the section headings and their order, empty or repeated sections, '-' bullets, Chinese strings of 5+ characters repeated across sections, and forbidden words (srcmat, research/, tools/…); prints the counts (`-v`: every problem).

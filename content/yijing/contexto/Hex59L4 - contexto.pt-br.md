@@ -11,5 +11,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **盧氏** (via [[Zhouyi Jijie]], 卷11): separa-se dos companheiros; no meio há um 艮, "o monte, a colina": com a colina, "não é plano" (匪夷).
-* **虞翻** (via [[Zhouyi Jijie]], 卷11): 匪，非也. [[Jingdian Shiwen]]: **姚信** escreve 有近 por 有丘; **荀爽** 匪弟 por 匪夷.
+* **虞翻** (via [[Zhouyi Jijie]], 卷11): 匪，非也.
+* [[Jingdian Shiwen]]: **姚信** escreve 有近 por 有丘; **荀爽** 匪弟 por 匪夷.
 * **王弼** ([[Zhouyi Zhengyi]]): dócil, unida à linha 5, "guarda dentro os segredos e anuncia fora as ordens": dispersa o perigo dos grupos; mas, humilde, não pode agir sozinha: "ainda tem a preocupação da colina e do vazio".

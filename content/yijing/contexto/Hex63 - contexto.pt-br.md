@@ -10,5 +10,6 @@ title: Hex63 - contexto
     * 二月初吉，載離寒暑 ([[Shijing]], 小雅 小明): "no segundo mês, no dia 初吉, parti, e passei frio e calor" (初吉, um dia do começo do mês).
 
 ## Comentários antigos
-* **鄭玄** (via [[Jingdian Shiwen]]): 既，已也，盡也。濟，度也, "já, inteiramente; atravessar (o rio)". [[Jingdian Shiwen]]: a frase se corta em 亨小; quem junta 小 a 利貞 erra.
-* **虞翻** (via [[Zhouyi Jijie]], 卷12): "as seis linhas no lugar": cada uma acerta a sua natureza; 初，始也; mas, completo o 泰, vira 否: "o filho mata o pai, o ministro mata o soberano": daí "no fim, desordem".
+* **鄭玄** (via [[Jingdian Shiwen]]): 既，已也，盡也。濟，度也, "já, inteiramente; atravessar (o rio)".
+* [[Jingdian Shiwen]]: a frase se corta em 亨小; quem junta 小 a 利貞 erra.
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): "as seis linhas no lugar": cada uma acerta a sua natureza; 初，始也; mas, completo o 泰, vira 否: "o filho mata o pai, o ministro mata o soberano": daí o 終亂.

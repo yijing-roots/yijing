@@ -11,4 +11,4 @@ title: Hex62L3 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 防 é proteger-se da linha 4; 戕，殺也, "matar"; o 離 é a arma.
-* **王弼** ([[Zhouyi Zhengyi]]): no tempo em que "os grandes não se firmam e os pequenos passam", firme no lugar, não se previne antes, e ainda os segue: "ser morto vem daí".
+* **王弼** ([[Zhouyi Zhengyi]]): no tempo em que "os grandes não se firmam e os pequenos passam", firme no lugar, não se previne antes, e ainda os segue: daí o 從或戕之.

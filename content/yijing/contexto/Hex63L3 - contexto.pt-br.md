@@ -15,4 +15,4 @@ title: Hex63L3 - contexto
 * [[Jingdian Shiwen]]: o 蒼頡篇: 方 é 遠, "longe". No 象 (憊也), **鄭玄**: 憊 é "fraco, cansado".
 
 ## História e costumes
-* 鬼方 aparece nos ossos oraculares de 殷 ([[Wang Huaping 2020]], p.436); 虞翻: 高宗，殷王武丁。鬼方，國名. Os textos Han repetem a guerra de 武丁 como história (高宗伐鬼方三年克之, [[Lunheng]]). Para 王玉哲, 三年 marca uma data, não a duração. Ver [[Hex64L4 - contexto]] e [[História e costumes no Zhouyi]].
+* 鬼方 aparece nos ossos oraculares de 殷 ([[Wang Huaping 2020]], p.436). Os textos Han repetem a guerra de 武丁 como história (高宗伐鬼方三年克之, [[Lunheng]]). Para 王玉哲, 三年 marca uma data, não a duração. Ver [[Hex64L4 - contexto]] e [[História e costumes no Zhouyi]].
