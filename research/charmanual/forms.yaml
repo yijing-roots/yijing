@@ -90,3 +90,8 @@
 鴻: {jiaguwen: all, jinwen: [], chuwenzi: [], qinwenzi: []}
 歸: {jiaguwen: [0, 2, 3, 5, 9, 12, 16, 19, 22, 25], jinwen: [0, 2, 3, 4, 5, 9, 10, 11, 13, 18], chuwenzi: [0, 2, 8], qinwenzi: [0]}
 家: {jiaguwen: [0, 2, 4, 5, 7, 10, 12, 14, 16], jinwen: [1, 3, 5, 7, 9, 11, 16, 19, 22, 31, 38], chuwenzi: [0, 2, 3], qinwenzi: [0]}
+龜: {jiaguwen: [0, 1, 2, 4, 5, 7, 10, 13, 15, 18, 22, 23, 27, 28, 29], jinwen: [0, 4, 5, 6], chuwenzi: [0, 3], qinwenzi: []}
+尾: {jiaguwen: all, jinwen: [0], chuwenzi: [0], qinwenzi: [0]}
+血: {jiaguwen: all, jinwen: [], chuwenzi: [0, 3], qinwenzi: [0]}
+耳: {jiaguwen: all, jinwen: [1, 2, 4, 7, 8, 9, 10, 11, 13], chuwenzi: [0, 5], qinwenzi: [0]}
+心: {jiaguwen: all, jinwen: [1, 3, 4, 5, 7, 9, 10, 11, 12, 18, 19], chuwenzi: [0, 10], qinwenzi: [0]}

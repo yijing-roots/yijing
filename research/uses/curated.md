@@ -593,3 +593,32 @@ c: {民歸之，由水之就下 @孟 梁惠王上}: "o povo se volta para ele (o
 a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: os antepassados dos Zhou "moravam em covas e grutas cavadas na terra: ainda não tinham casas"; {若作室家，既勤垣墉，惟其塗墍茨 @書 梓材}: "como quem faz uma casa: depois de erguer os muros, falta rebocar e cobrir com palha"; {保乂王家 @書 康王之誥}: 王家, "a casa do rei", a linhagem que governa.
 b: {宜其家室 @詩 國風 桃夭}: "(a moça vai casar-se:) que traga bem à sua casa" (veja [[歸]]); {牝雞之晨，惟家之索 @書 牧誓}: "a galinha que canta de manhã: é a ruína da casa" (um provérbio).
 c: {天下之本在國，國之本在家，家之本在身 @孟 離婁上}: "a base do mundo é o país; a do país, a casa; a da casa, a pessoa".
+
+## 龜
+a: {王遺我大寶龜，紹天明 @書 大誥}: "o rei (文王) me deixou a grande tartaruga preciosa, para continuar a luz do céu"; {我龜既厭，不我告猶 @詩 小雅 小旻}: "a nossa tartaruga está farta, já não nos diz os planos" (de tanto ser consultada); {維龜正之，武王成之 @詩 大雅 文王有聲}: "a tartaruga decidiu, o rei 武 realizou".
+b: {汝則從、龜從、筮從 @書 洪範}: a grande concordância: "tu concordas, a tartaruga concorda, o milefólio concorda"; {龜，象也；筮，數也 @左 僖公 15}: "a tartaruga dá imagens; o milefólio dá números"; {元龜象齒 @詩 魯頌 泮水}: "grandes tartarugas e marfim", tributo dos povos do sul.
+c: {此龜者，寧其死爲留骨而貴乎 @莊 秋水}: a tartaruga sagrada, morta e guardada no templo: "preferiria estar morta e ter os ossos venerados", ou viva, "arrastando o rabo na lama"?; {凡國大貞，卜立君，卜大封，則視高作龜 @周禮 春官宗伯}: nas grandes consultas do país, "olha-se o alto (da carapaça) e trabalha-se a tartaruga".
+d: {鑽靈龜，卜吉日 @淮 兵略訓}: antes da guerra, "furar a tartaruga espiritual e consultar o dia propício".
+
+## 尾
+a: {魚在在藻，有莘其尾 @詩 小雅 魚藻}: "o peixe nas algas, de rabo comprido".
+b: {狼跋其胡，載疐其尾 @詩 國風 狼跋}: "o lobo pisa na papada, tropeça no rabo"; {丙之晨，龍尾伏辰 @左 僖公 5}: "na manhã do dia 丙, o rabo do Dragão se esconde (no sol)" (uma canção que marca a data de uma batalha).
+c: {吾將曳尾於塗中 @莊 秋水}: "vou arrastar o rabo na lama" (veja [[龜]]); {尾生，與女子期於梁下 @莊 盜跖}: 尾生, que esperou a moça debaixo da ponte e morreu afogado.
+d: {易曰：小狐汔濟，濡其尾 @外傳 卷第8}: o [[Hex64]] citado.
+
+## 血
+a: {執其鸞刀，以啟其毛，取其血膋 @詩 小雅 信南山}: "com a faca de guizos abrem o pelo (da vítima), tiram o sangue e a gordura"; {鼠思泣血 @詩 小雅 雨無正}: "aflito, choro sangue" (como o 泣血 do [[Hex03L6]]).
+b: {宵，坎血加書 @左 僖公 25}: "de noite, (cavaram) uma cova, (puseram) o sangue e, por cima, o texto (do pacto)"; {口血未乾而背之 @左 襄公 9}: "o sangue (do juramento) ainda não secou nos lábios, e já o traem"; {抑社稷實不血食 @左 莊公 6}: "os altares do país não receberiam mais sangue" (o país acabaria).
+c: {以至仁伐至不仁，而何其血之流杵也 @孟 盡心下}: "se o mais bondoso atacou o mais cruel, como o sangue correu a ponto de fazer boiar os pilões?".
+d: {夫刻肌膚，鑱皮革，被創流血，至難也 @淮 泰族訓}: "cortar a pele, ferir, sangrar: é o mais difícil".
+
+## 耳
+a: {匪面命之，言提其耳 @詩 大雅 抑}: "não só te ensinei cara a cara: puxei-te pela orelha"; {君子無易由言，耳屬于垣 @詩 小雅 小弁}: "o senhor não fala à toa: há orelhas encostadas no muro".
+b: {耳以聽名者也 @國 周語下}: "a orelha é para ouvir os nomes (as ordens)"; 在泮獻馘 ([[Shijing]], 魯頌 泮水): os guerreiros "oferecem as orelhas (cortadas dos inimigos)" no salão do rito (馘, a orelha cortada, com 首 no lugar de 耳).
+c: {耳之於聲也，有同聽焉 @孟 告子上}: "as orelhas, diante dos sons, ouvem do mesmo modo" (todos os homens).
+
+## 心
+a: {維此文王，小心翼翼 @詩 大雅 大明}: "este rei 文, de coração cuidadoso, reverente"; {往盡乃心 @書 康誥}: "vai e põe nisso todo o teu coração"; {心之憂矣，云如之何 @詩 小雅 小弁}: "o coração aflito: o que fazer?".
+b: {仲氏任只，其心塞淵 @詩 國風 燕燕}: "a irmã 仲 é confiável: o seu coração é pleno e profundo"; {我心之憂，日月逾邁 @書 秦誓}: "a aflição do meu coração: os dias e os meses passam".
+c: {心之官則思 @孟 告子上}: "o ofício do coração é pensar; pensando, alcança; sem pensar, não alcança".
+d: {故心者，形之主也；而神者，心之寶也 @淮 精神訓}: "o coração é o senhor do corpo, e o espírito é o tesouro do coração".
