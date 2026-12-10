@@ -506,3 +506,35 @@ a: {終朝采綠，不盈一匊 @詩 小雅 采綠}: 終朝, "a manhã inteira" 
 b: {遇《乾》之《否》，曰：『配而不終 @國 周語下}: uma consulta ao Yi (o hexagrama [[Hex01]] que muda em [[Hex12]]): "emparelha, mas não chega ao fim"; {終日射侯 @詩 國風 猗嗟}: "atira ao alvo o dia inteiro".
 c: {此言始之易，終之難也 @策 秦 四}: depois de citar o provérbio do Shijing e o Yi (易曰：狐濡其尾, [[Hex64]]): "isto diz que começar é fácil, terminar é difícil"; {消息盈虛，終則有始 @莊 秋水}: "minguar e crescer, encher e esvaziar: o fim tem um começo" (as mesmas palavras 終則有始 estão no comentário 彖 do [[Hex18]] e do [[Hex32]]); {文王九十七乃終 @禮 文王世子}: "o rei 文 morreu aos noventa e sete anos" (終 = morrer).
 d: {十二歲而大周天，終而復始 @淮 天文訓}: "(o ciclo do céu) em doze anos dá a volta inteira: termina e recomeça".
+
+## 乾
+a: {乾餱以愆 @詩 小雅 伐木}: "seco": 乾餱, as provisões secas ("o povo perde a virtude por causa de provisões secas", uma briga por pouca coisa).
+b: {暵其乾矣 @詩 國風 中谷有蓷}: "secou" (a planta, ao sol); {外彊中乾 @左 僖公 15}: "forte por fora, seco (vazio) por dentro" (de um cavalo estrangeiro, que falha na batalha); {在《乾》之《姤》 @左 昭公 29}: o nome do hexagrama, numa fala sobre os dragões que cita o [[Hex01]] (潛龍勿用).
+c: {掌乾肉 @周禮 天官冢宰}: "cuida da carne seca" (o 臘人, encarregado da carne de caça seca); {塗乾而椽燥 @韓 外儲說左上}: "o reboco seca e as vigas secam".
+d: {終日乾乾，以陽動也 @淮 人間訓}: depois de citar o [[Hex01L3]]: "o dia inteiro 乾乾: mover-se com o yang" (e de noite, descansar com o yin); {故易基乾坤 @史 卷49}: "por isso o Yi tem por base 乾 e 坤".
+
+## 坤
+b: {遇坤之比 @左 昭公 12}: uma consulta ao Yi (o [[Hex02]] que muda em [[Hex08]]); {坤，土也 @國 晉語四}: "坤 é a terra", numa leitura de hexagramas.
+c: {吾得坤乾焉 @禮 禮運}: Confúcio, em 宋 (a terra dos descendentes dos Shang), "obtive o 坤乾" (um livro de adivinhação dos Shang, com 坤 antes de 乾; muitos o ligam ao [[Guicang]]).
+d: {坤作成物 @漢 卷21}: "坤 faz e completa as coisas" (citando o 繫辭).
+
+## 蒙
+b: {葛生蒙楚 @詩 國風 葛生}: "a trepadeira (葛) cresce e cobre o espinheiro"; {間蒙甲冑 @左 成公 16}: "coberto de couraça e elmo"; {二人蒙衣而乘 @左 哀公 15}: "os dois, cobertos (disfarçados) com roupas, sobem ao carro".
+c: {西子蒙不潔 @孟 離婁下}: "se a bela 西施 se cobre de sujeira (todos tapam o nariz ao passar)"; {子孫蒙其禍 @管 第64篇形勢解}: "os filhos e netos recebem (sobre si) a desgraça".
+d: {古者，民童蒙不知東西 @淮 齊俗訓}: 童蒙, "na antiguidade, o povo era 童蒙 (como crianças, sem saber), não distinguia o leste do oeste" (dito como elogio da simplicidade); {智而教愚，則童蒙者弗惡也 @外傳 卷第8}: "se o sábio ensina o ignorante, os 童蒙 não o detestam"; {匪我求童蒙，童蒙求我 @白 卷四}: o [[Hex04]] citado para dizer que o aluno vai ao mestre, e não o mestre ao aluno.
+
+## 需
+b: {需，事之下也 @左 哀公 6}: "hesitar (ficar esperando) é o pior nas coisas"; {遇泰之需 @左 哀公 9}: uma consulta ao Yi (o [[Hex11]] que muda em [[Hex05]]).
+c: {欲其柔滑而腛脂之，則需 @周禮 冬官考工記}: "mole, macio" (o couro amaciado com gordura); {當術需敵 @墨 號令}: "esperar o inimigo" (no caminho).
+d: {需，事之賊也 @史 卷32}: "hesitar é o ladrão das coisas".
+
+## 訟
+b: {雖速我訟，亦不女從 @詩 國風 行露}: "mesmo que me leves a juízo, não te seguirei" (a moça que recusa o pretendente); {鄭伯與許男訟焉 @左 成公 4}: "o senhor de 鄭 e o de 許 pleitearam" (diante de 楚, que julgou a disputa); {必也使無訟乎 @論 顏淵第十二}: Confúcio: "julgar os litígios, eu faço como os outros; o necessário é fazer com que não haja litígios"; {吾未見能見其過，而內自訟者也 @論 公冶長}: 自訟, "acusar a si mesmo por dentro".
+c: {有父子訟者 @荀 宥坐篇}: "um pai e um filho em litígio" (Confúcio, juiz em 魯, os prende três meses sem decidir, até que o pai desiste); {獄訟繁，倉廪虚 @韓 解老}: 獄訟, "os processos se multiplicam, os celeiros se esvaziam".
+d: {聽訟折獄 @繁露 卷3}: "ouvir as queixas e decidir os processos".
+
+## 比
+a: {王此大邦，克順克比 @詩 大雅 皇矣}: "reinou sobre este grande país, soube ser obediente e soube unir-se (比)" (do rei 文); {比物四驪 @詩 小雅 六月}: "emparelhar os quatro cavalos negros" (iguais, lado a lado); {洽比其鄰 @詩 小雅 正月}: "aproxima-se dos vizinhos".
+b: {擇善而從之曰比 @左 昭公 28}: comentando o mesmo poema (皇矣): "escolher o bem e segui-lo chama-se 比"; {君子周而不比，小人比而不周 @論 爲政第二}: "o nobre se liga a todos e não forma grupo (比); o mesquinho forma grupo e não se liga a todos" (aqui 比 é a parcialidade).
+c: {取食之重者與禮之輕者而比之 @孟 告子下}: "comparar" (pôr lado a lado).
+d: {聾之比於人也 @淮 泰族訓}: "comparado a (比於)": quem não estuda, comparado a quem estuda, é como o surdo-mudo comparado às outras pessoas.
