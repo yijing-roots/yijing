@@ -122,7 +122,7 @@
 238	昧征	妹征	Hex54..Hex54	score=1	start=4138
    variant Hex54: 妹 -> 昧
 238	无實	无實	Hex54L6..Hex54L6	score=6	start=4211
-238	中見	中見	Hex55L3..Hex55L3	score=6	start=4269
+238	中見	中見	Hex55L4..Hex55L4	score=6	start=4284
 238	其童僕貞	其童僕貞	Hex56L3..Hex56L3	score=12	start=4356
 238	用史巫	用史巫	Hex57L2..Hex57L2	score=9	start=4430
 239	既望吉	幾望吉	Hex54L5..Hex54L5	score=4	start=4203

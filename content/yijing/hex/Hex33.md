@@ -18,7 +18,7 @@ name:
     wj: "[[𨔵-wj]]"
     ma: "[[𨔵-ma]]"
     mw-zh: "掾"
-    jd: "⿺辶彖（又）; 遁（又）"
+    jd: "𨔵（又）; 遁（又）"
 
 zhouyi: # judgement
   sources:

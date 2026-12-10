@@ -43,11 +43,13 @@ cover = {}     # stream index -> stone char ('' = absent on stone, '□' = lost)
 inserts = {}   # stream index -> chars inserted before it
 report = []
 ROW = 73
+GAP1 = []     # [file, 'AB']: exactly one character lost between A and B (from the grid; see jicun.txt)
 def frags(fn):
     out = []; frag = None
     for line in open(fn):
         line = line.rstrip('\n')
         if not line or line.startswith('# '): continue
+        if line.startswith('%gap1 '): GAP1.append(line.split(' | ')[0].split()[1:]); continue
         if line.startswith('## '): frag = [line[3:].split('|')[0].strip(), []]; out.append(frag); continue
         frag[1].append(line.replace('{', '').replace('}', ''))
     return out
@@ -88,6 +90,11 @@ for fn in sys.argv[1:] or ['jicun.txt']:
                 if o == 'd' and c != '□' and c != S[j]: report.append(f'   variant {stream[j][1]}: {S[j]} -> {c}')
                 if o == 'l': report.append(f'   absent {stream[j][1]}: {S[j]}')
                 if o == 'u': report.append(f'   extra before {stream[j][1]}: {c}')
+for f, ab in GAP1:
+    idx = [k for k, (_, ff) in enumerate(stream) if ff == f]
+    ks = [k for k in idx[:-2] if S[k] == ab[0] and S[k + 2] == ab[1] and k in cover and k + 2 in cover and k + 1 not in cover]
+    if len(ks) != 1: sys.exit(f'%gap1 {f} {ab}: found {len(ks)} places')
+    cover[ks[0] + 1] = '□'
 vals = {}
 for f in dict.fromkeys(f for _, f in stream):
     idx = [k for k, (_, ff) in enumerate(stream) if ff == f]

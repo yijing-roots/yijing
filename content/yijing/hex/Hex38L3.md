@@ -29,7 +29,7 @@ variants:
     e: "鄭"
     et: "edição de Zheng Xuan (鄭)"
     r: "掣"
-    v: "⿱㓞牛"
+    v: "㸷"
     p: "[[Wang Huaping 2020]] p.272"
   - s: jd
     e: "子夏"

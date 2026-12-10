@@ -7,6 +7,13 @@
 # Changed after the rubbings: 蹇→寋 (Hex39, six times), 刖→劊 (Hex47L6), 改→攺 (Hex48, twice); {懫} (only 忄 left), {齊} (Hex51L2: only
 # the lower right survives, the left is broken off). 229 is too worn to check. 崩 (Hex39L5): no 山 visible on the rubbing, kept.
 # 231: 以 is the 以 of 不戒以孚 (stream 876, at the height of 貞/考/嚋), not 不富以 (871); the xp value is the same either way.
+# The stone is ruled in columns of 73 characters, so where two fragments sit in the same columns the number of lost
+# characters between them follows from the grid. "%gap1 HexNN[Lk] AB" = exactly one character is lost between A and B
+# (written �). 238 "中見" is Hex55L4's 日中見斗, not Hex55L3's 日中見沬: on the grid it falls 9 cells below 239's 肱无咎九
+# (the end of Hex55L3) and two cells above 237's 其夷主吉 (Hex55L4), so it is hinted @Hex55L4 (2026-12-10).
+%gap1 Hex54L6 實刲 | 238 无實 / 237 刲羊: on the rubbings (plates 36 and 88) 238's 无 is level with its 昧, so 實 is level with 征; 征凶 runs from 238 onto 237, and on 237 刲 is one cell below 凶: one cell (士) between 實 and 刲.
+%gap1 Hex17L6 維王 | 233 / 234 (no plates; from the printed 釋文 and the grid): 233 ends 從維 and 父之蠱, 234 begins 王用亨 and 譽上九, 73 cells apart in both rows: one cell (之, 用) between the fragments in both rows.
+%gap1 Hex18L5 蠱譽 | the same break between 233 and 234 (用).
 ## 227 | 碑圖第廿九面第二至三行 (二石合併) | 乾坤
 吉䷁巛元 @Hex02
 黃裳 @Hex02L5
@@ -100,7 +107,7 @@
 ## 238 | 碑圖第三十面第廿至廿四行 | 歸妹豐旅巽
 昧征
 无實
-中見
+中見 @Hex55L4
 其童僕貞
 用史巫
 ## 239 | 碑圖第三十面第廿一至廿八行 (二石合併) | 歸妹豐旅巽兌渙節中孚

@@ -17,7 +17,7 @@ name:
       [[unk-char-jin-2]]
     ma: 晉
     sh: …
-    sw: "⿱臸日（日部）"
+    sw: "㬜（日部）"
     jd: "齊（孟）"
 
 zhouyi: # judgement

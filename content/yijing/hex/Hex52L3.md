@@ -23,13 +23,13 @@ variants:
     et: "Hanshi waizhuan (韓詩外傳)"
     d: "séc. II AEC (韓嬰)"
     r: "夤"
-    v: "⿰月寅"
+    v: "𦟘"
     p: "[[Wang Huaping 2020]] p.366"
   - s: jd
     e: "鄭本"
     et: "edição de Zheng Xuan (鄭本)"
     r: "夤"
-    v: "⿰月寅"
+    v: "𦟘"
     p: "[[Wang Huaping 2020]] p.366"
   - s: jd
     e: "荀"

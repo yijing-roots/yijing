@@ -54,7 +54,7 @@ variants:
     e: "本"
     et: "outra edição (本)"
     r: "躅"
-    v: "⿰足屬"
+    v: "䠱"
     p: "[[Wang Huaping 2020]] p.312"
   - s: jd
     e: "古文"

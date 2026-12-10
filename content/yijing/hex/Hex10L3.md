@@ -23,7 +23,7 @@ variants:
     e: "依字"
     et: "a forma \"correta\" do caractere (依字)"
     r: "跛"
-    v: "⿺尢皮"
+    v: "㝿"
     p: "[[Wang Huaping 2020]] p.82"
 tuanzhuan: # commentary
   sources:

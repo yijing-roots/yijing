@@ -127,7 +127,7 @@ Hex09L6	jd	子夏傳	幾	近	78
 Hex10	yin	文選〈西征賦〉注引鄭玄	咥	噬	80
 Hex10	jj	荀	亨	亨利貞	80
 Hex10L3	jj		能	而	82
-Hex10L3	jd	依字	跛	⿺尢皮	82
+Hex10L3	jd	依字	跛	㝿	82
 Hex10L4	sw	虎部	愬愬	虩虩	83
 Hex10L4	jd	馬	愬愬	虩虩	83
 Hex10L6	jj		祥	詳	85
@@ -354,7 +354,7 @@ Hex32L6	jd	張	振	震	236
 Hex32L6	yin	呂祖謙引《晁氏易》（虞）	振	震	236
 Hex32L6	sw	木部	振	榰	236
 Hex33	mw-zh		遯	掾	238
-Hex33	jd	又	遯	⿺辶彖	238
+Hex33	jd	又	遯	𨔵	238
 Hex33	jd	又	遯	遁	238
 Hex33L3	jd	本	係	繫	241
 Hex33L6	yin	呂祖謙引《晁氏易》（陸希聲）	肥	飛	242
@@ -371,7 +371,7 @@ Hex34L4	jj		輿	轝	247
 Hex34L4	jj		輹	腹	247
 Hex34L4	jd	本	輹	輻	247
 Hex34L5	jd	陸	易	埸	248
-Hex35	sw	日部	晉	⿱臸日	250
+Hex35	sw	日部	晉	㬜	250
 Hex35	jd	孟	晉	齊	250
 Hex35	mw-ezw		侯	矦	250
 Hex35	mw-ezw		蕃	番	250
@@ -412,7 +412,7 @@ Hex38	mw-xc		睽	[[⿰言乖-mw]]	268
 Hex38L2	jd	字書	巷	衖	271
 Hex38L3	jj		掣	觢	272
 Hex38L3	sw	角部	掣	觢	272
-Hex38L3	jd	鄭	掣	⿱㓞牛	272
+Hex38L3	jd	鄭	掣	㸷	272
 Hex38L3	jd	子夏	掣	挈	272
 Hex38L3	jd	荀	掣	觭	272
 Hex38L3	sw	刀部	劓	㓷	273
@@ -470,7 +470,7 @@ Hex44L2	jd	荀	包	胞	312
 Hex44L1	jj		蹢	⿰足啻	312
 Hex44L1	jd	一本	蹢	躑	312
 Hex44L1	jd	古文	蹢	⿰足啻	312
-Hex44L1	jd	本	躅	⿰足屬	312
+Hex44L1	jd	本	躅	䠱	312
 Hex44L1	jd	古文	躅	⿰足逐	312
 Hex44L1	jj		躅	⿰足逐	312
 Hex44L5	jd	子夏	杞	芑	314
@@ -543,8 +543,8 @@ Hex52L1	jd	荀	趾	止	364
 Hex52L2	jd	本	腓	肥	365
 Hex52L2	jd		拯	承	365
 Hex52L3	yin	呂祖謙引《晁氏易》（孟、一行）	列	裂	365
-Hex52L3	yin	韓詩外傳	夤	⿰月寅	366
-Hex52L3	jd	鄭本	夤	⿰月寅	366
+Hex52L3	yin	韓詩外傳	夤	𦟘	366
+Hex52L3	jd	鄭本	夤	𦟘	366
 Hex52L3	jd	荀	夤	腎	366
 Hex52L3	yin	韓詩外傳	厲	危	366
 Hex52L3	jd	荀	薰	動	366
