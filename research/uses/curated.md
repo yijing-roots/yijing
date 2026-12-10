@@ -878,3 +878,33 @@ a: {或不知叫號，或慘慘劬勞 @詩 小雅 北山}: "uns nem sabem o que 
 b: {以號召天下之賢士 @國 齊語}: "para chamar (號召) os homens capazes de todo o mundo" (os viajantes que 管仲 mandou pelas quatro direções).
 c: {舜往于田，號泣于旻天 @孟 萬章上}: "舜 ia para o campo e chorava alto para o céu do outono" (pelos pais que não o amavam); {子之事親也，三諫而不聽，則號泣而隨之 @禮 曲禮下}: "o filho que serve os pais: se adverte três vezes e não o ouvem, chora alto e os segue".
 d: {然其大較歸之於道，號曰《鴻烈》 @淮 敘目}: 號, "o nome, o título": "no todo, volta ao Caminho (道); chama-se 'O grande brilho' (鴻烈)".
+
+## 戶
+a: {西南其戶，爰居爰處，爰笑爰語 @詩 小雅 斯干}: "as portas dão para o oeste e o sul; aqui moramos, aqui ficamos, aqui rimos, aqui conversamos" (a casa nova).
+b: {九月在戶，十月蟋蟀入我牀下 @詩 國風 七月}: "no nono mês (o grilo) está na porta; no décimo, o grilo entra debaixo da minha cama"; {塞向墐戶 @詩 國風 七月}: "tapamos a janela do norte, rebocamos a porta (com barro)", para o inverno; {綢繆牖戶 @詩 國風 鴟鴞}: "amarro bem a janela e a porta" (o pássaro que conserta o ninho antes da chuva).
+c: {饑餓不能出門戶 @孟 告子下}: "com fome, não consegue sair pela porta".
+d: {不出戶而知天下，不窺牖而知天道 @淮 主術訓}: "sem sair pela porta, conhece o mundo; sem olhar pela janela, conhece o caminho do céu" (como no 道德經, cap. 47); {景君明經年不出戶庭 @潛 卷一}: "景君明 passou anos sem sair da porta e do pátio" (para estudar): o 戶庭 do [[Hex60L1]].
+
+## 庭
+a: {庭燎之光，君子至止 @詩 小雅 庭燎}: "a luz das tochas no pátio: os senhores chegam" (para a audiência, antes do amanhecer); {殖殖其庭，有覺其楹 @詩 小雅 斯干}: "o pátio, plano e liso; as colunas, altas e retas" (a casa nova); {念茲皇祖，陟降庭止 @詩 周頌 閔予小子}: "penso no grande avô, que sobe e desce (do céu) ao pátio".
+b: {俟我於庭乎而 @詩 國風 著}: "espera-me no pátio" (o noivo, na casa da noiva); {鯉趨而過庭 @論 季氏}: "(o filho de 孔子) 鯉 passou apressado pelo pátio", e o pai pergunta: "estudaste o Shijing?" (過庭 ficou como o nome do ensino do pai).
+c: {與其妾訕其良人，而相泣於中庭 @孟 離婁下}: "(a esposa), com a concubina, fala mal do marido, e as duas choram no meio do pátio".
+d: {鳳皇翔于庭，麒麟游於郊 @淮 覽冥訓}: no tempo bom de outrora, "a fênix pairava no pátio, o 麒麟 passeava pelos arredores".
+
+## 郊
+a: {我出我車，于彼郊矣 @詩 小雅 出車}: "saio com o meu carro, até aqueles arredores"; {用牲于郊，牛二 @書 召誥}: "ofereceu as vítimas no 郊, dois bois" (o sacrifício ao céu, na fundação da nova cidade).
+b: {四卜郊，不從，乃免牲 @左 僖公 31}: "consultou quatro vezes (a tartaruga) sobre o sacrifício do 郊; a resposta não foi favorável, e soltou as vítimas"; {桓公親逆之于郊 @國 齊語}: "o duque 桓 foi recebê-lo pessoalmente nos arredores" (o encontro e a despedida eram nos 郊).
+c: {景公說，大戒於國，出捨於郊 @孟 梁惠王下}: "o duque 景 gostou (do conselho), avisou todo o país e foi morar nos arredores", e de lá começou a socorrer os necessitados.
+d: {鳳皇翔于庭，麒麟游於郊 @淮 覽冥訓}: "a fênix pairava no pátio, o 麒麟 passeava pelos arredores" (no tempo bom de outrora).
+
+## 丘
+a: {緜蠻黃鳥，止于丘阿 @詩 小雅 緜蠻}: "o pequeno pássaro amarelo pousa na encosta do morro"; {楊園之道，猗于畝丘 @詩 小雅 巷伯}: "o caminho do jardim dos salgueiros vai até o morro dos campos".
+b: {坎其擊鼓，宛丘之下，無冬無夏，值其鷺羽 @詩 國風 宛丘}: "batem o tambor ao pé do 宛丘 (o morro côncavo); inverno ou verão, ali se dança com as plumas de garça"; {會于葵丘 @左 僖公 9}: o encontro dos senhores no morro de 葵 (muitos lugares se chamam 某丘).
+c: {葵丘之會，諸侯束牲載書而不歃血 @孟 告子下}: o mesmo encontro de 葵丘: "os senhores amarraram a vítima e puseram o juramento por escrito sobre ela, sem passar o sangue nos lábios".
+d: {生而首上圩頂，故因名曰丘云 @史 卷47}: 孔子 "nasceu com o alto da cabeça afundado no meio; por isso o chamaram 丘" (os pais tinham rezado no morro 尼丘).
+
+## 陵
+a: {高岸為谷，深谷為陵 @詩 小雅 十月之交}: "as margens altas viram vales, os vales fundos viram montes" (depois do trovão e do tremor); {如山如阜，如岡如陵 @詩 小雅 天保}: "como a montanha, como a encosta, como o espigão, como o monte" (os votos de longa vida ao senhor).
+b: {重怒難任，陵人不祥 @左 僖公 15}: 陵, "passar por cima (dos outros)": "a raiva redobrada é difícil de carregar; pisar nos outros não dá bom presságio".
+c: {莊周遊乎雕陵之 @莊 山木}: "莊周 passeava pelo monte de 雕陵 (cercado)", e viu uma pega estranha, de asas largas, pousar num bosque de castanheiros.
+d: {霸陵山川因其故，毋有所改 @史 卷10}: o imperador 文 pede, no testamento: "em 霸陵 (o seu túmulo), que os montes e os rios fiquem como são, sem mudar nada" (mandou fazê-lo só com louça de barro, sem levantar um monte de terra).
