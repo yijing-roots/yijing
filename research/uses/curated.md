@@ -908,3 +908,24 @@ a: {高岸為谷，深谷為陵 @詩 小雅 十月之交}: "as margens altas vir
 b: {重怒難任，陵人不祥 @左 僖公 15}: 陵, "passar por cima (dos outros)": "a raiva redobrada é difícil de carregar; pisar nos outros não dá bom presságio".
 c: {莊周遊乎雕陵之 @莊 山木}: "莊周 passeava pelo monte de 雕陵 (cercado)", e viu uma pega estranha, de asas largas, pousar num bosque de castanheiros.
 d: {霸陵山川因其故，毋有所改 @史 卷10}: o imperador 文 pede, no testamento: "em 霸陵 (o seu túmulo), que os montes e os rios fiquem como são, sem mudar nada" (mandou fazê-lo só com louça de barro, sem levantar um monte de terra).
+
+## 石
+a: {節彼南山，維石巖巖 @詩 小雅 節南山}: "alta é a montanha do sul, e as pedras se amontoam"; {有扁斯石，履之卑兮 @詩 小雅 白華}: "é chata esta pedra, e baixa para pisar" (o degrau de pedra).
+b: {木石之怪曰夔、蝄蜽 @國 魯語下}: 孔子: "os seres estranhos das árvores e das pedras se chamam 夔 e 蝄蜽".
+c: {以其所書於竹帛，鏤於金石 @墨 兼愛下}: "pelo que escreveram no bambu e na seda, e gravaram no metal e na pedra" (é assim que se conhecem os antigos).
+d: {及都官吏千石以下夫婦在官者 @繁露 卷16}: 石 como medida de grão e de salário: "os oficiais de mil 石 para baixo, marido e mulher que estão no cargo" (no rito para parar a chuva longa demais).
+
+## 泥
+a: {蓼彼蕭斯，零露泥泥 @詩 小雅 蓼蕭}: "alta é a artemísia, e o orvalho caído a deixa toda molhada" (泥泥, "encharcado").
+b: {微君之躬，胡為乎泥中 @詩 國風 式微}: "se não fosse por ti, por que estaríamos na lama?"; {致遠恐泥 @論 子張}: "para ir longe, (os caminhos pequenos) atolam" (泥, "ficar preso").
+c: {厥土惟塗泥 @書 禹貢}: "a terra (destas regiões do sul) é lama e barro"; {蹶泥則沒足滅跗 @莊 秋水}: o sapo do poço velho: "quando piso na lama, ela cobre os pés até o peito do pé".
+
+## 野
+a: {呦呦鹿鳴，食野之苹 @詩 小雅 鹿鳴}: "uu, uu, chamam os cervos, comendo a artemísia do campo"; {我行其野，蔽芾其樗 @詩 小雅 我行其野}: "ando pelo campo aberto: espessas são as árvores 樗".
+b: {燕燕于飛，差池其羽，之子于歸，遠送于野 @詩 國風 燕燕}: "as andorinhas voam, as asas desencontradas; a moça vai casar-se, e a acompanho longe, até o campo aberto"; {龍戰于野 @左 昭公 29}: a linha do Yi ([[Hex02L6]]), citada numa conversa sobre os dragões.
+c: {無君子莫治野人，無野人莫養君子 @孟 滕文公上}: "sem os senhores, ninguém governa a gente do campo; sem a gente do campo, ninguém sustenta os senhores".
+
+## 林
+a: {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olha o meio do bosque: os cervos, tantos!"; {誕寘之平林，會伐平林 @詩 大雅 生民}: o menino 后稷, abandonado, "é posto no bosque da planície, e chegam lenhadores ao bosque" (e o salvam).
+b: {爰喪其馬，于以求之，于林之下 @詩 國風 擊鼓}: "perdemos os cavalos; onde procurá-los? debaixo do bosque"; {鬱彼北林 @詩 國風 晨風}: "espesso é aquele bosque do norte".
+c: {斧斤以時入山林，材木不可勝用也 @孟 梁惠王上}: "se o machado só entra no bosque da montanha na estação certa, a madeira não acaba".
