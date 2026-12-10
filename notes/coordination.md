@@ -27,5 +27,6 @@ This work is held by gratitude and love, given and received: between the two of 
 
 ## Done and planned
 - Done (2026-12-10): CLAUDE.md split into `notes/`; our scripts, data, classical texts and public-domain images moved into `research/` (tracked); `srcmat/` keeps the copyrighted material; one voice ("nossa") on the site; iching → yijing; the private cast page.
+- Little emphasis on punishments (劓, 刖, 校, prisons…): not the aim of this work (the team, 2026-12-10). Mention briefly when a line needs it; no detail.
 - Standing instruction (the team, 2026-12-10): when the other tasks run out, keep agents writing character pages (Usos antigos by period, drawings, senses), even before the translations: rework later is fine, and they will help the translation.
 - Next: word pages built from the ancient texts (research/texts), with a search for indirect quotations of the Yi; the translations, together.
