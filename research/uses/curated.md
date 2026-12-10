@@ -822,3 +822,22 @@ d: {睽孤，見豕負塗 @漢 卷27}: o [[Hex38L6]] citado por 京房 como pres
 b: {彼皆偃蹇 @左 哀公 6}: 偃蹇, "orgulhosos, arrogantes" (os que não se curvam).
 c: {聾盲跛蹇 @莊 達生}: "surdo, cego, coxo, manco" (蹇 = mancar).
 d: {易曰：「王臣蹇蹇，匪躬之故 @說苑 卷9}: o [[Hex39L2]] citado para elogiar o ministro que fala com franqueza ao senhor (蹇蹇, lido como 謇謇, "falar reto, sem medo").
+
+## 損
+b: {無損於怨，而厚於寇 @左 僖公 14}: "não diminui o rancor e fortalece o inimigo"; {益者三友，損者三友 @論 季氏}: "há três amigos que acrescentam, três que diminuem".
+c: {請損之，月攘一雞 @孟 滕文公下}: o ladrão que promete "diminuir": "roubarei só uma galinha por mês" (em vez de parar de vez).
+d: {此自然者，不可損益 @淮 脩務訓}: "isto é natural: não se pode diminuir nem acrescentar"; {動而有益，則損隨之 @淮 繆稱訓}: "agir e ganhar: a perda vem atrás".
+
+## 益
+a: {益之以霢霂，既優既渥 @詩 小雅 信南山}: "acrescenta-se a garoa: abundante, encharcando" (a chuva sobre a neve, para os campos).
+b: {益者三友，損者三友 @論 季氏}: "três amigos acrescentam, três diminuem"; {無益於樂，而鮮民財 @國 周語下}: "não acrescenta nada à música, e diminui os bens do povo" (sobre um sino grande demais).
+c: {助之長者，揠苗者也，非徒無益，而又害之 @孟 公孫丑上}: "quem ajuda a crescer puxa os brotos: não só não acrescenta, como prejudica".
+d: {動而有益，則損隨之 @淮 繆稱訓}: "agir e ganhar: a perda vem atrás".
+
+## 夬
+b: {其《夬》曰：『亢龍有悔 @左 昭公 29}: 蔡墨, falando dos dragões, cita o [[Hex01]] linha a linha pelo hexagrama em que cada linha muda: "no seu 夬 se diz: 'o dragão altivo tem arrependimento'" (a linha 6 do [[Hex01]], que muda em [[Hex43]]).
+c: {夬心中央 @呂 卷二十六}: "abrir (夬) o meio (do campo)": nos sulcos, deixar passar o vento.
+d: {後世聖人易之以書契，百官以治，萬民以察，蓋取諸夬 @漢 卷30}: "depois, os sábios trocaram (os nós de corda) pela escrita entalhada…: tirado, talvez, do 夬" (citando o 繫辭).
+
+## 姤
+b: {在《乾》之《姤》，曰：『潛龍勿用 @左 昭公 29}: o mesmo 蔡墨: "no 乾 que vai para o 姤 se diz: 'o dragão escondido: não agir'" (a linha 1 do [[Hex01]], que muda em [[Hex44]]).

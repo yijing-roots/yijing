@@ -147,3 +147,9 @@
 睽: {jiaguwen: [], jinwen: all, chuwenzi: [], qinwenzi: []}
 蹇: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 寒: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: [0]}
+損: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+員: {jiaguwen: [0, 1, 2, 3], jinwen: [0, 1, 2, 3, 4], chuwenzi: [0], qinwenzi: [0]}
+益: {jiaguwen: [0, 2, 5, 9, 12], jinwen: [0, 1, 5, 8, 11, 12, 20], chuwenzi: [0, 1], qinwenzi: [0]}
+夬: {jiaguwen: all, jinwen: [], chuwenzi: [0, 1, 2, 3], qinwenzi: all}
+姤: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+后: {jiaguwen: all, jinwen: all, chuwenzi: all, qinwenzi: []}
