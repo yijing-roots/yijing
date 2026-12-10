@@ -1817,3 +1817,8 @@ b: {心之憂矣，之子無帶 @詩 國風 有狐}: "meu coração está aflito
 ## 茀
 a: {誕后稷之穡，有相之道。茀厥豐草，種之黃茂 @詩 大雅 生民}: a lavoura de 后稷: "tinha o modo de ajudar (a terra): limpava o mato espesso e plantava o (grão) amarelo e viçoso"; {路車有奭，簟茀魚服 @詩 小雅 采芑}: o carro do general 方叔: "o carro é vermelho, com a cortina de esteira e a aljava de pele de peixe".
 b: {四牡有驕，朱幩鑣鑣，翟茀以朝 @詩 國風 碩人}: a chegada da noiva: "os quatro cavalos altivos, os enfeites vermelhos nos freios, e a cortina de penas de faisão, para ir à corte"; {載驅薄薄，簟茀朱鞹 @詩 國風 載驅}: "o carro corre, batendo; a cortina de esteira, o couro vermelho".
+
+## 豹
+a: {獻其貔皮，赤豹黃羆 @詩 大雅 韓奕}: os povos do norte "oferecem peles de 貔, leopardos vermelhos e ursos amarelos" ao senhor de 韓.
+b: {羔裘豹飾，孔武有力 @詩 國風 羔裘}: "o casaco de cordeiro com enfeite de leopardo: muito valente e forte".
+c: {馬四匹，攸勒、氍氈、羅纓、鈎膺、豹弁 @書 封許之命}: os presentes do rei ao senhor de 許 (nas tiras de 清華): "quatro cavalos, rédeas, mantas, borlas, peitorais e o chapéu de leopardo".
