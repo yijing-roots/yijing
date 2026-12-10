@@ -541,3 +541,45 @@ d: {故《易》曰：「同人於野，利涉大川。」 @淮 繆稱訓}: a li
 a: {今在予小子旦，若游大川，予往暨汝奭其濟 @書 君奭}: 周公 a 奭: "eu, o pequeno 旦, sou como quem nada num grande rio: vou contigo, 奭, e atravessaremos" (大川 e 濟, como no Zhouyi); {百川沸騰，山冡崒崩 @詩 小雅 十月之交}: "os cem rios fervem, os picos desabam" (o terremoto, entre os sinais de desordem); {如山之苞，如川之流 @詩 大雅 常武}: o exército do rei, "firme como a montanha, corrente como o rio".
 b: {是歲也，三川竭，岐山崩 @國 周語上}: "nesse ano os três rios secaram e o monte 岐 desabou" (780 AEC): sinal do fim dos Zhou do Oeste, onze anos depois; {夫民心之慍也，若防大川焉 @國 楚語下}: "o rancor do povo é como um grande rio represado".
 c: {望于山川，徧于羣神 @書 堯典}: 望, o sacrifício "olhando de longe" aos montes e rios; {爲髙必因丘陵，爲下必因川澤 @孟 離婁上}: "para fazer algo alto, apoiar-se nas colinas; para algo baixo, nos rios e lagos".
+
+## 牛
+a: {乃社于新邑，牛一、羊一、豕一 @書 召誥}: o sacrifício à terra na cidade nova: "um boi, um carneiro, um porco"; {肇牽車牛，遠服賈 @書 酒誥}: "puxar as carroças de boi e ir longe comerciar"; {爾牛來思，其耳濕濕 @詩 小雅 無羊}: "os teus bois vêm, as orelhas abanando".
+b: {牽牛以蹊人之田，而奪之牛 @左 宣公 11}: um provérbio: "alguém leva o boi pelo campo de outro, e (o dono) lhe toma o boi" (o castigo pesado demais); {鼷鼠食郊牛，改卜牛 @左 哀公 1}: "um rato roeu o boi do sacrifício 郊; consultaram de novo (o oráculo) por outro boi".
+c: {王見之，曰：牛何之 @孟 梁惠王上}: "o rei o viu e disse: aonde vai o boi?": o rei que não suporta ver o boi ir para o sacrifício e manda trocá-lo por um carneiro.
+d: {虻走牛羊 @淮 人間訓}: "os moscardos fazem correr bois e carneiros" (as coisas pequenas que movem as grandes).
+
+## 羊
+a: {我將我享，維羊維牛 @詩 周頌 我將}: "eu trago, eu ofereço: carneiro e boi"; {牂羊墳首 @詩 小雅 苕之華}: "a ovelha de cabeça enorme" (no corpo magro: a fome); {爾羊來思，其角濈濈 @詩 小雅 無羊}: "os teus carneiros vêm, os chifres juntos".
+b: {士刲羊，亦無衁也 @左 僖公 15}: o texto do [[Hex54L6]] numa consulta de casamento (晉 e 秦); {雞棲于塒，日之夕矣，羊牛下來 @詩 國風 君子于役}: "as galinhas no poleiro, o sol se pondo, carneiros e bois descem (do pasto)"; {必自射牛、刲羊、擊豕 @國 楚語下}: o senhor "mata ele mesmo o boi com a flecha, fere o carneiro, abate o porco".
+c: {何可廢也？以羊易之 @孟 梁惠王上}: "troca-o por um carneiro" (veja [[牛]]).
+d: {虻走牛羊 @淮 人間訓}: (veja [[牛]]).
+
+## 豕
+a: {乃造其曹，執豕于牢 @詩 大雅 公劉}: "pegam o porco no chiqueiro" (para o banquete da fundação); {有豕白蹢，烝涉波矣 @詩 小雅 漸漸之石}: "porcos de patas brancas atravessam as ondas" (o poema segue com a lua e a chuva forte).
+b: {見大豕 @左 莊公 8}: o duque vê um grande porco, que os criados dizem ser o fantasma de 彭生; atirado, "o porco se ergue como um homem e grita" (豕人立而啼); {狄，封豕豺狼也 @國 周語中}: "os 狄 são grandes javalis e lobos" (insaciáveis).
+c: {舜之居深山之中，與木石居，與鹿豕游 @孟 盡心上}: 舜 vivia na montanha "entre árvores e pedras, com cervos e porcos"; {豕與亥相似 @呂 卷二十二}: "豕 e 亥 se parecem" (um erro de cópia: 三豕 por 己亥).
+d: {下圈刺豕，正中其心 @史 卷121}: um letrado mandado à jaula para enfrentar o javali "acertou-o no coração".
+
+## 虎
+a: {進厥虎臣，闞如虓虎 @詩 大雅 常武}: "avançam os servidores-tigre, rugindo como tigres"; {有熊有羆，有貓有虎 @詩 大雅 韓奕}: os animais das terras de 韓; {不敢暴虎，不敢馮河 @詩 小雅 小旻}: "não ousam enfrentar o tigre de mãos nuas, nem atravessar o rio a pé"; {師氏、虎臣、百尹 @書 顧命}: os 虎臣, a guarda do rei.
+b: {子車鍼虎 @詩 國風 黃鳥}: um dos três nobres enterrados vivos com o duque de 秦.
+c: {汝不知夫養虎者乎 @莊 人間世}: "não conheces o tratador de tigres?": não lhe dá animais vivos nem inteiros, para não despertar a fúria de matar e despedaçar; {故易曰：愬愬履虎尾，終吉 @呂 卷十五}: o [[Hex10L4]] citado; {苛政猛於虎也 @禮 檀弓下}: "o governo cruel é mais feroz que o tigre".
+d: {易曰：履虎尾 @新序 雜事}: governar o povo "como quem segura cavalos a galope com uma corda podre".
+
+## 魚
+a: {牧人乃夢，衆維魚矣 @詩 小雅 無羊}: "o pastor sonhou: muitos peixes"; o adivinho lê: "muitos peixes: um ano de fartura" (衆維魚矣，實維豐年); {鳶飛戾天，魚躍于淵 @詩 大雅 旱麓}: "o gavião voa até o céu, o peixe salta no abismo"; {魚潛在淵，或在于渚 @詩 小雅 鶴鳴}: "o peixe se esconde no fundo, ou fica junto à ilhota".
+b: {敝笱在梁，其魚魴鰥 @詩 國風 敝笱}: "a nassa rota na barragem, os peixes (escapam)"; {吾其魚乎 @左 昭公 1}: "(sem 禹) seríamos peixes" (afogados na grande cheia).
+c: {數罟不入洿池，魚鼈不可勝食也 @孟 梁惠王上}: "se não se põem redes finas nos lagos, haverá peixes e tartarugas demais para comer".
+d: {臨淵羨魚，不如歸而結網 @漢 卷22}: "olhar o abismo desejando peixes não vale voltar para casa e fazer a rede".
+
+## 鳥
+a: {誕寘之寒冰，鳥覆翼之 @詩 大雅 生民}: o menino 后稷, abandonado no gelo, "os pássaros o cobriram com as asas"; {伐木丁丁，鳥鳴嚶嚶 @詩 小雅 伐木}: "o machado bate na árvore, os pássaros cantam: procuram a voz de um amigo".
+b: {天命玄鳥，降而生商 @詩 商頌 玄鳥}: "o céu mandou o pássaro negro descer e gerar os Shang"; {鳥之將死，其鳴也哀 @論 泰伯}: "quando o pássaro vai morrer, o seu canto é triste".
+c: {鳥窮則啄，獸窮則攫 @荀 哀公篇}: "o pássaro encurralado bica, a fera encurralada agarra".
+d: {易曰：鳥焚其巢 @漢 卷27}: um pássaro queima o ninho no monte 泰山 (ano 28 AEC); o 漢書 o lê como presságio e cita o [[Hex56L6]].
+
+## 鴻
+a: {鴻鴈于飛，肅肅其羽 @詩 小雅 鴻鴈}: "os gansos voam, as asas batendo" (os trabalhadores longe de casa).
+b: {鴻飛遵渚，公歸無所 @詩 國風 九罭}: "o ganso voa ao longo da ilhota: o senhor parte e não tem onde ficar"; {魚網之設，鴻則離之 @詩 國風 新臺}: "armaram a rede de peixe, e foi um ganso que se prendeu nela" (離 = "prender-se", como no [[Hex62L6]]).
+c: {一心以為有鴻鵠將至，思援弓繳而射之 @孟 告子上}: o aluno distraído "pensa num ganso que vai chegar e em atirar nele com a flecha de corda"; {獺祭魚，鴻鴈來 @禮 月令}: "a lontra oferece os peixes, os gansos chegam" (o primeiro mês da primavera).
+d: {為鴻鵠者，則可以矰繳加也 @淮 兵略訓}: "o que é ganso pode ser apanhado com a flecha de corda".

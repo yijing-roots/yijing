@@ -81,3 +81,10 @@
 王: {jiaguwen: [0, 2, 6, 9, 15, 19, 23, 29, 31, 35, 40], jinwen: [0, 2, 6, 16, 18, 20, 24, 35, 47, 66, 80, 93], chuwenzi: [0, 11], qinwenzi: [0]}
 征: {jiaguwen: [0, 1, 2], jinwen: [0, 3, 8, 9, 11, 12, 14, 15, 17, 19, 21, 24], chuwenzi: [0], qinwenzi: []}
 涉: {jiaguwen: [0, 1, 3, 5, 8, 9, 11, 14, 17, 19, 21, 24], jinwen: all, chuwenzi: [0, 1, 5, 6], qinwenzi: []}
+牛: {jiaguwen: all, jinwen: [0, 1, 2, 4, 7, 8, 9, 11, 13, 15], chuwenzi: [0, 2], qinwenzi: [0]}
+羊: {jiaguwen: [0, 1, 3, 4, 7, 9, 10, 11, 14, 16, 18, 21, 24, 27, 28, 29], jinwen: [0, 2, 3, 4, 6, 9, 10, 11, 12, 15], chuwenzi: [0, 4], qinwenzi: [0]}
+豕: {jiaguwen: [0, 1, 2, 4, 7, 9, 12, 14, 16, 17, 20, 22, 26, 28, 32, 36], jinwen: [0, 1, 2, 4], chuwenzi: [0, 4], qinwenzi: [0]}
+虎: {jiaguwen: [0, 1, 2, 4, 7, 9, 10, 11, 14, 15, 18, 20, 22, 24, 26, 30, 32], jinwen: [0, 1, 3, 4, 8, 9, 11, 13, 14, 15, 18, 22, 24], chuwenzi: [0, 2, 6], qinwenzi: [0]}
+魚: {jiaguwen: [0, 1, 2, 4, 7, 8, 9, 13, 16, 19], jinwen: [2, 3, 4, 5, 6, 7, 13, 14, 22, 26, 30, 33, 46, 49, 56, 70], chuwenzi: [0, 11], qinwenzi: [0]}
+鳥: {jiaguwen: [0, 1, 2, 3, 4, 7, 9, 10, 12, 13, 18, 19, 20, 21, 23, 26, 29], jinwen: [2, 3, 4], chuwenzi: [0, 1], qinwenzi: [0]}
+鴻: {jiaguwen: all, jinwen: [], chuwenzi: [], qinwenzi: []}
