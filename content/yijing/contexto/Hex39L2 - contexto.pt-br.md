@@ -16,5 +16,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 7上-8上; [[Jicheng III]] p.46 do PDF): cita 王臣蹇蹇，非今之故 (o nosso mw tem 王僕䞿＝非�之故: o 今 preenche o caractere perdido). Confúcio: 蹇蹇 "fala da dificuldade"; 非今之故 quer dizer que não é só de agora: antes já era assim.
 * **衷** ([[Yi zhi yi]], col. 11下-12下; [[Jicheng III]] p.98 do PDF): o 王臣 de 蹇 é "voltar ao antigo".
 
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷8): 乾 é o rei, 坤 o súdito e o corpo (躬); 坎 é a dificuldade; as linhas 2 e 5 estão as duas num 坎.
+* **王弼** ([[Zhouyi Zhengyi]]): o rei (linha 5) está no meio da dificuldade; o súdito não se afasta para salvar a si mesmo: "a sua vontade é endireitar a casa do rei".
+
 ## Leituras
 * A tira tem 非今之古, "não é só de agora", como o 二三子問 da seda (非今之故). 鄭萬耕 (via [[Shangbo Jishi III]] p.103): aconteceu muitas vezes antes. [[Wang Huaping 2020]] (pp.281-282) fica com o 躬 do texto recebido.

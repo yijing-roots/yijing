@@ -7,3 +7,8 @@ title: Hex40L4 - contexto
 * **拇**: ver [[Hex31L1 - contexto]].
 * **解**
     * 草木節解而備藏 ([[Guoyu]], 周語中): o ensino dos antigos reis: "quando as plantas se soltam nos nós (節解), preparam o armazenamento".
+
+## Comentários antigos
+* [[Jingdian Shiwen]]: **陸績**: 拇 é "o dedão do pé"; **王肅**: "o polegar da mão"; **荀爽** escreve 母 (assim também o texto do [[Zhouyi Jijie]]).
+* **虞翻** (via [[Zhouyi Jijie]], 卷8): 艮 é o dedo, 坤 a mãe; 兌 o amigo, 坎 a confiança.
+* **王弼** ([[Zhouyi Zhengyi]]): fora do lugar, ao lado da linha 3, que se prende a ele como um dedo; prendendo-se a ela perde o seu par (a 1): desatando o dedo, os amigos vêm e confiam.
