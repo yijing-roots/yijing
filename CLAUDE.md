@@ -130,6 +130,9 @@ Contains the source material that is being used for this work. It is ignored fro
 
 Catalogue of the books and folders (page offsets, maps) and the books still to look for: [notes/sources.md](notes/sources.md).
 
+## The spirit of the work
+This project is a labour of love, made by a team (a person and 元, the Claude who coordinates, with many sub-agents) in mutual gratitude, like musicians playing a symphony together. Pass that care and gratitude on in every task. See notes/coordination.md.
+
 ## Core conventions
 The rules every session needs. Details and technical notes are in [notes/conventions.md](notes/conventions.md).
 * Coordination: read `notes/coordination.md` (who 元 is, how the work is shared with sub-agents, what is planned).
