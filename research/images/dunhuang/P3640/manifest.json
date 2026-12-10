@@ -1,0 +1,440 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8300754s/manifest.json",
+ "type": "Manifest",
+ "label": {
+  "fr": [
+   "BnF. Département des Manuscrits. Pelliot chinois 3640"
+  ]
+ },
+ "provider": [
+  {
+   "id": "https://gallica.bnf.fr/",
+   "type": "Agent",
+   "label": {
+    "fr": [
+     "BNF Gallica"
+    ]
+   },
+   "homepage": [
+    {
+     "id": "https://gallica.bnf.fr",
+     "type": "Text",
+     "label": {
+      "fr": [
+       "Page d'accueil Gallica"
+      ],
+      "en": [
+       "Homepage for BNF Gallica Project"
+      ]
+     }
+    }
+   ],
+   "logo": [
+    {
+     "id": "https://gallica.bnf.fr/mbImage/logos/logo-bnf.png",
+     "type": "Image",
+     "format": "image/png"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
+     "type": "Text",
+     "label": {
+      "fr": [
+       "Conditions d'utilisation des contenus de Gallica"
+      ],
+      "en": [
+       "Gallica's contents terms and conditions of use"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "behavior": [
+  "paged"
+ ],
+ "homepage": [
+  {
+   "id": "https://gallica.bnf.fr/ark:/12148/btv1b8300754s",
+   "type": "Text",
+   "label": {
+    "fr": [
+     "Relatif à"
+    ],
+    "en": [
+     "Relates to"
+    ]
+   }
+  }
+ ],
+ "thumbnail": [
+  {
+   "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b8300754s/f1/full/,120/0/default.webp",
+   "type": "Image",
+   "format": "image/webp",
+   "service": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b8300754s/f1",
+     "type": "ImageService3",
+     "profile": "level2"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "fr": [
+   "Zhou yi 周 易 [avec commentaire de Wang Bi 王 弼]."
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "fr": [
+     "Langue"
+    ],
+    "en": [
+     "Language"
+    ]
+   },
+   "value": {
+    "fr": [
+     "fr"
+    ],
+    "en": [
+     "fr"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Dépôt"
+    ],
+    "en": [
+     "Repository"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Bibliothèque nationale de France. Département des Manuscrits. Pelliot chinois 3640"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Numérisation par"
+    ],
+    "en": [
+     "Digitised by"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Bibliothèque nationale de France"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Source images"
+    ],
+    "en": [
+     "Images source"
+    ]
+   },
+   "value": {
+    "fr": [
+     "https://gallica.bnf.fr/ark:/12148/btv1b8300754s"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Source métadonnées"
+    ],
+    "en": [
+     "Metadata source"
+    ]
+   },
+   "value": {
+    "fr": [
+     "http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b8300754s"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Titre"
+    ],
+    "en": [
+     "Title"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Zhou yi 周 易 [avec commentaire de Wang Bi 王 弼]."
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Relation"
+    ],
+    "en": [
+     "Relation"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Notice du catalogue : http://archivesetmanuscrits.bnf.fr/ark:/12148/cc120287s"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Cote"
+    ],
+    "en": [
+     "Shelfmark"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Bibliothèque nationale de France. Département des Manuscrits. Pelliot chinois 3640"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Format"
+    ],
+    "en": [
+     "Format"
+    ]
+   },
+   "value": {
+    "fr": [
+     "1 f. déchirée dans les parties gauche et inf. Pap. irrégulier, chamois clair. Verg. 5 par cm. Quelques taches et trous. Bords sup. et inf. dentelés. Montage sur f. de restauration. - 27 × 32,2 cm"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Type"
+    ],
+    "en": [
+     "Type"
+    ]
+   },
+   "value": {
+    "fr": [
+     "manuscrit"
+    ],
+    "en": [
+     "manuscript"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Créateur"
+    ],
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Wang Bi 王 弼. Auteur du commentaire"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Description"
+    ],
+    "en": [
+     "Description"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Zhou yi 周 易. Wang Bi 王 弼. Classiques",
+     "Numérisation effectuée à partir d'un document original.",
+     "Fragment. J. 4 (fin) et j. 5 (déb.). Hexagrammes yi 益 (n° 42) à guai 夬 (n° 43). Quelques variantes par rapport à SPTK, n° 1, j. 4, f. 15 a 5 et j. 5, f. 1 a 1-2 a 5.Titre final du j. 4 : Zhou yi xia jing juan di si 下 經 卷 第 四 et titre initial du j. 5 : Zhou yi juan di wu 五.Cf. LC, p. 563.Écr. kai à tendance xing. Encre foncée. Ponctuation à l'encre rouge très pâle. 18 col., 25 car. par col. de texte principal. Commentaire en petits car. sur col. dédoublées. Marges sup. et inf. 0,1 cm. Traces (?) de réglure par pliage."
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Date"
+    ],
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "fr": [
+     "0801-1000"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Type document"
+    ],
+    "en": [
+     "Document Type"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Manuscrit"
+    ],
+    "en": [
+     "Manuscript"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Date de mise en ligne"
+    ],
+    "en": [
+     "Date of online publication"
+    ]
+   },
+   "value": {
+    "fr": [
+     "2009/10/09"
+    ]
+   }
+  }
+ ],
+ "start": {
+  "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8300754s/f1/canvas",
+  "type": "Canvas"
+ },
+ "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+ "requiredStatement": {
+  "label": {
+   "en": [
+    "Attribution"
+   ],
+   "fr": [
+    "Source"
+   ]
+  },
+  "value": {
+   "fr": [
+    "Bibliothèque nationale de France. Département des Manuscrits. Pelliot chinois 3640"
+   ]
+  }
+ },
+ "seeAlso": [
+  {
+   "id": "http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b8300754s",
+   "type": "Dataset",
+   "label": {
+    "en": [
+     "Bibliographic Description in XML"
+    ],
+    "fr": [
+     "Description bibliographique en XML"
+    ]
+   },
+   "format": "application/xml",
+   "profile": "http://www.openarchives.org/OAI/2.0/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8300754s/f1/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 3291,
+   "width": 3454,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b8300754s/f1/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8300754s/f1/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8300754s/f1/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "259"
+          ],
+          "fr": [
+           "259"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b8300754s/f1/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000001"
+         ]
+        },
+        "format": "image/webp",
+        "height": 3291,
+        "width": 3454,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b8300754s/f1",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8300754s/f1/canvas"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

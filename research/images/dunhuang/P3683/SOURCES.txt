@@ -1,0 +1,7 @@
+Pelliot chinois 3683 (BnF): 周易 with 王弼 commentary; also 雜抄. Dated 901-1000 by the catalogue.
+Not in the list of the 校釋 (王化平) that we have; found through the Biblissima IIIF search.
+Checked by eye (f001): 家人 (Hex37) from 六四 富家 to the end, then 睽 (Hex38) judgement, 彖, 象, 初九, 九二, 六三 (見輿曳其牛掣…).
+f002 = the other side / other text (not checked in detail).
+Gallica page:  https://gallica.bnf.fr/ark:/12148/btv1b8302563p
+IIIF manifest: https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8302563p/manifest.json (copy: manifest.json)
+Files: f001.jpg 4048 x 3379, f002.jpg 4048 x 2952 (native). Licence: rightsstatements.org NoC-NC/1.0. Fetched: 2026-12-10.

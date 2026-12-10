@@ -1,0 +1,37 @@
+Xiping stone classics (熹平石經) material found on Wikimedia Commons (fetched 2026-12-10).
+
+SSID-13353285_漢熹平石經.pdf  (105 pages, page images about 3267 x 2990 px; "佚名撰"; Public domain per Commons)
+  https://commons.wikimedia.org/wiki/File:SSID-13353285_漢熹平石經.pdf
+  https://upload.wikimedia.org/wikipedia/commons/b/b9/SSID-13353285_%E6%BC%A2%E7%86%B9%E5%B9%B3%E7%9F%B3%E7%B6%93.pdf
+  A mounted album of real rubbings (拓本) of small 熹平石經 fragments, each with handwritten notes giving the received text
+  around it; 0-based page indexes 3-10 are a printed list (the contents). Zhouyi: 0-based page index 11 (觀 Hex20 end / 噬嗑 Hex21 / 賁 Hex22 / 剝 Hex23:
+  吉无咎…用獄 初九屨校…賁 而徒 六二賁…凶 六三剝无…; clear and legible) and index 12 (乾 文言). The rest (Shijing, Chunqiu, Lunyu, Yili…)
+  was not searched for further Yi fragments.
+
+SSID-13350738_漢熹平石經殘字_上.pdf, SSID-13350737_漢熹平石經殘字_下.pdf  (132 pages each; 羅振玉輯; Public domain per Commons)
+  https://commons.wikimedia.org/wiki/File:SSID-13350738_漢熹平石經殘字_上.pdf
+  https://commons.wikimedia.org/wiki/File:SSID-13350737_漢熹平石經殘字_下.pdf
+  Luo Zhenyu's outline tracings (雙鉤) of the fragments, not rubbings. Zhouyi pages not located yet.
+
+NCL-01258_舊雨樓藏漢石經.pdf  (119 pages; National Central Library, Taipei, 索書號 119.1 01258; seals of 方若; Public domain per Commons)
+  https://commons.wikimedia.org/wiki/File:NCL-01258_舊雨樓藏漢石經.pdf
+  Cut-and-mounted (剪裱) rubbings, 6 columns x 11 characters per page, of a continuous clerical-script text (e.g. the 彖 of 睽, 蹇, 解, 損).
+  DOUBTFUL: a continuous text cannot come from the small surviving Han fragments; this is probably a later recarving
+  (方若 舊雨樓 is known for doubtful "Han stone classic" pieces). Not to be used as a source for xp without checking.
+
+熹平石经·周易残石-东汉熹平四年（175）-蔡邕等书-西安碑林第三室_2023-09-29_01.jpg  (4540 x 3004, CC BY-SA 4.0, User:Kcx36)
+  https://commons.wikimedia.org/wiki/File:熹平石经·周易残石-东汉熹平四年（175）-蔡邕等书-西安碑林第三室_2023-09-29_01.jpg
+  Photo through glass of the Xi'an Beilin "周易" stone: the visible text is 乾 文言 and 說卦 (not the hexagram and line texts).
+熹平石经周易残石_1.jpg  (2080 x 3083, Public domain per Commons)
+  https://commons.wikimedia.org/wiki/File:熹平石经周易残石_1.jpg
+  A rubbing of the 繫辭下 face (the Shanghai Museum stone's other face). Not the Zhouyi text.
+2012_in_Shanghai_Museum_04.JPG  (1600 x 1200, CC BY-SA 3.0, User:Ovedc)
+  https://commons.wikimedia.org/wiki/File:2012_in_Shanghai_Museum_04.JPG
+  The Shanghai Museum stone in its case (the face with the 下經 text, at a raking angle; hard to read) and the 繫辭 rubbing beside it.
+CMOC_Treasures_of_Ancient_China_exhibit_-_fragment_of_Xiping_stone_classics.jpg  (2219 x 3329, CC BY-SA 2.5)
+  https://commons.wikimedia.org/wiki/File:CMOC_Treasures_of_Ancient_China_exhibit_-_fragment_of_Xiping_stone_classics.jpg
+  A fragment with 校記-like text (…中郎…); not the Zhouyi.
+
+Moved to research/images/xiping-commons on 2026-12-10 (in git). Left in srcmat/web-found/xiping-commons (not in git):
+NCL-01258_舊雨樓藏漢石經.pdf (doubtful as a source, see above) and the CMOC photo (not the Zhouyi).
+Licences above: public domain per Commons, or CC BY-SA (attribution: the Commons user named, with the file URL).

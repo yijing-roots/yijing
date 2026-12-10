@@ -1,0 +1,7 @@
+Pelliot chinois 3640 (BnF): one sheet, 27 x 32.2 cm, dated 801-1000 by the catalogue.
+周易 with 王弼 commentary: end of juan 4 (益, Hex42: 象曰莫益之偏辭也…), title 周易下經卷第四, title 周易卷第五,
+then 夬 (Hex43) judgement and lines to about 九四 (checked by eye). 18 columns, cursive-tending regular script.
+Gallica page:  https://gallica.bnf.fr/ark:/12148/btv1b8300754s
+IIIF manifest: https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8300754s/manifest.json (copy: manifest.json)
+Catalogue record: http://archivesetmanuscrits.bnf.fr/ark:/12148/cc120287s
+File: f001.jpg, native 3454 x 3291 px. Licence: rightsstatements.org NoC-NC/1.0. Fetched: 2026-12-10.

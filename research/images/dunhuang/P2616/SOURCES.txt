@@ -1,0 +1,9 @@
+Pelliot chinois 2616 (BnF): roll; recto 周易 with 王弼 commentary, then writing exercises and 刪定儀諸家略集 (verso).
+Checked by eye: frame 1 starts with the end of 需 (Hex05: 象曰不速之客…) and 訟 (Hex06);
+frames 1-8 = Zhouyi text from Hex05 (end) to the end of 履 (Hex10; frame 8 has Hex10L4-L6, checked 2026-12-10); frames 9-16 = the other texts / verso.
+Cursive, faint and stained in places, but legible at full size.
+Gallica page:  https://gallica.bnf.fr/ark:/12148/btv1b8302122c
+IIIF manifest: https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8302122c/manifest.json (copy: manifest.json)
+Catalogue record: http://archivesetmanuscrits.bnf.fr/ark:/12148/cc119246z
+Files: fNNN.jpg, native resolution (about 3300 x 2400 px), stitched from IIIF tiles.
+Licence: rightsstatements.org NoC-NC/1.0; attribution "Source gallica.bnf.fr / BnF". Fetched: 2026-12-10.

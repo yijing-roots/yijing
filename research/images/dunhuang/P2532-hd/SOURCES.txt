@@ -1,0 +1,9 @@
+Pelliot chinois 2532 (BnF): the same manuscript as srcmat/Dunhuang Manuscripts (P.2532, IDP images 1536 px wide),
+but the BnF high-definition digitisation of 2019 ("Numérisation en haute-définition (2019)").
+解 (Hex40) to 益 (Hex42), final title 周易第四.
+Native canvases are about 17000-20000 x 7800 px (canvases 4 and 8 are whole-roll views, 48021 x 7316).
+Files: fNNN.jpg = IIIF "full/max", which BnF serves at half the native size (about 8700-10300 x 3900 px):
+about 4 times the height of our IDP images. Native-size crops can be fetched later with research/tools/iiif_get.py (without --half).
+Gallica page:  https://gallica.bnf.fr/ark:/12148/btv1b52512025d
+IIIF manifest: https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b52512025d/manifest.json (copy: manifest.json)
+Licence: rightsstatements.org NoC-NC/1.0; attribution "Source gallica.bnf.fr / BnF". Fetched: 2026-12-10.

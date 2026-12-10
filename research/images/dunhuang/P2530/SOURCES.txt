@@ -1,0 +1,11 @@
+Pelliot chinois 2530 (BnF, Département des Manuscrits): 周易 with 王弼 commentary, juan 3 (beginning lost).
+Catalogue: 噬嗑 (Hex21, end) to 離 (Hex30); final title 周易卷第三; colophon dated 顯慶五年 (660).
+Checked by eye: frames 1-13 = text 噬嗑 end -> 離; frame 14 = end title and colophon.
+Gallica page:  https://gallica.bnf.fr/ark:/12148/btv1b83020451
+IIIF manifest: https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/manifest.json (copy: manifest.json)
+Catalogue record: http://archivesetmanuscrits.bnf.fr/ark:/12148/cc119158j
+Files: fNNN.jpg = canvas NNN at native resolution (about 3300 x 2150 px; full sheet height), stitched by us
+       from 1400-px IIIF tiles (openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/fN/x,y,w,h/w,/0/default.jpg).
+Licence: rightsstatements.org NoC-NC/1.0 (no copyright, non-commercial reuse); attribution "Source gallica.bnf.fr / BnF".
+Gallica conditions: https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica
+Fetched: 2026-12-10. (gallica.bnf.fr itself is behind a Cloudflare check; openapi.bnf.fr serves the same IIIF images.)

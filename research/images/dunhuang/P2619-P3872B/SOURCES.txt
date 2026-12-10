@@ -1,0 +1,9 @@
+Pelliot chinois 2619 (+3872 B) (BnF): roll; recto 周易 with 王弼 commentary; also 新定書儀鏡 by 杜有晉.
+Checked by eye: frame 1 starts in 渙 (Hex59: 渙亨王假有廟…); frames 1-5 run through 節, 中孚, 小過 to 既濟 (Hex63);
+frame 6 (a separate piece, probably 3872 B) has 既濟 九三/九五 (三年克之, 東鄰殺牛); frames 7-14 = 書儀 texts.
+Gallica page:  https://gallica.bnf.fr/ark:/12148/btv1b8307410r
+IIIF manifest: https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b8307410r/manifest.json (copy: manifest.json)
+Catalogue record: http://archivesetmanuscrits.bnf.fr/ark:/12148/cc8831s/cd0e17028
+Files: fNNN.jpg, native resolution (about 3100 x 2170 px), stitched from IIIF tiles.
+Licence: rightsstatements.org NoC-NC/1.0; attribution "Source gallica.bnf.fr / BnF". Fetched: 2026-12-10.
+Note: P.3872 A (ark btv1b8300948r) is a Buddhist sutra (金光明經), not the Zhouyi.

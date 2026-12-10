@@ -1,0 +1,1360 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/manifest.json",
+ "type": "Manifest",
+ "label": {
+  "fr": [
+   "BnF. Département des Manuscrits. Pelliot chinois 2530"
+  ]
+ },
+ "provider": [
+  {
+   "id": "https://gallica.bnf.fr/",
+   "type": "Agent",
+   "label": {
+    "fr": [
+     "BNF Gallica"
+    ]
+   },
+   "homepage": [
+    {
+     "id": "https://gallica.bnf.fr",
+     "type": "Text",
+     "label": {
+      "fr": [
+       "Page d'accueil Gallica"
+      ],
+      "en": [
+       "Homepage for BNF Gallica Project"
+      ]
+     }
+    }
+   ],
+   "logo": [
+    {
+     "id": "https://gallica.bnf.fr/mbImage/logos/logo-bnf.png",
+     "type": "Image",
+     "format": "image/png"
+    }
+   ],
+   "seeAlso": [
+    {
+     "id": "https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
+     "type": "Text",
+     "label": {
+      "fr": [
+       "Conditions d'utilisation des contenus de Gallica"
+      ],
+      "en": [
+       "Gallica's contents terms and conditions of use"
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "behavior": [
+  "paged"
+ ],
+ "homepage": [
+  {
+   "id": "https://gallica.bnf.fr/ark:/12148/btv1b83020451",
+   "type": "Text",
+   "label": {
+    "fr": [
+     "Relatif à"
+    ],
+    "en": [
+     "Relates to"
+    ]
+   }
+  }
+ ],
+ "thumbnail": [
+  {
+   "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f1/full/,120/0/default.webp",
+   "type": "Image",
+   "format": "image/webp",
+   "service": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f1",
+     "type": "ImageService3",
+     "profile": "level2"
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "fr": [
+   "Zhou yi 周 易 [commentaire de Wang Bi 王 弼]."
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "fr": [
+     "Langue"
+    ],
+    "en": [
+     "Language"
+    ]
+   },
+   "value": {
+    "fr": [
+     "fr"
+    ],
+    "en": [
+     "fr"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Dépôt"
+    ],
+    "en": [
+     "Repository"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Bibliothèque nationale de France. Département des Manuscrits. Pelliot chinois 2530"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Numérisation par"
+    ],
+    "en": [
+     "Digitised by"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Bibliothèque nationale de France"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Source images"
+    ],
+    "en": [
+     "Images source"
+    ]
+   },
+   "value": {
+    "fr": [
+     "https://gallica.bnf.fr/ark:/12148/btv1b83020451"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Source métadonnées"
+    ],
+    "en": [
+     "Metadata source"
+    ]
+   },
+   "value": {
+    "fr": [
+     "http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b83020451"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Titre"
+    ],
+    "en": [
+     "Title"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Zhou yi 周 易 [commentaire de Wang Bi 王 弼]."
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Relation"
+    ],
+    "en": [
+     "Relation"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Notice du catalogue : http://archivesetmanuscrits.bnf.fr/ark:/12148/cc119158j"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Cote"
+    ],
+    "en": [
+     "Shelfmark"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Bibliothèque nationale de France. Département des Manuscrits. Pelliot chinois 2530"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Format"
+    ],
+    "en": [
+     "Format"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Rouleau de 7 feuilles de longueurs inégales (feuille 1 mutilée : 86,8 cm, bord droit déchiré, angles manquent à droite ; feuilles 2 à 7 : 143,7 cm, 113,7 cm, 37,3 cm, 68,6 cm, 82,9 cm et 18,4 cm). Beau papier, fin, à fines vergeures, ocre pâle (f. 7 en papier de moins bonne qualité, très fin, à fines verg. et pontuseaux). Taches d'humidité, quelques taches de colle et d'encres rouge pâle et noire. Taches de colle (feuille 2). Nombreuses échancrures, fentes et trous. - 25 à 27,3 × 551,4 cm"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Type"
+    ],
+    "en": [
+     "Type"
+    ]
+   },
+   "value": {
+    "fr": [
+     "manuscrit"
+    ],
+    "en": [
+     "manuscript"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Créateur"
+    ],
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Wang Bi 王 弼. Auteur du commentaire"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Description"
+    ],
+    "en": [
+     "Description"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Numérisation effectuée à partir d'un document original.",
+     "Juan 3, début manque. Hexagramme [shi he 噬 嗑] à li 離. Quelques variantes par rapport à SPTK , n° 1, juan 3, f. 2 a-12 a, et à CSKTC, n° 1, juan 3, f. 13 a 4-28 b 9. Titre final : Zhou yi juan di san 卷 第 三 (col. 244). Repr. MCTT , fasc. 1, f. 3-18. Cf. KTSL , pp. 1-4 ; TWWP , p. 93. A gauche du titre final, improvisation poétique précédée de l'indication wu yan 五 言 (8 vers pentasyllabiques, manque 1 caractère) et suivie d'une note inscrite à l'encre pâle : « Midi, le 14e jour du 5e mois de la 5e année xian qing 顯 慶 (660). » A gauche de cette note, mention : « Pièce poétique composée le 11e jour du 6e mois de la 5e année (660) ». Belle écriture régulière (col. 254 à 248 : écriture rapide). Encre foncée. Caractère taboué hu 虎. Caractère chinois désignant les 2 éléments de l'hexagramme inscrits en petits caractères sur colonnes dédoublées dans la marge supérieuer. Hexagrammes tracés à l'encre rouge pâle mais très effacés (les 3 derniers ont été retracés à l'encre noire). Certains caractères sont marqués d'un point rouge pâle qui signale un changement de ton. Ponctuation à l'encre rouge pâle. Assez nombreuses additions dont 2 débordant la marge inférieure (feuilles 3 et 5), quelques ratures, plusieurs passages effacés et récrits. Quelques corrections en surcharge dont 2 à l'encre rouge pâle. 248 colonnes en tout. 18 à 63 colonnes par feuille, 15 caractères par colonne. Commentaire inscrit en petits caractères sur colonnes dédoublées (18 caractères par colonne ). Marges supérieure 2,1 à 3,3 cm, inférieure à 3,4 cm. Réglure."
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Type document"
+    ],
+    "en": [
+     "Document Type"
+    ]
+   },
+   "value": {
+    "fr": [
+     "Manuscrit"
+    ],
+    "en": [
+     "Manuscript"
+    ]
+   }
+  },
+  {
+   "label": {
+    "fr": [
+     "Date de mise en ligne"
+    ],
+    "en": [
+     "Date of online publication"
+    ]
+   },
+   "value": {
+    "fr": [
+     "2009/10/09"
+    ]
+   }
+  }
+ ],
+ "start": {
+  "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f1/canvas",
+  "type": "Canvas"
+ },
+ "rights": "http://rightsstatements.org/vocab/NoC-NC/1.0/",
+ "requiredStatement": {
+  "label": {
+   "en": [
+    "Attribution"
+   ],
+   "fr": [
+    "Source"
+   ]
+  },
+  "value": {
+   "fr": [
+    "Bibliothèque nationale de France. Département des Manuscrits. Pelliot chinois 2530"
+   ]
+  }
+ },
+ "seeAlso": [
+  {
+   "id": "http://oai.bnf.fr/oai2/OAIHandler?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:bnf.fr:gallica/ark:/12148/btv1b83020451",
+   "type": "Dataset",
+   "label": {
+    "en": [
+     "Bibliographic Description in XML"
+    ],
+    "fr": [
+     "Description bibliographique en XML"
+    ]
+   },
+   "format": "application/xml",
+   "profile": "http://www.openarchives.org/OAI/2.0/"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f1/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2486,
+   "width": 3340,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f1/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f1/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f1/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f1/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000001"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2486,
+        "width": 3340,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f1",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f1/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f2/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3256,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f2/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f2/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f2/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f2/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000002"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3256,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f2",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f2/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f3/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3288,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f3/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f3/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f3/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f3/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000003"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3288,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f3",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f3/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f4/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3420,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f4/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f4/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f4/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f4/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000004"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3420,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f4",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f4/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f5/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3296,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f5/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f5/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f5/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f5/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000005"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3296,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f5",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f5/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f6/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3328,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f6/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f6/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f6/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f6/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000006"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3328,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f6",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f6/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f7/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3348,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f7/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f7/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f7/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f7/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000007"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3348,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f7",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f7/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f8/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3236,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f8/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f8/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f8/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f8/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000008"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3236,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f8",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f8/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f9/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3380,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f9/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f9/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f9/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f9/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000009"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3380,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f9",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f9/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f10/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3348,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f10/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f10/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f10/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f10/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000010"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3348,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f10",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f10/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f11/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3319,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f11/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f11/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f11/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f11/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000011"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3319,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f11",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f11/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f12/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3344,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f12/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f12/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f12/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f12/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000012"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3344,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f12",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f12/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f13/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 3284,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f13/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f13/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f13/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f13/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000013"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 3284,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f13",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f13/canvas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f14/canvas",
+   "type": "Canvas",
+   "label": {
+    "fr": [
+     "NP",
+     "r"
+    ]
+   },
+   "height": 2150,
+   "width": 1140,
+   "thumbnail": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f14/full/,120/0/default.webp",
+     "type": "Image",
+     "format": "image/webp"
+    }
+   ],
+   "items": [
+    {
+     "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f14/canvas/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f14/canvas/annotationpage/1/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "metadata": [
+        {
+         "label": {
+          "en": [
+           "DPI"
+          ],
+          "fr": [
+           "PPP"
+          ]
+         },
+         "value": {
+          "en": [
+           "180"
+          ],
+          "fr": [
+           "180"
+          ]
+         }
+        }
+       ],
+       "body": {
+        "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f14/full/max/0/default.webp",
+        "type": "Image",
+        "label": {
+         "fr": [
+          "T0000014"
+         ]
+        },
+        "format": "image/webp",
+        "height": 2150,
+        "width": 1140,
+        "service": [
+         {
+          "id": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b83020451/f14",
+          "type": "ImageService3",
+          "profile": "level2"
+         }
+        ]
+       },
+       "target": "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b83020451/f14/canvas"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

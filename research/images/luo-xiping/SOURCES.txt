@@ -1,0 +1,7 @@
+羅振玉《漢熹平石經殘字集錄》 (Luo Zhenyu, 1866-1940; the 集錄 and its supplements were printed c. 1929-1930s).
+Scanned pages e0004297_NNNN.png from the Chinese Text Project library: https://ctext.org/library.pl?if=gb&res=114009
+(page images at https://library.ctext.org/e0004297/; address.txt holds one such URL, title.txt the title).
+Moved here from srcmat/Han Xiping Stone Fragments on 2026-12-10 (the saved ctext page Untitled.html stays in srcmat).
+Licence: the book is in the public domain (author died 1940; old print); the scans are plain reproductions of it.
+To confirm: ctext.org's own terms of use for its library images (not checked).
+Luo writes out (寫定) each fragment in regular script; it is not a photo. See notes/sources.md.
