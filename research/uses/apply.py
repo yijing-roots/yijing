@@ -24,6 +24,10 @@ ABBR = {'詩': '詩經', '書': '尚書', '左': '春秋左氏傳', '國': '國�
         '外傳': '韓詩外傳', '繁露': '春秋繁露', '鹽': '鹽鐵論', '白': '白虎通', '衡': '論衡', '法': '法言', '潛': '潛夫論',
         '後漢': '後漢書', '家語': '孔子家語', '列': '列子'}
 HEAD = '* Nos textos antigos (o mais antigo primeiro; as épocas são aproximadas):'
+# Quotations that write the character another way, on purpose (the page says how the text writes it):
+# the check accepts these characters for C. 妄: the 史記 writes the name 无妄 as 毋望; 巳: the 大誥 writes
+# the exclamation 已 (the bronzes do not tell 巳 and 已 apart).
+WRITTEN_AS = {'妄': '望', '巳': '已'}
 Q = re.compile(r'\{([^{}@]+?)\s*@(\S+)\s+([^{}]+?)\}')
 
 def strip(s): s = re.sub(r'〈[^〉]*〉', '', s); return re.sub(r'[^㐀-鿿\U00020000-\U0003ffff]', '', s)
@@ -71,7 +75,7 @@ def check(cs):
             for m in Q.finditer(l):
                 ph, bk, ch = m.groups(); b = ABBR.get(bk, bk)
                 if b not in u.CFG['books']: print(c, 'UNKNOWN BOOK', bk); bad += 1; continue
-                if c not in ph and not c.startswith('_'): print(c, 'char not in phrase:', ph)
+                if c not in ph and not c.startswith('_') and not any(x in ph for x in WRITTEN_AS.get(c, '')): print(c, 'char not in phrase:', ph)
                 ok, hits = find(ph, b, ch)
                 if not ok:
                     bad += 1; print(c, 'NOT FOUND' if not hits else 'OTHER CHAPTER', ph, '@', b, ch, hits[:4])
