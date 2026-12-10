@@ -25,11 +25,13 @@ O nome do [[Hex46]] (升) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex46]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 升:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/升-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲550 合31119 (20 formas no total).
+    * Bronze (Zhou do Oeste, período médio, c. 950-850 AEC): ![bronze](/chinese/pict/hist/升-1988_1_0-wbg.png) — [[Zi Tools]] 1988_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/升-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.唐.16 (2 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/升-396_7_0-wbg.png) — [[Zi Tools]] 396_7_0.
     * 《說文》：“升，十龠也。从斗，亦象形。”
 
 ### Na literatura

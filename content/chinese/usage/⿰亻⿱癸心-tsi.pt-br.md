@@ -20,11 +20,13 @@ O nome do [[Hex38]] (睽) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex38]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 癸:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/癸-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 鐵112.3 合13131 (21 formas no total).
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/癸-2137_1_0-wbg.png) — [[Zi Tools]] 2137_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/癸-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.23 (51 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/癸-414_5_1-wbg.png) — [[Zi Tools]] 414_5_1.
     * 《說文》：“癸，冬時水土平，可揆度也。象水從四方流入地中之形。癸承壬，象人足。𤼩，籀文从癶，从矢。”
 
 ### Na literatura

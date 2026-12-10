@@ -26,11 +26,12 @@ O nome do [[Hex37]] (家人) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de
 * Os outros textos: veja o [[Hex37]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 連:
     * Bronze (dinastia Zhou): ![bronze](/chinese/pict/hist/連-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 連迀鼎 春秋晚期 集成2084 (2 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/連-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 曾12 (26 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/連-43_2_0-wbg.png) — [[Zi Tools]] 43_2_0.
     * 《說文》：“連，員連也。从辵，从車。”
 
 ### Na literatura

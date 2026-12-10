@@ -26,14 +26,17 @@ O nome do [[Hex11]] (泰) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex11]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 泰:
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/泰-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.213 (16 formas no total).
+    * Tiras de Qin (嶽麓書院, c. 220 AEC): ![tiras de Qin](/chinese/pict/hist/泰-324_2_0-wbg.png) — [[Zi Tools]] 324_2_0.
     * 《說文》：“泰，滑也。从廾，从水，大聲。夳，古文泰。”
 * 大:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/大-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲387 合22421 𠂤歷間 (47 formas no total).
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/大-1431_5_0-wbg.png) — [[Zi Tools]] 1431_5_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/大-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 仰25.8 (100 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/大-303_0_0-wbg.png) — [[Zi Tools]] 303_0_0.
     * 《說文》：“大，天大、地大、人亦大，故大象人形。”
 
 ### Na literatura

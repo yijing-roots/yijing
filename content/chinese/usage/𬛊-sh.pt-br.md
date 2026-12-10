@@ -31,12 +31,18 @@ Nome do [[Hex33]] (遯, no texto recebido) no Manuscrito de Xangai, escrito tamb
 * 𬛊 está no Unicode (U+2C6CA), mas nenhuma das fontes que usamos o desenha.
 
 ### Formas antigas
-Imagens do [[Zi Tools]].
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 
 * 豚:
     * Ossos oraculares (grupo 賓組, c. 1250-1190 AEC), o porco com a carne (肉) ao lado: ![ossos oraculares](/chinese/pict/hist/豚-576_0_2-wbg.png) — [[Zi Tools]] 576_0_2.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/豚-xxt-jg6-wbg.png) — [[Xiaoxuetang]], 前5.2.2 合15857 賓組.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/豚-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 亞豚作父乙鼎 西周早期 集成2315.
     * Bronze (Zhou do Oeste, início, c. 1046-977 AEC), com a mão (又): ![bronze](/chinese/pict/hist/豚-1368_5_0-wbg.png) — [[Zi Tools]] 1368_5_0.
-* 㒸 (八 sobre 豕), tiras de Chu (望山, c. 330 AEC): ![tiras de Chu](/chinese/pict/hist/㒸-87_1_0-wbg.png) — [[Zi Tools]] 87_1_0.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/豚-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.日甲80背.
+* 㒸 (八 sobre 豕):
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/㒸-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 乙7674 合10863 賓組.
+    * Tiras de Chu (望山, c. 330 AEC): ![tiras de Chu](/chinese/pict/hist/㒸-87_1_0-wbg.png) — [[Zi Tools]] 87_1_0.
+    * Escrita de Chu (望山, túmulo do séc. IV AEC): ![escrita de Chu](/chinese/pict/hist/㒸-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 望2.49.
 * **Comparação com a foto** (nossa, 2026-12-08): o 㒸 de 望山 tem o 八 em cima do porco, como a foto; o 豚 antigo tem a carne ao lado do porco, sem o 八.
 
 ### Na literatura

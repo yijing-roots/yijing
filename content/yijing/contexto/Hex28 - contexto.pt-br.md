@@ -11,5 +11,10 @@ title: Hex28 - contexto
 * **大過**
     * 加我數年，五十以學易，可以無大過矣 ([[Lunyu]], 述而): 孔子: "se me dessem mais alguns anos, aos cinquenta estudaria o 易, e poderia não ter grandes faltas".
 
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷6): 巽 é a madeira comprida: a viga mestra (棟); as linhas das pontas são yin, "a raiz e a ponta fracas": por isso a viga verga.
+* [[Jingdian Shiwen]]: 過 é "falta" e "passar além"; 橈 é "curvar-se, quebrar".
+* **王弼** ([[Zhouyi Zhengyi]]): lê 過 como em 相過, "passar um pelo outro, exceder".
+
 ## Leituras
 * [[Wang Huaping 2020]] (pp.202-203), com 王輝 (1986): o 棟橈 do julgamento seria 棟隆 (a seda tem 棟龔, lido 隆), porque o julgamento é bom e 棟橈 é 凶 no [[Hex28L3]]. [[Hou Naifeng 2009]] (p.254) pensa o contrário: o 龔 da seda veio por engano do 棟隆 do [[Hex28L4]].

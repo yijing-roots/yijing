@@ -21,14 +21,17 @@ O nome do [[Hex54]] (歸妹) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de
 * Os outros textos: veja o [[Hex54]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 歸:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/歸-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 後2.33.4 合28420 (27 formas no total).
+    * Bronze (Zhou do Oeste, período médio, c. 950-850 AEC): ![bronze](/chinese/pict/hist/歸-148_1_1-wbg.png) — [[Zi Tools]] 148_1_1.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/歸-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 天卜 (37 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/歸-36_4_0-wbg.png) — [[Zi Tools]] 36_4_0.
     * 《說文》：“歸，女嫁也。从止，从婦省，𠂤聲。㱕，籀文，省。”
 * 妹:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/妹-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲209 合20348 賓組 (17 formas no total).
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/妹-1658_2_0-wbg.png) — [[Zi Tools]] 1658_2_0.
     * 《說文》：“妹，女弟也。从女，未聲。”
 
 ### Na literatura

@@ -1,10 +1,4 @@
-{{header2
-|title =詩經
-|section =褰裳
-|noauthor 
-|previous =狡童
-|next =-{丰}-
-}}
+
 國風‧鄭‧褰裳
 
 

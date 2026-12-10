@@ -9,6 +9,10 @@ title: Hex38L1 - contexto
 * **惡人**
     * 善人在患，弗救不祥；惡人在位，不去亦不祥 ([[Guoyu]], 晉語八): "não salvar o homem bom em perigo traz desgraça; não tirar o homem mau do posto também".
 
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷8): 坎 é o cavalo, 坤 o perder, 震 o perseguir, 艮 o parar; o "homem mau" é a linha 4.
+* **王弼** ([[Zhouyi Zhengyi]]): 馬者，必顯之物, "o cavalo é coisa que sempre aparece": por isso o 勿逐自復; embaixo, sem apoio, se mostrar a sua diferença os maus o feririam: daí o 見惡人, que o faz escapar.
+
 ## Leituras
 * A tira escreve um só caractere com ＝, contado duas vezes: 亡 (悔亡) e 喪 (喪馬). Ver [[⿺尢乚-sh]].
 * [[Wang Huaping 2020]] (p.271): 惡人 é o homem feio (聞一多), como a máscara do 方相氏, o exorcista de pele de urso e quatro olhos de ouro (周禮), que assusta os espíritos: daí, talvez, o 象 以辟咎也.

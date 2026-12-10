@@ -25,14 +25,16 @@ O nome do [[Hex53]] (漸) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex53]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 醬:
     * Bronze (dinastia Zhou): ![bronze](/chinese/pict/hist/醬-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 中山王昔壺 戰國晚期 集成9735 (2 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/醬-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛乙2.11 (61 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/醬-423_3_0-wbg.png) — [[Zi Tools]] 423_3_0.
     * 《說文》：“𤖕，盬也。从肉，从酉。酒以和𤖕也。爿聲。𨟻，古文。𤖙，籀文。”
 * 將:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/將-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 前6.31.5 合8402 賓組 (8 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/將-88_7_0-wbg.png) — [[Zi Tools]] 88_7_0.
     * 《說文》：“將，帥也。从寸，𤖕省聲。”
 
 ### Na literatura

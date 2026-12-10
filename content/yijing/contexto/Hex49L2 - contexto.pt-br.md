@@ -13,5 +13,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **衷** ([[Yi zhi yi]], col. 11下-12下; [[Jicheng III]] p.98 do PDF): cita 茝日 (茝 lido 改), "para voltar…" (lacuna). Aqui o nosso mw está perdido.
 
+## Comentários antigos
+* **荀爽** (via [[Zhouyi Jijie]], 卷10): 日以喻君也, "o sol figura o soberano": a linha 5 já está no trono, e então a 2 muda e vai a ela.
+* **王弼** ([[Zhouyi Zhengyi]]): o yin não começa: não muda por si, só seguindo: daí o 已日乃革之; a 2 e a 5, água e fogo, estão ambas no meio e se respondem.
+
 ## Leituras
 * Para 巳日 (a tira tem 改日), ver [[Hex49 - contexto]].

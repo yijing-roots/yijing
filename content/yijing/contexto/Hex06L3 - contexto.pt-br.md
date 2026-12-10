@@ -17,3 +17,7 @@ title: Hex06L3 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **繆和** ([[Miao He]], col. 50上-52下; [[Jicheng III]] p.141 do PDF): cita 食舊德，貞厲，終吉。或從王事，无成 (a citação está quase toda restaurada pelos editores; o nosso mw tem 食售德). 食舊德 é "gostar do bem e seguir…", alimentar-se da virtude antiga para se manter firme (trecho lacunar).
+
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 乾 é a "virtude antiga" (舊德); 食 é comer, pela imagem do 噬嗑 (o morder).
+* **王弼** ([[Zhouyi Zhengyi]]): frágil, segue o de cima e não disputa: ninguém lhe toma o que tem, e assim "come da sua virtude antiga" sem perdê-la; serve ao rei mas "não ousa completar a obra".

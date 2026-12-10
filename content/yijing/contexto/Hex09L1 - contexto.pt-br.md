@@ -9,3 +9,7 @@ title: Hex09L1 - contexto
 
 ## Ecos
 * [[Xunzi]], 大略: 復自道，何其咎 (sem o 吉 final); [[Lushi Chunqiu]], 務本: a linha inteira; [[Chunqiu Fanlu]]: a linha inteira. Ver [[Citações antigas do Zhouyi]].
+
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 乾稱道, "乾 se chama o caminho"; lê 復 como o hexagrama 復 (a volta).
+* **王弼** ([[Zhouyi Zhengyi]]): o yang de baixo sobe para o seu par (linha 4), que não o rejeita: volta pelo seu próprio caminho, e por isso não há 咎.

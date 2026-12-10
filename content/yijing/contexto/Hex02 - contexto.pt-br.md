@@ -29,3 +29,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 26上-26下; [[Jicheng III]] p.102 do PDF): os seis traços flexíveis de 川, seguindo-se uns aos outros, são "o máximo do refinamento (文)"; 先迷後得主 é "aprender com os outros" (學人), e 東北喪崩，西南得崩 é "buscar os capazes". O 衷 escreve 喪崩 onde o nosso mw tem 亡朋.
 * **衷** ([[Yi zhi yi]], col. 35下-36下; [[Jicheng III]] p.106 do PDF): 川 é "o caminho da fêmea"; o 牝馬 é um animal manso, da família de 川: o bom cavalo é largo na frente e redondo atrás, recebe de cima e obedece, e fica quieto embaixo: é a virtude do refinamento (文德). 先迷後得主 é de novo "aprender com os outros".
 * **衷** ([[Yi zhi yi]], col. 37上-38上; [[Jicheng III]] p.107 do PDF): o ano começa no nordeste e se completa no sudoeste; o senhor vê o começo e não o contraria. Cita 東北喪崩，西南得崩，吉, e Confúcio diz: "não é uma pedra da sorte" (非吉石); é a sinceridade com os capazes: o guerreiro tem quem o corrija, o letrado tem quem o ajude.
+
+## Comentários antigos
+* **干寶** (via [[Zhouyi Jijie]], 卷2): 行天者莫若龍，行地者莫若馬, "no céu ninguém anda como o dragão, na terra ninguém como o cavalo": por isso 乾 fala por dragões e 坤 pelo cavalo.
+* **王弼** ([[Zhouyi Zhengyi]]): o cavalo anda embaixo, e a égua ainda mais: 順之至也, "é o extremo da docilidade". O sudoeste é "a terra que nutre", do mesmo tipo que 坤 (得朋); o nordeste, o oposto (喪朋).
+* **崔覲** (via [[Zhouyi Jijie]], 卷2): pelos pontos cardeais dos trigramas, oeste e sul são trigramas yin, leste e norte yang; lê como a moça: em casa tem as companheiras, ao casar as perde, e isso é seguir o caminho certo.
+* [[Jingdian Shiwen]]: 坤 também se escreve 巛; 馬融: 喪 é 失, "perder".

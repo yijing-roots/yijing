@@ -22,3 +22,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 17下-19上; [[Jicheng III]] p.50 do PDF): cita 履霜，堅冰至 (o nosso mw tem 禮霜). Confúcio: fala do tempo do céu, que avança aos poucos, e avisa para guardar o que é constante: o ano começa no nordeste… (lacunas); quem segue os cinco elementos (五行) tem descendentes honrados e a linhagem não cai.
 * **衷** ([[Yi zhi yi]], col. 26下; [[Jicheng III]] p.102 do PDF): 履霜，堅冰至 é "prevenir" (豫); o resto está perdido.
 * **衷** ([[Yi zhi yi]], col. 36下-37上; [[Jicheng III]] p.106 do PDF): quando o céu age com medida, o frio não congela e o calor não queima; cita 履霜，堅冰至, e Confúcio diz: "é seguir com humildade" (孫從).
+
+## Comentários antigos
+* **鄭玄** (via [[Jingdian Shiwen]]): lia 履 como 禮, "rito" (não "pisar").
+* **干寶** (via [[Zhouyi Jijie]], 卷2): o 5º mês, quando o yin começa a se mover debaixo da terra: da geada se chega por força ao gelo duro, "vai por graus" (言有漸也).
+* **王弼** ([[Zhouyi Zhengyi]]): o caminho do yin começa fraco e baixo e se acumula até ficar visível: por isso mostra o começo, a geada.

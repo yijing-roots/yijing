@@ -9,3 +9,9 @@ title: Hex54 - contexto
 
 ## Ecos
 * [[Zuozhuan]], 僖公 15 (645 AEC): o 歸妹之睽 de 史蘇, para o casamento de 伯姬 com 秦; a fala começa com 士刲羊，亦無衁也；女承筐，亦無貺也, quase a [[Hex54L6]] (ver [[Hex38 - contexto]]).
+
+## Comentários antigos
+* [[Jingdian Shiwen]]: 婦人謂嫁曰歸, 妹者，少女之稱, "a mulher chama o casar de 歸; 妹 é o nome da moça mais nova".
+* **王弼** ([[Zhouyi Zhengyi]]): as mesmas palavras; o 兌 (a moça) monta sobre o 震 (o rapaz mais velho), "alegre, se move": a imagem da moça que casa.
+* **孔穎達** ([[Zhouyi Zhengyi]]): "antigamente, um senhor feudal tomava nove mulheres de uma vez: a esposa principal e as acompanhantes (媵) de cada lado, cada uma com sobrinhas e irmãs mais novas (姪娣)".
+* **虞翻** (via [[Zhouyi Jijie]], 卷11): 歸，嫁也; o 坎 (lua) e o 離 (sol) se unem como o yin e o yang: céu e terra se encontram.

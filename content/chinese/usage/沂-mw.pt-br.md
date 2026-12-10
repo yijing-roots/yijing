@@ -45,14 +45,17 @@ No [[Hex01L3]] (夕惕若厲, "à tarde, cauteloso: perigo"), onde o texto receb
 * Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): a água à esquerda (três traços) é clara. A parte da direita tem em cima um traço que vira para baixo (como o alto de 尸 ou 尺) e um traço que desce para a esquerda; não se veem os dois traços curtos e separados do alto de 斤. O canto de baixo, à direita, não parece danificado. A foto é comprimida: é uma impressão, não uma leitura certa; ela inclina um pouco para 尺/尼 (泥), não para 斤.
 
 ### Formas antigas
-Imagens do [[Zi Tools]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
 
 * 沂:
-    * Tiras de bambu de Han (張家山, túmulo de c. 186 AEC), com os três traços da água, como na seda: ![tiras de Han](/chinese/pict/hist/沂-293_0_0-wbg.png) — [[Zi Tools]] 293_0_0. O [[Zi Tools]] não tem formas mais antigas.
+    * Tiras de bambu de Han (張家山, túmulo de c. 186 AEC), com os três traços da água, como na seda: ![tiras de Han](/chinese/pict/hist/沂-293_0_0-wbg.png) — [[Zi Tools]] 293_0_0. O [[Zi Tools]] não tem formas mais antigas, e o [[Xiaoxuetang]] não tem formas antigas de 沂.
 * 斤:
     * Ossos oraculares (dinastia Shang, grupo 圓體類 dos 子卜辭, c. 1250-1190 AEC), o machado com o cabo: ![ossos oraculares](/chinese/pict/hist/斤-799_2_0-wbg.png) — [[Zi Tools]] 799_2_0.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/斤-xxt-jg1-wbg.png) — [[Xiaoxuetang]], 存下463 合3311 賓組.
     * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/斤-1980_1_0-wbg.png) — [[Zi Tools]] 1980_1_0.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/斤-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 征人鼎 西周早期 集成2674.
     * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/斤-394_6_0-wbg.png) — [[Zi Tools]] 394_6_0.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/斤-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.秦91.
 * Para comparar com a parte direita da seda:
     * 尼 (a parte de 泥), tiras de Han (張家山): ![tiras de Han](/chinese/pict/hist/尼-239_1_0-wbg.png) — [[Zi Tools]] 239_1_0.
     * 尺 (a leitura de [[Hou Naifeng 2009]]), tiras de Han (張家山): ![tiras de Han](/chinese/pict/hist/尺-239_6_0-wbg.png) — [[Zi Tools]] 239_6_0.

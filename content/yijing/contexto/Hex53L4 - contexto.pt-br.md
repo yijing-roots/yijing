@@ -9,5 +9,10 @@ title: Hex53L4 - contexto
 * **集于木**
     * 溫溫恭人，如集于木 ([[Shijing]], 小雅 小宛): "o homem manso e respeitoso, como (o pássaro) pousado na árvore" (com medo de cair).
 
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷10): 桷，椽也。方者謂之桷, "a vara do telhado; a quadrada se chama 桷": madeira pequena (艮) presa à comprida (巽), amarrada com corda.
+* [[Jingdian Shiwen]]: **翟玄**: 方曰桷; **馬融** e **陸績**: 榱; o 說文: "em 秦 se diz 榱, nos Zhou 椽, em 齊 e 魯 桷".
+* **王弼** ([[Zhouyi Zhengyi]]): "a ave que vai à árvore está no lugar certo"; achar a vara é "achar um poleiro seguro".
+
 ## Leituras
 * 于豪亮 (via [[Hou Naifeng 2009]] p.451): a seda tem 或直亓寇㱿: 直 = 值, "encontrar", 㱿 = "bater": "encontra os bandidos e bate neles". O texto recebido teria perdido 寇 e mudado 值 para 得; 侯乃峰 aceita, e a rima apoia.

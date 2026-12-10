@@ -7,3 +7,7 @@ title: Hex33L1 - contexto
 * **尾**
     * 瑣兮尾兮，流離之子 ([[Shijing]], 國風 旄丘): os refugiados: "pequenos, os últimos (尾), filhos do exílio".
 * **遯**: ver [[Hex33 - contexto]].
+
+## Comentários antigos
+* **陸績** (via [[Zhouyi Jijie]], 卷7): o yin já chegou à linha 2, e a 1 fica atrás: daí o 遯尾; quem foge do perigo deve ir à frente.
+* **王弼** ([[Zhouyi Zhengyi]]): 尾之為物，最在體後者也, "a cauda é o que fica mais atrás no corpo": fugir só quando o perigo chega, "como escapar?".

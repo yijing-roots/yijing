@@ -17,3 +17,8 @@ title: Hex13L5 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **繫辭** ([[Mawangdui Xici]], col. 13下-14上; [[Jicheng III]] p.69 do PDF): cita 同人，先號逃而後哭 (o [[Jicheng III]] lê 哭 como erro por 笑; o nosso mw tem 號桃後芺). Confúcio: o caminho do senhor é sair ou ficar, calar ou falar; duas pessoas com um só coração cortam o metal, e as suas palavras cheiram como a orquídea. É o texto do 繫辭 recebido.
+
+## Comentários antigos
+* [[Jingdian Shiwen]]: 號咷 é "chorar e gritar".
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 巽 é o grito, 震 o riso.
+* **王弼** ([[Zhouyi Zhengyi]]): duas linhas fortes a separam do seu par (a 2): primeiro chora; mas no lugar do soberano vence; como não faz as coisas virem por si, precisa de um grande exército para o encontro.

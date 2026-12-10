@@ -15,3 +15,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 自邑告命 mostra "o caminho (道) que alcança".
 * **昭力** ([[Zhao Li]], col. 7上-9下; [[Jicheng III]] p.153 do PDF): um dos "três sentidos do governante" (ver [[Hex07L2]]).
 * **昭力** ([[Zhao Li]], col. 11上-12下; [[Jicheng III]] p.155 do PDF): cita 自邑告命，吉 (com 吉, onde o nosso mw e o texto recebido têm 貞閵 / 貞吝). O governante sábio entende o que o povo quer e o que odeia, faz os seus planos com os 詩 e os 書 e se cerca dos capazes; "é o governante que avisa o povo".
+
+## Comentários antigos
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 隍，城下溝。無水稱隍，有水稱池, "隍 é o fosso ao pé da muralha: sem água é 隍, com água é 池"; o 艮 é a muralha, o 坤 é terra amontoada.
+* **子夏傳** (via [[Zhouyi Zhengyi]] e [[Jingdian Shiwen]]): 隍是城下池, "o 隍 é o fosso da muralha" (escreve 堭); o [[Jingdian Shiwen]]: 城塹, "o fosso cavado".
+* **王弼** ([[Zhouyi Zhengyi]]): acabou o 泰: em cima e embaixo não se comunicam mais, "o caminho dos de baixo desmorona" (a muralha cai no fosso); não precisa de exército para atacá-la; a ordem não é cumprida.

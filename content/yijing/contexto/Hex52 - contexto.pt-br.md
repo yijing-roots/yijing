@@ -17,3 +17,10 @@ title: Hex52 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
 
 * **二三子問** ([[Ersanzi wen]], col. 32下-33下; [[Jicheng III]] p.58 do PDF): cita 根亓北，不獲亓身；行亓廷，不見亓人 (como o nosso mw, 根 por 艮). Confúcio: 根亓北 "fala de assumir o encargo"; 不獲亓身 é ser puro e limpo (精白); "quem consegue ser puro e limpo será hóspede de honra"; liderar o povo com essa pureza é raro: por isso 行亓庭，不見亓人.
+
+## Comentários antigos
+* **鄭玄** (via [[Zhouyi Jijie]], 卷10): o 艮 é a montanha: "as montanhas ficam cada uma no seu lugar, sem nunca se seguirem", como soberano em cima e ministro embaixo sem que o favor e o respeito passem de um ao outro.
+* [[Jingdian Shiwen]]: 艮 é 止, "parar"; **鄭玄**: 艮之言很也, "艮 quer dizer teimoso, que não cede".
+* **虞翻** (via [[Zhouyi Jijie]], 卷10): o 艮 "tem muitos nós (vértebras)": por isso 背, "as costas"; o 艮 é o pátio, o 坎 o escondido.
+* **李鼎祚** ([[Zhouyi Jijie]], 卷10): o 艮 é o portão; dois 艮, dois portões: entre eles, o pátio.
+* **王弼** ([[Zhouyi Zhengyi]]): parar nas costas, onde os olhos não veem: "o que não vê fica quieto por si"; de costas um para o outro, mesmo perto não se veem; quem força o parar faz nascer o torto.

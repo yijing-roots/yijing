@@ -51,14 +51,19 @@ No [[Hex45L6]], onde o texto recebido tem 齎咨涕洟 (涕 "lágrimas", 洟 "mu
 
 ### Formas antigas
 * 洎 na escrita clerical (隸書) dos Han do Oeste (202 AEC - 9 EC), na evolução do caractere do Dong Chinese (dong-chinese.com; captura de tela, 2026-12-09): ![escrita clerical](/chinese/pict/hist/洎-dong-clerical-wbg.png) — o site não diz de qual texto vem a forma. Os três traços de 氵 e, à direita, 自 com um só traço curto em cima: o mesmo desenho da seda (observação nossa, comparando lado a lado).
-Imagens do [[Zi Tools]]. O [[CUHK Lexis]] estava fora do ar quando esta página foi escrita: as referências dele ainda faltam.
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. O [[CUHK Lexis]] estava fora do ar quando esta página foi escrita: as referências dele ainda faltam.
 
 * 旨:
     * Ossos oraculares (Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), a colher 匕 sobre a boca: ![ossos oraculares](/chinese/pict/hist/旨-316_3_0-wbg.png) — [[Zi Tools]] 316_3_0.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/旨-xxt-jg2-wbg.png) — [[Xiaoxuetang]], 乙1918 合940 賓組.
     * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/旨-569_1_0-wbg.png) — [[Zi Tools]] 569_1_0.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/旨-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 匽侯旨作父辛鼎 西周早期 集成2269.
     * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/旨-480_1_0-wbg.png) — [[Zi Tools]] 480_1_0.
+    * Escrita de Chu (郭店, túmulo de c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/旨-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.緇.10.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/旨-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.日乙243.
 * 洎 (a leitura antiga):
     * Ossos oraculares (Shang, grupo 賓組): ![ossos oraculares](/chinese/pict/hist/洎-650_3_0-wbg.png) — [[Zi Tools]] 650_3_0.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/洎-xxt-jg1-wbg.png) — [[Xiaoxuetang]], 乙2592 合11006 賓組.
     * Tambores de pedra (石鼓文, Primaveras e Outonos, c. séc. V AEC?): ![tambores de pedra](/chinese/pict/hist/洎-12_7-wbg.png) — [[Zi Tools]] 12_7.
 * Em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]; os números são as linhas das fotos desses textos:
     * 自, 老子 A (linha 352), 春秋事語 (74), 戰國縱橫家書 (285) e 老子 B (141下): ![seda de Mawangdui](/chinese/pict/hist/自-wgy-p153a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/自-wgy-p153b-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/自-wgy-p153c-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/自-wgy-p153d-wbg.png) — [[Wang Guiyuan 1999]] p.153. Uma caixa com um traço curto em cima e dois ou três traços dentro; no 戰國縱橫家書 285, o alto tem dois traços cruzados.

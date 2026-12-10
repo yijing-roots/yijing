@@ -26,15 +26,17 @@ O nome do [[Hex42]] (益) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex42]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 嗌:
     * Bronze (dinastia Zhou): ![bronze](/chinese/pict/hist/嗌-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 廾鼎益卣 西周早期 集成5251 (7 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/嗌-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.83 (22 formas no total).
+    * Tiras de Han (張家山, túmulo de c. 186 AEC): ![tiras de Han](/chinese/pict/hist/嗌-26_1_0-wbg.png) — [[Zi Tools]] 26_1_0.
     * 《說文》：“嗌，咽也。从口，益聲。𠍳，籀文嗌，上象口，下象頸脈理也。”
 * 益:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/益-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 鐵223.4 合26802 (13 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/益-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 信2.016 (9 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/益-141_5_1-wbg.png) — [[Zi Tools]] 141_5_1.
     * 《說文》：“益，饒也。从水、皿。皿，益之意也。”
 
 ### Na literatura

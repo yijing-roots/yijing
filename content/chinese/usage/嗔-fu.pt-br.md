@@ -25,13 +25,17 @@ Desenho à mão do editor (à esquerda) e foto (à direita) da tira 135 (・六�
 * O [[Shuowen Jiezi]]: 嗔 "sopro forte" (盛气也), de 口, com o som de 真, e cita o 詩: 振旅嗔嗔. O nosso 詩經 (〈采芑〉) escreve 振旅闐闐 ("as tropas voltam, ruidosas"): 嗔 e 闐 eram a mesma palavra para o 說文.
 
 ### Formas antigas
-Imagens do [[Zi Tools]]. O [[Zi Tools]] não tem formas antigas de 嗔; mostramos 真 e 顛. O [[CUHK Lexis]] não foi consultado (estava fora do ar em 2026-12-09).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. Nenhum dos dois tem formas antigas de 嗔; mostramos 真 e 顛. O [[CUHK Lexis]] não foi consultado (estava fora do ar em 2026-12-09).
 
 * 真:
     * Bronze, Zhou do Oeste inicial (c. 1046-950 AEC): ![bronze](/chinese/pict/hist/真-1118_3_0-wbg.png) — [[Zi Tools]] 1118_3_0.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/真-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 伯真甗 西周早期 集成870.
     * Tiras de Chu (包山, túmulo de c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/真-759_5_0-wbg.png) — [[Zi Tools]] 759_5_0.
+    * Escrita de Chu (曾侯乙, túmulo de c. 433 AEC): ![escrita de Chu](/chinese/pict/hist/真-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 曾61.
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/真-248_6_0-wbg.png) — [[Zi Tools]] 248_6_0.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/真-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.法49.
 * 顛:
+    * Bronze (Reinos Combatentes, período final, c. 300-221 AEC): ![bronze](/chinese/pict/hist/顛-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 魚顛匕 戰國晚期 集成980.
     * Tiras de Qin (關沮, c. 209 AEC): ![tiras de Qin](/chinese/pict/hist/顛-267_6_0-wbg.png) — [[Zi Tools]] 267_6_0.
 
 ## Interpretações

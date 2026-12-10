@@ -28,11 +28,14 @@ Desenho à mão do editor (à esquerda) e foto (à direita) da tira 67 (・六�
 * O mesmo verso em Mawangdui: ⿱每心 (ver [[悔-mw]]); em Xangai: 母 sobre 心 (ver [[𢘓-sh]]); no texto recebido: 悔.
 
 ### Formas antigas
-Imagens do [[Zi Tools]]. O [[Zi Tools]] não tem formas antigas de 𠧩; mostramos 每.
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. Nenhum dos dois tem formas antigas de 𠧩; mostramos 每.
 
 * 每:
     * Ossos oraculares (grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), a mulher com o enfeite no cabelo: ![ossos oraculares](/chinese/pict/hist/每-44_3_1-wbg.png) — [[Zi Tools]] 44_3_1.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/每-xxt-jg4-wbg.png) — [[Xiaoxuetang]], 鐵200.3 合673 賓組.
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/每-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 㐰每爵 商代晚期 集成8138.
     * Tiras de Chu (郭店, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/每-59_8_0-wbg.png) — [[Zi Tools]] 59_8_0.
+    * Escrita de Chu (郭店, túmulo de c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/每-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.語1.34.
     * Tiras Han (張家山, túmulo de c. 186 AEC): ![tiras Han](/chinese/pict/hist/每-9_3_0-wbg.png) — [[Zi Tools]] 9_3_0.
 * Segundo o [[CUHK Lexis]] (página [[悔-mw]]), nos ossos oraculares 每 já é usado por 悔 nas fórmulas de adivinhação. O [[CUHK Lexis]] não foi consultado para 𠧩 (o site estava fora do ar em 2026-12-09).
 

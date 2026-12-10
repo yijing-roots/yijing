@@ -33,17 +33,25 @@ No julgamento do [[Hex41]] (二簋可用享, "dois 簋 podem ser usados na ofere
 * As outras fontes: Xangai e Fuyang não têm esta frase; o manuscrito de [[Dunhuang]] P.2532 tem 二簋可用享, como o texto recebido. O 經典釋文 registra 軌 na edição de 蜀才 (lista de variantes do [[Hex41]], segundo [[Wang Huaping 2020]] p.290).
 
 ### Formas antigas
-Imagens do [[Zi Tools]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
 
 * 巧:
     * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/巧-463_7_0-wbg.png) — [[Zi Tools]] 463_7_0.
+    * Escrita de Chu (郭店, túmulo de c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/巧-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.老甲.1.
     * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC), 工 e 丂 juntos, como na seda: ![tiras de Qin](/chinese/pict/hist/巧-134_4_0-wbg.png) — [[Zi Tools]] 134_4_0.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/巧-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.秦113.
     * Tiras de bambu de Han (張家山, túmulo de c. 186 AEC): ![tiras de Han](/chinese/pict/hist/巧-131_2_0-wbg.png) — [[Zi Tools]] 131_2_0.
 * 工:
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/工-304_7_0-wbg.png) — [[Zi Tools]] 304_7_0.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/工-xxt-jg1-wbg.png) — [[Xiaoxuetang]], 甲1167 合9575 賓組.
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/工-xxt-jw0.png) — [[Xiaoxuetang]], 工冊觚 商代晚期 集成6993.
     * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/工-533_3_0-wbg.png) — [[Zi Tools]] 533_3_0.
+    * Escrita de Chu (郭店, túmulo de c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/工-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.忠.7.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/工-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.秦99.
 * 丂:
     * Ossos oraculares (dinastia Shang, grupo 賓組, c. 1250-1190 AEC), um traço vertical curvo sob um traço horizontal: ![ossos oraculares](/chinese/pict/hist/丂-310_7_1-wbg.png) — [[Zi Tools]] 310_7_1.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/丂-xxt-jg3-wbg.png) — [[Xiaoxuetang]], 乙2316 合709 賓組.
+    * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/丂-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 丂隻鼎 西周早期 集成2059.
     * Bronze (Zhou do Oeste, período final, c. 877-771 AEC): ![bronze](/chinese/pict/hist/丂-552_2_0-wbg.png) — [[Zi Tools]] 552_2_0.
 * 簋: o [[Zi Tools]] não tem formas antigas sob este caractere.
 

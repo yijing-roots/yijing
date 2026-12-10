@@ -25,3 +25,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 6上-7上; [[Jicheng III]] p.46 do PDF): cita 龍戰于墅，亓血玄黃 (墅 por 野, como o nosso mw). Confúcio: "fala do grande homem que espalha a virtude e ensina o povo"; 亓血玄黃 "é mostrar o refinamento (文)".
 * **衷** ([[Yi zhi yi]], col. 27下; [[Jicheng III]] p.102 do PDF): 龍單于墅 (單 por 戰) é "refinado e capaz de chegar ao fim".
 * **衷** ([[Yi zhi yi]], col. 41下-42下; [[Jicheng III]] p.109 do PDF): cita 蠪單于墅，亓血玄黃. Confúcio: o refinamento escondido e quieto acaba aparecendo; "o dragão muda setenta vezes e não consegue perder o seu desenho (文)".
+
+## Comentários antigos
+* **荀爽** (via [[Zhouyi Jijie]], 卷2): 坤 está no mês 亥 (o 10º), onde se esconde 乾: por isso fala de "dragão".
+* **九家易** (via [[Zhouyi Jijie]], 卷2): 血 é imagem do yin; 玄黃，天地之雜, o escuro (do céu) e o amarelo (da terra) misturados.
+* **干寶** (via [[Zhouyi Jijie]], 卷2): 郭外曰郊，郊外曰野, "fora da muralha é o 郊, fora do 郊 é o 野"; lê a batalha de 牧野, em que 武王 venceu 紂.
+* **王弼** ([[Zhouyi Zhengyi]]): o yin, quando cresce sem parar, cerca o lugar do yang, que não aguenta: por isso a luta no campo.

@@ -34,16 +34,21 @@ Foto da tira e desenho à mão do editor (o caractere é o quarto de cima para b
 * O mesmo verso no Mawangdui ([[Hex02L6]]): 龍; no texto recebido: 龍. Mas o comentário 衷 de Mawangdui, ao citar a linha, também escreve 蠪 ([[Wang Huaping 2020]], p.21; ver as variantes do [[Hex02L6]]).
 
 ### Formas antigas
-Imagens do [[Zi Tools]].
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 
 * 蠪:
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/蠪-371_6_0-wbg.png) — [[Zi Tools]] 371_6_0.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/蠪-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.日甲50背.
     * Tiras Han (張家山, túmulo de c. 186 AEC): ![tiras Han](/chinese/pict/hist/蠪-348_6_0-wbg.png) — [[Zi Tools]] 348_6_0.
 * 龍:
     * Ossos oraculares (grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/龍-682_5_0-wbg.png) — [[Zi Tools]] 682_5_0.
+    * Ossos oraculares (Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/龍-xxt-jg1-wbg.png) — [[Xiaoxuetang]], 乙7810反 合272反 賓組.
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/龍-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 龏女子觶 商代晚期 集成6349.
     * Bronze (início dos Zhou do Oeste, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/龍-1563_1_1-wbg.png) — [[Zi Tools]] 1563_1_1.
     * Tiras de Chu (郭店, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/龍-964_2_1-wbg.png) — [[Zi Tools]] 964_2_1.
+    * Escrita de Chu (楚帛書, c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/龍-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛丙4.3.
     * Tiras de Qin (睡虎地): ![tiras de Qin](/chinese/pict/hist/龍-329_2_1-wbg.png) — [[Zi Tools]] 329_2_1.
+    * Escrita de Qin (睡虎地, túmulo de c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/龍-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.日乙32.
 * O [[CUHK Lexis]] não foi consultado para esta página (o site estava fora do ar).
 
 ## Interpretações

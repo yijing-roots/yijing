@@ -25,15 +25,19 @@ O nome do [[Hex18]] (蠱) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 * Os outros textos: veja o [[Hex18]], onde os nomes estão lado a lado.
 
 ### Formas antigas
-Imagens do [[Xiaoxuetang]] (a primeira forma de cada tipo de escrita que ele lista; não é uma seleção de todas as variantes).
+Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 * 古:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/古-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲1394 合15430 賓組 (38 formas no total).
+    * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/古-241_1_0-wbg.png) — [[Zi Tools]] 241_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/古-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 信1.087 (100 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/古-58_6_0-wbg.png) — [[Zi Tools]] 58_6_0.
     * 《說文》：“古，故也。从十口。識前言者也。𠖠，古文古。”
 * 夜:
+    * Ossos oraculares (Zhou do Oeste, c. 1046-771 AEC): ![ossos oraculares](/chinese/pict/hist/夜-435_6_0-wbg.png) — [[Zi Tools]] 435_6_0.
     * Bronze (dinastia Zhou): ![bronze](/chinese/pict/hist/夜-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 啟卣 西周早期 集成5410 (27 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/夜-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 曾67 (33 formas no total).
+    * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/夜-205_2_1-wbg.png) — [[Zi Tools]] 205_2_1.
     * 《說文》：“夜，舍也。天下休舍也。从夕，亦省聲。”
 
 ### Na literatura
