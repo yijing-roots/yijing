@@ -161,3 +161,6 @@
 臣: {jiaguwen: [0, 3, 7, 12, 17, 22], jinwen: [0, 8, 28, 43, 63, 95], chuwenzi: [0, 6], qinwenzi: [0]}
 賓: {jiaguwen: [0, 3, 9, 24, 29, 34, 45], jinwen: [0, 3, 13, 20, 31, 35], chuwenzi: [0, 5], qinwenzi: []}
 客: {jiaguwen: [], jinwen: [0, 1, 4, 7, 10], chuwenzi: [0, 5], qinwenzi: [0]}
+失: {jiaguwen: [], jinwen: [4, 12, 19], chuwenzi: [0, 6], qinwenzi: [0, 2]}
+從: {jiaguwen: all, jinwen: [0, 4, 12, 26, 41, 62, 76], chuwenzi: [0, 7], qinwenzi: [0]}
+求: {jiaguwen: [0, 3, 8, 13, 21, 33], jinwen: [0, 19, 21, 25, 27], chuwenzi: [0, 4], qinwenzi: [1]}

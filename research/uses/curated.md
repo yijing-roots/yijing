@@ -967,3 +967,18 @@ c: {名者，實之賓也 @莊 逍遙遊}: 許由, que recusa o reino: "o nome �
 ## 客
 a: {有客有客，亦白其馬 @詩 周頌 有客}: "há um hóspede, há um hóspede: também os seus cavalos são brancos" (o descendente de Shang que vem à corte de Zhou, segundo os comentários); {為賓為客 @詩 小雅 楚茨}: "para os hóspedes e os convidados".
 b: {宋，先代之後也，於周為客 @左 僖公 24}: "Song descende da dinastia anterior: para os Zhou, é hóspede" (e se deve tratá-lo com honras).
+
+## 失
+a: {民之失德，乾餱以愆 @詩 小雅 伐木}: "as pessoas perdem a boa vontade umas com as outras por um pouco de comida seca" (por não partilhar); {殷王亦罔敢失帝 @書 多士}: "os reis de Yin também não ousavam perder (o caminho de) Deus".
+b: {夫天地之氣，不失其序 @國 周語上}: "o sopro do céu e da terra não perde a sua ordem" — e, quando a perde, "o 陽 fica escondido e não consegue sair, o 陰 aperta e não consegue subir": vem o tremor de terra.
+c: {求則得之，舍則失之 @孟 告子上}: "quem procura, obtém; quem larga, perde" (a bondade que já temos dentro).
+
+## 從
+a: {彼君子女，卷髮如蠆。我不見兮，言從之邁 @詩 小雅 都人士}: "a moça daquela família nobre tem o cabelo enrolado como a cauda do escorpião; não a vejo: queria segui-la por onde vai".
+b: {七十而從心所欲，不踰矩 @論 爲政}: 孔子: "aos setenta, seguia o que o coração queria, sem passar da medida".
+c: {從其大體為大人，從其小體為小人 @孟 告子上}: "quem segue a parte grande de si torna-se um grande homem; quem segue a parte pequena, um homem pequeno".
+
+## 求
+a: {嚶其鳴矣，求其友聲 @詩 小雅 伐木}: "o pássaro canta, ying, ying: procura a voz do amigo"; {乃求千斯倉，乃求萬斯箱 @詩 小雅 甫田}: "pedimos mil celeiros, pedimos dez mil carroças" (de grão, para a colheita).
+b: {君子求諸己，小人求諸人 @論 衞靈公}: 孔子: "o nobre procura em si mesmo; o pequeno procura nos outros".
+c: {求則得之，舍則失之 @孟 告子上}: "quem procura, obtém; quem larga, perde".
