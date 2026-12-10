@@ -47,6 +47,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.87-88 do livro (p.91-92 do PDF), sobre o [[Hex31L3]] (執其隨): os editores leem 執 ("segurar"); Mawangdui e o texto de 王弼 têm 執. 廖名春 (2004-04-16): deve ser lido 執; 執其隨, "agarrar a perna de alguém", o que provoca reação, por isso 吝. Nenhum estudioso discute a forma (o 女 embaixo).
+* [[Hou Naifeng 2009]], p.81 (o seu 案, sobre o [[Hex07L5]]): "竹本「執」字，原作「𡠦」形，字可直接釋「執」，其下部所從「女」乃「執」所從「丮」下「止」形之訛變" — "o 執 das tiras está escrito na forma 𡠦; pode-se transcrever diretamente 執: o 女 de baixo é uma deformação do pé (止) que fica debaixo do 丮 (a pessoa ajoelhada) de 執". É a mesma explicação do [[CUHK Lexis]].
 
 ## Interpretações
 * (Editores) Lido 勢.
