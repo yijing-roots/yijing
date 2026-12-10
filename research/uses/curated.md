@@ -843,3 +843,38 @@ c: {《詩》云：「我龜既厭，不我告猶。」 @禮 緇衣}: o mesmo ve
 
 ## 百
 a: {昔先王受命，有如召公，日辟國百里，今也日蹙國百里 @詩 大雅 召旻}: "outrora, (com ministros) como o duque de 召, o país crescia cem 里 por dia; hoje encolhe cem 里 por dia"; {羣黎百姓，徧為爾德 @詩 小雅 天保}: 百姓, "as cem famílias", todo o povo.
+
+## 行
+a: {行彼周行 @詩 小雅 大東}: "andar pela estrada de Zhou" (o verbo e o nome juntos: 行 é andar e é o caminho); {泂酌彼行潦 @詩 大雅 泂酌}: "tira-se a água empoçada no caminho", que serve para cozinhar e lavar os vasos do rito; {維德之行 @詩 大雅 大明}: "a conduta (o andar) da virtude".
+b: {女執懿筐，遵彼微行，爰求柔桑 @詩 國風 七月}: "a moça pega o cesto fundo, segue a trilha estreita, procura as folhas tenras da amoreira"; {獨行踽踽 @詩 國風 杕杜}: "ando só, sozinho"; {晉侯作三行以禦狄，荀林父將中行 @左 僖公 28}: 三行, "três fileiras" (colunas de soldados a pé); 中行 é a do meio.
+c: {不得志，獨行其道 @孟 滕文公下}: "se não realiza o seu propósito, segue sozinho o seu caminho".
+d: {五行相治，所以成器用 @淮 墜形訓}: 五行, "os cinco movimentos" (água, fogo, madeira, metal, terra) "regulam-se uns aos outros, e assim se fazem os utensílios".
+
+## 喪
+a: {受祿無喪，奄有四方 @詩 大雅 皇矣}: "recebeu as bênçãos e nada perdeu; abarcou as quatro direções"; {死喪之威，兄弟孔懷 @詩 小雅 常棣}: "no temor da morte e do luto, os irmãos pensam muito uns nos outros"; {天降喪于殷 @書 君奭}: "o céu mandou a perda (a ruína) sobre Yin".
+b: {爰居爰處，爰喪其馬，于以求之，于林之下 @詩 國風 擊鼓}: "aqui paramos, aqui ficamos, aqui perdemos os cavalos; onde procurá-los? debaixo do bosque"; {三年之喪，期已久矣 @論 陽貨}: o luto de três anos (宰我 acha que um ano já é muito).
+c: {三年之喪，齋疏之服，飦粥之食 @孟 滕文公上}: "o luto de três anos: roupa de pano grosso, sem bainha, e papa de arroz".
+d: {姮娥竊以奔月，悵然有喪，無以續之 @淮 覽冥訓}: 姮娥 rouba o remédio da imortalidade e foge para a lua; 羿 fica "desolado, como quem perdeu algo, sem como continuar".
+
+## 遇
+a: {躍躍毚兔，遇犬獲之 @詩 小雅 巧言}: "a lebre esperta salta e salta, mas topa com o cão e é pega" (a única vez nos textos de Zhou do Oeste que temos).
+b: {邂逅相遇，適我願兮 @詩 國風 野有蔓草}: "por acaso nos encontramos, e era o que eu desejava" (o encontro no campo, entre a erva e o orvalho); {遇屯之比 @左 昭公 7}: na consulta, "encontrou-se (tirou-se) o 屯 que vai para o 比"; {遇于防 @左 僖公 14}: o encontro de dois senhores, sem a cerimônia de uma reunião.
+c: {遇者，志相得也 @穀 莊公}: "遇 é quando as vontades se acham"; {遇不遇者，時也 @荀 宥坐}: "encontrar ou não (quem nos reconheça) é questão do tempo".
+d: {聖人雖有其志，不遇其世 @淮 人間訓}: "o sábio, mesmo com o seu propósito, pode não encontrar o seu tempo" (不遇, o tema dos que não acham o seu senhor).
+
+## 公
+a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o velho senhor 亶父 escavava abrigos, escavava covas: ainda não havia casas" (o antepassado dos Zhou); {公尸嘉告 @詩 大雅 既醉}: 公尸, "o representante do senhor morto" no sacrifício; {周公若曰 @書 君奭}: "o duque de Zhou falou assim".
+b: {我朱孔陽，為公子裳 @詩 國風 七月}: "o nosso vermelho é bem vivo: faz-se a saia do filho do senhor"; {公會齊侯、宋公 @左 僖公 1}: os títulos dos senhores: 公 (o de Song, e o próprio senhor de Lu), 侯 (o de Qi).
+c: {自環者謂之私，背私謂之公 @韓 五蠹}: "o que se fecha em volta de si é 私; o que dá as costas ao 私 é 公" (veja acima).
+
+## 侯
+a: {大侯既抗，弓矢斯張 @詩 小雅 賓之初筵}: "o grande alvo já está erguido, arcos e flechas estão prontos" (o tiro do banquete); {乃命建侯樹屏 @書 康王之誥}: "estabeleceu senhores e plantou-os como biombos"; {山有嘉卉，侯栗侯梅 @詩 小雅 四月}: a partícula: "na montanha há boas plantas: eis o castanheiro, eis a ameixeira".
+b: {終日射侯，不出正兮 @詩 國風 猗嗟}: "atira o dia todo no alvo, e não sai do centro (正)"; {公會齊侯、宋公、陳侯、衛侯、鄭伯、許男、曹伯侵蔡 @左 僖公 4}: os títulos dos senhores (公, 侯, 伯, 男); {是在《周易》，皆利建侯 @國 晉語四}: a consulta de 重耳 (veja abaixo).
+c: {利射侯與弋 @周禮 冬官考工記}: um tipo de arco "bom para atirar no alvo (侯) e para a flecha com fio (弋)".
+d: {封建侯，立賢輔 @淮 時則訓}: "dar feudos e estabelecer senhores, nomear ministros capazes" (na estação certa do ano).
+
+## 號
+a: {或不知叫號，或慘慘劬勞 @詩 小雅 北山}: "uns nem sabem o que é gritar (de aflição), outros se esfalfam no trabalho"; {賓既醉止，載號載呶 @詩 小雅 賓之初筵}: "os convidados já estão bêbados: gritam, fazem barulho".
+b: {以號召天下之賢士 @國 齊語}: "para chamar (號召) os homens capazes de todo o mundo" (os viajantes que 管仲 mandou pelas quatro direções).
+c: {舜往于田，號泣于旻天 @孟 萬章上}: "舜 ia para o campo e chorava alto para o céu do outono" (pelos pais que não o amavam); {子之事親也，三諫而不聽，則號泣而隨之 @禮 曲禮下}: "o filho que serve os pais: se adverte três vezes e não o ouvem, chora alto e os segue".
+d: {然其大較歸之於道，號曰《鴻烈》 @淮 敘目}: 號, "o nome, o título": "no todo, volta ao Caminho (道); chama-se 'O grande brilho' (鴻烈)".
