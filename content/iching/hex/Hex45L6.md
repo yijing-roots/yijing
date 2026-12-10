@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：齎咨涕洟，无咎。
     mw: |
-      尚六栥[[𭭇-mw]]涕[[⿰氵旨-mw]]无咎
+      尚六栥[[𭭇-mw]]涕[[洎-mw]]无咎
     sh: …
 variants:
   - s: jj

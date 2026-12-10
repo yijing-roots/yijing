@@ -1,9 +1,9 @@
 ---
-title: ⿰氵旨 por 洟 (manuscrito de Mawangdui)
+title: 洎 por 洟 (manuscrito de Mawangdui)
 ---
-No [[Hex45L6]], onde o texto recebido tem 齎咨涕洟 (涕 "lágrimas", 洟 "muco do nariz"), o Manuscrito de Mawangdui escreve 栥[[𭭇-mw]]涕 e, no lugar de 洟, um caractere com 氵 ("água") à esquerda:
+No [[Hex45L6]], onde o texto recebido tem 齎咨涕洟 (涕 "lágrimas", 洟 "muco do nariz"), o Manuscrito de Mawangdui escreve 栥[[𭭇-mw]]涕 e, no lugar de 洟, 洎 (氵 "água" ao lado de 自 "nariz"):
 
-![Manuscrito](/chinese/pict/⿰氵旨-mw-original-wbg.png)
+![Manuscrito](/chinese/pict/洎-mw-original-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.20 do PDF, coluna 60上, no [[Hex45L6]], após 涕]
@@ -12,22 +12,26 @@ No [[Hex45L6]], onde o texto recebido tem 齎咨涕洟 (涕 "lágrimas", 洟 "mu
 ## Fatos
 * [[Jicheng III]] imprime ⿰氵旨 (氵 ao lado de 旨):
 
-  ![Transcrito](/chinese/pict/⿰氵旨-mw-transcr-wbg.png) — [[Jicheng III]] \[p.32 do PDF]
+  ![Transcrito](/chinese/pict/洎-mw-transcr-wbg.png) — [[Jicheng III]] \[p.32 do PDF]
 
-* **Composição:** ⿰氵旨 (segundo o [[Jicheng III]])
+* A forma do [[Jicheng III]], ⿰氵旨:
     * 氵: a água (aqui, um líquido do corpo, como em 涕 "lágrimas" e 洟 "muco").
     * 旨: "saboroso"; em cima 匕 (a colher), embaixo 日 (aqui, a boca com algo dentro).
 * Nenhum dos bancos de dados de caracteres que temos (CHISE, BabelStone) registra ⿰氵旨: a forma não parece estar no Unicode.
-* Até 2026-12-09, o nosso mw escrevia 洎 (氵 ao lado de 自, "nariz"), como 張政烺 e 于豪亮 transcrevem; [[Ding Sixin 2011]] (p.403) também imprime 涕洎 e diz que 洎 se lê 洟.
-* (Observação nossa sobre a foto) A foto é uma retícula pequena, e não decide: a parte direita é uma caixa com um pequeno gancho em cima; dentro dela pode haver um traço (日, como em 旨) ou dois (目, como em 自). Seguimos o [[Jicheng III]], como fazemos quando a foto não é clara. A coluna em volta (尚六 栥 𭭇 涕, este caractere, 无 咎):
+* Nossa transcrição escreve 洎 (氵 ao lado de 自, "nariz"), como 張政烺, 于豪亮 e 廖名春; [[Ding Sixin 2011]] (p.403) também imprime 涕洎 e diz que 洎 se lê 洟. Por algumas horas, em 2026-12-09, seguimos o [[Jicheng III]] (⿰氵旨); voltamos a 洎 pela foto (abaixo).
+* **Composição** (o que vemos na foto): ⿰氵自
+    * 氵: a água (aqui, um líquido do corpo, como em 涕 "lágrimas" e 洟 "muco").
+    * 自: o nariz (o desenho antigo de 自 é um nariz de frente); em cima um traço curto, embaixo a caixa com traços dentro.
+* (Observação nossa sobre a foto) A foto é uma retícula pequena: a parte direita é uma caixa com só um traço curto em cima, sem o gancho 匕 separado do 旨 (comparação com as outras sedas em Formas antigas e Interpretações). A coluna em volta (尚六 栥 𭭇 涕, este caractere, 无 咎):
 
-![a coluna em volta](/chinese/pict/⿰氵旨-mw-context-wbg.png)
+![a coluna em volta](/chinese/pict/洎-mw-context-wbg.png)
 
 ::: figcaption
 [[Zhang Zhenglang]] \[p.20 do PDF, coluna 60上]
 :::
 
 ### Formas antigas
+* O usuário observou (2026-12-09) que, na evolução do caractere 洎 no Dong Chinese (dong-chinese.com), uma forma da escrita clerical (隸書, Han) tem exatamente o desenho visto na seda. Não conferido por nós (o site bloqueia o acesso automático).
 Imagens do [[Zi Tools]]. O [[CUHK Lexis]] estava fora do ar quando esta página foi escrita: as referências dele ainda faltam.
 
 * 旨:
@@ -49,8 +53,8 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] estava fora do ar quando esta página 
 * [[Wang Guiyuan 1999]] (p.71): entre as partes que as sedas trocam por terem sentido próximo, lista 日 e 目 (no caractere 莫). Ou seja, o número de traços dentro da caixa nem sempre basta para distinguir as partes. As formas de 自 e de 嘗 estão nas pp.153 e 170 (acima).
 
 ## Interpretações
+* (張政烺, 于豪亮, [[Ding Sixin 2011]]; a nossa transcrição) O caractere é 洎, lido como 洟.
 * ([[Jicheng III]], 劉洪濤) O caractere é ⿰氵旨, lido como 洟 ("muco"), como o texto recebido.
-* (張政烺, 于豪亮, [[Ding Sixin 2011]]) O caractere é 洎, lido como 洟.
-* *(Interpretação nossa, a verificar)* Se o 旨 servia para escrever o som de 弟 (como no 神烏賦), ⿰氵旨 pode ser uma outra grafia de 涕 ("lágrimas", 氵 + 弟): a seda teria então 涕 duas vezes, de duas maneiras. Ou o escriba usou um mesmo som (旨/弟/夷 eram próximos) para as duas palavras parecidas 涕 e 洟. O 自 ("nariz") de 洎 combinaria melhor com 洟 ("o que sai do nariz"); por isso a leitura antiga era tão natural.
+* *(Interpretação nossa, a verificar)* Se fosse ⿰氵旨 e o 旨 servia para escrever o som de 弟 (como no 神烏賦), ⿰氵旨 pode ser uma outra grafia de 涕 ("lágrimas", 氵 + 弟): a seda teria então 涕 duas vezes, de duas maneiras. Ou o escriba usou um mesmo som (旨/弟/夷 eram próximos) para as duas palavras parecidas 涕 e 洟. O 自 ("nariz") de 洎 combinaria melhor com 洟 ("o que sai do nariz"); por isso a leitura antiga era tão natural.
 * (于豪亮, aceito por [[Hou Naifeng 2009]]) Lendo 洎: 水 com 自 (nariz) é o próprio "muco do nariz", e 洟 é só um empréstimo.
-* *(Comparação com a foto, interpretação nossa, a verificar)* Comparada com as formas de [[Wang Guiyuan 1999]]: a parte direita da seda tem em cima só um traço curto, como o 自 das outras sedas; não se vê o gancho 匕 separado que o 旨 tem em 嘗. Por isso, esta foto parece mais perto de 洎 (com 自) do que de ⿰氵旨. Mas a foto é uma retícula pequena, o 自 do 戰國縱橫家書 285 tem em cima traços cruzados parecidos com um 匕, e 劉洪濤 (que não lemos) diz que, nas sedas de Mawangdui, os dois componentes se distinguem por detalhes finos. A transcrição segue o [[Jicheng III]].
+* *(Comparação com a foto, interpretação nossa, a verificar)* Comparada com as formas de [[Wang Guiyuan 1999]]: a parte direita da seda tem em cima só um traço curto, como o 自 das outras sedas; não se vê o gancho 匕 separado que o 旨 tem em 嘗. Por isso, esta foto parece mais perto de 洎 (com 自) do que de ⿰氵旨. Mas a foto é uma retícula pequena, o 自 do 戰國縱橫家書 285 tem em cima traços cruzados parecidos com um 匕, e 劉洪濤 (que não lemos) diz que, nas sedas de Mawangdui, os dois componentes se distinguem por detalhes finos. A transcrição agora escreve 洎 (decisão do usuário, 2026-12-09, apoiada também na forma clerical de 洎 vista no Dong Chinese).
