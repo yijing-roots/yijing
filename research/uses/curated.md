@@ -1371,3 +1371,99 @@ c: {從其大體為大人，從其小體為小人 @孟 告子上}: "quem segue a
 a: {嚶其鳴矣，求其友聲 @詩 小雅 伐木}: "o pássaro canta, ying, ying: procura a voz do amigo"; {乃求千斯倉，乃求萬斯箱 @詩 小雅 甫田}: "pedimos mil celeiros, pedimos dez mil carroças" (de grão, para a colheita).
 b: {君子求諸己，小人求諸人 @論 衞靈公}: 孔子: "o nobre procura em si mesmo; o pequeno procura nos outros".
 c: {求則得之，舍則失之 @孟 告子上}: "quem procura, obtém; quem larga, perde".
+
+## 方
+a: {受天之祜，四方來賀 @詩 大雅 下武}: "recebeu as bênçãos do céu: as quatro direções (四方, todas as terras) vêm felicitá-lo"; {四方既平，徐方來庭 @詩 大雅 常武}: "as quatro direções em paz, a gente de 徐 (徐方) vem à corte" (方 = uma terra, um povo); {內奰于中國，覃及鬼方 @詩 大雅 蕩}: "a ira dentro do país do centro se estende até 鬼方"; {天之方難 @詩 大雅 板}: "o céu agora (方) traz dificuldades".
+b: {定之方中，作于楚宮 @詩 國風 定之方中}: "quando a estrela 定 está bem (方) no meio do céu, constrói-se o palácio de 楚丘"; {方舟設泭，乘桴濟河 @國 齊語}: "barcos emparelhados (方舟) e jangadas: atravessaram o rio".
+c: {方舟而濟於河，有虛船來觸舟，雖有心之人，不怒 @莊 山木}: "atravessando o rio em barcos emparelhados, um barco vazio vem bater neles: mesmo o homem de mau gênio não se zanga"; {方寸之木可使高於岑樓 @孟 告子下}: "um pedaço de madeira de uma polegada quadrada (方寸) pode ficar mais alto que uma torre" (se não se nivela a base).
+d: {天圓地方，道在中央 @淮 天文訓}: "o céu é redondo, a terra é quadrada; o caminho (道) está no centro".
+
+## 安
+a: {下莞上簟，乃安斯寢 @詩 小雅 斯干}: na casa nova, "esteira de junco embaixo, esteira de bambu em cima: então dormir em paz"; {嗟爾君子，無恆安處 @詩 小雅 小明}: "ah, senhores, não fiqueis sempre sossegados".
+b: {公子安之，從者以為不可 @左 僖公 23}: o príncipe 重耳, exilado em 齊, casa-se ali e "fica contente (安) com isso; os que o seguiam acharam que não podia ser"; {皮之不存，毛將安傅 @左 僖公 14}: "se a pele não existe, onde (安) se prenderá o pelo?"; {君子食無求飽，居無求安 @論 學而}: "o 君子 não procura fartura no comer nem conforto (安) no morar".
+c: {然後知生於憂患，而死於安樂也 @孟 告子下}: "então se sabe que se vive da aflição e se morre do conforto (安樂)".
+
+## 光
+a: {樂只君子，邦家之光 @詩 小雅 南山有臺}: "alegria a esses senhores, o brilho (a glória) do país e das casas"; {維天有漢，監亦有光 @詩 小雅 大東}: "no céu há o Rio (a Via Láctea): olha-se nele, e há luz (mas não reflete nada)"; {用答揚文武之光訓 @書 顧命}: o rei moribundo pede ao filho que "responda e exalte o ensinamento brilhante dos reis 文 e 武".
+b: {是謂「觀國之光，利用賓于王。」代陳有國乎 @左 莊公 22}: uma consulta com o Zhouyi sobre o menino 陳敬仲 dá esta linha ([[Hex20L4]]), e o adivinho explica: {光，遠而自他有耀者也 @左 莊公 22}: "光 é o que vem de longe e brilha a partir de outro"; {匪東方則明，月出之光 @詩 國風 雞鳴}: "não é o leste que clareia: é a luz da lua que nasce".
+c: {明明上帝，臨下之光 @書 耆夜}: num brinde de 周公 (tiras de 清華, c. 305 AEC), "luminoso Senhor do Alto, a luz que olha para baixo".
+
+## 實
+a: {畟畟良耜，俶載南畝，播厥百穀，實函斯活 @詩 周頌 良耜}: "o bom arado corta fundo, começa nos campos do sul; semeiam-se os cem grãos: a semente (實) guarda a vida"; {衆維魚矣，實維豐年 @詩 小雅 無羊}: "muitos peixes (no sonho): de fato (實), é um ano farto".
+b: {園有棘，其實之食 @詩 國風 園有桃}: "no pomar há jujubeiras: os seus frutos (實) se comem"; {歲云秋矣，我落其實，而取其材 @左 僖公 15}: numa consulta (o hexagrama 蠱), "é outono: derrubamos os seus frutos e tomamos a sua madeira"; {天實為之，謂之何哉 @詩 國風 北門}: "foi o céu, de fato, que o fez: que dizer?".
+c: {名者，實之賓也 @莊 逍遙遊}: "o nome é o hóspede da realidade (實)".
+
+## 一
+a: {媚茲一人，應侯順德 @詩 大雅 下武}: 一人, "o homem único", o rei; {人知其一，莫知其他 @詩 小雅 小旻}: "as pessoas sabem uma coisa e não sabem as outras".
+b: {一之日觱發，二之日栗烈 @詩 國風 七月}: no calendário do 七月, "nos dias do (mês) um, o vento gelado; nos dias do dois, o frio cortante"; {夫戰，勇氣也。一鼓作氣，再而衰，三而竭 @左 莊公 10}: "a batalha é coragem: ao primeiro tambor ela se levanta, ao segundo enfraquece, ao terceiro se esgota".
+c: {天地與我並生，萬物與我爲一 @莊 齊物論}: "o céu e a terra nasceram comigo, e as dez mil coisas e eu somos um".
+
+## 左
+a: {廼慰廼止，廼左廼右 @詩 大雅 緜}: os Zhou chegam à planície de 周原: "então se assentaram, então ficaram; então (dividiram) à esquerda e à direita"; {先輅在左塾之前，次輅在右塾之前 @書 顧命}: no funeral do rei 成, "o primeiro carro diante do pavilhão da esquerda, o segundo diante do da direita".
+b: {參差荇菜，左右之 @詩 國風 關雎}: "as plantas aquáticas desiguais: à esquerda e à direita (se colhem)"; {左史倚相趨過 @左 昭公 12}: 左史, "o escriba da esquerda", um cargo.
+c: {軍尚左，卒尚右 @禮 少儀}: "o exército honra a esquerda; os soldados a pé, a direita"; {二三子皆尚左 @禮 檀弓上}: 孔子, de luto pela irmã, cruza as mãos com a direita por cima, e os discípulos o imitam; ele explica que é por causa do luto, e "os discípulos todos puseram a esquerda por cima".
+
+## 右
+a: {伊嘏文王，既右饗之 @詩 周頌 我將}: "o grande rei 文 aceitou (a oferenda) e nos ajuda (右)"; {既右烈考，亦右文母 @詩 周頌 雝}: "ajudou (右) o pai glorioso, e também a mãe culta"; {保右命之，自天申之 @詩 大雅 假樂}: "protege-o, ajuda-o (右), dá-lhe o mandato; do céu isso se repete" (compare 自天祐之, [[Hex14L6]]).
+b: {太子遂行，狐突御戎，先友為右 @國 晉語一}: no carro de guerra, "狐突 conduzia, e 先友 era o da direita" (車右, o lanceiro que ia à direita).
+c: {凡女拜，尚右手 @禮 內則}: "quando a mulher se inclina, põe a mão direita por cima".
+
+## 中
+a: {瞻彼中林，甡甡其鹿 @詩 大雅 桑柔}: "olha o meio da floresta (中林): quantos cervos!" (compare 惟入于林中, [[Hex03L3]]); {中田有廬，疆埸有瓜 @詩 小雅 信南山}: "no meio do campo há uma cabana; nas bordas, melões".
+b: {各設中于乃心 @書 盤庚中}: "que cada um ponha um 中 no seu coração"; {晉侯作三行以禦狄，荀林父將中行 @左 僖公 28}: "o senhor de 晉 formou três colunas (行) contra os 狄; 荀林父 comandava a coluna do meio (中行)"; {及日中 @左 成公 10}: "chegado o meio-dia"; {及戰，射共王，中目 @左 成公 16}: "na batalha, atirou no rei 共 e acertou-lhe (中) o olho".
+c: {其大本擁腫而不中繩墨，其小枝卷曲而不中規矩 @莊 逍遙遊}: a grande árvore 樗: "o tronco é nodoso e não se ajusta (不中) ao fio de prumo; os galhos são tortos e não se ajustam ao compasso e ao esquadro" — inútil para o carpinteiro; e, responde 莊子, por isso nenhum machado a corta.
+
+## 明
+a: {明明在下，赫赫在上 @詩 大雅 大明}: "luminoso embaixo, resplandecente em cima" (a virtude do rei na terra, o mandato no céu); {祀事孔明，先祖是皇 @詩 小雅 信南山}: "o sacrifício é muito claro (bem feito): os antepassados o apreciam"; {用寧王遺我大寶龜，紹天明 @書 大誥}: "uso a grande tartaruga preciosa que o rei 寧 (文) nos deixou, que continua a luz do céu".
+b: {東方未明，顛倒衣裳 @詩 國風 東方未明}: "o leste ainda não clareou: vestimos a roupa de cabeça para baixo" (chamados pelo senhor).
+c: {欲是其所非而非其所是，則莫若以明 @莊 齊物論}: "se queremos afirmar o que os outros negam e negar o que afirmam, nada é melhor do que a claridade (以明)".
+
+## 未
+a: {古公亶父，陶復陶穴，未有家室 @詩 大雅 緜}: "o antepassado 古公亶父 cavava abrigos e grutas: ainda não (未) havia casas"; {夜如何其？夜未央 @詩 小雅 庭燎}: "como vai a noite? A noite ainda não chegou ao meio".
+b: {周公曰：「未可以戚我先王。」 @書 金縢}: o rei está doente; os dois duques querem consultar a tartaruga, e 周公 diz: "ainda não (未) se pode afligir os nossos reis antepassados"; {曰予未有室家 @詩 國風 鴟鴞}: o pássaro cujo ninho foi destruído: "eu ainda não tenho casa".
+c: {有以爲未始有物者，至矣，盡矣 @莊 齊物論}: "houve os que pensavam que ainda não (未始) havia coisas: esses chegaram ao ponto mais alto, ao fim".
+
+## 九
+a: {鶴鳴于九皐，聲聞于野 @詩 小雅 鶴鳴}: "a garça canta nos nove pântanos (九皐, os mais distantes), e a voz se ouve no campo"; {肆高宗之享國，五十有九年 @書 無逸}: "高宗 (o rei 武丁, o mesmo de [[Hex63L3]]) reinou cinquenta e nove anos".
+b: {七月流火，九月授衣 @詩 國風 七月}: "no sétimo mês a estrela do Fogo desce; no nono, dão-se as roupas (de inverno)".
+c: {八年而不知死、不知生，九年而大妙 @莊 寓言}: os degraus do aprendizado: "no oitavo ano, não sabia da morte nem da vida; no nono, o grande mistério".
+
+## 六
+a: {整我六師，以脩我戎 @詩 大雅 常武}: "ordenei os meus seis exércitos, preparei as minhas armas" (os seis exércitos do rei de Zhou); {我馬維駒，六轡如濡 @詩 小雅 皇皇者華}: "os meus cavalos são potros, as seis rédeas lustrosas".
+b: {五月斯螽動股，六月莎雞振羽 @詩 國風 七月}: "no quinto mês, o gafanhoto mexe as pernas; no sexto, o grilo vibra as asas".
+c: {六合之外，聖人存而不論 @莊 齊物論}: "o que está fora das seis direções (六合: os quatro lados, o alto e o baixo), o sábio deixa existir e não discute".
+
+## 初
+a: {厥初生民，時維姜嫄 @詩 大雅 生民}: "no começo, quem gerou o povo foi 姜嫄" (a mãe do antepassado dos Zhou); {靡不有初，鮮克有終 @詩 大雅 蕩}: "não há quem não tenha um começo; poucos chegam ao fim"; {二月初吉，載離寒暑 @詩 小雅 小明}: "no 初吉 do segundo mês (parti), e passei pelo frio e pelo calor".
+b: {自今至于初吉，陽氣俱蒸，土膏其動 @國 周語上}: antes da lavra da primavera, o grande escriba avisa: "daqui até o 初吉, o yang sobe todo em vapor, a gordura da terra se move".
+c: {吾黨之士狂簡，進取不忘其初 @孟 盡心下}: "os moços da minha terra são ousados e simples: avançam e não esquecem o seu começo"; {子事父母，雞初鳴，咸盥、漱 @禮 內則}: "o filho que serve os pais, quando o galo canta pela primeira vez (初鳴), lava as mãos e a boca…".
+
+## 上
+a: {明明上天，照臨下土 @詩 小雅 小明}: "luminoso céu do alto, que brilha sobre a terra de baixo"; {紹庭上下，陟降厥家 @詩 周頌 訪落}: "(o pai falecido) continua no pátio, em cima e embaixo; sobe e desce na sua casa" (o espírito do rei 武).
+b: {君子上達，小人下達 @論 憲問}: "o 君子 chega ao alto, o homem pequeno chega ao baixo".
+c: {上下交征利而國危矣 @孟 梁惠王上}: "se os de cima e os de baixo disputam o lucro, o país corre perigo".
+
+## 下
+a: {明明在下，赫赫在上 @詩 大雅 大明}: "luminoso embaixo, resplandecente em cima"; {今此下民，亦孔之哀 @詩 小雅 十月之交}: "agora o povo de baixo (下民) é muito digno de pena".
+b: {九月在戶，十月蟋蟀入我牀下 @詩 國風 七月}: "no nono mês (o grilo) está à porta; no décimo, entra debaixo da nossa cama".
+c: {曾子寢疾，病，樂正子春坐於牀下 @禮 檀弓上}: "曾子 estava de cama, muito doente; 樂正子春 estava sentado ao pé da cama".
+
+## 二
+a: {二人從行，誰為此禍 @詩 小雅 何人斯}: "dois homens andavam juntos: quem fez este mal?".
+b: {二三子，以我爲隱乎？吾無隱乎爾 @論 述而}: 孔子 aos discípulos: "vós (二三子, 'dois ou três', os poucos que me seguem) pensais que vos escondo algo? Nada vos escondo".
+c: {一與言爲二，二與一爲三 @莊 齊物論}: "o um e a palavra (que o diz) fazem dois; o dois e o um fazem três".
+
+## 四
+a: {四牡騑騑，周道倭遲 @詩 小雅 四牡}: "os quatro cavalos correm sem parar, a estrada de Zhou é longa e sinuosa".
+b: {四月秀葽，五月鳴蜩 @詩 國風 七月}: "no quarto mês a erva 葽 espiga; no quinto canta a cigarra".
+c: {人之有是四端也，猶其有四體也 @孟 公孫丑上}: "o homem tem estes quatro brotos (da compaixão, da vergonha, da modéstia, do certo e errado) como tem os quatro membros".
+
+## 五
+a: {五日為期，六日不詹 @詩 小雅 采綠}: "cinco dias era o prazo; no sexto, (ele) ainda não aparece".
+b: {一曰水，二曰火，三曰木，四曰金，五曰土 @書 洪範}: as "cinco fases" (五行): "a primeira é a água, a segunda o fogo, a terceira a madeira, a quarta o metal, a quinta a terra".
+c: {一曰五色亂目，使目不明 @莊 天地}: as cinco maneiras de perder a natureza: "a primeira, as cinco cores perturbam os olhos e eles deixam de ver claro".
+
+## 嘉
+a: {南有嘉魚，烝然罩罩 @詩 小雅 南有嘉魚}: "no sul há bons peixes (嘉魚), pegos aos montes nas cestas"; {君子有酒，嘉賓式燕以樂 @詩 小雅 南有嘉魚}: "o senhor tem vinho; os bons hóspedes (嘉賓) festejam com alegria"; {令終有俶，公尸嘉告 @詩 大雅 既醉}: "o representante do morto anuncia o bom (嘉) presságio".
+b: {皇天嘉之，祚以天下 @國 周語下}: sobre 禹: "o augusto céu o aprovou (嘉) e lhe deu o mundo".
+c: {嘉爵速飲，後爵乃從 @書 耆夜}: no brinde de 耆夜 (tiras de 清華, c. 305 AEC): "bebei depressa a boa taça (嘉爵), a seguinte virá depois"; {歌《南有嘉魚》，笙《崇丘》 @儀 燕禮}: no rito do banquete, "canta-se 南有嘉魚 e toca-se no 笙 o 崇丘".
