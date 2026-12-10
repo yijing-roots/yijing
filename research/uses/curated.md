@@ -524,3 +524,20 @@ a: {王事多難，維其棘矣 @詩 小雅 出車}: 王事, "o serviço do rei"
 b: {春，王正月 @左 僖公 1}: "o primeiro mês do rei": a crônica conta os meses pelo calendário do rei de Zhou, mesmo nos países dos senhores.
 c: {以德行仁者王 @孟 公孫丑上}: 王 como verbo, "ser rei, reinar" (pela virtude, e não pela força); {祭王父曰「皇祖考」，王母曰「皇祖妣」 @禮 曲禮下}: no sacrifício, o avô (王父) e a avó (王母) recebem os nomes de 皇祖考 e 皇祖妣 (veja o 王母 do [[Hex35L2]]).
 d: {古之造文者，三畫而連其中，謂之王 @繁露 卷11}: "os que criaram a escrita chamaram 王 os três traços ligados pelo meio" (céu, terra e homem): a leitura que o 說文 cita.
+
+## 征
+a: {王于出征，以匡王國 @詩 小雅 六月}: "o rei sai em campanha, para pôr em ordem o país do rei" (o 王用出征 do [[Hex30L6]]); {我日斯邁，而月斯征 @詩 小雅 小宛}: "eu avanço dia após dia, e mês após mês sigo (o caminho)": 征 é também só "ir, seguir viagem"; {哀我征夫 @詩 小雅 何草不黃}: "pobres de nós, homens em marcha".
+b: {肅肅宵征，夙夜在公 @詩 國風 小星}: "apressados, seguimos de noite; de manhã e à noite, no serviço do senhor"; {書焚室而寬其征 @左 昭公 18}: 征, "o tributo, o imposto" (cobrado na estrada e no mercado), outro sentido.
+c: {征者，上伐下也，敵國不相征也 @孟 盡心下}: "征 é o superior que ataca o inferior; países iguais não se 征 uns aos outros": a expedição punitiva, que tem razão.
+d: {以征不義 @淮 時則訓}: no outono, o soberano manda os generais "para corrigir os injustos".
+
+## 涉
+a: {予惟小子，若涉淵水，予惟往求朕攸濟 @書 大誥}: "eu, o pequeno, sou como quem atravessa uma água funda: vou buscar por onde passar" (涉, 往, 攸, 濟: as palavras do Zhouyi juntas); {涉渭為亂 @詩 大雅 公劉}: 公劉 "atravessa o rio 渭" para buscar pedras, ao fundar a terra dos Zhou.
+b: {匏有苦葉，濟有深涉，深則厲，淺則揭 @詩 國風 匏有苦葉}: "a cabaça tem folhas amargas; o 濟 tem um vau fundo: se fundo, atravessa-se com a roupa (厲); se raso, erguendo a roupa (揭)"; {卜徒父筮之，吉：「涉河，侯車敗。」 @左 僖公 15}: numa consulta com as varetas, a resposta: "atravessar o rio: o carro do senhor (inimigo) é derrotado" (o hexagrama era [[Hex18]], que tem 利涉大川).
+c: {歲十一月徒杠成，十二月輿梁成，民未病涉也 @孟 離婁下}: "no 11.º mês a ponte de pedestres pronta, no 12.º a ponte de carros: o povo não sofre para atravessar" (a passagem a vau no frio).
+d: {故《易》曰：「同人於野，利涉大川。」 @淮 繆稱訓}: a linha do [[Hex13]] citada; {涉水而欲無濡，不可得也 @淮 繆稱訓}: "atravessar a água a vau sem se molhar: impossível".
+
+## 川
+a: {今在予小子旦，若游大川，予往暨汝奭其濟 @書 君奭}: 周公 a 奭: "eu, o pequeno 旦, sou como quem nada num grande rio: vou contigo, 奭, e atravessaremos" (大川 e 濟, como no Zhouyi); {百川沸騰，山冡崒崩 @詩 小雅 十月之交}: "os cem rios fervem, os picos desabam" (o terremoto, entre os sinais de desordem); {如山之苞，如川之流 @詩 大雅 常武}: o exército do rei, "firme como a montanha, corrente como o rio".
+b: {是歲也，三川竭，岐山崩 @國 周語上}: "nesse ano os três rios secaram e o monte 岐 desabou" (780 AEC): sinal do fim dos Zhou do Oeste, onze anos depois; {夫民心之慍也，若防大川焉 @國 楚語下}: "o rancor do povo é como um grande rio represado".
+c: {望于山川，徧于羣神 @書 堯典}: 望, o sacrifício "olhando de longe" aos montes e rios; {爲髙必因丘陵，爲下必因川澤 @孟 離婁上}: "para fazer algo alto, apoiar-se nas colinas; para algo baixo, nos rios e lagos".
