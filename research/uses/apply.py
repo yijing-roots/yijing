@@ -26,8 +26,8 @@ ABBR = {'詩': '詩經', '書': '尚書', '左': '春秋左氏傳', '國': '國�
 HEAD = '* Nos textos antigos (o mais antigo primeiro; as épocas são aproximadas):'
 # Quotations that write the character another way, on purpose (the page says how the text writes it):
 # the check accepts these characters for C. 妄: the 史記 writes the name 无妄 as 毋望; 巳: the 大誥 writes
-# the exclamation 已 (the bronzes do not tell 巳 and 已 apart).
-WRITTEN_AS = {'妄': '望', '巳': '已'}
+# the exclamation 已 (the bronzes do not tell 巳 and 已 apart). 顛: the 論語 of Wikisource writes 顚.
+WRITTEN_AS = {'妄': '望', '巳': '已', '顛': '顚'}
 Q = re.compile(r'\{([^{}@]+?)\s*@(\S+)\s+([^{}]+?)\}')
 
 def strip(s): s = re.sub(r'〈[^〉]*〉', '', s); return re.sub(r'[^㐀-鿿\U00020000-\U0003ffff]', '', s)

@@ -1855,3 +1855,17 @@ c: {源泉混混，不舍晝夜 @孟 離婁下}: "a fonte corre sem parar, não 
 ## 拯
 b: {目于眢井而拯之 @左 宣公 12}: "olha no poço seco e tira-o de lá" (a senha combinada para salvar um amigo, num cerco).
 c: {子路拯溺者，其人拜之以牛 @呂 卷十六}: "子路 tirou da água um homem que se afogava, e o homem lhe agradeceu com um boi"; {民以為將拯己於水火之中也 @孟 梁惠王下}: "o povo pensava que ele vinha tirá-lo da água e do fogo".
+
+## 戒
+a: {大田多稼，既種既戒 @詩 小雅 大田}: "o campo grande, muito a plantar: já escolhidas as sementes, já aprontadas (as ferramentas)"; {豈不日戒，玁狁孔棘 @詩 小雅 采薇}: "como não ficar de guarda todo dia? Os 玁狁 apertam muito".
+b: {將叔無狃，戒其傷女 @詩 國風 大叔于田}: "não te acostumes (à caça ao tigre), meu senhor; cuidado, que ele te fere".
+c: {往之女家，必敬必戒，無違夫子 @孟 滕文公下}: "vais para a tua casa: sê respeitosa, sê atenta, não contraries o teu marido" (a mãe à filha que se casa); {齋戒沐浴，則可以祀上帝 @孟 離婁下}: "abstendo-se e banhando-se, pode-se oferecer sacrifício ao 上帝".
+
+## 遂
+a: {雨我公田，遂及我私 @詩 小雅 大田}: "chove no nosso campo comum, e chega até os nossos campos" (遂, "e daí, até"); {矢詩不多，維以遂歌 @詩 大雅 卷阿}: "não são muitos os poemas que apresento: só para levar o canto adiante".
+b: {公不聽，遂如齊 @國 魯語上}: "o duque não ouviu, e então foi para 齊" (遂, "então, em seguida", o uso mais comum nas crônicas).
+d: {百事乃遂 @淮 時則訓}: "e todas as coisas se cumprem".
+
+## 顛
+a: {顛覆厥德，荒湛于酒 @詩 大雅 抑}: "virou de pernas para o ar a sua virtude, afogou-se no vinho".
+b: {東方未明，顛倒衣裳 @詩 國風 東方未明}: "o leste ainda escuro, (me visto) com a roupa às avessas" (chamado à corte antes da hora); {有車鄰鄰，有馬白顛 @詩 國風 車鄰}: "carros que rodam, cavalos de testa branca"; {危而不持，顚而不扶 @論 季氏}: "se não o seguras quando cambaleia, nem o amparas quando cai" (o texto que temos escreve 顚, a mesma palavra).
