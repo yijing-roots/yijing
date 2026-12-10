@@ -904,3 +904,18 @@ c: {八年而不知死、不知生，九年而大妙 @莊 寓言}: os degraus do
 a: {整我六師，以脩我戎 @詩 大雅 常武}: "ordenei os meus seis exércitos, preparei as minhas armas" (os seis exércitos do rei de Zhou); {我馬維駒，六轡如濡 @詩 小雅 皇皇者華}: "os meus cavalos são potros, as seis rédeas lustrosas".
 b: {五月斯螽動股，六月莎雞振羽 @詩 國風 七月}: "no quinto mês, o gafanhoto mexe as pernas; no sexto, o grilo vibra as asas".
 c: {六合之外，聖人存而不論 @莊 齊物論}: "o que está fora das seis direções (六合: os quatro lados, o alto e o baixo), o sábio deixa existir e não discute".
+
+## 初
+a: {厥初生民，時維姜嫄 @詩 大雅 生民}: "no começo, quem gerou o povo foi 姜嫄" (a mãe do antepassado dos Zhou); {靡不有初，鮮克有終 @詩 大雅 蕩}: "não há quem não tenha um começo; poucos chegam ao fim"; {二月初吉，載離寒暑 @詩 小雅 小明}: "no 初吉 do segundo mês (parti), e passei pelo frio e pelo calor".
+b: {自今至于初吉，陽氣俱蒸，土膏其動 @國 周語上}: antes da lavra da primavera, o grande escriba avisa: "daqui até o 初吉, o yang sobe todo em vapor, a gordura da terra se move".
+c: {吾黨之士狂簡，進取不忘其初 @孟 盡心下}: "os moços da minha terra são ousados e simples: avançam e não esquecem o seu começo"; {子事父母，雞初鳴，咸盥、漱 @禮 內則}: "o filho que serve os pais, quando o galo canta pela primeira vez (初鳴), lava as mãos e a boca…".
+
+## 上
+a: {明明上天，照臨下土 @詩 小雅 小明}: "luminoso céu do alto, que brilha sobre a terra de baixo"; {紹庭上下，陟降厥家 @詩 周頌 訪落}: "(o pai falecido) continua no pátio, em cima e embaixo; sobe e desce na sua casa" (o espírito do rei 武).
+b: {君子上達，小人下達 @論 憲問}: "o 君子 chega ao alto, o homem pequeno chega ao baixo".
+c: {上下交征利而國危矣 @孟 梁惠王上}: "se os de cima e os de baixo disputam o lucro, o país corre perigo".
+
+## 下
+a: {明明在下，赫赫在上 @詩 大雅 大明}: "luminoso embaixo, resplandecente em cima"; {今此下民，亦孔之哀 @詩 小雅 十月之交}: "agora o povo de baixo (下民) é muito digno de pena".
+b: {九月在戶，十月蟋蟀入我牀下 @詩 國風 七月}: "no nono mês (o grilo) está à porta; no décimo, entra debaixo da nossa cama".
+c: {曾子寢疾，病，樂正子春坐於牀下 @禮 檀弓上}: "曾子 estava de cama, muito doente; 樂正子春 estava sentado ao pé da cama".
