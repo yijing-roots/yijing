@@ -3532,3 +3532,35 @@ b: {出令不信，刑政放紛 @國 周語下}: "as ordens não são cumpridas,
 
 ## 品
 b: {九獻，庭實旅百，加籩豆六品 @左 僖公 22}: no banquete para o rei de 楚: "nove brindes, cem presentes no pátio, e mais seis espécies (品) de pratos nos vasos 籩 e 豆"; {內官不過九御，外官不過九品 @國 周語中}: "os funcionários do palácio não passam de nove classes, os de fora não passam de nove classes (品)".
+
+## 奔
+a: {對越在天，駿奔走在廟 @詩 周頌 清廟}: "respondem aos que estão no céu, e correm (奔走) depressa no templo"; {鹿斯之奔，維足伎伎 @詩 小雅 小弁}: "o cervo corre (奔), com passos ligeiros".
+
+## 群
+b: {喪君有君，群臣輯睦，甲兵益多 @左 僖公 15}: "perdemos um senhor e temos outro; todos os (群) ministros estão em harmonia, e as armas e as tropas aumentam".
+
+## 逖
+a: {我乃明致天罰，移爾遐逖 @書 多士}: aos oficiais de Shang: "eu executei o castigo do Céu e vos mudei para longe (遐逖)".
+
+## 敵
+a: {後暨武王，誕將天威，咸劉厥敵 @書 君奭}: "depois, com o rei Wu, levaram o poder do Céu e acabaram com todos os seus inimigos (敵)".
+
+## 罷
+b: {昔歲入陳，今茲入鄭，民不罷勞 @左 宣公 12}: "no ano passado entramos em 陳, este ano em 鄭, e o povo não está cansado (罷勞)".
+
+## 匹
+a: {築城伊淢，作豐伊匹 @詩 大雅 文王有聲}: "fez a muralha com o fosso, e construiu 豐 à sua medida (匹)".
+b: {匹夫專利，猶謂之盜 @國 周語上}: "se um homem comum (匹夫) toma o lucro só para si, chamam-no de ladrão".
+
+## 防
+b: {防民之口，甚於防川 @國 周語上}: "represar (防) a boca do povo é pior do que represar um rio"; {維此仲行，百夫之防 @詩 國風 黃鳥}: "este 仲行 valia por (防) cem homens".
+
+## 戕
+a: {無胥戕，無胥虐 @書 梓材}: "não vos firais (戕) uns aos outros, não vos maltrateis".
+
+## 殺
+a: {殺時犉牡，有捄其角 @詩 周頌 良耜}: na festa da colheita: "abate-se (殺) o touro de lábios pretos, de chifres curvos" (para o sacrifício, como o boi do [[Hex63L5]]).
+
+## 賞
+a: {惟新陟王，畢協賞罰 @書 康王之誥}: "o rei que acaba de subir (ao céu) acertou bem as recompensas (賞) e os castigos".
+b: {先濟者有賞 @左 宣公 12}: "quem atravessar (o rio) primeiro terá recompensa (賞)".
