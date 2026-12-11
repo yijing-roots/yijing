@@ -2329,3 +2329,14 @@ b: {商之先后，受命不殆 @詩 商頌 玄鳥}: "os antigos reis de Shang r
 ## 射
 a: {大侯既抗，弓矢斯張，射夫既同，獻爾發功 @詩 小雅 賓之初筵}: no banquete, "o grande alvo já está erguido, os arcos e flechas esticados, os arqueiros (射夫) reunidos: mostrai o vosso tiro"; {不顯亦臨，無射亦保 @詩 大雅 思齊}: 無射, "sem cansar-se" (o outro sentido, do [[Erya]]).
 b: {若射之有志 @書 盤庚上}: "como atirar (射) com um alvo em mente".
+
+## 莫
+a: {民莫不逸，我獨不敢休 @詩 小雅 十月之交}: "não há ninguém (莫) do povo que não descanse; só eu não ouso parar" (莫, "nenhum").
+b: {折柳樊圃，狂夫瞿瞿。不能辰夜，不夙則莫 @詩 國風 東方未明}: "o louco que vigia a horta cercada de salgueiro não sabe as horas da noite: ou é cedo demais, ou é tarde (莫)" (莫, "o entardecer").
+
+## 焚
+a: {旱魃為虐，如惔如焚 @詩 大雅 雲漢}: na seca, "o demônio da seca faz o mal: é como arder, como queimar (焚)".
+c: {舜使益掌火；益烈山澤而焚之，禽獸逃匿 @孟 滕文公上}: "舜 pôs 益 a cuidar do fogo; 益 incendiou as montanhas e os pântanos, queimou-os (焚), e os bichos fugiram e se esconderam".
+
+## 折
+b: {將仲子兮，無踰我里，無折我樹杞 @詩 國風 將仲子}: a moça pede ao namorado: "não pule o muro da minha aldeia, não quebre (折) as árvores 杞 que plantei"; {折柳樊圃 @詩 國風 東方未明}: "quebrar (折) ramos de salgueiro para cercar a horta".
