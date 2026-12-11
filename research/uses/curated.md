@@ -2,7 +2,7 @@
 # Read each passage in context (ancientuses.py --ctx / --grep) before adding it.
 
 ## 㥁
-* Não aparece nos textos transmitidos que temos, que escrevem a forma comum, [[恆]].
+* Não aparece nos textos transmitidos que temos, que escrevem a forma comum, [[德]].
 
 ## 㳄
 * Não aparece nos textos transmitidos que temos.
