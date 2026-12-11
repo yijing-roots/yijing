@@ -9,5 +9,5 @@ title: Hex33L1 - contexto
 * **遯**: ver [[Hex33 - contexto]].
 
 ## Comentários antigos
-* **陸績** (via [[Zhouyi Jijie]], 卷7): o yin já chegou à linha 2, e a 1 fica atrás: daí o 遯尾; quem foge do perigo deve ir à frente.
-* **王弼** ([[Zhouyi Zhengyi]]): 尾之為物，最在體後者也, "a cauda é o que fica mais atrás no corpo": fugir só quando o perigo chega, "como escapar?".
+* **陸績** (via [[Zhouyi Jijie]], 卷7): 陰氣已至於二，而初在其後，故曰「遁尾」也。避難當在前，而在後，故「厲」。 — o yin já chegou à linha 2, e a 1 fica atrás: daí o 遯尾; quem foge do perigo deve ir à frente.
+* **王弼** ([[Zhouyi Zhengyi]]): 「尾」之為物，最在體後者也。處遯之時，不往何災，而為「遯尾」，禍所及也。危至而後行，難可免乎？ — "a cauda é o que fica mais atrás no corpo": fugir só quando o perigo chega, "como escapar?".

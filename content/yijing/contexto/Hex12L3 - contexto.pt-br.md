@@ -10,5 +10,5 @@ title: Hex12L3 - contexto
 * **包**: ver [[Hex11L1 - contexto]] (包茅).
 
 ## Comentários antigos
-* **荀爽** (via [[Zhouyi Jijie]], 卷4): sem retidão, sustenta o yang e é envolvida pela linha 4: falta ao justo, e isso dá vergonha.
-* **王弼** ([[Zhouyi Zhengyi]]): serve ao de cima com caminhos pequenos, num lugar que não é o seu: daí o 包羞.
+* **荀爽** (via [[Zhouyi Jijie]], 卷4): 今以不正，與陽相承，為四所包，違義失正，而可羞者，以「位不當」故也。 — sem retidão, sustenta o yang e é envolvida pela linha 4: falta ao justo, e isso dá vergonha.
+* **王弼** ([[Zhouyi Zhengyi]]): 俱用小道以承其上，而位不當，所以「包羞」也。 — serve ao de cima com caminhos pequenos, num lugar que não é o seu: daí o 包羞.

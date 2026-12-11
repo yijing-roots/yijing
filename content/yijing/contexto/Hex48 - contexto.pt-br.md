@@ -16,10 +16,10 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude: 井 é "o chão da virtude".
 
 ## Comentários antigos
-* **鄭玄** (via [[Zhouyi Jijie]], 卷10): o 坎 é a água; o 巽 é a madeira: o 桔橰 (o balde de contrapeso, uma alavanca); dentro há 離, "duro por fora e oco no meio": o jarro vazio; e 兌, o pântano escuro: a boca da fonte: "o balde de contrapeso puxa o jarro, que desce à fonte, tira a água e sobe: a imagem do poço". O poço dá de beber sem se esgotar, como o soberano que nutre o mundo.
-* [[Jingdian Shiwen]]: o 雜卦: 井 é 通, "passar"; o 周書: "黃帝 cavou o poço"; o 世本: "化益 fez o poço" (**宋衷**: 化益 é 伯益, ministro de 堯); **鄭玄**: 井 é 法, "a regra".
-* [[Jingdian Shiwen]], sobre 繘: **鄭玄**: 綆, "a corda do balde"; o 方言: "a oeste da passagem chamam 繘 a corda"; ver [[Hex48 - 繘井]].
-* **虞翻** (via [[Zhouyi Jijie]], 卷10): 汔，幾也, "quase"; o 巽 é a corda; o 離 o jarro.
-* **干寶** (via [[Zhouyi Jijie]], 卷10): a água é a virtude dos Shang, a madeira a dos Zhou: daí o 改邑不改井 (os Zhou mudaram os costumes, não as leis de 成湯).
-* **孔穎達** ([[Zhouyi Zhengyi]]): 古者穿地取水，以瓶引汲，謂之為井, "antigamente, cavar a terra para tirar água, puxando-a com um jarro, se chamava 井".
-* **王弼** ([[Zhouyi Zhengyi]]): 井，以不變為德者也, "o poço tem por virtude não mudar".
+* **鄭玄** (via [[Zhouyi Jijie]], 卷10): 坎，水也。巽，木，桔橰也。互體離兌，離外堅中，虛瓶也，兌為暗澤，泉口也。言桔橰引瓶，下入泉口，汲水而出，井之象也。井以汲人，水無空竭，猶人君以政教養天下，惠澤無窮也。 — o 坎 é a água; o 巽 é a madeira: o 桔橰 (o balde de contrapeso, uma alavanca); dentro há 離, "duro por fora e oco no meio": o jarro vazio; e 兌, o pântano escuro: a boca da fonte: "o balde de contrapeso puxa o jarro, que desce à fonte, tira a água e sobe: a imagem do poço". O poço dá de beber sem se esgotar, como o soberano que nutre o mundo.
+* [[Jingdian Shiwen]]: 井〈精領反雜卦云通也云養而不窮周書云黃帝穿井世本云化益作井宋衷云化益伯益也堯臣廣雅云井〉〈深也鄭云井法也……〉 — o 雜卦: 井 é 通, "passar"; o 周書: "黃帝 cavou o poço"; o 世本: "化益 fez o poço" (**宋衷**: 化益 é 伯益, ministro de 堯); **鄭玄**: 井 é 法, "a regra".
+* [[Jingdian Shiwen]]: 繘〈音橘徐又居密反鄭云綆也方言云關西謂綆爲繘郭璞云汲水索也又〉 — sobre 繘, **鄭玄**: 綆, "a corda do balde"; o 方言: "a oeste da passagem chamam 繘 a corda"; ver [[Hex48 - 繘井]].
+* **虞翻** (via [[Zhouyi Jijie]], 卷10): 巽繩，為繘，汔，幾也。……離為瓶 — 汔，幾也, "quase"; o 巽 é a corda; o 離 o jarro.
+* **干寶** (via [[Zhouyi Jijie]], 卷10): 水，殷德也。木，周德也，夫井，德之地也。……改殷紂比屋之亂俗，而不易成湯昭假之法度也。故曰「改邑不改井」。 — a água é a virtude dos Shang, a madeira a dos Zhou: daí o 改邑不改井 (os Zhou mudaram os costumes, não as leis de 成湯).
+* **孔穎達** ([[Zhouyi Zhengyi]]): 古者穿地取水，以瓶引汲，謂之為井。 — "antigamente, cavar a terra para tirar água, puxando-a com um jarro, se chamava 井".
+* **王弼** ([[Zhouyi Zhengyi]]): 井，以不變為德者也。 — "o poço tem por virtude não mudar".

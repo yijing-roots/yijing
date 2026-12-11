@@ -8,9 +8,9 @@ title: Hex37 - contexto
     * 亦惟君惟長，不能厥家人越厥小臣、外正，惟威惟虐 ([[Shangshu]], 康誥): "e também os senhores e chefes que não conseguem (governar) a sua gente da casa (家人), nem os seus pequenos oficiais e os de fora, e só usam o medo e a crueldade".
 
 ## Comentários antigos
-* **馬融** (via [[Zhouyi Jijie]], 卷8): 家人以女為奧主, "na casa, a mulher é a senhora do canto de dentro (奧)": as duas filhas (巽 e 離) estão cada uma no seu lugar certo.
-* [[Jingdian Shiwen]]: o 說文: 家 é "morar"; "o lugar onde as pessoas moram se chama 家" (o 爾雅: "dentro da casa é o 家").
-* **王弼** ([[Zhouyi Zhengyi]]): cada um cuida do caminho da sua casa, sem saber dos assuntos de fora; a retidão aqui é só a da casa: daí o 利女貞.
+* **馬融** (via [[Zhouyi Jijie]], 卷8): 家人以女為奧主。長女中女，各得其正，故特曰「利女貞」矣。 — "na casa, a mulher é a senhora do canto de dentro (奧)": as duas filhas (巽 e 離) estão cada uma no seu lugar certo.
+* [[Jingdian Shiwen]]: 家人〈文家居也案人所居稱家爾雅室内謂之家是也巽宫二世卦〉 — o 說文: 家 é "morar"; "o lugar onde as pessoas moram se chama 家" (o 爾雅: "dentro da casa é o 家").
+* **王弼** ([[Zhouyi Zhengyi]]): 家人之義，各自脩一家之道，不能知家外他人之事也。統而論之，非元亨利君子之貞，故「利女貞」。其正在家內而巳。 — cada um cuida do caminho da sua casa, sem saber dos assuntos de fora; a retidão aqui é só a da casa: daí o 利女貞.
 
 ## Leituras
 * [[Wang Huaping 2020]] (pp.263-264): o 歸藏 chama 散家人, o de Qin só 散; para 李學勤, 散 é 家人, e o 別卦 de Tsinghua confirma. Fogo sob a madeira, como o fogão aceso: as mulheres em volta do fogo (禮記 禮器: o sacrifício ao fogão era das velhas, 老婦之祭).

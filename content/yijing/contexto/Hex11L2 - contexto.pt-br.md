@@ -13,7 +13,7 @@ title: Hex11L2 - contexto
 * **朋**: ver [[Hex02 - contexto]].
 
 ## Comentários antigos
-* **翟玄** (via [[Zhouyi Jijie]], 卷4): 荒，虛也, "vazio": a linha 5 é vazia (yin), e a 2 a envolve.
-* [[Jingdian Shiwen]]: 荒 também se escreve 㐬; **鄭玄** (nas notas aos ritos) o explica como 穢, "mato, sujeira", e aqui o lê como 康, "vazio"; o 說文: "água larga".
-* **荀爽** (via [[Zhouyi Jijie]], 卷4): o rio nasce em 乾 e corre pela terra: subir pelo rio "sem barco", do chão até o céu.
-* **王弼** ([[Zhouyi Zhengyi]]): lê 包荒 como "envolver o mato e a sujeira", e acolhe quem atravessa o rio a pé: o coração largo não rejeita os de longe; 尚 é "ser par"; 中行 é a linha 5.
+* **翟玄** (via [[Zhouyi Jijie]], 卷4): 荒，虛也。二五相應，五虛無陽，二上包之。 — "vazio": a linha 5 é vazia (yin), e a 2 a envolve.
+* [[Jingdian Shiwen]]: 荒〈本亦作㐬音同鄭注禮云穢也文水廣也又大也鄭讀爲康〉〈云虚也〉 — 荒 também se escreve 㐬; **鄭玄** (nas notas aos ritos) o explica como 穢, "mato, sujeira", e aqui o lê como 康, "vazio"; o 說文: "água larga".
+* **荀爽** (via [[Zhouyi Jijie]], 卷4): 河出於乾，行於地中。……馮河而上，不用舟航。自地升天 — o rio nasce em 乾 e corre pela terra: subir pelo rio "sem barco", do chão até o céu.
+* **王弼** ([[Zhouyi Zhengyi]]): 體健居中而用乎「泰」，能包含荒穢，受納「馮河」者也。用心弘大，無所遐棄，故曰「不遐遺」也。……尚，尤配也。「中行」，謂五。 — lê 包荒 como "envolver o mato e a sujeira", e acolhe quem atravessa o rio a pé: o coração largo não rejeita os de longe; 尚 é "ser par"; 中行 é a linha 5.

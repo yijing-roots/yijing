@@ -21,9 +21,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和, numa lista de oito citações: 直方大，不習 mostra "a justiça (義) que alcança".
 
 ## Comentários antigos
-* **荀爽** (via [[Zhouyi Jijie]], 卷2): 大 é o yang; 不習: só responde quando o outro canta, "não ousa ensaiar antes".
-* **干寶** (via [[Zhouyi Jijie]], 卷2): 直 é a virtude do súdito, 方 a da justiça, 大 o corpo da terra; 不習: o letrado que já tem as virtudes pode servir ao rei sem ter estudado para o cargo, e a moça pode se casar sem ter estudado para esposa.
-* **王弼** ([[Zhouyi Zhengyi]]): segue a sua natureza e as coisas nascem sozinhas, sem cultivo: é assim que lê 不習.
+* **荀爽** (via [[Zhouyi Jijie]], 卷2): 大者，陽也。……物唱乃和，不敢先有所習。 — 大 é o yang; 不習: só responde quando o outro canta, "não ousa ensaiar antes".
+* **干寶** (via [[Zhouyi Jijie]], 卷2): 臣貴其直，義尚其方，地體其大，故曰「直方大」。士該九德，然後可以從王事；女躬四教，然後可以配君子。……不妨以仕舉為政，不妨以嫁學為婦。故曰「不習無不利」也。 — 直 é a virtude do súdito, 方 a da justiça, 大 o corpo da terra; 不習: o letrado que já tem as virtudes pode servir ao rei sem ter estudado para o cargo, e a moça pode se casar sem ter estudado para esposa.
+* **王弼** ([[Zhouyi Zhengyi]]): 居中得正，極於地質，任其自然而物自生，不假修營而功自成，故「不習」焉而「無不利」。 — segue a sua natureza e as coisas nascem sozinhas, sem cultivo: é assim que lê 不習.
 
 ## Leituras
 * [[Wang Huaping 2020]] (p.18) suspeita que 直方大 descreva as rachaduras do casco na adivinhação pelo fogo: "reta, paralela, grossa"; e lê 不習 como 不襲, "não repetir a consulta" (朱駿聲; o 左傳 diz 卜不襲吉).

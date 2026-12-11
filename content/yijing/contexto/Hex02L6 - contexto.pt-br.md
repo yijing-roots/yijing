@@ -17,6 +17,7 @@ title: Hex02L6 - contexto
 
 ## Ecos
 * [[Zuozhuan]], 昭公 29 (513 AEC): 坤之剝曰「龍戰于野」, citada com as linhas de 乾 (ver [[Hex01L1 - contexto]]).
+* [[Shijing]], 卷耳: 我馬玄黃 (ver acima); nas tiras de Chu de [[Anda I]] (tira 6), igual: 陟皮（彼）高阬（岡），我馬玄黃.
 
 ## Nos comentários de Mawangdui
 
@@ -27,7 +28,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 41下-42下; [[Jicheng III]] p.109 do PDF): cita 蠪單于墅，亓血玄黃. Confúcio: o refinamento escondido e quieto acaba aparecendo; "o dragão muda setenta vezes e não consegue perder o seu desenho (文)".
 
 ## Comentários antigos
-* **荀爽** (via [[Zhouyi Jijie]], 卷2): 坤 está no mês 亥 (o 10º), onde se esconde 乾: por isso fala de "dragão".
-* **九家易** (via [[Zhouyi Jijie]], 卷2): 血 é imagem do yin; 玄黃，天地之雜, o escuro (do céu) e o amarelo (da terra) misturados.
-* **干寶** (via [[Zhouyi Jijie]], 卷2): 郭外曰郊，郊外曰野, "fora da muralha é o 郊, fora do 郊 é o 野"; lê a batalha de 牧野, em que 武王 venceu 紂.
-* **王弼** ([[Zhouyi Zhengyi]]): o yin, quando cresce sem parar, cerca o lugar do yang, que não aguenta: por isso a luta no campo.
+* **荀爽** (via [[Zhouyi Jijie]], 卷2): 消息之位，坤在於亥。下在伏乾，為其兼於陽，故稱「龍」也。 — 坤 está no mês 亥 (o 10º), onde se esconde 乾: por isso fala de "dragão".
+* **九家易** (via [[Zhouyi Jijie]], 卷2): 血以喻陰也。玄黃，天地之雜，言乾坤合居也。 — 血 é imagem do yin; 玄黃，天地之雜, o escuro (do céu) e o amarelo (da terra) misturados.
+* **干寶** (via [[Zhouyi Jijie]], 卷2): 郭外曰郊，郊外曰野。……是以至於武王，遂有牧野之事，是其義也。 — "fora da muralha é o 郊, fora do 郊 é o 野"; lê a batalha de 牧野, em que 武王 venceu 紂.
+* **王弼** ([[Zhouyi Zhengyi]]): 陰之為道，卑順不盈，乃全其美。盛而不已，固陽之地，陽所不堪，故「戰於野」。 — o yin, quando cresce sem parar, cerca o lugar do yang, que não aguenta: por isso a luta no campo.

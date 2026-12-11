@@ -23,6 +23,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 29下-32下; [[Jicheng III]] p.133-134 do PDF): o discípulo 吳孟 pergunta pela linha. Resposta: o governante é o pai e a mãe do povo e o povo é o seu filho; quando ele dá uma ordem, o povo responde até a morte: 亓子和之. Os cargos e salários estão nas mãos do governante, e ele não os dá à toa.
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷12): 靡，共也, "partilhar"; o 震 é cantar, o 離 a garça; o 坎 é a sombra e a noite: "a garça conhece a meia-noite" (canta à meia-noite); o 離 é a taça (爵), "a taça é a posição".
-* [[Jingdian Shiwen]]: 靡 é 散, "espalhar" (assim **干寶**); o 韓詩: 共, "partilhar" (assim **孟喜**); **陸績** escreve 䌕, **京房** 劘. 好: **孟喜**: 好 é 小, "pequeno".
-* **王弼** ([[Zhouyi Zhengyi]]): embaixo de dois yin, mas no meio, "segue a sua verdade": "a sinceridade ao extremo, mesmo no escuro, recebe resposta"; não guarda o poder para si: daí o 我有好爵，吾與爾靡之.
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): 靡，共也。震為鳴；訟離為鶴，坎為陰夜，鶴知夜半。……離為爵，爵，位也。 — 靡 é "partilhar"; o 震 é cantar, o 離 a garça; o 坎 é a sombra e a noite: "a garça conhece a meia-noite" (canta à meia-noite); o 離 é a taça (爵), "a taça é a posição".
+* [[Jingdian Shiwen]]: 好爵〈如字王肅呼報反孟云好小也〉爾靡〈本又作縻同亡池反散也干同徐又武𭔃反又亡彼反韓詩云共也孟同埤蒼作縻云散也陸作䌕京作劘〉 — 靡 é 散, "espalhar" (assim **干寶**); o 韓詩: 共, "partilhar" (assim **孟喜**); **陸績** escreve 䌕, **京房** 劘. 好: **孟喜**: 好 é 小, "pequeno".
+* **王弼** ([[Zhouyi Zhengyi]]): 處內而居重陰之下，而履不失中，不徇於外，任其真者也。立誠篤至，雖在闇昧，物亦應焉……不私權利，唯德是與，誠之至也 — embaixo de dois yin, mas no meio, "segue a sua verdade": "a sinceridade ao extremo, mesmo no escuro, recebe resposta"; não guarda o poder para si: daí o 我有好爵，吾與爾靡之.

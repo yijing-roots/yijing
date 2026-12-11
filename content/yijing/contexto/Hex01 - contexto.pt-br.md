@@ -22,5 +22,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 1上-1下; [[Jicheng III]] p.90 do PDF) e (col. 28上-28下, p.102-103): seis traços firmes sem nenhum flexível são "o grande yang", o sentido do céu; a virtude máxima de 鍵 é "firme e capaz de ceder" (剛而能讓).
 
 ## Comentários antigos
-* **子夏傳** (via [[Zhouyi Jijie]], 卷1): 元，始也。亨，通也。利，和也。貞，正也: 元 é "começo", 亨 "passar, comunicar", 利 "harmonia", 貞 "retidão". É a leitura das "quatro virtudes" (四德) que toda a tradição seguiu.
-* **孔穎達** ([[Zhouyi Zhengyi]]): o hexagrama se chama 乾 e não 天 ("céu") porque 天 é o nome do corpo e 乾 o do seu agir: o 說卦 diz 乾，健也, "vigor".
+* **子夏傳** (via [[Zhouyi Jijie]], 卷1): 元，始也。亨，通也。利，和也。貞，正也。……是以君子法乾而行四德 — 元 é "começo", 亨 "passar, comunicar", 利 "harmonia", 貞 "retidão". É a leitura das "quatro virtudes" (四德) que toda a tradição seguiu.
+* **孔穎達** ([[Zhouyi Zhengyi]]): 故《說卦》云：「乾，健也」。言天之體，以健為用。……欲使人法天之用，不法天之體，故名「乾」，不名天也。 — o hexagrama se chama 乾 e não 天 ("céu") porque 天 é o nome do corpo e 乾 o do seu agir: o 說卦 diz 乾，健也, "vigor".

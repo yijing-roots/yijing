@@ -9,6 +9,6 @@ title: Hex41L1 - contexto
     * 以峙其粻，式遄其行 ([[Shijing]], 大雅 崧高): "juntam as provisões, para apressar a viagem".
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷8): o texto dele tem 祀, "sacrifício" (e diz que "antes se escrevia 巳"); 遄，速, "depressa"; 酌，取也, "tomar (medindo)".
-* **王弼** ([[Zhouyi Zhengyi]]): lê 已事遄往 como "acabado o trabalho, ir depressa": não ousa descansar; 遄，速也.
-* **荀爽** (via [[Jingdian Shiwen]]): escreve 顓 por 遄.
+* **虞翻** (via [[Zhouyi Jijie]], 卷8): 祀，祭祀。坤為事，謂二也。遄，速。酌，取也。……祀，舊作巳也。 — o texto dele tem 祀, "sacrifício" (e diz que "antes se escrevia 巳"); 遄，速, "depressa"; 酌，取也, "tomar (medindo)".
+* **王弼** ([[Zhouyi Zhengyi]]): 處損之始，則不可以盈，事已則往，不敢宴安，乃獲「無咎」也。……遄，速也。 — lê 已事遄往 como "acabado o trabalho, ir depressa": não ousa descansar; 遄，速也.
+* **荀爽** (via [[Jingdian Shiwen]]): 遄〈市專反速也荀作顓〉 — escreve 顓 por 遄.

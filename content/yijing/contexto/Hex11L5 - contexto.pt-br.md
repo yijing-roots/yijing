@@ -15,9 +15,9 @@ title: Hex11L5 - contexto
 * [[Zuozhuan]], 哀公 9 (486 AEC): 陽虎 obtém 泰之需, e a resposta fala de 帝乙之元子, 歸妹 e 祉, as palavras desta linha (ver [[Citações antigas do Zhouyi]]).
 
 ## Comentários antigos
-* **九家易** (via [[Zhouyi Jijie]], 卷4): 婦人謂嫁曰歸, "a mulher chama o casar-se de 歸 (voltar)"; a linha 5 é a irmã do soberano, casada com a linha 2.
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 帝乙，紂父, "帝乙 é o pai de 紂"; 祉，福也, "bênção"; 離 é a barriga grande: "a irmã casa e engravida".
-* **王弼** ([[Zhouyi Zhengyi]]): também 婦人謂嫁曰歸: a mulher em lugar nobre se rebaixa para responder à linha 2, sem faltar ao rito.
+* **九家易** (via [[Zhouyi Jijie]], 卷4): 五者，帝位，震象稱乙，是為帝乙。六五以陰處尊位，帝者之姊妹。……五應於二，當下嫁二。婦人謂嫁曰歸。 — "a mulher chama o casar-se de 歸 (voltar)"; a linha 5 é a irmã do soberano, casada com a linha 2.
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 帝乙，紂父。歸嫁也。震為兄，兌妹，故嫁妹。祉，福也。謂五變體離，離為大腹，則妹嫁而孕 — "帝乙 é o pai de 紂"; 祉，福也, "bênção"; 離 é a barriga grande: "a irmã casa e engravida".
+* **王弼** ([[Zhouyi Zhengyi]]): 婦人謂嫁曰「歸」。……女處尊位，履中居順，降身應二，感以相與，用中行願，不失其禮。 — também 婦人謂嫁曰歸: a mulher em lugar nobre se rebaixa para responder à linha 2, sem faltar ao rito.
 
 ## História e costumes
 * Um osso oracular de Zhou, achado ao pé do monte 岐, registra um rito no templo de 帝乙 (彝文武帝乙宗) ([[Origin and Early Development of the Zhou Changes]], p.98).

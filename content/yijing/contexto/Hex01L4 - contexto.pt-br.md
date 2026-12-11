@@ -20,5 +20,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 32下-33上; [[Jicheng III]] p.105 do PDF): quem não mergulha não salta; cita 或鑵在淵，无咎, e Confúcio acrescenta: "saltar sempre é perigoso" (恆鑵則凶).
 
 ## Comentários antigos
-* **干寶** (via [[Zhouyi Jijie]], 卷1): 躍者，暫起之言, "saltar é erguer-se por um instante": já não está na terra e ainda não voa no céu; o 淵 ("abismo") é a linha 1, de onde o dragão sobe; 或 é dúvida. Para ele, 武王 que avança até 孟津 e recua.
-* [[Jingdian Shiwen]]: o 廣雅 explica 躍 como 上, "subir".
+* **干寶** (via [[Zhouyi Jijie]], 卷1): 躍者，暫起之言，既不安於地，而未能飛於天也。四，以初為應。淵，謂初九甲子，龍之所由升也。或之者，疑之也。此武王舉兵孟津，觀釁而退之爻也。 — "saltar é erguer-se por um instante": já não está na terra e ainda não voa no céu; o 淵 ("abismo") é a linha 1, de onde o dragão sobe; 或 é dúvida. Para ele, 武王 que avança até 孟津 e recua.
+* [[Jingdian Shiwen]]: 或躍〈羊灼反廣雅云上也上音時掌反〉 — o 廣雅 explica 躍 como 上, "subir".
