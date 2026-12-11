@@ -3338,3 +3338,34 @@ a: {之子于苗，選徒嚻嚻 @詩 小雅 車攻}: "o senhor vai à caça; esc
 
 ## 辨
 b: {周子有兄而無慧，不能辨菽麥，故不可立 @左 成公 18}: "周子 tinha um irmão mais velho sem juízo, que não sabia distinguir (辨) o feijão do trigo; por isso não podia ser posto no trono".
+
+## 敗
+a: {大風有隧，貪人敗類 @詩 大雅 桑柔}: "o grande vento tem o seu caminho; o ganancioso arruína (敗) os seus iguais".
+b: {至于城濮，果戰，楚眾大敗 @國 晉語四}: "chegaram a 城濮, combateram de fato, e o exército de 楚 teve uma grande derrota (大敗)" (大敗, como no [[Hex24L6]]).
+
+## 衛
+a: {一二臣衛，敢執壤奠 @書 康王之誥}: os senhores ao novo rei: "nós, os poucos súditos que guardamos (衛) (as fronteiras), ousamos oferecer os produtos da terra".
+b: {碩人其頎，衣錦褧衣，齊侯之子，衛侯之妻 @詩 國風 碩人}: "a nobre senhora é alta, com o vestido de brocado e o manto; filha do senhor de 齊, esposa do senhor de 衛" (衛, o nome de um país).
+
+## 藉
+b: {然楚不克，君之羞也，敢藉君靈，以濟楚師 @左 宣公 12}: "se 楚 não vencer, será a vergonha do senhor; ousamos valer-nos (藉) da força espiritual do senhor para ajudar o exército de 楚".
+
+## 隆
+a: {旱既大甚，蘊隆蟲蟲 @詩 大雅 雲漢}: "a seca já é extrema; o calor se acumula e sobe (蘊隆), abrasador".
+b: {夫德，福之基也，無德而福隆，猶無基而厚墉也 @國 晉語六}: "a virtude é o alicerce da felicidade; sem virtude e com muita (隆) felicidade é como um muro grosso sem alicerce".
+
+## 貳
+a: {上帝臨女，無貳爾心 @詩 大雅 大明}: antes da batalha contra Shang: "o Senhor do Alto está sobre ti: não divida (貳) o teu coração".
+b: {夫太子，君之貳也 @國 晉語一}: "o herdeiro é o segundo (貳) do senhor".
+
+## 約
+a: {約之閣閣，椓之橐橐 @詩 小雅 斯干}: construindo os muros: "amarram (約) as tábuas, gak-gak; socam a terra, tok-tok".
+b: {君子博學於文，約之以禮 @論 雍也}: "o senhor estuda amplamente os escritos e se contém (約) pelo rito".
+
+## 寘
+a: {誕寘之隘巷，牛羊腓字之 @詩 大雅 生民}: o recém-nascido 后稷: "deixaram-no (寘) num beco estreito, e os bois e os carneiros o protegeram e alimentaram".
+b: {采采卷耳，不盈頃筐。嗟我懷人，寘彼周行 @詩 國風 卷耳}: "colho e colho a 卷耳, e não enche o cesto raso; ai, penso em alguém, e o deixo (寘) na estrada de Zhou".
+
+## 錯
+a: {它山之石，可以為錯 @詩 小雅 鶴鳴}: "a pedra de outro monte pode servir de pedra de amolar (錯)"; {獻醻交錯 @詩 小雅 楚茨}: no banquete do sacrifício, "as taças oferecidas e devolvidas se cruzam (交錯)".
+b: {擧直錯諸枉，則民服 @論 爲政}: "erga os retos e ponha-os (錯) sobre os tortos, e o povo se submeterá".

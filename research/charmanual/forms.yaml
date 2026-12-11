@@ -759,3 +759,11 @@
 拘: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['150_6_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['240_1_0', 'Zhou do Oeste médio, c. 950-850 AEC']], hanjian: [['55_7_0', '張家山, túmulo de c. 186 AEC']]}}
 徒: {jiaguwen: [0], jinwen: [2], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['111_5_3', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['169_1_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['150_1_0', '包山, túmulo de c. 316 AEC']], qinjian: [['39_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
 辨: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [0], zt: {jinwen: [['494_3_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], qinjian: [['123_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
+敗: {jiaguwen: [0], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['216_6_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['308_5_0', '包山, túmulo de c. 316 AEC']], qinjian: [['92_5_1', '睡虎地, túmulo de c. 217 AEC']]}}
+衛: {jiaguwen: [0], jinwen: [2, 12], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['222_1_2', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['193_0_0', '新蔡葛陵, túmulo de c. 340 AEC']], qinjian: [['53_0_0', '睡虎地, túmulo de c. 217 AEC']]}}
+藉: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {耤: {jiaguwen: [1], jinwen: [5], chuwenzi: [], qinwenzi: [0]}}, zt: {hanjian: [['12_0_0', '張家山, túmulo de c. 186 AEC']]}}
+隆: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['165_4_0', '張家山, túmulo de c. 186 AEC']]}}
+貳: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [0], zt: {jinwen: [['806_2_0', 'Zhou do Oeste médio, c. 950-850 AEC']], qinjian: [['185_7_0', '睡虎地, túmulo de c. 217 AEC']]}}
+約: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0], zt: {chujian: [['1081_8_0', '上博, c. 300 AEC']], qinjian: [['365_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+寘: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['724_2_0', '唐代石刻篆文, dinastia Tang']]}}
+錯: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['392_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
