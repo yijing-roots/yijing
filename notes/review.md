@@ -416,3 +416,209 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * Written "de memória" (to check): 已 the word written 巳 before a separate 已; 欲 容/猷/欲 close in sound in Old Chinese; 曷 the bronzes writing the word with 害; 作 the readings of 乍 (a seam; a digging tool); 意 the reading "to suppose, count on" for 意/億 in Hex51; 必 the modern reading of the oracle-bone form as 柲, a weapon handle; 靡 the modern reading of 縻 as "to tie oneself to"; 知 "speech as quick as an arrow".
     * Doubtful details: 謂 the only bronze (少虡劍) is hard to read; 彼 the two bronzes seem to have no 彳 (our observation on the Xiaoxuetang images); 意 the bronze forms are 𠶷 (no 心), filed under 意 by the Xiaoxuetang; 時 商承祚 cites an oracle-bone form that our sources do not show; 亦 the IDS ⿻大八 is approximate; 使 Mawangdui 使 for 變 is left unexplained.
     * (interpretação nossa) on the pages: 已 stopping fits 大畜; 欲 猷 and 容 also make sense; 然 the only 然 (with fire in its drawing) is in 離, the fire hexagram; 茲 for 災 only a sound loan; 故 Shanghai 古 is the old writing; 曷 Mawangdui one word for 害/曷; 使 the scribes still exchanging 使/事/史; 作 虞翻's ploughing near a digging-tool 乍; 依 Mawangdui 家 also makes sense, the garment as support; 亦 the two marks as "also"; 意 one word in Hex51L2 and L5; 時 the walking foot on the sun; 雖 Mawangdui 唯 as "only"; 吾 two voices 我/吾 in Hex61L2; 與 four hands lifting the cup; 靡 羸 near 縻 ("to tie"); 及 及/過 in 小過; 必 holding the handle; 彼 皮 as "the skin" in a hunt; 謂 Shanghai writes by the sound part (胃, 皮); 知 saying right; 惟 three writings of one particle; 再 the 多方 counting (至于再，至于三); 戰 "to tremble" (the 爾雅 sense) as a possible reading of 龍戰; 驚 Mawangdui 敬 as "attentive", with 鄭玄's 警戒.
+* Photo checks of the "Mawangdui/Xangai escreve X" statements for Hex01–Hex32 (ws/photos10, 2026-12-11). The statements were collected with a script from the character and usage pages (234 statements on 171 lines); those already checked in photos6–9 were left out, and the characters that have a usage page with a crop count as checked. Mawangdui on the 2009 Hunan Museum photo (column found with the Jicheng column markers, then counted from the line labels; the older photo of [[Zhang Zhenglang]] and the Jicheng I colour plates where the museum photo is torn), Shanghai on the colour strips (pieces from the right, counted from the line labels). Hex33–64 are done by another branch.
+    * **Corrected (goes against Jicheng; to review):** Mawangdui writes **亙** (two horizontals with 月/舟 between, no 忄), not 恆, in Hex05L1 (22上), Hex16L5 (34下, also on Zhang's photo) and Hex32 (name and judgement, L1, L3 on 43上; L5, L6 on 43下). Jicheng prints 恆 everywhere without a note. Our mw values now have [[亙-mw]] (new usage page with four museum crops); the 恆, 死, 𠄨-sh and 夐-mw pages were updated. Hex42L6 (立心勿恆, 93上) was not settled (the other half of the sweep).
+    * **Corrected:** the 㥁 page said that 㥁 is the Chu form of 恆 (heart + the moon between two lines). It is 直 over 心, the old 德 (Unicode ⿱⿺𠃊⿱十罒心; the 小學堂 files 惪 forms under it), and on strip 28 it stands for the 德 of 不恆其德 / 恆其德. The page was rewritten (title, description, composition, forms, interpretation); the transcription itself (丌㥁) was right. The same page also said that the name of Hex32 is lost in Xangai: it survives on strip 28 (𠄨, then the black mark).
+    * **Flag (not changed):** in Hex22L4 (17下, 白馬) and Hex28L1 (68上, 白茅) the silk 白 is a box with one inner stroke and nothing on top, the same shape as 日, on both photos. Kept 白 (the sense needs it, and Jicheng prints 白); whether the Mawangdui scribe writes 白 like this elsewhere was not checked.
+    * **Flag (not changed):** Hex08L1 沱 (torn on both photos; on the compressed Jicheng I plate the character after 或 looks more like a second 或). Hex11L3 根: only a scrap survives. Hex02L4: our value is …, but Jicheng prints 无咎无譽 without brackets; nothing is visible on the museum photo. Hex04L3: on both photos 六三 is followed by a broken character like 夫 and then 不有躳; 勿用取 is not visible, though Jicheng prints it without brackets (perhaps a remounting of the silk).
+    * Table (result "confirmed" = the photo shows what the page says; "fits" = partly lost or worn, but what survives agrees; "lost" = the place is torn):
+
+| Line | Ms | Place | Statement | Result |
+|---|---|---|---|---|
+| Hex01 | Mawangdui | 1上 | 享 (鍵元享利貞) | confirmed (亠 口 子) |
+| Hex01L1 | Mawangdui | 1上 | 濅龍 | confirmed (氵 + roof over 帚/又) |
+| Hex01L3 | Mawangdui | 1上 | 終日鍵＝夕沂 | confirmed (鍵 with ＝; 沂: 氵 + 斤, fits) |
+| Hex01L4 | Mawangdui | 1下 | 在淵 | confirmed |
+| Hex01L5 | Mawangdui | 1下 | 𫅪蠪 | confirmed (龍 over 虫) |
+| Hex01L6 | Mawangdui | 1下 | 尚九抗龍 | confirmed (扌 + 亢) |
+| Hex02 | Mawangdui | 44上 | 東北亡朋, 安貞, 得朋 (朋 only here) | confirmed |
+| Hex02L1 | Mawangdui | 44下 | 禮霜 | confirmed (示 + 豊) |
+| Hex02L2 | Mawangdui | 44下 | 直方大 | confirmed |
+| Hex02L3 | Mawangdui | 44下 | 无�有終 (成 lost; 終) | confirmed the gap (one character's space, torn); 終: only the right part (冬) and a stroke of the left survive: fits |
+| Hex02L5 | Mawangdui | 45上 | 黃常 | partly lost: the top of 45上 is torn on both photos; on the plate of Jicheng I a narrow scrap shows 五, a sliver of the next character (黃, not legible) and the 冂 of 常; fits, not legible |
+| Hex03 | Mawangdui | 27上 | 利律矦 | confirmed (彳 + 聿) |
+| Hex03L1 | Mawangdui | 27上 | 半遠, 利建矦 | confirmed (建: 廴 + 聿) |
+| Hex03L2 | Mawangdui | 27上/27下 | 屯如壇如乘馬煩如非寇閩厚�子 | confirmed: 壇 (土 + 亶), 乘, 煩 (only its top at the foot of 27上), 非寇閩厚 (27下), the 女 torn |
+| Hex03L3 | Mawangdui | 27下 | 唯人于林中, 往𡜓 | confirmed (人, not 入; 林 clear) |
+| Hex03L4 | Mawangdui | 28上 | 乘馬�如求閩厚 | confirmed (the third character torn) |
+| Hex03L5 | Mawangdui | 28上 | 屯亓膏 | confirmed |
+| Hex03L6 | Mawangdui | 28上/28下 | 乘馬煩如汲血連如 | confirmed (煩: 火 + 頁; 汲: 氵 + 及; 連: 辶 + 車, no 氵) |
+| Hex04 | Mawangdui | 15上 | 初筮吉再參𢷺＝即不吉 | confirmed (參, 𢷺 with ＝, 即) |
+| Hex04 | Mawangdui | 15上 | (亯 page: the statement is about the 繆和 quoting Hex04/Hex15, not the Zhouyi silk; the judgement's 亨 is torn on the silk) | not a manuscript claim |
+| Hex04L1 | Mawangdui | 15上 | 廢蒙; 巳往閵 | 廢 confirmed (广 + 發); 巳往 and the top of 閵 only on Zhang's photo (the museum silk is worn there): 巳 fits |
+| Hex04L2 | Mawangdui | 15下 | 枹蒙吉入婦吉 | confirmed (木 + 包; 入) |
+| Hex04L3 | Xangai | strip 1 (p.17) | 見金夫不又躳亡卣𥝢 | confirmed (金; 躳; 卣) |
+| Hex04L4 | Xangai | strip 1 | 困尨吝 | confirmed |
+| Hex04L5 | Xangai | strip 1 | 僮尨吉 | confirmed (僮 worn but fits) |
+| Hex04L6 | Xangai | strip 1 | 毄尨不𥝢為寇𥝢迎寇 | confirmed (𥝢 with 勿; 迎: 辶 + 卬) |
+| Hex05 | Mawangdui | 22上 | 襦有復光亨 | confirmed (光 fits: 小 over 儿) |
+| Hex05 | Xangai | strip 2 (p.18) | ⿹勹子 [red mark] 又孚 | 孚 confirmed (爫 over 子) |
+| Hex05L1 | Mawangdui | 22上 | 利用亙无咎 | **亙, not 恆**: corrected |
+| Hex05L2 | Mawangdui | 22上 | 少有言冬吉 | 冬 confirmed (no 糸); 吉 only two top strokes |
+| Hex05L3 | Mawangdui | 22下 | 襦于沂致寇至 | 于沂致寇至 confirmed (沂: 氵 + 斤); the top of 22下 is torn on both photos: 襦 only on the plate of Jicheng I (its lower part), 三 (bottom of 22上) not seen on any photo |
+| Hex05L6 | Mawangdui | 22下 | 尚六人于穴有不楚客三人來敬之終吉 | confirmed (人, not 入; 終 with 糸) |
+| Hex06 | Mawangdui | 5上 | 洫寧哀吉冬兇 | 冬兇 confirmed (哀 has its usage page) |
+| Hex06L1 | Mawangdui | 5上 | 不永所事少有言冬吉 | confirmed |
+| Hex06L1 | Xangai | strip 4 (p.20) | 不出迎事 | 出 and 迎 clear; 不 on a broken piece, fits |
+| Hex06L2 | Mawangdui | 5上/5下 | 歸而逋亓邑人三百戶无省 | confirmed (而) |
+| Hex06L2 | Xangai | strips 4-5 (pp.20-21) | 不克訟䢜肤丌邑人晶四戶 | confirmed (䢜: 辶 + 帚; 晶 at the foot of strip 4, two loops and a circle, the same shape as the 晶 of L6 on strip 6) |
+| Hex06L3 | Mawangdui | 5下 | 无成 | confirmed |
+| Hex06L3 | Xangai | strip 5 (p.21) | 六晶飤舊悳…或從王事亡成 | confirmed |
+| Hex06L4 | Mawangdui | 5下 | 復即命俞安貞吉 | confirmed |
+| Hex06L4 | Xangai | strip 5 | 即令愈安貞吉 | confirmed |
+| Hex06L6 | Mawangdui | 6上 | 或賜之般帶終朝三搋之 | confirmed (賜: 貝 + 易; 般: 舟 + 殳, no 革) |
+| Hex06L6 | Xangai | strips 5-6 (pp.21-22) | 上九或賜… 冬朝晶𪊬之 | confirmed (賜: 貝 + 易; 晶) |
+| Hex07 | Xangai | strip 7 (p.23) | 帀 [red mark] 貞丈人吉 | confirmed |
+| Hex07L1 | Mawangdui | 50上 | 師出以律不臧兇 | 不臧 and 律 confirmed; 出以 torn on both museum and Zhang's photo (only the foot of 以), the plate of Jicheng I shows scraps of both: fits, kept |
+| Hex07L1 | Xangai | strip 7 | 初六帀出以聿不𪺞凶 | confirmed (以: the loop with a small 人, not the bare 㠯; 聿 with no 彳) |
+| Hex07L2 | Mawangdui | 50上 | 王三湯命 | confirmed (氵 + 昜) |
+| Hex07L2 | Xangai | strip 7 | 九二才帀𫲹吉亡咎王晶賜命 | confirmed (晶: three circles; 賜: 貝 + 易) |
+| Hex07L3 | Mawangdui | 50上 | 師或與𫵖兇 | confirmed (與, no 車) |
+| Hex07L3 | Xangai | strip 7 | 六晶帀或𪴿⿰歹𫵖凶 | confirmed |
+| Hex07L4 | Mawangdui | 50下 | 師左次 | confirmed |
+| Hex07L4 | Xangai | strip 7 | 六四帀左⿱宀朿 | confirmed |
+| Hex07L5 | Mawangdui | 50下 | 弟子輿𫵖 | confirmed (輿, with 車) |
+| Hex07L5 | Xangai | strip 8 (p.24) | 六五畋又⿱今凶𥝢𡠦言亡咎長子𰳭帀 | confirmed (畋: 田 + 攴) |
+| Hex07L6 | Mawangdui | 50下 | 大人君有命啟國𢪻家 | confirmed |
+| Hex07L6 | Xangai | strip 8 | 上六大君子又命啓邦丞⿱⺈豕小人＝ | confirmed (邦: 丰 with 邑; 丞 fits; the pig with ⺈, no roof) |
+| Hex08 | Mawangdui | 23上 | 原筮元永貞无咎不寧方來後夫兇 | confirmed |
+| Hex08 | Xangai | strip 9 (p.25) | 比 备箁元羕貞吉亡咎不⿱穴𬐘方逨𨒥夫凶 | confirmed (羕: 羊 over 永; 逨 and 𨒥 with 辶) |
+| Hex08L1 | Mawangdui | 23上 | 有復盈缶冬來或沱吉 | 缶 冬 來 confirmed; below 來 the column is torn on both photos (museum and Zhang's). The plate of Jicheng I has a scrap there with 或, a character, 吉 六 二: on that (heavily compressed) plate the character after 或 looks more like a second 或 (a box and a 戈-like stroke) than 沱. Unclear; kept 沱 (Jicheng); to look at on a better photo |
+| Hex08L1 | Xangai | strip 9 | 又孚⿰氵夃缶冬逨又它吉 | confirmed (它) |
+| Hex08L3 | Mawangdui | 23下 | 比之非人 | confirmed |
+| Hex08L5 | Mawangdui | 23下 | 王用三驅失前禽 | confirmed |
+| Hex08L5 | Xangai | strip 10 (p.26) | 九五顯比王晶驅𰻔前⿱今凶邑人不戒吉 | confirmed (晶; 𰻔 with 辶) |
+| Hex08L6 | Mawangdui | 23下 | 比无首兇 | confirmed |
+| Hex09L3 | Mawangdui | 84上 | 車說緮 | confirmed (車, not 輿) |
+| Hex09L4 | Mawangdui | 84下 | 血去湯�无咎 | 湯 confirmed (氵 + 昜, partly worn); 出 torn, as transcribed |
+| Hex09L5 | Mawangdui | 84下 | 有復䜌如 | confirmed (糸 言 糸 in one short row, no 手 below) |
+| Hex09L6 | Mawangdui | 84下 | 既雨既處…月幾朢 | confirmed (朢: 臣, 月 and 王) |
+| Hex10 | Mawangdui | 4上 | 禮虎尾 (name) | confirmed on Zhang's photo (示 + 豊); illegible on the museum photo (worn) |
+| Hex10L2 | Mawangdui | 4上 | 九二禮道亶＝幽人貞吉 | confirmed (亶 with ＝) |
+| Hex10L3 | Mawangdui | 4上/4下 | 跛能利禮虎尾真人兇武人迵于大君 | confirmed (利; 迵) |
+| Hex10L4 | Mawangdui | 4下 | 禮虎尾朔＝終吉 | confirmed (朔 with ＝; 終 with 糸) |
+| Hex10L5 | Mawangdui | 4下 | 史禮 | confirmed |
+| Hex10L6 | Mawangdui | 4下 | 視禮 | confirmed |
+| Hex11L1 | Mawangdui | 46上 | 以亓胃 | confirmed (田 over 月, no 艹) |
+| Hex11L2 | Mawangdui | 46上 | 九二枹妄用馮河 | confirmed (枹: 木 + 包; 妄: 亡 over 女) |
+| Hex11L3 | Mawangdui | 46下 | 不復根… | 根: only a small scrap of its top right survives on both photos; not legible |
+| Hex11L5 | Mawangdui | 47上 | 帝乙歸妹以齒 | 47上 is torn down the middle on the museum photo: only the left edges of 乙 歸 妹 以 齒 survive; fits, not legible (帝 not seen) |
+| Hex11L6 | Mawangdui | 47上 | 尚六城復于湟 | only the left edges survive (a 土-like left part where 城 should be); fits, not legible (湟: see ws/photos9) |
+| Hex12 | Mawangdui | 2上 | 婦之非人 | confirmed on Zhang's photo (the museum silk is worn there: only the left of 非) |
+| Hex12L2 | Mawangdui | 2上 | 大人不亨 | confirmed |
+| Hex12L5 | Mawangdui | 2下 | 九五休婦 | confirmed |
+| Hex12L6 | Mawangdui | 2下 | 頃婦先不後喜 | confirmed (不) |
+| Hex13L2 | Mawangdui | 7上 | 同人于宗閵 | confirmed |
+| Hex13L3 | Mawangdui | 7上 | 九三服容�莽登亓高� | 服 confirmed; 容: only its top (宀 with 八) survives, fits; the next character is a hole, as transcribed; 登 clear |
+| Hex13L4 | Mawangdui | 7下 | 庸弗克攻吉 | confirmed (庸, no 土) |
+| Hex13L5 | Mawangdui | 7下 | 同人先號桃後芺大師克相遇 | confirmed (no 而 between 桃 and 後; 遇 with 辶) |
+| Hex14L1 | Mawangdui | 70上 | 无交⿱夂禸非咎根則无咎 | confirmed (非; 根: 木 + 艮; 則: 貝 + 刂) |
+| Hex14L2 | Mawangdui | 70上 | 泰車以載 | confirmed |
+| Hex14L3 | Mawangdui | 70上/70下 | 公用芳于天子�人弗哀 | 芳 fits (艹 faint over 方); 弗哀 confirmed |
+| Hex14L5 | Xangai | strip 11 (p.27) | 六五氒孚洨女𭞈女吉 | confirmed (洨: 氵 + 交; 𭞈: 韋 over 心) |
+| Hex14L6 | Mawangdui | 70下 | 自天右之 | confirmed (又 + 口, no 示) |
+| Hex14L6 | Xangai | strip 11 | 上九自天右之吉亡不𥝢 [black mark] | confirmed (右: 又 + 口) |
+| Hex15 | Mawangdui | 48上 | …子有終 | confirmed (the start of the judgement is torn; Mawangdui's 亯 for Hex15 on the 亯 page is the 繆和's quotation, not this text) |
+| Hex15 | Xangai | strip 12 (p.28) | ⿸厂⿱兼土 [black mark] 卿君子又⿱冬心 | confirmed |
+| Hex15L1 | Xangai | strip 12 | 初六⿸厂⿱兼土君子甬涉大川吉 | confirmed (甬: 用 with the hook on top) |
+| Hex15L2 | Xangai | strip 12 | 六二鳴⿸厂⿱兼土 | confirmed |
+| Hex15L3 | Mawangdui | 48上 | 九三勞嗛君子有終吉 | confirmed (終 with 糸) |
+| Hex15L4 | Xangai | strip 12 | 亡不𥝢⿱艹貨⿸厂⿱兼土 | confirmed |
+| Hex15L5 | Xangai | strips 12-13 (pp.28-29) | 六五不⿱畐貝㠯丌⿱𥫗吝𥝢用𱟜伐 | confirmed (𥫗 over 吝) |
+| Hex15L6 | Xangai | strip 13 | 上六鳴⿸厂⿱兼土可用行帀征邦 [black mark] | confirmed (征: 彳 + 正) |
+| Hex16 | Mawangdui | 34上 | 餘利建矦行師 | confirmed (建: 廴 + 聿) |
+| Hex16 | Xangai | strip 14 (p.30) | ⿸余彡 [black mark] 𥝢建𥎦行帀 | confirmed |
+| Hex16L2 | Mawangdui | 34上 | 疥于石不終日 | confirmed (終 with 糸) |
+| Hex16L4 | Xangai | strip 14 | 九四猷⿸余彡大又⿱目又毋𩓎 | 毋 fits (the Chu 女-like form with the extra stroke) |
+| Hex16L5 | Mawangdui | 34下 | 貞疾恆不死 | 貞 confirmed; **the character read 恆 is 亙 on both photos (two horizontals with 月/舟 between, no 忄)**: see the correction below |
+| Hex16L6 | Mawangdui | 34下 | 冥餘成或諭无咎 | confirmed |
+| Hex16L6 | Xangai | strip 15 (p.31) | 上六杲⿸余彡成又愈亡咎 [black mark] | confirmed |
+| Hex17L1 | Xangai | strip 16 (p.32) | 出門交又工 | confirmed (交) |
+| Hex17L2 | Xangai | strip 16 | 六二係少子𰻔丈夫 | confirmed (𰻔 with 辶) |
+| Hex17L3 | Xangai | strip 16 | 六晶係丈夫𰻔少子 | confirmed |
+| Hex17L4 | Mawangdui | 66下 | 九四隋有獲貞凶有復在道巳眀何咎 | confirmed (獲: 犭 + 蒦; 巳; 眀: 目 + 月) |
+| Hex17L4 | Xangai | strip 17 (p.33) | 九四陸又⿱隹𠬪貞工又孚才道已明可咎 | confirmed (the bird over the hand; 已: a hook over a loop, the Chu 巳/已, not the bare loop of 㠯); 明: the left edge is worn, fits |
+| Hex17L5 | Mawangdui | 66下 | 九五復于嘉吉 | confirmed |
+| Hex17L5 | Xangai | strip 17 | 九五孚于嘉吉 | confirmed |
+| Hex17L6 | Xangai | strip 17 | 王用亯于西山 [black mark] | confirmed (亯) |
+| Hex18 | Mawangdui | 20上 | 先甲三日後甲三日 | confirmed (甲) |
+| Hex18 | Xangai | strip 18 (p.34) | 蛊 [black mark] 元卿𥝢涉大川选甲晶日𨒥甲晶日 | confirmed (选: 先 with 辶; 晶 for 三) |
+| Hex18L1 | Mawangdui | 20上 | 幹父之箇有子巧无咎厲終吉 | confirmed (終 with 糸, at the foot of the half-column) |
+| Hex18L1-L3 | Xangai | strip 18 | ⿰木𠦝父之蛊 (three times) | confirmed (木 + 𠦝, no flag) |
+| Hex18L4 | Mawangdui | 20下 | 往見閵 | confirmed |
+| Hex18L5 | Mawangdui | 20下 | 六五幹父之箇用輿 | confirmed (輿) |
+| Hex18L6 | Mawangdui | 20下 | 不事王矦高尚亓德兇 | confirmed (德) |
+| Hex19L3 | Mawangdui | 49上 | 六三甘林无攸利既憂 | confirmed (甘 at the foot of chunk 3, worn but the box with the inner stroke is clear; 既) |
+| Hex19L5 | Mawangdui | 49下 | (宜 lost) | confirmed lost: the silk after 大 is torn |
+| Hex19L6 | Mawangdui | 49下 | …敦林吉无咎 | confirmed (敦, top of the surviving piece) |
+| Hex20 | Mawangdui | 85上 | 觀盥而不尊 | confirmed (而) |
+| Hex20L1 | Mawangdui | 85上 | 君子閵 | confirmed |
+| Hex20L3 | Mawangdui | 85上 | 觀我生進退 | confirmed (退, worn) |
+| Hex20L4 | Mawangdui | 85下 | 觀國之光利用賓于王 | 賓 confirmed; 光 only its lower strokes survive (torn), fits |
+| Hex21L1 | Mawangdui | 79上 | 九句[校滅]止无咎 | 校滅 confirmed lost (torn); of 止 only the bottom strokes survive at the edge of the tear: fits, not legible |
+| Hex21L2 | Mawangdui | 79上 | 六二筮膚滅鼻 | confirmed (滅) |
+| Hex21L3 | Mawangdui | 79上 | 少閵 | confirmed |
+| Hex21L4 | Mawangdui | 79上/79下 | 九四筮乾胏得金矢根貞吉 | 矢 and 根 confirmed; 乾 and 胏 faint on a worn patch, fit |
+| Hex21L5 | Mawangdui | 79下 | 六五筮乾肉 | confirmed (乾) |
+| Hex21L6 | Mawangdui | 79下 | 尚九荷校滅 | confirmed (荷 with 艸) |
+| Hex22L1 | Mawangdui | 17上 | 舍車而徒 | confirmed (而) |
+| Hex22L4 | Mawangdui | 17下 | 茹白馬榦茹非寇閩詬 | 閩, 詬, 非 confirmed; **白 is drawn as a box with one inner stroke and no tick on top, the same shape as 日** (museum photo and Zhang's photo). The 白 of Hex28L1 (68上, 籍用白茅) has the same shape. Kept 白: flagged |
+| Hex22L5 | Mawangdui | 17下 | 白戔＝閵終 | 閵 confirmed |
+| Hex22L6 | Mawangdui | 17下 | (白 lost) | confirmed lost: nothing after 終 survives on this column |
+| Hex23L5 | Mawangdui | 12下 | 六五貫魚食宮人龍 | confirmed (食, 宮; 龍 has its own page) |
+| Hex23L6 | Mawangdui | 12下 | 尚九石果不食君子得車小人剶蘆 | confirmed (石, 車) |
+| Hex24 | Mawangdui | 53上 | 出入无疾堋來无咎 | confirmed (入; 堋 with 土) |
+| Hex24L1 | Mawangdui | 53上 | 初九不遠復无提悔 | confirmed (提 with 扌) |
+| Hex24L4 | Xangai | strip 19 (p.35) | (line lost) | confirmed: the strip fragment begins in line 5 |
+| Hex24L5 | Xangai | strip 19 | …𦎫⿺辶复亡𢘓 | 𦎫 fits (top of the fragment, a little worn); ⿺辶复 confirmed |
+| Hex24L6 | Mawangdui | 53下 | 尚六迷復兇有茲省 | confirmed (茲, 省; 哀 has its own page) |
+| Hex25 | Mawangdui | 8上 | 非正有省 | confirmed (非) |
+| Hex25 | Xangai | strip 20 (p.36) | …又卣𨓏 | confirmed (卣) |
+| Hex25L3 | Mawangdui | 8下 | 邑人之茲 | confirmed (茲) |
+| Hex25L3 | Xangai | strip 21 (p.37) | 邑人之⿱才火 | fits (才 over 火) |
+| Hex25L6 | Xangai | strip 21 | 亡卣𥝢 [black mark] | 卣 fits (the strip is cracked across it) |
+| Hex26 | Xangai | strip 22 (p.38) | 大⿱竺土 … 不⿱⺈豕而飤吉 | confirmed (竺 over 土; 飤) |
+| Hex26L1 | Xangai | strip 22 | 又⿰石⿱萬土𥝢巳 | confirmed (with 土 under 萬) |
+| Hex26L2 | Mawangdui | 11上 | 九二車說緮 | confirmed (車) |
+| Hex26L2 | Xangai | strip 22 | 九二車敓复 | confirmed |
+| Hex26L3 | Mawangdui | 11上 | 利根貞曰闌車衛 | 根 confirmed; 車 on a worn patch, fits |
+| Hex26L3 | Xangai | strip 22 | 良馬由𥝢堇貞 | confirmed (由, 堇) |
+| Hex26L4 | Xangai | strip 22 | 六四僮牛之檡 | confirmed (僮 with 亻) |
+| Hex26L6 | Xangai | strip 23 (p.39) | 上九⿰力可天之… | confirmed (可 with 力) |
+| Hex27L1 | Mawangdui | 18上 | 初九舍而靈龜 / [觀]我朵頤 | 而 confirmed; the place of 觀 is torn (lost) |
+| Hex27L1 | Xangai | strip 24 (p.40) | 初九豫尒霝龜觀我𢼸頤凶 | confirmed (豫, 尒, 觀) |
+| Hex27L2 | Mawangdui | 18上 | 六二曰顛頤柫經 | confirmed (柫 with 木) |
+| Hex27L2 | Xangai | strip 24 | …于北洍征凶 | confirmed (征) |
+| Hex27L3 | Mawangdui | 18上/18下 | 六三柫頤貞凶 | confirmed (柫 at the torn top of 18下, the 木 clear) |
+| Hex27L3 | Xangai | strip 24 | 亡卣𥝢 | confirmed (卣) |
+| Hex27L4 | Xangai | strip 25 (p.41) | 丌猷攸＝亡咎 | confirmed (攸 with the ditto mark) |
+| Hex27L5 | Mawangdui | 18下 | (柫 lost) | confirmed lost: 18下 is torn after 无咎 of line 4 |
+| Hex27L5 | Xangai | strip 25 | 六五⿱弜⿱隹心經凥貞吉 | 凥 fits |
+| Hex28L1 | Mawangdui | 68上 | 初六籍用白茅 | same 日-like shape as Hex22L4 (see there) |
+| Hex28L3 | Mawangdui | 68下 | 九三棟橈兇 | confirmed (橈: 木 + 堯) |
+| Hex28L4 | Mawangdui | 68下 | 九四棟龔吉有它閵 | confirmed (它) |
+| Hex28L5 | Mawangdui | 68下 | 无咎无譽 | confirmed (譽) |
+| Hex28L6 | Mawangdui | 68下 | 尚九過涉滅釘兇 | confirmed (過, 滅, 釘) |
+| Hex29 | Mawangdui | 21上 | 習贛有復巂心 | 習: only its lower left survives at the tear, fits; 贛 confirmed |
+| Hex29L1 | Mawangdui | 21上 | 初六習贛人贛閻凶 | confirmed (習; 人, not 入) |
+| Hex29L2 | Mawangdui | 21上 | 九二贛有訦 | confirmed (訦) |
+| Hex29L3 | Mawangdui | 21上 | 來之贛＝噞且訦人于贛閻 | confirmed (噞, 且, 訦, 人) |
+| Hex29L4 | Mawangdui | 21下 | 用缶人葯 | confirmed (缶; 人) |
+| Hex29L5 | Mawangdui | 21下 | 九五贛不盈塭既平 | confirmed (塭, 既) |
+| Hex30L1 | Mawangdui | 69上 | 初九禮昔然 | confirmed (禮) |
+| Hex30L2 | Mawangdui | 69上 | 六二黃羅元吉 | confirmed (黃) |
+| Hex30L3 | Mawangdui | 69上 | 不鼓𭎘而歌即大絰之… | confirmed (而, 即; 鼔 and 𭎘 have their own pages) |
+| Hex30L3 | Mawangdui | 69下 | 大絰之䦈兇 | confirmed (長 with a small 左; 䦈 has its own page) |
+| Hex30L4 | Mawangdui | 69下 | 九四出如來如紛如 | confirmed (紛 with 糸) |
+| Hex30L5 | Mawangdui | 69下 | 戚䦈若 | confirmed |
+| Hex30L6 | Mawangdui | 69下 | 有嘉折首獾不載 | confirmed (獾: 犭 + 雚) |
+| Hex31L2 | Xangai | strip 26 (p.42) | 六二欽丌⿱癶月凶凥吉 | 凥 fits (top of the piece) |
+| Hex31L3 | Mawangdui | 61上 | 九三欽亓⿱肥足執亓遀閵 | 閵 confirmed (⿱肥足 has its own page) |
+| Hex31L3 | Xangai | strip 26 | 九晶欽丌⿱癶月𡠦丌陵吝 | confirmed (𡠦; 吝: 文 over 口) |
+| Hex31L4 | Mawangdui | 61下 | 童＝往來傰從壐思 | confirmed (傰 with 亻; 壐 with 土 underneath) |
+| Hex32 | Mawangdui | 43上/43下 | 亙 (name, J, L1, L3, L5, L6) | **亙, not 恆**: corrected (see above) |
+| Hex32 | Xangai | strip 28 (p.44) | 𠄨 [black mark] 卿𥝢貞亡咎 | confirmed: **the name survives** (the 㥁 page said it was lost; corrected) |
+| Hex32L3 | Xangai | strip 28 | 九晶不⿰糸𠄨丌㥁或丞丌⿰⿱夂心頁貞吝 | confirmed (㥁 is 直 over 心, the old 德, not a form of 恆: the 㥁 page was rewritten; 丞; 吝) |
+| Hex32L4 | Xangai | strip 28 | 九四畋亡⿱今凶 | confirmed (畋) |
+| Hex32L5 | Xangai | strip 28 | 六五⿰糸𠄨丌㥁 | confirmed |
+| Hex32L6 | Xangai | strip 29 (p.45) | 上六㪫𠄨貞凶 [mark] | confirmed |
