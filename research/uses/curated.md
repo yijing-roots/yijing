@@ -2531,3 +2531,19 @@ b: {亂臣十人 @論 泰伯}: "tenho dez ministros que põem em ordem" (o rei �
 
 ## 覿
 b: {大夫宗婦覿，用幣 @左 莊公}: "os grandes oficiais e as mulheres do clã se apresentaram (à duquesa), com presentes de seda"; {龍不我覿也 @左 昭公 19}: "os dragões não vêm me ver" (子產, quando dragões brigaram no rio).
+
+## 變
+a: {乃變亂先王之正刑 @書 無逸}: "e então mudam e desarrumam as leis justas dos reis antigos".
+b: {迅雷，風烈，必變 @論 鄉黨}: "com trovão repentino ou vento forte, (孔子) sempre mudava (de semblante)"; {公懼，變色 @左 僖公 3}: "o duque teve medo e mudou de cor".
+
+## 汔
+a: {民亦勞止，汔可小康 @詩 大雅 民勞}: "o povo está cansado: que possa, quase, ter um pouco de sossego".
+c: {老弱凍餒，夭膌壯狡，汔盡窮屈 @呂 卷十三}: "os velhos e os fracos com frio e fome, os fortes magros e mortos antes do tempo, tudo esgotado e sem saída".
+
+## 衎
+a: {君子有酒，嘉賓式燕以衎 @詩 小雅 南有嘉魚}: "o nobre tem vinho; os bons hóspedes se banqueteiam e se alegram"; {籥舞笙鼓，樂既和奏，烝衎烈祖 @詩 小雅 賓之初筵}: "danças com flautas, órgãos de boca e tambores, a música em harmonia: oferecemos e alegramos os ilustres antepassados".
+b: {奏鼓簡簡，衎我烈祖 @詩 商頌 那}: "tocam-se os tambores, bum, bum: alegramos os nossos ilustres antepassados".
+
+## 瑣
+a: {瑣瑣姻亞，則無膴仕 @詩 小雅 節南山}: "aos parentes por casamento, gente miúda, não dês os postos gordos".
+b: {瑣兮尾兮，流離之子 @詩 國風 旄丘}: "pequenos, tão pequenos, filhos perdidos e errantes".
