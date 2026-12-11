@@ -3673,6 +3673,64 @@ b: {三十九年，戰于千畝，王師敗績于姜氏之戎 @國 周語上}: "
 a: {徐方繹騷，震驚徐方。如雷如霆，徐方震驚 @詩 大雅 常武}: "a terra de 徐 se agita; (o rei) sacode e assusta (震驚) a terra de 徐; como o trovão, como o raio, 徐 se sacode e se assusta (震驚)" (o mesmo 震驚 do [[Hex51]]); {蕭蕭馬鳴，悠悠斾旌。徒御不驚 @詩 小雅 車攻}: "os cavalos relincham, as bandeiras ondulam; os homens a pé e os cocheiros não se espantam (不驚)".
 b: {金奏作於下。驚而走出 @左 成公 12}: "os sinos tocaram embaixo (da sala): (郤至) assustou-se (驚) e saiu correndo".
 
+## 卜
+a: {予得吉卜 @書 大誥}: o rei, antes da campanha contra os rebeldes de 殷: "eu obtive uma rachadura (卜) favorável"; {太保朝至于洛，卜宅 @書 召誥}: "o grande protetor chegou de manhã a 洛 e consultou a rachadura (卜) sobre o lugar da cidade".
+b: {擇建立卜筮人，乃命卜筮，曰雨，曰霽，曰圛，曰雺，曰克，曰貞，曰悔 @書 洪範}: "escolhe e nomeia os homens da tartaruga e dos talos (卜筮), e manda-os consultar: (as rachaduras) chamam-se chuva, céu limpo, …; (os talos) chamam-se 貞 e 悔"; {卜人曰：筮短龜長，不如從長 @左 僖公 4}: "o homem da tartaruga (卜人) disse: os talos são curtos, a tartaruga é longa: melhor seguir a longa".
+
+## 少
+a: {天降割于我家，不少延 @書 大誥}: "o Céu mandou a desgraça à nossa casa, sem a demorar nem um pouco (不少)".
+b: {其少也，周史有以周易見陳侯者 @左 莊公 22}: sobre 敬仲 de 陳: "quando ele era jovem (少), um historiador de Zhou foi ver o senhor de 陳 com o Zhouyi" (e o senhor mandou consultar os talos para o menino); {可以少安 @左 僖公 5}: "assim se pode ter um pouco (少) de paz".
+
+## 卿
+a: {百辟卿士，媚于天子 @詩 大雅 假樂}: "os cem senhores e os altos dignitários (卿士) servem com afeto o Filho do Céu".
+b: {汝則從、龜從、筮從、卿士從、庶民從，是之謂大同 @書 洪範}: "se tu concordas, a tartaruga concorda, os talos concordam, os altos dignitários (卿士) concordam e o povo concorda, a isso se chama a grande harmonia".
+
+## 愚
+a: {人亦有言，靡哲不愚 @詩 大雅 抑}: "como diz o povo: não há sábio que não seja também tolo (愚)".
+b: {其知可及也，其愚不可及也 @論 公冶長}: Confúcio sobre 甯武子: "a sua sabedoria pode ser igualada; a sua tolice (愚: fingir-se de simples nos tempos maus) não pode".
+
+## 者
+a: {彼譖人者，亦已大甚 @詩 小雅 巷伯}: "aquele que (者) calunia os outros passou de todos os limites"; {菁菁者莪，在彼中阿 @詩 小雅 菁菁者莪}: "a artemísia, que (者) cresce viçosa, no meio da encosta".
+
+## 忘
+a: {不愆不忘，率由舊章 @詩 大雅 假樂}: "sem errar e sem esquecer (不忘), segue as regras antigas"; {中心藏之，何日忘之 @詩 小雅 隰桑}: "guardo-o no fundo do coração: que dia o esquecerei (忘)?".
+
+## 才
+b: {如有周公之才之美，使驕且吝，其餘不足觀也已 @論 泰伯}: "mesmo quem tivesse os talentos (才) e as qualidades do duque de Zhou, se fosse orgulhoso e mesquinho, o resto não valeria a pena olhar"; {臣不才，無能益焉 @國 楚語上}: "eu não tenho talento (不才): não conseguiria melhorá-lo".
+
+## 猷
+a: {王若曰：猷大誥爾多邦越爾御事 @書 大誥}: o rei abre o discurso com 猷 ("ora, eis"): "anuncio-vos solenemente, ó estados e vós, encarregados dos negócios"; {君子有徽猷，小人與屬 @詩 小雅 角弓}: "se o senhor tem bons planos (徽猷), o povo pequeno o segue".
+b: {凡厥庶民，有猷有爲有守，汝則念之 @書 洪範}: "entre o povo, os que têm planos (猷), que agem e que se guardam: lembra-te deles".
+
+## 朔
+a: {十月之交，朔月辛卯 @詩 小雅 十月之交}: "na passagem do décimo mês, na lua nova (朔月), dia 辛卯" (o poema fala do eclipse do sol); {天子命我，城彼朔方 @詩 小雅 出車}: "o Filho do Céu mandou-me fortificar a terra do norte (朔方)".
+
+## 合
+a: {文王初載，天作之合 @詩 大雅 大明}: "nos primeiros anos do rei Wen, o Céu fez-lhe uma união (合)" (o casamento do rei); {妻子好合，如鼓瑟琴 @詩 小雅 常棣}: "a mulher e os filhos em boa união (好合), como a cítara e o alaúde tocando juntos".
+b: {一合諸侯 @國 周語中}: "reuniu (合) os senhores feudais uma vez".
+
+## 志
+a: {惟不役志于享 @書 洛誥}: sobre os que não vêm às oferendas: "não empregam a vontade (志) na oferenda (享)".
+b: {吾十有五而志于學 @論 爲政}: Confúcio: "aos quinze anos pus a vontade (志) no estudo".
+
+## 桃
+a: {投我以桃，報之以李 @詩 大雅 抑}: "deram-me um pêssego (桃), retribuí com uma ameixa".
+b: {桃之夭夭，灼灼其華 @詩 國風 桃夭}: num poema de casamento: "o pessegueiro (桃) viçoso, de flores brilhantes".
+
+## 昏
+a: {覯爾新昏，以慰我心 @詩 小雅 車舝}: "encontrar-te, minha nova esposa (新昏), consola o meu coração"; {彼昏不知，壹醉日富 @詩 小雅 小宛}: "aqueles obtusos (昏), que não sabem, a cada bebedeira ficam mais cheios de si".
+
+## 火
+a: {無若火始燄燄 @書 洛誥}: "não sejas como o fogo (火) que começa pequeno, faiscando" (que depois não se apaga).
+b: {離為火 @左 昭公 5}: na leitura de uma tirada do Zhouyi, "離 é o fogo (火)"; {鶉火中 @左 僖公 5}: "a (estrela) 鶉火 está no meio (do céu)", o fogo como nome de estrelas.
+
+## 走
+a: {駿奔走在廟 @詩 清廟}: "correm (奔走) depressa no templo"; {來朝走馬 @詩 緜}: "veio de manhã, correndo a cavalo (走馬)".
+b: {踰垣而走 @左 僖公 5}: "pulou o muro e fugiu correndo (走)".
+
+## 付
+a: {皇天既付中國民 @書 梓材}: "o Céu augusto já entregou (付) o povo do país do meio"; {付畀四方 @書 康王之誥}: "entregou (付) e deu as quatro direções".
+
 ## 根
 b: {絕其本根 @左 隱公 6}: "cortar a raiz (本根)" (das ervas daninhas, como faz o lavrador); {本根猶樹，枝葉益長 @國 晉語八}: "se a raiz (本根) ainda está plantada, os galhos e as folhas crescem mais".
 
