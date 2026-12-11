@@ -22,6 +22,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 22下-23上; [[Jicheng III]] p.101 do PDF): o 泣血 de 肫 é um dos "cinco textos" da falha do yin (quieto sem conseguir se mover). O 衷 escreve 泣血, como o texto recebido; o nosso mw tem 汲血.
 
 ## Comentários antigos
-* **九家易** (via [[Zhouyi Jijie]], 卷2): o trigrama 坎 é o sangue, o 離 escondido é o olho, o 艮 é a mão: "tapar os olhos e verter sangue, a imagem do choro".
-* [[Jingdian Shiwen]]: o 說文 diz que 漣 é "lágrimas caindo".
-* **王弼** ([[Zhouyi Zhengyi]]): no extremo do perigo, sem par embaixo e sem para onde ir, "não tem em quem se apoiar".
+* **九家易** (via [[Zhouyi Jijie]], 卷2): 體坎為血，伏離為目，互艮為手，掩目流血，泣之象也。 — o trigrama 坎 é o sangue, o 離 escondido é o olho, o 艮 é a mão: "tapar os olhos e verter sangue, a imagem do choro".
+* [[Jingdian Shiwen]]: 漣如〈音連文云泣下也〉 — o 說文 diz que 漣 é "lágrimas caindo".
+* **王弼** ([[Zhouyi Zhengyi]]): 處險難之極，下無應援，進無所適，……窮困闉厄，無所委仰，故「泣血漣如」。 — no extremo do perigo, sem par embaixo e sem para onde ir, "não tem em quem se apoiar".

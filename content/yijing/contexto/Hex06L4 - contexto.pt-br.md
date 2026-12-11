@@ -11,7 +11,7 @@ title: Hex06L4 - contexto
     * 敬天之渝，無敢馳驅 ([[Shijing]], 大雅 板): "respeitai as mudanças do céu, não ouseis correr à solta".
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷3): 渝，變也, "mudar"; 巽 é a ordem (命).
-* **馬融** (via [[Jingdian Shiwen]]): também 渝 = "mudar".
-* **鄭玄** (via [[Jingdian Shiwen]]): 渝 é 然, "assim, concordar".
-* **王弼** ([[Zhouyi Zhengyi]]): volta ao princípio e muda a ordem que dera antes; ficando tranquilo, não erra o caminho.
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 渝變也。……變而成巽，巽為命令，故「復即命渝」。 — "mudar"; 巽 é a ordem (命).
+* **馬融** (via [[Jingdian Shiwen]]): 渝〈以朱〉〈反變也馬同……〉 — também 渝 = "mudar".
+* **鄭玄** (via [[Jingdian Shiwen]]): 渝〈……鄭云然也〉 — 渝 é 然, "assim, concordar".
+* **王弼** ([[Zhouyi Zhengyi]]): 處上訟下，可以改變者也，故其咎不大。若能反從本理，變前之命，安貞不犯，不失其道 — volta ao princípio e muda a ordem que dera antes; ficando tranquilo, não erra o caminho.

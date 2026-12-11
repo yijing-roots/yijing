@@ -25,6 +25,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 36下-37上; [[Jicheng III]] p.106 do PDF): quando o céu age com medida, o frio não congela e o calor não queima; cita 履霜，堅冰至, e Confúcio diz: "é seguir com humildade" (孫從).
 
 ## Comentários antigos
-* **鄭玄** (via [[Jingdian Shiwen]]): lia 履 como 禮, "rito" (não "pisar").
-* **干寶** (via [[Zhouyi Jijie]], 卷2): o 5º mês, quando o yin começa a se mover debaixo da terra: da geada se chega por força ao gelo duro, "vai por graus" (言有漸也).
-* **王弼** ([[Zhouyi Zhengyi]]): o caminho do yin começa fraco e baixo e se acumula até ficar visível: por isso mostra o começo, a geada.
+* **鄭玄** (via [[Jingdian Shiwen]]): 履霜〈如字鄭讀履爲禮〉 — lia 履 como 禮, "rito" (não "pisar").
+* **干寶** (via [[Zhouyi Jijie]], 卷2): 陰氣在初，五月之時，自姤來也。陰氣始動乎三泉之下，言陰氣之動矣。則必至於履霜，履霜則必至於堅冰，言有漸也。 — o 5º mês, quando o yin começa a se mover debaixo da terra: da geada se chega por força ao gelo duro, "vai por graus" (言有漸也).
+* **王弼** ([[Zhouyi Zhengyi]]): 陰之為道，本於卑弱而後積著者也，故取「履霜」以明其始。 — o caminho do yin começa fraco e baixo e se acumula até ficar visível: por isso mostra o começo, a geada.

@@ -29,6 +29,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 32上-32下; [[Jicheng III]] p.105 do PDF): o senhor se mostra todo dia e espera ser chamado: chamado, age; não chamado, fica quieto. Confúcio: "é saber descansar: que culpa há nisso?"
 
 ## Comentários antigos
-* **鄭玄** (via [[Zhouyi Jijie]], 卷1): a linha 3 é a camada do homem: por isso fala do 君子. No [[Jingdian Shiwen]], 鄭玄 explica 惕 como 懼, "temer".
-* **荀爽** (via [[Zhouyi Jijie]], 卷1): o "dia" (日) é imagem do soberano, a "tarde" do súdito que se mantém alerta.
-* **王弼** ([[Zhouyi Zhengyi]]): a linha está no alto do trigrama de baixo e no pé do de cima, nem no céu nem no campo: por isso trabalha o dia inteiro, e lê 夕惕若厲 como 夕惕猶若厲: à tarde ainda alerta, "como" diante de um perigo.
+* **鄭玄** (via [[Zhouyi Jijie]], 卷1): 三於三才為人道。有乾德而在人道，君子之象。 — a linha 3 é a camada do homem: por isso fala do 君子. No [[Jingdian Shiwen]], 鄭玄 explica 惕 como 懼, "temer".
+* **荀爽** (via [[Zhouyi Jijie]], 卷1): 日以喻君。……夕惕以喻臣。 — o "dia" (日) é imagem do soberano, a "tarde" do súdito que se mantém alerta.
+* **王弼** ([[Zhouyi Zhengyi]]): 處下體之極，居上體之下，……上不在天，未可以安其尊也。下不在田，未可以甯其居也。……故「終日乾乾」，至於夕惕猶若厲也。 — a linha está no alto do trigrama de baixo e no pé do de cima, nem no céu nem no campo: por isso trabalha o dia inteiro, e lê 夕惕若厲 como 夕惕猶若厲: à tarde ainda alerta, "como" diante de um perigo.
