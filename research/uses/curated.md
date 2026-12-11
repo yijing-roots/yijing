@@ -2554,3 +2554,15 @@ c: {徐行後長者，謂之弟；疾行先長者，謂之不弟 @孟 告子下}
 ## 改
 a: {皇天上帝，改厥元子兹大國殷之命 @書 召誥}: "o augusto Céu, o Senhor do alto, mudou (改) o mandato do seu filho mais velho, este grande país de Yin" (改…命, como o 改命 do [[Hex49L4]]); {其容不改，出言有章 @詩 小雅 都人士}: "a sua aparência não muda (不改); o que fala tem ordem".
 b: {人誰無過，過而能改，善莫大焉 @左 宣公 2}: "quem não erra? errar e saber mudar (改): não há bem maior"; {過則勿憚改 @論 學而}: "se errares, não tenhas medo de mudar (改)".
+
+## 潛
+a: {魚潛在淵，或在于渚 @詩 小雅 鶴鳴}: "o peixe mergulha (潛) no poço fundo (淵), ou está na ilhota" (潛 e 淵 juntos, como no [[Hex01L1]] e no [[Hex01L4]]); {潛雖伏矣，亦孔之炤 @詩 小雅 正月}: "mesmo mergulhado (潛) e escondido, ainda se vê muito bem" (o peixe no tanque).
+b: {訓卒利兵，秣馬蓐食，潛師夜起 @左 文公 7}: "treinaram os soldados, afiaram as armas, alimentaram os cavalos, comeram na esteira, e a tropa saiu de noite, escondida (潛)".
+
+## 躍
+a: {鳶飛戾天，魚躍于淵 @詩 大雅 旱麓}: "o milhafre voa até o céu, o peixe salta (躍) no poço fundo (淵)"; {躍躍毚兔，遇犬獲之 @詩 小雅 巧言}: "a lebre esperta salta, salta (躍躍): encontra o cão e é pega".
+b: {擊鼓其鏜，踴躍用兵 @詩 國風 擊鼓}: "batem os tambores, tang; pulam e saltam (踴躍) com as armas".
+
+## 亢
+b: {背惠食言，以亢其讎 @左 僖公 28}: "virar as costas a um favor, comer a palavra, para se erguer contra (亢) o seu inimigo".
+c: {仲夏之月：日在東井，昏亢中 @呂 卷五}: "no mês do meio do verão, o sol está em 東井, e ao anoitecer (a mansão) 亢 está no meio do céu" (亢, a constelação do [[Erya]]).

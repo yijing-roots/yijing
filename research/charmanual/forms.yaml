@@ -551,3 +551,6 @@
 勝: {jiaguwen: [], jinwen: [0], chuwenzi: [0, 8], qinwenzi: [0], zt: {qinjian: [['388_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
 徐: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['48_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
 改: {jiaguwen: [0, 3, 5], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['91_1_0', '張家山, túmulo de c. 186 AEC']]}}
+潛: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+躍: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+亢: {jiaguwen: [0, 3], jinwen: [0, 3, 9], chuwenzi: [], qinwenzi: [0], zt: {jiaguwen: [['627_4_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}}
