@@ -20,7 +20,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 不克征 mostra "a justiça (義) que não alcança". O nosso mw tem 弗[[哀-mw]]正 nessa parte da linha.
 
 ## Comentários antigos
-* **子夏傳** (via [[Jingdian Shiwen]]): 傷害曰災，妖祥曰眚, "o dano é 災; os presságios ruins são 眚".
-* **鄭玄** (via [[Jingdian Shiwen]]): "o estranho que nasce de dentro é 眚, o que vem de fora é 祥, o que fere as coisas é 災".
-* **虞翻** (via [[Zhouyi Jijie]], 卷6): 坤 é o escuro, o perder-se; o número do 坤 é dez: daí o 十年. **李鼎祚** ([[Zhouyi Jijie]], 卷6) concorda.
-* **何妥** (via [[Zhouyi Jijie]], 卷6): governar pede aceitar conselhos; quem se perde e não volta não pode pastorear o povo; derrotado, pensa em voltar, mas o caminho já está longe.
+* **子夏傳** (via [[Jingdian Shiwen]]): 眚〈生領反下卦同子夏傳云傷害曰災〉〈妖祥曰眚……〉 — "o dano é 災; os presságios ruins são 眚".
+* **鄭玄** (via [[Jingdian Shiwen]]): 眚〈……鄭云異自内生曰眚自外曰祥害物曰災〉 — "o estranho que nasce de dentro é 眚, o que vem de fora é 祥, o que fere as coisas é 災".
+* **虞翻** (via [[Zhouyi Jijie]], 卷6): 坤冥為迷……坤為至，為十年。……坤數十，十年之象也。 — 坤 é o escuro, o perder-se; o número do 坤 é dez: daí o 十年. **李鼎祚** ([[Zhouyi Jijie]], 卷6) concorda.
+* **何妥** (via [[Zhouyi Jijie]], 卷6): 理國之道，須進善納諫。迷而不復，安可牧民？以此行師，必敗績矣。敗乃思復，失道已遠。 — governar pede aceitar conselhos; quem se perde e não volta não pode pastorear o povo; derrotado, pensa em voltar, mas o caminho já está longe.
