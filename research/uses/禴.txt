@@ -1,0 +1,12 @@
+===== 禴  a:1  b:0  c:1  d:3  x:0
+-- a Zhou do Oeste (c. 1046-771 AEC): 1 occurrences, 1 clusters
+  [禴祠] x1
+     詩經? 小雅 天保 #0: 禴祠烝嘗  ‖ 禴祠烝嘗，于公先王。
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [之禴] x1
+     禮記? 坊記 #0: 不如西鄰之禴祭  ‖ 易曰：『東鄰殺牛，不如西鄰之禴祭，寔受其福。
+-- d Han (206 AEC - 220 EC): 3 occurrences, 2 clusters
+  [之禴] x2
+     鹽鐵論 卷5 #0: 不如西鄰之禴祭也  ‖ 易曰：『東鄰殺牛，不如西鄰之禴祭也。
+  [曰禴] x1
+     說苑 卷19 #0: 夏祭曰禴  ‖ 春祭曰祠，夏祭曰禴，秋祭曰嘗，冬祭曰烝；
