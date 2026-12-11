@@ -338,3 +338,8 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * 躬: Fuyang Hex04L3 seems to lack 躬 (photo not checked); Shanghai has 今 in Hex39L2 (unexplained).
     * 莫: in Hex43L2 Mawangdui 夢夜, Shanghai 莫譽 (譽 for 夜?), to check on the photos.
     * Older usage pages (not ours) that translate whole Zhouyi lines, against the rule "no translations of the lines": 𨲎-mw (Hex35), 𥍋-sh, ⿱萑冏-mw, 巂-mw, ⿰木𠦝-sh, ⿱畐貝-sh, 欽-sh, 莝-sh, and the openings of ⿰言⿱世止-mw, unk-曳-sh, 𣷞-fu, ⿱艹播-mw.
+
+* Character pages, rare words (2026-12-10, ws/words10): 校 祗 橈 窞 戔. Checked: every quote passes `apply.py --check`; forms chosen by eye; manuscript spellings from our mw/sh/fu/dh values (Mawangdui 塭 for 祗 in Hex29L5 agrees with biroco; photos not checked).
+    * 校: the only bronze filed under 校 in both catalogues (焂戒鼎) does not look like 木 + 交 (rather like 叀): left out of the forms, mentioned in the text as uncertain.
+    * 祗: the Western Zhou bronze forms the catalogues file under 祗 look like 叀 (the spindle), with 示 below only from the Spring and Autumn; the page says it is only the look (not checked in the studies).
+    * 戔: 朱熹's "戔戔，淺小之意" is "de memória" (we do not have the 本義).

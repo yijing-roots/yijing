@@ -2704,3 +2704,21 @@ c: {舜使益掌火；益烈山澤而焚之，禽獸逃匿 @孟 滕文公上}: "
 
 ## 折
 b: {將仲子兮，無踰我里，無折我樹杞 @詩 國風 將仲子}: a moça pede ao namorado: "não pule o muro da minha aldeia, não quebre (折) as árvores 杞 que plantei"; {折柳樊圃 @詩 國風 東方未明}: "quebrar (折) ramos de salgueiro para cercar a horta".
+
+## 校
+b: {君父之命不校 @左 僖公 5}: 重耳: "contra uma ordem do pai, do senhor, não se resiste (校, 'medir forças')"; {犯而不校 @論 泰伯}: "ofendido, não revida"; {鄭人游于鄉校，以論執政 @左 襄公 31}: "o povo de 鄭 se reunia no 鄉校 (a escola, o lugar de encontro da aldeia) e discutia o governo"; {校人乘馬 @左 哀公 3}: "o 校人 (o encarregado dos cavalos) atrelou os cavalos" (num incêndio).
+c: {校人：掌王馬之政 @周禮 夏官司馬}: "o 校人 cuida dos cavalos do rei"; {庠者養也，校者教也，序者射也。夏曰校，殷曰序，周曰庠 @孟 滕文公上}: "庠 é cuidar, 校 é ensinar, 序 é atirar com o arco: (a escola) dos 夏 chamava-se 校, a dos 殷, 序, a dos 周, 庠".
+
+## 祗
+a: {我惟祗告爾命 @書 多方}: o rei: "eu só (祗) vos anuncio a ordem" (ou "anuncio com reverência"); {成不以富，亦祗以異 @詩 小雅 我行其野}: "não foi pela riqueza, foi só (祗) pela novidade" (o marido que trocou a esposa).
+b: {昭假遲遲，上帝是祗 @詩 商頌 長發}: (湯) "subia sempre, sem pressa, (até o céu): o Senhor do Alto, a ele reverenciava"; {父不慈，子不祗，兄不友，弟不共，不相及也 @左 僖公 33}: citando o 康誥: "pai sem afeto, filho sem reverência (祗), irmão mais velho sem amizade, mais novo sem respeito: (as culpas) não passam de um para o outro".
+
+## 橈
+b: {師徒橈敗 @左 成公 2}: "as tropas se dobraram (橈) e foram vencidas".
+c: {北宮黝之養勇也，不膚橈，不目逃 @孟 公孫丑上}: "北宮黝 cultivava a coragem: a pele não se encolhia (橈), os olhos não fugiam"; {棟生橈不勝任則屋覆 @管 第64篇形勢解}: "a viga que verga (橈) e não aguenta o peso: a casa desaba" (棟橈, como no [[Hex28]]); {唯轅直且無橈也 @周禮 冬官考工記}: (o carro vira) "só porque o varal é reto e não tem curvatura (橈)".
+
+## 窞
+c: {巖居窞路 @韓 詭使}: (letrados que) "moram nos rochedos e nas covas (窞)" (ao lado de 巖居, lugares fundos e escondidos, longe da lei).
+
+## 戔
+* Não aparece nos textos transmitidos que temos (o [[Lushi Chunqiu]] escreve com 戔 o caractere 剗, "cortar").
