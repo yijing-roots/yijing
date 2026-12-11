@@ -1,0 +1,7 @@
+===== 睘  a:0  b:2  c:1  d:0  x:0
+-- b Primaveras e Outonos (770-c. 450 AEC): 2 occurrences, 1 clusters
+  [睘睘] x2
+     詩經 國風 杕杜 (唐風) #0: 獨行睘睘  ‖ 獨行睘睘，豈無他人？
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [三睘] x1
+     墨子 節葬下 #0: 譬猶使人三睘而毋負己也  ‖ 夫衆盜賊而寡治者，以此求治，譬猶使人三睘而毋負己也，治之說無可得焉。

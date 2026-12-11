@@ -3762,3 +3762,40 @@ a: {匪鶉匪鳶，翰飛戾天 @詩 小雅 四月}: "não sou a águia nem o mi
 
 ## 舉
 a: {人亦有言：德輶如毛，民鮮克舉之 @詩 大雅 烝民}: "diz o povo: a virtude é leve como uma pena, e poucos conseguem erguê-la (舉)"; {既備乃奏，簫管備舉 @詩 周頌 有瞽}: "tudo pronto, toca-se: as flautas são todas erguidas (舉)".
+
+## 性
+a: {豈弟君子，俾爾彌爾性 @詩 大雅 卷阿}: "senhor amável e alegre, que ele te faça completar a tua vida (性)" (性 aqui é a vida, o tempo dado ao nascer).
+b: {民力彫盡，怨讟並作，莫保其性 @左 昭公 8}: "a força do povo se esgotou, as queixas se levantam juntas, ninguém conserva a sua vida (性)"; {性相近也，習相遠也 @論 陽貨}: "pela natureza (性) somos próximos; pelo costume, distantes".
+
+## 類
+a: {孝子不匱，永錫爾類 @詩 大雅 既醉}: "o filho piedoso não se esgota: (o Céu) te dá para sempre os teus iguais (類, a tua descendência)"; {大風有隧，貪人敗類 @詩 大雅 桑柔}: "o grande vento tem o seu caminho; o homem cobiçoso arruína os seus (敗類)".
+
+## 應
+a: {廼立應門，應門將將 @詩 大雅 緜}: "então ergueram a porta 應 (a porta principal do palácio), a porta 應, imponente".
+b: {公父文伯之母如季氏，康子在其朝，與之言，弗應 @國 魯語下}: "a mãe de 公父文伯 foi à casa de 季; 康子 estava na sala, falou-lhe, e ela não respondeu (弗應)".
+
+## 殘
+a: {惠此中國，國無有殘 @詩 大雅 民勞}: "sede bom com este país do centro, e no país não haverá destruição (殘)".
+b: {吳國為不道，求殘我社稷宗廟，以為平原 @國 吳語}: o rei de 越: "o país de 吳 não tem princípios: quer destruir (殘) os nossos altares da terra e o templo dos antepassados, e fazer deles uma planície".
+
+## 戴
+c: {頒白者不負戴於道路矣 @孟 梁惠王上}: "os de cabelos grisalhos não carregarão mais fardos nas costas e na cabeça (負戴) pelas estradas".
+* Nos textos de Primaveras e Outonos, 戴 é quase sempre parte de nomes (戴公, 戴氏).
+
+## 睘
+b: {獨行睘睘，豈無他人 @詩 國風 杕杜}: "ando sozinho, olhando assustado (睘睘), sem ninguém: será que não há outra gente?".
+
+## 柰
+c: {吾欲守小國，爲之柰何 @墨 備城門}: "quero defender um país pequeno: como (柰何) fazê-lo?".
+
+## 頃
+b: {采采卷耳，不盈頃筐 @詩 國風 卷耳}: "colho e colho a erva 卷耳, e não encho o cesto raso (頃筐, o cesto inclinado)".
+
+## 服
+a: {自西自東。自南自北，無思不服 @詩 大雅 文王有聲}: "do oeste e do leste, do sul e do norte, não houve quem pensasse em não se submeter (服)"; {王乃初服 @書 召誥}: "o rei começa o seu serviço (初服)".
+
+## 免
+b: {邦有道，不廢；邦無道，免於刑戮 @論 公冶長}: sobre 南容: "quando o país tem o caminho, ele não é deixado de lado; quando não tem, escapa (免) aos castigos"; {而今而後，吾知免夫 @論 泰伯}: 曾子 doente: "de agora em diante, sei que escapei (免)" (guardou o corpo intacto até o fim).
+
+## 疥
+b: {齊侯疥，遂痁 @左 昭公 20}: "o senhor de 齊 teve sarna (疥), e depois febre"; {夫齊、魯譬諸疾，疥癬也 @國 吳語}: "齊 e 魯, comparados a doenças, são a sarna (疥癬)" (um mal pequeno, de pele).

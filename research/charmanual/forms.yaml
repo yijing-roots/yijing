@@ -882,3 +882,16 @@
 狗: {jiaguwen: [], jinwen: [1], chuwenzi: [0], qinwenzi: [0]}
 戾: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0]}
 舉: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [0]}
+性: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: []}
+類: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}
+應: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [0]}
+殘: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+戴: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['169_4_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}}
+睘: {jiaguwen: [], jinwen: [3, 5], chuwenzi: [0], qinwenzi: []}
+柰: {jiaguwen: [0, 1], jinwen: [], chuwenzi: [0], qinwenzi: []}
+頃: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [0]}
+服: {jiaguwen: [0], jinwen: [0, 3], chuwenzi: [], qinwenzi: [0]}
+免: {jiaguwen: [0], jinwen: [3, 4], chuwenzi: [0], qinwenzi: [0]}
+洨: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: []}
+疥: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: []}
+攷: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: []}
