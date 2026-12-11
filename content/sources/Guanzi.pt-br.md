@@ -1,4 +1,4 @@
 ---
 title: Guanzi
 ---
-《管子》: uma coletânea atribuída a 管仲 (séc. VII AEC), mas composta por muitas mãos, dos sécs. IV AEC aos Han (de memória). Texto do Wikisource.
+《管子》: uma coletânea anônima, posta sob o nome de 管仲, compilada no começo dos Han a partir de versões do fim dos Reinos Combatentes (Wikipedia em inglês, "Guanzi (text)"). Texto do Wikisource.
