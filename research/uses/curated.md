@@ -3081,3 +3081,44 @@ a: {執訊獲醜，薄言還歸 @詩 小雅 出車}: "prendemos os que interroga
 ## 商
 a: {摯仲氏任，自彼殷商，來嫁于周 @詩 大雅 大明}: "任, a segunda filha de 摯, veio de 殷商 casar-se em Zhou"; {殷商之旅，其會如林 @詩 大雅 大明}: "o exército de 殷商, reunido como uma floresta".
 b: {鄭商人弦高將市於周 @左 僖公 33}: "弦高, um mercador (商人) de 鄭, ia vender em Zhou" (e salvou o seu país enganando o exército de 秦).
+
+## 輻
+a: {無棄爾輔，員于爾輻 @詩 小雅 正月}: "não jogues fora as tuas talas (輔), reforça os teus raios (輻)".
+b: {坎坎伐輻兮，寘之河之側兮 @詩 國風 伐檀}: "toc, toc, cortamos (madeira para) os raios (輻), e a deixamos na margem do rio".
+c: {轂已破碎，乃大其輻 @荀 法行篇}: "o cubo já está quebrado, e só então se engrossam os raios (輻)" (tarde demais).
+
+## 藥
+a: {多將熇熇，不可救藥 @詩 大雅 板}: "tanto fogo e fúria: não há remédio (藥) que salve".
+b: {贈之以勺藥 @詩 國風 溱洧}: "e lhe dá de presente uma peônia (勺藥)"; {若藥不瞑眩，厥疾不瘳 @國 楚語上}: "se o remédio (藥) não dá tontura, a doença não sara" (citando o 書).
+
+## 沱
+a: {月離于畢，俾滂沱矣 @詩 小雅 漸漸之石}: "a lua passa pela constelação 畢: vai chover a cântaros (滂沱)".
+b: {江有沱，之子歸，不我過 @詩 國風 江有汜}: "o 江 tem o seu braço (沱): a moça se casou e não passou por mim"; {寤寐無為，涕泗滂沱 @詩 國風 澤陂}: "acordado ou dormindo, nada faço: as lágrimas e o ranho escorrem aos montes (滂沱)".
+
+## 浚
+a: {莫高匪山，莫浚匪泉 @詩 小雅 小弁}: "nada é mais alto que a montanha, nada é mais fundo (浚) que a fonte".
+b: {冬，浚洙 @左 莊公 9}: "no inverno, dragaram (浚) o rio 洙"; {浚民之膏澤以實之 @國 晉語九}: "espremer (浚) a gordura do povo para encher (o tesouro)".
+
+## 垂
+a: {彼都人士，垂帶而厲 @詩 小雅 都人士}: "aqueles senhores da cidade: deixam cair (垂) a faixa da cintura, e ela pende"; {一人冕執戣，立于東垂 @書 顧命}: "um homem de chapéu, com a lança 戣, de pé na borda (垂) do leste".
+
+## 塗
+a: {今我來思，雨雪載塗 @詩 小雅 出車}: "agora que volto, a chuva e a neve enchem o caminho de lama (塗)"; {若作室家，既勤垣墉，惟其塗墍茨 @書 梓材}: "como quem faz a casa: depois de erguer os muros, falta rebocar (塗) e cobrir de palha".
+b: {司空視塗 @國 周語中}: (quando chega um hóspede de outro estado) "o ministro das obras olha os caminhos (塗)".
+
+## 洟
+c: {已乃涕洟而去 @晏 卷二}: "depois, chorando (涕洟), foi embora"; {升降出入揖遊，不敢噦噫、嚏咳、欠伸、跛倚、睇視，不敢唾洟 @禮 內則}: (diante dos pais) "não ousa arrotar, espirrar, bocejar…, não ousa cuspir nem assoar (洟)".
+
+## 汗
+c: {御寇伏地，汗流至踵 @莊 田子方}: "列御寇 se deitou no chão, o suor (汗) escorrendo até os calcanhares"; {張袂成陰，揮汗成雨 @晏 卷六}: (a cidade de 臨淄) "as mangas abertas fazem sombra, o suor (汗) sacudido faz chuva".
+
+## 机
+b: {設机而不倚 @左 昭公 5}: "põe-se a mesinha de apoio (机) e não se encosta nela" (num banquete de cerimônia); {投之以机 @左 襄公 10}: "atirou-lhe a mesinha (机)".
+
+## 突
+b: {未幾見兮，突而弁兮 @詩 國風 甫田 (齊風)}: "pouco tempo sem vê-lo, e de repente (突) já usa o chapéu (de adulto)"; {狐突御戎 @左 閔公 2}: "狐突 conduzia o carro de guerra" (突 em nomes de pessoas).
+
+## 薰
+a: {我心憚暑，憂心如薰 @詩 大雅 雲漢}: (na seca) "o meu coração teme o calor: o coração aflito está como defumado (薰)".
+b: {一薰一蕕，十年尚猶有臭 @左 僖公 4}: (uma consulta) "uma erva perfumada (薰) e uma erva fedida: dez anos depois, ainda há o cheiro".
+c: {越人薰之以艾 @莊 讓王}: (o príncipe escondido na caverna) "a gente de 越 o tirou com a fumaça (薰) de artemísia".

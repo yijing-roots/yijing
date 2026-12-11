@@ -688,3 +688,15 @@
 戚: {jiaguwen: [0, 1], jinwen: [1, 4, 10], chuwenzi: [1], qinwenzi: [], zt: {jinwen: [['1733_4_1', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['1060_0_0', '郭店, túmulo de c. 300 AEC']]}}
 醜: {jiaguwen: [0, 1], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {jiaguwen: [['556_6_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1334_4_0', 'Primaveras e Outonos, 770-476 AEC']], qinjian: [['275_6_0', '睡虎地, túmulo de c. 217 AEC']]}}
 商: {jiaguwen: [0, 20], jinwen: [0, 23, 36], chuwenzi: [1], qinwenzi: [0], zt: {jiaguwen: [['149_5_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['238_0_0', 商]], chujian: [['200_0_1', '上博, c. 300 AEC']], qinjian: [['58_0_0', '睡虎地, túmulo de c. 217 AEC']]}}
+輻: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [], qinwenzi: []}
+隍: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+藥: {jiaguwen: [], jinwen: [0], chuwenzi: [0, 3], qinwenzi: [], zt: {qinjian: [['14_3_0', '嶽麓書院, c. 220 AEC']]}}
+沱: {jiaguwen: [], jinwen: [0, 2, 5], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['1502_3_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['938_6_1', '郭店, túmulo de c. 300 AEC']]}}
+浚: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['322_5_0', '嶽麓書院, c. 220 AEC']]}}
+垂: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['356_6_0', '張家山, túmulo de c. 186 AEC']]}}
+塗: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['1414_3_0', '集篆古文韻海, dinastia Song, forma de 鍍']]}}
+洟: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+汗: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['324_3_0', '關沮, c. 209 AEC']]}}
+机: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [], zt: {chujian: [['541_9_0', '望山, túmulo do séc. IV AEC']], hanjian: [['155_1_0', '張家山, túmulo de c. 186 AEC']]}}
+突: {jiaguwen: [0, 1], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {jiaguwen: [['476_7_0', 'grupo 𠂤, reinado de 武丁, c. 1250-1190 AEC']], qinjian: [['228_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
+薰: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {熏: {jiaguwen: [], jinwen: [0, 3], chuwenzi: [], qinwenzi: [], zt: {jinwen: [['65_5_0', 'Zhou do Oeste médio, c. 950-850 AEC']]}}}}
