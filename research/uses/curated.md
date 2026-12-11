@@ -2868,3 +2868,17 @@ b: {汶水湯湯，行人彭彭 @詩 國風 載驅}: "o rio 汶 corre cheio, os 
 
 ## 撝
 c: {莊王親自手旌，左右撝軍退舍七里 @公羊 宣公}: "o rei 莊 em pessoa pegou a bandeira e, agitando-a (撝) à esquerda e à direita, fez o exército recuar sete léguas".
+
+## 侵
+a: {密人不恭，敢距大邦，侵阮徂共 @詩 大雅 皇矣}: "o povo de 密 não foi respeitoso: ousou resistir ao grande país, invadiu (侵) 阮 e foi até 共".
+b: {凡師有鐘鼓曰伐，無曰侵，輕曰襲 @左 莊公 29}: "quando o exército vai com sinos e tambores, chama-se 伐 (atacar); sem eles, 侵 (invadir); leve e de surpresa, 襲".
+
+## 盱
+a: {壹者之來，云何其盱 @詩 小雅 何人斯}: "se ao menos viesses uma vez! como eu olho ansioso (盱) à tua espera"; {我不見兮，云何盱矣 @詩 小雅 都人士}: "não os vejo mais: como fico aflito (盱)".
+c: {而睢睢盱盱，而誰與居 @莊 寓言}: 老子 a 陽子居: "com esse teu ar altivo, olhando de cima (睢睢盱盱), quem vai querer ficar contigo?".
+
+## 盍
+b: {顏淵、季路侍。子曰：「盍各言爾志？」 @論 公冶長}: 孔子 aos discípulos: "por que não (盍) diz cada um a sua vontade?"; {盍姑內省德乎，無闕而後動 @左 僖公 19}: "por que não (盍) examinar primeiro a própria virtude, e só agir quando não houver falha?".
+
+## 顒
+a: {顒顒卬卬，如圭如璋，令聞令望 @詩 大雅 卷阿}: "solenes (顒顒) e altivos, como as placas de jade 圭 e 璋, de boa fama e bela presença"; {四牡脩廣，其大有顒 @詩 小雅 六月}: "os quatro cavalos, compridos e largos, são grandes, de cabeça grande (顒)".
