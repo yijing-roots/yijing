@@ -2892,3 +2892,13 @@ b: {葛屨五兩，冠緌雙止 @詩 國風 南山}: "as sandálias (屨) de câ
 
 ## 皤
 b: {睅其目，皤其腹，棄甲而復 @左 宣公 2}: a canção dos que construíam a muralha, zombando de 華元, que fora capturado e voltou: "de olhos arregalados, de barriga inchada (皤), largou a couraça e voltou".
+
+## 獄
+b: {非佞折獄，惟良折獄 @書 呂刑}: "não é o de boa lábia que decide (折) o processo (獄): é o bom que decide o processo".
+
+## 貫
+a: {及爾如貫，諒不我知 @詩 小雅 何人斯}: "eu e tu éramos como (conchas) num mesmo cordão (貫): e não me conheces de verdade?".
+b: {三歲貫女，莫我肯顧 @詩 國風 碩鼠}: ao rato grande: "três anos te servimos, acostumados a ti (貫), e tu não queres saber de nós"; {舞則選兮，射則貫兮，四矢反兮 @詩 國風 猗嗟}: "na dança, ele é perfeito; no tiro, atravessa (貫) o alvo, as quatro flechas no mesmo lugar"; {予一以貫之 @論 衞靈公}: 孔子: "eu tenho um só (fio) que atravessa (貫) tudo".
+
+## 寵
+b: {遂伐驪戎，克之。獲驪姬以歸，有寵，立以為夫人 @國 晉語一}: "atacou os 驪戎 e os venceu; trouxe 驪姬, que ganhou o seu favor (有寵), e a fez esposa principal" (o começo de uma longa desgraça em 晉); {哀無德，不哀無寵 @國 晉語九}: "lamenta-se não ter virtude, não se lamenta não ter favor (寵)".
