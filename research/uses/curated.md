@@ -2912,3 +2912,6 @@ a: {中田有廬，疆埸有瓜。是剝是菹，獻之皇祖 @詩 小雅 信南
 
 ## 遠
 a: {取譬不遠，昊天不忒 @詩 大雅 抑}: "o exemplo não está longe (不遠): o céu imenso não erra"; {柔遠能邇，以定我王 @詩 大雅 民勞}: "acalmar os de longe (遠), cuidar dos de perto, para firmar o nosso rei"; {兄弟昏姻，無胥遠矣 @詩 小雅 角弓}: "irmãos e parentes por casamento, não se afastem (遠) uns dos outros".
+
+## 褫
+c: {褫人衣以酤酒，孔丘不問酒之所由來而飲 @墨 非儒下}: numa crítica a 孔子: "(子路) tirou (褫) a roupa de alguém para comprar vinho, e 孔丘 bebeu sem perguntar de onde vinha o vinho".

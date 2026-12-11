@@ -643,3 +643,4 @@
 果: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [11], qinwenzi: [0], zt: {jinwen: [['728_5_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['544_1_4', '郭店, túmulo de c. 300 AEC']], qinjian: [['166_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
 廬: {jiaguwen: [], jinwen: [1], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['277_7_0', '嶽麓書院, c. 220 AEC']]}}
 遠: {jiaguwen: [0], jinwen: [0, 1], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['192_0_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['165_10_3', '上博, c. 300 AEC']], qinjian: [['45_0_1', '睡虎地, túmulo de c. 217 AEC']]}}
+褫: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {虒: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['323_5_0', 'grupo 歷, c. 1200-1150 AEC']], qinjian: [['141_0_0', '睡虎地, túmulo de c. 217 AEC']]}}}}
