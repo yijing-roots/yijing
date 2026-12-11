@@ -2792,3 +2792,20 @@ a: {我田既臧，農夫之慶 @詩 小雅 甫田}: "os meus campos já estão 
 ## 律
 a: {南山律律，飄風弗弗 @詩 小雅 蓼莪}: "o monte do sul, alto e escarpado (律律); o vento forte sopra e sopra".
 b: {聲以和樂，律以平聲 @國 周語下}: "o som faz a música harmoniosa; os tubos (律) acertam o som"; {周易有之，在師之臨曰：『師出以律，否臧凶。』 @左 宣公 12}: uma consulta que cita o [[Hex07L1]] (veja No Zhouyi).
+
+## 帥
+b: {夫帥師，專行謀，誓車旅，君與國政之所圖也，非大子之事也 @左 閔公 2}: quando o duque de 晉 manda o herdeiro, 申生, comandar uma expedição, 里克 protesta: "comandar o exército (帥師), decidir sozinho os planos, fazer o juramento às tropas: isso cabe ao senhor e ao chefe do governo, não ao herdeiro" (e o herdeiro vai assim mesmo: 大子帥師); {子帥以正，孰敢不正 @論 顏淵}: "se o senhor conduz (帥) pelo que é reto, quem ousará não ser reto?".
+c: {將帥不嚴威，民心不專一 @管 第15篇}: "se os comandantes (將帥) não são firmes, o povo não tem um só coração".
+
+## 堅
+a: {既方既皁，既堅既好，不稂不莠 @詩 小雅 大田}: o grão nos campos, "já formado, já com casca, já duro (堅), já bom, sem joio nem erva"; {實堅實好 @詩 大雅 生民}: o grão que 后稷 plantou "ficou duro (堅) e bom".
+c: {城非不高也，池非不深也，兵革非不堅利也 @孟 公孫丑下}: "não é que as muralhas não sejam altas, nem os fossos fundos, nem as armas e couraças duras (堅) e afiadas" (e mesmo assim se abandona a cidade: a terra vale menos que a concórdia).
+d: {故易曰：「履霜，堅冰至。」聖人之見終始微言 @淮 齊俗訓}: depois de contar como os pequenos começos levaram à ruína de 齊 e de 魯: "por isso o Yi diz: 'pisa-se a geada, o gelo duro vem'. Os sábios veem o fim no começo".
+
+## 顯
+a: {執競武王，無競維烈，不顯成康，上帝是皇 @詩 周頌 執競}: "forte foi o rei 武; ninguém igualou o seu feito; muito ilustres (不顯) 成 e 康, o Senhor do Alto os glorificou"; {敬之敬之，天維顯思 @詩 周頌 敬之}: "respeito, respeito! O céu é claro (顯)".
+b: {春秋之稱微而顯 @左 成公 14}: "o modo de dizer da crônica 春秋 é sutil e, no entanto, claro (顯)".
+
+## 原
+a: {周原膴膴，堇荼如飴。爰始爰謀，爰契我龜 @詩 大雅 緜}: quando 古公亶父 chega com o seu povo ao pé do monte 岐: "a planície (原) de Zhou era fértil, até as ervas amargas eram doces como mel; então começaram, então fizeram planos, então gravaram a nossa tartaruga" (a consulta, antes de construir as casas); {畇畇原隰，曾孫田之 @詩 小雅 信南山}: "bem lavrados, os campos altos (原) e baixos (隰), o descendente os cultiva".
+c: {大卜：掌三兆之法，一曰「玉兆」，二曰「瓦兆」，三曰「原兆」 @周禮 春官宗伯}: "o grande adivinho cuida das três maneiras de ler as rachaduras: a de jade, a de barro e a 原兆" (a que 干寶 liga ao 原筮 do [[Hex08]]).
