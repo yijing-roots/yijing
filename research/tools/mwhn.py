@@ -8,6 +8,7 @@
 
 COL 上|下      : saves the column, straightened (colour), to --out (default hn_COLu.png),
                  and a numbered glyph sheet to --sheet (default hn_COLu_sheet.png).
+                 Default output files (hn_*.png) go to srcmat/.tmp, not the current folder.
 N              : also saves glyph N of that sheet (0 = top), tightly cropped, to --out.
                  The segmentation is rough on damaged silk: always check the sheet and
                  count from a known character (九, 六, the line labels) before using a crop.
@@ -38,6 +39,13 @@ PHOTOS = os.path.join(SRC, 'web-found', 'mawangdui-hnmuseum')
 HOM = json.load(open(os.path.join(HERE, 'mwhn_hom.json')))
 COLS = json.load(open(os.path.join(HERE, 'mwhn_cols.json')))  # silk_columns.json with p.24 (81-96上) corrected
 PAGE2F = {v['page']: (k, np.array(v['H'])) for k, v in HOM.items()}
+TMP = os.path.normpath(os.path.join(SRC, '.tmp'))
+
+
+def tmp(name):
+    """Default output path: srcmat/.tmp/NAME (never the current directory)."""
+    os.makedirs(TMP, exist_ok=True)
+    return os.path.join(TMP, name)
 
 _img = {}
 
@@ -200,7 +208,7 @@ def main():
     a = ap.parse_args()
     if a.side:
         f, x, y, r = a.side[0], *map(int, a.side[1:])
-        side_view(f, x, y, r, a.out or 'hn_side.png'); print(a.out or 'hn_side.png'); return
+        side_view(f, x, y, r, (out := a.out or tmp('hn_side.png'))); print(out); return
     if a.at:
         f, x, y, s = a.at
         im, _ = tight(photo(f), float(x), float(y), float(s))
@@ -208,7 +216,7 @@ def main():
     if a.find:
         f, x, y, s, score = find_old(a.find, a.args[0])
         im, (mx, my, side) = tight(photo(f), x, y, s)
-        out = a.out or 'hn_find.png'
+        out = a.out or tmp('hn_find.png')
         cv2.imwrite(out, im)
         print(out, f, 'centre', int(mx), int(my), 'side', int(side), 'match %.2f' % score)
         return
@@ -216,7 +224,7 @@ def main():
     k = key(col, half)
     strip, f, M = column_strip(k, a.wide)
     if len(a.args) < 3:
-        out = a.out or f'hn_{k}.png'
+        out = a.out or tmp(f'hn_{k}.png')
         cv2.imwrite(out, strip)
     segs = segment(column_strip(k, 0)[0])
     s0, _, M0 = column_strip(k, 0)
@@ -224,7 +232,7 @@ def main():
     for i, (y0, y1) in enumerate(segs):
         cv2.line(sheet, (0, y0), (12, y0), (0, 255, 0), 2)
         cv2.putText(sheet, str(i), (2, (y0 + y1) // 2), cv2.FONT_HERSHEY_SIMPLEX, 0.9, (0, 255, 255), 2)
-    sh = a.sheet or f'hn_{k}_sheet.png'
+    sh = a.sheet or tmp(f'hn_{k}_sheet.png')
     cv2.imwrite(sh, sheet)
     print(f, 'column', k, len(segs), 'glyphs; sheet', sh)
     if len(a.args) >= 3:
@@ -234,7 +242,7 @@ def main():
         cx, cy = s0.shape[1] / 2, (y0 + y1) / 2
         c = cv2.perspectiveTransform(np.float32([[[cx, cy]]]), Mi)[0][0]
         im, _ = tight(photo(f), c[0], c[1], max(y1 - y0, s0.shape[1] * .8))
-        out = a.out or f'hn_{k}_{n}.png'
+        out = a.out or tmp(f'hn_{k}_{n}.png')
         cv2.imwrite(out, im)
         print(out, 'centre', int(c[0]), int(c[1]))
 

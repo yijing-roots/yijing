@@ -132,7 +132,8 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
 ## Mawangdui: the Hunan Museum photos (srcmat/web-found/mawangdui-hnmuseum)
 - `mwhn.py COL 上|下 [N] [--wide K] [--out F] [--sheet S]`: the column from the museum's 2009
   colour photo (4080×5440, ~100-130 px a character), straightened, with a rough numbered glyph
-  sheet; with N, glyph N of the sheet. Column map: `mwhn_cols.json`, `{"37u": [page, x at
+  sheet; with N, glyph N of the sheet. Without --out/--sheet the files (hn_*.png) are written to
+  srcmat/.tmp (before 2026-12-10 they went to the current folder, often the repository root). Column map: `mwhn_cols.json`, `{"37u": [page, x at
   mid-height, slope dx/dy]}` (page fractions of mawangdui-hi.pdf; a 4th item "no text found"
   marks a half-column with no ink on Zhang's photo, its x interpolated). Rebuilt 2026-12-10: the
   old map (from the printed labels, snapped to the darkest nearby column) sent two keys to one
