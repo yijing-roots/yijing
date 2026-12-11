@@ -1640,12 +1640,12 @@ a: {南有嘉魚，烝然罩罩 @詩 小雅 南有嘉魚}: "no sul há bons peix
 b: {皇天嘉之，祚以天下 @國 周語下}: sobre 禹: "o augusto céu o aprovou (嘉) e lhe deu o mundo".
 c: {嘉爵速飲，後爵乃從 @書 耆夜}: no brinde de 耆夜 (tiras de 清華, c. 305 AEC): "bebei depressa a boa taça (嘉爵), a seguinte virá depois"; {歌《南有嘉魚》，笙《崇丘》 @儀 燕禮}: no rito do banquete, "canta-se 南有嘉魚 e toca-se no 笙 o 崇丘".
 ## 腓
-a: {牛羊腓字之 @詩 大雅 生民}: o menino 后稷, abandonado no beco, é "abrigado e amamentado pelos bois e carneiros" (腓 lido "abrigar", de memória); {百卉具腓 @詩 小雅 四月}: no outono frio, "todas as plantas murcham" (腓 lido "murchar", de memória).
+a: {牛羊腓字之 @詩 大雅 生民}: o menino 后稷, abandonado no beco, é "abrigado e amamentado pelos bois e carneiros" (o 毛傳: "腓，辟", "afastar-se": os animais desviam dele; 鄭玄, no 采薇, lê 腓 como 芘, "abrigar"; [[Maoshi Zhengyi]]); {百卉具腓 @詩 小雅 四月}: no outono frio, "todas as plantas adoecem" (o 毛傳: "腓，病也"; [[Maoshi Zhengyi]]).
 c: {腓无胈，脛无毛 @莊 天下}: 禹 trabalhou tanto abrindo os rios que "a barriga da perna ficou sem carne (胈), a canela sem pelos"; {腓大於股，難以趣走 @韓 揚權}: "se a barriga da perna for maior que a coxa, é difícil correr".
 
 ## 輔
 a: {其車既載，乃棄爾輔 @詩 小雅 正月}: "o carro já está carregado, e tu jogas fora os teus 輔" (as varas que seguram a carga; veja o [[CUHK Lexis]], acima).
-b: {輔車相依，脣亡齒寒 @左 僖公 5}: o provérbio que o ministro 宮之奇 lembra ao duque de 虞, para que não deixe o exército de 晉 passar para atacar o vizinho 虢: "o 輔 e o 車 dependem um do outro; perdidos os lábios, os dentes passam frio" (de memória, a nota de 杜預: 輔 é o osso da bochecha, 車 o maxilar que leva os dentes); {以夾輔周室 @左 僖公 4}: "para amparar dos dois lados (夾輔) a casa de Zhou".
+b: {輔車相依，脣亡齒寒 @左 僖公 5}: o provérbio que o ministro 宮之奇 lembra ao duque de 虞, para que não deixe o exército de 晉 passar para atacar o vizinho 虢: "o 輔 e o 車 dependem um do outro; perdidos os lábios, os dentes passam frio" (a nota de 杜預: "輔，頰輔；車，牙車", "輔 é a bochecha, 車 é o maxilar"; como a cita o 太平御覽, 卷303, [[Wikisource]]); {以夾輔周室 @左 僖公 4}: "para amparar dos dois lados (夾輔) a casa de Zhou".
 c: {輔之翼之 @孟 滕文公上}: "ajudá-los, dar-lhes asas" (as palavras do sábio 堯 sobre o povo).
 
 ## 頰
@@ -1659,7 +1659,7 @@ c: {反舌無聲 @呂 卷五}: no quinto mês, "o 反舌 (um pássaro, 'a língu
 
 ## 背
 a: {黃耇台背，以引以翼 @詩 大雅 行葦}: "os velhos de cabelo amarelado e costas de 台 (manchadas, como o peixe 鮐; veja o [[Erya]], acima), que são conduzidos e amparados" (o banquete dos anciãos).
-b: {焉得諼草？言樹之背 @詩 國風 伯兮}: a mulher cujo marido foi para a guerra: "onde achar a erva do esquecimento? Vou plantá-la atrás (da casa)" (de memória, os comentadores leem 背 como 北堂, a sala do lado norte); {背盟不祥 @左 成公 1}: "romper um juramento (virar-lhe as costas) traz desgraça".
+b: {焉得諼草？言樹之背 @詩 國風 伯兮}: a mulher cujo marido foi para a guerra: "onde achar a erva do esquecimento? Vou plantá-la atrás (da casa)" (o 毛傳: "背，北堂也", "背 é a sala do norte"; [[Maoshi Zhengyi]]); {背盟不祥 @左 成公 1}: "romper um juramento (virar-lhe as costas) traz desgraça".
 c: {睟然見於面、盎於背 @孟 盡心上}: a bondade do homem nobre "aparece clara no rosto, e cheia nas costas".
 
 ## 腹
@@ -1677,7 +1677,7 @@ c: {有父母而無牝牡者與 @荀 賦篇}: a adivinha do bicho-da-seda: "tem 
 d: {牝而驪 @淮 道應訓}: o avaliador de cavalos 九方皋 diz que achou "um macho amarelo"; vão buscá-lo, e é "uma fêmea negra". 伯樂 explica ao duque que ele olha o que importa no cavalo e esquece a cor e o sexo (牝牡) — e o cavalo era de fato excelente.
 
 ## 羝
-a: {取蕭祭脂，取羝以軷 @詩 大雅 生民}: o sacrifício da colheita: "tomam a artemísia e a gordura, tomam um carneiro para o sacrifício 軷" (de memória, 軷 é o sacrifício aos caminhos).
+a: {取蕭祭脂，取羝以軷 @詩 大雅 生民}: o sacrifício da colheita: "tomam a artemísia e a gordura, tomam um carneiro para o sacrifício 軷" (o 毛傳: "軷，道祭也", "軷 é o sacrifício do caminho"; [[Maoshi Zhengyi]]).
 d: {使牧羝，羝乳乃得歸 @漢 卷54}: os Xiongnu mandam 蘇武 para o mar do Norte, "para pastorear carneiros machos: quando os machos derem leite, poderá voltar" (isto é, nunca).
 
 ## 隼
@@ -1938,7 +1938,7 @@ d: {繕宮室 @淮 時則訓}: "consertar as casas" (uma das tarefas do outono).
 o: 宮人, "a gente do 宮": {宮人：掌王之六寢之修 @周禮 天官冢宰}: o cargo que "cuida dos seis aposentos do rei" (limpeza, água, banho); {出舊宮人 @左 昭公 18}: num incêndio, "tiraram os antigos 宮人" para longe do fogo.
 
 ## 食
-a: {食之飲之 @詩 大雅 公劉}: "dava-lhes de comer, dava-lhes de beber" (食 = alimentar); {彼月而食 @詩 小雅 十月之交}: "aquela lua foi comida" (o eclipse; no mesmo poema, 日有食之, "o sol foi comido"); {惟洛食 @書 洛誥}: na escolha do lugar da nova cidade, "só o 洛 comeu": a resposta favorável da tartaruga (segundo o comentário 孔傳, a rachadura "come", segue, a linha de tinta traçada no casco; de memória).
+a: {食之飲之 @詩 大雅 公劉}: "dava-lhes de comer, dava-lhes de beber" (食 = alimentar); {彼月而食 @詩 小雅 十月之交}: "aquela lua foi comida" (o eclipse; no mesmo poema, 日有食之, "o sol foi comido"); {惟洛食 @書 洛誥}: na escolha do lugar da nova cidade, "só o 洛 comeu": a resposta favorável da tartaruga (o comentário 孔傳: "卜必先墨畫龜，然後灼之，兆順食墨", "primeiro se traça o casco com tinta, depois se queima; a rachadura segue, come, a tinta"; como o cita o 康熙字典, [[Wikisource]]).
 b: {七月食瓜 @詩 國風 七月}: "no sétimo mês come-se o melão"; {食我農夫 @詩 國風 七月}: "alimentamos os nossos lavradores"; {公賜之食，食舍肉 @左 隱公 1}: "o duque deu-lhe de comer; ele comeu e pôs de lado a carne" (潁考叔, que a guardava para a mãe).
 c: {食、色，性也 @孟 告子上}: "comer e o desejo são a natureza" (palavras de 告子, que 孟子 discute).
 d: {王者以民為天，而民以食為天 @漢 卷43}: "o rei tem o povo como o seu céu, e o povo tem a comida como o seu céu".
@@ -2635,7 +2635,7 @@ c: {又吞炭為啞，變其音 @策 趙 一}: 豫讓, para não ser reconhecido
 d: {故夫烏之啞啞，鵲之唶唶，豈嘗為寒暑燥溼變其聲哉 @淮 原道訓}: "o corvo faz 啞啞, a pega faz 唶唶: por acaso mudam o canto com o frio ou o calor, a seca ou a chuva?"; {或人啞爾笑曰 @法 01}: "alguém riu, 啞 (às gargalhadas), e disse".
 
 ## 鬼
-a: {內奰于中國，覃及鬼方 @詩 大雅 蕩}: "a ira dentro do país do meio chega até os 鬼方" (o 鬼方 do [[Hex63L3]] e do [[Hex64L4]]); {為鬼為蜮，則不可得 @詩 小雅 何人斯}: "se fosses um 鬼 ou um 蜮 (um bicho da água que ataca sem ser visto, segundo a tradição; de memória), não te poderia ver".
+a: {內奰于中國，覃及鬼方 @詩 大雅 蕩}: "a ira dentro do país do meio chega até os 鬼方" (o 鬼方 do [[Hex63L3]] e do [[Hex64L4]]); {為鬼為蜮，則不可得 @詩 小雅 何人斯}: "se fosses um 鬼 ou um 蜮 (o 毛傳: "蜮，短狐也"; 陸德明: "在水中含沙射人", "na água, com areia na boca, atira nas pessoas"; [[Maoshi Zhengyi]]), não te poderia ver".
 b: {鬼猶求食，若敖氏之鬼，不其餒而 @左 宣公 4}: "os mortos (鬼) ainda pedem comida: os 鬼 do clã 若敖 não vão passar fome?" (quem chora sabe que a família vai acabar, e com ela as oferendas); {鬼有所歸，乃不為厲 @左 昭公 7}: "o 鬼 que tem para onde voltar (歸) não se torna um espírito mau"; {非其鬼而祭之，諂也 @論 爲政}: "fazer oferendas a um 鬼 que não é o seu é bajulação".
 
 ## 禴
@@ -2678,7 +2678,7 @@ b: {王事敦我，政事一埤遺我 @詩 國風 北門}: "os assuntos do rei m
 c: {聞柳下惠之風者，薄夫敦，鄙夫寬 @孟 盡心下}: "quem ouve falar do jeito de 柳下惠: o mesquinho fica generoso (敦), o tacanho fica largo".
 
 ## 曳
-b: {子有衣裳，弗曳弗婁 @詩 國風 山有樞}: "tens roupas e não as arrastas (曳), não as vestes" (as roupas longas que se arrastam no chão); {輿曳柴而從之 @左 襄公 18}: um truque de guerra: "os carros arrastavam (曳) ramos atrás de si" (para levantar poeira e parecer um exército maior; de memória) (o 輿曳 do [[Hex38L3]]).
+b: {子有衣裳，弗曳弗婁 @詩 國風 山有樞}: "tens roupas e não as arrastas (曳), não as vestes" (as roupas longas que se arrastam no chão); {輿曳柴而從之 @左 襄公 18}: um truque de guerra: "os carros arrastavam (曳) ramos atrás de si" (o 太平御覽, 卷282, cita a frase com 以揚塵, "para levantar poeira"; [[Wikisource]]; o senhor de 齊 "teme que sejam muitos", 畏其眾也) (o 輿曳 do [[Hex38L3]]).
 c: {寧生而曳尾塗中 @莊 秋水}: a tartaruga: "prefiro viver arrastando (曳) a cauda na lama" (a morrer e ser guardada no templo).
 
 ## 藩
