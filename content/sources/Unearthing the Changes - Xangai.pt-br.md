@@ -467,7 +467,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 鄉 → 卿
 * [[Hex32L1]]
     * Shaughnessy: 初六㪫[[𠄨-sh]]貞凶亡卣鄉
-    * Nosso: 初六㪫[[𠄨-sh]]貞凶亡卣[[𥝢-sh]]
+    * Nosso: 初六[[㪫-sh]][[𠄨-sh]]貞凶亡卣[[𥝢-sh]]
     * Diferenças: 鄉 → [[𥝢-sh]]
 * [[Hex32L2]]
     * Shaughnessy: 九二𢘓亡
@@ -487,7 +487,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 緪其 → [[⿰糸𠄨-sh]]丌
 * [[Hex32L6]]
     * Shaughnessy: 上六㪫[[𠄨-sh]]貞凶[[sh-outer-black]]
-    * Nosso: 上六㪫[[𠄨-sh]]貞凶[[sh-outer-black]]
+    * Nosso: 上六[[㪫-sh]][[𠄨-sh]]貞凶[[sh-outer-black]]
     * Sem diferenças.
 
 ## [[Hex33]]

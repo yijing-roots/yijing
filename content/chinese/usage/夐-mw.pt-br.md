@@ -59,7 +59,7 @@ No [[Hex40L6]] (公用射隼于高墉之上), onde o texto recebido tem 隼 ("o 
     * Sobre o [[Hex32L1]] (p.28 do PDF): 夐 é 浚 em 王弼, e no [[Hex32L6]] 王弼 tem 振; 夐, 浚 e 振 tinham sons próximos e podiam ser trocados; "só o texto de 王弼 os separou em dois caracteres, o que parece um erro" (唯王弼本歧爲二字，似誤).
 * O [[Shuowen Jiezi]]: "夐，營求也。从𡕥，从人在穴上。《商書》曰：高宗夢得說，使百工夐求，得之傅巗。巗，穴也" — "夐 é 'procurar com empenho'. Tem 𡕥 (目 com 夂) e uma pessoa sobre uma cova. O 商書 diz: o rei 高宗 sonhou com 說, mandou os artesãos procurarem-no (夐求), e o acharam em 傅巗; 巗 é uma cova".
 * O [[Shuowen Jiezi]] dá 鵻 como "祝鳩", uma pomba, com 隼 como outra forma do mesmo caractere (segundo o [[Jicheng III]] e o [[Hou Naifeng 2009]]).
-* Nos outros manuscritos: o Manuscrito de Xangai perdeu o [[Hex40L6]]; no [[Hex32L1]] e no [[Hex32L6]] ele escreve 㪫 nos dois lugares, como a seda (um só caractere para 浚 e 振). O manuscrito de Dunhuang tem 隼.
+* Nos outros manuscritos: o Manuscrito de Xangai perdeu o [[Hex40L6]]; no [[Hex32L1]] e no [[Hex32L6]] ele escreve [[㪫-sh]] nos dois lugares, como a seda (um só caractere para 浚 e 振). O manuscrito de Dunhuang tem 隼.
 
 ### Formas antigas
 * 夐: o [[Zi Tools]] e o [[Xiaoxuetang]] não têm formas antigas de 夐, nem de 隼.

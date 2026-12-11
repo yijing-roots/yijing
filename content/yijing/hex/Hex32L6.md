@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：振恆，凶。
     mw: 尚六[[夐-mw]]恆兇
-    sh: 上六㪫[[𠄨-sh]]貞凶[[sh-outer-black]]
+    sh: 上六[[㪫-sh]][[𠄨-sh]]貞凶[[sh-outer-black]]
 variants:
   - s: jj
     r: "振"
