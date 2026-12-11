@@ -11,6 +11,7 @@ def get(c):
     if not os.path.exists(p) or os.path.getsize(p) < 100:
         u = 'https://zi.tools/api/zi/' + urllib.parse.quote(c)
         subprocess.run(['curl', '-s', '-m', '60', '-A', 'Mozilla/5.0', '-o', p, u], check=True)
+        __import__('time').sleep(2)   # be gentle with the site (>= 2 s between requests)
     return json.load(open(p))['yi'].get('tubrief', [])
 
 def img(e):

@@ -55,6 +55,7 @@ def img(code, font, size=96):
     p = os.path.join(D, 'img-%s-%04x-%d.png' % (re.sub(r'\W', '', font)[-8:], ord(code[0]), size))
     if not os.path.exists(p) or os.path.getsize(p) < 50:
         subprocess.run(['curl', '-s', '-m', '60', '-A', 'Mozilla/5.0', '-o', p, f'{B}/ImageText2/ShowImage.ashx?{q}'], check=True)
+        time.sleep(2)   # gentle with the images too
     a = Image.open(p).convert('RGBA'); bg = Image.new('RGBA', a.size, 'white'); bg.alpha_composite(a)
     g = bg.convert('L'); bb = Image.eval(g, lambda v: 255 - v).getbbox()
     return g.crop(bb) if bb else g
