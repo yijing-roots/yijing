@@ -19,7 +19,7 @@ def page(c, db, n=1):
         subprocess.run(['curl', '-s', '-m', '90', '-A', 'Mozilla/5.0', '-X', 'POST', '--data-urlencode', 'EudcFontChar=' + c,
                         '-d', f'ZiOrder=&PageNo={"" if n == 1 else n}&HeJiOrder=&Reference=&Category=&PaginalZiNum=100&ImageSize=36',
                         '-o', p, f'{B}/{db}/PageResult/PageResult'], check=True)
-        time.sleep(1)
+        time.sleep(2)   # be gentle with the site (>= 2 s between requests)
     return open(p, encoding='utf-8', errors='replace').read()
 
 IMG = re.compile(r'<img[^>]*ShowImage\.ashx\?text=([^&]*)&(?:amp;)?font=([^&"]*)[^>]*>')

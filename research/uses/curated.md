@@ -3672,3 +3672,37 @@ b: {三十九年，戰于千畝，王師敗績于姜氏之戎 @國 周語上}: "
 ## 驚
 a: {徐方繹騷，震驚徐方。如雷如霆，徐方震驚 @詩 大雅 常武}: "a terra de 徐 se agita; (o rei) sacode e assusta (震驚) a terra de 徐; como o trovão, como o raio, 徐 se sacode e se assusta (震驚)" (o mesmo 震驚 do [[Hex51]]); {蕭蕭馬鳴，悠悠斾旌。徒御不驚 @詩 小雅 車攻}: "os cavalos relincham, as bandeiras ondulam; os homens a pé e os cocheiros não se espantam (不驚)".
 b: {金奏作於下。驚而走出 @左 成公 12}: "os sinos tocaram embaixo (da sala): (郤至) assustou-se (驚) e saiu correndo".
+
+## 冬
+a: {冬日烈烈，飄風發發 @詩 小雅 四月}: "os dias de inverno (冬日) são cortantes, o vento sopra forte".
+b: {夏之日，冬之夜 @詩 國風 葛生}: "os dias do verão, as noites do inverno (冬)" (a viúva conta o tempo); {冬，十月，壬午，公子友帥師敗莒師于酈 @左 僖公 1}: "no inverno (冬), no décimo mês, no dia 壬午, o príncipe 友 levou o exército e derrotou o exército de 莒 em 酈" (as crônicas dividem cada ano em primavera, verão, outono e inverno).
+c: {冬日則飲湯，夏日則飲水 @孟 告子上}: "nos dias de inverno (冬日) bebe-se água quente, nos dias de verão, água fria".
+
+## 辰
+a: {我生不辰，逢天僤怒 @詩 大雅 桑柔}: "nasci fora do tempo (不辰), encontrei a ira grande do Céu"; {戊辰，王在新邑烝祭 @書 洛誥}: "no dia 戊辰, o rei, na nova cidade, fez o sacrifício de inverno" (辰 nos nomes dos dias).
+b: {庚辰，將殯于曲沃 @左 僖公 32}: "no dia 庚辰, iam velar o corpo (do duque) em 曲沃"; {爲政以德，譬如北辰，居其所，而眾星共之 @論 爲政}: "governar pela virtude é como a estrela polar (北辰): fica no seu lugar, e todas as estrelas giram à sua volta".
+
+## 也
+a: {昔先王受命，有如召公，日辟國百里，今也日蹙國百里 @詩 大雅 召旻}: "antes, quando os reis antigos receberam o mandato, havia um 召公: a cada dia o país crescia cem li; agora (今也), a cada dia encolhe cem li".
+b: {母也天只，不諒人只 @詩 國風 柏舟}: "ó mãe (母也), ó céu, vocês não entendem esta pessoa!"; {其爲人也孝弟，而好犯上者，鮮矣 @論 學而}: "quem, como pessoa (其爲人也), respeita os pais e os irmãos mais velhos e gosta de afrontar os superiores, é raro".
+
+## 襦
+b: {公在乾侯．徵褰與襦 @左 昭公 25}: numa canção de crianças citada como profecia: "o duque está em 乾侯; pede calças e jaqueta (襦)".
+c: {大獄一衣，小獄襦袴 @呂 卷十八}: 鄧析 cobrava pelos processos: "por um processo grande, uma roupa; por um pequeno, uma jaqueta (襦) e calças".
+
+## 勒
+c: {馬四匹，攸勒、氍氈、羅纓、鈎膺、豹弁、匿 @書 封許之命}: entre os presentes do rei: "quatro cavalos, o cabresto com o freio (攸勒)…" (texto das tiras de 清華, c. 305 AEC); {物勒工名，以考其誠 @呂 卷十}: "em cada objeto se grava (勒) o nome do artesão, para verificar a sua honestidade".
+
+## 齊
+a: {思齊大任，文王之母 @詩 大雅 思齊}: "ó grave (齊) 大任, a mãe do rei Wen" (o 毛傳: "齊，莊", "齊 é grave, reverente"); {既齊既稷，既匡既勑 @詩 小雅 楚茨}: no sacrifício: "tudo em ordem (齊), tudo rápido, tudo correto, tudo arrumado"; {予齊百工，伻從王于周 @書 洛誥}: "eu ponho em ordem (齊) os cem oficiais e os mando seguir o rei a 周".
+b: {何彼穠矣，華如桃李，平王之孫，齊侯之子 @詩 國風 何彼襛矣}: "como é viçosa, flor de pessegueiro e de ameixeira: neta do rei 平, filha do senhor de 齊 (齊侯)" (o nome do país, a partir daqui o uso mais comum).
+
+## 辯
+b: {子辭，君必辯焉 @左 僖公 4}: ao príncipe acusado: "explique-se (子辭), e o duque certamente esclarecerá (辯) a questão".
+c: {予豈好辯哉？予不得已也 @孟 滕文公下}: "acaso eu gosto de discutir (辯)? Não posso evitar".
+
+## 浴
+b: {浴乎沂，風乎舞雩，詠而歸 @論 先進}: o sonho de 曾晳: "banhar-se (浴) no rio 沂, tomar a brisa no altar da chuva (舞雩), e voltar cantando"; {孔子沐浴而朝 @論 憲問}: "孔子 lavou a cabeça e o corpo (沐浴) e foi à corte" (antes de um pedido grave, ao duque).
+
+## 半
+b: {食之，舍其半 @左 宣公 2}: 靈輒, faminto, recebe comida: "comeu, e deixou a metade (舍其半)" (para levar à mãe); {晉人無信，半涉而薄我 @左 僖公 33}: "os de 晉 não têm palavra: atacam-nos quando estamos no meio da travessia (半涉)".
