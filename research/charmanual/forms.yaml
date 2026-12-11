@@ -623,3 +623,7 @@
 河: {jiaguwen: [0, 28, 52], jinwen: [0], chuwenzi: [1], qinwenzi: [0], zt: {jiaguwen: [['639_1_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1501_4_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['937_10_0', '上博, c. 300 AEC']], qinjian: [['315_6_0', '睡虎地, túmulo de c. 217 AEC']]}}
 遐: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['171_7_1', '汗簡, dinastia Song']]}}
 陂: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [], zt: {jinwen: [['2010_4_0', 'Zhou do Oeste final, c. 850-771 AEC']]}}
+疇: {jiaguwen: [0, 3, 17], jinwen: [], chuwenzi: [0], qinwenzi: [0], zt: {chujian: [['1147_10_0', '九店, túmulo do séc. IV AEC']], qinjian: [['384_5_0', '睡虎地, túmulo de c. 217 AEC']]}}
+傾: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {頃: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['249_0_1', '睡虎地, túmulo de c. 217 AEC']]}}}}
+伏: {jiaguwen: [0, 1], jinwen: [0], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['246_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
+莽: {jiaguwen: [0], jinwen: [0], chuwenzi: [], qinwenzi: [0], zt: {jiaguwen: [['54_3_0', 'grupo 𠂤, reinado de 武丁, c. 1250-1190 AEC']], qinjian: [['19_5_0', '睡虎地, túmulo de c. 217 AEC']]}}

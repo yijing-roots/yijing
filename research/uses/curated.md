@@ -2839,3 +2839,18 @@ a: {降爾遐福，維日不足 @詩 小雅 天保}: "(o céu) te manda uma sort
 b: {遵彼汝墳，伐其條肄。既見君子，不我遐棄 @詩 國風 汝墳}: "pela margem do rio 汝, corto os brotos novos; já vi o meu senhor: ele não me deixou de lado, longe (遐棄)".
 ## 陂
 b: {彼澤之陂，有蒲與荷 @詩 國風 澤陂}: "na margem (陂) daquele lago há juncos e lótus"; {澤不陂，川不梁 @國 周語中}: num país mal cuidado, "os lagos não têm diques (陂), os rios não têm pontes".
+
+## 疇
+b: {我有田疇，子產殖之 @左 襄公 30}: uma canção do povo de 鄭: "temos campos lavrados (田疇): 子產 os fez produzir"; {田疇荒蕪，資用乏匱 @國 周語下}: "os campos (田疇) viram mato, as provisões faltam"; {疇昔之羊，子為政 @左 宣公 2}: o cocheiro que não ganhou da carne: "o carneiro de outro dia (疇昔), quem mandava era você; hoje quem manda sou eu" (e leva o carro para o meio dos inimigos); {天乃錫禹洪范九疇 @書 洪範}: "então o céu deu a 禹 o grande modelo em nove partes (九疇, 'nove categorias')".
+
+## 傾
+a: {哲夫成城，哲婦傾城 @詩 大雅 瞻卬}: "o homem sábio ergue a cidade, a mulher sábia derruba (傾) a cidade"; {曾是莫聽，大命以傾 @詩 大雅 蕩}: "e ninguém escutou: o grande mandato caiu (傾)".
+b: {蓋均無貧，和無寡，安無傾 @論 季氏}: "onde há igualdade não há pobreza, onde há harmonia não há poucos, onde há paz não há queda (傾)".
+
+## 伏
+a: {王在靈囿，麀鹿攸伏 @詩 大雅 靈臺}: "o rei está no parque sagrado, onde as corças se deitam (伏)"; {潛雖伏矣，亦孔之炤 @詩 小雅 正月}: o peixe no lago: "mesmo mergulhado e escondido (伏), é bem visível".
+b: {寡君越在草莽，未獲所伏 @左 定公 4}: 申包胥 pede socorro a 秦: "o meu senhor fugiu para o mato (草莽) e ainda não achou onde se deitar (伏)".
+
+## 莽
+b: {吳日敝於兵，暴骨如莽 @左 哀公 1}: "吳 se gasta a cada dia na guerra: os ossos ficam expostos como o capim (莽)".
+c: {在國曰市井之臣，在野曰草莽之臣，皆謂庶人 @孟 萬章下}: "na cidade se diz 'servo do mercado', no campo 'servo do mato (草莽)': os dois querem dizer o povo comum".
