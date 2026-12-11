@@ -11,12 +11,13 @@ zhouyi: # judgement
     sh: …
     xp: …天子小人弗克
 variants:
-  - s: jd
+  - s: yin
     e: "京房"
-    et: "edição de Jing Fang (京房)"
+    et: "Jing Fang (京房)"
+    d: "séc. I AEC"
     r: "亨"
     v: "享"
-    p: "[[Wang Huaping 2020]] p.110"
+    p: "[[Wang Huaping 2020]] p.110 (o [[Jingdian Shiwen]] diz só 京云獻也: para 京, é oferecer)"
   - s: yin
     e: "左傳（僖公二十五年）"
     et: "Zuozhuan (春秋左氏傳), duque 僖, ano 25 (635 AEC)"

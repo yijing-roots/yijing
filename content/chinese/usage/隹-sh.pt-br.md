@@ -1,5 +1,5 @@
 ---
-title: 隹 por 唯 (manuscrito de Xangai)
+title: 隹 por 甕 (manuscrito de Xangai)
 ---
 No [[Hex48L2]], o Manuscrito de Xangai tem aqui um pássaro, 隹; os editores imprimem 佳:
 

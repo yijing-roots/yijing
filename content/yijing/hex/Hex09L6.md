@@ -16,19 +16,13 @@ zhouyi: # judgement
   source_notes:
     dh: P.2616
 variants:
-  - s: jd
-    e: "子夏傳"
-    et: "Zixia zhuan (子夏傳)"
-    r: "德"
-    v: "得"
-    p: "[[Wang Huaping 2020]] p.78 · [[月幾望]]"
   - s: yin
-    e: "京房、虞翻"
-    et: "Jing Fang e Yu Fan (京房、虞翻)"
-    d: "séc. I AEC (京房) e séc. III EC (虞翻)"
+    e: "子夏傳、京房、虞翻"
+    et: "Zixia zhuan, Jing Fang e Yu Fan (子夏傳、京房、虞翻)"
+    d: "séc. I AEC (京房) e séc. III EC (虞翻); o 子夏傳, de data incerta"
     r: "德"
     v: "得"
-    p: "[[Wang Huaping 2020]] p.78 · [[月幾望]]"
+    p: "[[Wang Huaping 2020]] p.78 (sem dizer a fonte; não está no [[Jingdian Shiwen]] desta linha) · [[月幾望]]"
   - s: jd
     e: "子夏傳"
     et: "Zixia zhuan (子夏傳)"

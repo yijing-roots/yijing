@@ -23,7 +23,7 @@ O nome do [[Hex26]] (大畜) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de
 * **Composição:** ⿱大䈞, mais a marca ＝: um 合文 de 大 e 䈞.
     * 大: a pessoa de braços abertos, "grande".
     * 䈞 (⿱竹亯): 竹 (o bambu) sobre 亯 (o templo de oferendas).
-* Na nota 5 dos editores ([[Tsinghua IV]], pp.142-146 do PDF): é o 合文 de 大管. Xangai tem 大竺, o texto recebido 大畜. 管 é 从亯、竹聲; o 竺 de Xangai também tem 竹 dando o som. 畜 (rima 覺, inicial 透) e 竹, 竺 (rima 覺, inicial 端) soam parecido.
+* Na nota 5 dos editores ([[Tsinghua IV]], pp.142-146 do PDF): é o 合文 de 大管. Xangai tem 大竺 (na nossa transcrição, 大[[⿱竺土-sh]]: 竺 com 土), o texto recebido 大畜. 管 é 从亯、竹聲; o 竺 de Xangai também tem 竹 dando o som. 畜 (rima 覺, inicial 透) e 竹, 竺 (rima 覺, inicial 端) soam parecido.
 * Os outros textos: veja o [[Hex26]], onde os nomes estão lado a lado.
 
 ### Formas antigas
