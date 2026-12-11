@@ -26,6 +26,8 @@ from the PDF page (page fractions) to the photo (pixels), found with SIFT, is ca
 mwhn_hom.json; column positions on the PDF pages come from mwhn_cols.json.
 The fit is good to about 10-20 px (a character is ~100-130 px), but the silk is not flat:
 confirm every crop by eye. Column map: mwhn_cols.json, {key: [page, x at mid-height, slope]}
+(+ optional knots [[y, x], ...] for the columns that bend: 59-64上, where the silk was mounted
+curved; the strip then follows the bend piece by piece, see mwcols/knots.json)
 (rebuilt 2026-12-10, see research/tools/mwcols/ and the README; the old one sent two keys to
 the same column in many places). Still confirm the column by its text (--side, or --wide 2).
 """
@@ -69,26 +71,54 @@ def pitch_of(p):
     return (same[-1] - same[0]) / (len(same) - 1)
 
 
+def knots(k):
+    """The column's [[y, x], ...] polyline, when the map has one (bent columns, e.g. 59-64上)."""
+    return next((v for v in COLS[k][3:] if isinstance(v, list)), None)
+
+
 def col_x(k, y):
-    """x (page fraction) of column k at height y: [page, x at y=0.5, slope dx/dy(, note)]."""
+    """x (page fraction) of column k at height y: [page, x at y=0.5, slope dx/dy(, knots)(, note)].
+    With knots ([[y, x], ...]) the x is interpolated along them (straight beyond the ends)."""
     v = COLS[k]
+    kn = knots(k)
+    if kn:
+        ys, xs = [a for a, _ in kn], [b for _, b in kn]
+        if ys[0] <= y <= ys[-1]:
+            return float(np.interp(y, ys, xs))
+        i = 0 if y < ys[0] else -2
+        return xs[i] + (xs[i + 1] - xs[i]) / (ys[i + 1] - ys[i]) * (y - ys[i])
     return v[1] + (v[2] if len(v) > 2 else 0.0) * (y - 0.5)
 
 
 def column_strip(k, wide=0, y0=0.03, y1=0.97, scale=1.0):
-    """Straightened colour strip of column k; returns (img, f, H, quad-transform)."""
+    """Straightened colour strip of column k; returns (img, f, pieces).
+    pieces = [(strip y of the piece's top, M photo->piece)]: one piece for a straight column,
+    one per knot interval for a bent one (see strip_to_photo)."""
     p = COLS[k][0]
     f, H = PAGE2F[p]
     pt = pitch_of(p)
     hw = pt * (0.55 + wide)
-    xa, xb = col_x(k, y0), col_x(k, y1)  # the columns lean a little: follow the slope
-    quad = tomus(H, [(xa + hw, y0), (xa - hw, y0), (xb - hw, y1), (xb + hw, y1)])
-    quad = [(quad[1]), (quad[0]), (quad[3]), (quad[2])]  # tl, tr, br, bl
-    w = int(np.linalg.norm(quad[1] - quad[0]) * scale)
-    h = int(np.linalg.norm(quad[3] - quad[0]) * scale)
-    M = cv2.getPerspectiveTransform(np.float32(quad), np.float32([(0, 0), (w, 0), (w, h), (0, h)]))
-    out = cv2.warpPerspective(photo(f), M, (w, h), flags=cv2.INTER_CUBIC)
-    return out, f, M
+    kn = knots(k)
+    ys = [y0] + ([a for a, _ in kn if y0 < a < y1] if kn else []) + [y1]
+    w, parts, pieces, top = None, [], [], 0
+    for ya, yb in zip(ys, ys[1:]):
+        xa, xb = col_x(k, ya), col_x(k, yb)  # the columns lean (and some bend): follow them
+        quad = tomus(H, [(xa + hw, ya), (xa - hw, ya), (xb - hw, yb), (xb + hw, yb)])
+        quad = [(quad[1]), (quad[0]), (quad[3]), (quad[2])]  # tl, tr, br, bl
+        if w is None:
+            w = int(np.linalg.norm(quad[1] - quad[0]) * scale)
+        h = max(1, int(np.linalg.norm(quad[3] - quad[0]) * scale))
+        M = cv2.getPerspectiveTransform(np.float32(quad), np.float32([(0, 0), (w, 0), (w, h), (0, h)]))
+        parts.append(cv2.warpPerspective(photo(f), M, (w, h), flags=cv2.INTER_CUBIC))
+        pieces.append((top, M))
+        top += h
+    return np.vstack(parts), f, pieces
+
+
+def strip_to_photo(pieces, x, y):
+    """A point of a column strip -> museum photo pixels."""
+    top, M = [pc for pc in pieces if pc[0] <= y][-1]
+    return cv2.perspectiveTransform(np.float32([[[x, y - top]]]), np.linalg.inv(M))[0][0]
 
 
 def ink_mask(bgr):
@@ -161,8 +191,8 @@ def find_old(old, colkey):
     z = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.width)
     Hh, W = z.shape
     pt = pitch_of(p)
-    ext = pt + abs(COLS[k][2] if len(COLS[k]) > 2 else 0) * 0.45
-    x0, x1 = int((x - ext) * W), int((x + ext) * W)
+    xs = [col_x(k, y) for y in np.linspace(0.03, 0.97, 25)]
+    x0, x1 = int((min(xs) - pt) * W), int((max(xs) + pt) * W)
     strip = z[:, x0:x1]
     t = cv2.imread(old, cv2.IMREAD_GRAYSCALE)
     best = (-1,)
@@ -238,9 +268,8 @@ def main():
     if len(a.args) >= 3:
         n = int(a.args[2])
         y0, y1 = segs[n]
-        Mi = np.linalg.inv(M0)
         cx, cy = s0.shape[1] / 2, (y0 + y1) / 2
-        c = cv2.perspectiveTransform(np.float32([[[cx, cy]]]), Mi)[0][0]
+        c = strip_to_photo(M0, cx, cy)
         im, _ = tight(photo(f), c[0], c[1], max(y1 - y0, s0.shape[1] * .8))
         out = a.out or tmp(f'hn_{k}_{n}.png')
         cv2.imwrite(out, im)

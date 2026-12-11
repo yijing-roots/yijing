@@ -37,7 +37,11 @@ for f in sorted(glob.glob('content/chinese/usage/*-mw.pt-br.md')):
         if mv > best[0]: best = (mv, ml, tt.shape)
     mv, ml, sh = best
     x, y = (ml[0] + sh[1]/2) / z.shape[1], (ml[1] + sh[0]/2) / z.shape[0]
-    cand = [(abs(v[1] + (v[2] if len(v) > 2 else 0) * (y - .5) - x), k) for k, v in cols.items() if v[0] == p]
+    def cx(v):
+        kn = next((u for u in v[3:] if isinstance(u, list)), None)
+        if kn: return float(np.interp(y, [a for a, _ in kn], [b for _, b in kn]))
+        return v[1] + (v[2] if len(v) > 2 else 0) * (y - .5)
+    cand = [(abs(cx(v) - x), k) for k, v in cols.items() if v[0] == p]
     k = min(cand)[1]
     hx = sorted(links.get(name, []))
     print(k, '%.2f' % mv, name, ' '.join('%s:%s(%d)' % (h, seq[int(h)][1], seq[int(h)][0]) for h in hx), flush=True)
