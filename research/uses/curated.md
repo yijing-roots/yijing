@@ -3122,3 +3122,40 @@ b: {未幾見兮，突而弁兮 @詩 國風 甫田 (齊風)}: "pouco tempo sem v
 a: {我心憚暑，憂心如薰 @詩 大雅 雲漢}: (na seca) "o meu coração teme o calor: o coração aflito está como defumado (薰)".
 b: {一薰一蕕，十年尚猶有臭 @左 僖公 4}: (uma consulta) "uma erva perfumada (薰) e uma erva fedida: dez anos depois, ainda há o cheiro".
 c: {越人薰之以艾 @莊 讓王}: (o príncipe escondido na caverna) "a gente de 越 o tirou com a fumaça (薰) de artemísia".
+
+## 鞏
+a: {藐藐昊天，無不克鞏 @詩 大雅 瞻卬}: "o vasto céu: não há nada que ele não possa firmar (鞏)".
+b: {鞏朔、韓穿為上軍大夫 @左 宣公 12}: "鞏朔 e 韓穿 eram oficiais do exército de cima" (鞏 em nomes de pessoas e de um feudo de Zhou).
+
+## 渥
+a: {益之以霢霂，既優既渥 @詩 小雅 信南山}: "e ainda a garoa: (a terra) fica farta, encharcada (渥)".
+b: {赫如渥赭，公言錫爵 @詩 國風 簡兮}: (o dançarino) "vermelho como se banhado (渥) em ocre: o senhor manda dar-lhe uma taça".
+
+## 面
+a: {匪面命之，言提其耳 @詩 大雅 抑}: "não só te ordenei cara a cara (面): puxei-te pela orelha"; {有靦面目，視人罔極 @詩 小雅 何人斯}: "tens rosto (面目) e olhos de gente, mas olhas os outros sem limite".
+
+## 朝
+a: {終朝采綠，不盈一匊 @詩 小雅 采綠}: "a manhã inteira (終朝) colhendo o capim verde, e não enche as duas mãos" (o 終朝 do [[Hex06L6]]); {古公亶父，來朝走馬 @詩 大雅 緜}: "o antigo senhor 亶父 veio de manhã (朝) a cavalo"; {鐘鼓既設，一朝饗之 @詩 小雅 彤弓}: "os sinos e os tambores estão postos: numa manhã (一朝) o banquete".
+
+## 驅
+a: {載馳載驅，周爰咨諏 @詩 小雅 皇皇者華}: "galopo, toco os cavalos (驅), e em toda parte pergunto e me informo".
+b: {伯也執殳，爲王前驅 @詩 國風 伯兮}: "o meu senhor leva o bastão de guerra e vai na frente (前驅) do rei".
+
+## 狩
+a: {東有甫草，駕言行狩 @詩 小雅 車攻}: "no leste há o grande capinzal: atrelamos e vamos caçar (狩)"; {之子于狩，言韔其弓 @詩 小雅 采綠}: "se ele for caçar (狩), eu guardo o seu arco na capa".
+b: {公狩于郎 @左 桓公 4}: "o duque caçou (狩) em 郎"; {不狩不獵，胡瞻爾庭有縣貆兮 @詩 國風 伐檀}: "não caças (狩) nem montas armadilhas: como é que há texugos pendurados no teu pátio?".
+
+## 握
+a: {握粟出卜，自何能穀 @詩 小雅 小宛}: "com um punhado (握) de grão vou consultar a sorte: de onde virá o bem?" (o grão como pagamento do adivinho).
+b: {視爾如荍，貽我握椒 @詩 國風 東門之枌}: "olho-te como uma malva; tu me dás um punhado (握) de pimenta".
+
+## 漏
+a: {相在爾室，尚不愧于屋漏 @詩 大雅 抑}: "olha (como estás) no teu quarto: que não tenhas vergonha nem diante do canto escondido (屋漏)".
+b: {齊寺人貂始漏師于多魚 @左 僖公 2}: "o eunuco 貂, de 齊, foi o primeiro a vazar (漏) (os planos d)o exército em 多魚".
+
+## 敝
+b: {公子辱於敝邑 @國 晉語八}: "o príncipe se humilha vindo à nossa pobre cidade (敝邑)"; {國家之敝 @左 襄公 13}: "o desgaste (敝) do país".
+
+## 隕
+a: {心之憂矣，涕既隕之 @詩 小雅 小弁}: "a tristeza do coração: as lágrimas já caíram (隕)".
+b: {桑之落矣，其黃而隕 @詩 國風 氓}: "quando a amoreira perde as folhas, elas amarelam e caem (隕)"; {隕石于宋五 @左 僖公 16}: "caíram (隕) pedras em 宋, cinco"; {隕霜殺菽 @左 定公 1}: "caiu (隕) geada e matou o feijão".
