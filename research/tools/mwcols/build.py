@@ -45,6 +45,11 @@ for p, (c0, c1, h) in PAGES.items():
             elif lo: x = known[lo[-1]][0] - pitch * (c - lo[-1])
             else: x = known[hi[0]][0] + pitch * (hi[0] - c)
             out[f'{c}{h}'] = [p, round(float(x), 4), round(sl, 4), 'no text found']
+# the columns that bend (59-64上, measured by hand on the museum photo and Zhang's, 2026-12-11):
+# their knots [[y, x], ...] are kept in knots.json and appended here
+for k, kn in json.load(open('knots.json')).items():
+    ys, xs = [a for a, _ in kn], [b for _, b in kn]
+    out[k] = [out[k][0], round(float(np.interp(0.5, ys, xs)), 4), round(float(np.polyfit(ys, xs, 1)[0]), 4), kn] + [v for v in out[k][3:] if isinstance(v, str)]
 json.dump(out, open('mwhn_cols_new.json', 'w'), indent=0, ensure_ascii=False)  # check, then copy to ../mwhn_cols.json
 for p in PAGES:
     xs = [(int(k[:-1]), v[1]) for k, v in out.items() if v[0] == p]

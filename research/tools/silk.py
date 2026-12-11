@@ -7,7 +7,7 @@ COL: column number (1-93), HALF: 上 or 下 (or u / l).
 Y0 Y1: optional vertical fraction (0..1) of the page to keep (default whole strip).
 --wide N: include N neighbouring columns each side (default 0).
 
-Column positions: research/tools/mwhn_cols.json ([page, x at mid-height, slope]),
+Column positions: research/tools/mwhn_cols.json ([page, x at mid-height, slope(, knots)]),
 the map checked by eye and by content on 2026-12-10 (see research/tools/mwcols/).
 The crop is a plain rectangle centred on the column's mid-height x: the columns lean
 a little, so a long crop can drift to the edge (use --wide 1 or mwhn.py).
@@ -117,12 +117,15 @@ def main():
     cols = columns()
     key = f'{a.col}{half}'
     pno, x = cols[key][0], cols[key][1]
+    y0, y1 = (a.y + [0.04, 0.97])[:2] if a.y else (0.04, 0.97)
+    kn = next((v for v in cols[key][3:] if isinstance(v, list)), None)
+    if kn:  # a bent column (59-64上): centre the crop on the bend at the middle of the y range
+        x = float(np.interp((y0 + y1) / 2, [p for p, _ in kn], [q for _, q in kn]))
     # column pitch from neighbours
     same = sorted(v[1] for v in cols.values() if v[0] == pno)
     pitch = (same[-1] - same[0]) / max(1, len(same) - 1)
     im = render(pno, a.dpi)
     W, H = im.size
-    y0, y1 = (a.y + [0.04, 0.97])[:2] if a.y else (0.04, 0.97)
     hw = pitch * (0.62 + a.wide)
     box = (int((x - hw) * W), int(y0 * H), int((x + hw) * W), int(y1 * H))
     out = a.out or f'silk_{a.col}{half}.png'

@@ -145,8 +145,15 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
   upper half leaves its lower half empty, and characters of known lines (the usage-page crops,
   e.g. Hex45L3 䦈 in 59下, Hex07L3 in 50上, Hex36L1 in 51上, Hex21L5 in 79下) sit in the right
   column (`mwcols/build.py` holds the numbering; `mwcols/hexcheck.py` checks every -mw crop
-  against the hexagram order; known spot: at the bottom of 63上/64上 the two keys converge, the 64上 strip
-  shows 63上's 于貳掾). The printed labels under the columns are not reliable for this:
+  against the hexagram order; bent columns: on p.20 (47-64上) the silk of
+  59-64上 was mounted curved, the columns bend left by up to half a column below mid-height,
+  so a straight line put the 64上 strip on 63上's 于貳掾 and 61-63上 between two columns at
+  the bottom; since 2026-12-11 these keys carry a 4th item, knots `[[y, x], ...]` (measured by
+  hand on the museum photo and Zhang's, kept in `mwcols/knots.json`, appended by `build.py`),
+  and `mwhn.py` / `silk.py` / `hexcheck.py` follow them; 64上 has no silk below about y 0.72).
+  Also given knots (ws/photos11): 63下 (text only at its top; it crossed 62下), 36下 (it ran onto 35下),
+  56下, 74上, 78上 (slope 0 in the old map: now midway between their neighbours). Still converging
+  at the bottom: 19上/20上 and 27下/28下 (not checked). `research/tools/mwcols/knots.json` holds them all. The printed labels under the columns are not reliable for this:
   on several pages they are shifted by up to one column. Still confirm a crop by its text.
 - `mwhn.py --side FILE X Y R`: the museum photo around X,Y beside the same region of
   mawangdui-hi.pdf warped onto it (they line up to a few px): the quickest way to find and count.
