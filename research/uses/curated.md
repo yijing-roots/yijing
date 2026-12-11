@@ -2854,3 +2854,17 @@ b: {寡君越在草莽，未獲所伏 @左 定公 4}: 申包胥 pede socorro a �
 ## 莽
 b: {吳日敝於兵，暴骨如莽 @左 哀公 1}: "吳 se gasta a cada dia na guerra: os ossos ficam expostos como o capim (莽)".
 c: {在國曰市井之臣，在野曰草莽之臣，皆謂庶人 @孟 萬章下}: "na cidade se diz 'servo do mercado', no campo 'servo do mato (草莽)': os dois querem dizer o povo comum".
+
+## 興
+a: {夙興夜寐，毋忝爾所生 @詩 小雅 小宛}: "levanta-te cedo (夙興), deita-te tarde, não envergonhes quem te deu a vida"; {乃寢乃興，乃占我夢 @詩 小雅 斯干}: "deito-me, levanto-me (興), e interpreto o meu sonho"; {有渰萋萋，興雨祁祁 @詩 小雅 大田}: "as nuvens se juntam, a chuva se levanta (興) farta".
+
+## 攻
+a: {經始靈臺，經之營之。庶民攻之，不日成之 @詩 大雅 靈臺}: "começaram a medir a torre sagrada, mediram e planejaram; o povo a trabalhou (攻), em poucos dias ficou pronta"; {它山之石，可以攻玉 @詩 小雅 鶴鳴}: "a pedra de outro monte serve para trabalhar (攻) o jade"; {我車既攻，我馬既同 @詩 小雅 車攻}: "os nossos carros estão prontos (攻), os nossos cavalos emparelhados".
+b: {令軍吏呼城，儆將攻之 @國 晉語九}: "mandou os oficiais gritarem à cidade, avisando que iam atacá-la (攻)".
+
+## 彭
+a: {出車彭彭，旂旐央央 @詩 小雅 出車}: "os carros saem com estrondo (彭彭), as bandeiras brilham".
+b: {汶水湯湯，行人彭彭 @詩 國風 載驅}: "o rio 汶 corre cheio, os viajantes passam em multidão (彭彭)"; {清人在彭，駟介旁旁 @詩 國風 清人}: "os homens de 清 estão em 彭 (um lugar); as quatro parelhas de couraça, fortes (旁旁)".
+
+## 撝
+c: {莊王親自手旌，左右撝軍退舍七里 @公羊 宣公}: "o rei 莊 em pessoa pegou a bandeira e, agitando-a (撝) à esquerda e à direita, fez o exército recuar sete léguas".
