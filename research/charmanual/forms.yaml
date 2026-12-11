@@ -640,3 +640,6 @@
 獄: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['1413_2_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['867_2_1', '上博, c. 300 AEC']], qinjian: [['297_5_0', '睡虎地, túmulo de c. 217 AEC']]}}
 貫: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {毌: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {jinwen: [['909_4_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']]}}}, zt: {qinjian: [['207_0_0', '嶽麓書院, c. 220 AEC']]}}
 寵: {jiaguwen: [], jinwen: [0, 3], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['1006_2_0', 'Zhou do Oeste final, c. 850-771 AEC']], chujian: [['688_9_0', '包山, túmulo de c. 316 AEC']], qinjian: [['222_6_0', '睡虎地, túmulo de c. 217 AEC']]}}
+果: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [11], qinwenzi: [0], zt: {jinwen: [['728_5_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['544_1_4', '郭店, túmulo de c. 300 AEC']], qinjian: [['166_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+廬: {jiaguwen: [], jinwen: [1], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['277_7_0', '嶽麓書院, c. 220 AEC']]}}
+遠: {jiaguwen: [0], jinwen: [0, 1], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['192_0_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['165_10_3', '上博, c. 300 AEC']], qinjian: [['45_0_1', '睡虎地, túmulo de c. 217 AEC']]}}

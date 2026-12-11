@@ -2902,3 +2902,13 @@ b: {三歲貫女，莫我肯顧 @詩 國風 碩鼠}: ao rato grande: "três anos
 
 ## 寵
 b: {遂伐驪戎，克之。獲驪姬以歸，有寵，立以為夫人 @國 晉語一}: "atacou os 驪戎 e os venceu; trouxe 驪姬, que ganhou o seu favor (有寵), e a fez esposa principal" (o começo de uma longa desgraça em 晉); {哀無德，不哀無寵 @國 晉語九}: "lamenta-se não ter virtude, não se lamenta não ter favor (寵)".
+
+## 果
+b: {惡果敢而窒者 @論 陽貨}: 孔子 detesta "os decididos (果敢) que são fechados"; {欒伯請公族大夫，公曰：「荀家惇惠，荀會文敏，黶也果敢 @國 晉語七}: "荀家 é generoso, 荀會 é culto e rápido, 黶 é decidido (果敢)".
+c: {夫柤梨橘柚果蓏之屬，實熟則剝則辱，大枝折，小枝泄 @莊 人間世}: o carvalho sagrado fala em sonho: "a pereira, a laranjeira, o pomelo, as árvores de fruto (果): quando o fruto amadurece, são despojadas (剝) e maltratadas, os galhos grandes quebrados, os pequenos arrancados" (por isso a árvore inútil vive muito).
+
+## 廬
+a: {中田有廬，疆埸有瓜。是剝是菹，獻之皇祖 @詩 小雅 信南山}: "no meio do campo há uma cabana (廬); nos limites, há melões; descascam-nos (剝) e os põem em conserva, e os oferecem ao augusto antepassado" (廬 e 剝 juntos, como no [[Hex23L6]]); {于時廬旅，于時言言，于時語語 @詩 大雅 公劉}: quando 公劉 chega ao novo lugar: "ali fizeram abrigos (廬) para os viajantes, ali falaram e conversaram".
+
+## 遠
+a: {取譬不遠，昊天不忒 @詩 大雅 抑}: "o exemplo não está longe (不遠): o céu imenso não erra"; {柔遠能邇，以定我王 @詩 大雅 民勞}: "acalmar os de longe (遠), cuidar dos de perto, para firmar o nosso rei"; {兄弟昏姻，無胥遠矣 @詩 小雅 角弓}: "irmãos e parentes por casamento, não se afastem (遠) uns dos outros".
