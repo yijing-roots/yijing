@@ -3737,3 +3737,63 @@ b: {邦有道，貧且賤焉，恥也 @論 泰伯}: "quando o país (邦) tem o 
 
 ## 鍵
 * Poucas vezes nos textos antigos (Reinos Combatentes e Han), como "tranca, fechadura".
+
+## 巧
+a: {巧言如簧，顏之厚矣 @詩 小雅 巧言}: "as palavras hábeis (巧言) soam como a palheta (de um instrumento): que cara de pau!".
+b: {巧笑倩兮，美目盼兮 @詩 國風 碩人}: "o sorriso gracioso (巧笑), as covinhas; os belos olhos, o preto e o branco nítidos"; {巧言、令色、足恭，左丘明恥之 @論 公冶長}: "palavras hábeis, cara agradável, reverência exagerada: 左丘明 tinha vergonha disso".
+
+## 豨
+* Raro antes dos Han: {狗豨猶有鬭 @墨 耕柱}: "até os cães e os porcos (豨) brigam". Nos Han é sobretudo um nome de pessoa (陳豨).
+
+## 閨
+b: {私盟于閨門之外 @左 昭公 1}: "fizeram um pacto em segredo fora da porta pequena (閨門)"; {若篳門閨竇 @左 襄公 10}: "(gente como nós) de porta de vime e porta-buraco (閨竇)" (a casa pobre).
+
+## 濯
+a: {誰能執熱，逝不以濯 @詩 大雅 桑柔}: "quem consegue segurar o que queima sem molhar (濯) as mãos?"; {四牡蹻蹻，鉤膺濯濯 @詩 大雅 崧高}: "os quatro cavalos, altivos; os enfeites do peito, brilhantes (濯濯)".
+b: {赫赫厥聲，濯濯厥靈 @詩 商頌 殷武}: "glorioso o seu nome, brilhante (濯濯) o seu poder".
+
+## 筭
+* Nos textos dos Reinos Combatentes, sobretudo nos ritos do tiro com arco, como as varetas que contam os acertos: {一筭為奇 @儀 大射}: "uma vareta (筭) sobrando é 'ímpar'".
+
+## 吳
+a: {不吳不敖，胡考之休 @詩 周頌 絲衣}: "sem gritaria (吳), sem arrogância: a bênção de uma longa velhice".
+b: {吳人入楚，昭王出奔 @國 楚語下}: "o povo de 吳 entrou em 楚, e o rei 昭 fugiu".
+
+## 洫
+b: {卑宮室，而盡力乎溝洫 @論 泰伯}: "(禹) fez os palácios baixos e pôs toda a força nos canais (溝洫)"; {子駟為田洫 @左 襄公 10}: "子駟 fez os canais dos campos (田洫)".
+
+## 真
+* Não aparece nos textos mais antigos que temos (Zhou do Oeste e Primaveras e Outonos).
+c: {此真先君子之言也 @荀 非十二子篇}: "estas são de fato (真) as palavras dos antigos senhores"; {法刑苟信，虎化爲人，復反其真 @韓 揚權}: "se as leis e as penas são confiáveis, o tigre vira homem e volta à sua verdade (真)".
+
+## 斲
+a: {若作梓材，既勤樸斲 @書 梓材}: "como quem trabalha a madeira de catalpa: depois de desbastar e talhar (斲) com esforço…".
+b: {趙文子為室，斲其椽而礱之 @國 晉語八}: "趙文子 construía a casa: mandou talhar (斲) os caibros e poli-los".
+
+## 庸
+a: {王若曰：『誥告爾多方，非天庸釋有夏 @書 多方}: "o rei disse: 'anuncio a vós, muitos países: não foi o céu que (庸) abandonou os 夏'"; {因是謝人，以作爾庸 @詩 大雅 崧高}: "com a gente de 謝, faz a tua obra (庸)".
+
+## 杅
+* Poucas vezes nos textos antigos, como "a bacia": {用器：弓矢，耒耜，两敦，两杅 @儀 既夕禮}: "os objetos de uso (do enterro): o arco e as flechas, o arado, dois 敦, duas bacias (杅)".
+
+## 産
+c: {東方者春，春之爲言蠢也，産萬物者也 @禮 鄉飲酒義}: "o leste é a primavera; 'primavera' quer dizer 'mexer-se': é o que faz nascer (産) os dez mil seres"; {屈産之乘，寡人之駿馬也 @韓 十過}: "os cavalos de 屈産 são os meus melhores cavalos".
+
+## 編
+b: {或取一編菅焉 @左 昭公 27}: "alguém pegou um feixe trançado (編) de capim 菅".
+
+## 楛
+a: {瞻彼旱麓，榛楛濟濟 @詩 大雅 旱麓}: "olho o pé do monte 旱: as aveleiras e os 楛, cerrados".
+b: {有隼集于陳侯之庭而死，楛矢貫之 @國 魯語下}: "um falcão caiu morto no pátio do senhor de 陳, atravessado por uma flecha de 楛 (楛矢)".
+
+## 昔
+a: {昔我往矣，黍稷方華 @詩 小雅 出車}: "antigamente (昔), quando parti, o painço estava em flor"; {我聞在昔，成湯既受命 @書 君奭}: "ouvi que antigamente (在昔), quando 成湯 recebeu o mandato…".
+
+## 共
+a: {靖共爾位，正直是與 @詩 小雅 小明}: "cuida com respeito (共) do teu posto; junta-te aos retos"; {文王不敢盤于遊田，以庶邦惟正之共 @書 無逸}: "o rei 文 não ousava se divertir em passeios e caçadas: com os muitos países, só oferecia (共) o que era devido".
+
+## 陞
+* Nos textos que temos, só depois dos Han.
+
+## 脤
+b: {受命於廟，受脤於社 @國 晉語五}: "recebe-se a ordem no templo dos ancestrais e a carne do sacrifício (脤) no altar da terra" (antes da guerra); {天王使石尚來歸脤 @左 定公 14}: "o rei mandou 石尚 trazer a carne do sacrifício (脤)".
