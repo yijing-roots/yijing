@@ -7,7 +7,33 @@ content/chinese page, usage pages included). Prints, for each X, the top-level c
 import os, re, sys, glob
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 CH = os.path.join(R, 'content/chinese')
-IDS = re.compile(r'[⿰-⿻][^\s,.;:()（）、，。"“”\[\]]*')
+IDC = re.compile('[\u2ff0-\u2ffb]')
+
+def ids_at(t, i):
+    """the IDS that starts at t[i] (an IDC and exactly its operands), or '' when it is not complete"""
+    def walk(j):
+        if j >= len(t): return -1
+        c = t[j]
+        if '\u2ff0' <= c <= '\u2ffb':
+            k = j + 1
+            for _ in range(3 if c in '\u2ff2\u2ff3' else 2):
+                k = walk(k)
+                if k < 0: return -1
+            return k
+        return j + 1 if re.match('[\u2e80-\u2fdf\u3400-\u9fff\uf900-\ufaff\U00020000-\U0003ffff]', c) else -1
+    e = walk(i)
+    return t[i:e] if e > 0 else ''
+
+class _Ids:
+    """IDS strings in a text: an IDC with exactly its operands (so a following character is not taken in)"""
+    def findall(self, t):
+        out, i = [], 0
+        for m in IDC.finditer(t):
+            if m.start() < i: continue
+            s = ids_at(t, m.start())
+            if s: out.append(s); i = m.start() + len(s)
+        return out
+IDS = _Ids()
 
 def comp_text(path):
     t = open(path, encoding='utf-8').read()
