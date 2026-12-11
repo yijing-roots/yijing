@@ -1,5 +1,5 @@
 @Hex20
-* **馬融** (via [[Zhouyi Jijie]], 卷5): 盥者，進爵灌地，以降神也。此是祭祀盛時，及神降薦牲，其禮簡略，不足允也。……故孔子曰：諦自既灌而往者，吾不欲觀之矣。……孚，信。颙，敬也。 — "o 盥 é oferecer a taça e derramar (o vinho) na terra, para fazer descer os espíritos": é o auge do sacrifício; depois, a oferta das vítimas (薦) é simples e "não vale a pena olhar". Cita Confúcio: "no sacrifício 禘, do derramamento em diante, não quero mais olhar" (論語 八佾). 孚，信。顒，敬也: o povo, olhando de baixo, confia e respeita.
+* **馬融** (via [[Zhouyi Jijie]], 卷5): 盥者，進爵灌地，以降神也。此是祭祀盛時，及神降薦牲，其禮簡略，不足允也。……故孔子曰：禘自既灌而往者，吾不欲觀之矣。……孚，信。颙，敬也。 — "o 盥 é oferecer a taça e derramar (o vinho) na terra, para fazer descer os espíritos": é o auge do sacrifício; depois, a oferta das vítimas (薦) é simples e "não vale a pena olhar". Cita Confúcio: "no sacrifício 禘, do derramamento em diante, não quero mais olhar" (論語 八佾). 孚，信。顒，敬也: o povo, olhando de baixo, confia e respeita.
 * **鄭玄** (via [[Zhouyi Jijie]], 卷5): 坤為地，為眾。巽為木，為風。九五，天子之爻。互體有艮。艮為鬼門，又為宮闕。地上有木。而為鬼門宮闕者，天子宗廟之象也。 — 坤 é a terra e a multidão, 巽 a madeira e o vento; dentro do hexagrama há 艮, que é "a porta dos espíritos" e o palácio: madeira sobre a terra, porta dos espíritos: "a imagem do templo dos antepassados do Filho do Céu".
 * **王弼** ([[Zhouyi Zhengyi]]): 王道之可觀者，莫盛乎宗廟。宗廟之可觀者，莫盛於盥也。至薦簡略，不足復觀，故觀盥而不觀薦也。 — "do caminho do rei, o que mais se olha é o templo; do templo, o que mais se olha é o 盥".
 * **王肅** (via [[Jingdian Shiwen]]): 而不薦〈……王肅本作而觀薦〉 — tem 盥而觀薦.
@@ -12,7 +12,7 @@
 
 @Hex20L2
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 竊觀稱窺兌女反成巽。……艮為宮室，坤為闔戶，小人而應五。故「窺觀女貞利」，不淫視也。 — "olhar às escondidas se chama 窺"; 艮 é a casa, 坤 a porta fechada: a moça que espia pela porta, mas "não olha com desejo".
-* **王弼** ([[Zhouyi Zhengyi]]): 處在於內，無所鑒見。體性柔弱，從順而巳。猶有應焉，不為全蒙，所見者狹，故曰「闚觀」。……處「大觀」之時，居中得位，不能大觀廣鑒，闚觀而巳，誠「可醜」也。 — dentro, fraca, vê pouco: espia; para a mulher, é o seu caminho; num tempo de grande olhar, é vergonhoso.
+* **王弼** ([[Zhouyi Zhengyi]]): 處在於內，無所鑒見。體性柔弱，從順而已。猶有應焉，不為全蒙，所見者狹，故曰「闚觀」。……處「大觀」之時，居中得位，不能大觀廣鑒，闚觀而已，誠「可醜」也。 — dentro, fraca, vê pouco: espia; para a mulher, é o seu caminho; num tempo de grande olhar, é vergonhoso.
 
 @Hex20L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 坤為我，臨震為生。生，謂坤生民也；巽為進退，故「觀我生進退」。 — 坤 é "eu", e 生 é "o povo que o 坤 faz nascer"; 巽 é avançar e recuar.

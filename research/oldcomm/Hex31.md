@@ -14,7 +14,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 腓體動躁者也。感物以躁，凶之道也。由躁故凶，居則吉矣。 — "a panturrilha é parte que se agita": tocar as coisas com agitação dá o 凶; quem fica quieto tem o 居吉.
 
 @Hex31L3
-* **崔覲** (via [[Zhouyi Jijie]], 卷7): 股髀而次於腓，上三之象也。剛而得位，雖欲感上，以居艮極，止而不前，二隨於已，志在所隨，故「執其隨」。 — 股 é a coxa, acima da panturrilha; está no alto do 艮 (parar): quer tocar o de cima, mas para; a linha 2 o segue.
+* **崔覲** (via [[Zhouyi Jijie]], 卷7): 股髀而次於腓，上三之象也。剛而得位，雖欲感上，以居艮極，止而不前，二隨於己，志在所隨，故「執其隨」。 — 股 é a coxa, acima da panturrilha; está no alto do 艮 (parar): quer tocar o de cima, mas para; a linha 2 o segue.
 * **王弼** ([[Zhouyi Zhengyi]]): 股之為物，隨足者也。進不能制動，退不能靜處，所感在股，「志在隨人」者也。 — "a coxa é coisa que segue o pé": nem domina o movimento, nem fica quieta: "o seu desejo é seguir os outros".
 
 @Hex31L4

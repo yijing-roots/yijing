@@ -10,4 +10,4 @@ title: Hex36L3 - contexto
 
 ## Comentários antigos
 * **九家易** (via [[Zhouyi Jijie]], 卷7): 歲終田獵，名曰狩也。南者，九五大陽之位，故稱南也……故曰「明夷於南狩，得其大首」。自暗復明，當以漸次，不可卒正 — "a caçada do fim do ano se chama 狩"; o sul é a linha 5, o grande yang: daí o 得其大首; voltar do escuro à luz deve ir aos poucos.
-* **王弼** ([[Zhouyi Zhengyi]]): 「南狩」者，發其明也。既誅其主，將正其民。民之迷也，其日固巳久矣。化宜以漸，不可速正 — "a caçada do sul é trazer a luz"; tirado o senhor, o povo está perdido há muito: "a mudança deve ir aos poucos".
+* **王弼** ([[Zhouyi Zhengyi]]): 「南狩」者，發其明也。既誅其主，將正其民。民之迷也，其日固已久矣。化宜以漸，不可速正 — "a caçada do sul é trazer a luz"; tirado o senhor, o povo está perdido há muito: "a mudança deve ir aos poucos".

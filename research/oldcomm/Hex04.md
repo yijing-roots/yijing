@@ -21,7 +21,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 上不求三而三求上，女先求男者也。女之為體，正行以待命者也。見剛夫而求之，故曰「不有躬」也。 — a moça que vai atrás do homem, em vez de esperar o pedido, "não guarda a si mesma" (不有躬).
 
 @Hex04L4
-* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]], 卷2): 陽稱實也。獨遠於陽，處兩陰之中，暗莫之發，故曰「困蒙」也。困於蒙昧，不能比賢以發其誌 — "o yang se chama cheio"; a linha 4 está entre duas linhas yin, longe das yang, "no escuro que ninguém abre", e não consegue se aproximar dos sábios.
+* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]], 卷2): 陽稱實也。獨遠於陽，處兩陰之中，暗莫之發，故曰「困蒙」也。困於蒙昧，不能比賢以發其志 — "o yang se chama cheio"; a linha 4 está entre duas linhas yin, longe das yang, "no escuro que ninguém abre", e não consegue se aproximar dos sábios.
 
 @Hex04L5
 * **虞翻** (via [[Zhouyi Jijie]], 卷2): 艮為童蒙，處貴承上，有應於二，動而成巽，故「吉」也。 — 艮 (a montanha) é o "menino ignorante" (童蒙).

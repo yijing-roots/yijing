@@ -9,4 +9,4 @@ title: Hex24L3 - contexto
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 頻蹙也。三失位，故「頻復，厲」。 — "franzir (a testa)".
 * [[Jingdian Shiwen]]: 頻復〈如字本又作嚬〉〈嚬眉也鄭作顰音同馬云憂頻也〉 — 頻 também se escreve 嚬, "franzir as sobrancelhas"; **鄭玄** escreve 顰; **馬融**: "franzir de preocupação".
-* **王弼** ([[Zhouyi Zhengyi]]): 頻，頻蹙之貌也。處下體之終，雖愈於上六之迷，巳失復遠矣，是以蹙也。蹙而求復，未至於迷，故雖危無咎也。 — já longe da volta, franze a testa; franzindo, procura voltar e ainda não se perdeu.
+* **王弼** ([[Zhouyi Zhengyi]]): 頻，頻蹙之貌也。處下體之終，雖愈於上六之迷，已失復遠矣，是以蹙也。蹙而求復，未至於迷，故雖危無咎也。 — já longe da volta, franze a testa; franzindo, procura voltar e ainda não se perdeu.

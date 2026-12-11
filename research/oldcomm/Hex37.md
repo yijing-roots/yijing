@@ -1,18 +1,18 @@
 @Hex37
 * **馬融** (via [[Zhouyi Jijie]], 卷8): 家人以女為奧主。長女中女，各得其正，故特曰「利女貞」矣。 — "na casa, a mulher é a senhora do canto de dentro (奧)": as duas filhas (巽 e 離) estão cada uma no seu lugar certo.
 * [[Jingdian Shiwen]]: 家人〈文家居也案人所居稱家爾雅室内謂之家是也巽宫二世卦〉 — o 說文: 家 é "morar"; "o lugar onde as pessoas moram se chama 家" (o 爾雅: "dentro da casa é o 家").
-* **王弼** ([[Zhouyi Zhengyi]]): 家人之義，各自脩一家之道，不能知家外他人之事也。統而論之，非元亨利君子之貞，故「利女貞」。其正在家內而巳。 — cada um cuida do caminho da sua casa, sem saber dos assuntos de fora; a retidão aqui é só a da casa: daí o 利女貞.
+* **王弼** ([[Zhouyi Zhengyi]]): 家人之義，各自脩一家之道，不能知家外他人之事也。統而論之，非元亨利君子之貞，故「利女貞」。其正在家內而已。 — cada um cuida do caminho da sua casa, sem saber dos assuntos de fora; a retidão aqui é só a da casa: daí o 利女貞.
 
 @Hex37L1
 * **馬融** (via [[Jingdian Shiwen]]): 閑〈馬云闌也防也……〉 — 閑 é 闌, 防, "a barreira, guardar-se".
 * **鄭玄** (via [[Jingdian Shiwen]]): 閑〈……鄭云習也〉 — 習, "exercitar".
-* **荀爽** (via [[Zhouyi Jijie]], 卷8): 初在潛位，未幹國政，閑習家事而已。……居家理治，可移於官 — na linha escondida, ainda não governa o país: "só exercita os assuntos da casa"; o que se ordena em casa pode passar ao cargo.
+* **荀爽** (via [[Zhouyi Jijie]], 卷8): 初在潛位，未干國政，閑習家事而已。……居家理治，可移於官 — na linha escondida, ainda não governa o país: "só exercita os assuntos da casa"; o que se ordena em casa pode passar ao cargo.
 * **王弼** ([[Zhouyi Zhengyi]]): 凡教在初而法在始，家瀆而後嚴之，志變而後治之，則「悔」矣。處家人之初，為家人之始，故宜必以「閑有家」，然後「悔亡」也。 — "o ensino está no começo, a regra na origem": endurecer depois que a casa se perdeu traz arrependimento; por isso a barreira logo no começo.
 
 @Hex37L2
 * [[Jingdian Shiwen]]: 中饋〈巨愧反食也〉 — 饋 é 食, "a comida".
 * **荀爽** (via [[Zhouyi Jijie]], 卷8): 坤道順從，故無所得遂。供肴中饋，灑食是議，故曰「中饋」。 — o caminho do 坤 é obedecer: nada leva a cabo por si; "serve os pratos dentro (da casa), e só a comida e a bebida discute" (do [[Shijing]], 小雅 斯干: 唯酒食是議).
-* **王弼** ([[Zhouyi Zhengyi]]): 居內處中，履得其位，以陰應陽，盡婦人之正，義無所必，遂職乎「中饋」，巽順而巳，是以「貞吉」也。 — dentro e no meio, responde ao yang: "a retidão da mulher", cujo ofício é a comida de dentro.
+* **王弼** ([[Zhouyi Zhengyi]]): 居內處中，履得其位，以陰應陽，盡婦人之正，義無所必，遂職乎「中饋」，巽順而已，是以「貞吉」也。 — dentro e no meio, responde ao yang: "a retidão da mulher", cujo ofício é a comida de dentro.
 
 @Hex37L3
 * **馬融** (via [[Jingdian Shiwen]]): 嗃嗃〈呼落反又呼學反馬〉〈云恱樂自得貌鄭云苦𤍠之意荀作確確劉作熇熇〉嘻嘻〈喜悲反馬云𥬇聲鄭云驕佚喜𥬇之意張作嬉嬉陸作喜〉 — 嗃嗃 é "o jeito de quem está contente e satisfeito"; **鄭玄**: "a ideia de sofrer calor forte"; **荀爽** escreve 確確, **劉** 熇熇. 嘻嘻: **馬融**: "o som do riso"; **鄭玄**: "o riso orgulhoso e solto".

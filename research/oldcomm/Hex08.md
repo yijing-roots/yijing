@@ -1,6 +1,6 @@
 @Hex08
 * **子夏傳** (via [[Zhouyi Jijie]], 卷3, e [[Jingdian Shiwen]]): 地得水而柔，水得土而流，比之象也。 — "a terra recebe a água e fica macia, a água recebe a terra e corre: é a imagem de 比" (juntar-se, ficar ao lado).
-* **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫兇」也。 — "原 é consultar o casco": o 周禮 tem três modos de consulta, e o primeiro se chama 原兆. Lembra a consulta dos Zhou para fundar 洛 (卜惟洛食, do 尚書) e o tripé posto em 郟鄏, com "trinta gerações e setecentos anos" de reino previstos; 後夫 é quem se submete por último.
+* **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫凶」也。 — "原 é consultar o casco": o 周禮 tem três modos de consulta, e o primeiro se chama 原兆. Lembra a consulta dos Zhou para fundar 洛 (卜惟洛食, do 尚書) e o tripé posto em 郟鄏, com "trinta gerações e setecentos anos" de reino previstos; 後夫 é quem se submete por último.
 * [[Jingdian Shiwen]]: 比〈毗志反卦内並同云輔也……〉 — 比 é 輔, "apoiar, ajudar".
 
 @Hex08L1
@@ -15,8 +15,8 @@
 @Hex08L3
 * **馬融** (via [[Jingdian Shiwen]]): 匪人〈非反馬云匪非也……〉 — 匪 é 非, "não".
 * **王肅** (via [[Jingdian Shiwen]]): 匪人〈……王肅本作匪人凶〉 — tem 比之匪人凶, com 凶 no fim.
-* **虞翻** (via [[Zhouyi Jijie]], 卷3): 匪，非也，失位無應，三又多兇，體剝傷象，弒父弒君，故曰「匪人」。 — sem posição certa e sem par, na imagem de 剝 (o desgaste): por isso 匪人.
-* **王弼** ([[Zhouyi Zhengyi]]): 四自外比，二為五貞，近不相得，遠則無應，所與比者，皆非巳親，故曰「比之匪人」。 — os vizinhos estão ligados a outros, e o par está longe: aqueles a quem se junta "não são os seus".
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 匪，非也，失位無應，三又多凶，體剝傷象，弒父弒君，故曰「匪人」。 — sem posição certa e sem par, na imagem de 剝 (o desgaste): por isso 匪人.
+* **王弼** ([[Zhouyi Zhengyi]]): 四自外比，二為五貞，近不相得，遠則無應，所與比者，皆非己親，故曰「比之匪人」。 — os vizinhos estão ligados a outros, e o par está longe: aqueles a quem se junta "não são os seus".
 
 @Hex08L4
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 在外體，故稱外。得位比賢，故貞吉也。 — está no trigrama de fora, por isso "fora".
@@ -30,5 +30,5 @@
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 謂初已變成震，震為鹿，為驚走，鹿之斯奔，則「失前禽」也。 — 震 é o veado que se assusta e foge.
 
 @Hex08L6
-* **虞翻** (via [[Zhouyi Jijie]], 卷3): 首，始也。陰道無成，而代有終，「無首，兇」。 — "começo".
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 首，始也。陰道無成，而代有終，「無首，凶」。 — "começo".
 * **王弼** ([[Zhouyi Zhengyi]]): 無首，後已，處卦之終，是後夫也。親道已成，無所與終，為時所棄，宜其凶也。 — o 无首 é chegar por último: é o 後夫 do julgamento; o laço já está feito, e ninguém fica com ele.

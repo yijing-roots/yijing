@@ -14,8 +14,8 @@
 * [[Jingdian Shiwen]]: 不耕穫〈黃郭反或依注作不耕而穫非下句亦然〉 — ler 不耕而穫 (acrescentando 而) "seguindo a nota" é erro.
 
 @Hex25L3
-* **虞翻** (via [[Zhouyi Jijie]], 卷6): 坤為牛，艮為鼻為止；巽為桑，為繩，系牛鼻而止桑下，故「或系之牛」也。乾為行人，坤為邑人 — 坤 é o boi, 艮 o nariz e o parar, 巽 a amoreira e a corda: "a corda no nariz do boi, parado debaixo da amoreira"; 乾 é o viajante, 坤 o morador da cidade.
-* **王弼** ([[Zhouyi Zhengyi]]): 牛者稼穡之資也。……而三為不順之行，故「或系之牛」，是有司之所以為獲，彼人之所以為災也 — "o boi é o recurso de plantar e colher": a linha que não é dócil prende o boi; o oficial o toma, e para o morador é a desgraça.
+* **虞翻** (via [[Zhouyi Jijie]], 卷6): 坤為牛，艮為鼻為止；巽為桑，為繩，繫牛鼻而止桑下，故「或繫之牛」也。乾為行人，坤為邑人 — 坤 é o boi, 艮 o nariz e o parar, 巽 a amoreira e a corda: "a corda no nariz do boi, parado debaixo da amoreira"; 乾 é o viajante, 坤 o morador da cidade.
+* **王弼** ([[Zhouyi Zhengyi]]): 牛者稼穡之資也。……而三為不順之行，故「或繫之牛」，是有司之所以為獲，彼人之所以為災也 — "o boi é o recurso de plantar e colher": a linha que não é dócil prende o boi; o oficial o toma, e para o morador é a desgraça.
 
 @Hex25L4
 * **王弼** ([[Zhouyi Zhengyi]]): 以陽居陰，以剛乘柔，履於謙順，比近至尊，故可以任正，固有所守而「無咎」也。 — yang em lugar yin, humilde e perto do soberano: pode ficar firme no que guarda.

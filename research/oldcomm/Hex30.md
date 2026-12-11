@@ -9,7 +9,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 「錯然」者，警慎之貌也。處離之始，將進而盛，未在既濟，故宜慎其所履 — "錯然 é o jeito de quem está alerta e cuidadoso": no começo do 離, cuida de onde pisa.
 
 @Hex30L2
-* **侯果** (via [[Zhouyi Jijie]], 卷6): 此本坤爻，故雲「黃離」。 — é a linha que veio do 坤 (cuja cor é o amarelo).
+* **侯果** (via [[Zhouyi Jijie]], 卷6): 此本坤爻，故云「黃離」。 — é a linha que veio do 坤 (cuja cor é o amarelo).
 * **王弼** ([[Zhouyi Zhengyi]]): 居中得位，以柔處柔，履文明之盛而得其中，故曰「黃離元吉」也。 — no meio, brando, no auge da clareza (文明), e acerta o meio.
 
 @Hex30L3
@@ -28,7 +28,7 @@
 * **荀爽** (via [[Jingdian Shiwen]]): 沱〈徒河〉〈反荀作池一本作沲〉 — escreve 池 por 沱.
 * **荀爽** (via [[Zhouyi Jijie]], 卷6): 六五陰柔，退居於四，出離為坎，故「出涕沱若」。 — sai do 離 e vira 坎 (a água): as lágrimas.
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 坎為心，震為聲，兌為口，故「戚嗟若」。 — 坎 é o coração, 震 a voz, 兌 a boca: "o suspiro triste".
-* **王弼** ([[Zhouyi Zhengyi]]): 以柔乘剛，不能制下，下剛而進，將來害已，憂傷之深，至於沱嗟也。然所麗在尊，四為逆首，憂傷至深，眾之所助，故乃沱嗟而獲吉也。 — fraca no alto, não consegue conter a força de baixo que avança: a tristeza chega às lágrimas; mas está presa ao lugar nobre, e todos a ajudam.
+* **王弼** ([[Zhouyi Zhengyi]]): 以柔乘剛，不能制下，下剛而進，將來害己，憂傷之深，至於沱嗟也。然所麗在尊，四為逆首，憂傷至深，眾之所助，故乃沱嗟而獲吉也。 — fraca no alto, não consegue conter a força de baixo que avança: a tristeza chega às lágrimas; mas está presa ao lugar nobre, e todos a ajudam.
 
 @Hex30L6
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 首謂坤。……醜，類也。乾征得坤陰類，乾陽物，故「獲非其醜，無咎」矣。 — 首 é o 坤; 醜，類也, "a espécie": daí o 獲匪其醜.

@@ -1,5 +1,5 @@
 @Hex63
-* **鄭玄** (via [[Jingdian Shiwen]]): 旣濟〈節計反下卦同鄭云旣巳也盡也濟度也坎宫三世卦〉 — "já, inteiramente; atravessar (o rio)".
+* **鄭玄** (via [[Jingdian Shiwen]]): 旣濟〈節計反下卦同鄭云旣已也盡也濟度也坎宫三世卦〉 — "já, inteiramente; atravessar (o rio)".
 * [[Jingdian Shiwen]]: 亨小〈絶句以小連利貞者非〉 — a frase se corta em 亨小; quem junta 小 a 利貞 erra.
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 六爻得位，各正性命……初，始也。……二上之五，終止於泰，則反成否。子弒其父，臣弒其君 — "as seis linhas no lugar": cada uma acerta a sua natureza; 初 é "o começo"; mas, completo o 泰, vira 否: "o filho mata o pai, o ministro mata o soberano": daí o 終亂.
 
@@ -8,7 +8,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 最處既濟之初，始濟者也。始濟未涉於燥，故輪曳而尾濡也。雖未造易，心無顧戀 — começando a atravessar, "ainda não chegou ao seco": daí o 曳其輪，濡其尾; mas não olha para trás.
 
 @Hex63L2
-* **虞翻** (via [[Zhouyi Jijie]], 卷12): 佛發，謂鬒發也。一名婦人之首飾。坎為玄雲，故稱發。《詩》曰：鬒發如雲。……佛，或作茀。俗說以佛為婦人蔽膝之茀，非也。 — sobre 佛/茀: 佛 é "o cabelo cheio", ou "o enfeite de cabeça da mulher"; cita o [[Shijing]]: 鬒髮如雲, "o cabelo negro como nuvens"; e diz que ler 茀 como "o avental da mulher" "está errado".
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): 佛髮，謂鬒髮也。一名婦人之首飾。坎為玄雲，故稱髮。《詩》曰：鬒髮如雲。……佛，或作茀。俗說以佛為婦人蔽膝之茀，非也。 — sobre 佛/茀: 佛 é "o cabelo cheio", ou "o enfeite de cabeça da mulher"; cita o [[Shijing]]: 鬒髮如雲, "o cabelo negro como nuvens"; e diz que ler 茀 como "o avental da mulher" "está errado".
 * **王肅** (via [[Zhouyi Jijie]], 卷12): 佛，首飾。 — 佛 é "o enfeite da cabeça".
 * [[Jingdian Shiwen]]: 其茀〈方拂反首〉〈飾也馬同干云馬髴也鄭云車蔽也子夏作髴荀作紱董作髢〉 — 茀 é 首飾 (assim **馬融**); **干寶**: 馬髴; **鄭玄**: 車蔽, "a cortina do carro"; o **子夏傳** escreve 髴, **荀爽** 紱, **董遇** 髢 ("cabelo postiço").
 * **王弼** ([[Zhouyi Zhengyi]]): 稱「婦」者，以明自有夫，而它人侵之也。茀，首飾也。……處既濟之時，不容邪道者也。時既明峻，眾又助之，竊之者逃竄而莫之歸矣。量斯勢也，不過七日，不須已逐，而自得也。 — 茀 é "o enfeite da cabeça"; "mulher" mostra que ela tem marido e outro a assalta; no tempo de 既濟, claro e severo, todos a ajudam: o ladrão foge: daí o 勿逐，七日得.

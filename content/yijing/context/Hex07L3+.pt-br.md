@@ -11,8 +11,8 @@ title: Hex07L3 - contexto
 * [[Fayan]], 11: 輿尸、血刃，皆所不為也, "carregar mortos, ensanguentar as lâminas: (os grandes generais antigos) nada disso faziam".
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷3): 坤為屍，坎為車多眚。……屍在車上，故「輿屍，兇」矣。 — 坤 é o cadáver (屍), 坎 é o carro: "o cadáver em cima do carro".
-* **王弼** ([[Zhouyi Zhengyi]]): 以陰處陽，以柔乘剛，進則無應，退無所守，以此用師，宜獲「輿屍」之凶。 — avançando não tem par, recuando não tem o que guardar: quem comanda assim colhe a desgraça dos corpos no carro.
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 坤為尸，坎為車多眚。……尸在車上，故「輿尸，凶」矣。 — 坤 é o cadáver (屍), 坎 é o carro: "o cadáver em cima do carro".
+* **王弼** ([[Zhouyi Zhengyi]]): 以陰處陽，以柔乘剛，進則無應，退無所守，以此用師，宜獲「輿尸」之凶。 — avançando não tem par, recuando não tem o que guardar: quem comanda assim colhe a desgraça dos corpos no carro.
 
 ## Leituras
 * [[Wang Huaping 2020]] (pp.60-61): 輿尸 = "carregar os mortos" para casa: voltar com corpos é sinal de derrota (左傳, 文公 3 e 宣公 12). Outras leituras: muitos chefes (程頤); "recebe um supervisor" (俞樾).

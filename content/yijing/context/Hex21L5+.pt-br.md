@@ -7,7 +7,7 @@ title: Hex21L5 - contexto
 * **金**: ver [[Hex21L4+]] (o metal depositado nos processos).
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷5): 陰稱肉，位當離，日中烈，故幹肉也。……貞，正。厲，危也。 — "o yin se chama carne"; no meio do 離, o sol forte do meio-dia: "carne seca"; 貞，正。厲，危也.
+* **虞翻** (via [[Zhouyi Jijie]], 卷5): 陰稱肉，位當離，日中烈，故乾肉也。……貞，正。厲，危也。 — "o yin se chama carne"; no meio do 離, o sol forte do meio-dia: "carne seca"; 貞，正。厲，危也.
 * **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): 乾肉，堅也。黃，中也。金，剛也。……然處得尊位，以柔乘剛而居於中，能行其戮者也。 — "a carne seca é dura; o amarelo é o meio; o ouro, o firme": não reto, mas no lugar do soberano e no meio, aplica a pena com justeza.
 
 ## Leituras

@@ -15,7 +15,7 @@ title: Hex18 - contexto
 * [[Jingdian Shiwen]]: 蠱〈音古事也惑也亂也左傳云於文皿蟲爲蠱又云女惑男風落山謂之蠱……〉 — 蠱 é 事, 惑, 亂, "assunto; engano; desordem"; e cita o [[Zuozhuan]] (ver acima), com 於文皿蟲為蠱, "na escrita, 皿 (vaso) e 蟲 (vermes) fazem 蠱".
 * **伏曼容** (via [[Zhouyi Jijie]], 卷5): 蠱，惑亂也。萬事從惑而起，故以蠱為事也。 — "todo assunto nasce de uma desordem".
 * **子夏傳** (via [[Zhouyi Jijie]], 卷5): 先甲三日者，辛、壬、癸也。後甲三日者，乙、丙、丁也。 — os três dias antes de 甲 são 辛 壬 癸, os três depois são 乙 丙 丁 (do ciclo de dez dias).
-* **馬融** (via [[Zhouyi Jijie]], 卷5): 甲在東方，艮在東北，故雲「先甲」。巽在東南，故雲「後甲」。……甲為十日之首，蠱為造事之端，故舉初而明事始也。言所以三日者，不令而誅謂之暴，故令先後各三日，欲使百姓遍習，行而不犯也。 — 甲 é o leste; 艮 (nordeste) vem antes, 巽 (sudeste) depois; 甲 é o primeiro dos dez dias, como 蠱 é o começo dos assuntos; três dias antes e depois porque "punir sem ter avisado é tirania": o povo precisa aprender a ordem.
+* **馬融** (via [[Zhouyi Jijie]], 卷5): 甲在東方，艮在東北，故云「先甲」。巽在東南，故云「後甲」。……甲為十日之首，蠱為造事之端，故舉初而明事始也。言所以三日者，不令而誅謂之暴，故令先後各三日，欲使百姓遍習，行而不犯也。 — 甲 é o leste; 艮 (nordeste) vem antes, 巽 (sudeste) depois; 甲 é o primeiro dos dez dias, como 蠱 é o começo dos assuntos; três dias antes e depois porque "punir sem ter avisado é tirania": o povo precisa aprender a ordem.
 * **鄭玄** (e 褚氏, 何氏, 周氏, via [[Zhouyi Zhengyi]]): 其褚氏、何氏、周氏等並同鄭義，以為「甲」者造作新令之日，甲前三日，取改過自新，故用辛也。 — 甲 é o dia de publicar uma ordem nova; três dias antes é 辛, que se lê 新, "renovar-se".
 
 ## História e costumes

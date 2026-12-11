@@ -10,4 +10,4 @@ title: Hex09L1 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 謂從豫四之初成復卦，故復自道。……乾稱道也。 — "乾 se chama o caminho"; lê 復 como o hexagrama 復 (a volta).
-* **王弼** ([[Zhouyi Zhengyi]]): 處乾之始，以升巽初，四為已應，不距已者也。以陽升陰，復自其道，順而無違，何所犯咎，得義之吉。 — o yang de baixo sobe para o seu par (linha 4), que não o rejeita: volta pelo seu próprio caminho, e por isso não há 咎.
+* **王弼** ([[Zhouyi Zhengyi]]): 處乾之始，以升巽初，四為己應，不距己者也。以陽升陰，復自其道，順而無違，何所犯咎，得義之吉。 — o yang de baixo sobe para o seu par (linha 4), que não o rejeita: volta pelo seu próprio caminho, e por isso não há 咎.

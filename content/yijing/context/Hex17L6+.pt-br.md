@@ -15,9 +15,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 14下-18下; [[Jicheng III]] p.98 do PDF): cita 〖□〗芳于西山 com 吉; o 芳 é o mesmo do nosso mw (王用芳于西山). O resto está perdido.
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷5): 艮手為拘，巽為繩，兩系稱維，故「拘系之，乃從維之」。……兌為西，艮為山，故「王用亨於西山」也。 — 艮 é a mão que prende, 巽 a corda; 兩繫稱維, "duas amarras se chamam 維"; 兌 é o oeste, 艮 a montanha: daí o 西山.
+* **虞翻** (via [[Zhouyi Jijie]], 卷5): 艮手為拘，巽為繩，兩係稱維，故「拘係之，乃從維之」。……兌為西，艮為山，故「王用亨於西山」也。 — 艮 é a mão que prende, 巽 a corda; 兩繫稱維, "duas amarras se chamam 維"; 兌 é o oeste, 艮 a montanha: daí o 西山.
 * **陸績** (via [[Jingdian Shiwen]]): 用亨〈許庚反通也陸許兩反云〉〈祭也〉 — lê 亨 como 享: 祭也, "sacrificar".
-* **王弼** ([[Zhouyi Zhengyi]]): 最處上極，不從者也。隨道巳成，而特不從，故「拘系之乃從」也。「率土之濱，莫非王臣」，而為不從，王之所討也，故「維之王用亨于西山」也。兌為西方，山者，途之險隔也。 — é o único que não segue: "em toda a terra até as margens, não há quem não seja súdito do rei" (do [[Shijing]]); por isso é preso e amarrado. A montanha é "o obstáculo do caminho"; ele corta 拘係之乃從 / 維之.
+* **王弼** ([[Zhouyi Zhengyi]]): 最處上極，不從者也。隨道已成，而特不從，故「拘係之乃從」也。「率土之濱，莫非王臣」，而為不從，王之所討也，故「維之王用亨于西山」也。兌為西方，山者，途之險隔也。 — é o único que não segue: "em toda a terra até as margens, não há quem não seja súdito do rei" (do [[Shijing]]); por isso é preso e amarrado. A montanha é "o obstáculo do caminho"; ele corta 拘係之乃從 / 維之.
 
 ## Leituras
 * [[Wang Huaping 2020]] (p.134): a tira, 係而敂之，從乃𥍋之, é mais regular que o texto recebido; com 孟蓬生, lê o último verbo como 解: "amarra-se o prisioneiro; quando se submete, solta-se". As duas versões fazem sentido; a da tira pode vir de outra tradição. Outras leituras em [[𥍋-sh]].

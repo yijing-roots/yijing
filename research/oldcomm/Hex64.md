@@ -13,8 +13,8 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 體剛履中，而應於五，五體陰柔，應與而不自任者也。……拯救危難，經綸屯蹇者也。用健拯難，靖難在正，而不違中 — firme no meio, recebe a confiança da linha 5: "salva do perigo, organiza (經綸) o difícil", sem sair do meio.
 
 @Hex64L3
-* **荀爽** (via [[Zhouyi Jijie]], 卷12): 未濟者，未成也。女在外，男在內，婚姻未成。征上從四則兇。利下從坎，故「利涉大川」矣。 — 未濟 é "ainda não completo": "a mulher fora, o homem dentro: o casamento ainda não se fez"; descendo para o 坎: daí o 利涉大川.
-* **王弼** ([[Zhouyi Zhengyi]]): 二能拯難，而已比之，棄已委二，載二而行，溺可得乎？ — sozinha não atravessa; mas a linha 2 sabe salvar: "larga a si e se entrega à 2, carregada por ela": como se afogaria?
+* **荀爽** (via [[Zhouyi Jijie]], 卷12): 未濟者，未成也。女在外，男在內，婚姻未成。征上從四則凶。利下從坎，故「利涉大川」矣。 — 未濟 é "ainda não completo": "a mulher fora, o homem dentro: o casamento ainda não se fez"; descendo para o 坎: daí o 利涉大川.
+* **王弼** ([[Zhouyi Zhengyi]]): 二能拯難，而己比之，棄己委二，載二而行，溺可得乎？ — sozinha não atravessa; mas a linha 2 sabe salvar: "larga a si e se entrega à 2, carregada por ela": como se afogaria?
 
 @Hex64L4
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 變之震，體師：坤為鬼方。故「震用伐鬼方」。坤為年，為大邦 — o 坤 é o 鬼方, o ano e o grande país; como em [[Hex63L3]].

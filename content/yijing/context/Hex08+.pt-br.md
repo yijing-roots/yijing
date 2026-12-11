@@ -13,5 +13,5 @@ title: Hex08 - contexto
 
 ## Comentários antigos
 * **子夏傳** (via [[Zhouyi Jijie]], 卷3, e [[Jingdian Shiwen]]): 地得水而柔，水得土而流，比之象也。 — "a terra recebe a água e fica macia, a água recebe a terra e corre: é a imagem de 比" (juntar-se, ficar ao lado).
-* **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫兇」也。 — "原 é consultar o casco": o 周禮 tem três modos de consulta, e o primeiro se chama 原兆. Lembra a consulta dos Zhou para fundar 洛 (卜惟洛食, do 尚書) e o tripé posto em 郟鄏, com "trinta gerações e setecentos anos" de reino previstos; 後夫 é quem se submete por último.
+* **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫凶」也。 — "原 é consultar o casco": o 周禮 tem três modos de consulta, e o primeiro se chama 原兆. Lembra a consulta dos Zhou para fundar 洛 (卜惟洛食, do 尚書) e o tripé posto em 郟鄏, com "trinta gerações e setecentos anos" de reino previstos; 後夫 é quem se submete por último.
 * [[Jingdian Shiwen]]: 比〈毗志反卦内並同云輔也……〉 — 比 é 輔, "apoiar, ajudar".

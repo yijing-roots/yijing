@@ -1,6 +1,6 @@
 @Hex41
 * **鄭玄** (via [[Zhouyi Jijie]], 卷8): 艮為山，兌為澤。互體坤，坤為地。山在地上，澤在地下，澤以自損增山之高也。猶諸侯損其國之富以貢獻於天子，故謂之損矣。 — 艮 é a montanha, 兌 o pântano, e dentro há 坤, a terra: a montanha sobre a terra, o pântano embaixo: "o pântano diminui a si mesmo para aumentar a altura da montanha"; como os senhores que diminuem a riqueza do seu país para levar tributo ao Filho do Céu.
-* **崔覲** (via [[Zhouyi Jijie]], 卷8): 曷，何也。言其道上行，將何所用，可用二簋而享也。以喻損下益上，惟有乎心，何必竭於不足而補有余者也。 — lê 曷之用 como pergunta, e os dois 簋 como oferta que basta: o que conta é o coração, não esgotar o pouco para encher o muito.
+* **崔覲** (via [[Zhouyi Jijie]], 卷8): 曷，何也。言其道上行，將何所用，可用二簋而享也。以喻損下益上，惟有乎心，何必竭於不足而補有餘者也。 — lê 曷之用 como pergunta, e os dois 簋 como oferta que basta: o que conta é o coração, não esgotar o pouco para encher o muito.
 * **蜀才** (via [[Jingdian Shiwen]]): 二簋〈蜀才〉〈作軌〉 — escreve 軌 por 簋.
 * [[Jingdian Shiwen]]: 損〈孫本反虧減之義也又訓失序卦云緩必有所失是也艮宫三世卦〉 — 損 é "diminuir"; também 失, "perder".
 
@@ -11,11 +11,11 @@
 
 @Hex41L2
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 征，行也。震為征，失正毀折，故「不征」。 — 征 é "andar".
-* **王弼** ([[Zhouyi Zhengyi]]): 柔下可全益，剛不可全削，下不可以無正。初九巳損剛以順柔，九二履中，而復損已以益柔，則剝道成焉 — o brando pode ser todo aumentado, o firme não pode ser todo cortado: a linha 1 já se diminuiu; se a 2 também se diminuísse, seria o desgaste (剝): daí o 弗損益之.
+* **王弼** ([[Zhouyi Zhengyi]]): 柔下可全益，剛不可全削，下不可以無正。初九已損剛以順柔，九二履中，而復損己以益柔，則剝道成焉 — o brando pode ser todo aumentado, o firme não pode ser todo cortado: a linha 1 já se diminuiu; se a 2 também se diminuísse, seria o desgaste (剝): daí o 弗損益之.
 
 @Hex41L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 泰乾三爻，為三人；震為行，故「三人行」。損初之上，故「則損一人」。……兌為友，初之上，據坤應兌，故「則得其友」。言致一也。 — as três linhas do 乾 (no hexagrama 泰, de onde vem 損) são os três homens; um deles sobe para cima: daí o 損一人; o 兌 é o amigo; "é chegar ao um".
-* **王弼** ([[Zhouyi Zhengyi]]): 三人，謂自六三巳上三陰也。三陰並行，以承於上，則上失其友，內無其主……故天地相應，乃得化醇；男女匹配，乃得化生。陰陽不對，生可得乎？故六三獨行，乃得其友。 — os três são as três linhas yin; se as três vão juntas servir o de cima, ele perde o seu par: "céu e terra se respondem, e então as coisas se transformam; homem e mulher se emparelham, e então nascem"; só indo sozinha a linha 3 acha o seu amigo.
+* **王弼** ([[Zhouyi Zhengyi]]): 三人，謂自六三已上三陰也。三陰並行，以承於上，則上失其友，內無其主……故天地相應，乃得化醇；男女匹配，乃得化生。陰陽不對，生可得乎？故六三獨行，乃得其友。 — os três são as três linhas yin; se as três vão juntas servir o de cima, ele perde o seu par: "céu e terra se respondem, e então as coisas se transformam; homem e mulher se emparelham, e então nascem"; só indo sozinha a linha 3 acha o seu amigo.
 
 @Hex41L4
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 坎為疾也。陽在五稱喜。 — 坎 é a doença; o yang na linha 5 se chama alegria.

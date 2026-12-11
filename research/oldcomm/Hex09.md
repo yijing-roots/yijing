@@ -7,11 +7,11 @@
 
 @Hex09L1
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 謂從豫四之初成復卦，故復自道。……乾稱道也。 — "乾 se chama o caminho"; lê 復 como o hexagrama 復 (a volta).
-* **王弼** ([[Zhouyi Zhengyi]]): 處乾之始，以升巽初，四為已應，不距已者也。以陽升陰，復自其道，順而無違，何所犯咎，得義之吉。 — o yang de baixo sobe para o seu par (linha 4), que não o rejeita: volta pelo seu próprio caminho, e por isso não há 咎.
+* **王弼** ([[Zhouyi Zhengyi]]): 處乾之始，以升巽初，四為己應，不距己者也。以陽升陰，復自其道，順而無違，何所犯咎，得義之吉。 — o yang de baixo sobe para o seu par (linha 4), que não o rejeita: volta pelo seu próprio caminho, e por isso não há 咎.
 
 @Hex09L2
 * **崔覲** (via [[Zhouyi Jijie]], 卷3): 四柔得位，群剛所應，二以中和牽復自守，不失於行也。 — com moderação, lê 牽復 como ser puxado de volta e guardar-se.
-* **王弼** ([[Zhouyi Zhengyi]]): 處乾之中，以升巽五，五非畜極，非固已者也。雖不能若陰之不違，可牽以獲復，是以吉也。 — o seu par (linha 5) não o prende de vez: pode ser puxado e voltar.
+* **王弼** ([[Zhouyi Zhengyi]]): 處乾之中，以升巽五，五非畜極，非固己者也。雖不能若陰之不違，可牽以獲復，是以吉也。 — o seu par (linha 5) não o prende de vez: pode ser puxado e voltar.
 
 @Hex09L3
 * **馬融** (via [[Jingdian Shiwen]]): 輻〈音福本亦作輹音服馬云車下縛也……〉 — o 輻 (também escrito 輹) é 車下縛, "a amarração debaixo do carro".

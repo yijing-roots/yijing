@@ -2934,7 +2934,7 @@ c: {久假而不歸，惡知其非有也 @孟 盡心上}: "quem toma emprestado 
 ## 建
 a: {設此旐矣，建彼旄矣 @詩 小雅 出車}: "armamos este estandarte, erguemos (建) aquele de cauda de iaque"; {乃命建侯樹屏，在我後之人 @書 康王之誥}: "ordenou então que se estabelecessem senhores (建侯) e se plantassem biombos (樹屏) para nós, os que vêm depois" (os senhores como proteção do rei: o 建侯 do Zhouyi).
 b: {筮告我曰：『利建侯』，得國之務也 @國 晉語四}: "a milfolhas me disse: 'é proveitoso estabelecer senhores (利建侯)': é a tarefa de quem ganha um país" (uma consulta que cita o Zhouyi).
-c: {建邦國，先告後土 @周禮 春官宗伯}: "para fundar (建) um estado, primeiro se avisa a Terra (後土)".
+c: {建邦國，先告后土 @周禮 春官宗伯}: "para fundar (建) um estado, primeiro se avisa a Terra (后土)".
 
 ## 戎
 a: {脩爾車馬，弓矢戎兵 @詩 大雅 抑}: "prepara os teus carros e cavalos, os arcos, as flechas e as armas (戎兵)"; {赫赫南仲，薄伐西戎 @詩 小雅 出車}: "o glorioso 南仲 foi combater os 戎 do oeste" (戎, o nome de povos vizinhos).

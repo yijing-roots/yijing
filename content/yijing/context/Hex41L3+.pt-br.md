@@ -15,4 +15,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 泰乾三爻，為三人；震為行，故「三人行」。損初之上，故「則損一人」。……兌為友，初之上，據坤應兌，故「則得其友」。言致一也。 — as três linhas do 乾 (no hexagrama 泰, de onde vem 損) são os três homens; um deles sobe para cima: daí o 損一人; o 兌 é o amigo; "é chegar ao um".
-* **王弼** ([[Zhouyi Zhengyi]]): 三人，謂自六三巳上三陰也。三陰並行，以承於上，則上失其友，內無其主……故天地相應，乃得化醇；男女匹配，乃得化生。陰陽不對，生可得乎？故六三獨行，乃得其友。 — os três são as três linhas yin; se as três vão juntas servir o de cima, ele perde o seu par: "céu e terra se respondem, e então as coisas se transformam; homem e mulher se emparelham, e então nascem"; só indo sozinha a linha 3 acha o seu amigo.
+* **王弼** ([[Zhouyi Zhengyi]]): 三人，謂自六三已上三陰也。三陰並行，以承於上，則上失其友，內無其主……故天地相應，乃得化醇；男女匹配，乃得化生。陰陽不對，生可得乎？故六三獨行，乃得其友。 — os três são as três linhas yin; se as três vão juntas servir o de cima, ele perde o seu par: "céu e terra se respondem, e então as coisas se transformam; homem e mulher se emparelham, e então nascem"; só indo sozinha a linha 3 acha o seu amigo.

@@ -15,6 +15,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **荀爽** (via [[Zhouyi Jijie]], 卷3): 王謂二也。三者，陽德成也。 — três é o número em que a virtude yang se completa.
-* **李鼎祚** ([[Zhouyi Jijie]], 卷3): 二互體震，震木。數三，王三錫命之象。《周禮》雲：一命受職，再命受服，三命受位，是其義也。 — cita o 周禮: 一命受職，再命受服，三命受位, "na primeira nomeação se recebe o cargo, na segunda as roupas, na terceira a posição".
+* **李鼎祚** ([[Zhouyi Jijie]], 卷3): 二互體震，震木。數三，王三錫命之象。《周禮》云：一命受職，再命受服，三命受位，是其義也。 — cita o 周禮: 一命受職，再命受服，三命受位, "na primeira nomeação se recebe o cargo, na segunda as roupas, na terceira a posição".
 * **九家易** (via [[Zhouyi Jijie]], 卷3): 雖當為王，尚在師中，為天所寵，事克功成。……二非其位，蓋謂武王受命而未即位也。 — 武王, que já recebera o mandato mas ainda não subira ao trono, no meio do exército.
 * [[Jingdian Shiwen]]: 三錫〈星歷反徐音賜〉〈鄭本作賜〉天寵〈如字鄭云光耀也王肅作龍云寵也〉 — 鄭玄 escreve 賜 (dar) por 錫; no 象, 鄭玄 explica 寵 como 光耀, "brilho", e 王肅 escreve 龍.

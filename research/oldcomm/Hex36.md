@@ -16,12 +16,12 @@
 
 @Hex36L3
 * **九家易** (via [[Zhouyi Jijie]], 卷7): 歲終田獵，名曰狩也。南者，九五大陽之位，故稱南也……故曰「明夷於南狩，得其大首」。自暗復明，當以漸次，不可卒正 — "a caçada do fim do ano se chama 狩"; o sul é a linha 5, o grande yang: daí o 得其大首; voltar do escuro à luz deve ir aos poucos.
-* **王弼** ([[Zhouyi Zhengyi]]): 「南狩」者，發其明也。既誅其主，將正其民。民之迷也，其日固巳久矣。化宜以漸，不可速正 — "a caçada do sul é trazer a luz"; tirado o senhor, o povo está perdido há muito: "a mudança deve ir aos poucos".
+* **王弼** ([[Zhouyi Zhengyi]]): 「南狩」者，發其明也。既誅其主，將正其民。民之迷也，其日固已久矣。化宜以漸，不可速正 — "a caçada do sul é trazer a luz"; tirado o senhor, o povo está perdido há muito: "a mudança deve ir aos poucos".
 
 @Hex36L4
 * **荀爽** (via [[Zhouyi Jijie]], 卷7): 陽稱左，謂九三也。腹者，謂五居坤，坤為腹也。 — a esquerda é a linha 3; 坤 é a barriga.
 * **干寶** (via [[Zhouyi Jijie]], 卷7): 一為室，二為戶，三為庭，四為門，故曰「於出門庭」矣。 — "a linha 1 é o quarto, a 2 a porta da casa, a 3 o pátio, a 4 o portão".
-* **王弼** ([[Zhouyi Zhengyi]]): 左者，取其順也。入于左腹，得其心意，故雖近不危。隨時辟難，門庭而巳，能不逆忤也。 — "esquerda quer dizer o lado dócil": entrando no ventre, conhece a intenção, e mesmo perto não corre perigo; foge do perigo só até o portão.
+* **王弼** ([[Zhouyi Zhengyi]]): 左者，取其順也。入于左腹，得其心意，故雖近不危。隨時辟難，門庭而已，能不逆忤也。 — "esquerda quer dizer o lado dócil": entrando no ventre, conhece a intenção, e mesmo perto não corre perigo; foge do perigo só até o portão.
 
 @Hex36L5
 * **馬融** (via [[Zhouyi Jijie]], 卷7): 箕子，紂之諸父，明於天道、《洪範》之九疇。德可以王，故以當五，知紂之惡，無可奈何。同姓恩深，不忍棄去，被髮佯狂，以明為暗。……卒以全身，為武王師 — 箕子 era tio de 紂, conhecedor do caminho do céu e das "nove categorias" do 洪範; via o mal de 紂 e nada podia; parente, não quis ir embora: "soltou os cabelos e fingiu-se louco, fazendo da luz escuridão"; salvou-se e foi mestre de 武王.

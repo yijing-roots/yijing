@@ -13,7 +13,7 @@
 
 @Hex40L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 負，倍也。……坤為車，三在坤上，故「負且乘」。小人而乘君子之器……慢藏悔盜，故「致寇至，貞吝」。 — "virar as costas"; 坤 é o carro: "o pequeno sobe no carro do 君子"; e cita o 繫辭: "guardar com descuido ensina o ladrão" (慢藏誨盜).
-* **王弼** ([[Zhouyi Zhengyi]]): 處非其位，履非其正，以附於四，用夫柔邪以自媚者也。乘二負四，以容其身。寇之來也，自已所致 — fora do lugar, apega-se à linha 4 com lisonjas, "monta na 2 e carrega a 4": o ladrão que vem, foi ele que chamou.
+* **王弼** ([[Zhouyi Zhengyi]]): 處非其位，履非其正，以附於四，用夫柔邪以自媚者也。乘二負四，以容其身。寇之來也，自己所致 — fora do lugar, apega-se à linha 4 com lisonjas, "monta na 2 e carrega a 4": o ladrão que vem, foi ele que chamou.
 
 @Hex40L4
 * [[Jingdian Shiwen]]: 拇〈茂后反陸云足大指王肅云手大指〉〈荀作母〉 — **陸績**: 拇 é "o dedão do pé"; **王肅**: "o polegar da mão"; **荀爽** escreve 母 (assim também o texto do [[Zhouyi Jijie]]).

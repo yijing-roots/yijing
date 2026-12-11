@@ -9,6 +9,6 @@ title: Hex23L5 - contexto
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 貫魚〈古亂反徐音官穿也〉 — 貫 é 穿, "furar, enfiar".
-* **何妥** (via [[Zhouyi Jijie]], 卷5): 夫剝之為卦，下比五陰，駢頭相次，似貫魚也。魚為陰物，以喻眾陰也。夫宮人者，後夫人嬪妾，各有次序，不相瀆亂 — as cinco linhas yin, "cabeça com cabeça, em fila", são como peixes enfiados num fio; o peixe é coisa yin; as mulheres do palácio (a rainha, as concubinas) têm cada uma a sua ordem, sem confusão.
+* **何妥** (via [[Zhouyi Jijie]], 卷5): 夫剝之為卦，下比五陰，駢頭相次，似貫魚也。魚為陰物，以喻眾陰也。夫宮人者，后夫人嬪妾，各有次序，不相瀆亂 — as cinco linhas yin, "cabeça com cabeça, em fila", são como peixes enfiados num fio; o peixe é coisa yin; as mulheres do palácio (a rainha, as concubinas) têm cada uma a sua ordem, sem confusão.
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 巽為魚，為繩；艮手持繩貫巽，故「貫魚」也。 — 巽 é o peixe e a corda, 艮 a mão que enfia.
 * **王弼** ([[Zhouyi Zhengyi]]): 若能施寵小人，於宮人而已，不害於正，則所寵雖眾，終無尤也。 — se o favor aos pequenos fica nas mulheres do palácio e não fere o que é reto, por muitos que sejam, não há culpa.

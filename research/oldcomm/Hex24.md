@@ -16,7 +16,7 @@
 @Hex24L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 頻蹙也。三失位，故「頻復，厲」。 — "franzir (a testa)".
 * [[Jingdian Shiwen]]: 頻復〈如字本又作嚬〉〈嚬眉也鄭作顰音同馬云憂頻也〉 — 頻 também se escreve 嚬, "franzir as sobrancelhas"; **鄭玄** escreve 顰; **馬融**: "franzir de preocupação".
-* **王弼** ([[Zhouyi Zhengyi]]): 頻，頻蹙之貌也。處下體之終，雖愈於上六之迷，巳失復遠矣，是以蹙也。蹙而求復，未至於迷，故雖危無咎也。 — já longe da volta, franze a testa; franzindo, procura voltar e ainda não se perdeu.
+* **王弼** ([[Zhouyi Zhengyi]]): 頻，頻蹙之貌也。處下體之終，雖愈於上六之迷，已失復遠矣，是以蹙也。蹙而求復，未至於迷，故雖危無咎也。 — já longe da volta, franze a testa; franzindo, procura voltar e ainda não se perdeu.
 
 @Hex24L4
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 中謂初。震為行。初一陽爻，故稱「獨」。……俗說以四位在五陰之中，而獨應復，非也。 — 中 é a linha 1; 震 é andar; a única linha yang: daí o 獨; critica "os vulgares" que leem 中行 como "no meio das cinco yin".

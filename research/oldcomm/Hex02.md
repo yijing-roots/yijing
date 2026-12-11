@@ -25,7 +25,7 @@
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 陰氣在四，八月之時，自觀來也。天地將閉，賢人必隱，懷智茍容，以觀時釁 — o 8º mês: céu e terra vão se fechar, o sábio se esconde e espera.
 
 @Hex02L5
-* **干寶** (via [[Zhouyi Jijie]], 卷2): 黃，中之色。裳，下之飾。……陰登於五，柔居尊位，若成昭之主，周霍之臣也。百官總已，專斷萬機 — repete as palavras de 子服惠伯 (黃，中之色。裳，下之飾; ver Ecos) e vê o regente que governa pelo rei, como 周公.
+* **干寶** (via [[Zhouyi Jijie]], 卷2): 黃，中之色。裳，下之飾。……陰登於五，柔居尊位，若成昭之主，周霍之臣也。百官總己，專斷萬機 — repete as palavras de 子服惠伯 (黃，中之色。裳，下之飾; ver Ecos) e vê o regente que governa pelo rei, como 周公.
 * **王弼** ([[Zhouyi Zhengyi]]): 黃，中之色也，裳，下之飾也。「坤」為臣道，美盡於下。……垂黃裳以獲元吉，非用武者也。 — as mesmas palavras sobre 黃 e 裳; 坤 é o caminho do súdito, sua beleza está embaixo: 非用武者也, "não é de quem usa as armas".
 
 @Hex02L6

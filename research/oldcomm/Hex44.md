@@ -7,18 +7,18 @@
 * **王肅** (via [[Zhouyi Zhengyi]]): 王肅之徒皆為織績之器，婦人所用。 — para ele e outros, o 柅 é "um instrumento de fiar e tecer, usado pelas mulheres".
 * **馬融** (via [[Zhouyi Zhengyi]]): 惟馬云：「柅者，在車之下，所以止輪令不動者也。 — "a peça debaixo do carro que trava a roda".
 * [[Jingdian Shiwen]]: 柅〈徐乃履反又女〉〈紀反廣雅云止也文作檷云絡絲趺也讀若昵字林音乃米反王肅作抳從手子夏作鑈蜀才作尼止也〉 — o 廣雅: 止, "parar"; o 說文 escreve 檷, "o pé (suporte) de enrolar a seda"; **蜀才** escreve 尼, "parar".
-* **九家易** (via [[Zhouyi Jijie]], 卷9): 絲系於柅，猶女系男，故以喻初宜系二也。 — "o fio preso ao 柅, como a mulher presa ao homem".
-* **宋衷** (via [[Zhouyi Jijie]], 卷9): 羸，大索，所以系豕者也。巽為股，又為進退。股而進退，則蹄遯也。 — "羸 é a corda grossa de amarrar o porco"; o 巽 é a coxa e o avançar-recuar: o porco que pateia.
+* **九家易** (via [[Zhouyi Jijie]], 卷9): 絲繫於柅，猶女繫男，故以喻初宜繫二也。 — "o fio preso ao 柅, como a mulher presa ao homem".
+* **宋衷** (via [[Zhouyi Jijie]], 卷9): 羸，大索，所以繫豕者也。巽為股，又為進退。股而進退，則蹄遯也。 — "羸 é a corda grossa de amarrar o porco"; o 巽 é a coxa e o avançar-recuar: o porco que pateia.
 * **王弼** ([[Zhouyi Zhengyi]]): 金者，堅剛之物。尼者，制動之主，謂九四也。……羸豕，謂牝豕也。群豕之中，豭強而牝弱，故謂之「羸豕」也。孚，猶務躁也。 — "o metal é duro; o 柅 é o que freia o movimento" (a linha 4); 羸豕 é a porca: "entre os porcos, o macho é forte e a fêmea fraca"; 孚 é "agitar-se": como a porca que não para quieta.
 
 @Hex44L2
-* **虞翻** (via [[Zhouyi Jijie]], 卷9): 巽為白茅，在中稱包。《詩》雲：白茅包之。魚謂初陰，巽為魚……或以包為庖廚也。 — o 巽 é o capim branco: 包 é embrulhar, como no 白茅包之 do [[Shijing]] (ver acima); "ou se lê 包 como 庖, a cozinha"; o peixe é a linha 1.
+* **虞翻** (via [[Zhouyi Jijie]], 卷9): 巽為白茅，在中稱包。《詩》云：白茅包之。魚謂初陰，巽為魚……或以包為庖廚也。 — o 巽 é o capim branco: 包 é embrulhar, como no 白茅包之 do [[Shijing]] (ver acima); "ou se lê 包 como 庖, a cozinha"; o peixe é a linha 1.
 * [[Jingdian Shiwen]]: 包有〈本亦作庖同白交反下同鄭百交反虞云白茅苞之荀作胞〉 — também se escreve 庖; **荀爽** escreve 胞.
-* **王弼** ([[Zhouyi Zhengyi]]): 初陰而窮下，故稱「魚」。……初自樂來應已之廚，非為犯奪，故「無咎」也。擅人之物，以為已惠，義所不為，故「不利賓」也。 — a linha 1, yin no fundo, é o peixe, que vem por si à cozinha da 2; "tomar o que é de outro para fazer favor" não convém: daí o 不利賓.
+* **王弼** ([[Zhouyi Zhengyi]]): 初陰而窮下，故稱「魚」。……初自樂來應己之廚，非為犯奪，故「無咎」也。擅人之物，以為己惠，義所不為，故「不利賓」也。 — a linha 1, yin no fundo, é o peixe, que vem por si à cozinha da 2; "tomar o que é de outro para fazer favor" não convém: daí o 不利賓.
 
 @Hex44L3
 * **李鼎祚** ([[Zhouyi Jijie]], 卷9): 巽為股，三居上，臀也。爻非柔，無膚，行趑趄也。 — o 巽 é a coxa; a linha 3, acima, é a nádega; yang, sem carne (pele) mole.
-* **王弼** ([[Zhouyi Zhengyi]]): 處下體之極，而二據於初，不為已乘，居不獲安，行為其應，不能牽據……災非已招，是以「無大咎」也。 — a linha 2 ficou com a 1; a 3 não tem onde se firmar, nem pode alcançar o seu par: sentar não dá, andar é penoso; mas o perigo não foi ela que chamou.
+* **王弼** ([[Zhouyi Zhengyi]]): 處下體之極，而二據於初，不為己乘，居不獲安，行為其應，不能牽據……災非己招，是以「無大咎」也。 — a linha 2 ficou com a 1; a 3 não tem onde se firmar, nem pode alcançar o seu par: sentar não dá, andar é penoso; mas o perigo não foi ela que chamou.
 
 @Hex44L4
 * **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]], 卷9): 二有其魚，故失之也。無民而動，失應而作，是以「凶」也。 — a linha 2 tem o peixe, a 4 o perdeu: "sem povo e se move, sem par e age": daí a desgraça.

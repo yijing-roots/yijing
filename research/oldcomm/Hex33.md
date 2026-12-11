@@ -10,17 +10,17 @@
 @Hex33L2
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 艮為手，稱執；否坤為黃牛；艮為皮。四變之初，則坎水濡皮。離日乾之。……莫，無也。勝，能。說，解也。乾為堅剛，巽為繩 — 艮 é a mão (segurar) e a pele; o 坤 é o boi amarelo; a pele molhada (坎) e seca ao sol (離): o couro; 莫，無也。勝，能。說，解也 ("não ter; poder; desatar"); 巽 é a corda.
 * [[Jingdian Shiwen]]: 勝〈升證反又音升注同〉……〈王肅如字解也師同徐吐活反又始銳反〉 — **王肅** e o mestre leem 說 como "desatar".
-* **王弼** ([[Zhouyi Zhengyi]]): 居內處中，為遯之主，物皆遯巳，何以固之？若能執乎理中厚順之道以固之也，則莫之勝解。 — todos fogem dela; segurando-os com o caminho do meio, espesso e dócil (o amarelo, o boi).
+* **王弼** ([[Zhouyi Zhengyi]]): 居內處中，為遯之主，物皆遯己，何以固之？若能執乎理中厚順之道以固之也，則莫之勝解。 — todos fogem dela; segurando-os com o caminho do meio, espesso e dócil (o amarelo, o boi).
 
 @Hex33L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 厲，危也。……坎為疾。……坤為臣，兌為妾 — 坎 é a doença; 坤 é o servo, 兌 a concubina.
 * [[Jingdian Shiwen]]: 憊〈蒲拜反鄭云困也廣雅云極也王肅作斃荀作〉〈備〉 — **鄭玄**: 憊 (no 象) é 困, "esgotado".
-* **王弼** ([[Zhouyi Zhengyi]]): 在內近二，以陽附陰，宜遯而系，故曰「系遯」。……系於所在，「畜臣妾」可也。施於大事，凶之道也。 — o yang ao lado de uma yin, devia fugir e fica preso: não se afasta do mal; preso ao seu lugar, serve para o 畜臣妾, não para coisas grandes.
+* **王弼** ([[Zhouyi Zhengyi]]): 在內近二，以陽附陰，宜遯而係，故曰「係遯」。……係於所在，「畜臣妾」可也。施於大事，凶之道也。 — o yang ao lado de uma yin, devia fugir e fica preso: não se afasta do mal; preso ao seu lugar, serve para o 畜臣妾, não para coisas grandes.
 
 @Hex33L4
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 否乾為好，為君子；陰稱小人。 — 乾 é o gostar e o 君子; o yin se chama o pequeno.
 * [[Jingdian Shiwen]]: 小人否〈音鄙注下同惡也徐方有反鄭王肅備鄙反云塞也〉 — 否 é "mau"; **鄭玄** e **王肅** o leem "fechado".
-* **王弼** ([[Zhouyi Zhengyi]]): 處於外而有應於內，君子「好遯」，故能舍之，小人系戀，是以「否」也。 — está fora mas tem par dentro: o 君子 gosta de fugir e o larga; o pequeno fica preso ao apego.
+* **王弼** ([[Zhouyi Zhengyi]]): 處於外而有應於內，君子「好遯」，故能舍之，小人係戀，是以「否」也。 — está fora mas tem par dentro: o 君子 gosta de fugir e o larga; o pequeno fica preso ao apego.
 
 @Hex33L5
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 乾為嘉，剛當位應二，故「貞吉」。 — 乾 é o bom (嘉).

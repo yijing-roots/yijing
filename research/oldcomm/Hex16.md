@@ -4,7 +4,7 @@
 * **孔穎達** ([[Zhouyi Zhengyi]]): 縱恣寬暇之事不可長行以經邦訓俗，故無元亨也。 — a folga e o prazer não podem durar para governar: por isso o julgamento não tem 元亨.
 
 @Hex16L1
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 應震善鳴，失位，故「鳴豫，兇」也。 — o par é 震, "que canta bem".
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 應震善鳴，失位，故「鳴豫，凶」也。 — o par é 震, "que canta bem".
 * **王弼** ([[Zhouyi Zhengyi]]): 處豫之初，而特得志於上，樂過則淫，志窮則凶，豫何可鳴？ — logo no começo já consegue o que quer lá em cima; "a alegria demais vira excesso": como cantar a alegria?
 
 @Hex16L2
@@ -20,14 +20,14 @@
 * [[Jingdian Shiwen]]: 由豫〈由從也鄭云用也馬作猶云猶豫疑也〉 — 由 é 從, "a partir de"; **鄭玄**: 用, "usar"; **馬融** escreve 猶 e lê 猶豫, "hesitar".
 * [[Jingdian Shiwen]]: 簪〈徐側林反子夏傳同疾也鄭云速也埤蒼同王肅又祖感反古文作貸京作撍馬作臧荀作宗虞作〉〈戠戠叢合也蜀才本依京義從鄭〉 — 簪 é 疾, "rápido" (o **子夏傳**; **鄭玄**: 速); outros escrevem 撍 (京房), 臧 (馬融), 宗 (荀爽), 戠 (虞翻).
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 盍，合也，坤為盍。戠，聚會也。坎為聚，坤為眾，眾陰並應，故「朋盍戠」。戠，舊讀作撍，作宗也。 — 戠 é "juntar-se, reunir-se": as linhas yin se juntam todas.
-* **侯果** (via [[Zhouyi Jijie]], 卷4): 為豫之主，眾陰所宗，莫不由之以得其豫。體剛心直，誌不懷疑，故得群物依歸，朋從大合，若以簪菾之固括也。 — como o grampo (簪) que prende o cabelo.
+* **侯果** (via [[Zhouyi Jijie]], 卷4): 為豫之主，眾陰所宗，莫不由之以得其豫。體剛心直，志不懷疑，故得群物依歸，朋從大合，若以簪菾之固括也。 — como o grampo (簪) que prende o cabelo.
 * **王弼** ([[Zhouyi Zhengyi]]): 處豫之時，居動之始，獨體陽爻，眾陰所從，莫不由之以得其豫，故曰「由豫，大有得」也。夫不信於物，物亦疑焉，故勿疑則朋合疾也。盍，合也。簪，疾也。 — a única linha yang, que todas as yin seguem: dela vem a alegria; 盍，合也。簪，疾也: lê 朋盍簪 como os amigos que se juntam depressa, quando não há dúvida.
 
 @Hex16L5
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 恒，常也。坎為疾。 — 坎 é a doença.
-* **王弼** ([[Zhouyi Zhengyi]]): 四以剛動為豫之主，專權執制，非巳所乘，故不敢與四爭權，而又居中處尊，未可得亡，是以必常至於「貞疾，恒不死」而巳。 — a linha 4 tem todo o poder, e a 5 não ousa disputá-lo; mas, no meio e no alto, não pode ser derrubada: daí o 恆不死.
+* **王弼** ([[Zhouyi Zhengyi]]): 四以剛動為豫之主，專權執制，非己所乘，故不敢與四爭權，而又居中處尊，未可得亡，是以必常至於「貞疾，恒不死」而已。 — a linha 4 tem todo o poder, e a 5 não ousa disputá-lo; mas, no meio e no alto, não pode ser derrubada: daí o 恆不死.
 
 @Hex16L6
 * **馬融** (via [[Jingdian Shiwen]]): 冥〈覓經反馬云冥昧耽於樂也王廙云深也又亡定反鄭讀爲鳴〉 — 冥 é "o escuro de quem se afunda no prazer"; **王廙**: 深, "fundo"; **鄭玄** lê 鳴, "cantar" (como na linha 1).
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 坤為冥。渝，變也。 — 坤 é o escuro; 渝，變也, "mudar".
-* **王弼** ([[Zhouyi Zhengyi]]): 處「動豫」之極，極豫盡樂，故至於「冥豫成」也。過豫不巳，何可長乎？故必渝變然後無咎。 — no extremo da alegria, o prazer se esgota; como durar? Só mudando (有渝) não há 咎. (Ele corta 冥豫成 / 有渝无咎.)
+* **王弼** ([[Zhouyi Zhengyi]]): 處「動豫」之極，極豫盡樂，故至於「冥豫成」也。過豫不已，何可長乎？故必渝變然後無咎。 — no extremo da alegria, o prazer se esgota; como durar? Só mudando (有渝) não há 咎. (Ele corta 冥豫成 / 有渝无咎.)

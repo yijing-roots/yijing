@@ -16,6 +16,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 18上-20下; [[Jicheng III]] p.130 do PDF): o discípulo 呂昌 pergunta pela linha. O senhor no alto pensa no que está embaixo, no rico pensa no pobre; 屯亓膏 "fala de quem se rega a si mesmo" (自潤): quem está no alto e só se beneficia, sem cuidar dos de baixo, no pequeno ainda passa, no grande tem azar.
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷2): 坎雨稱「膏」。《詩》雲：陰雨膏之，是其義也。 — "a chuva do trigrama 坎 se chama 膏" (a gordura, o que nutre a terra), e cita o 陰雨膏之 do [[Shijing]] (ver acima).
-* **崔覲** (via [[Zhouyi Jijie]], 卷2): 謂與四為婚媾，施雖未光，小貞之道也，故「吉」。至於遠求嘉偶，以行大正，赴二之應，冒難攸往，固宜且兇。故曰「大貞兇」也。貞，正也。 — o pequeno 貞 é casar com a vizinha (linha 4); ir longe buscar a outra (linha 2), atravessando o perigo, é o grande 貞, e dá desgraça.
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 坎雨稱「膏」。《詩》云：陰雨膏之，是其義也。 — "a chuva do trigrama 坎 se chama 膏" (a gordura, o que nutre a terra), e cita o 陰雨膏之 do [[Shijing]] (ver acima).
+* **崔覲** (via [[Zhouyi Jijie]], 卷2): 謂與四為婚媾，施雖未光，小貞之道也，故「吉」。至於遠求嘉偶，以行大正，赴二之應，冒難攸往，固宜且凶。故曰「大貞凶」也。貞，正也。 — o pequeno 貞 é casar com a vizinha (linha 4); ir longe buscar a outra (linha 2), atravessando o perigo, é o grande 貞, e dá desgraça.
 * **王弼** ([[Zhouyi Zhengyi]]): 處屯難之時，居尊位之上，不能恢弘博施，無物不與，拯濟微滯。亨於群小，而系應在二，屯難其膏，非能光其施者也。 — no alto, devia espalhar o seu bem a todos, mas o guarda para o seu par: não é capaz de fazer brilhar a sua dádiva.

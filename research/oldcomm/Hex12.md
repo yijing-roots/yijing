@@ -22,9 +22,9 @@
 @Hex12L5
 * [[Jingdian Shiwen]]: 休否〈虚虬反美也又許求反息也注同〉 — 休 é 美, "belo", ou 息, "parar, descansar".
 * **京房** (via [[Zhouyi Jijie]], 卷4): 桑有衣食人之功，聖人亦有天覆地載之德，故以喻。 — "a amoreira tem o mérito de vestir e alimentar as pessoas" (as folhas criam o bicho-da-seda), como o sábio cobre e sustenta como o céu e a terra.
-* **陸績** (via [[Zhouyi Jijie]], 卷4): 包，本也。言其堅固不亡，如以巽繩系也。 — "raiz": firme como amarrado com a corda do 巽.
+* **陸績** (via [[Zhouyi Jijie]], 卷4): 包，本也。言其堅固不亡，如以巽繩繫也。 — "raiz": firme como amarrado com a corda do 巽.
 * **荀爽** (via [[Zhouyi Jijie]], 卷4): 桑者，上玄下黃，以象乾坤也。 — a amoreira é "escura em cima, amarela embaixo", como céu e terra.
-* **鄭玄** (via [[Zhouyi Jijie]], 卷4): 猶紂囚文王於羑裏之獄，四臣獻珍異之物，而終免於難，系於包桑之謂。 — é como quando 紂 prendeu 文王 em 羑里, e quatro ministros ofereceram coisas raras e preciosas, e ele enfim escapou.
+* **鄭玄** (via [[Zhouyi Jijie]], 卷4): 猶紂囚文王於羑里之獄，四臣獻珍異之物，而終免於難，繫於包桑之謂。 — é como quando 紂 prendeu 文王 em 羑里, e quatro ministros ofereceram coisas raras e preciosas, e ele enfim escapou.
 * **李鼎祚** ([[Zhouyi Jijie]], 卷4): 其亡其亡，近死之嗟也。其與幾同。幾者，近也。……二互坤艮，艮山坤地，地上即田也。五互巽木，田上有木，莫過於桑。 — 其亡其亡 é "o suspiro de quem está perto da morte"; 其 é como 幾, "quase"; montanha e terra (as linhas 2-4) são o campo, e madeira (巽) no campo, "nada melhor que a amoreira".
 
 @Hex12L6

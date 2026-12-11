@@ -8,11 +8,11 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 渙，散也。處散之初，乖散未甚，故可以遊行，得其志而違於難也，不在危劇而後乃逃竄 — no começo da dispersão, ainda pouca, pode-se partir e escapar das dificuldades, sem esperar o perigo extremo para fugir.
 
 @Hex59L2
-* **虞翻** (via [[Zhouyi Jijie]], 卷12): 震為奔，坎為棘，為矯輮。震為足。輮棘有足，艮肱據之，憑機之象也。渙宗廟中，故設機。 — o 機 (几) é a mesinha de apoio: o 坎 é a madeira entortada, o 震 os pés, o 艮 o braço que se apoia: "a imagem de apoiar-se na mesinha"; como o 渙 está no templo, põe-se a mesinha.
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): 震為奔，坎為棘，為矯輮。震為足。輮棘有足，艮肱據之，憑机之象也。渙宗廟中，故設机。 — o 機 (几) é a mesinha de apoio: o 坎 é a madeira entortada, o 震 os pés, o 艮 o braço que se apoia: "a imagem de apoiar-se na mesinha"; como o 渙 está no templo, põe-se a mesinha.
 * **王弼** ([[Zhouyi Zhengyi]]): 機，承物者也，謂初也。二俱無應，與初相得，而初得散道，離散而奔，得其所安，故「悔亡」也。 — o 機 é "o que sustenta as coisas": é a linha 1; dispersos, corre para ela e acha onde ficar.
 
 @Hex59L3
-* **荀爽** (via [[Zhouyi Jijie]], 卷12): 體中曰躬。謂渙三使承上，為誌在外，故「無悔」。 — "o meio do corpo se chama 躬"; a intenção está fora (na linha 6).
+* **荀爽** (via [[Zhouyi Jijie]], 卷12): 體中曰躬。謂渙三使承上，為志在外，故「無悔」。 — "o meio do corpo se chama 躬"; a intenção está fora (na linha 6).
 * **王弼** ([[Zhouyi Zhengyi]]): 渙之為義，內險而外安者也。散躬志外，不固所守，與剛合志，故得無悔也。 — o 渙 é "perigo dentro, paz fora": dispersa a si mesma, com a intenção fora, unida ao firme.
 
 @Hex59L4

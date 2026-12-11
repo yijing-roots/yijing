@@ -20,12 +20,12 @@
 @Hex48L3
 * **荀爽** (via [[Zhouyi Jijie]], 卷10): 渫去穢濁，清潔之意也，三者得正，故曰「井渫」。不得據陰，喻不得用，故曰「不食」。道既不行，故「我心惻」。 — 渫 é "tirar a sujeira, a ideia de limpo"; não é usado: por isso o coração dói.
 * [[Jingdian Shiwen]]: 渫〈息列反徐又食〉〈列反黃云治也〉心惻〈初力反文云痛也〉 — **黃穎**: 渫 é 治, "arrumar"; o 說文: 惻 é 痛, "dor".
-* **王弼** ([[Zhouyi Zhengyi]]): 渫，不停汙之謂也。……當井之義而不見食，脩巳全潔而不見用，故「為我心惻」也。為，猶使也。……王明則見照明，既嘉其行，又欽其用，故曰「王明，並受其福」也。 — "渫 é não deixar a sujeira parada"; 為，猶使也: lê 為我心惻 como "faz doer o meu coração", o poço limpo e não usado; e 王明 como a condição para todos receberem a bênção.
+* **王弼** ([[Zhouyi Zhengyi]]): 渫，不停汙之謂也。……當井之義而不見食，脩己全潔而不見用，故「為我心惻」也。為，猶使也。……王明則見照明，既嘉其行，又欽其用，故曰「王明，並受其福」也。 — "渫 é não deixar a sujeira parada"; 為，猶使也: lê 為我心惻 como "faz doer o meu coração", o poço limpo e não usado; e 王明 como a condição para todos receberem a bênção.
 
 @Hex48L4
 * **子夏傳** (via [[Zhouyi Zhengyi]] e [[Jingdian Shiwen]]): 子夏《傳》曰：「甃亦治也，以磚壘井，脩井之壞，謂之為甃。 — "甃 é consertar: empilhar tijolos no poço, consertar o que estragou".
 * **馬融** (via [[Jingdian Shiwen]]): 甃〈側舊反馬云爲瓦裹下達上也子夏傳云脩治也干云以壘井曰甃字林云井壁也〉 — "forrar com telha, de baixo até em cima"; **干寶**: "empilhar no poço é 甃"; o 字林: "a parede do poço".
-* **王弼** ([[Zhouyi Zhengyi]]): 得位而無應，白守而不能給上，可以修井之壞，補過而巳。 — sem par, não pode dar ao de cima: pode consertar o poço, "só corrigir a falta".
+* **王弼** ([[Zhouyi Zhengyi]]): 得位而無應，白守而不能給上，可以修井之壞，補過而已。 — sem par, não pode dar ao de cima: pode consertar o poço, "só corrigir a falta".
 
 @Hex48L5
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): 泉自下出稱井。……二已變坎，十一月為寒泉。 — "a fonte que sai de baixo se chama poço"; o 11º mês é "a fonte fria".
@@ -34,4 +34,4 @@
 @Hex48L6
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): 幕，蓋也。收，謂以轆轤收繘也。 — "a tampa"; 收 é "recolher a corda com o sarilho (轆轤)".
 * [[Jingdian Shiwen]]: 井收〈徐詩救反又如字馬云汲也陸〉〈云井幹也荀作甃〉勿幕〈音莫覆也干本勿作网〉 — **馬融**: 收 é 汲, "tirar água"; **陸績**: "a borda do poço" (井幹); **荀爽** escreve 甃; **干寶** escreve 网 por 勿.
-* **王弼** ([[Zhouyi Zhengyi]]): 處井上極，水巳出井，井功大成，在此爻矣，故曰「井收」也。……幕猶覆也。不擅其有，不私其利，則物歸之 — a água já saiu do poço: a obra do poço se completa; 幕猶覆也: não tampar, "não guardar para si o proveito", e todos vêm a ele.
+* **王弼** ([[Zhouyi Zhengyi]]): 處井上極，水已出井，井功大成，在此爻矣，故曰「井收」也。……幕猶覆也。不擅其有，不私其利，則物歸之 — a água já saiu do poço: a obra do poço se completa; 幕猶覆也: não tampar, "não guardar para si o proveito", e todos vêm a ele.

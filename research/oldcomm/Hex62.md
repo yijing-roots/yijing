@@ -24,5 +24,5 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 夫雨者，陰在於上，而陽薄之而不得通，則烝而為雨。今艮止於下而不交焉，故不雨也。……公者，臣之極也……弋，射也。在穴者，隱伏之物也。「小過」者，過小而難未大作，猶在隱伏者也。 — a chuva vem quando o yin em cima é apertado pelo yang e "evapora em chuva"; aqui o 艮 parado embaixo não se junta: sem chuva; 公 é "o mais alto dos ministros"; 弋 é "atirar"; o que está no buraco é "o escondido": "o erro pequeno, quando a dificuldade ainda não estourou".
 
 @Hex62L6
-* **虞翻** (via [[Zhouyi Jijie]], 卷12): 離為飛鳥，公弋得之，鳥下入艮手而死，故「飛鳥離之兇」。晉坎為災眚 — o duque acerta a ave com a flecha de fio: ela cai na mão (艮) e morre; o 坎 é a desgraça.
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): 離為飛鳥，公弋得之，鳥下入艮手而死，故「飛鳥離之凶」。晉坎為災眚 — o duque acerta a ave com a flecha de fio: ela cai na mão (艮) e morre; o 坎 é a desgraça.
 * **王弼** ([[Zhouyi Zhengyi]]): 小人之過，遂至上極，過而不知限，至於亢也。過至於亢，將何所遇？飛而不已，將何所託？災自己致，復何言哉！ — o erro dos pequenos chega ao alto sem conhecer limite: "voando sem parar, onde vai se apoiar?"; "a desgraça vem de si mesmo".

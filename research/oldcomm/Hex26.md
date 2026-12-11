@@ -3,8 +3,8 @@
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 此萃五之復二，成臨。臨者。大也。至上有頤養之象，故名大畜也。……二稱家 — as linhas de cima têm a imagem de 頤, "nutrir": por isso 大畜; 二稱家: a linha 2 é a casa.
 
 @Hex26L1
-* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]], 卷6): 四乃畜巳，未可犯也。故進則有厲，已則利也。 — a linha 4 o retém e não pode ser enfrentada: avançar é perigo: daí o 利已.
-* [[Jingdian Shiwen]]: 利巳〈夷止反下及注巳則能己同或音紀姚同〉 — 已 se lê "parar" (夷止反); **姚信** o lê 紀 (己, "si mesmo").
+* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]], 卷6): 四乃畜己，未可犯也。故進則有厲，已則利也。 — a linha 4 o retém e não pode ser enfrentada: avançar é perigo: daí o 利已.
+* [[Jingdian Shiwen]]: 利已〈夷止反下及注已則能己同或音紀姚同〉 — 已 se lê "parar" (夷止反); **姚信** o lê 紀 (己, "si mesmo").
 
 @Hex26L2
 * [[Jingdian Shiwen]]: 〈吐活反注及下同馬云解也〉輹〈音服又音福蜀才本同或作輻一云車旁作复音服車下縛也作畐〉〈者音福老子所云三十輻共一轂是也釋名云輹似人屐又曰伏菟在軸上似之又曰輹伏於軸上〉……萃坤為車，為腹 — 說 é "soltar" (**馬融**: 解); o 輹 é "a amarração debaixo do carro"; o 釋名: "parece uma sandália de madeira", "é o 伏菟, deitado sobre o eixo"; quem escreve 輻 (o raio da roda) pensa no 老子: "trinta raios num cubo". O texto do [[Zhouyi Jijie]] tem 腹, "barriga" (虞翻: 坤 é o carro e a barriga).

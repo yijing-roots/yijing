@@ -28,4 +28,4 @@
 
 @Hex14L6
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 右，助也。……天之所助者順，人之所助者信。履信思順，又以尚賢，故「自天右之，吉無不利」。 — "ajudar", com as palavras do 繫辭 (ver acima).
-* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): 餘爻皆乘剛，而巳獨乘柔順也。五為信德，而巳履焉，履信之謂也。……居豐有之世，而不以物累其心，高尚其志，尚賢者也。爻有三德，盡夫助道，故《系辭》具焉。 — é a única linha sobre uma linha branda; pisa a 5, que é a confiança; na abundância, as coisas não lhe pesam no coração: "estima os sábios". Três virtudes, como diz o 繫辭.
+* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): 餘爻皆乘剛，而己獨乘柔順也。五為信德，而己履焉，履信之謂也。……居豐有之世，而不以物累其心，高尚其志，尚賢者也。爻有三德，盡夫助道，故《繫辭》具焉。 — é a única linha sobre uma linha branda; pisa a 5, que é a confiança; na abundância, as coisas não lhe pesam no coração: "estima os sábios". Três virtudes, como diz o 繫辭.

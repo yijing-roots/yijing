@@ -9,10 +9,10 @@
 
 @Hex49L2
 * **荀爽** (via [[Zhouyi Jijie]], 卷10): 日以喻君也。謂五已居位為君。二乃革意去三應五。 — "o sol figura o soberano": a linha 5 já está no trono, e então a 2 muda e vai a ela.
-* **王弼** ([[Zhouyi Zhengyi]]): 陰之為物，不能先唱，順從者也。不能自革，革巳乃能從之，故曰「巳日乃革之」也。二與五雖有水火殊體之異，同處厥中，陰陽相應 — o yin não começa: não muda por si, só seguindo: daí o 已日乃革之; a 2 e a 5, água e fogo, estão ambas no meio e se respondem.
+* **王弼** ([[Zhouyi Zhengyi]]): 陰之為物，不能先唱，順從者也。不能自革，革已乃能從之，故曰「巳日乃革之」也。二與五雖有水火殊體之異，同處厥中，陰陽相應 — o yin não começa: não muda por si, só seguindo: daí o 已日乃革之; a 2 e a 5, água e fogo, estão ambas no meio e se respondem.
 
 @Hex49L3
-* **荀爽** (via [[Zhouyi Jijie]], 卷10): 三應於上，欲往應之，為陰所乘故曰「征兇」。若正居三，而據二陰，則五來危之，故曰「貞厲」也。 — quer ir ao seu par (linha 6), mas um yin está em cima dele: desgraça; parado, a 5 o ameaça.
+* **荀爽** (via [[Zhouyi Jijie]], 卷10): 三應於上，欲往應之，為陰所乘故曰「征凶」。若正居三，而據二陰，則五來危之，故曰「貞厲」也。 — quer ir ao seu par (linha 6), mas um yin está em cima dele: desgraça; parado, a 5 o ameaça.
 * **王弼** ([[Zhouyi Zhengyi]]): 上卦三爻，雖體水性，皆「從革」者也。自四至上，從命而變，不敢自違，故曰「革言三就」。其言實誠，故曰「有孚」。「革言三就有孚」而猶征之，凶其宜也。 — as três linhas de cima, embora água, "seguem a mudança": do 4 ao 6 obedecem uma a uma: daí o 革言三就, e é sincera; continuar a atacar seria desgraça.
 * **翟玄** (via [[Zhouyi Jijie]], 卷10): 翟元曰：言三就上 — a 3 vai até a 6.
 
@@ -21,7 +21,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 處水火之際，居會變之始，能不固吝，不疑於下，信志改命，不失時願，是以「吉」也。……見信以改命，則物安而無違 — na fronteira da água e do fogo, no começo da mudança; não é avarento, não desconfia dos de baixo: com confiança, muda a ordem, e as coisas ficam em paz.
 
 @Hex49L5
-* **馬融** (via [[Zhouyi Jijie]], 卷10): 大人虎變，虎變威德折沖萬里，望風而信。以喻舜幹羽，而有苗自服；周公修文德，越裳獻雉，故曰「未占有孚」矣。 — a mudança do tigre: "a majestade e a virtude quebram o ataque a dez mil 里; vendo o vento, confiam"; como 舜, que dançou com escudos e plumas e os 有苗 se submeteram, e 周公, que cultivou a virtude e o 越裳 trouxe faisões.
+* **馬融** (via [[Zhouyi Jijie]], 卷10): 大人虎變，虎變威德折衝萬里，望風而信。以喻舜干羽，而有苗自服；周公修文德，越裳獻雉，故曰「未占有孚」矣。 — a mudança do tigre: "a majestade e a virtude quebram o ataque a dez mil 里; vendo o vento, confiam"; como 舜, que dançou com escudos e plumas e os 有苗 se submeteram, e 周公, que cultivou a virtude e o 越裳 trouxe faisões.
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): 蒙坤為虎變。傳論湯武以坤臣為君占，視也。離為占。 — 占，視也, "olhar"; o 離 é olhar; o 坤 é o tigre.
 * **王弼** ([[Zhouyi Zhengyi]]): 「未占而孚」，合時心也。 — daí o 未占有孚: "está de acordo com o coração do tempo".
 

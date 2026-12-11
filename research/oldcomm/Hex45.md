@@ -21,7 +21,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 履非其位而下據三陰，得其所據，失其所處。處聚之時，不正而據，故必「大吉」，立夫大功，然後「無咎」也。 — fora do lugar, apoia-se nas três yin de baixo; só com o 大吉 fica sem 咎.
 
 @Hex45L5
-* **王弼** ([[Zhouyi Zhengyi]]): 處聚之時，最得盛位，故曰「萃有位」也。四專而據，己德不行，自守而己，故曰「無咎匪孚」。夫脩仁守正，久必悔消 — o lugar mais alto da reunião; mas a linha 4 tomou o apoio, e a sua virtude não corre: só se guarda; cultivando a bondade e a retidão por muito tempo, o arrependimento some.
+* **王弼** ([[Zhouyi Zhengyi]]): 處聚之時，最得盛位，故曰「萃有位」也。四專而據，己德不行，自守而已，故曰「無咎匪孚」。夫脩仁守正，久必悔消 — o lugar mais alto da reunião; mas a linha 4 tomou o apoio, e a sua virtude não corre: só se guarda; cultivando a bondade e a retidão por muito tempo, o arrependimento some.
 
 @Hex45L6
 * **鄭玄** (via [[Jingdian Shiwen]]): 洟〈他麗反又音夷〉〈鄭云自目曰涕自鼻曰洟〉……咨〈音諮又將利反齎咨嗟歎之辭也鄭同馬云悲聲怨聲〉 — "o que sai dos olhos é 涕, o que sai do nariz é 洟"; 齎咨 é "suspiro" (assim também o [[Jingdian Shiwen]]); **馬融**: "voz de tristeza, voz de queixa".

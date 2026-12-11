@@ -10,4 +10,4 @@ title: Hex33L3 - contexto
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 厲，危也。……坎為疾。……坤為臣，兌為妾 — 坎 é a doença; 坤 é o servo, 兌 a concubina.
 * [[Jingdian Shiwen]]: 憊〈蒲拜反鄭云困也廣雅云極也王肅作斃荀作〉〈備〉 — **鄭玄**: 憊 (no 象) é 困, "esgotado".
-* **王弼** ([[Zhouyi Zhengyi]]): 在內近二，以陽附陰，宜遯而系，故曰「系遯」。……系於所在，「畜臣妾」可也。施於大事，凶之道也。 — o yang ao lado de uma yin, devia fugir e fica preso: não se afasta do mal; preso ao seu lugar, serve para o 畜臣妾, não para coisas grandes.
+* **王弼** ([[Zhouyi Zhengyi]]): 在內近二，以陽附陰，宜遯而係，故曰「係遯」。……係於所在，「畜臣妾」可也。施於大事，凶之道也。 — o yang ao lado de uma yin, devia fugir e fica preso: não se afasta do mal; preso ao seu lugar, serve para o 畜臣妾, não para coisas grandes.

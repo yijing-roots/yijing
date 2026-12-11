@@ -16,7 +16,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷5): 離為槁木；坎為耳，木在耳上，「何校滅耳」之象也。 — 離 é a madeira seca, 坎 a orelha: "a madeira sobre a orelha".
-* **荀爽** (via [[Zhouyi Jijie]], 卷5): 上體坎，為耳。故曰「滅耳兇」。 — o 坎 de cima é a orelha.
+* **荀爽** (via [[Zhouyi Jijie]], 卷5): 上體坎，為耳。故曰「滅耳凶」。 — o 坎 de cima é a orelha.
 * [[Jingdian Shiwen]]: 何校〈何可反又音何本亦作荷〉〈音同下同王肅云荷擔〉聦不明也〈馬云耳無所聞鄭云目不明耳不聦王肅云言其聦之不明〉 — 何 também se escreve 荷; **王肅**: 荷擔, "carregar nos ombros". No 象 (聰不明): **馬融**: "a orelha não ouve nada"; **鄭玄**: "os olhos não veem, os ouvidos não ouvem".
 * **王弼** ([[Zhouyi Zhengyi]]): 處罰之極，惡積不改者也。罪非所懲，故刑及其首，至於「滅耳」 — no extremo das penas, o mal acumulado que não se corrige.
 

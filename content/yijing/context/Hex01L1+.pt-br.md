@@ -27,4 +27,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **馬融** (via [[Zhouyi Jijie]], 卷1): 物莫大於龍，故借龍以喻天之陽氣也。初九，建子之月。陽氣始動於黃泉，既未萌芽，猶是潛伏，故曰「潛龍」也。 — "nada é maior que o dragão; por isso o dragão figura o sopro yang do céu". A linha 1 é o 11º mês (o do solstício de inverno): o yang começa a se mover nas Fontes Amarelas (黃泉, debaixo da terra), ainda sem brotar: por isso "escondido".
-* **干寶** (via [[Zhouyi Jijie]], 卷1): 陽處三泉之下，聖德在愚俗之中，此文王在羑裏之爻也。雖有聖明之德，未被時用，故曰「勿用」。 — lê as seis linhas como a história dos Zhou: esta é 文王 preso em 羑里, com a virtude de um sábio mas ainda sem ser usado.
+* **干寶** (via [[Zhouyi Jijie]], 卷1): 陽處三泉之下，聖德在愚俗之中，此文王在羑里之爻也。雖有聖明之德，未被時用，故曰「勿用」。 — lê as seis linhas como a história dos Zhou: esta é 文王 preso em 羑里, com a virtude de um sábio mas ainda sem ser usado.

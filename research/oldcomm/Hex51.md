@@ -1,10 +1,10 @@
 @Hex51
-* **鄭玄** (via [[Zhouyi Jijie]], 卷10): 雷，動物之氣也。……雷發聲聞於百里，古者諸侯之象。……人君於祭之禮，匕牲體薦鬯而已，其余不親也。升牢於俎，君匕之，臣載之。鬯，秬酒，芬芳條鬯，因名焉。 — o trovão é "o sopro que move as coisas"; "o som do trovão se ouve a cem 里: é a imagem dos senhores feudais antigos" (cada um com o seu país); 匕 e 鬯: "no sacrifício, o soberano só tira com a colher (匕) a carne da vítima e oferece o 鬯; o resto não faz ele mesmo": "a vítima sobe à mesa, o soberano a tira com a colher, os ministros a carregam"; 鬯 é o vinho de painço negro (秬), "de perfume que se espalha (暢)", daí o nome.
+* **鄭玄** (via [[Zhouyi Jijie]], 卷10): 雷，動物之氣也。……雷發聲聞於百里，古者諸侯之象。……人君於祭之禮，匕牲體薦鬯而已，其餘不親也。升牢於俎，君匕之，臣載之。鬯，秬酒，芬芳條鬯，因名焉。 — o trovão é "o sopro que move as coisas"; "o som do trovão se ouve a cem 里: é a imagem dos senhores feudais antigos" (cada um com o seu país); 匕 e 鬯: "no sacrifício, o soberano só tira com a colher (匕) a carne da vítima e oferece o 鬯; o resto não faz ele mesmo": "a vítima sobe à mesa, o soberano a tira com a colher, os ministros a carregam"; 鬯 é o vinho de painço negro (秬), "de perfume que se espalha (暢)", daí o nome.
 * **馬融** (via [[Jingdian Shiwen]]): 𧈅虩〈許逆反馬云恐懼貌鄭同荀作愬愬〉𥬇言〈言亦作語下同〉啞啞〈烏客反馬云𥬇聲鄭云樂也〉 — 虩虩 é "o jeito de quem tem medo" (assim também **鄭玄**; **荀爽** escreve 愬愬, como em [[Hex10L4]]); 啞啞 é "o som do riso" (**鄭玄**: 樂, "alegria").
 * **王弼** ([[Zhouyi Zhengyi]]): 震者，驚駭怠惰以肅解慢者也……匕，所以載鼎實；鬯，香酒，奉宗廟之盛也。 — o trovão sacode os preguiçosos e endireita os descuidados; 匕，所以載鼎實；鬯，香酒, "a colher é o que tira o conteúdo do 鼎; o 鬯 é o vinho perfumado", o melhor do templo.
 
 @Hex51L1
-* **干寶** (via [[Zhouyi Jijie]], 卷10): 震來虩虩，羑裏之厄也。笑言啞啞，後受方國也。 — o medo é 文王 preso em 羑里; o riso depois, quando recebeu os países das quatro direções.
+* **干寶** (via [[Zhouyi Jijie]], 卷10): 震來虩虩，羑里之厄也。笑言啞啞，後受方國也。 — o medo é 文王 preso em 羑里; o riso depois, quando recebeu os países das quatro direções.
 * **王弼** ([[Zhouyi Zhengyi]]): 體夫剛德，為卦之先，能以恐懼脩其德也。 — firme e à frente, "pelo medo cultiva a sua virtude".
 
 @Hex51L2
@@ -29,4 +29,4 @@
 @Hex51L6
 * [[Jingdian Shiwen]]: 索索〈桑洛反注及下同懼也馬云内不安貌鄭云猶縮縮足不正也〉視〈如字徐市至反〉矍矍〈俱縛反徐許縛反馬云中未得之貌鄭云目不正〉 — **馬融**: 索索 é "o jeito de quem não está em paz por dentro"; **鄭玄**: "como 縮縮, o pé que não pisa direito"; 矍矍: **馬融**: "o jeito de quem não achou o meio"; **鄭玄**: "o olho que não olha direito".
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): 鄰謂五也。四上之五，震東兌西，故稱「鄰」。……震為言 — o vizinho é a linha 5 (震 a leste, 兌 a oeste); o 震 é a palavra.
-* **王弼** ([[Zhouyi Zhengyi]]): 處震之極，極震者也。居震之極，求中未得，故懼而「索索」，視而「矍矍」，無所安親也。……若恐非已造，彼動故懼，懼鄰而戒，合於備預，故「無咎」也。 — no extremo do tremor, procura o meio e não acha: treme e olha assustado; se o medo vem do vizinho e ele se previne, não há falta.
+* **王弼** ([[Zhouyi Zhengyi]]): 處震之極，極震者也。居震之極，求中未得，故懼而「索索」，視而「矍矍」，無所安親也。……若恐非己造，彼動故懼，懼鄰而戒，合於備預，故「無咎」也。 — no extremo do tremor, procura o meio e não acha: treme e olha assustado; se o medo vem do vizinho e ele se previne, não há falta.

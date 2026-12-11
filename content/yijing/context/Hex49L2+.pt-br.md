@@ -13,7 +13,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **荀爽** (via [[Zhouyi Jijie]], 卷10): 日以喻君也。謂五已居位為君。二乃革意去三應五。 — "o sol figura o soberano": a linha 5 já está no trono, e então a 2 muda e vai a ela.
-* **王弼** ([[Zhouyi Zhengyi]]): 陰之為物，不能先唱，順從者也。不能自革，革巳乃能從之，故曰「巳日乃革之」也。二與五雖有水火殊體之異，同處厥中，陰陽相應 — o yin não começa: não muda por si, só seguindo: daí o 已日乃革之; a 2 e a 5, água e fogo, estão ambas no meio e se respondem.
+* **王弼** ([[Zhouyi Zhengyi]]): 陰之為物，不能先唱，順從者也。不能自革，革已乃能從之，故曰「巳日乃革之」也。二與五雖有水火殊體之異，同處厥中，陰陽相應 — o yin não começa: não muda por si, só seguindo: daí o 已日乃革之; a 2 e a 5, água e fogo, estão ambas no meio e se respondem.
 
 ## Leituras
 * Para 巳日 (a tira tem 改日), ver [[Hex49+]].
