@@ -9,9 +9,9 @@ zhouyi: # judgement
     mw: 九四或[[⿰魚龠-mw]]在淵无咎乚
     sh: …
 variants:
-  - s: jd
+  - s: jk
     e: "古本"
-    et: "edição antiga (古本)"
+    et: "edição antiga guardada no Japão (古本)"
     r: "或"
     v: "惑"
     p: "[[Wang Huaping 2020]] p.8"

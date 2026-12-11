@@ -14,12 +14,13 @@ zhouyi: # judgement
   source_notes:
     dh: P.2616
 variants:
-  - s: jd
+  - s: yin
     e: "馬融"
-    et: "edição de Ma Rong (馬融)"
+    et: "Ma Rong (馬融)"
+    d: "séc. II EC"
     r: "輿"
     v: "車"
-    p: "[[Wang Huaping 2020]] p.75"
+    p: "[[Wang Huaping 2020]] p.75 (sem dizer a fonte; não está no [[Jingdian Shiwen]])"
   - s: sw
     e: "車部"
     et: "seção 車部"

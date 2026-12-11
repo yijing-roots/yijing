@@ -14,7 +14,7 @@
 
 @Hex57L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): 頻，頞也。……坎為憂，艮為鼻，故「頻巽」。 — 頻 é 頞, "a raiz do nariz (franzida)"; o 艮 é o nariz, o 坎 a preocupação.
-* **王弼** ([[Zhouyi Zhengyi]]): 頻，頻蹙，不樂而窮，不得巳之謂也。以其剛正而為四所乘，志窮而巽，是以吝也。 — 頻 é "franzir a testa": sem alegria, sem saída, dócil "porque não tem outro jeito", com a linha 4 por cima.
+* **王弼** ([[Zhouyi Zhengyi]]): 頻，頻蹙，不樂而窮，不得已之謂也。以其剛正而為四所乘，志窮而巽，是以吝也。 — 頻 é "franzir a testa": sem alegria, sem saída, dócil "porque não tem outro jeito", com a linha 4 por cima.
 
 @Hex57L4
 * **李鼎祚** ([[Zhouyi Jijie]], 卷11): 《谷梁傳》曰春獵曰田，夏曰苗，秋曰蓃，冬曰狩。田獲三品：一為乾豆；二為賓客；三為充君之庖。註云：上殺中心，乾之為豆實；次殺中髀骼，以供賓客；下殺中腹；充君之庖廚。尊神敬客之義也。 — cita o 穀梁傳: a caçada da primavera se chama 田, a do verão 苗, a do outono 蒐, a do inverno 狩; as três partes: a carne seca para os vasos do sacrifício (乾豆), a dos hóspedes, a da cozinha do senhor; e a nota: "o melhor tiro acerta o coração", é secado para os vasos; o do meio, a coxa, vai aos hóspedes; o de baixo, a barriga, à cozinha: "honrar os espíritos, respeitar os hóspedes".

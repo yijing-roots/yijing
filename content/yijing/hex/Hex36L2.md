@@ -21,7 +21,7 @@ variants:
     et: "edição de Jing Fang (京)"
     r: "夷"
     v: "眱"
-    p: "[[Wang Huaping 2020]] p.259"
+    p: "[[Wang Huaping 2020]] p.259 (o [[Jingdian Shiwen]] da edição 通志堂, no Wikisource, traz 亦作眱: também se escreve 眱, sem nomear 京)"
   - s: jd
     e: "馬、王肅"
     et: "edições de Ma Rong e Wang Su"

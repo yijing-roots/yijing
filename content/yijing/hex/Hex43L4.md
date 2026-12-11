@@ -26,7 +26,7 @@ variants:
     e: "本"
     et: "outra edição (本)"
     r: "次"
-    v: "趀"
+    v: "趑"
     p: "[[Wang Huaping 2020]] p.306"
   - s: jd
     e: "或"
@@ -38,7 +38,7 @@ variants:
     e: "說文、鄭"
     et: "o Shuowen e a edição de Zheng Xuan (說文、鄭)"
     r: "次"
-    v: "趑"
+    v: "趀"
     p: "[[Wang Huaping 2020]] p.306"
   - s: jd
     e: "本"
