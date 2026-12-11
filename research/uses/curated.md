@@ -2581,3 +2581,22 @@ b: {季桓子穿井，獲如土缶，其中有羊焉 @國 魯語下}: "季桓子
 
 ## 漣
 b: {坎坎伐檀兮，寘之河之干兮，河水清且漣猗 @詩 國風 伐檀}: "tóc, tóc (坎坎), cortam o sândalo, deixam-no na margem; a água do rio é clara, com ondinhas (漣)"; {不見復關，泣涕漣漣 @詩 國風 氓}: "não vejo 復關 (o lugar do amado), e choro, as lágrimas correndo (漣漣)" (no mesmo poema: 爾卜爾筮，體無咎言, "consultaste a carapaça e a milfolhas, e a figura não disse culpa").
+
+## 逋
+a: {予得吉卜，以惟以爾庶邦于伐殷逋播臣 @書 大誥}: "tive uma consulta favorável; com vocês, os muitos estados, vou atacar os servos fugidos e dispersos (逋播) de Yin".
+b: {馬牛其風，臣妾逋逃，勿敢越逐 @書 費誓}: "se os cavalos e os bois se soltarem, se os servos e as servas fugirem (逋逃), não ousem sair do lugar para persegui-los" (e quem os devolver será premiado); {姪其從姑，六年其逋，逃歸其國，而棄其家 @左 僖公 15}: numa consulta: "o sobrinho seguirá a tia; em seis anos fugirá (逋), voltará escondido ao seu país e abandonará a sua casa".
+
+## 鞶
+b: {藻、率、鞞、鞛，鞶、厲、游、纓，昭其數也 @左 桓公 2}: "os panos dos jades, as faixas, as bainhas, os enfeites das bainhas, os cintos largos (鞶), as pontas pendentes, as franjas, as fitas: mostram a posição de cada um".
+c: {男鞶革，女鞶絲 @禮記 內則}: "o menino (leva) um 鞶 de couro, a menina um 鞶 de seda" (a bolsinha pendurada no cinto); {庶母及門內，施鞶 @儀禮 士昬禮}: no casamento, "a segunda mãe (a acompanha) até dentro do portão e lhe põe o 鞶", dizendo: "sê respeitosa…".
+
+## 窒
+b: {穹窒熏鼠，塞向墐戶 @詩 國風 七月}: no fim do outono, "tapam todos os buracos (穹窒) e defumam os ratos, fecham a janela do norte e barram a porta com barro".
+c: {外空井盡窒之，無可得汲也 @墨 號令}: na defesa de uma cidade, "os poços vazios de fora, tapem (窒) todos, para que não se possa tirar água".
+
+## 臧
+a: {我田既臧，農夫之慶 @詩 小雅 甫田}: "os meus campos já estão bons (臧): é a alegria dos lavradores"; {於乎小子，未知臧否 @詩 大雅 抑}: "ai, menino, ainda não sabes o bom e o mau (臧否)" (臧 e 否 juntos, como no [[Hex07L1]]); {此日而食，于何不臧 @詩 小雅 十月之交}: "neste dia o sol foi comido (um eclipse): que coisa não é boa (不臧)?".
+
+## 律
+a: {南山律律，飄風弗弗 @詩 小雅 蓼莪}: "o monte do sul, alto e escarpado (律律); o vento forte sopra e sopra".
+b: {聲以和樂，律以平聲 @國 周語下}: "o som faz a música harmoniosa; os tubos (律) acertam o som"; {周易有之，在師之臨曰：『師出以律，否臧凶。』 @左 宣公 12}: uma consulta que cita o [[Hex07L1]] (veja No Zhouyi).
