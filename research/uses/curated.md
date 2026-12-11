@@ -2447,3 +2447,25 @@ c: {頒白者不負戴於道路矣 @孟 梁惠王上}: "os de cabelos brancos n�
 ## 孕
 b: {梁嬴孕，過期 @左 僖公 17}: "梁嬴 estava grávida, e o tempo passou (sem dar à luz)"; {鳥獸孕，水蟲成 @國 魯語上}: "quando as aves e os bichos estão prenhes e os bichos da água crescem" (é tempo de proibir as redes).
 c: {其母居伊水之上，孕 @呂 卷十四}: "a mãe (de 伊尹) morava junto ao rio 伊; grávida, (sonhou que um espírito lhe dizia…)".
+
+## 良
+a: {周邦咸喜，戎有良翰 @詩 大雅 崧高}: "todo o país de Zhou se alegra: o exército tem um bom apoio"; {畟畟良耜，俶載南畝 @詩 周頌 良耜}: "afiadas, as boas relhas começam a abrir os campos do sul".
+b: {子良，鄭之良也 @左 宣公 12}: "子良 é o melhor de 鄭"; {厭厭良人，秩秩德音 @詩 國風 小戎}: "o meu bom homem, tão sereno, e a sua fala ordenada".
+c: {天下之良工也 @孟 滕文公下}: "é o melhor artífice do mundo" (o favorito de 趙簡子, sobre o cocheiro 王良, depois que este o fez caçar dez aves numa manhã).
+
+## 曰
+a: {王若曰：猷大誥爾多邦 @書 大誥}: "o rei disse assim: 'ah, anuncio a vocês, muitos países'" (王若曰, o começo das falas do rei).
+b: {子曰：學而時習之 @論 學而}: "o mestre disse: aprender e praticar a seu tempo…".
+c: {孟子見梁惠王。王曰：叟不遠千里而來 @孟 梁惠王上}: "孟子 foi ver o rei 惠 de 梁. O rei disse: 'velho, vieste de mil 里'…".
+
+## 閑
+a: {比物四驪，閑之維則 @詩 小雅 六月}: "quatro cavalos negros iguais, treinados segundo as regras"; {君子之馬，既閑且馳 @詩 大雅 卷阿}: "os cavalos do nobre são treinados e rápidos".
+b: {四馬既閑 @詩 國風 駟驖}: "os quatro cavalos já estão treinados"; {是故閑之以義 @左 昭公 6}: "por isso (os antigos) os cercavam com a justiça" (o povo, sem leis escritas); {大德不踰閑 @論 子張}: "nas grandes virtudes, não se passa da cerca".
+
+## 獨
+a: {四方有羨，我獨居憂 @詩 小雅 十月之交}: "em toda parte há fartura; só eu vivo em aflição"; {哀此惸獨 @詩 小雅 正月}: "tem pena dos sozinhos, sem ninguém".
+b: {獨行踽踽，豈無他人 @詩 國風 杕杜}: "ando só, sem companhia: será que não há outros?"; {我獨南行 @詩 國風 擊鼓}: "só eu vou para o sul" (à guerra, enquanto os outros ficam a construir muralhas).
+
+## 碩
+a: {既庭且碩，曾孫是若 @詩 小雅 大田}: "(o grão) direito e cheio: o bisneto está contente"; {念彼碩人 @詩 小雅 白華}: "penso naquela pessoa grande (bela)".
+b: {碩人其頎，衣錦褧衣 @詩 國風 碩人}: "a bela é alta, vestida de brocado com uma capa por cima"; {碩鼠碩鼠，無食我黍 @詩 國風 碩鼠}: "rato grande, rato grande, não comas o meu milhete"; {謂其畜之碩大蕃滋也 @左 桓公 6}: "(nas preces se diz 'grandes e gordos') para dizer que os animais crescem grandes e se multiplicam".
