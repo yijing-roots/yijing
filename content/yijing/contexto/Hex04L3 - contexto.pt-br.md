@@ -12,4 +12,3 @@ title: Hex04L3 - contexto
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷2): 陽稱金, "o yang se chama ouro (metal)": o 金夫 é a linha 2; 躬 é o corpo (坤).
 * **王弼** ([[Zhouyi Zhengyi]]): a moça que vai atrás do homem, em vez de esperar o pedido, "não guarda a si mesma" (不有躬).
-

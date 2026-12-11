@@ -12,7 +12,7 @@
 @Hex02L2
 * **荀爽** (via [[Zhouyi Jijie]], 卷2): 大 é o yang; 不習: só responde quando o outro canta, "não ousa ensaiar antes".
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 直 é a virtude do súdito, 方 a da justiça, 大 o corpo da terra; 不習: o letrado que já tem as virtudes pode servir ao rei sem ter estudado para o cargo, e a moça pode se casar sem ter estudado para esposa.
-* **王弼** ([[Zhouyi Zhengyi]]): segue a sua natureza e as coisas nascem sozinhas, sem cultivo: por isso "não pratica, e nada deixa de ser favorável".
+* **王弼** ([[Zhouyi Zhengyi]]): segue a sua natureza e as coisas nascem sozinhas, sem cultivo: é assim que lê 不習.
 
 @Hex02L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷2): 貞，正也; 含章: o yin que envolve um yang.
@@ -25,7 +25,7 @@
 * **干寶** (via [[Zhouyi Jijie]], 卷2): o 8º mês: céu e terra vão se fechar, o sábio se esconde e espera.
 
 @Hex02L5
-* **干寶** (via [[Zhouyi Jijie]], 卷2): 黃，中之色。裳，下之飾, "o amarelo é a cor do centro; a saia (裳), o adorno de baixo". Vê o regente que governa pelo rei, como 周公.
+* **干寶** (via [[Zhouyi Jijie]], 卷2): repete as palavras de 子服惠伯 (黃，中之色。裳，下之飾; ver Ecos) e vê o regente que governa pelo rei, como 周公.
 * **王弼** ([[Zhouyi Zhengyi]]): as mesmas palavras sobre 黃 e 裳; 坤 é o caminho do súdito, sua beleza está embaixo: 非用武者也, "não é de quem usa as armas".
 
 @Hex02L6
@@ -36,4 +36,4 @@
 
 @Hex02_ALL
 * **干寶** (via [[Zhouyi Jijie]], 卷2): o yin encarna a docilidade, o súdito guarda a brandura; vê 周公, que regeu de frente para o sul e depois devolveu o governo ao rei: 利永貞.
-* **王弼** ([[Zhouyi Zhengyi]]): o proveito do 用六 está em "ser reto para sempre".
+* **王弼** ([[Zhouyi Zhengyi]]): o proveito do 用六 está no 永貞.

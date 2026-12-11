@@ -13,5 +13,3 @@ title: Hex47L5 - contexto
 * [[Jingdian Shiwen]]: **荀爽**, **王肅** e **陸績** escrevem 臲𡰈, "o jeito de não estar em paz"; **鄭玄**: deve ser 倪㐳; **京房** 劓劊: leituras que não falam de pena alguma (o texto recebido tem 劓刖, "cortar o nariz e o pé").
 * **崔覲** (via [[Zhouyi Jijie]], 卷9): 赤紱 é "o enfeite da roupa de sacrifício do Filho do Céu": tirado o governo, só lhe resta o sacrifício, como no [[Zuozhuan]]: 政由寧氏，祭則寡人, "o governo fica com os 寧, o sacrifício comigo".
 * **王弼** ([[Zhouyi Zhengyi]]): usa a força e as penas, e os de longe se revoltam mais; "atrair as coisas não se faz com violência": daí o 乃徐有說; "o sacrifício é por onde se recebe a bênção".
-
-

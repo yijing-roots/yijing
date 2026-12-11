@@ -12,7 +12,8 @@ title: Hex05 - contexto
     * 永言配命，成王之孚 ([[Shijing]], 大雅 下武): "sempre à altura do mandato: a confiança (孚) de um rei completo".
 
 ## Comentários antigos
-* **鄭玄** (via [[Jingdian Shiwen]]): lia 需 como 秀, "espigar": o sopro yang espiga mas não avança direto, porque teme o 坎 (o perigo) de cima.* [[Jingdian Shiwen]]: 需 é também 養, "nutrir"; o mestre (de 陸德明) cortava a frase depois de 光; 馬融 e 鄭玄 liam 有孚光亨貞吉 de uma vez só.
+* **鄭玄** (via [[Jingdian Shiwen]]): lia 需 como 秀, "espigar": o sopro yang espiga mas não avança direto, porque teme o 坎 (o perigo) de cima.
+* [[Jingdian Shiwen]]: 需 é também 養, "nutrir"; o mestre (de 陸德明) cortava a frase depois de 光; 馬融 e 鄭玄 liam 有孚光亨貞吉 de uma vez só.
 * **何妥** (via [[Zhouyi Jijie]], 卷2): 大川者，大難也, "o grande rio é a grande dificuldade"; esperar com confiança permite atravessá-la.
 
 ## Leituras

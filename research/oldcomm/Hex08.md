@@ -13,8 +13,9 @@
 * **王弼** ([[Zhouyi Zhengyi]]): ligada ao seu par (a linha 5), não pode buscar outros: o bom fica "dentro".
 
 @Hex08L3
-* **馬融** (via [[Jingdian Shiwen]]): 匪，非也; **王肅** (ibid.) tem 比之匪人凶, com 凶 no fim.
-* **虞翻** (via [[Zhouyi Jijie]], 卷3): sem posição certa e sem par, na imagem de 剝 (o desgaste): "não gente".
+* **馬融** (via [[Jingdian Shiwen]]): 匪，非也.
+* **王肅** (via [[Jingdian Shiwen]]): tem 比之匪人凶, com 凶 no fim.
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): sem posição certa e sem par, na imagem de 剝 (o desgaste): por isso 匪人.
 * **王弼** ([[Zhouyi Zhengyi]]): os vizinhos estão ligados a outros, e o par está longe: aqueles a quem se junta "não são os seus".
 
 @Hex08L4
@@ -22,10 +23,12 @@
 * **王弼** ([[Zhouyi Zhengyi]]): junta-se à linha 5 de fora; "não perde o sábio, não perde o lugar".
 
 @Hex08L5
-* **馬融** (via [[Jingdian Shiwen]]): 三驅 são as três finalidades da caçada: carne seca para as oferendas (乾豆), para os hóspedes, para a cozinha do senhor; **鄭玄** (ibid.) escreve 敺.
-* **王弼** ([[Zhouyi Zhengyi]]): no rito das três batidas, o animal que vem na direção do caçador é poupado e o que foge é flechado: por isso sempre se "perde a presa da frente". **褚氏** e outros (via 孔穎達): as batidas vêm de três lados (esquerda, direita, atrás), deixando a frente aberta.
+* **馬融** (via [[Jingdian Shiwen]]): 三驅 são as três finalidades da caçada: carne seca para as oferendas (乾豆), para os hóspedes, para a cozinha do senhor.
+* **鄭玄** (via [[Jingdian Shiwen]]): escreve 敺.
+* **王弼** ([[Zhouyi Zhengyi]]): no rito das três batidas, o animal que vem na direção do caçador é poupado e o que foge é flechado (禽逆來趣己則舍之，背己而走則射之): por isso sempre se "perde a presa da frente".
+* **孔穎達** ([[Zhouyi Zhengyi]]): os antigos mestres liam "bater a caça três vezes, e parar" (三度驅禽而射之也。三度則已); **褚氏** e outros, "cercar a caça por três lados" (三面著人驅禽: esquerda, direita, atrás), deixando a frente aberta.
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 震 é o veado que se assusta e foge.
 
 @Hex08L6
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 首，始也, "começo".
-* **王弼** ([[Zhouyi Zhengyi]]): "sem cabeça" é chegar por último: é o 後夫 do julgamento; o laço já está feito, e ninguém fica com ele.
+* **王弼** ([[Zhouyi Zhengyi]]): o 无首 é chegar por último: é o 後夫 do julgamento; o laço já está feito, e ninguém fica com ele.

@@ -14,7 +14,7 @@
 @Hex01L3
 * **鄭玄** (via [[Zhouyi Jijie]], 卷1): a linha 3 é a camada do homem: por isso fala do 君子. No [[Jingdian Shiwen]], 鄭玄 explica 惕 como 懼, "temer".
 * **荀爽** (via [[Zhouyi Jijie]], 卷1): o "dia" (日) é imagem do soberano, a "tarde" do súdito que se mantém alerta.
-* **王弼** ([[Zhouyi Zhengyi]]): a linha está no alto do trigrama de baixo e no pé do de cima, nem no céu nem no campo: por isso trabalha o dia inteiro e "à tarde ainda está alerta, como em perigo" (夕惕猶若厲).
+* **王弼** ([[Zhouyi Zhengyi]]): a linha está no alto do trigrama de baixo e no pé do de cima, nem no céu nem no campo: por isso trabalha o dia inteiro, e lê 夕惕若厲 como 夕惕猶若厲: à tarde ainda alerta, "como" diante de um perigo.
 
 @Hex01L4
 * **干寶** (via [[Zhouyi Jijie]], 卷1): 躍者，暫起之言, "saltar é erguer-se por um instante": já não está na terra e ainda não voa no céu; o 淵 ("abismo") é a linha 1, de onde o dragão sobe; 或 é dúvida. Para ele, 武王 que avança até 孟津 e recua.

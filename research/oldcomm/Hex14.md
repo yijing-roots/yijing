@@ -5,11 +5,11 @@
 
 @Hex14L1
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 害 é a linha 4 (fogo, "gente má"); 匪，非也; 艱，難, "dificuldade".
-* **王弼** ([[Zhouyi Zhengyi]]): no começo da abundância, quem está cheio sem transbordar se guarda; seguindo adiante, o dano viria: só com dificuldade (cuidado) não há falta.
+* **王弼** ([[Zhouyi Zhengyi]]): no começo da abundância, quem está cheio sem transbordar se guarda; seguindo adiante, o dano viria: daí o 艱則无咎.
 
 @Hex14L2
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 坤 (no hexagrama par) é o carro grande; 乾 se acumula em cima: "carregar".
-* [[Jingdian Shiwen]]: **蜀才** escreve 輿 por 車.
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 坤 (no hexagrama par) é o carro grande; 乾 se acumula em cima: daí o 載.
+* **蜀才** (via [[Jingdian Shiwen]]): escreve 輿 por 車.
 * **王弼** ([[Zhouyi Zhengyi]]): 任重而不危, "leva peso grande sem perigo"; vai longe "sem atolar".
 
 @Hex14L3
@@ -27,5 +27,5 @@
 * **王弼** ([[Zhouyi Zhengyi]]): o soberano brando e no meio "não tem nada de seu": todos lhe respondem; "não se desconfia das coisas, e elas são sinceras": sem falar, o ensino corre, e por isso tem majestade.
 
 @Hex14L6
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 右，助也, "ajudar"; "o céu ajuda os dóceis, os homens ajudam os de confiança" (do 繫辭).
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 右，助也, "ajudar", com as palavras do 繫辭 (ver acima).
 * **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): é a única linha sobre uma linha branda; pisa a 5, que é a confiança; na abundância, as coisas não lhe pesam no coração: "estima os sábios". Três virtudes, como diz o 繫辭.

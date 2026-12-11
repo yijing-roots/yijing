@@ -1,12 +1,14 @@
 @Hex20
 * **馬融** (via [[Zhouyi Jijie]], 卷5): 盥者，進爵灌地，以降神也, "o 盥 é oferecer a taça e derramar (o vinho) na terra, para fazer descer os espíritos": é o auge do sacrifício; depois, a oferta das vítimas (薦) é simples e "não vale a pena olhar". Cita Confúcio: "no sacrifício 禘, do derramamento em diante, não quero mais olhar" (論語 八佾). 孚，信。顒，敬也: o povo, olhando de baixo, confia e respeita.
 * **鄭玄** (via [[Zhouyi Jijie]], 卷5): 坤 é a terra e a multidão, 巽 a madeira e o vento; dentro do hexagrama há 艮, que é "a porta dos espíritos" e o palácio: madeira sobre a terra, porta dos espíritos: "a imagem do templo dos antepassados do Filho do Céu".
-* **王弼** ([[Zhouyi Zhengyi]]): "do caminho do rei, o que mais se olha é o templo; do templo, o que mais se olha é o 盥". [[Jingdian Shiwen]]: **王肅** tem 盥而觀薦.
+* **王弼** ([[Zhouyi Zhengyi]]): "do caminho do rei, o que mais se olha é o templo; do templo, o que mais se olha é o 盥".
+* **王肅** (via [[Jingdian Shiwen]]): tem 盥而觀薦.
 
 @Hex20L1
-* **馬融** (via [[Jingdian Shiwen]]): 童 é 獨, "sozinho"; **鄭玄** (ibid.): 稚, "criança".
+* **馬融** (via [[Jingdian Shiwen]]): 童 é 獨, "sozinho".
+* **鄭玄** (via [[Jingdian Shiwen]]): 稚, "criança".
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 艮 é o menino; o yin é o pequeno, o yang o 君子.
-* **王弼** ([[Zhouyi Zhengyi]]): a linha mais longe da beleza da corte, fraca, não vê nada: "olhar de criança"; para o pequeno, não é falta; para o 君子, é mesquinho.
+* **王弼** ([[Zhouyi Zhengyi]]): a linha mais longe da beleza da corte, fraca, não vê nada: daí o 童觀; para o pequeno, não é falta; para o 君子, é mesquinho.
 
 @Hex20L2
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 竊觀稱窺, "olhar às escondidas se chama 窺"; 艮 é a casa, 坤 a porta fechada: a moça que espia pela porta, mas "não olha com desejo".
@@ -26,4 +28,4 @@
 
 @Hex20L6
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): o par está na linha 3 (o 震, que é nascer).
-* **王弼** ([[Zhouyi Zhengyi]]): "olhar o meu 生" é olhar o próprio caminho; "olhar o 生 dele" é ser olhado pelo povo: sem cargo, no alto, todos o olham; 生，猶動出也, "生 é como mover-se, sair".
+* **王弼** ([[Zhouyi Zhengyi]]): 觀我生 é olhar o próprio caminho; 觀其生 é ser olhado pelo povo: sem cargo, no alto, todos o olham; 生，猶動出也, "生 é como mover-se, sair".

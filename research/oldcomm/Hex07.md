@@ -1,7 +1,9 @@
 @Hex07
 * **馬融** (via [[Jingdian Shiwen]]): 二千五百人爲師, "2.500 homens fazem um 師" (o mesmo número do 周禮, citado por 何晏 no [[Zhouyi Jijie]], 卷3).
-* **王弼** ([[Zhouyi Zhengyi]]): 丈人，嚴莊之稱, "丈人 é o nome de quem é severo e grave": o chefe que mantém o exército na ordem. **鄭玄** (via [[Jingdian Shiwen]]): "quem, pelas leis e medidas, está acima dos outros".
-* **子夏傳** (via 崔覲, no [[Zhouyi Jijie]], 卷3): tem 大人, "grande homem", no lugar de 丈人; 李鼎祚 concorda e acusa 王弼 de "não seguir os antigos". **陸績** (ibid.): o 丈人 é o sábio, como o fundador dos Han.
+* **王弼** ([[Zhouyi Zhengyi]]): 丈人，嚴莊之稱, "丈人 é o nome de quem é severo e grave": o chefe que mantém o exército na ordem.
+* **鄭玄** (via [[Jingdian Shiwen]]): "quem, pelas leis e medidas, está acima dos outros".
+* **子夏傳** (via 崔覲, no [[Zhouyi Jijie]], 卷3): tem 大人, "grande homem", no lugar de 丈人; 李鼎祚 concorda e acusa 王弼 de "não seguir os antigos".
+* **陸績** (via 崔覲, no [[Zhouyi Jijie]], 卷3): o 丈人 é o sábio, como o fundador dos Han.
 
 @Hex07L1
 * **九家易** (via [[Zhouyi Jijie]], 卷3): 坎 (a água) é "a lei, a regra" (法律).
@@ -23,11 +25,14 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 行師之法，欲右背高, "a regra de quem conduz um exército é ter à direita e às costas o terreno alto": por isso acampa à esquerda.
 
 @Hex07L5
-* **荀爽** (via [[Zhouyi Jijie]], 卷3): 田，獵也, "caçar": o general (linha 2) prende a presa; **虞翻** (ibid.): 陽稱禽, "o yang se chama presa".
+* **荀爽** (via [[Zhouyi Jijie]], 卷3): 田，獵也, "caçar": o general (linha 2) prende a presa.
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 陽稱禽, "o yang se chama presa".
 * **李鼎祚** ([[Zhouyi Jijie]], 卷3): é o rei 紂 preso por 武王 no 鹿臺: "quando o súdito ataca o soberano, fala-se de caçada".
-* **王弼** ([[Zhouyi Zhengyi]]): o yin não começa: só quando atacado responde, e por isso "tem razão" (執言). O fraco não comanda pessoalmente: entrega ao filho mais velho. **莊氏** (via 孔穎達): o 長子 é a linha 2, "mais velho em virtude".
+* **王弼** ([[Zhouyi Zhengyi]]): o yin não começa: só quando atacado responde, e por isso "tem razão" (執言). O fraco não comanda pessoalmente: entrega ao filho mais velho.
+* **莊氏** (via 孔穎達): o 長子 é a linha 2, "mais velho em virtude".
 
 @Hex07L6
-* **荀爽** (via [[Zhouyi Jijie]], 卷3): acabada a guerra, premiam-se os que tiveram mérito: 開國，封諸侯。承家，立大夫, "abrir um país é enfeudar um senhor; receber uma casa é instituir um grande oficial". **宋衷** (ibid.): "como 武王 deu a 周公 setecentos 里 de terra"; os oficiais recebem as terras (采地) pelo seu mérito.
+* **荀爽** (via [[Zhouyi Jijie]], 卷3): acabada a guerra, premiam-se os que tiveram mérito: 開國，封諸侯。承家，立大夫, "abrir um país é enfeudar um senhor; receber uma casa é instituir um grande oficial".
+* **宋衷** (via [[Zhouyi Jijie]], 卷3): "como 武王 deu a 周公 setecentos 里 de terra"; os oficiais recebem as terras (采地) pelo seu mérito.
 * **干寶** (via [[Zhouyi Jijie]], 卷3): 大君 é o sábio, 有命 é o mandato do Céu; a linha 6 é o templo dos antepassados: 武王 proclamou a fundação do país diante do templo de 文王.
 * **王弼** ([[Zhouyi Zhengyi]]): no fim da campanha, a ordem do grande senhor não esquece os méritos; não usar os pequenos, "porque não é o seu caminho".

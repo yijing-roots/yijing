@@ -1,9 +1,11 @@
 @Hex17
-* **鄭玄** (via [[Zhouyi Jijie]], 卷5): 震 é mover, 兌 é alegrar: "move por dentro com a virtude, alegra por fora com a palavra", e todos o admiram e o seguem; sem as quatro virtudes (元亨利貞), haveria desgraça. **焦贛** (ibid.): o exemplo é o fundador dos Han contra 項籍 (項羽).
+* **鄭玄** (via [[Zhouyi Jijie]], 卷5): 震 é mover, 兌 é alegrar: "move por dentro com a virtude, alegra por fora com a palavra", e todos o admiram e o seguem; sem as quatro virtudes (元亨利貞), haveria desgraça.
+* **焦贛** (via [[Zhouyi Jijie]], 卷5): o exemplo é o fundador dos Han contra 項籍 (項羽).
 * [[Jingdian Shiwen]]: 隨 é 從, "seguir".
 
 @Hex17L1
-* **九家易** (via [[Zhouyi Jijie]], 卷5): 渝，變也; a linha 1 é 震, o filho, que tem a posição da terra: por isso "cargo" (官). [[Jingdian Shiwen]]: **蜀才** escreve 館, "hospedaria, morada".
+* **九家易** (via [[Zhouyi Jijie]], 卷5): 渝，變也; a linha 1 é 震, o filho, que tem a posição da terra: por isso 官, "cargo".
+* **蜀才** (via [[Jingdian Shiwen]]): escreve 館, "hospedaria, morada".
 * **王弼** ([[Zhouyi Zhengyi]]): sem par em cima, não está preso a ninguém e segue o tempo: o cargo muda, e ele não perde a retidão; "saindo pela porta", não erra.
 
 @Hex17L2
@@ -23,6 +25,6 @@
 * **王弼** ([[Zhouyi Zhengyi]]): no meio e reto, segue o tempo e ganha a sinceridade das coisas.
 
 @Hex17L6
-* **虞翻** (via [[Zhouyi Jijie]], 卷5): 艮 é a mão que prende, 巽 a corda; 兩繫稱維, "duas amarras se chamam 維"; 兌 é o oeste, 艮 a montanha: "a montanha do oeste".
+* **虞翻** (via [[Zhouyi Jijie]], 卷5): 艮 é a mão que prende, 巽 a corda; 兩繫稱維, "duas amarras se chamam 維"; 兌 é o oeste, 艮 a montanha: daí o 西山.
 * **陸績** (via [[Jingdian Shiwen]]): lê 亨 como 享: 祭也, "sacrificar".
 * **王弼** ([[Zhouyi Zhengyi]]): é o único que não segue: "em toda a terra até as margens, não há quem não seja súdito do rei" (do [[Shijing]]); por isso é preso e amarrado. A montanha é "o obstáculo do caminho"; ele corta 拘係之乃從 / 維之.

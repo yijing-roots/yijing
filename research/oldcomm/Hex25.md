@@ -7,9 +7,11 @@
 * **王弼** ([[Zhouyi Zhengyi]]): firme e embaixo, "o nobre que se põe abaixo do humilde": não age falso, e consegue o que quer.
 
 @Hex25L2
-* **馬融** (via [[Jingdian Shiwen]]): 菑 é "o campo de um ano", 畬 "o campo de três anos"; **董遇** (ibid.): 菑 é "virar o mato", 畬 é "o campo todo capinado"; o 說文: 畬 é "o campo trabalhado há dois anos".
+* **馬融** (via [[Jingdian Shiwen]]): 菑 é "o campo de um ano", 畬 "o campo de três anos".
+* **董遇** (via [[Jingdian Shiwen]]): 菑 é "virar o mato", 畬 é "o campo todo capinado"; o 說文: 畬 é "o campo trabalhado há dois anos".
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 一歲曰菑。在二，二歲曰畬, "o de um ano é 菑, o de dois é 畬"; 震 é o grão, 艮 a mão: "o grão na mão" é a colheita.
-* **王弼** ([[Zhouyi Zhengyi]]): lê "não lavra e colhe, não desbrava e tem o campo pronto": completa o que outro começou, sem criar; não toma para si o mérito, e assim cumpre o caminho do ministro. [[Jingdian Shiwen]]: ler 不耕而穫 (acrescentando 而) "seguindo a nota" é erro.
+* **王弼** ([[Zhouyi Zhengyi]]): lê 不耕穫，不菑畬 como completar o que outro começou, sem criar; não toma para si o mérito, e assim cumpre o caminho do ministro.
+* [[Jingdian Shiwen]]: ler 不耕而穫 (acrescentando 而) "seguindo a nota" é erro.
 
 @Hex25L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 坤 é o boi, 艮 o nariz e o parar, 巽 a amoreira e a corda: "a corda no nariz do boi, parado debaixo da amoreira"; 乾 é o viajante, 坤 o morador da cidade.
@@ -23,5 +25,5 @@
 * **王弼** ([[Zhouyi Zhengyi]]): o mal que não foi causado por falta própria se cura sozinho; tomar remédio para ele é a pior doença.
 
 @Hex25L6
+* **虞翻** (via [[Zhouyi Jijie]], 卷6): movendo-se, a linha vira 坎 (o perigo), e monta sobre a firme contra a ordem: 天命不右，行矣哉, isto é, "não se pode ir" (言不可行也).
 * **王弼** ([[Zhouyi Zhengyi]]): no extremo de onde não se pode ser falso, só convém ficar quieto e guardar-se: não se pode andar.
-* **虞翻** (via [[Zhouyi Jijie]], 卷6): "o mandato do céu não ajuda": que vá!

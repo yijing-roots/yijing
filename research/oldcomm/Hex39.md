@@ -1,8 +1,7 @@
 @Hex39
-* [[Jingdian Shiwen]]: 蹇 é 難, "dificuldade" (o 序卦 também); ver [[Hex39 - 蹇 e 謇]].
+* [[Jingdian Shiwen]]: 蹇 é 難, "dificuldade" (o 序卦 também); ver [[Hex39 - 蹇 e 謇]]. No 彖 (以正邦也), **荀爽** e **陸績** têm 正國, "para evitar o nome (邦) do fundador dos Han" (劉邦; 為漢朝諱).
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): o 坤 é o trigrama do sudoeste; o 坎 é a lua, e "a lua nasce no sudoeste"; o 艮 é o nordeste, onde a lua se apaga.
 * **王弼** ([[Zhouyi Zhengyi]]): "o sudoeste é a terra (plana), o nordeste é a montanha": levar a dificuldade ao plano a desfaz; levá-la à montanha fecha o caminho.
-* [[Jingdian Shiwen]]: no 彖 (以正邦也), **荀爽** e **陸績** têm 正國, "para evitar o nome (邦) do fundador dos Han" (劉邦; 為漢朝諱).
 
 @Hex39L1
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): o louvor é a linha 2 ("a 2 tem muito louvor").
@@ -23,7 +22,8 @@
 
 @Hex39L5
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): o 兌 é o amigo.
-* **王弼** ([[Zhouyi Zhengyi]]): sozinho no meio do perigo, "a maior dificuldade"; mas não muda a sua firmeza, e "os de vontade igual se juntam". **孔穎達** cita **鄭玄** (no 論語): 同門曰朋，同志曰友, "os da mesma porta (do mesmo mestre) são 朋, os da mesma vontade são 友".
+* **王弼** ([[Zhouyi Zhengyi]]): sozinho no meio do perigo: daí o 大蹇; mas não muda a sua firmeza, e "os de vontade igual se juntam" (朋來).
+* **孔穎達** ([[Zhouyi Zhengyi]]): cita **鄭玄** (no 論語): 同門曰朋，同志曰友, "os da mesma porta (do mesmo mestre) são 朋, os da mesma vontade são 友".
 
 @Hex39L6
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): o 碩 (grande) é a linha 3 (o 艮).

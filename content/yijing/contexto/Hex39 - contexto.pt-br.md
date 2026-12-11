@@ -12,6 +12,5 @@ title: Hex39 - contexto
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): o 坤 é o trigrama do sudoeste; o 坎 é a lua, e "a lua nasce no sudoeste"; o 艮 é o nordeste, onde a lua se apaga.
 * **王弼** ([[Zhouyi Zhengyi]]): "o sudoeste é a terra (plana), o nordeste é a montanha": levar a dificuldade ao plano a desfaz; levá-la à montanha fecha o caminho.
 
-
 ## Leituras
 * A tira tem 訐. Os editores e 林志鵬 (via [[Shangbo Jishi III]] pp.102-103): 訐 apoia 謇, "falar reto, advertir o senhor". [[Wang Huaping 2020]] (pp.278-280): 蹇 e 謇 soam igual; o nome é sobre andar com dificuldade (a seda escreve com 走), e os Han passaram a usar 謇.

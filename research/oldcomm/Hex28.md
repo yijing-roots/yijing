@@ -19,7 +19,7 @@
 
 @Hex28L4
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 隆，上也, "subir, erguer".
-* **王弼** ([[Zhouyi Zhengyi]]): socorre a fraqueza e não se deixa vergar pelos de baixo: a viga se ergue; mas o seu par é a linha 1, "o coração não é largo": por isso "outro" (它) traz pesar.
+* **王弼** ([[Zhouyi Zhengyi]]): socorre a fraqueza e não se deixa vergar pelos de baixo: a viga se ergue; mas o seu par é a linha 1, "o coração não é largo": daí o 有它吝.
 
 @Hex28L5
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): a velha é a linha 1 (巽 é a mulher), o 士夫 é a 5; e critica os "velhos comentários", 馬融 e 荀爽, que fazem da linha 1 a moça e da 6 a velha: "a raiz é o pequeno", e não a ponta.

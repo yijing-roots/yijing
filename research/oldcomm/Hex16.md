@@ -18,14 +18,16 @@
 
 @Hex16L4
 * [[Jingdian Shiwen]]: 由 é 從, "a partir de"; **鄭玄**: 用, "usar"; **馬融** escreve 猶 e lê 猶豫, "hesitar".
-* [[Jingdian Shiwen]]: 簪 é 疾, "rápido" (o **子夏傳**; **鄭玄**: 速); outros escrevem 撍 (京房), 臧 (馬融), 宗 (荀爽), 戠 (虞翻). **虞翻** (via [[Zhouyi Jijie]], 卷4): 戠 é "juntar-se, reunir-se": as linhas yin se juntam todas; **侯果** (ibid.): como o grampo (簪) que prende o cabelo.
-* **王弼** ([[Zhouyi Zhengyi]]): a única linha yang, que todas as yin seguem: dela vem a alegria; 盍，合也。簪，疾也: "se não duvida, os amigos se juntam depressa".
+* [[Jingdian Shiwen]]: 簪 é 疾, "rápido" (o **子夏傳**; **鄭玄**: 速); outros escrevem 撍 (京房), 臧 (馬融), 宗 (荀爽), 戠 (虞翻).
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 戠 é "juntar-se, reunir-se": as linhas yin se juntam todas.
+* **侯果** (via [[Zhouyi Jijie]], 卷4): como o grampo (簪) que prende o cabelo.
+* **王弼** ([[Zhouyi Zhengyi]]): a única linha yang, que todas as yin seguem: dela vem a alegria; 盍，合也。簪，疾也: lê 朋盍簪 como os amigos que se juntam depressa, quando não há dúvida.
 
 @Hex16L5
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 恒，常也; 坎 é a doença.
-* **王弼** ([[Zhouyi Zhengyi]]): a linha 4 tem todo o poder, e a 5 não ousa disputá-lo; mas, no meio e no alto, não pode ser derrubada: "sempre doente, sem morrer".
+* **王弼** ([[Zhouyi Zhengyi]]): a linha 4 tem todo o poder, e a 5 não ousa disputá-lo; mas, no meio e no alto, não pode ser derrubada: daí o 恆不死.
 
 @Hex16L6
 * **馬融** (via [[Jingdian Shiwen]]): 冥 é "o escuro de quem se afunda no prazer"; **王廙**: 深, "fundo"; **鄭玄** lê 鳴, "cantar" (como na linha 1).
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 坤 é o escuro; 渝，變也, "mudar".
-* **王弼** ([[Zhouyi Zhengyi]]): no extremo da alegria, o prazer se esgota; como durar? Só mudando não há falta. (Ele corta 冥豫成 / 有渝无咎.)
+* **王弼** ([[Zhouyi Zhengyi]]): no extremo da alegria, o prazer se esgota; como durar? Só mudando (有渝) não há 咎. (Ele corta 冥豫成 / 有渝无咎.)

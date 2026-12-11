@@ -18,12 +18,14 @@
 * **王弼** ([[Zhouyi Zhengyi]]): o 鼎 "fica vazio no meio para receber"; a orelha deve ficar vazia para a barra (鉉) passar, e está cheia: não anda; a chuva é "o yin e o yang em harmonia".
 
 @Hex50L4
-* [[Jingdian Shiwen]]: 餗: **虞翻**: "o conjunto das oito iguarias"; **馬融**: 䭈, "papa grossa"; **鄭玄**: 菜, "verduras". **李鼎祚** ([[Zhouyi Jijie]], 卷10): "coisas como a gordura de faisão".
+* [[Jingdian Shiwen]]: 餗: **虞翻**: "o conjunto das oito iguarias"; **馬融**: 䭈, "papa grossa"; **鄭玄**: 菜, "verduras".
+* **李鼎祚** ([[Zhouyi Jijie]], 卷10): "coisas como a gordura de faisão".
 * **九家易** (via [[Zhouyi Jijie]], 卷10): o 鼎, "três pés num corpo", é como os três duques que sustentam o Filho do Céu: eles harmonizam o yin e o yang como o 鼎 harmoniza os cinco sabores.
-* O texto de **王弼** ([[Zhouyi Zhengyi]]) tem 其形渥: 渥，沾濡之貌, "o jeito de molhado": o corpo encharcado do caldo; o do [[Zhouyi Jijie]], 其刑渥 (**虞翻**: "uma grande pena"); **鄭玄** (via [[Jingdian Shiwen]]) escreve 剭.
+* **王弼** ([[Zhouyi Zhengyi]]): o texto dele tem 其形渥: 渥，沾濡之貌, "o jeito de molhado": o corpo encharcado do caldo; o do [[Zhouyi Jijie]], 其刑渥 (**虞翻**: "uma grande pena"); **鄭玄** (via [[Jingdian Shiwen]]) escreve 剭.
 
 @Hex50L5
-* **虞翻** (via [[Zhouyi Jijie]], 卷10): o 離 é o amarelo; o 鉉 "atravessa as duas orelhas do 鼎"; o 乾 é o metal. **馬融** (via [[Jingdian Shiwen]]): 鉉扛鼎而舉之也, "o 鉉 é a barra que levanta o 鼎".
+* **虞翻** (via [[Zhouyi Jijie]], 卷10): o 離 é o amarelo; o 鉉 "atravessa as duas orelhas do 鼎"; o 乾 é o metal.
+* **馬融** (via [[Jingdian Shiwen]]): 鉉扛鼎而舉之也, "o 鉉 é a barra que levanta o 鼎".
 * **干寶** (via [[Zhouyi Jijie]], 卷10): quem ergue o 鼎 é a barra; quem ergue os três duques é o rei; o metal figura o precioso.
 * **王弼** ([[Zhouyi Zhengyi]]): no meio e brando, recebe o firme e reto, e assim "ergue a si mesmo".
 

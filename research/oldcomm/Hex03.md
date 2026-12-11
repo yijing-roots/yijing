@@ -9,23 +9,25 @@
 * **王弼** ([[Zhouyi Zhengyi]]): no começo da dificuldade, mover-se faz nascer o perigo; é o tempo em que o povo procura um senhor, e a linha, a primeira e humilde, "ganha o povo".
 
 @Hex03L2
-* **馬融** (via [[Jingdian Shiwen]]): 邅如 é "o jeito de quem anda com dificuldade e não avança"; 媾 é 重婚, "casamento renovado" (alianças de casamento entre as mesmas famílias). **子夏傳** (ibid.): 班如 é "puxar-se sem avançar"; 鄭玄 tem 般 por 班, e explica 媾 como 會, "encontro".
-* **鄭玄** (via [[Jingdian Shiwen]]): 馬牝牡曰乘, "égua e garanhão são um 乘" (um par de cavalos); outros explicam 乘 como "quatro cavalos".
+* **馬融** (via [[Jingdian Shiwen]]): 邅如 é "o jeito de quem anda com dificuldade e não avança"; 媾 é 重婚, "casamento renovado" (alianças de casamento entre as mesmas famílias).
+* **子夏傳** (via [[Jingdian Shiwen]]): 班如 é "puxar-se sem avançar".
+* **鄭玄** (via [[Jingdian Shiwen]]): escreve 般 por 班, e explica 媾 como 會, "encontro"; 馬牝牡曰乘, "égua e garanhão são um 乘" (um par de cavalos); outros explicam 乘 como "quatro cavalos".
 * **虞翻** (via [[Zhouyi Jijie]], 卷2): 班 é 躓, "tropeçar": o cavalo não anda; 字，妊娠也, "字 é engravidar"; e o número da terra (坤) é dez, daí os "dez anos".
 * **王弼** ([[Zhouyi Zhengyi]]): o "bandido" é a linha 1, perto mas não o par; sem ele, a moça (linha 2) se casaria com a 5. Dez anos é o limite de um tempo de dificuldade.
 
 @Hex03L3
-* **虞翻** (via [[Zhouyi Jijie]], 卷2): 即，就也, "ir atrás"; 虞 é 虞人, "o guarda que cuida das aves e feras" (da caça, nos montes e bosques); 山足稱麓, "o pé do monte se chama 麓"; 幾 é 近, "perto"; 舍 é 置, "largar".
-* **王肅** (via [[Jingdian Shiwen]]): escreve 麓 em vez de 鹿 ("ir ao pé do monte", não "ir atrás do veado"); **鄭玄** (ibid.) escreve 機 em vez de 幾: 弩牙也, "o gatilho da besta".
-* **孔穎達** ([[Zhouyi Zhengyi]]): na caçada, quem vai atrás do veado precisa do 虞 que estude o terreno; sem ele, entra à toa no bosque e não pega nada. 王弼 lê 幾 como uma partícula (辭).
 * **馬融** (via [[Jingdian Shiwen]]): 吝 é 恨, "pesar".
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 即，就也, "ir atrás"; 虞 é 虞人, "o guarda que cuida das aves e feras" (da caça, nos montes e bosques); 山足稱麓, "o pé do monte se chama 麓"; 幾 é 近, "perto"; 舍 é 置, "largar".
+* **王肅** (via [[Jingdian Shiwen]]): escreve 麓 em vez de 鹿 ("ir ao pé do monte", não "ir atrás do veado").
+* **鄭玄** (via [[Jingdian Shiwen]]): escreve 機 em vez de 幾: 弩牙也, "o gatilho da besta".
+* **孔穎達** ([[Zhouyi Zhengyi]]): na caçada, quem vai atrás do veado precisa do 虞 que estude o terreno; sem ele, entra à toa no bosque e não pega nada. 王弼 lê 幾 como uma partícula (辭).
 
 @Hex03L4
 * **虞翻** (via [[Zhouyi Jijie]], 卷2): o cavalo está no meio do perigo (o trigrama 坎), por isso não avança.
 * **崔覲** (via [[Zhouyi Jijie]], 卷2): a linha 4 está ao lado da 5, e a 5 vem pedi-la em casamento: "é o homem que pede a mulher".
 
 @Hex03L5
-* **虞翻** (via [[Zhouyi Jijie]], 卷2): 坎雨稱膏, "a chuva do trigrama 坎 se chama 膏" (a gordura, o que nutre a terra), e cita o [[Shijing]]: 陰雨膏之, "a chuva fina a engordou" (曹風 下泉).
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 坎雨稱膏, "a chuva do trigrama 坎 se chama 膏" (a gordura, o que nutre a terra), e cita o 陰雨膏之 do [[Shijing]] (ver acima).
 * **崔覲** (via [[Zhouyi Jijie]], 卷2): 貞，正也; o pequeno 貞 é casar com a vizinha (linha 4); ir longe buscar a outra (linha 2), atravessando o perigo, é o grande 貞, e dá desgraça.
 * **王弼** ([[Zhouyi Zhengyi]]): no alto, devia espalhar o seu bem a todos, mas o guarda para o seu par: não é capaz de fazer brilhar a sua dádiva.
 

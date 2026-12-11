@@ -1,5 +1,6 @@
 @Hex10
-* [[Jingdian Shiwen]]: 履 é 禮, "rito, conduta"; 咥 é 齧, "morder"; **馬融** (ibid.): 齕, "morder, roer".
+* [[Jingdian Shiwen]]: 履 é 禮, "rito, conduta"; 咥 é 齧, "morder".
+* **馬融** (via [[Jingdian Shiwen]]): 齕, "morder, roer".
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): o tigre é 坤 (no hexagrama "par", 謙) e não 兌, como querem "os letrados vulgares": é o fraco que pisa no forte; 兌 (alegre) responde à boca do tigre, e por isso ele não morde.
 
 @Hex10L1
@@ -9,7 +10,7 @@
 @Hex10L2
 * [[Jingdian Shiwen]]: o 說文 explica 坦 como 安, "tranquilo"; o 廣雅: 平, "plano".
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): 震 é o caminho, a estrada larga; o 幽人 é quem estava no cárcere (o 坎 de 訟): solto, ri.
-* **王弼** ([[Zhouyi Zhengyi]]): o caminho do pisar preza a humildade e detesta o enfeite de fora; o 幽人, "no escondido e reto", tem sorte.
+* **王弼** ([[Zhouyi Zhengyi]]): o caminho do pisar preza a humildade e detesta o enfeite de fora; o 幽人 está "no escondido" e se mantém reto: daí o 吉.
 
 @Hex10L3
 * [[Jingdian Shiwen]]: 眇 é "cego" (字書), "olho pequeno" (說文); 跛 é "pé manco".
@@ -17,7 +18,8 @@
 * **王弼** ([[Zhouyi Zhengyi]]): tem 眇能視，跛能履; o fraco no lugar do forte "quer ser violento com os outros" e chegar a grande senhor.
 
 @Hex10L4
-* **子夏傳** (via [[Jingdian Shiwen]]): 愬愬 é "o jeito de quem tem medo"; **何休** (no 公羊傳, ibid.): "espantado"; **馬融** (ibid.) escreve 虩虩, "com medo" (como no julgamento de 震, Hex51).
+* **子夏傳** (via [[Jingdian Shiwen]]): 愬愬 é "o jeito de quem tem medo"; **何休** (no 公羊傳, ibid.): "espantado".
+* **馬融** (via [[Jingdian Shiwen]]): escreve 虩虩, "com medo" (como no julgamento de 震, [[Hex51]]).
 * **虞翻** (via [[Zhouyi Jijie]], 卷3): a linha 4 é a de "muito medo" (四多懼, do 繫辭).
 * **王弼** ([[Zhouyi Zhengyi]]): está colada ao soberano: é o lugar do medo; mas, yang em lugar yin, tem a humildade por base e alcança o que quer.
 

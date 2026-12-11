@@ -10,15 +10,16 @@
 @Hex51L2
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): 厲，危也; 億，惜辭也, "億 é uma palavra de lamento"; o 離 é a concha (貝); sob o 艮 (montanha): as colinas; o número do 震 é sete.
 * [[Jingdian Shiwen]]: 億 (também 噫) é uma exclamação; **鄭玄**: 十萬曰億, "cem mil", e o lê com outra pronúncia.
-* **王弼** ([[Zhouyi Zhengyi]]): 億，辭也。貝，資貨、糧用之屬也, "億 é exclamação; os 貝 são os bens, as provisões": perde as provisões e foge; mesmo subindo as colinas, sem comida, não passa de sete dias.
+* **王弼** ([[Zhouyi Zhengyi]]): 億，辭也。貝，資貨、糧用之屬也, "億 é exclamação; os 貝 são os bens, as provisões": lê 喪貝 como perder as provisões e fugir, e os 七日 como o limite de quem sobe as colinas sem comida.
 
 @Hex51L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): 死而復生，稱蘇, "voltar da morte se chama 蘇", e cita o [[Zuozhuan]]: "晉 pegou um espião de 秦 (e o executou); seis dias depois ele voltou à vida".
 * [[Jingdian Shiwen]]: 蘇蘇 é "o jeito de quem duvida e teme"; **王肅**: "agitado"; **鄭玄**: "sem sossego"; **馬融**: "o jeito de quem come o salário sem fazer nada".
-* **王弼** ([[Zhouyi Zhengyi]]): fora do lugar, teme; mas não monta no firme, e pode andar com medo sem desgraça.
+* **王弼** ([[Zhouyi Zhengyi]]): fora do lugar, teme; mas não monta no firme: daí o 震行无眚.
 
 @Hex51L4
-* **虞翻** (via [[Zhouyi Jijie]], 卷10): a terra (坤) com chuva vira lama; está dentro do 坎. [[Jingdian Shiwen]]: **荀爽** escreve 隊, "cair", por 遂.
+* **虞翻** (via [[Zhouyi Jijie]], 卷10): a terra (坤) com chuva vira lama; está dentro do 坎.
+* [[Jingdian Shiwen]]: **荀爽** escreve 隊, "cair", por 遂.
 * **王弼** ([[Zhouyi Zhengyi]]): senhor das quatro linhas yin, devia ser corajoso para acalmá-las; se ele mesmo treme, afunda.
 
 @Hex51L5
@@ -26,6 +27,6 @@
 * **王弼** ([[Zhouyi Zhengyi]]): indo, sem par; vindo, monta no firme; no lugar mais alto, "é ocasião de ter um assunto": se teme ir e vir, perde o assunto.
 
 @Hex51L6
-* **馬融** (via [[Jingdian Shiwen]]): 索索 é "o jeito de quem não está em paz por dentro"; **鄭玄**: "como 縮縮, o pé que não pisa direito"; 矍矍: **馬融**: "o jeito de quem não achou o meio"; **鄭玄**: "o olho que não olha direito".
+* [[Jingdian Shiwen]]: **馬融**: 索索 é "o jeito de quem não está em paz por dentro"; **鄭玄**: "como 縮縮, o pé que não pisa direito"; 矍矍: **馬融**: "o jeito de quem não achou o meio"; **鄭玄**: "o olho que não olha direito".
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): o vizinho é a linha 5 (震 a leste, 兌 a oeste); o 震 é a palavra.
 * **王弼** ([[Zhouyi Zhengyi]]): no extremo do tremor, procura o meio e não acha: treme e olha assustado; se o medo vem do vizinho e ele se previne, não há falta.

@@ -13,4 +13,3 @@ title: Hex27 - contexto
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷6): 頤中，口車輔之名也: 頤 é o nome do maxilar e da bochecha; o trovão (震) mexe embaixo, a montanha (艮) para em cima: o maxilar sobe e, com a bochecha, mastiga para nutrir. 頤，養也, "nutrir" (o [[Jingdian Shiwen]] diz o mesmo). 頤中有物曰口實, "o que está na boca é o 口實"; vendo o que alguém procura para comer, "distingue-se o ganancioso do moderado".
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 離 é o olho: daí o 觀頤, ver o que cada um nutre; 口實 é "o que está na boca", nutrir-se a si mesmo.
-
