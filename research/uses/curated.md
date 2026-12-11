@@ -2783,3 +2783,33 @@ b: {秬鬯一卣，虎賁三百人 @左 僖公 28}: o rei dá ao duque de 晉, e
 
 ## 餗
 d: {其在易曰：鼎折足，覆公餗。夫鼎折足者，任非其人也，覆公餗者，國家傾也 @繁露 卷3}: "o 易 diz: 鼎折足，覆公餗. O pé quebrado do caldeirão é o cargo dado à pessoa errada; o 餗 derramado é o país que cai"; {易曰鼎折足，覆公餗，不勝其任也 @漢 卷100上}: "… quer dizer: não aguentar o seu cargo".
+
+## 頂
+c: {墨子兼愛，摩頂於踵利天下，為之 @孟 盡心上}: "墨子 ama a todos: gastaria o corpo do alto da cabeça (頂) até os calcanhares, se fosse para o bem do mundo"; {支離疏者，頤隱於齊，肩高於頂 @莊 人間世}: "o aleijado 支離疏: o queixo escondido no umbigo, os ombros mais altos que o alto da cabeça (頂)".
+
+## 頄
+* Não aparece nos textos transmitidos que temos.
+
+## 脢
+* Não aparece nos textos transmitidos que temos com esse sentido.
+
+## 肱
+a: {麾之以肱，畢來既升 @詩 小雅 無羊}: (o pastor) "acena com o braço (肱), e (o rebanho) todo vem e sobe"; {妹土嗣爾股肱，純其藝黍稷 @書 酒誥}: "gente de 妹, continuai com as vossas coxas e braços (股肱), cultivai com empenho o milho".
+b: {飯疏食，飮水，曲肱而枕之 @論 述而}: "comer arroz grosso, beber água, dobrar o braço (肱) e usá-lo como travesseiro".
+c: {臣作朕股肱耳目 @書 益稷}: o rei 舜: "os ministros são as minhas coxas e braços (股肱), os meus ouvidos e olhos".
+
+## 夤
+c: {故夤虎受阿謗 @韓 南面}: "por isso 夤虎 recebeu calúnias" (夤 num nome de pessoa).
+d: {中宗明明，夤用刑名 @漢 卷100下}: "o imperador 中宗 (宣帝), muito claro, usava com cuidado (夤) as leis e os nomes".
+
+## 肥
+a: {既有肥羜，以速諸父 @詩 小雅 伐木}: "temos cordeiros gordos (肥), para chamar os tios".
+b: {赤之適齊也，乘肥馬，衣輕裘 @論 雍也}: "quando 赤 foi a 齊, ia com cavalos gordos (肥) e vestia peles leves".
+
+## 牙
+a: {設業設虡，崇牙樹羽 @詩 周頌 有瞽}: "armam as traves e os postes (dos sinos), com os dentes (牙, os ganchos) altos e as plumas erguidas"; {予王之爪牙，胡轉予于恤 @詩 小雅 祈父}: "sou as garras e os dentes (爪牙) do rei: por que me jogas na desgraça?".
+b: {誰謂鼠無牙？何以穿我墉 @詩 國風 行露}: "quem diz que o rato não tem dentes (牙)? Com o que furou o meu muro?"; {挾以銜骨，齒牙為猾 @國 晉語一}: o adivinho 史蘇 lê a rachadura do casco: "(o sinal) segura um osso na boca, os dentes (齒牙) se mordem" (veja [[蘇]]).
+
+## 翼
+a: {維此文王，小心翼翼 @詩 大雅 大明}: "este rei 文王, cuidadoso, respeitoso (翼翼)"; {有馮有翼，有孝有德 @詩 大雅 卷阿}: "tens apoio e asas (翼, quem te ajuda), tens piedade e virtude".
+b: {維鵜在梁，不濡其翼 @詩 國風 候人}: "o pelicano está na represa e não molha as asas (翼)".

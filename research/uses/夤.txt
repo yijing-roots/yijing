@@ -1,0 +1,7 @@
+===== 夤  a:0  b:0  c:1  d:1  x:6
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [故夤] x1
+     韓非子 南面 #0: 故夤虎受阿謗  ‖ 是以遇贛窳墯之民，苦小費而忘大利也，故夤虎受阿謗。
+-- d Han (206 AEC - 220 EC): 1 occurrences, 1 clusters
+  [夤用] x1
+     漢書 卷100下 #0: 夤用刑名  ‖ 中宗明明，夤用刑名，〔一〕時舉傅納，聽斷惟精。
