@@ -2870,3 +2870,34 @@ b: {文王至於日中昃，不皇暇食 @國 楚語上}: citando o 周書: "文
 
 ## 耋
 b: {既見君子，並坐鼓瑟。今者不樂，逝者其耋 @詩 國風 車鄰}: "vimos o senhor: sentamos lado a lado e tocamos a cítara. Se não nos alegramos agora, o tempo passa e chega a velhice (耋)"; {以伯舅耋老，加勞賜一級，無下拜 @左 僖公 9}: o rei ao duque 桓 de 齊: "como o tio já é muito velho (耋老), recebe um grau a mais, e não precisa descer para se curvar".
+
+## 巢
+b: {維鵲有巢，維鳩居之，之子于歸，百兩御之 @詩 國風 鵲巢}: "a pega tem o ninho (巢), e a rola mora nele; esta moça vai casar, cem carros vão recebê-la"; {防有鵲巢，邛有旨苕 @詩 國風 防有鵲巢}: "no dique há um ninho (巢) de pega, no monte, ervilhaca boa".
+
+## 燕
+a: {吉甫燕喜，既多受祉 @詩 小雅 六月}: "吉甫 se banqueteia (燕) e se alegra, recebeu muitas bênçãos"; {或燕燕居息，或盡瘁事國 @詩 小雅 北山}: "uns descansam à vontade (燕燕) em casa, outros se gastam servindo o país".
+b: {燕燕于飛，差池其羽 @詩 國風 燕燕}: "as andorinhas (燕燕) vão voando, as asas desiguais".
+
+## 弋
+a: {如彼飛蟲，時亦弋獲 @詩 大雅 桑柔}: "como os bichos que voam: às vezes são caçados com a flecha de fio (弋)".
+b: {將翱將翔，弋鳧與鴈 @詩 國風 女曰鷄鳴}: "(os patos) vão voar: caça (弋) os patos e os gansos"; {弋言加之，與子宜之 @詩 國風 女曰鷄鳴}: "acertando-os com a flecha de fio (弋), eu os prepararei para ti".
+
+## 爵
+a: {或獻或酢，洗爵奠斝 @詩 大雅 行葦}: "uns oferecem, outros retribuem; lavam a taça (爵) e pousam o vaso"; {受爵不讓，至于己斯亡 @詩 小雅 角弓}: "recebem o posto (爵) e não cedem a ninguém: até perderem a si mesmos".
+c: {爲叢驅爵者，鹯也 @孟 離婁上}: "quem empurra os pardais (爵) para a moita é o gavião" (爵 por 雀).
+
+## 筐
+a: {吹笙鼓簧，承筐是將 @詩 小雅 鹿鳴}: "tocam os órgãos de boca, e (os presentes) vêm no cesto (承筐) levado (aos hóspedes)"; {或來瞻女，載筐及筥 @詩 周頌 良耜}: "vêm te ver, com cestos quadrados (筐) e redondos".
+b: {士刲羊，亦無衁也；女承筐，亦無貺也 @左 僖公 15}: o adivinho 史蘇, consultando o 易 sobre o casamento da filha do duque: "o rapaz corta o carneiro: não há sangue; a moça leva o cesto (筐): não há presente".
+
+## 刲
+b: {士刲羊，亦無衁也；女承筐，亦無貺也 @左 僖公 15}: o adivinho 史蘇, numa consulta sobre um casamento (歸妹之睽): "o rapaz corta (刲) o carneiro: não há sangue; a moça leva o cesto: não há presente"; {諸侯宗廟之事，必自射牛、刲羊、擊豕 @國 楚語下}: "no templo dos antepassados, os senhores mesmos atiram no boi, cortam (刲) o carneiro, abatem o porco".
+
+## 牲
+b: {古者六畜不相為用，小事不用大牲，而況敢用人乎 @左 僖公 19}: "antigamente, os seis animais não substituíam um ao outro; nas pequenas cerimônias não se usava o grande animal (大牲): como ousar usar uma pessoa?"; {四卜郊，不從，乃免牲 @左 僖公 31}: "consultaram quatro vezes (卜) sobre o sacrifício 郊, a resposta não foi favorável: então soltaram o animal (牲)".
+
+## 酌
+a: {執豕于牢，酌之用匏 @詩 大雅 公劉}: "pegam o porco no curral, e servem (酌) o vinho com a cabaça"; {泂酌彼行潦，挹彼注茲 @詩 大雅 泂酌}: "longe, tiram (酌) a água das poças da estrada, puxam lá e despejam aqui".
+
+## 饋
+a: {於粲洒埽，陳饋八簋 @詩 小雅 伐木}: "tudo limpo e varrido; servem a comida (饋) em oito vasos 簋"; {爾尚克羞饋祀 @書 酒誥}: "que possais oferecer a comida (饋) aos antepassados".

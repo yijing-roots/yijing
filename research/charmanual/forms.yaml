@@ -635,3 +635,12 @@
 夕: {jiaguwen: [0, 10], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['435_1_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['900_4_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['661_7_0', '天星觀, túmulo do séc. IV AEC']], qinjian: [['204_7_1', '睡虎地, túmulo de c. 217 AEC']]}}
 昃: {jiaguwen: [0, 8, 16], jinwen: [], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['420_0_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['645_10_0', '包山, túmulo de c. 316 AEC']]}}
 耋: {jiaguwen: [0], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['835_4_0', '集篆古文韻海, dinastia Song']]}}
+巢: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['404_1_0', 'Zhou do Oeste, c. 1046-771 AEC']], jinwen: [['788_5_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['593_0_0', '望山, túmulo do séc. IV AEC']], qinjian: [['180_7_0', '嶽麓書院, c. 220 AEC']]}}
+燕: {jiaguwen: [0, 3, 9], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['681_7_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], hanjian: [['304_6_0', '張家山, túmulo de c. 186 AEC']]}}
+弋: {jiaguwen: [0, 3], jinwen: [0, 4], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['736_0_3', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1685_5_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['1031_3_0', '上博, c. 300 AEC']], qinjian: [['353_7_0', '睡虎地, túmulo de c. 217 AEC']]}}
+爵: {jiaguwen: [0, 5, 21], jinwen: [1, 3, 7], chuwenzi: [], qinwenzi: [0], zt: {jiaguwen: [['345_0_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['642_0_0', 'Shang, antes de 1046 AEC']], qinjian: [['145_6_0', '睡虎地, túmulo de c. 217 AEC']]}}
+筐: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+刲: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+牲: {jiaguwen: [0], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['100_5_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['95_6_0', '新蔡葛陵, túmulo de c. 340 AEC']], qinjian: [['26_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+酌: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['856_6_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['2203_4_0', 'Zhou do Oeste final, c. 850-771 AEC']]}}
+饋: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [], zt: {chujian: [['507_10_0', '天星觀, túmulo do séc. IV AEC']]}}
