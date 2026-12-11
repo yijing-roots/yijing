@@ -2901,3 +2901,17 @@ a: {執豕于牢，酌之用匏 @詩 大雅 公劉}: "pegam o porco no curral, e
 
 ## 饋
 a: {於粲洒埽，陳饋八簋 @詩 小雅 伐木}: "tudo limpo e varrido; servem a comida (饋) em oito vasos 簋"; {爾尚克羞饋祀 @書 酒誥}: "que possais oferecer a comida (饋) aos antepassados".
+
+## 耕
+a: {駿發爾私，終三十里，亦服爾耕，十千維耦 @詩 周頌 噫嘻}: "abri depressa os vossos campos, por trinta li; cuidai de arar (耕), dez mil pares (de lavradores)"; {載芟載柞，其耕澤澤 @詩 周頌 載芟}: "cortam o capim, cortam as árvores; aram (耕), e a terra se desfaz".
+b: {郊而後耕 @左 襄公 7}: "faz-se o sacrifício 郊, e só depois se ara (耕)".
+
+## 穫
+a: {厥父菑，厥子乃弗肯播，矧肯穫 @書 大誥}: "o pai abriu o campo, o filho não quer semear: quanto mais colher (穫)".
+b: {四月秀葽，五月鳴蜩，八月其穫 @詩 國風 七月}: "no quarto mês, o 葽 floresce; no quinto, a cigarra canta; no oitavo, colhe-se (穫)"; {秋大熟，未穫，天大雷電以風 @書 金縢}: "no outono o grão estava maduro, ainda não colhido (穫), e o céu trouxe trovões, raios e vento".
+
+## 菑
+a: {薄言采芑，于彼新田，于此菑畝 @詩 小雅 采芑}: "colhemos o 芑, naquele campo novo, neste campo de um ano (菑)"; {厥父菑，厥子乃弗肯播，矧肯穫 @書 大誥}: "o pai abriu o campo (菑), o filho não quer semear: quanto mais colher".
+
+## 畬
+a: {維莫之春，亦又何求？如何新畬 @詩 周頌 臣工}: "é o fim da primavera, o que mais buscar? Como vão os campos novos e os de três anos (畬)?".

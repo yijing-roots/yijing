@@ -644,3 +644,7 @@
 牲: {jiaguwen: [0], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['100_5_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['95_6_0', '新蔡葛陵, túmulo de c. 340 AEC']], qinjian: [['26_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
 酌: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['856_6_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['2203_4_0', 'Zhou do Oeste final, c. 850-771 AEC']]}}
 饋: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [], zt: {chujian: [['507_10_0', '天星觀, túmulo do séc. IV AEC']]}}
+耕: {jiaguwen: [], jinwen: [], chuwenzi: [0, 1], qinwenzi: []}
+穫: {jiaguwen: [0], jinwen: [], chuwenzi: [0], qinwenzi: [0], zt: {qinjian: [['211_5_0', '睡虎地, túmulo de c. 217 AEC']]}}
+菑: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+畬: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
