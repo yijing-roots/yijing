@@ -109,7 +109,7 @@ for f in dict.fromkeys(f for _, f in stream):
     s = ''.join(out)
     s = re.sub('…+', '…', s)
     s = re.sub('^□+', '…', s); s = re.sub('□+$', '…', s)
-    s = re.sub('(?<!□)□(?!□)', '�', s); s = re.sub('□+', '…', s); s = re.sub('…+', '…', s)
+    s = re.sub('(?<!□)□(?!□)', '□', s); s = re.sub('□+', '…', s); s = re.sub('…+', '…', s)
     vals[f] = s
 if '-r' in os.environ.get('XP', ''): pass
 print('\n'.join(report), file=sys.stderr)

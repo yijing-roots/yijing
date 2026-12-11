@@ -22,7 +22,7 @@ zhouyi: # judgement
   sources:
     re: |
       頤：貞吉。觀頤，自求口實。
-    fu: …�吉
+    fu: …□吉
     mw: …口實乚
     sh: 頤[[sh-outer-red]]貞吉觀頤自求口實
     dh: 頤貞吉觀頤自求口實

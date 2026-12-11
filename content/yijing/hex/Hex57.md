@@ -10,7 +10,7 @@ seq:
 name:
   sources:
     re: 巽
-    mw: �
+    mw: □
     ma: 巽
     sh: …
     tsi-sf: "[[巺-tsi]]"
@@ -20,9 +20,9 @@ zhouyi: # judgement
   sources:
     re: |
       巽：小亨，利有攸往，利見大人。
-    mw: …亨利有攸往利見大�
+    mw: …亨利有攸往利見大□
     sh: …
-    xp: …小亨利�攸往利見…
+    xp: …小亨利□攸往利見…
 tuanzhuan: # commentary
   sources:
     re: |

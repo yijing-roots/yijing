@@ -7,9 +7,9 @@ zhouyi: # judgement
   sources:
     re: |
       六四：翩翩，不富，以其鄰，不戒以孚。
-    mw: …＝不富以…戒以�
+    mw: …＝不富以…戒以□
     sh: …
-    xp: 六四�翩不…以…
+    xp: 六四□翩不…以…
 variants:
   - s: jd
     r: "翩翩"

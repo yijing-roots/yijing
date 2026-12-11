@@ -31,7 +31,7 @@ No [[Hex59L4]] (渙其群), onde o texto recebido tem 群 ("rebanho, grupo"), o 
 * O Manuscrito de Xangai tem 羣 neste lugar.
 * O nome ⿱尹羊 só descreve a forma impressa; não o encontramos no Unicode.
 
-* O resto da linha (…渙�丘�如所思), na foto colorida do [[Jicheng I]] (abaixo; observação nossa, 2026-12-10): depois do segundo 渙 há um buraco na seda que ocupa o lugar de uns três caracteres; na borda do buraco só se vê um ponto de tinta, mais ou menos onde estaria o 丘. Logo depois vem um caractere de que só se vê a parte da esquerda, 女; a parte da direita fica na borda do buraco. Depois vem 所思. O [[Jicheng III]] imprime 渙【有】丘，【匪】如〈夷〉所思: 有 e 匪 restaurados, 丘 como legível e 如 com o 口 só em contorno. [[Hou Naifeng 2009]] imprime 娣 (女 + 弟) no lugar de 如: os dois têm 女 à esquerda, e a foto não decide. Na foto de [[Zhang Zhenglang]] vê-se o mesmo.
+* O resto da linha (…渙□丘□如所思), na foto colorida do [[Jicheng I]] (abaixo; observação nossa, 2026-12-10): depois do segundo 渙 há um buraco na seda que ocupa o lugar de uns três caracteres; na borda do buraco só se vê um ponto de tinta, mais ou menos onde estaria o 丘. Logo depois vem um caractere de que só se vê a parte da esquerda, 女; a parte da direita fica na borda do buraco. Depois vem 所思. O [[Jicheng III]] imprime 渙【有】丘，【匪】如〈夷〉所思: 有 e 匪 restaurados, 丘 como legível e 如 com o 口 só em contorno. [[Hou Naifeng 2009]] imprime 娣 (女 + 弟) no lugar de 如: os dois têm 女 à esquerda, e a foto não decide. Na foto de [[Zhang Zhenglang]] vê-se o mesmo.
 
   ![Foto colorida](/chinese/pict/⿱尹羊-mw-hex59-color.png)
 
@@ -51,7 +51,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.14 do PDF].
-* [[Hou Naifeng 2009]] (p.466): imprime 羣, a forma comum; não comenta a forma. Na mesma linha, ele imprime 渙□□，□娣所思, onde nós temos 渙�丘�如所思 (veja em Fatos o que mostra a foto colorida).
+* [[Hou Naifeng 2009]] (p.466): imprime 羣, a forma comum; não comenta a forma. Na mesma linha, ele imprime 渙□□，□娣所思, onde nós temos 渙□丘□如所思 (veja em Fatos o que mostra a foto colorida).
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações

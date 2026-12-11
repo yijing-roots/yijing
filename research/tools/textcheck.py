@@ -4,7 +4,7 @@
 usage: textcheck.py [-n MIN] [DIR...]   (default: every book folder in research/texts; MIN = 200 characters)
   SHORT   fewer than MIN Chinese characters (an empty or lost chapter, an index page)
   MARKUP  leftover wiki markup: {{ }}, [[ ]], -{ }-, html tags, |param=, __TOC__, &entities;
-  MANYX   many □ / ■ / � (characters missing in the source)
+  MANYX   many □ / ■ / □ (characters missing in the source)
 The commentary editions (wsget.py --notes) hold their notes in （ ） and 〈 〉: those are not markup.
 """
 import os, re, sys, glob
@@ -23,6 +23,6 @@ for d in dirs:
         if c < MIN: print(f'SHORT\t{rel}\t{c}'); n += 1
         m = MARK.findall(t)
         if m: print(f'MARKUP\t{rel}\t{len(m)}\t{" ".join(sorted(set(x.strip()[:12] for x in m))[:8])}'); n += 1
-        x = len(re.findall('[□■�]', t))
+        x = len(re.findall('[□■□]', t))
         if x > 20: print(f'MANYX\t{rel}\t{x}'); n += 1
 print('problems:', n, file=sys.stderr)

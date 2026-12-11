@@ -45,8 +45,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 孠 → [[⿹勹子-sh]]
 * [[Hex05L2]]
     * Shaughnessy: 九/二孠于少又言冬吉
-    * Nosso: 九�[[⿹勹子-sh]]于[[⿰土⿸尸少-sh]]少又言冬吉
-    * Diferenças: /二孠 → �[[⿹勹子-sh]]
+    * Nosso: 九□[[⿹勹子-sh]]于[[⿰土⿸尸少-sh]]少又言冬吉
+    * Diferenças: /二孠 → □[[⿹勹子-sh]]
 * [[Hex05L3]]
     * Shaughnessy: 九晶孠于至[[[⿱宀⿺元戈-sh]]]至
     * Nosso: 九晶[[⿹勹子-sh]]于[[圠-sh]]至[[⿱宀⿺元戈-sh]]至
@@ -711,8 +711,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex47L6]]
     * Shaughnessy: 上六困于䔞蘲于㓷□曰迖𢘓又𢘓征吉[[sh-outer-red]]
-    * Nosso: 上六困于[[䔞-sh]][[⿳艹𤳳土-sh]]于㓷�曰迖[[𢘓-sh]]又[[𢘓-sh]]征吉[[sh-outer-red]]
-    * Diferenças: 蘲 → [[⿳艹𤳳土-sh]]; □ → �
+    * Nosso: 上六困于[[䔞-sh]][[⿳艹𤳳土-sh]]于㓷□曰迖[[𢘓-sh]]又[[𢘓-sh]]征吉[[sh-outer-red]]
+    * Diferenças: 蘲 → [[⿳艹𤳳土-sh]]; □ → □
 
 ## [[Hex48]]
 

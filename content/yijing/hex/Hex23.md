@@ -22,7 +22,7 @@ zhouyi: # judgement
   sources:
     re: |
       剝：不利有攸往。
-    fu: …�冬得不喜罪人不吉
+    fu: …□冬得不喜罪人不吉
     mw: |
       [[剶-mw]]不利有攸往乚
     sh: …

@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: …妻反目…
     mw: 九三車說[[緮-mw]]夫妻反目乚
     sh: …
-    dh: 九三輿說�夫妻反目
+    dh: 九三輿說□夫妻反目
   source_notes:
     dh: P.2616
 variants:

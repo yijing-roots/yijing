@@ -11,7 +11,7 @@ title: Hex39L2 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **二三子問** ([[Ersanzi wen]], col. 7上-8上; [[Jicheng III]] p.46 do PDF): cita 王臣蹇蹇，非今之故 (o nosso mw tem 王僕䞿＝非�之故: o 今 preenche o caractere perdido). Confúcio: 蹇蹇 "fala da dificuldade"; 非今之故 quer dizer que não é só de agora: antes já era assim.
+* **二三子問** ([[Ersanzi wen]], col. 7上-8上; [[Jicheng III]] p.46 do PDF): cita 王臣蹇蹇，非今之故 (o nosso mw tem 王僕䞿＝非□之故: o 今 preenche o caractere perdido). Confúcio: 蹇蹇 "fala da dificuldade"; 非今之故 quer dizer que não é só de agora: antes já era assim.
 * **衷** ([[Yi zhi yi]], col. 11下-12下; [[Jicheng III]] p.98 do PDF): o 王臣 de 蹇 é "voltar ao antigo".
 
 ## Comentários antigos
