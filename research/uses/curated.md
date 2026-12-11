@@ -2522,3 +2522,13 @@ c: {无以人滅天 @莊 秋水}: "não apagues (滅) o que é do céu com o que
 b: {天方授楚，楚之羸，其誘我也 @左 桓公 6}: "o céu está favorecendo Chu; a fraqueza (羸) que Chu mostra é para nos atrair" (um exército que finge estar fraco); {民之羸餒，日已甚矣 @國 楚語下}: "a magreza (羸) e a fome do povo pioram a cada dia".
 c: {兇年饑歲，子之民老羸轉於溝壑 @孟 公孫丑下}: "nos anos maus, de fome, os velhos e os fracos (老羸) do teu povo rolam para as valas".
 d: {夫載重而馬羸，雖造父不能以致遠 @淮 主術訓}: "se a carga é pesada e o cavalo é magro (羸), nem 造父 (o grande cocheiro) consegue ir longe".
+
+## 假
+a: {假哉天命，有商孫子 @詩 大雅 文王}: "grande (假) é o mandato do céu: (a ele se submetem até) os filhos e netos de Shang" (假, "grande", como lê 陸績 no [[Hex37L5]]).
+b: {來假來饗，降福無疆 @詩 商頌 烈祖}: os antepassados "vêm (假) e aceitam o banquete, e descem bênçãos sem fim" (假 "vir", como no 王假有廟 do [[Hex45]]); {晉侯將伐曹，假道于衛 @左 僖公 28}: "o senhor de 晉 ia atacar 曹 e pediu passagem emprestada (假道) a 衛".
+c: {久假而不歸，惡知其非有也 @孟 盡心上}: "quem toma emprestado (假) por muito tempo e não devolve, como saber que não é dono?".
+
+## 建
+a: {設此旐矣，建彼旄矣 @詩 小雅 出車}: "armamos este estandarte, erguemos (建) aquele de cauda de iaque"; {乃命建侯樹屏，在我後之人 @書 康王之誥}: "ordenou então que se estabelecessem senhores (建侯) e se plantassem biombos (樹屏) para nós, os que vêm depois" (os senhores como proteção do rei: o 建侯 do Zhouyi).
+b: {筮告我曰：『利建侯』，得國之務也 @國 晉語四}: "a milfolhas me disse: 'é proveitoso estabelecer senhores (利建侯)': é a tarefa de quem ganha um país" (uma consulta que cita o Zhouyi).
+c: {建邦國，先告後土 @周禮 春官宗伯}: "para fundar (建) um estado, primeiro se avisa a Terra (後土)".

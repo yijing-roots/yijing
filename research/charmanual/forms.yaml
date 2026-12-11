@@ -544,3 +544,5 @@
 折: {jiaguwen: [0, 1], jinwen: [0, 2, 13], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['50_5_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC, forma de 㪿']], jinwen: [['75_3_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['67_2_0', '郭店, túmulo de c. 300 AEC']]}}
 滅: {jiaguwen: [], jinwen: [2], chuwenzi: [0], qinwenzi: [], zt: {jinwen: [['1520_4_0', 'Primaveras e Outonos médio, c. 670-570 AEC']], hanjian: [['300_1_0', '張家山, túmulo de c. 186 AEC']]}}
 羸: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['107_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
+假: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {叚: {jiaguwen: [], jinwen: [0, 2, 7], chuwenzi: [], qinwenzi: [0]}}, zt: {qinjian: [['243_4_0', '龍崗, c. 210 AEC']]}}
+建: {jiaguwen: [0], jinwen: [1, 3, 7], chuwenzi: [0, 3], qinwenzi: [0], zt: {jiaguwen: [['134_0_0', 'grupo 黃, reinados de 帝乙 e 帝辛, c. 1100-1046 AEC']], jinwen: [['218_1_0', 商]], chujian: [['187_6_0', '曾侯乙墓, túmulo de c. 433 AEC']]}}
