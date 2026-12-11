@@ -4802,3 +4802,37 @@ b: {以魯之密邇於齊，而又小國也 @國 魯語下}: "porque 魯 está b
 a: {不畏于天 @詩 小雅 何人斯}: "não teme (畏) o céu"; {豈不懷歸，畏此簡書 @詩 小雅 出車}: "como não querer voltar? mas tememos (畏) estas ordens escritas".
 b: {國君，文足昭也，武可畏也 @左 僖公 30}: "um senhor de país: a cultura basta para brilhar, a força para ser temida (畏)".
 c: {殺越人于貨，閔不畏死，凡民罔不譈 @孟 萬章下}: (citando o 康誥) "mata e rouba os outros, sem temer (畏) a morte: todo o povo o odeia".
+
+## 裒
+a: {死喪之威，兄弟孔懷。原隰裒矣，兄弟求矣 @詩 小雅 常棣}: "no terror da morte, os irmãos se lembram uns dos outros; nos campos e nas várzeas, onde (os corpos) se juntam (裒), os irmãos se procuram".
+b: {罙入其阻，裒荊之旅 @詩 商頌 殷武}: "entraram fundo nos desfiladeiros e capturaram (裒) as tropas de 荊".
+
+## 勢
+b: {夫霸王之勢，在德不在先歃 @國 晉語八}: "a força (勢) de quem lidera os senhores está na virtude, não em beber primeiro o sangue do pacto".
+c: {今夫水，搏而躍之，可使過顙；激而行之，可使在山。是豈水之性哉？其勢則然也 @孟 告子上}: "a água, batida, salta acima da testa; represada, sobe a montanha: é a natureza da água? é a força (勢) que a faz assim".
+
+## 附
+a: {予曰有疏附，予曰有先後 @詩 大雅 緜}: "eu digo: há os que atraem e unem (疏附); eu digo: há os que vão à frente e atrás".
+b: {錫之山川，土田附庸 @詩 魯頌 閟宮}: "deu-lhe montes e rios, terras e campos, e os pequenos países anexos (附庸)".
+c: {不能五十里，不達於天子，附於諸侯，曰附庸 @孟 萬章下}: "(o país) que não chega a cinquenta 里 não se dirige ao Filho do Céu: liga-se (附) a um senhor, e chama-se 附庸".
+
+## 申
+a: {保右命之，自天申之 @詩 大雅 假樂}: "(o céu) o protege, ajuda e lhe dá o mandato; desde o céu, o repete (申)".
+b: {晉侯作二軍，公將上軍，大子申生將下軍 @左 閔公 1}: "o marquês de 晉 formou dois exércitos: o duque comandou o de cima, e o príncipe 申生 o de baixo" (申 em nome de pessoa).
+
+## 室
+a: {宜爾室家，樂爾妻帑 @詩 小雅 常棣}: "que a tua casa (室家) esteja em ordem, que alegres a tua mulher e os teus filhos"; {似續妣祖，築室百堵 @詩 小雅 斯干}: "continuando as avós e os avós, construímos as casas (室), cem muros".
+b: {魴魚赬尾，王室如燬 @詩 國風 汝墳}: "o peixe 魴 tem a cauda vermelha (de cansaço); a casa do rei (王室) arde como fogo".
+c: {萬室之國，一人陶，則可乎 @孟 告子下}: "num país de dez mil casas (室), um só oleiro: pode ser?".
+
+## 予
+a: {予惟小子，若涉淵水 @書 大誥}: "eu (予), o pequeno, sou como quem atravessa águas profundas".
+b: {予欲無言 @論 陽貨}: (孔子) "eu (予) queria não falar" (e acrescenta: 天何言哉, "o céu, acaso fala?").
+
+## 示
+a: {人之好我，示我周行 @詩 小雅 鹿鳴}: "os que me querem bem mostram-me (示) o grande caminho".
+b: {示之以整，使謀而來 @左 宣公 14}: "mostrar-lhes (示) a nossa ordem, para que pensem e venham (submeter-se)".
+
+## 盤
+b: {盤庚遷于殷，民不適有居 @書 盤庚上}: "盤庚 mudou (a capital) para 殷, e o povo não gostou da nova morada" (盤 no nome de um rei de Shang).
+* Nos bronzes, 盤 é o nome de uma bacia rasa (兮甲盤, 虢季子白盤, nas formas acima); *(de memória)* usada para lavar as mãos nos ritos.
