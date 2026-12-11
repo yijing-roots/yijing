@@ -2546,3 +2546,11 @@ c: {入則無法家拂士、出則無敵國外患者，國恒亡 @孟 告子下}
 a: {既克有定，靡人弗勝 @詩 小雅 正月}: "quando (o céu) decide, não há ninguém que ele não vença (勝)".
 b: {聞牛談有力，請與之戲，弗勝 @國 晉語九}: 少室周 "ouviu que 牛談 era forte, pediu para lutar com ele por brincadeira, e não conseguiu vencê-lo (弗勝)".
 c: {數罟不入洿池，魚鼈不可勝食也 @孟 梁惠王上}: "se as redes de malha fina não entram nos lagos, os peixes e as tartarugas serão tantos que não se conseguirá (不可勝) comê-los todos" (勝 "dar conta de", como no 莫之勝說 do [[Hex33L2]]).
+
+## 徐
+a: {率彼淮浦，省此徐土 @詩 大雅 常武}: "seguem a margem do rio 淮 e inspecionam a terra de 徐" (徐, o nome de um povo e de uma terra no leste).
+c: {徐行後長者，謂之弟；疾行先長者，謂之不弟 @孟 告子下}: "andar devagar (徐行), atrás dos mais velhos, é ser um bom irmão mais novo; andar depressa, à frente deles, é não ser"; {斲輪，徐則甘而不固，疾則苦而不入 @莊 天道}: o fazedor de rodas: "ao talhar a roda, se vou devagar (徐), a peça fica frouxa e não firma; se vou depressa, fica dura e não entra".
+
+## 改
+a: {皇天上帝，改厥元子兹大國殷之命 @書 召誥}: "o augusto Céu, o Senhor do alto, mudou (改) o mandato do seu filho mais velho, este grande país de Yin" (改…命, como o 改命 do [[Hex49L4]]); {其容不改，出言有章 @詩 小雅 都人士}: "a sua aparência não muda (不改); o que fala tem ordem".
+b: {人誰無過，過而能改，善莫大焉 @左 宣公 2}: "quem não erra? errar e saber mudar (改): não há bem maior"; {過則勿憚改 @論 學而}: "se errares, não tenhas medo de mudar (改)".

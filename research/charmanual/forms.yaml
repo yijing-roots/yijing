@@ -549,3 +549,5 @@
 戎: {jiaguwen: [0, 1], jinwen: [1, 2, 4], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['738_4_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['1051_0_0', '郭店, túmulo de c. 300 AEC']]}}
 拂: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {弗: {jiaguwen: [0, 11, 17], jinwen: [0, 2], chuwenzi: [0], qinwenzi: [0]}}, zt: {chuanchao: [['1218_4_0', '集篆古文韻海, dinastia Song']]}}
 勝: {jiaguwen: [], jinwen: [0], chuwenzi: [0, 8], qinwenzi: [0], zt: {qinjian: [['388_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
+徐: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['48_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
+改: {jiaguwen: [0, 3, 5], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['91_1_0', '張家山, túmulo de c. 186 AEC']]}}
