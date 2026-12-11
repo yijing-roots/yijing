@@ -3427,3 +3427,29 @@ a: {虎拜稽首，對揚王休 @詩 大雅 江漢}: "虎 se inclinou até o ch�
 ## 慍
 a: {肆不殄厥慍，亦不隕厥問 @詩 大雅 緜}: "não acabou com o rancor (慍) (dos inimigos), mas também não deixou cair a sua fama".
 b: {人不知而不慍，不亦君子乎 @論 學而}: "se os outros não o reconhecem e ele não se ressente (慍), não é um senhor?".
+
+## 聞
+a: {鼓鍾于宮，聲聞于外 @詩 小雅 白華}: "batem os sinos no palácio, e o som se ouve (聞) lá fora"; {揉此萬邦，聞于四國 @詩 大雅 崧高}: "pacificou os dez mil países, e a sua fama chegou (聞) aos quatro cantos".
+
+## 起
+a: {神具醉止，皇尸載起 @詩 小雅 楚茨}: no sacrifício: "os espíritos estão todos saciados, e o representante dos antepassados se levanta (起)".
+b: {宮之奇諫，不聽，遂起師 @左 僖公 2}: "宮之奇 protestou, (o senhor de 虞) não o ouviu, e então pôs o exército em marcha (起師)".
+
+## 位
+a: {靖共爾位，正直是與 @詩 小雅 小明}: "cumpra com calma o seu posto (位), junte-se aos retos"; {天位殷適，使不挾四方 @詩 大雅 大明}: "o lugar dado pelo céu (天位) era do herdeiro de Yin, mas (o céu) não o deixou guardar os quatro cantos".
+
+## 齎
+* Não aparece nos textos mais antigos que temos; nos Reinos Combatentes e nos Han, "levar, dar (bens, presentes)".
+
+## 咨
+a: {文王曰咨，咨女殷商 @詩 大雅 蕩}: "o rei Wen disse: ah (咨)! ah, vocês, Yin-Shang!"; {載馳載驅，周爰咨諏 @詩 小雅 皇皇者華}: o enviado do rei, "a galope, por toda parte consulta (咨) e pergunta".
+b: {咨親為詢 @左 襄公 4}: "consultar (咨) os parentes chama-se 詢".
+
+## 息
+a: {或燕燕居息，或盡瘁事國 @詩 小雅 北山}: "uns descansam (息) em casa à vontade, outros se esgotam no serviço do país"; {民亦勞止，汔可小息 @詩 大雅 民勞}: "o povo está cansado; que possa descansar (息) um pouco".
+
+## 據
+b: {困于石，據于蒺梨，入于其宮，不見其妻，凶 @左 襄公 25}: uma consulta das varetas cita a linha do [[Hex47L3]], e o leitor a explica: "據于蒺梨，所恃傷也", "apoiar-se (據) nos espinheiros: aquilo em que se confia fere"; {亦有兄弟，不可以據 @詩 國風 柏舟}: "tenho irmãos também, mas não posso me apoiar (據) neles".
+
+## 刖
+* Nos textos antigos, o nome de uma das penas antigas; não citamos os trechos.
