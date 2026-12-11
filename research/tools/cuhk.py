@@ -2,13 +2,14 @@
 """cuhk.py CHAR : fetch the CUHK 漢語多功能字庫 page, list the forms (section, label, image url),
 print 形義通解, write web/<char>-cuhk-sheet.png.
 cuhk.py --save CHAR N OUT.png : save form number N (as listed) on white, height 96."""
-import sys, os, re, html, subprocess, urllib.parse, io
+import sys, os, re, html, subprocess, urllib.parse, io, time
 from PIL import Image, ImageDraw, ImageFont
 D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), '..', 'srcmat', 'web')
 BASE = 'https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/'
 
 def fetch(u, p):
     if not os.path.exists(p) or os.path.getsize(p) < 50:
+        time.sleep(2)  # be gentle with the server: on 2026-12-09 we sent ~1000 requests an hour, and the site stopped answering us
         subprocess.run(['curl', '-s', '-m', '60', '-A', 'Mozilla/5.0', '-e', BASE + 'search.php', '-o', p, u], check=True)
     return p
 
