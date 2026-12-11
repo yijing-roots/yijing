@@ -21,7 +21,7 @@ variants:
     d: "séc. I AEC (劉向)"
     r: "次且"
     v: "趦趄"
-    p: "[[Wang Huaping 2020]] p.306"
+    p: "[[Wang Huaping 2020]] p.306 (a edição do 新序 no Wikisource traz 趑趄)"
   - s: jd
     e: "本"
     et: "outra edição (本)"
