@@ -144,7 +144,8 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
   upper half leaves its lower half empty, and characters of known lines (the usage-page crops,
   e.g. Hex45L3 䦈 in 59下, Hex07L3 in 50上, Hex36L1 in 51上, Hex21L5 in 79下) sit in the right
   column (`mwcols/build.py` holds the numbering; `mwcols/hexcheck.py` checks every -mw crop
-  against the hexagram order). The printed labels under the columns are not reliable for this:
+  against the hexagram order; known spot: at the bottom of 63上/64上 the two keys converge, the 64上 strip
+  shows 63上's 于貳掾). The printed labels under the columns are not reliable for this:
   on several pages they are shifted by up to one column. Still confirm a crop by its text.
 - `mwhn.py --side FILE X Y R`: the museum photo around X,Y beside the same region of
   mawangdui-hi.pdf warped onto it (they line up to a few px): the quickest way to find and count.
