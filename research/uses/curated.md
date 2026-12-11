@@ -3961,3 +3961,23 @@ a: {實墉實壑，實畝實籍 @詩 大雅 韓奕}: "fizeram as muralhas e os f
 
 ## 鄭
 b: {襄王十三年，鄭人伐滑 @國 周語中}: "no ano 13 do rei 襄, o povo de 鄭 atacou 滑".
+
+## 余
+b: {萬夫有罪，在余一人 @國 周語上}: "se os dez mil têm culpa, ela está em mim (余), o homem único"; {余不食三日矣 @國 吳語}: "eu (余) não como há três dias".
+
+## 兼
+a: {賓稱奉圭兼幣 @書 康王之誥}: "os hóspedes ergueram os cetros e, junto (兼), os presentes de seda".
+b: {仲虺有言曰：「取亂侮亡，兼弱也 @左 宣公 12}: "仲虺 disse: 'tomar o que está em desordem, desprezar o que se perde: é juntar a si (兼) o fraco'".
+
+## 娶
+b: {昔少典娶于有蟜氏，生黃帝、炎帝 @國 晉語四}: "antigamente 少典 casou-se (娶) com a do clã 有蟜, e nasceram o Imperador Amarelo e o Imperador do Fogo"; {夏，公孫茲如牟，娶焉 @左 僖公 5}: "no verão, 公孫茲 foi a 牟 e lá se casou (娶)".
+
+## 偏
+b: {無偏無陂，遵王之義 @書 洪範}: "sem pender (偏) e sem inclinar: segui a justiça do rei"; {無偏無黨 @左 襄公 3}: "sem parcialidade (偏) e sem partido".
+
+## 旁
+a: {勤施于四方，旁作穆穆 @書 洛誥}: "espalhou (a virtude) com esforço aos quatro lados, e por toda parte (旁) se fez a harmonia".
+b: {清人在彭，駟介旁旁 @詩 國風 清人}: "os homens de 清 estão em 彭; as quadrigas couraçadas, poderosas (旁旁)".
+
+## 皇
+a: {燕及皇天，克昌厥後 @詩 周頌 雝}: "a paz chega até o grande céu (皇天), e faz prosperar a descendência"; {皇天上帝，改厥元子兹大國殷之命 @書 召誥}: "o grande céu (皇天), o deus do alto, mudou o mandato do seu filho mais velho, este grande país de Yin".

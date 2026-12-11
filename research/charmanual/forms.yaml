@@ -128,7 +128,7 @@
 門: {jiaguwen: [0, 1, 3, 4, 6, 9, 12, 15], jinwen: [0, 1, 2, 5, 7, 10, 16, 19, 26], chuwenzi: [0, 6], qinwenzi: [0]}
 同: {jiaguwen: all, jinwen: [1, 2, 3, 6, 9, 10, 13, 14, 21, 23], chuwenzi: [0, 2], qinwenzi: [0]}
 謙: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
-兼: {jiaguwen: [], jinwen: all, chuwenzi: [0, 1], qinwenzi: [0]}
+兼: {jiaguwen: [], jinwen: all, chuwenzi: [0, 1], qinwenzi: [0], zt: {chujian: [['675_2_0', '郭店, túmulo de c. 300 AEC']], qinjian: [['214_5_0', '睡虎地, túmulo de c. 217 AEC']]}}
 豫: {jiaguwen: [], jinwen: all, chuwenzi: all, qinwenzi: all}
 象: {jiaguwen: [0, 2, 5, 8, 13], jinwen: [0, 1, 4, 6], chuwenzi: [0], qinwenzi: []}
 隨: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: all}
@@ -942,3 +942,8 @@
 㥶: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['1365_0_3', '古文四聲韻, dinastia Song, forma de 塞']]}}
 籍: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['129_7_0', '睡虎地, túmulo de c. 217 AEC']]}}
 鄭: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {qinjian: [['192_5_0', '睡虎地, túmulo de c. 217 AEC']]}}
+余: {jiaguwen: [0, 1], jinwen: [0, 1], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['60_5_3', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['92_3_3', '郭店, túmulo de c. 300 AEC']]}}
+娶: {jiaguwen: [0], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['707_1_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}}
+偏: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['225_0_0', '張家山, túmulo de c. 186 AEC']]}}
+旁: {jiaguwen: [1, 4], jinwen: [2], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['24_2_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['17_6_0', 子彈庫]], qinjian: [['3_7_0', '睡虎地, túmulo de c. 217 AEC']]}}
+皇: {jiaguwen: [0, 1], jinwen: [0, 3], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['39_4_0', 'entre os grupos 𠂤 e 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['44_0_0', 商]], chujian: [['47_6_0', '郭店, túmulo de c. 300 AEC']]}}
