@@ -87,9 +87,20 @@ def show(n):
         print('@' + h)
         for i, l in enumerate([l for l in b.split('\n') if l.startswith('* ')], 1):
             print('%d. %s' % (i, l[2:]))
-        src = body.get(lab, '')
-        src = re.sub(r'^-- 正義\n(.*)', lambda m: '-- 正義\n' + m.group(1), src, flags=re.S)
-        print('  ' + src.strip().replace('\n', '\n  ') if src else '')
+        names = set(re.findall(r'\*\*([^*]+)\*\*', b)) | ({'李鼎祚'} if '李鼎祚' in b else set())
+        if '干寶' in names: names.add('幹寶')
+        keep = []
+        for p in body.get(lab, '').split('\n'):
+            q = p.strip()
+            if not q or q.startswith('--'): continue
+            m = re.match(r'^《?([^《》曰：]{1,4})》?曰：', q)
+            if m: ok = m.group(1) in names
+            elif q.startswith('案') or q.startswith('[案]'): ok = '李鼎祚' in names
+            elif q.startswith('[疏]'): ok = bool(names - {'王弼', '虞翻', '荀爽', '干寶', '幹寶', '九家易', '侯果', '崔覲', '何妥', '李鼎祚', '翟玄', '宋衷', '盧氏', '姚信'})
+            elif '（' in q: ok = '王弼' in names; q = '王弼注：' + '｜'.join(re.findall(r'（([^（）]*)）', q))
+            else: ok = False
+            if ok: keep.append('  ' + q)
+        print('\n'.join(keep))
         print()
     full = subprocess.run([sys.executable, TOOL, str(n), '--full'], capture_output=True, text=True).stdout
     print('======== 釋文 (full)\n' + full.split('======== 釋文')[-1].strip())
