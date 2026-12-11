@@ -3058,3 +3058,26 @@ b: {居岐之陽，實始翦商 @詩 魯頌 閟宮}: "morou no lado sul do 岐: 
 
 ## 階
 a: {王麻冕黼裳，由賓階隮 @書 顧命}: "o rei, de chapéu de cânhamo e saia bordada, subiu pela escada dos hóspedes (賓階)"; {由阼階隮 @書 顧命}: (o grande protetor, com o grande cetro de jade) "subiu pela escada do dono da casa (阼階)"; {無拳無勇，職為亂階 @詩 小雅 巧言}: "sem força e sem coragem, só serve de degrau (階) para a desordem".
+
+## 康
+a: {明昭上帝，迄用康年 @詩 周頌 臣工}: "o luminoso Senhor do Alto nos dá enfim um ano farto (康年)"; {別求聞由古先哲王，用康保民 @書 康誥}: "busca também ouvir dos sábios reis antigos como dar paz (康) e proteger o povo".
+b: {自天降康，豐年穰穰 @詩 商頌 烈祖}: "do céu desce a paz (康): o ano farto, colheitas e colheitas"; {無已大康，職思其居 @詩 國風 蟋蟀}: "não te entregues demais ao prazer (大康): pensa no teu lugar".
+
+## 蕃
+a: {四國于蕃，四方于宣 @詩 大雅 崧高}: (o senhor de 申) "a cerca (蕃) dos quatro países, o que espalha (a virtude) nas quatro direções".
+b: {椒聊之實，蕃衍盈升 @詩 國風 椒聊}: "os frutos da pimenteira se multiplicam (蕃衍) e enchem a medida"; {天或啟之，必將為君，其後必蕃 @左 宣公 3}: "o céu talvez lhe abra o caminho: certamente será senhor, e a sua descendência será numerosa (蕃)".
+
+## 庶
+a: {中原有菽，庶民采之 @詩 小雅 小宛}: "no meio da planície há feijão: o povo comum (庶民) o colhe"; {庶幾夙夜，以永終譽 @詩 周頌 振鷺}: "que seja (庶幾) assim de manhã e de noite, para guardar a boa fama até o fim"; {庶邦侯、甸、男、衛 @書 康王之誥}: (o rei fala aos) "senhores dos muitos países (庶邦)".
+b: {用敷錫厥庶民 @書 洪範}: "(as cinco felicidades) para espalhá-las e dá-las ao povo, aos muitos (庶民)".
+
+## 戚
+a: {弓矢斯張，干戈戚揚，爰方啟行 @詩 大雅 公劉}: "os arcos e as flechas prontos, os escudos e as lanças, os machados (戚) e as machadinhas: então partiram"; {心之憂矣，自詒伊戚 @詩 小雅 小明}: "a tristeza do coração: eu mesmo me dei esta aflição (戚)"; {戚戚兄弟，莫遠具爾 @詩 大雅 行葦}: "irmãos tão chegados (戚戚): ninguém longe, todos perto".
+b: {昭舊族，愛親戚 @國 晉語四}: "honrar as famílias antigas, amar os parentes (親戚)".
+
+## 醜
+a: {執訊獲醜，薄言還歸 @詩 小雅 出車}: "prendemos os que interrogar, pegamos os inimigos (獲醜), e voltamos para casa" (a mesma fórmula do [[Hex30L6]]); {日有食之，亦孔之醜 @詩 小雅 十月之交}: "o sol foi comido (um eclipse): que coisa muito feia (醜)"; {升彼大阜，從其羣醜 @詩 小雅 吉日}: (a caçada) "subimos a grande colina, seguimos os bandos (羣醜) (de bichos)".
+
+## 商
+a: {摯仲氏任，自彼殷商，來嫁于周 @詩 大雅 大明}: "任, a segunda filha de 摯, veio de 殷商 casar-se em Zhou"; {殷商之旅，其會如林 @詩 大雅 大明}: "o exército de 殷商, reunido como uma floresta".
+b: {鄭商人弦高將市於周 @左 僖公 33}: "弦高, um mercador (商人) de 鄭, ia vender em Zhou" (e salvou o seu país enganando o exército de 秦).
