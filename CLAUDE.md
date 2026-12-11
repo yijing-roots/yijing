@@ -82,13 +82,16 @@ Contains the Chinese word references. Most of these currently don't contain any 
 Note that when a character doesn't exist in the Unicode standard, it is preferred to be referenced through its IDS form
 
 #### content/history
-Articles on history and cultural references (e.g. Western Zhou).
+Articles on history and cultural references (e.g. Western Zhou, Rituals and sacrifices, Bronze vessels).
 
 #### content/studies
-Studies of words and passages of the Zhouyi (moved from history on 2026-12-09, the user asked for a better organisation): 元亨利貞, 貞 - ocorrências, 月幾望, and the pages on interesting comments of the 校釋 (Hex39 - 蹇 e 謇, Hex48 - 繘井, Hex60L1 - 戶庭 e 戶牖); História e costumes no Zhouyi (the lines that allude to events and customs, with the records; 2026-12-10).
+Studies of words and passages of the Zhouyi (moved from history on 2026-12-09, the user asked for a better organisation): 元亨利貞, 貞 - occurrences, 月幾望, and the pages on interesting comments of the 校釋 (Hex39 - 蹇 and 謇, Hex48 - 繘井, Hex60L1 - 戶庭 and 戶牖); History and customs (the lines that allude to events and customs, with the records; 2026-12-10).
 
 #### content/tradition
-How the Yi was used and transmitted: Citações antigas do Zhouyi (early quotations), Linhas que mudam (changing lines). Wikilinks are by page name, so moving a page between folders does not break links.
+How the Yi was used and transmitted: Early quotations (the early quotations of the Zhouyi), Changing lines. Wikilinks are by page name, so moving a page between folders does not break links.
+
+#### content/yijing/context
+The companion pages of the hexagrams and lines (the words in their time, the manuscripts, the old commentaries, readings): `Hex01-ctx` (judgement), `Hex01L1-ctx` (line), `Hex01_ALL-ctx` (用九/用六); the line page links to its own (`hex::context_page`). Titles stay "Hex01L1 - contexto" (pt-br) / "Hex01L1 - context" (en).
 
 #### content/yijing/hex
 The actual content of the hexagrams. They are split into the main hexagrams (e.g. Hex01.md), and lines (e.g. Hex01L1.md)
@@ -136,6 +139,7 @@ This project is a labour of love, made by a team (a person and 元, the Claude w
 ## Core conventions
 The rules every session needs. Details and technical notes are in [notes/conventions.md](notes/conventions.md).
 * Coordination: read `notes/coordination.md` (who 元 is, how the work is shared with sub-agents, what is planned).
+* File and directory names in English or language-independent (`Hex01L1-ctx`, `Changing lines`, `貞 - occurrences`); the titles carry the language (pt-br `title` in Portuguese, the stub's `title.en` in English) (the person, 2026-12-11).
 * On the site there is one voice: 'nossa'. Never attribute content to 'the user' or to Claude (the team, 2026-12-10).
 * Never mention `srcmat` (paths, tools, "the copy in srcmat") in the content: it is for local use only and will not be available to readers (the user, 2026-12-09). Say "the Wikisource edition", "our PDF", "we have the book", or cite the source page instead. `grep -rn srcmat content` must list nothing. `charpage.py` was fixed accordingly.
 * Helper scripts live in `research/tools/` (in git; documented in `research/tools/README.md`). The session scratchpad is wiped between sessions, so put any tool worth keeping there. `srcmat/.tmp` holds temporary images and `srcmat/web` is the cache of zi.tools / CUHK pages.

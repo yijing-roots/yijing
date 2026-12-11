@@ -38,7 +38,7 @@ the site content: the pages cite the source pages in `content/sources`.
   Checks: `tools/textcheck.py` (short files, leftover markup); `tools/quotecheck.py` (the Chinese quotations of the
   content pages against these texts, output `quotes/quotecheck.tsv`).
 - `excavated/`: transcriptions of excavated manuscripts from zh.wikisource (郭店, 清華, 戰國縱橫家書…), to search for Zhouyi quotations; see its README.
-- `oldcomm/`: our drafts of the "Comentários antigos" sections of the context pages (one file per hexagram, blocks `@HexNNLk`) and `apply.py`, which writes them into `content/yijing/contexto`; `tools/oldcomm.py NN` prints the 集解, 王弼/孔穎達 and 釋文 for each line, to write them.
+- `oldcomm/`: our drafts of the "Comentários antigos" sections of the context pages (one file per hexagram, blocks `@HexNNLk`) and `apply.py`, which writes them into `content/yijing/context`; `tools/oldcomm.py NN` prints the 集解, 王弼/孔穎達 and 釋文 for each line, to write them.
 - `variants/`: our reading of the variant lists of 王化平《周易卦爻辭校釋》 (`variants.tsv`, `dates.tsv`,
   `glossary.tsv`, `pages.tsv`, `doubts.txt`) and `insert.py`, which writes them into the hexagram files.
   The page crops of the book (`crops/`, `mont/`, `tags/`) stay in `srcmat/variants/`.
