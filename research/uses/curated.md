@@ -3507,3 +3507,28 @@ a: {舍矢既鈞，序賓以賢 @詩 大雅 行葦}: no tiro com arco: "soltadas
 ## 干
 a: {弓矢斯張，干戈戚揚 @詩 大雅 公劉}: "os arcos e as flechas estendidos; os escudos (干), as lanças, os machados grandes e pequenos".
 b: {坎坎伐檀兮，寘之河之干兮 @詩 國風 伐檀}: "tóc, tóc, cortam o sândalo, e o deixam na margem (干) do rio" (干, "a margem", como no [[Hex53L1]]).
+
+## 育
+a: {載震載夙，載生載育，時維后稷 @詩 大雅 生民}: "ela se moveu (no ventre), recolheu-se, deu à luz e criou (育): era 后稷"; {父兮生我，母兮鞠我，拊我畜我，長我育我 @詩 小雅 蓼莪}: "o pai me gerou, a mãe me nutriu; me acariciaram, me alimentaram, me fizeram crescer, me criaram (育)".
+
+## 儀
+a: {淑慎爾止，不愆于儀 @詩 大雅 抑}: "sê bom e cuidadoso no teu porte, não erres (愆) na postura (儀)"; {豈弟君子，莫不令儀 @詩 小雅 湛露}: "o senhor amável: não há quem não tenha boa postura (令儀)".
+
+## 愆
+a: {不愆不忘，率由舊章 @詩 大雅 假樂}: "sem errar (愆), sem esquecer, segue as regras antigas"; {民之失德，乾餱以愆 @詩 小雅 伐木}: "o povo perde a amizade por causa de um bolo seco mal dado (愆)".
+
+## 期
+a: {樂只君子，萬壽無期 @詩 小雅 南山有臺}: "alegre o senhor: dez mil anos de vida, sem prazo (期) para acabar"; {五日為期，六日不詹 @詩 小雅 采綠}: "cinco dias era o prazo (期); no sexto, ele não aparece".
+
+## 配
+a: {思文后稷，克配彼天 @詩 周頌 思文}: "ó culto 后稷, que pôde fazer par (配) com o Céu"; {三后在天，王配于京 @詩 大雅 下武}: "os três reis estão no céu, e o rei faz par (配) com eles na capital".
+
+## 慶
+a: {孝孫有慶，報以介福，萬壽無疆 @詩 小雅 楚茨}: "o neto piedoso tem a bênção (慶): é pago com grande felicidade, dez mil anos sem fim"; {我田既臧，農夫之慶 @詩 小雅 甫田}: "os nossos campos já estão bons: é a sorte (慶) dos lavradores".
+
+## 紛
+a: {西夾南嚮，敷重筍席玄紛純 @書 顧命}: nos funerais do rei 成: "na câmara oeste, voltada ao sul, estendem as esteiras duplas de bambu com borda de fita (紛) preta".
+b: {出令不信，刑政放紛 @國 周語下}: "as ordens não são cumpridas, as penas e o governo se soltam e se embaralham (放紛)".
+
+## 品
+b: {九獻，庭實旅百，加籩豆六品 @左 僖公 22}: no banquete para o rei de 楚: "nove brindes, cem presentes no pátio, e mais seis espécies (品) de pratos nos vasos 籩 e 豆"; {內官不過九御，外官不過九品 @國 周語中}: "os funcionários do palácio não passam de nove classes, os de fora não passam de nove classes (品)".
