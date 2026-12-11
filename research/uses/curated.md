@@ -2882,3 +2882,13 @@ b: {顏淵、季路侍。子曰：「盍各言爾志？」 @論 公冶長}: 孔�
 
 ## 顒
 a: {顒顒卬卬，如圭如璋，令聞令望 @詩 大雅 卷阿}: "solenes (顒顒) e altivos, como as placas de jade 圭 e 璋, de boa fama e bela presença"; {四牡脩廣，其大有顒 @詩 小雅 六月}: "os quatro cavalos, compridos e largos, são grandes, de cabeça grande (顒)".
+
+## 屨
+a: {糾糾葛屨，可以履霜 @詩 小雅 大東}: "sandálias (屨) de cânhamo trançado, e é com elas que se pisa a geada" (a pobreza do povo do leste).
+b: {葛屨五兩，冠緌雙止 @詩 國風 南山}: "as sandálias (屨) de cânhamo vão aos pares, as fitas do chapéu também".
+
+## 胏
+* Não aparece nos textos mais antigos que temos; no 漢書 só em 胏附 ("parente próximo").
+
+## 皤
+b: {睅其目，皤其腹，棄甲而復 @左 宣公 2}: a canção dos que construíam a muralha, zombando de 華元, que fora capturado e voltou: "de olhos arregalados, de barriga inchada (皤), largou a couraça e voltou".
