@@ -3697,3 +3697,25 @@ a: {不愆不忘，率由舊章 @詩 大雅 假樂}: "sem errar e sem esquecer (
 
 ## 才
 b: {如有周公之才之美，使驕且吝，其餘不足觀也已 @論 泰伯}: "mesmo quem tivesse os talentos (才) e as qualidades do duque de Zhou, se fosse orgulhoso e mesquinho, o resto não valeria a pena olhar"; {臣不才，無能益焉 @國 楚語上}: "eu não tenho talento (不才): não conseguiria melhorá-lo".
+
+## 猷
+a: {王若曰：猷大誥爾多邦越爾御事 @書 大誥}: o rei abre o discurso com 猷 ("ora, eis"): "anuncio-vos solenemente, ó estados e vós, encarregados dos negócios"; {君子有徽猷，小人與屬 @詩 小雅 角弓}: "se o senhor tem bons planos (徽猷), o povo pequeno o segue".
+b: {凡厥庶民，有猷有爲有守，汝則念之 @書 洪範}: "entre o povo, os que têm planos (猷), que agem e que se guardam: lembra-te deles".
+
+## 朔
+a: {十月之交，朔月辛卯 @詩 小雅 十月之交}: "na passagem do décimo mês, na lua nova (朔月), dia 辛卯" (o poema fala do eclipse do sol); {天子命我，城彼朔方 @詩 小雅 出車}: "o Filho do Céu mandou-me fortificar a terra do norte (朔方)".
+
+## 合
+a: {文王初載，天作之合 @詩 大雅 大明}: "nos primeiros anos do rei Wen, o Céu fez-lhe uma união (合)" (o casamento do rei); {妻子好合，如鼓瑟琴 @詩 小雅 常棣}: "a mulher e os filhos em boa união (好合), como a cítara e o alaúde tocando juntos".
+b: {一合諸侯 @國 周語中}: "reuniu (合) os senhores feudais uma vez".
+
+## 志
+a: {惟不役志于享 @書 洛誥}: sobre os que não vêm às oferendas: "não empregam a vontade (志) na oferenda (享)".
+b: {吾十有五而志于學 @論 爲政}: Confúcio: "aos quinze anos pus a vontade (志) no estudo".
+
+## 桃
+a: {投我以桃，報之以李 @詩 大雅 抑}: "deram-me um pêssego (桃), retribuí com uma ameixa".
+b: {桃之夭夭，灼灼其華 @詩 國風 桃夭}: num poema de casamento: "o pessegueiro (桃) viçoso, de flores brilhantes".
+
+## 昏
+a: {覯爾新昏，以慰我心 @詩 小雅 車舝}: "encontrar-te, minha nova esposa (新昏), consola o meu coração"; {彼昏不知，壹醉日富 @詩 小雅 小宛}: "aqueles obtusos (昏), que não sabem, a cada bebedeira ficam mais cheios de si".
