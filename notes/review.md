@@ -416,3 +416,44 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * Written "de memória" (to check): 已 the word written 巳 before a separate 已; 欲 容/猷/欲 close in sound in Old Chinese; 曷 the bronzes writing the word with 害; 作 the readings of 乍 (a seam; a digging tool); 意 the reading "to suppose, count on" for 意/億 in Hex51; 必 the modern reading of the oracle-bone form as 柲, a weapon handle; 靡 the modern reading of 縻 as "to tie oneself to"; 知 "speech as quick as an arrow".
     * Doubtful details: 謂 the only bronze (少虡劍) is hard to read; 彼 the two bronzes seem to have no 彳 (our observation on the Xiaoxuetang images); 意 the bronze forms are 𠶷 (no 心), filed under 意 by the Xiaoxuetang; 時 商承祚 cites an oracle-bone form that our sources do not show; 亦 the IDS ⿻大八 is approximate; 使 Mawangdui 使 for 變 is left unexplained.
     * (interpretação nossa) on the pages: 已 stopping fits 大畜; 欲 猷 and 容 also make sense; 然 the only 然 (with fire in its drawing) is in 離, the fire hexagram; 茲 for 災 only a sound loan; 故 Shanghai 古 is the old writing; 曷 Mawangdui one word for 害/曷; 使 the scribes still exchanging 使/事/史; 作 虞翻's ploughing near a digging-tool 乍; 依 Mawangdui 家 also makes sense, the garment as support; 亦 the two marks as "also"; 意 one word in Hex51L2 and L5; 時 the walking foot on the sun; 雖 Mawangdui 唯 as "only"; 吾 two voices 我/吾 in Hex61L2; 與 four hands lifting the cup; 靡 羸 near 縻 ("to tie"); 及 及/過 in 小過; 必 holding the handle; 彼 皮 as "the skin" in a hunt; 謂 Shanghai writes by the sound part (胃, 皮); 知 saying right; 惟 three writings of one particle; 再 the 多方 counting (至于再，至于三); 戰 "to tremble" (the 爾雅 sense) as a possible reading of 龍戰; 驚 Mawangdui 敬 as "attentive", with 鄭玄's 警戒.
+* Photo sweep Hex33-Hex64 (ws/photos11, 2026-12-11). A script listed every sentence of the character and usage pages that says "Mawangdui/Xangai escreve/tem X" with a link to a line of Hex33-64: 726 statements on 272 line-manuscript pairs (167 Mawangdui, 105 Shanghai, of which 29 are about lines lost in Shanghai). Instead of checking them one by one, every Mawangdui column of these hexagrams was read whole on the 2009 museum photo against our `mw` (columns 3, 9-10, 13-14, 24-26, 29-33, 35-42, 51-65, 71-83, 86-93), zooming and comparing with Zhang's photo where a character was in doubt; the Shanghai strips 30-58 were read on the colour photos at 110-150 dpi (good enough to follow the text, not to judge fine strokes; the forms with usage pages and the ones of the photos8/9 rounds were not looked at again). **No value had to be changed.** Result per hexagram (✓ = our text is what the silk / strip shows):
+
+  | Hexagram | Mawangdui (columns) | Shanghai (strips) |
+  |---|---|---|
+  | 33 | ✓ 3上/下 (共之…勒, 爲掾, 畜僕妾, 好掾…不, 肥) | ✓ 30-31 |
+  | 34 | ✓ 33上/下 | — |
+  | 35 | ✓ 71-72 (𨲎, 浚, 眾允, 炙鼠, 矢得, 唯用伐) | — |
+  | 36 | ✓ 51-52 (L6 後人于地: 人) | — |
+  | 37 | ✓ 91 | — |
+  | 38 | ✓ 75-76, except L3 (see below) | ✓ 32-34 (L4-L6 clear: 交孚, 宗, 可咎, 載, 遇雨則吉) |
+  | 39 | ✓ 24 (輿, 僕, ⿰亻匈) | fits 35-36 (譽, 碩, 非今之古; 反 not legible) |
+  | 40 | ✓ 39-40 | fits 37 |
+  | 41 | ✓ 13-14 (L5 回 in the lost top of 14上) | — |
+  | 42 | ✓ 92-93 | — |
+  | 43 | ✓ 57-58 (前止, 夢夜, 如濡, 桒羊, ⿱勒灬, 冬) | fits 38-39 (中又凶, 夬＝中行 clear) |
+  | 44 | ✓ 9 (label 五五 of L5 as in our value; 賓 fits, worn; L3 脤 only its top strokes) | fits 40-41 (金 clear) |
+  | 45 | ✓ 59-60 | fits 42 |
+  | 46 | ✓ 55, except L4 (see below) | — |
+  | 47 | ✓ 62-63 (L4 車 lost, 閵 partial) | ✓ 43 (祭祀, 征吉) |
+  | 48 | ✓ 29-30, except 先 (see below) | fits 44-46 |
+  | 49 | not readable (64上 torn, 64下 lost, as photos8/9) | fits 47 |
+  | 50 | ✓ 80-81 (L4-L5 lost, as photos8) | — |
+  | 51 | ✓ 31-32 | — |
+  | 52 | ✓ 10 (北 worn, fits) | fits 48-49 |
+  | 53 | ✓ 86-87 (L3 陸 partial) | fits 50 |
+  | 54 | ✓ 37-38 | — |
+  | 55 | ✓ 41-42 | fits 51-52 |
+  | 56 | ✓ 73-74, L3 lost, L4 see below | fits 53 |
+  | 57 | ✓ 82-83 | — |
+  | 58 | ✓ 56 | — |
+  | 59 | ✓ 90, except 丘 (see below) | fits 54-55 |
+  | 60 | ✓ 25 | — |
+  | 61 | ✓ 88-89, except L2 (see below) | — |
+  | 62 | ✓ 35-36, except 省 (see below) | fits 56 |
+  | 63 | ✓ 26 (L3: only the left halves of 宗 伐 鬼, fit) | fits 57 |
+  | 64 | ✓ 77-78, except 鬼 (see below) | fits 58 |
+
+    * **Characters that Jicheng prints as legible (unbracketed) but that are not on our two photos** (the place is a hole or bare canvas on the museum photo and blank on Zhang's): Hex46L4 芳于…山吉 (top of 55下, bare down to 无咎六五); Hex38L3 且埶无初有 (top of 75下); Hex64L4 鬼 (top of 77下: the text starts with 方三年); Hex59L4 丘 (90下: a hole, on Zhang's only a dot, then half of 如); Hex61L2 之…好爵吾 (88上 ends after 和, the top of 88下 is lost except a scrap with 羸); Hex62L6 省 (36下: 凶是謂茲, then a hole). Jicheng's notes on Hex56 say it joined into the text fragments from the 帛書帛畫殘片 and from the backing sheets (襯頁) of the silk, so these readings probably come from such fragments, which our photos do not show. Kept as they are (we follow Jicheng where the photo shows nothing); to see if the fragments can be found (the 殘片 plates of [[Jicheng I]]?).
+    * **Hex48 先〈无〉** (29上): Jicheng prints 先 and marks it as a mistake for 无 (無喪無得). On the museum photo the character looks much like the 无 two places below, with perhaps a small tick on top (先's top). Unclear; kept 先.
+    * **The scrap of Hex56L4** (top of 73下, right above 乚不快; on both photos): a narrow separate piece with two characters, the first with a stacked left part (like 壴) and three slanting strokes on the right (彭), the second with two horizontals and two legs, the right one sweeping (夫, or the silk's 无, which looks like 夫 with a hook). 彭无 is exactly Hex14L4 (匪其彭，无咎; our mw 九四…彭无咎), and in 70下 the place of that line after 九四 is a hole on the museum photo. Our suggestion: the scrap belongs to Hex14L4 and was mounted in the wrong place when the silk was remounted; Jicheng's 斧，我心 of Hex56L4 is then not on our photos. Nothing changed.
+    * Tool fixes found during the sweep: the column map (`mwhn_cols.json`) sent a strip onto the neighbouring column at the bottom of 59-64上 (the columns bend), 63下, 36下, 56下, 74上 and 78上; all fixed with knots (see the tools README). Not fixed (outside Hex33-64, for the Hex01-32 sweep): 19上/20上 and 27下/28下 converge at the bottom in the same way.
