@@ -17,6 +17,7 @@ title: Hex02L6 - contexto
 
 ## Ecos
 * [[Zuozhuan]], 昭公 29 (513 AEC): 坤之剝曰「龍戰于野」, citada com as linhas de 乾 (ver [[Hex01L1 - contexto]]).
+* [[Shijing]], 卷耳: 我馬玄黃 (ver acima); nas tiras de Chu de [[Anda I]] (tira 6), igual: 陟皮（彼）高阬（岡），我馬玄黃.
 
 ## Nos comentários de Mawangdui
 

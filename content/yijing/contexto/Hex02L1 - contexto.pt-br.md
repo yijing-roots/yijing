@@ -11,6 +11,7 @@ title: Hex02L1 - contexto
     * 九月肅霜……二之日鑿冰沖沖，三之日納于凌陰 ([[Shijing]], 國風 七月): "no nono mês, a geada"; no segundo mês (do calendário de 豳), "corta-se o gelo, tchong-tchong", no terceiro "leva-se à casa do gelo". A canção do ano do camponês.
 
 ## Ecos
+* [[Shijing]], 葛屨: 糾糾葛屨，可以履霜 (ver acima); nas tiras de Chu de [[Anda I]] (tira 100), 可㠯（以）[舟止頁]（履）霜, com a forma de Chu de 履 (ver [[Citações antigas do Zhouyi]]).
 * [[Huainanzi]], 齊俗訓: cita a linha (易曰): 聖人之見終始微言, "o sábio vê o começo e o fim nas palavras pequenas".
 * [[Yantielun]], 卷9: cita a linha: a geada do outono anuncia o tempo dos castigos.
 * [[Lunheng]], 42: 履霜以知堅冰必至，天之道也: o 履霜 como sinal (以知, "por isso se sabe") de que o 堅冰 virá, e isso é "o caminho do céu" (天之道) (sem dizer que é do Yi).
