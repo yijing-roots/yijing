@@ -2469,3 +2469,18 @@ b: {獨行踽踽，豈無他人 @詩 國風 杕杜}: "ando só, sem companhia: s
 ## 碩
 a: {既庭且碩，曾孫是若 @詩 小雅 大田}: "(o grão) direito e cheio: o bisneto está contente"; {念彼碩人 @詩 小雅 白華}: "penso naquela pessoa grande (bela)".
 b: {碩人其頎，衣錦褧衣 @詩 國風 碩人}: "a bela é alta, vestida de brocado com uma capa por cima"; {碩鼠碩鼠，無食我黍 @詩 國風 碩鼠}: "rato grande, rato grande, não comas o meu milhete"; {謂其畜之碩大蕃滋也 @左 桓公 6}: "(nas preces se diz 'grandes e gordos') para dizer que os animais crescem grandes e se multiplicam".
+
+## 翰
+a: {匪鶉匪鳶，翰飛戾天 @詩 小雅 四月}: "não sou a codorniz nem o falcão, que voam alto até o céu"; {維申及甫，維周之翰 @詩 大雅 崧高}: "申 e 甫 são os pilares de Zhou"; {王旅嘽嘽，如飛如翰 @詩 大雅 常武}: "o exército do rei avança em massa, como quem voa, como quem voa alto".
+c: {雞曰翰音 @禮 曲禮下}: no sacrifício do templo, "o galo se chama 翰音" (a voz que voa alto).
+
+## 頻
+a: {池之竭矣，不云自頻 @詩 大雅 召旻}: "o lago secou: não é pela margem (que começou)?" (頻 = 瀕, a beira); {於乎有哀，國步斯頻 @詩 大雅 桑柔}: "ai, que tristeza: o passo do país está tão apertado (ou: à beira do fim)".
+c: {己頻戚曰：惡用是鶃鶃者為哉 @孟 滕文公下}: "ele franziu o rosto e disse: 'para que serve esse que grasna?'" (o ganso dado ao irmão).
+
+## 眈
+* Não aparece nos textos transmitidos que temos, fora do Zhouyi e dos seus comentários.
+
+## 蔑
+a: {喪亂蔑資，曾莫惠我師 @詩 大雅 板}: "na morte e na desordem, não há recursos, ninguém ajuda o nosso povo".
+b: {若重問以召之，臣出晉君，君納重耳，蔑不濟矣 @左 僖公 10}: "se o chamardes com ricos presentes, eu expulso o senhor de 晉, vós instalais 重耳: não há o que não se consiga"; {狄，豺狼之德也，鄭未失周典，王而蔑之 @國 周語中}: "os 狄 têm a natureza dos chacais e lobos; 鄭 não perdeu as leis de Zhou, e o rei o despreza".

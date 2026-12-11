@@ -534,3 +534,7 @@
 閑: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [], zt: {jinwen: [['1584_4_0', 'Zhou do Oeste médio, c. 950-850 AEC']], hanjian: [['310_7_0', '張家山, túmulo de c. 186 AEC']]}}
 獨: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0, 1], zt: {qinjian: [['295_5_0', '睡虎地, túmulo de c. 217 AEC']]}}
 碩: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [], qinwenzi: [], zt: {jinwen: [['1251_2_0', 'Zhou do Oeste médio, c. 950-850 AEC']]}}
+翰: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+頻: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {瀕: {jiaguwen: [], jinwen: [0, 1, 2], chuwenzi: [], qinwenzi: []}}}
+眈: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+蔑: {jiaguwen: [0, 3], jinwen: [0, 7, 15], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['261_6_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['444_4_0', 商]], chujian: [['369_9_0', '郭店, túmulo de c. 300 AEC']]}}
