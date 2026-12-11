@@ -133,7 +133,8 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
 ## Mawangdui: the Hunan Museum photos (srcmat/web-found/mawangdui-hnmuseum)
 - `mwhn.py COL 上|下 [N] [--wide K] [--out F] [--sheet S]`: the column from the museum's 2009
   colour photo (4080×5440, ~100-130 px a character), straightened, with a rough numbered glyph
-  sheet; with N, glyph N of the sheet. Column map: `mwhn_cols.json`, `{"37u": [page, x at
+  sheet; with N, glyph N of the sheet. Without --out/--sheet the files (hn_*.png) are written to
+  srcmat/.tmp (before 2026-12-10 they went to the current folder, often the repository root). Column map: `mwhn_cols.json`, `{"37u": [page, x at
   mid-height, slope dx/dy]}` (page fractions of mawangdui-hi.pdf; a 4th item "no text found"
   marks a half-column with no ink on Zhang's photo, its x interpolated). Rebuilt 2026-12-10: the
   old map (from the printed labels, snapped to the darkest nearby column) sent two keys to one
@@ -144,7 +145,8 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
   upper half leaves its lower half empty, and characters of known lines (the usage-page crops,
   e.g. Hex45L3 䦈 in 59下, Hex07L3 in 50上, Hex36L1 in 51上, Hex21L5 in 79下) sit in the right
   column (`mwcols/build.py` holds the numbering; `mwcols/hexcheck.py` checks every -mw crop
-  against the hexagram order). The printed labels under the columns are not reliable for this:
+  against the hexagram order; known spot: at the bottom of 63上/64上 the two keys converge, the 64上 strip
+  shows 63上's 于貳掾). The printed labels under the columns are not reliable for this:
   on several pages they are shifted by up to one column. Still confirm a crop by its text.
 - `mwhn.py --side FILE X Y R`: the museum photo around X,Y beside the same region of
   mawangdui-hi.pdf warped onto it (they line up to a few px): the quickest way to find and count.

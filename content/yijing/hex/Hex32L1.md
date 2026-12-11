@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       初六：浚恆，貞凶，无攸利。
     mw: 初六[[夐-mw]]恆貞凶无攸利乚
-    sh: 初六㪫[[𠄨-sh]]貞凶亡卣[[𥝢-sh]]
+    sh: 初六[[㪫-sh]][[𠄨-sh]]貞凶亡卣[[𥝢-sh]]
 variants:
   - s: jd
     e: "鄭"
