@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       上六：井收勿幕，有孚元吉。
     mw: 尚六丼收勿幕有復元吉
-    sh: 上六汬朻勿寞又孚元吉[[sh-outer-red]]
+    sh: 上六汬[[朻-sh]]勿寞又孚元吉[[sh-outer-red]]
     xp: 上六井收勿幕…
 variants:
   - s: jd
