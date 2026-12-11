@@ -2566,3 +2566,18 @@ b: {擊鼓其鏜，踴躍用兵 @詩 國風 擊鼓}: "batem os tambores, tang; p
 ## 亢
 b: {背惠食言，以亢其讎 @左 僖公 28}: "virar as costas a um favor, comer a palavra, para se erguer contra (亢) o seu inimigo".
 c: {仲夏之月：日在東井，昏亢中 @呂 卷五}: "no mês do meio do verão, o sol está em 東井, e ao anoitecer (a mansão) 亢 está no meio do céu" (亢, a constelação do [[Erya]]).
+
+## 括
+a: {匪飢匪渴，德音來括 @詩 小雅 車舝}: "não é fome, não é sede: a boa fama vem nos unir (括)" (括 "juntar, reunir").
+c: {故《易》曰：「括囊，無咎無譽。」腐儒之謂也 @荀 非相篇}: "por isso o Yi diz: 'amarrar o saco, sem culpa e sem louvor': fala do letrado estragado" (que não fala; a frase do [[Hex02L4]]).
+
+## 裳
+a: {載衣之裳，載弄之璋 @詩 小雅 斯干}: "(nascendo um menino) vestem-no com a saia (裳), dão-lhe para brincar um 璋 (uma placa de jade)"; {王麻冕黼裳，由賓階隮 @書 顧命}: "o rei, com o chapéu de cânhamo e a saia bordada (黼裳), subiu pela escada dos hóspedes".
+b: {淇水湯湯，漸車帷裳 @詩 國風 氓}: "o rio 淇 corre largo e molha as cortinas (帷裳) do carro"; {子有衣裳，弗曳弗婁 @詩 國風 山有樞}: "tens roupa de cima e de baixo (衣裳), e não as vestes nem as arrastas".
+
+## 桓
+a: {桓桓武王，保有厥士 @詩 周頌 桓}: "imponente (桓桓), o rei 武 guardou os seus homens".
+b: {季桓子穿井，獲如土缶，其中有羊焉 @國 魯語下}: "季桓子 cavou um poço e achou uma coisa como um jarro de barro, e dentro havia um carneiro" (桓, aqui, parte de um nome; o mais comum nos textos: 桓公, 桓子).
+
+## 漣
+b: {坎坎伐檀兮，寘之河之干兮，河水清且漣猗 @詩 國風 伐檀}: "tóc, tóc (坎坎), cortam o sândalo, deixam-no na margem; a água do rio é clara, com ondinhas (漣)"; {不見復關，泣涕漣漣 @詩 國風 氓}: "não vejo 復關 (o lugar do amado), e choro, as lágrimas correndo (漣漣)" (no mesmo poema: 爾卜爾筮，體無咎言, "consultaste a carapaça e a milfolhas, e a figura não disse culpa").
