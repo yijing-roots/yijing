@@ -3316,3 +3316,34 @@ c: {時日曷喪？予及汝皆亡 @書 湯誓}: o povo de 夏 contra o rei 桀:
 a: {天位殷適，使不挾四方 @詩 大雅 大明}: "o trono do céu era do herdeiro de 殷, mas (o céu) fez com que (使) não tivesse mais os quatro cantos".
 b: {維子之故，使我不能餐兮 @詩 國風 狡童}: "por tua causa, fazes com que (使) eu não consiga comer"; {使民以時 @論 學而}: "empregar (使) o povo no tempo certo (以時)".
 c: {使弈秋誨二人弈 @孟 告子上}: "se mandarem (使) 弈秋 ensinar o jogo de 弈 a dois alunos…".
+
+## 作
+a: {天作高山，大王荒之 @詩 周頌 天作}: "o céu fez (作) a alta montanha; o grande rei a desbravou"; {既伐于崇，作邑于豐 @詩 大雅 文王有聲}: "depois de atacar 崇, (o rei Wen) construiu (作) a cidade de 豐"; {之子于垣，百堵皆作 @詩 小雅 鴻鴈}: "esses homens erguem muros: cem paredes se levantam (作) juntas".
+b: {述而不作，信而好古 @論 述而}: "transmito e não crio (不作); confio no antigo e o amo".
+
+## 依
+a: {昔我往矣，楊柳依依 @詩 小雅 采薇}: "quando parti, os salgueiros pendiam (依依)" (encostados, balançando); {篤公劉，于京斯依 @詩 大雅 公劉}: "o firme 公劉 se estabeleceu (依) na capital"; {先知稼穡之艱難，乃逸，則知小人之依 @書 無逸}: "quem primeiro conhece o trabalho duro de plantar e colher, e só depois descansa, conhece aquilo em que a gente simples se apoia (依)".
+b: {我周之東遷，晉、鄭焉依 @左 隱公 6}: "quando o nosso Zhou mudou para o leste, foi em 晉 e 鄭 que se apoiou (依)" (o 疏 do 周易正義 cita estas palavras no [[Hex42L4]]); {依於仁，游於藝 @論 述而}: "apoiar-se (依) no 仁, passear nas artes".
+
+## 亦
+a: {日有食之，亦孔之醜 @詩 小雅 十月之交}: "o sol foi comido (eclipse): isso também (亦) é muito feio"; {人亦有言，靡哲不愚 @詩 大雅 抑}: "as pessoas também (亦) têm um ditado: não há sábio que não seja tolo (alguma vez)".
+b: {亦既見止，亦既覯止，我心則降 @詩 國風 草蟲}: "e (亦) quando já o vir, quando já o encontrar, o meu coração se acalmará"; {學而時習之，不亦說乎 @論 學而}: "aprender e praticar no tempo certo: não é (不亦) uma alegria?".
+
+## 意
+a: {終踰絕險，曾是不意 @詩 小雅 正月}: "no fim, passarás o desfiladeiro: não pensaste (不意) nisso?".
+b: {子絕四：毋意，毋必，毋固，毋我 @論 子罕}: "o Mestre estava livre de quatro coisas: não supunha (毋意), não tinha certezas fixas (毋必), não se agarrava, não tinha 'eu'".
+c: {欲正其心者，先誠其意 @禮 大學}: "quem quer endireitar o coração primeiro torna sincera a intenção (意)".
+
+## 時
+a: {京師之野，于時處處 @詩 大雅 公劉}: "no campo da capital, ali (于時, 'neste lugar') moraram" (時 = 是, "este"); {維師尚父，時維鷹揚 @詩 大雅 大明}: "o mestre 尚父, ele (時) era como uma águia que se eleva".
+b: {學而時習之 @論 學而}: "aprender e praticar no tempo certo (時)"; {使民以時 @論 學而}: "empregar o povo de acordo com as estações (以時)".
+c: {不違農時，穀不可勝食也 @孟 梁惠王上}: "não contrariar as estações da lavoura (農時): haverá mais grão do que se pode comer".
+
+## 雖
+a: {雖無好友，式燕且喜 @詩 小雅 車舝}: "ainda que (雖) não haja bons amigos, haverá banquete e alegria".
+b: {魴魚赬尾，王室如燬，雖則如燬，父母孔邇 @詩 國風 汝墳}: "o peixe tem a cauda vermelha; a casa do rei arde como fogo; ainda que (雖) arda como fogo, pai e mãe estão bem perto"; {言忠信，行篤敬，雖蠻貊之邦行矣 @論 衞靈公}: "palavras leais e fiéis, conduta firme e respeitosa: ainda que (雖) entre os bárbaros, assim se anda".
+
+## 吾
+* Não aparece nos textos de Zhou do Oeste que temos (o Shijing e o Shangshu).
+b: {吾十有五而志于學 @論 爲政}: "eu (吾), aos quinze anos, pus o coração no estudo"; {參乎！吾道一以貫之 @論 里仁}: "曾參! o meu (吾) caminho é atravessado por um só fio".
+c: {我知言，我善養吾浩然之氣 @孟 公孫丑上}: "eu (我) conheço as palavras; eu (我) cuido bem do meu (吾) sopro largo e imenso" (我 e 吾 na mesma frase, como no [[Hex61L2]]).
