@@ -3706,3 +3706,59 @@ b: {浴乎沂，風乎舞雩，詠而歸 @論 先進}: o sonho de 曾晳: "banha
 
 ## 半
 b: {食之，舍其半 @左 宣公 2}: 靈輒, faminto, recebe comida: "comeu, e deixou a metade (舍其半)" (para levar à mãe); {晉人無信，半涉而薄我 @左 僖公 33}: "os de 晉 não têm palavra: atacam-nos quando estamos no meio da travessia (半涉)".
+
+## 湯
+a: {江漢湯湯，武夫洸洸 @詩 大雅 江漢}: "o Yangzi e o Han correm fortes (湯湯), os guerreiros são valentes"; {乃惟成湯，克以爾多方簡代夏作民主 @書 多方}: "foi 成湯 que, com as vossas muitas terras, substituiu os Xia e se tornou senhor do povo" (o nome do fundador de Shang).
+b: {淇水湯湯，漸車帷裳 @詩 國風 氓}: "o rio 淇 corre forte (湯湯), molha as cortinas do carro".
+c: {冬日則飲湯，夏日則飲水 @孟 告子上}: "nos dias de inverno bebe-se água quente (湯), nos dias de verão, água fria".
+
+## 端
+a: {則亦有熊羆之士、不二心之臣，保乂王家，用端命于上帝 @書 康王之誥}: "e havia guerreiros como ursos e ministros de um só coração, que protegeram a casa real" (o sentido de 端命 aqui é discutido: "o mandato reto"?).
+b: {先王之正時也，履端於始，舉正於中，歸餘於終 @左 文公 1}: sobre o calendário: "os reis antigos acertavam o tempo pondo a ponta (端) no começo, o meio no centro, e o resto no fim".
+
+## 藏
+a: {彤弓弨兮，受言藏之 @詩 小雅 彤弓}: "o arco vermelho, frouxo: recebido, guarda-se (藏)" (o arco dado pelo rei).
+b: {廩于籍東南，鍾而藏之，而時布之于農 @國 周語上}: "o celeiro fica a sudeste do campo do rei: junta-se o grão e guarda-se (藏), e no tempo certo distribui-se aos lavradores".
+
+## 皮
+a: {獻其貔皮，赤豹黃羆 @詩 大雅 韓奕}: o senhor de 韓 "oferece as peles (皮) de leopardo-貔, de leopardos vermelhos e de ursos amarelos".
+b: {羔羊之皮，素絲五紽 @詩 國風 羔羊}: "a pele (皮) do cordeiro, com cinco laços de seda branca"; {因魏莊子納虎豹之皮 @左 襄公 4}: "por meio de 魏莊子, entregou as peles (皮) de tigre e de leopardo" (presente).
+
+## 嫁
+a: {摯仲氏任，自彼殷商，來嫁于周 @詩 大雅 大明}: "a segunda filha da casa de 摯, 任, veio de Shang casar-se (嫁) em 周" (a mãe do rei Wen).
+b: {及卒，顆嫁之 @左 宣公 15}: "quando (o pai) morreu, 顆 casou-a (嫁)" (a concubina do pai, em vez de enterrá-la com ele).
+
+## 啓
+b: {大啓爾宇，爲周室輔 @詩 魯頌 閟宮}: ao senhor de 魯: "abri (啓) largamente o vosso território, sede o apoio da casa de 周"; {王與大夫盡弁，以啓金縢之書 @書 金縢}: "o rei e os grandes oficiais, todos com o chapéu de cerimônia, abriram (啓) o cofre atado com metal".
+* Nos textos que temos, a mesma palavra também é escrita 啟.
+
+## 强
+c: {天下之人皆相愛，强不執弱，衆不劫寡 @墨 兼愛中}: "se todos sob o céu se amassem, o forte (强) não prenderia o fraco, os muitos não roubariam os poucos".
+* Os textos que temos escrevem a palavra mais vezes 強 (nas edições do Wikisource, 強 aparece já no Zuozhuan e no Guoyu).
+
+## 囚
+a: {我惟時其教告之，我惟時其戰要囚之，至于再，至于三 @書 多方}: o rei aos senhores das terras: "eu vos instruí e avisei; eu vos combati e prendi (要囚); duas vezes, três vezes".
+b: {射公子穀臣，囚之，以二者還 @左 宣公 12}: "acertou com a flecha o príncipe 穀臣, prendeu-o (囚之), e voltou com os dois".
+
+## 諭
+b: {寡君之疾久矣，上下神祇無不遍諭，而無除 @國 晉語八}: "a doença do nosso senhor é antiga; não há espírito do alto ou de baixo a quem não tenhamos falado (遍諭), e não se curou".
+c: {禮者，外飾之所以諭内也 @韓 解老}: "os ritos são o enfeite de fora, com que se faz entender (諭) o de dentro".
+
+## 蓄
+b: {我有旨蓄，亦以御冬 @詩 國風 谷風}: "eu tenho boas reservas (旨蓄, as verduras guardadas), para passar o inverno"; {予所蓄租，予口卒瘏 @詩 國風 鴟鴞}: a ave que faz o ninho: "o que eu juntei (蓄) de palha, até a minha boca ficou doente".
+
+## 梯
+c: {凡待煙、衝、雲梯、臨之法，必廣城以禦之 @墨 雜守}: "para enfrentar a fumaça, os aríetes, as escadas de assalto (雲梯) e as torres, é preciso alargar a muralha para defendê-la".
+
+## 壺
+a: {顯父餞之，清酒百壺 @詩 大雅 韓奕}: "顯父 lhe ofereceu o banquete de despedida: vinho claro, cem jarros (壺)".
+b: {七月食瓜，八月斷壺 @詩 國風 七月}: "no sétimo mês comemos melões, no oitavo cortamos as cabaças (壺)"; {昔趙衰以壺飧從徑，餒而弗食 @左 僖公 25}: "趙衰 seguia (o príncipe) pelo atalho levando um jarro (壺) de comida; tinha fome e não a comeu".
+
+## 狗
+b: {國人逐瘈狗 @左 襄公 17}: "o povo da capital perseguiu um cão (狗) raivoso".
+
+## 戾
+a: {匪鶉匪鳶，翰飛戾天 @詩 小雅 四月}: "não sou a águia nem o milhafre, que voam alto e chegam (戾) ao céu"; {我客戾止，亦有斯容 @詩 周頌 振鷺}: "o nosso hóspede chegou (戾止), e tem a mesma bela figura"; {昊天不惠，降此大戾 @詩 小雅 節南山}: "o vasto Céu não é bondoso, manda esta grande desgraça (大戾)".
+
+## 舉
+a: {人亦有言：德輶如毛，民鮮克舉之 @詩 大雅 烝民}: "diz o povo: a virtude é leve como uma pena, e poucos conseguem erguê-la (舉)"; {既備乃奏，簫管備舉 @詩 周頌 有瞽}: "tudo pronto, toca-se: as flautas são todas erguidas (舉)".
