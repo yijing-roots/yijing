@@ -1,7 +1,7 @@
 ---
 title: 𧲲 por 狐 (manuscrito de Mawangdui)
 ---
-No [[Hex40L2]], onde o texto recebido tem 田獲三狐 ("na caçada, pegar três raposas"), o Manuscrito de Mawangdui escreve a raposa com 豸 à esquerda, em vez de 犭:
+No [[Hex40L2]], onde o texto recebido tem 田獲三狐 (田, "caçar"; 獲, "pegar"; 狐, "raposa"), o Manuscrito de Mawangdui escreve a raposa com 豸 à esquerda, em vez de 犭:
 
 ![Foto do Museu de Hunan](/chinese/pict/𧲲-mw-hn.png)
 

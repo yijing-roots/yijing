@@ -47,4 +47,4 @@ Segundo o [[Shangbo Jishi III]], p.46 do livro (p.50 do PDF): os organizadores r
 
 ## Interpretações
 * (Editores) 富, "riqueza": bens (貝) que enchem (畐).
-* *(Interpretação nossa, a verificar)* Em vez da casa com o jarro cheio (富), o manuscrito põe o dinheiro ao lado do jarro: a riqueza que se conta, não a que se guarda em casa. A linha fala de "não ser rico" e mesmo assim ter os vizinhos: talvez a oposição seja entre a riqueza contada e o que se tem com os outros.
+* *(Interpretação nossa, a verificar)* Em vez da casa com o jarro cheio (富), o manuscrito põe o dinheiro ao lado do jarro: a riqueza que se conta, não a que se guarda em casa. A linha põe 不富 junto de 以其鄰 (鄰, "o vizinho"): talvez a oposição seja entre a riqueza contada e o que se tem com os outros.

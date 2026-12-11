@@ -45,7 +45,7 @@ onde o texto recebido tem 中 em 窒惕中吉 (e o Manuscrito de Xangai também 
   * O [[Jicheng III]] concorda com a hipótese 充: no manuscrito 《明君》 de Mawangdui, 充 aparece na forma normal na linha 417 e, na linha 415, numa forma corrompida igual a este caractere (as duas na expressão 實邦充軍). Nota ainda que essa forma de "哀" no Zhouyi de Mawangdui costuma ser uma forma corrompida de 克, e nos textos depois do 《老子》甲本, de 哀.
   * Na mesma nota: 洫 (aqui por 窒) seria 溢, como em outros textos Han.
 
-* O mesmo 哀 aparece no [[Hex14L3]], 小人弗哀, onde o texto recebido tem 小人弗克 ("o homem pequeno não consegue"). Ali o [[Jicheng III]] \[p.35 do PDF] transcreve 哀〈克〉 — "哀, erro por 克" —, ou seja, nesse ponto o próprio Jicheng lê 克, como Shaughnessy e biroco leem no [[Hex06]].
+* O mesmo 哀 aparece no [[Hex14L3]], 小人弗哀, onde o texto recebido tem 小人弗克 (小人, "o homem pequeno"; 弗, "não"; 克, "conseguir"). Ali o [[Jicheng III]] \[p.35 do PDF] transcreve 哀〈克〉 — "哀, erro por 克" —, ou seja, nesse ponto o próprio Jicheng lê 克, como Shaughnessy e biroco leem no [[Hex06]].
 * E de novo no [[Hex24L6]], 至十年弗哀正, onde o texto recebido tem 至于十年不克征; [[Jicheng III]] \[p.30 do PDF] transcreve outra vez 哀〈克〉.
 
 * Na foto colorida do [[Jicheng I]] (acima; observação nossa, 2026-12-10): a cor separa bem a tinta da seda, mas a foto é muito comprimida, e o interior de 衣 é uma mancha escura de poucos pixels: não se vê se o traço vertical de 中 atravessa a caixa (衷) ou se ali há só uma caixa (哀). Nas duas fotos, um traço fino e escuro desce do meio do caractere até abaixo dele; pode ser a ponta do traço vertical de 中 (o que favoreceria 衷) ou uma dobra da seda: não sabemos dizer. A dúvida continua.

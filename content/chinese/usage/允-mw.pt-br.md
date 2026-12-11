@@ -57,4 +57,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ## Interpretações
 * (Jicheng e a maioria) 允 = 由 pelo som: "a alegria vinda de [si]", ou 猶豫 "hesitação".
 * (張政烺) 允 é erro por 宂: 宂豫 = "hesitante, indeciso".
-* *(Interpretação nossa, a verificar)* 允, lido como está, significa "consentir, sincero, de fato"; 允餘 seria "a alegria/abundância verdadeira", o que combina com 大有得 ("grande ganho") logo em seguida.
+* *(Interpretação nossa, a verificar)* 允, lido como está, significa "consentir, sincero, de fato"; 允餘 seria "a alegria/abundância verdadeira", o que combina com 大有得 (得, "ganhar") logo em seguida.

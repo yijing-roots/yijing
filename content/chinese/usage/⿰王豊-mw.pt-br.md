@@ -1,7 +1,7 @@
 ---
 title: ⿰王豊 por 胏 (manuscrito de Mawangdui)
 ---
-No [[Hex21L4]], onde o texto recebido tem 噬乾胏 ("morder a carne seca com osso"), o Manuscrito de Mawangdui escreve 筮乾 seguido de um caractere formado por 王 (玉, jade) à esquerda e 豊 (vaso de oferenda) à direita:
+No [[Hex21L4]], onde o texto recebido tem 噬乾胏 (噬, "morder"; 乾, "seco"; 胏, "carne com osso"), o Manuscrito de Mawangdui escreve 筮乾 seguido de um caractere formado por 王 (玉, jade) à esquerda e 豊 (vaso de oferenda) à direita:
 
 ![Foto do Museu de Hunan](/chinese/pict/⿰王豊-mw-hn.png)
 

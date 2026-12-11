@@ -9,7 +9,7 @@ W, Y = '[[Wang Xiaodun]]', '[[Ye Shuxian]]'  # W: printed page = OCR file page +
 CN = {
 'Tree': [
 f'{A} (pp. 27-30): o 說文 chama o 扶桑 de "árvore divina, de onde sai o sol"; nos ossos oraculares, 桑 (amoreira) é desenhado como uma árvore com muitas bocas entre os galhos, imagem boa para a árvore em que pousam muitos sóis. No estandarte funerário do túmulo 1 de Mawangdui (início dos Han), nove sóis estão nos galhos de uma árvore de tronco torcido, como a amoreira; o do alto tem um pássaro negro.',
-f'{A} (pp. 41-42): os descendentes dos Shang, no Estado de 宋, faziam as oferendas no 桑林, o "bosque de amoreiras"; foi ali que 湯, o fundador dos Shang, se ofereceu em sacrifício para acabar com uma grande seca, e a chuva veio (o 墨子 e o 呂氏春秋 contam a história; não conferido). Allan lê o 桑林 como o altar do sol dos Shang.',
+f'{A} (pp. 41-42): os descendentes dos Shang, no Estado de 宋, faziam as oferendas no 桑林, o "bosque de amoreiras"; foi ali que 湯, o fundador dos Shang, se ofereceu em sacrifício para acabar com uma grande seca, e a chuva veio (conferido no Wikisource: o 呂氏春秋, 季秋紀, 順民, conta que 湯 「以身禱於桑林」, cortou o cabelo, se ofereceu como vítima, e 「雨乃大至」; o 墨子, 兼愛下, traz a prece de 湯 na seca, oferecendo-se como vítima, mas sem nomear o 桑林; o 墨子, 明鬼下, diz 「宋之有桑林」, um dos lugares onde homens e mulheres se reuniam). Allan lê o 桑林 como o altar do sol dos Shang.',
 f'{AW} (p. 56 e cap. 4): 孟子 compara a natureza humana às árvores do monte 牛山, que eram belas antes de os machados as cortarem e o gado as pastar (告子上: "牛山之木嘗美矣"; conferido).',
 
 f'{W} (p. 542): o sol mora numa árvore: 扶桑 a leste, 若木 a oeste; a árvore de bronze de 三星堆 (3,84 m) seria uma dessas árvores dos sóis (p. 543).',
@@ -23,7 +23,7 @@ f'{E} (PDF p.378): a amoreira oca 扶桑, no leste, onde o sol nasce, era ao mes
 'Child': [
 f'{WY} (p. 71): as tradições ligam o nome de clã ao modo da concepção: a mãe de 禹 engoliu uma semente de 薏苡, a de 契 (Shang, clã 子) um ovo de andorinha, a de 棄 (Zhou, clã 姬) pisou a pegada do grande homem.',
 
-f'{W} (p. 728): os mitos de concepção (感生: a mulher concebe ao pisar uma pegada, ao engolir algo, ou ao encontrar um ser estranho) vêm dos ritos de 高禖, o sacrifício para ter filhos no dia em que chegam as andorinhas (玄鳥至之日, no meio da primavera). Ele cita o 呂氏春秋 (仲春紀) e o 禮記 (月令) com o comentário de 鄭玄: diante do 高禖, dava-se arco e flechas à mulher que o rei visitara, "sinal de pedir um filho homem" (求男之祥) (citações dele, não conferidas: os dois livros não estão em srcmat).',
+f'{W} (p. 728): os mitos de concepção (感生: a mulher concebe ao pisar uma pegada, ao engolir algo, ou ao encontrar um ser estranho) vêm dos ritos de 高禖, o sacrifício para ter filhos no dia em que chegam as andorinhas (玄鳥至之日, no meio da primavera). Ele cita o 呂氏春秋 (仲春紀) e o 禮記 (月令) com o comentário de 鄭玄: diante do 高禖, dava-se arco e flechas à mulher que o rei visitara, "sinal de pedir um filho homem" (求男之祥) (o 月令 conferido no 禮記 do Wikisource: 「玄鳥至。至之日，以大牢祠于高禖…授以弓矢于高禖之前」; o 仲春紀 do 呂氏春秋 falta na nossa cópia, ; a nota de 鄭玄, conferida no 禮記正義 do Wikisource: 「帶以弓韣，授以弓矢，求男之祥也」, e as mulheres são as do rei 「今有娠者」, "que agora estão grávidas").',
 f'{G} e o Shijing (生民): a mãe dos Zhou, 姜嫄, concebeu ao pisar na pegada do deus; o Shijing (玄鳥) diz que o céu mandou o pássaro negro descer e gerar os Shang ("天命玄鳥，降而生商"). Granet: para conceber, a mulher podia engolir um ovo, pisar numa pegada, receber uma flor ou uma semente.',
           f'{E} (PDF p.76): no Shijing (斯干), o adivinho interpreta o sonho: ursos são sinal de filho homem, serpentes de filha ("維熊維羆，男子之祥。維虺維蛇，女子之祥").'],
 'Cauldron': [
@@ -48,8 +48,8 @@ f'Shijing (玄鳥): "天命玄鳥，降而生商", o pássaro negro, enviado pel
 'Arrow': [
 f'{W1} (p. 295): 族, "clã", é uma flecha sob a bandeira (veja [[Flag]]).',
 
-f'{W} (p. 728), citando o 禮記 (月令) e 鄭玄: no rito de 高禖, a mulher recebia arco e flechas (授以弓矢), "sinal de pedir um filho homem" (não conferido).',
-f'{E} (PDF p.57): arco e flechas anunciam o nascimento de um menino; no terceiro dia, atiravam-se flechas de artemísia com um arco de amoreira, para afastar os maus espíritos (o 禮記 conta o costume; não conferido, o 禮記 não está em srcmat).',
+f'{W} (p. 728), citando o 禮記 (月令) e 鄭玄: no rito de 高禖, a mulher recebia arco e flechas (授以弓矢), "sinal de pedir um filho homem". O 月令 (仲春) diz: 「是月也，玄鳥至。至之日，以大牢祠于高禖…帶以弓韣，授以弓矢于高禖之前」 (conferido no 禮記 do Wikisource; a nota de 鄭玄, conferida no 禮記正義 do Wikisource, diz 「帶以弓韣，授以弓矢，求男之祥也」, e explica que as mulheres eram as do rei 「今有娠者」, "que agora estão grávidas").',
+f'{E} (PDF p.57): arco e flechas anunciam o nascimento de um menino; no terceiro dia, atiravam-se flechas de artemísia com um arco de amoreira, para afastar os maus espíritos (o 禮記 conta o costume: no 內則, três dias depois do nascimento do filho do senhor, 「射人以桑弧蓬矢六，射天地四方」, "o arqueiro, com arco de amoreira e flechas de artemísia, atira seis vezes: ao céu, à terra e às quatro direções"; também no 射義: 「故男子生，桑弧蓬矢六，以射天地四方」. Conferido no Wikisource. O 禮記 não fala em afastar os maus espíritos: isso é de Eberhard).',
           f'{E} (PDF p.24): partir uma flecha ao meio selava um acordo.'],
 'Broom': [f'{R} (p. 142): o Shijing (東山) liga a imagem da garça à da mulher que suspira em casa e varre: "鸛鳴于垤，婦歎于室". Rutt usa este poema para mostrar como as imagens do Zhouyi funcionam como as do Shijing.',
           f'{E} (PDF p.61): a deusa 掃晴娘, "a moça que varre (as nuvens)", traz o tempo bom (costume tardio).'],
@@ -68,12 +68,12 @@ f'Shijing (無羊): o pastor sonha com peixes, e o adivinho interpreta: "衆維�
           f'{G}: as cerimônias do templo dos ancestrais mostram as relações da sociedade; é sob o olhar dos ancestrais que se fazem os casamentos e se obtêm filhos.'],
 'Jade': [f'{R} (p. 294): o 含章 do [[Hex02]] seria "segurar o bastão de jade (璋) diante da boca", a etiqueta da audiência com o soberano; no [[Hex42]] (告公用圭), o bastão se chama 圭.',
          f'{E} (PDF p.191): punha-se uma peça de jade na boca do morto, para impedir a decomposição.'],
-'Basket': [f'{R} (p. 349, [[Hex54]]): na última linha, "a mulher carrega o cesto, e não há fruto; o homem fere o carneiro, e não há sangue" (女承筐无實，士刲羊无血): o rito do casamento que falha.'],
+'Basket': [f'{R} (p. 349, [[Hex54]]): na última linha (女承筐无實，士刲羊无血), o cesto (筐) sem 實 e o carneiro (羊) sem sangue (血): o rito do casamento que falha.'],
 'Knife': [f'{R} (p. 344, [[Hex52]]): o Shijing (信南山) descreve o sacrifício: "執其鸞刀，以啟其毛，取其血膋", "segura a faca de guizos, abre o pelo, tira o sangue e a gordura"; as linhas do [[Hex52]] sobem pelo corpo, do pé à cabeça, talvez o corte da vítima.'],
 'Ox': [f'{K} (p. 51): metade dos ossos oraculares dos Shang são omoplatas de boi.',
        f'{R} (p. 331, [[Hex38]]): o 牛 do "boi puxado" (其牛掣) pode ser a mansão lunar 牛 (牽牛, "o homem que puxa o boi").',
        f'{E} (PDF p.279): o boi puxa o arado e simboliza a primavera, quando começava a lavra ritual.'],
-'Wheat': [f'{R} (p. 328): o Shijing (碩鼠: "碩鼠碩鼠，食我黍", "rato grande, rato grande, não coma o nosso milhete") e o rato do [[Hex35]].',
+'Wheat': [f'{R} (p. 328): o Shijing (碩鼠: "碩鼠碩鼠，無食我黍", "rato grande, rato grande, não coma o nosso milhete") e o rato do [[Hex35]].',
           f'{E} (PDF p.397): o trigo corresponde à madeira, à primavera, ao verde e ao carneiro (teoria das correspondências, mais tardia).'],
 'Eye': [f'{K} (p. 74): o 山海經 descreve 燭陰, o deus do monte 鍾: quando abre os olhos é dia, quando os fecha é noite.',
         f'{R} (p. 186): no 左傳 (成公 16), um adivinho tira o [[Hex24]] e prevê que o rei inimigo será ferido no olho; o rei de 楚 foi atingido por uma flecha no olho em 鄢陵.'],
@@ -123,7 +123,7 @@ f'{G} e o Shijing (崧高: "維嶽降神，生甫及申"): "das montanhas sagrad
 'Sun': [
 f'{A} (pp. 17 e 27): os Shang se ligavam ao sol, ao fogo, aos pássaros, à luz e à vida, e os Xia, no mito, eram o seu inverso: a água, os dragões, a lua, a escuridão e a morte. Os dez sóis, que saíam um por dia da árvore 扶桑, seriam os ancestrais dos reis Shang, cujos nomes de culto usam os dez dias da semana de dez dias (甲, 乙…).',
 
-f'{W} (p. 542): os mitos do sol, registrados entre os Zhou do Leste e os Han, têm quatro temas: o sol se banha no 湯谷; mora numa árvore sagrada (扶桑 a leste, onde nasce; 若木 a oeste, onde se põe; um sol nos galhos de baixo, outro nos de cima); é filho de 羲和; e um herói abate os sóis a mais. Ele cita, entre as fontes, o 歸藏 (啓筮) através do comentário de 郭璞 (não conferido).',
+f'{W} (p. 542): os mitos do sol, registrados entre os Zhou do Leste e os Han, têm quatro temas: o sol se banha no 湯谷; mora numa árvore sagrada (扶桑 a leste, onde nasce; 若木 a oeste, onde se põe; um sol nos galhos de baixo, outro nos de cima); é filho de 羲和; e um herói abate os sóis a mais. Ele cita, entre as fontes, o 歸藏 (啓筮) através do comentário de 郭璞. Conferido: na nota de 郭璞 ao 山海經 (大荒南經, 卷15, no Wikisource), o 啓筮 diz 「空桑之蒼蒼，八極之既張，乃有夫羲和，是主日月，職出入，以為晦明」 e 「瞻彼上天，一明一晦，有夫羲和之子，出于湯谷」.',
 f'Shijing (東方之日): "東方之日兮，彼姝者子，在我室兮……履我即兮", "o sol no leste: a bela moça está no meu quarto… pisa nos meus passos (即)". {G} (XLI) o lê como um canto de encontro.',
         f'{E} (PDF p.352): segundo Granet, um mito solar está nos fragmentos do 歸藏: 羲和, mãe dos sóis, que sobe pela amoreira oca no vale do nascer do sol (veja [[Tree]]).',
         f'{R} (p. 316): a noiva de 齊 parte ao entardecer (齊子發夕), a hora do 昏 de 婚.'],
@@ -137,7 +137,7 @@ f'{Y} (cap. 2, § 5, "o encanto de amor e o tema da colheita"): os cantos do Shi
 f'{G} (I, 桃夭): "桃之夭夭，灼灼其華，之子于歸，宜其室家", "o pessegueiro em flor, brilhante: a moça vai se casar". As flores e as colheitas de plantas são temas das festas da primavera.'],
 'Chariot': [f'{G} (XXXVI, 有女同車): "a moça sobe no mesmo carro", o carro do noivo que vem buscá-la; {K} (p. 108): o carro de madeira era a arma mais temível da Idade do Bronze; o bronze servia sobretudo ao rito e à guerra, "os dois grandes assuntos do Estado" (左傳, 成公 13: "國之大事，在祀與戎"; conferido).'],
 'Water': [
-f'{BW} (PDF pp. 494 e 981): os xamãs dos Shang invocavam o rio, 河, como um deus: os grandes rios eram a fonte da chuva, e 河 era invocado com 社, o deus do solo, pelas colheitas; as oferendas eram afundadas no rio. Ela cita um osso oracular: "禾于河，尞三牢，沉三牛", "[pedir] a colheita ao Rio: queimar três bois do curral, afundar três bois" (inscrição não conferida por nós).',
+f'{BW} (PDF pp. 494 e 981): os xamãs dos Shang invocavam o rio, 河, como um deus: os grandes rios eram a fonte da chuva, e 河 era invocado com 社, o deus do solo, pelas colheitas; as oferendas eram afundadas no rio. Ela cita um osso oracular: "禾于河，尞三牢，沉三牛", "[pedir] a colheita ao Rio: queimar três bois do curral, afundar três bois" (a inscrição existe: na descrição de uma foto de osso oracular na Wikimedia Commons, "Orakelknochen.JPG", o texto é 「辛未貞：𠦪禾于河，尞三牢，沉三牛，宜牢」, ao lado de 「𠦪禾于高且，尞五十牛」, "pedir a colheita ao ancestral 高祖: queimar cinquenta bois"; a fonte da transcrição e o número do osso não foram conferidos).',
 
 f'{AW} (cap. 1 e 2): a água e as plantas seriam as "metáforas-raiz" do pensamento chinês antigo, de todas as escolas: a água que corre sempre da fonte, que segue o seu leito, que desce, que é mole e vence o duro, que parada fica clara e reflete. 孟子: "人性之善也，猶水之就下也", "a bondade da natureza humana é como a água que corre para baixo" (告子上; conferido).',
 f'{AW} (p. 90): o 老子 fala de limpar o "espelho escuro" (玄鑒): o espelho de água, escuro como a água funda, é o coração, que deve ficar limpo e parado.',

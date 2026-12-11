@@ -1,7 +1,7 @@
 ---
 title: ⿰鼠瓜 por 狐 (manuscrito de Xangai)
 ---
-No [[Hex40L2]], onde o texto recebido tem 田獲三狐 ("na caçada, pegar três raposas"), o Manuscrito de Xangai escreve a raposa com 鼠 (rato) à esquerda e 瓜 (cabaça) à direita:
+No [[Hex40L2]], onde o texto recebido tem 田獲三狐 (田, "caçar"; 獲, "pegar"; 狐, "raposa"), o Manuscrito de Xangai escreve a raposa com 鼠 (rato) à esquerda e 瓜 (cabaça) à direita:
 
 ![Manuscrito](/chinese/pict/⿰鼠瓜-sh-original.png)
 

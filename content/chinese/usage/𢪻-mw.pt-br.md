@@ -95,5 +95,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Jicheng) Forma de 拯, usada por 承.
 * ([[CUHK Lexis]]) 丞 desenha duas mãos tirando uma pessoa de um buraco (凵), e é a forma original de 拯; 承 desenha mãos que erguem uma pessoa ajoelhada (veja as formas antigas acima).
 * *(Interpretação nossa, a verificar)* 𢪻 de Mawangdui tem a mão (手) embaixo de 氶: o mesmo caminho de 拯, que juntou mais uma mão ao desenho de 丞. O escriba de Mawangdui escreve 承 com a imagem de "salvar", e o de Xangai com 丞, a forma mais antiga dessa imagem.
-* *(Interpretação nossa, a verificar)* Os três manuscritos guardam a mesma imagem de levantar alguém com as mãos. No [[Hex07L6]], 承家 seria "erguer, sustentar a casa" (receber um feudo); no [[Hex12L2]], 包承 é "envolver e sustentar"; no [[Hex32L3]], 或承之羞 é "talvez receber (carregar) a vergonha".
+* *(Interpretação nossa, a verificar)* Os três manuscritos guardam a mesma imagem de levantar alguém com as mãos. No [[Hex07L6]], 承家 seria "erguer, sustentar a casa" (receber um feudo); no [[Hex12L2]], 包承 é "envolver e sustentar"; no [[Hex32L3]], 或承之羞, com 承 como "receber (carregar)".
 * (趙建偉, [[Zhao Jianwei 2000]], seguindo 高亨) No [[Hex12L2]], 包承 = 庖脀, "na cozinha há carne crua".

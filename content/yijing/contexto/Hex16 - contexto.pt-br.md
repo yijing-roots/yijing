@@ -15,4 +15,4 @@ title: Hex16 - contexto
 * **孔穎達** ([[Zhouyi Zhengyi]]): a folga e o prazer não podem durar para governar: por isso o julgamento não tem 元亨.
 
 ## História e costumes
-* 利建侯: dar terras e um título a um senhor, para que guarde a fronteira; ver [[Hex03L1 - contexto]] e [[História e costumes no Zhouyi]].
+* 建侯 (o rito de estabelecer um senhor): dar terras e um título a um senhor, para que guarde a fronteira; ver [[Hex03L1 - contexto]] e [[História e costumes no Zhouyi]].

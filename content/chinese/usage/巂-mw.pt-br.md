@@ -59,5 +59,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (Zhang Zhenglang, Jicheng) 巂 usado por 維, pelo som.
 * O 《說文》 define 巂 como um pássaro (周燕), e o liga ao 子巂, o cuco.
 * ([[CUHK Lexis]], segundo 馬敍倫) O próprio 維 já seria a corda que amarra um pássaro (隹): o pássaro de 巂 tem paralelo no de 維.
-* *(Interpretação nossa, a verificar)* 維 é a corda que amarra, e também "só, somente". O Manuscrito de Mawangdui escreve a palavra com um pássaro nos dois lugares: no [[Hex17L6]], quem é amarrado (拘係之) e depois "seguido/preso" (從巂之); aqui, o coração que "só" atravessa o abismo. A imagem do pássaro preso, que não voa, combina com as duas linhas.
+* *(Interpretação nossa, a verificar)* 維 é a corda que amarra, e também "só, somente". O Manuscrito de Mawangdui escreve a palavra com um pássaro nos dois lugares: no [[Hex17L6]], depois de 拘係之 (係, "amarrar"), em 從巂之; aqui, junto de 心 ("coração"), no hexagrama do abismo (坎). A imagem do pássaro preso, que não voa, combina com as duas linhas.
 * (趙建偉, [[Zhao Jianwei 2000]]) 巂 = 唯, "seguir": 有孚唯心 = "o sinal obtido segue o desejo do coração".

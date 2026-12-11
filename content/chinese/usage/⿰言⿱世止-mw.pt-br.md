@@ -51,5 +51,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ## Interpretações
 * (Zhang Zhenglang) Usado por 曳, "arrastar"; posição trocada com 掣.
-* *(Interpretação nossa, a verificar)* Lido na ordem do manuscrito, "vê o carro detido (恝/掣), o seu boi arrastado (曳)" também faz sentido: a cena é a mesma, um carro parado e um boi puxado à força. Os desenhos ajudam: 恝 tem o coração (心) e uma faca (刀/力), a coisa cortada, interrompida; o outro tem a palavra (言) e um pé (止), como quem é levado aos gritos.
+* *(Interpretação nossa, a verificar)* Lido na ordem do manuscrito (恝 junto de 車, este caractere junto de 牛), também faz sentido: 恝 seria o 掣 ("deter") do carro, e este, o 曳 ("arrastar") do boi; as palavras são as mesmas, trocadas de lugar. Os desenhos ajudam: 恝 tem o coração (心) e uma faca (刀/力), a coisa cortada, interrompida; o outro tem a palavra (言) e um pé (止), como quem é levado aos gritos.
 * (饒宗頤, apoiado por [[Hou Naifeng 2009]] e por 韓自強) ⿰言⿱世止 e 恝 trocaram de lugar: ⿰言⿱世止 = 抴/曳 corresponde ao 曳 do texto recebido (o carro), e 恝 ao 掣 (o boi).

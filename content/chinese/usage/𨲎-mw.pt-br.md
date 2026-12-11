@@ -51,5 +51,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ## Interpretações
 * (Jicheng) Usado por 錫, pelo som (易).
-* ([[CUHK Lexis]], segundo 郭沫若) 易 é a forma original de 賜, "dar"; nos bronzes, "o rei deu cavalos" se escreve com 易. Nos três caracteres, o 易 já carrega o sentido de 錫 nesta linha ("os cavalos dados ao marquês").
+* ([[CUHK Lexis]], segundo 郭沫若) 易 é a forma original de 賜, "dar"; nos bronzes, "o rei deu cavalos" se escreve com 易. Nos três caracteres, o 易 já carrega o sentido de 錫 ("dar") nesta linha (錫馬).
 * *(Interpretação nossa, a verificar)* 鬄 é "cortar o cabelo" ou "cabelo postiço". Os cavalos que o marquês recebe seriam, no desenho do manuscrito, ligados à crina, ao cabelo longo (镸): talvez cavalos de crina, de raça; mas o mais provável é que o copista tenha usado só o som, como acontece muitas vezes na seda.

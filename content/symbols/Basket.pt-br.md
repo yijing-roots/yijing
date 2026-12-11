@@ -12,7 +12,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
-* [[Rutt]] (p. 349, [[Hex54]]): na última linha, "a mulher carrega o cesto, e não há fruto; o homem fere o carneiro, e não há sangue" (女承筐无實，士刲羊无血): o rito do casamento que falha.
+* [[Rutt]] (p. 349, [[Hex54]]): na última linha (女承筐无實，士刲羊无血), o cesto (筐) sem 實 e o carneiro (羊) sem sangue (血): o rito do casamento que falha.
 
 ## Com os desenhos
 

@@ -1,7 +1,7 @@
 ---
 title: 四 por 百 (manuscrito de Xangai)
 ---
-No [[Hex06L2]], no Manuscrito de Xangai, onde o texto recebido e o Manuscrito de Mawangdui têm 其邑人三百戶 ("as trezentas famílias da sua cidade"), o bambu tem 丌邑人晶四戶: 晶 (= 三, três) é o último caractere da tira 4, e a tira 5 começa com 四 (quatro) — "três [ou] quatro famílias":
+No [[Hex06L2]], no Manuscrito de Xangai, onde o texto recebido e o Manuscrito de Mawangdui têm 其邑人三百戶 (邑, "cidade"; 三百, "trezentos"; 戶, "porta, família"), o bambu tem 丌邑人晶四戶: 晶 (= 三, três) é o último caractere da tira 4, e a tira 5 começa com 四 (quatro) — "três [ou] quatro famílias":
 
 ![Manuscrito](/chinese/pict/四-sh-original.png)
 

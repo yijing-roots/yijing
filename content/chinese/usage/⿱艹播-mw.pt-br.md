@@ -49,4 +49,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ## Interpretações
 * (Jicheng) Erro do copista por 藩, "cerca".
-* *(Interpretação nossa, a verificar)* 播 é "espalhar, semear" (a mão que lança os grãos). O erro pode ter vindo do som igual e da forma parecida; mas a imagem combina com a linha: a cerca "se espalha", se desfaz, e o carneiro, que nas outras linhas fica com os chifres presos (羸其角), agora passa.
+* *(Interpretação nossa, a verificar)* 播 é "espalhar, semear" (a mão que lança os grãos). O erro pode ter vindo do som igual e da forma parecida; mas a imagem combina com a linha: o 決 ("abrir, romper") da cerca, e o carneiro que, nas outras linhas, fica com os chifres presos (羸其角).

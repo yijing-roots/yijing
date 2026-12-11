@@ -355,7 +355,7 @@ d: {弊而復新 @淮 俶真訓}: "gasto, e de novo novo": o retorno.
 a: {克明德慎罰 @書 康誥}: 明德, "tornar brilhante o 德 e ser cuidadoso nos castigos"; {帝遷明德 @詩 大雅 皇矣}: o Soberano transfere o 德 brilhante (para os Zhou); {德音秩秩 @詩 大雅 假樂}: 德音, "a boa fama, a palavra virtuosa".
 b: {招攜以禮，懷遠以德 @左 僖公 7}: "atrair os que se afastam com o rito, os distantes com o 德"; {無德而貪 @左 宣公 6}: (dito com uma referência ao Zhouyi, 豐之離).
 c: {德之流行，速於置郵而傳命 @孟 公孫丑上}: "o 德 corre mais depressa que o correio".
-d: {媒妁譽人，而莫之德也 @淮 繆稱訓}: 德 como verbo, "ser grato": "a casamenteira elogia as pessoas, e ninguém lhe é grato"; {子孫雖有食舊德之義 @潛 卷四}: 食舊德, "viver do 德 dos antepassados", a expressão de [[Hex06L3]], aqui sem citar o Yi.
+d: {媒妁譽人，而莫之德也 @淮 繆稱訓}: 德 como verbo, "ser grato": "a casamenteira elogia as pessoas, e ninguém lhe é grato"; {子孫雖有食舊德之義 @潛 卷四}: 食舊德 (食, "comer, viver de"; 舊, "antigo"), a expressão de [[Hex06L3]], aqui sem citar o Yi.
 
 ## 恆
 b: {天事恆象 @左 昭公 17}: "o céu, nos seus assuntos, sempre mostra imagens" (os presságios no céu); {因陰陽之恆，順天地之常 @國 越語下}: "a constância do yin e do yang".

@@ -53,5 +53,5 @@ Segundo o [[Shangbo Jishi III]], p.63 do livro (p.67 do PDF):
 
 ## Interpretações
 * (陳偉, os organizadores do [[Shangbo Jishi III]]) 𠦝 é 倝 abreviado: o caractere é 榦, "o tronco".
-* (Editores) 幹, "cuidar de, dar conta de" a corrupção (蠱) deixada pelo pai e pela mãe.
+* (Editores) 幹, "cuidar de, dar conta de".
 * *(Interpretação nossa, a verificar)* A árvore ao lado do sol que nasce entre as plantas (𠦝): o tronco que cresce para a luz. Cuidar do que os pais deixaram estragar seria fazer de novo o tronco crescer reto, o filho como o tronco que continua a árvore.

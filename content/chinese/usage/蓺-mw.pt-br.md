@@ -50,4 +50,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ## Interpretações
 * (Tradicional) Lido como 畜: "o pequeno acúmulo / a pequena domesticação" — reter, conter, criar.
 * ([[CUHK Lexis]]) 埶/蓺 é plantar; 畜 é criar o animal amarrado no cercado. As duas palavras falam de cuidar de algo para que cresça.
-* *(Interpretação nossa, a verificar)* O desenho de 蓺 é o de plantar. Com 密雲不雨 ("nuvens densas, sem chuva") no julgamento e 既雨既處 ("já choveu, já se assentou") na última linha, a imagem de um "pequeno plantio" que espera a chuva combina com o texto tanto quanto a de "pequeno acúmulo".
+* *(Interpretação nossa, a verificar)* O desenho de 蓺 é o de plantar. Com 密雲不雨 (雲, "nuvens"; 雨, "chuva") no julgamento e 既雨既處 (既, "já"; 處, "assentar-se") na última linha, a imagem de um "pequeno plantio" que espera a chuva combina com o texto tanto quanto a de "pequeno acúmulo".

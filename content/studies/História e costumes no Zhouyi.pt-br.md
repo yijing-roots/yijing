@@ -8,7 +8,7 @@ Sobre as fontes: os ossos oraculares (Shang, séc. XIII-XI AEC), as inscrições
 Ver também: [[Rituais e sacrifícios]], [[Vasos de bronze]], [[Western Zhou]], [[Citações antigas do Zhouyi]].
 
 ## Os temas que voltam
-### 帝乙歸妹: a moça que o rei 帝乙 dá em casamento
+### 帝乙歸妹: o rei 帝乙 e o casamento
 [[Hex11L5]] e [[Hex54L5]] (com 其君之袂不如其娣之袂良 e 月幾望, ver [[月幾望]]); o 娣 também em [[Hex54L1]] e [[Hex54L3]].
 * **Quem é 帝乙.** O penúltimo rei de 殷, pai de 紂 e do seu irmão mais velho 微子啓 ([[Shiji]], 殷本紀: 帝乙長子曰微子啓…少子辛…是為帝辛，天下謂之紂). Os reis de Zhou o lembram com respeito: 自成湯至于帝乙，罔不明德卹祀, "de 成湯 até 帝乙, todos fizeram brilhar a virtude e cuidaram dos sacrifícios" ([[Shangshu]], 多士; também 酒誥 e 多方).
 * **Um rito de Zhou no templo de 帝乙.** Um osso oracular de Zhou achado em 1977 em 鳳雛, ao pé do monte 岐, a terra dos Zhou (H11:1, séc. XI AEC) registra uma consulta feita no templo de 帝乙 (彝文武帝乙宗貞), sobre um sacrifício do rei a 成唐 (成湯), o fundador de 殷 ([[Origin and Early Development of the Zhou Changes]], p.98; Shaughnessy diz que o contexto histórico é discutido).
@@ -31,7 +31,7 @@ Ver também: [[Rituais e sacrifícios]], [[Vasos de bronze]], [[Western Zhou]], 
     * Um nome de pessoa, o chefe que atacou os 鬼方: [[Rutt]] (p.30: "um general chamado 震"; p.287) e Shaughnessy, que deixa "Zhen" sem traduzir ([[Origin and Early Development of the Zhou Changes]], p.397).
     * 振, "pôr as tropas em ordem" (como em 振旅): [[Wang Huaping 2020]] (p.443), para quem o 大國 é 殷, e a linha conta que os Zhou atacaram os 鬼方 e receberam um prêmio de 殷.
     * Há quem identifique 震 com 季歷 (de memória; não achamos a fonte).
-    * *(Interpretação nossa)* A [[Hex63L3]] fala do rei de 殷, a [[Hex64L4]] de alguém que "recebe um prêmio do grande país": isso combina com a história de 季歷 no 西羌傳, que combate os 鬼戎 e é nomeado por 殷. Mas o 西羌傳 é tardio, e a semelhança das duas linhas pode ser só a forma de um par de hexagramas ([[Origin and Early Development of the Zhou Changes]], p.397, sobre o par 63/64).
+    * *(Interpretação nossa)* A [[Hex63L3]] fala do rei de 殷, a [[Hex64L4]] fala de 賞 ("prêmio") e de 大國 ("o grande país"): isso combina com a história de 季歷 no 西羌傳, que combate os 鬼戎 e é nomeado por 殷. Mas o 西羌傳 é tardio, e a semelhança das duas linhas pode ser só a forma de um par de hexagramas ([[Origin and Early Development of the Zhou Changes]], p.397, sobre o par 63/64).
 * **"Três anos".** Para 王玉哲 (1986), 三年 marca o ano (uma data), não a duração da guerra ([[Wang Huaping 2020]], p.436); para [[Rutt]], pode querer dizer "vários anos" (p.358).
 
 ### 王亥 e 有易: o rebanho perdido
@@ -70,11 +70,11 @@ Ver também: [[Rituais e sacrifícios]], [[Vasos de bronze]], [[Western Zhou]], 
 * 天子建國，諸侯立家 ([[Zuozhuan]], 桓公 2, 710 AEC): "o Filho do Céu estabelece os países, os senhores fundam as casas" — as duas palavras de [[Hex07L6]], 國 e 家, na mesma ordem.
 * 國 está por 邦 nos textos recebidos: Xangai e 阜陽 escrevem 啓邦; o 邦 foi mudado nos Han, por ser o nome do imperador 劉邦 ([[Wang Huaping 2020]], p.443, sobre o mesmo caso em [[Hex64L4]]).
 
-### 匪寇婚媾: cavaleiros que não são bandidos
+### 匪寇婚媾: o bando e o cortejo do casamento
 [[Hex03L2]], [[Hex22L4]], [[Hex38L6]].
 * **O cortejo do noivo.** No 士昬禮 ([[Yili]]), o noivo vai buscar a noiva num carro, com dois carros atrás e tochas à frente dos cavalos (乘墨車，從車二乘，執燭前馬); o rito se fazia ao anoitecer, 昏, de onde o nome: 士娶妻之禮，以昬為期，因而名焉, "o casamento do 士: marca-se para o anoitecer, e daí o nome" (鄭玄, 目錄, citado no subcomentário de 賈公彥; 儀禮注疏, 卷四). 以爾車來，以我賄遷, "vieste com o teu carro e levaste os meus bens" ([[Shijing]], 氓); 韓侯迎止……百兩彭彭, cem carros para buscar a noiva ([[Shijing]], 韓奕).
 * **Casamento por rapto?** [[Rutt]] fala de "costumes de casamento com rapto real ou fingido" (p.30) e traduz "buscar (ou raptar) a noiva" (p.316). Não achamos registro de rapto ritual nos textos de Zhou que lemos.
-* *(Interpretação nossa)* A linha põe lado a lado o bando que ataca e o cortejo que vem buscar a noiva: um grupo de cavaleiros chegando ao entardecer podia parecer as duas coisas.
+* *(Interpretação nossa)* A linha põe lado a lado 寇 (o bando que ataca) e 婚媾 (o casamento, com o cortejo que vem buscar a noiva): um grupo de cavaleiros chegando ao entardecer podia parecer as duas coisas.
 
 ### 虞: o guarda das matas
 [[Hex03L3]] (即鹿无虞). O [[Zhouli]] (地官) tem o 山虞, "o 虞 dos montes", que cuida das matas e, na grande caçada, prepara o terreno e reúne a caça (若大田獵，則萊山田之野；及弊田，植虞旗于中，致禽而珥焉). A história do 虞人 de 齊 está em [[Hex03L3 - contexto]].

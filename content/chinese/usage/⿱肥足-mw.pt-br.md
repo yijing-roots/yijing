@@ -1,7 +1,7 @@
 ---
 title: ⿱肥足 por 腓 e 股 (manuscrito de Mawangdui)
 ---
-No [[Hex31]], o texto recebido tem 咸其腓 ("tocar a panturrilha", [[Hex31L2]]) e 咸其股 ("tocar a coxa", [[Hex31L3]]). O Manuscrito de Mawangdui escreve nas duas linhas o mesmo caractere: 肥 (gordo, carnudo) com 足 (pé, perna) embaixo, envolvendo-o pela esquerda.
+No [[Hex31]], o texto recebido tem 咸其腓 ([[Hex31L2]]; 腓, "a panturrilha") e 咸其股 ([[Hex31L3]]; 股, "a coxa"), com 咸 ("tocar"). O Manuscrito de Mawangdui escreve nas duas linhas o mesmo caractere: 肥 (gordo, carnudo) com 足 (pé, perna) embaixo, envolvendo-o pela esquerda.
 
 ![Foto do Museu de Hunan](/chinese/pict/⿱肥足-mw-hn.png)
 

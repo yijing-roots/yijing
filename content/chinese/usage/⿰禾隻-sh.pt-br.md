@@ -37,7 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.66-67 do livro (p.70-71 do PDF), sobre o [[Hex25L2]]:
 
-* Os editores: é 穫 ("colher"). 不畜之 [餘]: o texto de Mawangdui e o recebido têm 不菑畬 ("não lavrar o campo novo"). 畜 seria "criar animais".
+* Os editores: é 穫 ("colher"). 不畜之 [餘]: o texto de Mawangdui e o recebido têm 不菑畬 (菑, "o campo do primeiro ano"; 畬, "o campo novo"). 畜 seria "criar animais".
 * 廖名春 (2004-04-16): o texto de Han tem 不耕獲; 不畜之 deve ser seguido por 餘 ("o que sobra"): 不菑餘 = 不畜之餘, "colher sem plantar, ter sobra sem criar".
 * 鄭萬耕 (2005-02): 畜 = 蓄, "guardar".
 * 陳劍 (2005-12): 畜 tinha nas cópias antigas 茲 ou 玆 em cima, que foi lido como o som e virou 菑; os organizadores acham isso aceitável. 李零 (2006-04): 畜 é erro por 畬. 徐在國 (recente): 畜 = 穡, "colher o grão".

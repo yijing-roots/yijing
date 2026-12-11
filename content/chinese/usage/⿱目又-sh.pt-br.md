@@ -1,7 +1,7 @@
 ---
 title: ⿱目又 por 得 (manuscrito de Xangai)
 ---
-No [[Hex40L2]], onde o texto recebido tem 得黃矢 ("obter a flecha amarela"), o Manuscrito de Xangai escreve 得 sem o componente 彳 (caminho): só um 目 (ou 貝) em cima de uma mão (又):
+No [[Hex40L2]], onde o texto recebido tem 得黃矢 (得, "obter"; 黃, "amarelo"; 矢, "flecha"), o Manuscrito de Xangai escreve 得 sem o componente 彳 (caminho): só um 目 (ou 貝) em cima de uma mão (又):
 
 ![Manuscrito](/chinese/pict/⿱目又-sh-original.png)
 

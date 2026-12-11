@@ -14,4 +14,4 @@ title: Hex21L3 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): a carne seca é dura e ainda tem veneno: figura quem não se submete e o rancor que nasce.
 
 ## Leituras
-* [[Wang Huaping 2020]] (pp.156-157): carne seca estragada dá tontura e vômito, mas não é grave: "pequeno pesar, sem mal". Ou 毒 é o veneno das flechas de caça (虞翻; 屈萬里).
+* [[Wang Huaping 2020]] (pp.156-157): carne seca estragada dá tontura e vômito, mas não é grave: por isso 小吝，无咎. Ou 毒 é o veneno das flechas de caça (虞翻; 屈萬里).

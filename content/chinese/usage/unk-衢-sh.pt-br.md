@@ -1,7 +1,7 @@
 ---
 title: caractere desconhecido por 衢 (manuscrito de Xangai)
 ---
-No [[Hex26L6]], onde o texto recebido tem 何天之衢 ("carregar a encruzilhada do céu", ou "que encruzilhada do céu!"), o Manuscrito de Xangai escreve um caractere ainda não identificado: em cima, um elemento parecido com 丘 ou 斤; embaixo, 木 (árvore, madeira).
+No [[Hex26L6]], onde o texto recebido tem 何天之衢 (何, "carregar", ou "que…!"; 天, "céu"; 衢, "encruzilhada"), o Manuscrito de Xangai escreve um caractere ainda não identificado: em cima, um elemento parecido com 丘 ou 斤; embaixo, 木 (árvore, madeira).
 
 ![Manuscrito](/chinese/pict/unk-衢-sh-original.png)
 
@@ -62,7 +62,7 @@ Lido em 2026-12-08 (por meio de um resumo feito por outro agente; as citações 
 **A conferir:** a parte de cima, na foto: 丘 (editores, 林志鵬) ou os "chifres de carneiro" 𦍌 (徐在國, 侯乃峰)? A dúvida sobre 徐在國 está resolvida pelo [[Shangbo Jishi III]] (釪); o 逵 é de 季旭昇.
 
 ## Interpretações
-* (Texto recebido, tradicional) 衢 = encruzilhada, uma rua aberta em todas as direções; 何天之衢 = "que (amplo) caminho do céu!", ou "carregar o caminho do céu", um caminho livre.
+* (Texto recebido, tradicional) 衢 = encruzilhada, uma rua aberta em todas as direções; 何 como exclamação ("que…!") ou como 荷 ("carregar").
 * (Editores do [[Shangbo III]], com dúvida) Uma arma, como o 瞿 do 《書·顧命》. Lido junto com ⿰力可 (= 荷, "carregar no ombro"), o verso diria "carregar a arma *qú* do céu".
 * (徐在國, 侯乃峰) 釪, uma pá de duas lâminas, usado pelo som no lugar de 衢 ("caminho aberto").
 * (林志鵬, seguindo 高亨) 休, "a proteção do céu": 何天之休.

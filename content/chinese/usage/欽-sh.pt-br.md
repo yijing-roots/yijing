@@ -37,11 +37,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.113 do livro (p.117 do PDF), sobre o [[Hex44L5]] (含章):
 
-* Os editores: transcrevem 欽, com 飲 dando o som, talvez 琀 (o jade posto na boca do morto); lido 含, como Mawangdui e o texto recebido. 含章: "a beleza guardada dentro".
+* Os editores: transcrevem 欽, com 飲 dando o som, talvez 琀 (o jade posto na boca do morto); lido 含, como Mawangdui e o texto recebido.
 * 季旭昇 (2005-10, p.107): a parte esquerda virou 今, que dá o som. 㥑 (lido 憂) e o 隕 recebido não se parecem nem no som nem na forma: textos diferentes.
 * 黃人二: com 飲 ou com 玲 dando o som, os dois se trocam com 含.
 
 ## Interpretações
 * (Editores) Lido 含; talvez o mesmo que 琀.
 * ([[CUHK Lexis]]) 含 é 今 com a boca; 欽 tem 金, de som próximo de 今: a troca se explica pelo som.
-* *(Interpretação nossa, a verificar)* 欠 desenha uma pessoa de boca aberta. 含 é "guardar na boca", e 琀 é o jade guardado na boca do morto: as três formas falam de algo precioso (jade ou metal) que fica dentro da boca, sem se mostrar, como a beleza "guardada" (含章) da linha.
+* *(Interpretação nossa, a verificar)* 欠 desenha uma pessoa de boca aberta. 含 é "guardar na boca", e 琀 é o jade guardado na boca do morto: as três formas falam de algo precioso (jade ou metal) que fica dentro da boca, sem se mostrar, como o 章 ("o padrão, o brilho") que a linha diz 含.
