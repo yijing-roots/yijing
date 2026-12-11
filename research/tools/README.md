@@ -152,8 +152,8 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
   hand on the museum photo and Zhang's, kept in `mwcols/knots.json`, appended by `build.py`),
   and `mwhn.py` / `silk.py` / `hexcheck.py` follow them; 64上 has no silk below about y 0.72).
   Also given knots (ws/photos11): 63下 (text only at its top; it crossed 62下), 36下 (it ran onto 35下),
-  56下, 74上, 78上 (slope 0 in the old map: now midway between their neighbours). Still converging
-  at the bottom: 19上/20上 and 27下/28下 (not checked). `research/tools/mwcols/knots.json` holds them all. The printed labels under the columns are not reliable for this:
+  56下, 74上, 78上 (slope 0 in the old map: now midway between their neighbours). Also given knots (ws/photos10): 19上 and 28下
+  (slope 0, they converged with 20上 / 27下 at the bottom; now midway between their neighbours; checked by the text: 19上 has only 涉大川, 28下 only 汲血連如, the rest empty silk). `research/tools/mwcols/knots.json` holds them all. The printed labels under the columns are not reliable for this:
   on several pages they are shifted by up to one column. Still confirm a crop by its text.
 - `mwhn.py --side FILE X Y R`: the museum photo around X,Y beside the same region of
   mawangdui-hi.pdf warped onto it (they line up to a few px): the quickest way to find and count.
