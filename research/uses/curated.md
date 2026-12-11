@@ -2705,6 +2705,217 @@ c: {舜使益掌火；益烈山澤而焚之，禽獸逃匿 @孟 滕文公上}: "
 ## 折
 b: {將仲子兮，無踰我里，無折我樹杞 @詩 國風 將仲子}: a moça pede ao namorado: "não pule o muro da minha aldeia, não quebre (折) as árvores 杞 que plantei"; {折柳樊圃 @詩 國風 東方未明}: "quebrar (折) ramos de salgueiro para cercar a horta".
 
+## 校
+b: {君父之命不校 @左 僖公 5}: 重耳: "contra uma ordem do pai, do senhor, não se resiste (校, 'medir forças')"; {犯而不校 @論 泰伯}: "ofendido, não revida"; {鄭人游于鄉校，以論執政 @左 襄公 31}: "o povo de 鄭 se reunia no 鄉校 (a escola, o lugar de encontro da aldeia) e discutia o governo"; {校人乘馬 @左 哀公 3}: "o 校人 (o encarregado dos cavalos) atrelou os cavalos" (num incêndio).
+c: {校人：掌王馬之政 @周禮 夏官司馬}: "o 校人 cuida dos cavalos do rei"; {庠者養也，校者教也，序者射也。夏曰校，殷曰序，周曰庠 @孟 滕文公上}: "庠 é cuidar, 校 é ensinar, 序 é atirar com o arco: (a escola) dos 夏 chamava-se 校, a dos 殷, 序, a dos 周, 庠".
+
+## 祗
+a: {我惟祗告爾命 @書 多方}: o rei: "eu só (祗) vos anuncio a ordem" (ou "anuncio com reverência"); {成不以富，亦祗以異 @詩 小雅 我行其野}: "não foi pela riqueza, foi só (祗) pela novidade" (o marido que trocou a esposa).
+b: {昭假遲遲，上帝是祗 @詩 商頌 長發}: (湯) "subia sempre, sem pressa, (até o céu): o Senhor do Alto, a ele reverenciava"; {父不慈，子不祗，兄不友，弟不共，不相及也 @左 僖公 33}: citando o 康誥: "pai sem afeto, filho sem reverência (祗), irmão mais velho sem amizade, mais novo sem respeito: (as culpas) não passam de um para o outro".
+
+## 橈
+b: {師徒橈敗 @左 成公 2}: "as tropas se dobraram (橈) e foram vencidas".
+c: {北宮黝之養勇也，不膚橈，不目逃 @孟 公孫丑上}: "北宮黝 cultivava a coragem: a pele não se encolhia (橈), os olhos não fugiam"; {棟生橈不勝任則屋覆 @管 第64篇形勢解}: "a viga que verga (橈) e não aguenta o peso: a casa desaba" (棟橈, como no [[Hex28]]); {唯轅直且無橈也 @周禮 冬官考工記}: (o carro vira) "só porque o varal é reto e não tem curvatura (橈)".
+
+## 窞
+c: {巖居窞路 @韓 詭使}: (letrados que) "moram nos rochedos e nas covas (窞)" (ao lado de 巖居, lugares fundos e escondidos, longe da lei).
+
+## 戔
+* Não aparece nos textos transmitidos que temos (o [[Lushi Chunqiu]] escreve com 戔 o caractere 剗, "cortar").
+
+## 渫
+c: {今侯渫過而弗辭 @呂 卷二十}: "agora passou direto (渫, 'deixar passar') e não se despediu".
+d: {粟有所渫 @漢 卷24}: (vendendo grão ao governo) "o grão tem por onde escoar (渫)".
+
+## 汲
+c: {褚小者不可以懷大，綆短者不可以汲深 @莊 至樂}: "um saco pequeno não guarda o que é grande; uma corda curta não tira água (汲) do fundo"; {今有負其子而汲者，隊其子於井中，其母必從而道之 @墨 七患}: "se alguém, com o filho nas costas, tirando água (汲), deixa o filho cair no poço, a mãe vai atrás para tirá-lo"; {管人汲，不說繘，屈之 @儀 士喪禮}: (no banho do morto) "o encarregado tira a água (汲), não solta a corda do poço (繘), enrola-a"; {宋之丁氏，家無井而出溉汲 @呂 卷二十二}: "a família 丁 de 宋 não tinha poço e saía para buscar água (汲)" (até cavar um poço e "ganhar um homem").
+o: dobrado, 汲汲, "com pressa, sem descanso": {其往送也，望望然，汲汲然，如有追而弗及也 @禮 問喪}: "ao levar (o morto), olha e olha, apressado (汲汲), como quem persegue e não alcança".
+
+## 甃
+c: {吾跳梁乎井幹之上，入休乎缺甃之崖 @莊 秋水}: o sapo do poço: "pulo no parapeito do poço (井幹) e descanso na beira do 甃 quebrado (a parede de tijolos)"; {甃屋行水 @管 第40篇四時}: (na primavera) "revestir (甃) as casas e deixar a água correr".
+
+## 洌
+a: {有洌氿泉，無浸穫薪 @詩 小雅 大東}: "a fonte que sai de lado, fria (洌): não molhes a lenha cortada" (毛傳: "洌，寒意也").
+b: {洌彼下泉，浸彼苞稂 @詩 國風 下泉}: "fria (洌), a fonte lá embaixo, encharca as touceiras de capim" (毛傳: "洌，寒也").
+
+## 寒
+a: {誕寘之寒冰，鳥覆翼之 @詩 大雅 生民}: o menino 后稷 "foi posto sobre o gelo frio (寒冰), e os pássaros o cobriram com as asas"; {二月初吉，載離寒暑 @詩 小雅 小明}: "no começo do segundo mês, (parti), e passei pelo frio e pelo calor".
+b: {爰有寒泉，在浚之下 @詩 國風 凱風}: "há uma fonte fria (寒泉), lá embaixo, em 浚"; {脣亡齒寒 @左 僖公 5}: o provérbio: "sem os lábios, os dentes têm frio".
+
+## 泉
+a: {相彼泉水，載清載濁 @詩 小雅 四月}: "olha a água da fonte: ora clara, ora turva"; {無飲我泉，我泉我池 @詩 大雅 皇矣}: "não bebas da nossa fonte: a fonte é nossa, o tanque é nosso"; {觱沸檻泉，維其深矣 @詩 大雅 瞻卬}: "borbulha a fonte que jorra: como é funda".
+b: {爰有寒泉，在浚之下 @詩 國風 凱風}: "há uma fonte fria (寒泉), lá embaixo, em 浚" (寒泉, como no [[Hex48L5]]).
+
+## 鮒
+b: {晉樂王鮒求貨於穆子 @國 魯語下}: "樂王鮒, de 晉, pediu um suborno a 穆子" (鮒 em nomes de pessoas, como muitas vezes no [[Zuozhuan]]).
+c: {周顧視車轍中，有鮒魚焉 @莊 外物}: 莊周: "olhei para trás e, no sulco da roda do carro, havia um peixe 鮒" (que pede só um balde de água para viver).
+
+## 收
+a: {假以溢我，我其收之 @詩 周頌 維天之命}: "(a virtude de 文王) transborda sobre nós: nós a recolhemos (收)"; {此宜無罪，女反收之 @詩 大雅 瞻卬}: "este não tinha culpa, e tu o prendeste (收)".
+b: {小戎俴收 @詩 國風 小戎}: "o carro de guerra pequeno, com a caixa (收) rasa".
+c: {以天屬者，迫窮禍患害，相收也 @莊 山木}: "os ligados pelo céu (os parentes), no aperto e na desgraça, recolhem-se (收) uns aos outros"; {去三年不反，然後收其田里 @孟 離婁下}: "partiu e não voltou em três anos: só então se recolhem (收) as suas terras".
+
+## 幕
+b: {張幕矣。曰：虔卜於先君也。徹幕矣。曰：將發命也 @左 成公 16}: antes da batalha de 鄢陵, o rei de 楚 observa o acampamento de 晉: "armaram a tenda (幕)." — "É para consultar (卜) com reverência os antigos senhores." — "Desarmaram a tenda." — "Vão dar as ordens"; {濟濡帷幕 @左 哀公 3}: (num incêndio) "molhar as cortinas e os toldos (帷幕)".
+
+## 枕
+b: {飯疏食，飮水，曲肱而枕之，樂亦在其中矣 @論 述而}: "comer arroz grosso, beber água, dobrar o braço e usá-lo como travesseiro (枕): também aí há alegria"; {寤寐無為，輾轉伏枕 @詩 國風 澤陂}: "acordado ou dormindo, nada a fazer: viro de um lado para o outro, de bruços no travesseiro"; {角枕粲兮，錦衾爛兮 @詩 國風 葛生}: "o travesseiro de chifre brilha, a coberta de brocado reluz" (a viúva); {公知其無罪也，枕之股而哭之 @左 僖公 28}: "o duque soube que ele não tinha culpa, apoiou a cabeça (do morto) na própria coxa (枕之股) e chorou".
+
+## 徽
+a: {大姒嗣徽音，則百斯男 @詩 大雅 思齊}: "大姒 herdou a boa fama (徽音), e teve cem filhos"; {君子有徽猷，小人與屬 @詩 小雅 角弓}: "se o nobre tem bons planos (徽猷), a gente miúda o segue"; {予旦已受人之徽言 @書 立政}: o duque 旦: "eu já recebi as boas palavras (徽言) dos outros".
+c: {殊徽號，異器械 @禮 大傳}: (um novo rei) "muda as insígnias (徽號) e os instrumentos".
+
+## 纆
+c: {約束不以纆索 @莊 駢拇}: "o que se prende, (por natureza), não se prende com cordas (纆索)"; {外重纆繳，睆睆然在纆繳之中 @莊 天地}: "por fora, muitas cordas (纆): olham, espantados, de dentro das cordas" (os que se acham livres).
+d: {夫禍之與福，何異糾纆 @漢 卷48}: 賈誼: "a desgraça e a felicidade: em que diferem de uma corda trançada (糾纆)?".
+
+## 叢
+a: {怨有同，是叢于厥身 @書 無逸}: "os ressentimentos se juntam e se amontoam (叢) sobre ele".
+c: {爲淵驅魚者，獺也；爲叢驅爵者，鹯也 @孟 離婁上}: "quem empurra os peixes para o fundo da água é a lontra; quem empurra os pardais para a moita (叢) é o gavião"; {問其叢社大祠 @呂 卷七}: "perguntou pelos seus 叢社 (os altares da terra no bosque) e grandes templos".
+
+## 匕
+a: {有饛簋飧，有捄棘匕 @詩 小雅 大東}: "o vaso 簋 cheio de comida cozida, a colher (匕) de espinheiro, comprida e curva".
+b: {匕入者三寸 @左 昭公 26}: "a ponta (匕, a ponta da flecha) entrou três polegadas".
+
+## 鬯
+a: {釐爾圭瓚，秬鬯一卣，告于文人 @詩 大雅 江漢}: o rei a 召虎: "dou-te a concha de jade (圭瓚) e um vaso 卣 de vinho de milho preto (秬鬯), para anunciar aos teus antepassados"; {乃命寧予以秬鬯二卣 @書 洛誥}: "mandou-me de presente dois vasos 卣 de 秬鬯".
+b: {秬鬯一卣，虎賁三百人 @左 僖公 28}: o rei dá ao duque de 晉, entre outros presentes, "um vaso 卣 de 秬鬯 e trezentos guardas".
+
+## 餗
+d: {其在易曰：鼎折足，覆公餗。夫鼎折足者，任非其人也，覆公餗者，國家傾也 @繁露 卷3}: "o 易 diz: 鼎折足，覆公餗. O pé quebrado do caldeirão é o cargo dado à pessoa errada; o 餗 derramado é o país que cai"; {易曰鼎折足，覆公餗，不勝其任也 @漢 卷100上}: "… quer dizer: não aguentar o seu cargo".
+
+## 頂
+c: {墨子兼愛，摩頂於踵利天下，為之 @孟 盡心上}: "墨子 ama a todos: gastaria o corpo do alto da cabeça (頂) até os calcanhares, se fosse para o bem do mundo"; {支離疏者，頤隱於齊，肩高於頂 @莊 人間世}: "o aleijado 支離疏: o queixo escondido no umbigo, os ombros mais altos que o alto da cabeça (頂)".
+
+## 頄
+* Não aparece nos textos transmitidos que temos.
+
+## 脢
+* Não aparece nos textos transmitidos que temos com esse sentido.
+
+## 肱
+a: {麾之以肱，畢來既升 @詩 小雅 無羊}: (o pastor) "acena com o braço (肱), e (o rebanho) todo vem e sobe"; {妹土嗣爾股肱，純其藝黍稷 @書 酒誥}: "gente de 妹, continuai com as vossas coxas e braços (股肱), cultivai com empenho o milho".
+b: {飯疏食，飮水，曲肱而枕之 @論 述而}: "comer arroz grosso, beber água, dobrar o braço (肱) e usá-lo como travesseiro".
+c: {臣作朕股肱耳目 @書 益稷}: o rei 舜: "os ministros são as minhas coxas e braços (股肱), os meus ouvidos e olhos".
+
+## 夤
+c: {故夤虎受阿謗 @韓 南面}: "por isso 夤虎 recebeu calúnias" (夤 num nome de pessoa).
+d: {中宗明明，夤用刑名 @漢 卷100下}: "o imperador 中宗 (宣帝), muito claro, usava com cuidado (夤) as leis e os nomes".
+
+## 肥
+a: {既有肥羜，以速諸父 @詩 小雅 伐木}: "temos cordeiros gordos (肥), para chamar os tios".
+b: {赤之適齊也，乘肥馬，衣輕裘 @論 雍也}: "quando 赤 foi a 齊, ia com cavalos gordos (肥) e vestia peles leves".
+
+## 牙
+a: {設業設虡，崇牙樹羽 @詩 周頌 有瞽}: "armam as traves e os postes (dos sinos), com os dentes (牙, os ganchos) altos e as plumas erguidas"; {予王之爪牙，胡轉予于恤 @詩 小雅 祈父}: "sou as garras e os dentes (爪牙) do rei: por que me jogas na desgraça?".
+b: {誰謂鼠無牙？何以穿我墉 @詩 國風 行露}: "quem diz que o rato não tem dentes (牙)? Com o que furou o meu muro?"; {挾以銜骨，齒牙為猾 @國 晉語一}: o adivinho 史蘇 lê a rachadura do casco: "(o sinal) segura um osso na boca, os dentes (齒牙) se mordem" (veja [[蘇]]).
+
+## 翼
+a: {維此文王，小心翼翼 @詩 大雅 大明}: "este rei 文王, cuidadoso, respeitoso (翼翼)"; {有馮有翼，有孝有德 @詩 大雅 卷阿}: "tens apoio e asas (翼, quem te ajuda), tens piedade e virtude".
+b: {維鵜在梁，不濡其翼 @詩 國風 候人}: "o pelicano está na represa e não molha as asas (翼)".
+
+## 沛
+a: {人亦有言，顛沛之揭 @詩 大雅 蕩}: "como diz o povo: quando (a árvore) cai (顛沛), arranca as raízes".
+b: {君子無終食之閒違仁，造次必於是，顛沛必於是 @論 里仁}: "o nobre não se afasta da bondade nem o tempo de uma refeição: na pressa, é nela que está; na queda (顛沛), é nela que está".
+c: {天油然作雲，沛然下雨，則苗浡然興之矣 @孟 梁惠王上}: "o céu se enche de nuvens, cai a chuva em abundância (沛然), e os brotos se levantam"; {園囿污地沛澤多，而禽獸至 @孟 滕文公下}: "parques, terras alagadas, charcos (沛澤): e vieram as feras".
+
+## 沬
+b: {爰采唐矣，沬之鄉矣 @詩 國風 桑中}: "fui colher a cuscuta, na terra de 沬" (沬, um lugar de 衛).
+d: {於易在豐之震曰：豐其沛，日中見昧，折其右肱，亡咎 @漢 卷27}: no tratado dos sinais do céu: "no 易, no 豐 que vai para o 震, está: 豐其沛，日中見昧…" (com 昧); {乃者日中見昧，陰薄陽，黑氣為變 @漢 卷99下}: 王莽, quando o sol ficou preto: "há pouco, 'ao meio-dia viu-se o 昧': o yin invadiu o yang, um vapor negro fez a mudança".
+* O [[Hanshu]] escreve 昧 (o sol escuro) onde o texto recebido tem 沬.
+
+## 闃
+d: {易曰：豐其屋，蔀其家，窺其戶，闃其無人。無人者，非無眾庶也，言無聖人以統理之也 @淮 泰族訓}: "o 易 diz: … 闃其無人. 'Ninguém' não quer dizer que não haja gente: quer dizer que não há sábio que a governe"; {窺其戶，闃其無人也。非其無人也，無賢人也 @衡 27}: "… 闃其無人. Não é que não haja gente: não há homens capazes".
+
+## 臲
+* Não aparece nos textos transmitidos que temos.
+
+
+## 蹢
+a: {有豕白蹢，烝涉波矣 @詩 小雅 漸漸之石}: "porcos de cascos brancos (蹢) entram juntos na água".
+c: {過其故鄉，翔回焉，鳴號焉，蹢䠱焉，踟蹰焉，然後乃能去之 @禮 三年問}: (o animal que perdeu o par) "passa pelo lugar de antes: dá voltas, grita, anda sem sair do lugar (蹢䠱), hesita, e só depois consegue ir embora".
+
+## 躅
+d: {嬰兒豎子樵採薪蕘者，蹢躅其足而歌其上 @說苑 卷11}: (sobre o túmulo de 孟嘗君) "as crianças e os rapazes que vêm buscar lenha pisam e repisam (蹢躅) e cantam em cima dele".
+
+## 繻
+b: {戰于繻葛 @左 桓公 5}: "lutaram em 繻葛" (o lugar onde o rei de Zhou foi ferido por 鄭); {子如立公子繻 @左 成公 10}: "子如 pôs no trono o príncipe 繻" (繻 em nomes).
+
+
+## 桎
+c: {桎梏死者，非正命也 @孟 盡心上}: "quem morre nos grilhões (桎梏) não teve o destino certo".
+
+## 梏
+c: {仁義之不爲桎梏鑿枘也 @莊 在宥}: "(como saber se) a bondade e a justiça não são grilhões (桎梏) e encaixes".
+
+## 柅
+d: {乘雲蜺之旖柅兮，望昆侖以樛流 @漢 卷87}: 揚雄: "subo no arco-íris que ondula (旖柅) e olho para o 昆侖, dando voltas" (旖柅, "ondulante", só pelo som).
+
+## 晦
+a: {既愆爾止，靡明靡晦；式號式呼，俾晝作夜 @詩 大雅 蕩}: "já erraste no teu porte: não sabes o que é claro e o que é escuro (晦); gritas e berras, e fazes do dia (晝) a noite (夜)".
+b: {風雨如晦，雞鳴不已 @詩 國風 風雨}: "vento e chuva, escuro (晦) como a noite; o galo não para de cantar"; {己卯晦，震夷伯之廟 @左 僖公 15}: "no dia 己卯, o último do mês (晦), um raio caiu no templo de 夷伯".
+
+## 晝
+b: {晝爾于茅，宵爾索綯 @詩 國風 七月}: "de dia (晝), vai buscar o capim; de noite, trança a corda"; {眾師晝掠 @左 哀公 7}: "os soldados saqueavam de dia (晝)" (e, depois, de noite).
+
+## 夜
+a: {夜如何其？夜未央。庭燎之光 @詩 小雅 庭燎}: "como vai a noite (夜)? A noite ainda não chegou ao meio. A luz das tochas no pátio"; {我日斯邁，而月斯征。夙興夜寐 @詩 小雅 小宛}: "eu avanço dia a dia, mês a mês: levanto cedo, deito de noite (夜)".
+
+## 夕
+a: {哀我征夫，朝夕不暇 @詩 小雅 何草不黃}: "pobres de nós, soldados em marcha: de manhã à noite (朝夕), sem descanso"; {度其夕陽，豳居允荒 @詩 大雅 公劉}: "(公劉) mediu as terras do lado do sol da tarde (夕陽); a morada de 豳 ficou bem grande".
+
+## 昃
+a: {自朝至于日中昃，不遑暇食 @書 無逸}: (o rei 文王) "da manhã até o sol passar do meio (日中昃), não tinha tempo de comer".
+b: {文王至於日中昃，不皇暇食 @國 楚語上}: citando o 周書: "文王, até o sol passar do meio (昃), não tinha tempo de comer".
+
+## 耋
+b: {既見君子，並坐鼓瑟。今者不樂，逝者其耋 @詩 國風 車鄰}: "vimos o senhor: sentamos lado a lado e tocamos a cítara. Se não nos alegramos agora, o tempo passa e chega a velhice (耋)"; {以伯舅耋老，加勞賜一級，無下拜 @左 僖公 9}: o rei ao duque 桓 de 齊: "como o tio já é muito velho (耋老), recebe um grau a mais, e não precisa descer para se curvar".
+
+## 巢
+b: {維鵲有巢，維鳩居之，之子于歸，百兩御之 @詩 國風 鵲巢}: "a pega tem o ninho (巢), e a rola mora nele; esta moça vai casar, cem carros vão recebê-la"; {防有鵲巢，邛有旨苕 @詩 國風 防有鵲巢}: "no dique há um ninho (巢) de pega, no monte, ervilhaca boa".
+
+## 燕
+a: {吉甫燕喜，既多受祉 @詩 小雅 六月}: "吉甫 se banqueteia (燕) e se alegra, recebeu muitas bênçãos"; {或燕燕居息，或盡瘁事國 @詩 小雅 北山}: "uns descansam à vontade (燕燕) em casa, outros se gastam servindo o país".
+b: {燕燕于飛，差池其羽 @詩 國風 燕燕}: "as andorinhas (燕燕) vão voando, as asas desiguais".
+
+## 弋
+a: {如彼飛蟲，時亦弋獲 @詩 大雅 桑柔}: "como os bichos que voam: às vezes são caçados com a flecha de fio (弋)".
+b: {將翱將翔，弋鳧與鴈 @詩 國風 女曰鷄鳴}: "(os patos) vão voar: caça (弋) os patos e os gansos"; {弋言加之，與子宜之 @詩 國風 女曰鷄鳴}: "acertando-os com a flecha de fio (弋), eu os prepararei para ti".
+
+## 爵
+a: {或獻或酢，洗爵奠斝 @詩 大雅 行葦}: "uns oferecem, outros retribuem; lavam a taça (爵) e pousam o vaso"; {受爵不讓，至于己斯亡 @詩 小雅 角弓}: "recebem o posto (爵) e não cedem a ninguém: até perderem a si mesmos".
+c: {爲叢驅爵者，鹯也 @孟 離婁上}: "quem empurra os pardais (爵) para a moita é o gavião" (爵 por 雀).
+
+## 筐
+a: {吹笙鼓簧，承筐是將 @詩 小雅 鹿鳴}: "tocam os órgãos de boca, e (os presentes) vêm no cesto (承筐) levado (aos hóspedes)"; {或來瞻女，載筐及筥 @詩 周頌 良耜}: "vêm te ver, com cestos quadrados (筐) e redondos".
+b: {士刲羊，亦無衁也；女承筐，亦無貺也 @左 僖公 15}: o adivinho 史蘇, consultando o 易 sobre o casamento da filha do duque: "o rapaz corta o carneiro: não há sangue; a moça leva o cesto (筐): não há presente".
+
+## 刲
+b: {士刲羊，亦無衁也；女承筐，亦無貺也 @左 僖公 15}: o adivinho 史蘇, numa consulta sobre um casamento (歸妹之睽): "o rapaz corta (刲) o carneiro: não há sangue; a moça leva o cesto: não há presente"; {諸侯宗廟之事，必自射牛、刲羊、擊豕 @國 楚語下}: "no templo dos antepassados, os senhores mesmos atiram no boi, cortam (刲) o carneiro, abatem o porco".
+
+## 牲
+b: {古者六畜不相為用，小事不用大牲，而況敢用人乎 @左 僖公 19}: "antigamente, os seis animais não substituíam um ao outro; nas pequenas cerimônias não se usava o grande animal (大牲): como ousar usar uma pessoa?"; {四卜郊，不從，乃免牲 @左 僖公 31}: "consultaram quatro vezes (卜) sobre o sacrifício 郊, a resposta não foi favorável: então soltaram o animal (牲)".
+
+## 酌
+a: {執豕于牢，酌之用匏 @詩 大雅 公劉}: "pegam o porco no curral, e servem (酌) o vinho com a cabaça"; {泂酌彼行潦，挹彼注茲 @詩 大雅 泂酌}: "longe, tiram (酌) a água das poças da estrada, puxam lá e despejam aqui".
+
+## 饋
+a: {於粲洒埽，陳饋八簋 @詩 小雅 伐木}: "tudo limpo e varrido; servem a comida (饋) em oito vasos 簋"; {爾尚克羞饋祀 @書 酒誥}: "que possais oferecer a comida (饋) aos antepassados".
+
+## 耕
+a: {駿發爾私，終三十里，亦服爾耕，十千維耦 @詩 周頌 噫嘻}: "abri depressa os vossos campos, por trinta li; cuidai de arar (耕), dez mil pares (de lavradores)"; {載芟載柞，其耕澤澤 @詩 周頌 載芟}: "cortam o capim, cortam as árvores; aram (耕), e a terra se desfaz".
+b: {郊而後耕 @左 襄公 7}: "faz-se o sacrifício 郊, e só depois se ara (耕)".
+
+## 穫
+a: {厥父菑，厥子乃弗肯播，矧肯穫 @書 大誥}: "o pai abriu o campo, o filho não quer semear: quanto mais colher (穫)".
+b: {四月秀葽，五月鳴蜩，八月其穫 @詩 國風 七月}: "no quarto mês, o 葽 floresce; no quinto, a cigarra canta; no oitavo, colhe-se (穫)"; {秋大熟，未穫，天大雷電以風 @書 金縢}: "no outono o grão estava maduro, ainda não colhido (穫), e o céu trouxe trovões, raios e vento".
+
+## 菑
+a: {薄言采芑，于彼新田，于此菑畝 @詩 小雅 采芑}: "colhemos o 芑, naquele campo novo, neste campo de um ano (菑)"; {厥父菑，厥子乃弗肯播，矧肯穫 @書 大誥}: "o pai abriu o campo (菑), o filho não quer semear: quanto mais colher".
+
+## 畬
+a: {維莫之春，亦又何求？如何新畬 @詩 周頌 臣工}: "é o fim da primavera, o que mais buscar? Como vão os campos novos e os de três anos (畬)?".
+
 ## 滅
 a: {燎之方揚，寧或滅之。赫赫宗周，褒姒烕之 @詩 小雅 正月}: "a queimada está no auge: quem poderia apagá-la (滅)? A gloriosa Zhou, 褒姒 a extinguiu (烕)": o fogo que se apaga e a dinastia que acaba, com 滅 e 烕 lado a lado (褒姒 era a rainha do rei 幽, o último de Zhou do Oeste).
 b: {若火之燎于原，不可嚮邇，其猶可撲滅 @書 盤庚上}: "como o fogo que queima a planície: não se pode chegar perto; e ainda assim pode ser batido até apagar (撲滅)?"; {楚人滅弦 @左 僖公 5}: "a gente de Chu acabou com (滅) o estado de 弦" (o uso mais comum nas crônicas: pôr fim a um estado).

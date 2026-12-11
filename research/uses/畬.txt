@@ -1,0 +1,7 @@
+===== 畬  a:1  b:0  c:1  d:0  x:0
+-- a Zhou do Oeste (c. 1046-771 AEC): 1 occurrences, 1 clusters
+  [新畬] x1
+     詩經 周頌 臣工 #0: 如何新畬  ‖ 如何新畬？
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [菑畬] x1
+     禮記? 坊記 #0: 不菑畬  ‖ 易曰：『不耕穫，不菑畬，凶。
