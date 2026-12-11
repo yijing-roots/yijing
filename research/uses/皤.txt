@@ -1,0 +1,7 @@
+===== 皤  a:0  b:1  c:0  d:2  x:4
+-- b Primaveras e Outonos (770-c. 450 AEC): 1 occurrences, 1 clusters
+  [皤其] x1
+     春秋左氏傳 宣公 2 (607 AEC) #0: 皤其腹  ‖ 城者謳曰：「睅其目，皤其腹，棄甲而復，于思于思，棄甲復來。
+-- d Han (206 AEC - 220 EC): 2 occurrences, 1 clusters
+  [皤皤] x2
+     漢書 卷100下 #0: 營平皤皤  ‖ 營平皤皤，立功立論，〔一〕以不濟可，上諭其信。

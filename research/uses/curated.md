@@ -3003,3 +3003,127 @@ a: {我田既臧，農夫之慶 @詩 小雅 甫田}: "os meus campos já estão 
 ## 律
 a: {南山律律，飄風弗弗 @詩 小雅 蓼莪}: "o monte do sul, alto e escarpado (律律); o vento forte sopra e sopra".
 b: {聲以和樂，律以平聲 @國 周語下}: "o som faz a música harmoniosa; os tubos (律) acertam o som"; {周易有之，在師之臨曰：『師出以律，否臧凶。』 @左 宣公 12}: uma consulta que cita o [[Hex07L1]] (veja No Zhouyi).
+
+## 帥
+b: {夫帥師，專行謀，誓車旅，君與國政之所圖也，非大子之事也 @左 閔公 2}: quando o duque de 晉 manda o herdeiro, 申生, comandar uma expedição, 里克 protesta: "comandar o exército (帥師), decidir sozinho os planos, fazer o juramento às tropas: isso cabe ao senhor e ao chefe do governo, não ao herdeiro" (e o herdeiro vai assim mesmo: 大子帥師); {子帥以正，孰敢不正 @論 顏淵}: "se o senhor conduz (帥) pelo que é reto, quem ousará não ser reto?".
+c: {將帥不嚴威，民心不專一 @管 第15篇}: "se os comandantes (將帥) não são firmes, o povo não tem um só coração".
+
+## 堅
+a: {既方既皁，既堅既好，不稂不莠 @詩 小雅 大田}: o grão nos campos, "já formado, já com casca, já duro (堅), já bom, sem joio nem erva"; {實堅實好 @詩 大雅 生民}: o grão que 后稷 plantou "ficou duro (堅) e bom".
+c: {城非不高也，池非不深也，兵革非不堅利也 @孟 公孫丑下}: "não é que as muralhas não sejam altas, nem os fossos fundos, nem as armas e couraças duras (堅) e afiadas" (e mesmo assim se abandona a cidade: a terra vale menos que a concórdia).
+d: {故易曰：「履霜，堅冰至。」聖人之見終始微言 @淮 齊俗訓}: depois de contar como os pequenos começos levaram à ruína de 齊 e de 魯: "por isso o Yi diz: 'pisa-se a geada, o gelo duro vem'. Os sábios veem o fim no começo".
+
+## 顯
+a: {執競武王，無競維烈，不顯成康，上帝是皇 @詩 周頌 執競}: "forte foi o rei 武; ninguém igualou o seu feito; muito ilustres (不顯) 成 e 康, o Senhor do Alto os glorificou"; {敬之敬之，天維顯思 @詩 周頌 敬之}: "respeito, respeito! O céu é claro (顯)".
+b: {春秋之稱微而顯 @左 成公 14}: "o modo de dizer da crônica 春秋 é sutil e, no entanto, claro (顯)".
+
+## 原
+a: {周原膴膴，堇荼如飴。爰始爰謀，爰契我龜 @詩 大雅 緜}: quando 古公亶父 chega com o seu povo ao pé do monte 岐: "a planície (原) de Zhou era fértil, até as ervas amargas eram doces como mel; então começaram, então fizeram planos, então gravaram a nossa tartaruga" (a consulta, antes de construir as casas); {畇畇原隰，曾孫田之 @詩 小雅 信南山}: "bem lavrados, os campos altos (原) e baixos (隰), o descendente os cultiva".
+c: {大卜：掌三兆之法，一曰「玉兆」，二曰「瓦兆」，三曰「原兆」 @周禮 春官宗伯}: "o grande adivinho cuida das três maneiras de ler as rachaduras: a de jade, a de barro e a 原兆" (a que 干寶 liga ao 原筮 do [[Hex08]]).
+
+## 素
+b: {素衣朱襮，從子于沃 @詩 國風 揚之水}: "roupa branca (素衣), gola vermelha, eu te sigo até 沃"; {繪事後素 @論 八佾}: 孔子, sobre um verso: "na pintura, o branco (素) vem depois" (ou: "pinta-se sobre o fundo branco").
+c: {君子素其位而行，不願乎其外 @禮記 中庸}: "o senhor age conforme (素) a posição em que está, e não deseja o que está fora dela" (e continua: rico, age como rico; pobre, como pobre).
+
+## 祥
+a: {大人占之，維熊維羆，男子之祥。維虺維蛇，女子之祥 @詩 小雅 斯干}: a interpretação de um sonho: "o grande homem o interpreta: os ursos são o sinal (祥) de um menino; as serpentes, o sinal de uma menina"; {文定厥祥，親迎于渭 @詩 大雅 大明}: o rei 文 "fixou o sinal (祥) e foi ele mesmo buscar a noiva no rio 渭".
+b: {辭順而弗從，不祥 @左 文公 14}: "(o pedido) é razoável; não o atender traria mau agouro (不祥)".
+
+## 旋
+a: {此邦之人，不我肯榖。言旋言歸，復我邦族 @詩 小雅 黃鳥}: "a gente deste país não quer me tratar bem; vou dar a volta (旋), vou voltar, de volta ao meu povo".
+b: {進退不可，周旋不能，君必悔之 @左 僖公 15}: "sem poder avançar nem recuar, sem poder dar a volta (周旋), o senhor vai se arrepender" (sobre cavalos de fora numa batalha).
+
+## 荒
+a: {天作高山，大王荒之 @詩 周頌 天作}: "o céu fez a montanha alta; o grande rei (大王) a ocupou e a fez grande (荒)"; {我聞曰：昔在殷王中宗，嚴恭寅畏，天命自度，治民祗懼，不敢荒寧 @書 無逸}: "ouvi dizer que o rei 中宗 de Yin era severo e respeitoso, governava o povo com cuidado e não ousava se descuidar nem descansar (荒寧)".
+b: {好樂無荒，良士瞿瞿 @詩 國風 蟋蟀}: "goza a vida, mas sem descuido (荒); o homem bom está sempre atento".
+
+## 馮
+a: {不敢暴虎，不敢馮河。人知其一，莫知其他 @詩 小雅 小旻}: "não se ousa enfrentar o tigre de mãos vazias, não se ousa atravessar o rio a pé (馮河); as pessoas conhecem esse perigo, mas não conhecem os outros".
+b: {暴虎馮河，死而無悔者，吾不與也 @論 述而}: 孔子: "quem enfrenta o tigre de mãos vazias e atravessa o rio a pé (馮河), e morreria sem se arrepender, a esse eu não levaria comigo"; {神所馮依，將在德矣 @左 僖公 5}: "aquilo em que os espíritos se apoiam (馮依) é a virtude".
+
+## 河
+a: {懷柔百神，及河喬嶽 @詩 周頌 時邁}: o rei "acalma e agrada todos os espíritos, até o Rio (河) e as montanhas altas"; {我卜河朔黎水 @書 洛誥}: o duque de Zhou: "consultei a tartaruga sobre (o lugar) ao norte do Rio (河), junto ao rio 黎".
+b: {賜我先君履，東至于海，西至于河 @左 僖公 4}: "deram ao nosso primeiro senhor o território por onde andar: a leste até o mar, a oeste até o Rio (河)".
+
+## 遐
+a: {降爾遐福，維日不足 @詩 小雅 天保}: "(o céu) te manda uma sorte que vai longe (遐福); os dias não bastam (para recebê-la)"; {其人如玉，毋金玉爾音，而有遐心 @詩 小雅 白駒}: "és como o jade; não guardes as tuas palavras como ouro e jade, nem tenhas o coração longe (遐心)".
+b: {遵彼汝墳，伐其條肄。既見君子，不我遐棄 @詩 國風 汝墳}: "pela margem do rio 汝, corto os brotos novos; já vi o meu senhor: ele não me deixou de lado, longe (遐棄)".
+
+## 陂
+b: {彼澤之陂，有蒲與荷 @詩 國風 澤陂}: "na margem (陂) daquele lago há juncos e lótus"; {澤不陂，川不梁 @國 周語中}: num país mal cuidado, "os lagos não têm diques (陂), os rios não têm pontes".
+
+## 疇
+b: {我有田疇，子產殖之 @左 襄公 30}: uma canção do povo de 鄭: "temos campos lavrados (田疇): 子產 os fez produzir"; {田疇荒蕪，資用乏匱 @國 周語下}: "os campos (田疇) viram mato, as provisões faltam"; {疇昔之羊，子為政 @左 宣公 2}: o cocheiro que não ganhou da carne: "o carneiro de outro dia (疇昔), quem mandava era você; hoje quem manda sou eu" (e leva o carro para o meio dos inimigos); {天乃錫禹洪范九疇 @書 洪範}: "então o céu deu a 禹 o grande modelo em nove partes (九疇, 'nove categorias')".
+
+## 傾
+a: {哲夫成城，哲婦傾城 @詩 大雅 瞻卬}: "o homem sábio ergue a cidade, a mulher sábia derruba (傾) a cidade"; {曾是莫聽，大命以傾 @詩 大雅 蕩}: "e ninguém escutou: o grande mandato caiu (傾)".
+b: {蓋均無貧，和無寡，安無傾 @論 季氏}: "onde há igualdade não há pobreza, onde há harmonia não há poucos, onde há paz não há queda (傾)".
+
+## 伏
+a: {王在靈囿，麀鹿攸伏 @詩 大雅 靈臺}: "o rei está no parque sagrado, onde as corças se deitam (伏)"; {潛雖伏矣，亦孔之炤 @詩 小雅 正月}: o peixe no lago: "mesmo mergulhado e escondido (伏), é bem visível".
+b: {寡君越在草莽，未獲所伏 @左 定公 4}: 申包胥 pede socorro a 秦: "o meu senhor fugiu para o mato (草莽) e ainda não achou onde se deitar (伏)".
+
+## 莽
+b: {吳日敝於兵，暴骨如莽 @左 哀公 1}: "吳 se gasta a cada dia na guerra: os ossos ficam expostos como o capim (莽)".
+c: {在國曰市井之臣，在野曰草莽之臣，皆謂庶人 @孟 萬章下}: "na cidade se diz 'servo do mercado', no campo 'servo do mato (草莽)': os dois querem dizer o povo comum".
+
+## 興
+a: {夙興夜寐，毋忝爾所生 @詩 小雅 小宛}: "levanta-te cedo (夙興), deita-te tarde, não envergonhes quem te deu a vida"; {乃寢乃興，乃占我夢 @詩 小雅 斯干}: "deito-me, levanto-me (興), e interpreto o meu sonho"; {有渰萋萋，興雨祁祁 @詩 小雅 大田}: "as nuvens se juntam, a chuva se levanta (興) farta".
+
+## 攻
+a: {經始靈臺，經之營之。庶民攻之，不日成之 @詩 大雅 靈臺}: "começaram a medir a torre sagrada, mediram e planejaram; o povo a trabalhou (攻), em poucos dias ficou pronta"; {它山之石，可以攻玉 @詩 小雅 鶴鳴}: "a pedra de outro monte serve para trabalhar (攻) o jade"; {我車既攻，我馬既同 @詩 小雅 車攻}: "os nossos carros estão prontos (攻), os nossos cavalos emparelhados".
+b: {令軍吏呼城，儆將攻之 @國 晉語九}: "mandou os oficiais gritarem à cidade, avisando que iam atacá-la (攻)".
+
+## 彭
+a: {出車彭彭，旂旐央央 @詩 小雅 出車}: "os carros saem com estrondo (彭彭), as bandeiras brilham".
+b: {汶水湯湯，行人彭彭 @詩 國風 載驅}: "o rio 汶 corre cheio, os viajantes passam em multidão (彭彭)"; {清人在彭，駟介旁旁 @詩 國風 清人}: "os homens de 清 estão em 彭 (um lugar); as quatro parelhas de couraça, fortes (旁旁)".
+
+## 撝
+c: {莊王親自手旌，左右撝軍退舍七里 @公羊 宣公}: "o rei 莊 em pessoa pegou a bandeira e, agitando-a (撝) à esquerda e à direita, fez o exército recuar sete léguas".
+
+## 侵
+a: {密人不恭，敢距大邦，侵阮徂共 @詩 大雅 皇矣}: "o povo de 密 não foi respeitoso: ousou resistir ao grande país, invadiu (侵) 阮 e foi até 共".
+b: {凡師有鐘鼓曰伐，無曰侵，輕曰襲 @左 莊公 29}: "quando o exército vai com sinos e tambores, chama-se 伐 (atacar); sem eles, 侵 (invadir); leve e de surpresa, 襲".
+
+## 盱
+a: {壹者之來，云何其盱 @詩 小雅 何人斯}: "se ao menos viesses uma vez! como eu olho ansioso (盱) à tua espera"; {我不見兮，云何盱矣 @詩 小雅 都人士}: "não os vejo mais: como fico aflito (盱)".
+c: {而睢睢盱盱，而誰與居 @莊 寓言}: 老子 a 陽子居: "com esse teu ar altivo, olhando de cima (睢睢盱盱), quem vai querer ficar contigo?".
+
+## 盍
+b: {顏淵、季路侍。子曰：「盍各言爾志？」 @論 公冶長}: 孔子 aos discípulos: "por que não (盍) diz cada um a sua vontade?"; {盍姑內省德乎，無闕而後動 @左 僖公 19}: "por que não (盍) examinar primeiro a própria virtude, e só agir quando não houver falha?".
+
+## 顒
+a: {顒顒卬卬，如圭如璋，令聞令望 @詩 大雅 卷阿}: "solenes (顒顒) e altivos, como as placas de jade 圭 e 璋, de boa fama e bela presença"; {四牡脩廣，其大有顒 @詩 小雅 六月}: "os quatro cavalos, compridos e largos, são grandes, de cabeça grande (顒)".
+
+## 屨
+a: {糾糾葛屨，可以履霜 @詩 小雅 大東}: "sandálias (屨) de cânhamo trançado, e é com elas que se pisa a geada" (a pobreza do povo do leste).
+b: {葛屨五兩，冠緌雙止 @詩 國風 南山}: "as sandálias (屨) de cânhamo vão aos pares, as fitas do chapéu também".
+
+## 胏
+* Não aparece nos textos mais antigos que temos; no 漢書 só em 胏附 ("parente próximo").
+
+## 皤
+b: {睅其目，皤其腹，棄甲而復 @左 宣公 2}: a canção dos que construíam a muralha, zombando de 華元, que fora capturado e voltou: "de olhos arregalados, de barriga inchada (皤), largou a couraça e voltou".
+
+## 獄
+b: {非佞折獄，惟良折獄 @書 呂刑}: "não é o de boa lábia que decide (折) o processo (獄): é o bom que decide o processo".
+
+## 貫
+a: {及爾如貫，諒不我知 @詩 小雅 何人斯}: "eu e tu éramos como (conchas) num mesmo cordão (貫): e não me conheces de verdade?".
+b: {三歲貫女，莫我肯顧 @詩 國風 碩鼠}: ao rato grande: "três anos te servimos, acostumados a ti (貫), e tu não queres saber de nós"; {舞則選兮，射則貫兮，四矢反兮 @詩 國風 猗嗟}: "na dança, ele é perfeito; no tiro, atravessa (貫) o alvo, as quatro flechas no mesmo lugar"; {予一以貫之 @論 衞靈公}: 孔子: "eu tenho um só (fio) que atravessa (貫) tudo".
+
+## 寵
+b: {遂伐驪戎，克之。獲驪姬以歸，有寵，立以為夫人 @國 晉語一}: "atacou os 驪戎 e os venceu; trouxe 驪姬, que ganhou o seu favor (有寵), e a fez esposa principal" (o começo de uma longa desgraça em 晉); {哀無德，不哀無寵 @國 晉語九}: "lamenta-se não ter virtude, não se lamenta não ter favor (寵)".
+
+## 果
+b: {惡果敢而窒者 @論 陽貨}: 孔子 detesta "os decididos (果敢) que são fechados"; {欒伯請公族大夫，公曰：「荀家惇惠，荀會文敏，黶也果敢 @國 晉語七}: "荀家 é generoso, 荀會 é culto e rápido, 黶 é decidido (果敢)".
+c: {夫柤梨橘柚果蓏之屬，實熟則剝則辱，大枝折，小枝泄 @莊 人間世}: o carvalho sagrado fala em sonho: "a pereira, a laranjeira, o pomelo, as árvores de fruto (果): quando o fruto amadurece, são despojadas (剝) e maltratadas, os galhos grandes quebrados, os pequenos arrancados" (por isso a árvore inútil vive muito).
+
+## 廬
+a: {中田有廬，疆埸有瓜。是剝是菹，獻之皇祖 @詩 小雅 信南山}: "no meio do campo há uma cabana (廬); nos limites, há melões; descascam-nos (剝) e os põem em conserva, e os oferecem ao augusto antepassado" (廬 e 剝 juntos, como no [[Hex23L6]]); {于時廬旅，于時言言，于時語語 @詩 大雅 公劉}: quando 公劉 chega ao novo lugar: "ali fizeram abrigos (廬) para os viajantes, ali falaram e conversaram".
+
+## 遠
+a: {取譬不遠，昊天不忒 @詩 大雅 抑}: "o exemplo não está longe (不遠): o céu imenso não erra"; {柔遠能邇，以定我王 @詩 大雅 民勞}: "acalmar os de longe (遠), cuidar dos de perto, para firmar o nosso rei"; {兄弟昏姻，無胥遠矣 @詩 小雅 角弓}: "irmãos e parentes por casamento, não se afastem (遠) uns dos outros".
+
+## 褫
+c: {褫人衣以酤酒，孔丘不問酒之所由來而飲 @墨 非儒下}: numa crítica a 孔子: "(子路) tirou (褫) a roupa de alguém para comprar vinho, e 孔丘 bebeu sem perguntar de onde vinha o vinho".

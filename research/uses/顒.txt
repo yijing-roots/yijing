@@ -1,0 +1,12 @@
+===== 顒  a:3  b:0  c:2  d:2  x:28
+-- a Zhou do Oeste (c. 1046-771 AEC): 3 occurrences, 2 clusters
+  [顒顒] x2
+     詩經 大雅 卷阿 #0: 顒顒卬卬  ‖ 顒顒卬卬，如圭如璋，令聞令望。
+  [有顒] x1
+     詩經? 小雅 六月 #0: 其大有顒  ‖ 四牡脩廣，其大有顒。
+-- c Reinos Combatentes (c. 450-221 AEC): 2 occurrences, 1 clusters
+  [顒顒] x2
+     荀子 正名篇 #0: “顒顒卬卬  ‖ 詩曰：“顒顒卬卬，如圭如璋，令聞令望，豈弟君子，四方為綱。
+-- d Han (206 AEC - 220 EC): 2 occurrences, 1 clusters
+  [顒顒] x2
+     淮南子 俶真訓 #0: 而群生莫不顒顒然  ‖ 是故聖人呼吸陰陽之氣，而群生莫不顒顒然，仰其德以和順。
