@@ -20,7 +20,7 @@ O nome do [[Hex32]] (恆) é escrito no Manuscrito de Xangai sem o coração (�
     * No meio, a lua (月) entre eles; o [[Shuowen Jiezi]] vê a lua crescente que se renova sempre, e por isso "constante".
 * O 《說文》 dá uma forma antiga de 恆 feita de 二 e 月 (古文恆从月), e explica: a lua entre o céu e a terra.
 * No mesmo hexagrama, quando 恆 é verbo ("manter constante", [[Hex32L3]], [[Hex32L5]]), o manuscrito escreve [[⿰糸𠄨-sh]], com 糸 (fio) ao lado.
-* O Manuscrito de Mawangdui escreve 恆 com o coração, como o texto recebido.
+* O Manuscrito de Mawangdui também escreve sem o coração: [[亙-mw]], a lua entre dois traços (corrigido em 2026-12-11, seguindo as fotos; antes dizíamos que tinha 恆, como os editores imprimem).
 * Aparece em: [[Hex32]] (nome e julgamento), [[Hex32L1]] e [[Hex32L6]].
 * Também no [[Hex05L1]] (利用恆), escrito 利用𠄨 ([[Shangbo III]], p.18 do PDF, tira 2), e no [[Hex16L5]] (恆不死), escrito 𠄨不死 ([[Shangbo III]], p.31 do PDF, tira 15); o mesmo caractere com que os editores escrevem o nome do [[Hex32]] (恆).
 
@@ -39,7 +39,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * No 老子 de 郭店 está "此亙足矣" ("isto é sempre bastante"), onde o 老子 de Mawangdui escreve 恆.
 
 ### Na literatura
-Segundo o [[Shangbo Jishi III]], p.89-92 do livro (p.93-96 do PDF), sobre o [[Hex32]]: os editores leem o nome do hexagrama como 恆, como Mawangdui e o texto recebido; os estudiosos discutem as linhas (o 浚 / 振 do [[Hex32L1]] e do [[Hex32L6]]: 廖名春, 2004-04-16, lê 振恆 como "abalar o que é constante"; 劉大鈞, 2004-05, compara o 浚恆 da linha 1 com o 振恆 da linha 6, que Mawangdui escreve do mesmo modo), não a forma deste caractere.
+Segundo o [[Shangbo Jishi III]], p.89-92 do livro (p.93-96 do PDF), sobre o [[Hex32]]: os editores leem o nome do hexagrama como 恆, como o texto recebido (Mawangdui tem [[亙-mw]]); os estudiosos discutem as linhas (o 浚 / 振 do [[Hex32L1]] e do [[Hex32L6]]: 廖名春, 2004-04-16, lê 振恆 como "abalar o que é constante"; 劉大鈞, 2004-05, compara o 浚恆 da linha 1 com o 振恆 da linha 6, que Mawangdui escreve do mesmo modo), não a forma deste caractere.
 
 ## Interpretações
 * ([[CUHK Lexis]], segundo 何琳儀 e 徐灝) A lua incompleta entre o céu e a terra é o que dura (veja as formas antigas acima).

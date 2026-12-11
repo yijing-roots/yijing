@@ -12,13 +12,13 @@ No [[Hex40L6]] (公用射隼于高墉之上), onde o texto recebido tem 隼 ("o 
 ![Foto do Museu de Hunan](/chinese/pict/夐-mw-hn-2.png)
 
 ::: figcaption
-[[Hunan Museum]] — foto de 2009, coluna 43上, no [[Hex32L1]] (初六夐恆)
+[[Hunan Museum]] — foto de 2009, coluna 43上, no [[Hex32L1]] (初六夐亙)
 :::
 
 ![Foto do Museu de Hunan](/chinese/pict/夐-mw-hn-3.png)
 
 ::: figcaption
-[[Hunan Museum]] — foto de 2009, coluna 43下, no [[Hex32L6]] (尚六夐恆兇)
+[[Hunan Museum]] — foto de 2009, coluna 43下, no [[Hex32L6]] (尚六夐亙兇)
 :::
 
 ::: older-photos
@@ -53,7 +53,7 @@ No [[Hex40L6]] (公用射隼于高墉之上), onde o texto recebido tem 隼 ("o 
     * 目: o olho.
     * 夂: embaixo, um pé que anda (ou, no [[Shuowen Jiezi]], 人 e 穴, "uma pessoa sobre uma cova", veja abaixo).
     * Na seda, as três ocorrências têm a mesma forma: em cima o traço curvo, no meio uma caixa alta com quatro ou cinco traços horizontais (o 目, com o pequeno 冖 junto), embaixo um traço que desce para a esquerda e um traço grosso para a direita (夂). Na nossa leitura das fotos, o pequeno 冖 não se distingue do 目 (observação nossa, 2026-12-10).
-* Na coluna 40上, o 夐 é o 7º caractere: 人 (o fim do [[Hex40L5]]), 尚, 六, 公, 用, 射, 夐, 于, 高, 庸. Nas colunas 43上 e 43下, vem logo depois de 初六 e de 尚六, antes de 恆.
+* Na coluna 40上, o 夐 é o 7º caractere: 人 (o fim do [[Hex40L5]]), 尚, 六, 公, 用, 射, 夐, 于, 高, 庸. Nas colunas 43上 e 43下, vem logo depois de 初六 e de 尚六, antes de [[亙-mw]] (o 恆 do texto recebido).
 * As notas do [[Jicheng III]] (citando 張政烺):
     * Sobre o [[Hex40L6]] (p.27 do PDF): "夐，卷後佚書《二三子問》作鵻，王弼本作隼。隼爲鵻之異體字，見《說文・鳥部》。夐與隼古音近相通" — o [[Ersanzi wen]] (um texto do mesmo rolo de seda) escreve 鵻; 王弼 tem 隼; 隼 é uma variante de 鵻 (o [[Shuowen Jiezi]]); 夐 e 隼 tinham sons próximos.
     * Sobre o [[Hex32L1]] (p.28 do PDF): 夐 é 浚 em 王弼, e no [[Hex32L6]] 王弼 tem 振; 夐, 浚 e 振 tinham sons próximos e podiam ser trocados; "só o texto de 王弼 os separou em dois caracteres, o que parece um erro" (唯王弼本歧爲二字，似誤).
