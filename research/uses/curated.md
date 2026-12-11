@@ -2508,3 +2508,26 @@ b: {學而不思則罔 @論 爲政}: "aprender sem pensar é ficar perdido (enre
 ## 觸
 b: {觸槐而死 @左 宣公 2}: "(鉏麑) atirou-se contra a acácia e morreu" (mandado matar 趙盾, não quis matar um homem justo).
 c: {羊起而觸之，折其腳 @墨 明鬼下}: no juramento diante dos espíritos, "o carneiro se ergueu, marrou-o e quebrou-lhe a perna" (ao culpado).
+
+## 允
+a: {顯允君子，莫不令德 @詩 小雅 湛露}: "nobres ilustres e verdadeiros: nenhum sem boa virtude"; {允王維后 @詩 周頌 時邁}: "o rei verdadeiro é o soberano".
+b: {允執其中 @論 堯曰}: 堯 a 舜: "segura fielmente o meio".
+
+## 遄
+a: {以峙其粻，式遄其行 @詩 大雅 崧高}: "preparou as provisões, para que a viagem fosse rápida".
+b: {人而無禮，胡不遄死 @詩 國風 相鼠}: "um homem sem os ritos: por que não morre logo?".
+
+## 違
+a: {王害不違卜 @書 大誥}: "como o rei não seguiria a tartaruga?" (害 = 曷; os conselheiros pedem que ele vá contra o oráculo); {謀之其臧，則具是違 @詩 小雅 小旻}: "os planos bons, todos os contrariam".
+b: {回也，其心三月不違仁 @論 雍也}: "顏回: o seu coração, por três meses, não se afasta da bondade".
+
+## 惠
+a: {惠我無疆，子孫保之 @詩 周頌 烈文}: "favorece-nos sem fim, e os filhos e netos o guardarão"; {惠于宗公，神罔時怨 @詩 大雅 思齊}: "obediente aos antepassados do clã: os espíritos não tinham queixa".
+b: {惠而好我，攜手同行 @詩 國風 北風}: "quem é bom e gosta de mim, de mãos dadas vamos juntos"; {君子惠而不費 @論 堯曰}: "o nobre favorece sem gastar".
+
+## 亂
+a: {喪亂既平，既安且寧 @詩 小雅 常棣}: "a morte e a desordem já passaram: há paz e sossego"; {涉渭為亂 @詩 大雅 公劉}: "atravessou o 渭 direto (亂), pela corrente" (como no 爾雅).
+b: {亂臣十人 @論 泰伯}: "tenho dez ministros que põem em ordem" (o rei 武: 亂 no sentido antigo, "governar").
+
+## 覿
+b: {大夫宗婦覿，用幣 @左 莊公}: "os grandes oficiais e as mulheres do clã se apresentaram (à duquesa), com presentes de seda"; {龍不我覿也 @左 昭公 19}: "os dragões não vêm me ver" (子產, quando dragões brigaram no rio).
