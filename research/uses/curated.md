@@ -2384,3 +2384,131 @@ c: {今子有五石之瓠，何不慮以爲大樽，而浮乎江湖 @莊 逍遙�
 ## 斗
 a: {維北有斗，不可以挹酒漿 @詩 小雅 大東}: "ao norte há a Concha (a Ursa Maior), mas não serve para tirar vinho"; {酌以大斗，以祈黃耇 @詩 大雅 行葦}: "servem (o vinho) com a concha grande, pedindo vida longa".
 b: {斗筲之人，何足算也 @論 子路}: 孔子 sobre os governantes do seu tempo: "gente de 斗 e de cesto (de pouca medida): nem vale a pena contar".
+
+## 富
+a: {哿矣富人，哀此惸獨 @詩 小雅 正月}: "os ricos (富人) estão bem; tenho pena dos sozinhos e sem ninguém".
+b: {貧而無諂，富而無驕 @論 學而}: "pobre sem bajular, rico (富) sem soberba".
+c: {富歲，子弟多賴；兇歲，子弟多暴 @孟 告子上}: "nos anos fartos (富歲), os jovens são quase todos bons; nos anos maus, quase todos violentos" (富 da colheita, como 凶 do ano ruim).
+
+## 宜
+a: {宜民宜人，受祿于天 @詩 大雅 假樂}: o senhor "faz bem (宜) ao povo, faz bem às pessoas, e recebe a fortuna do céu".
+b: {之子于歸，宜其室家 @詩 國風 桃夭}: "esta moça vai para a casa do marido, fará bem (宜) à sua casa"; {子之欲歸，不亦宜乎 @左 僖公 22}: "que o senhor queira voltar, não é natural (宜)?".
+c: {天子將出，類乎上帝，宜乎社，造乎禰 @禮 王制}: antes de partir, o filho do céu faz o rito 類 ao deus do alto, o rito 宜 no altar da terra (社) e o 造 no templo do pai: 宜 como nome de uma oferenda.
+
+## 交
+a: {獻醻交錯 @詩 小雅 楚茨}: no banquete do sacrifício, "as taças oferecidas e devolvidas se cruzam (交錯)"; {交交桑扈，率場啄粟 @詩 小雅 小宛}: "o pássaro 桑扈 vai e vem (交交), passa pela eira bicando o grão".
+b: {晏平仲善與人交，久而敬之 @論 公冶長}: "晏平仲 sabia tratar (交) com as pessoas: com o tempo, o respeitavam ainda mais".
+c: {君子之戹於陳、蔡之間，無上下之交也 @孟 盡心下}: "o mestre ficou preso entre 陳 e 蔡 porque não tinha relações (交) com os de cima nem com os de baixo".
+
+## 成
+a: {肇禋。迄用有成，維周之禎 @詩 周頌 維清}: "começaram a oferenda da fumaça; até hoje teve bom fim (有成): é a fortuna de Zhou"; {維此六月，既成我服 @詩 小雅 六月}: "neste sexto mês, já estão prontas (既成) as nossas roupas (de guerra)".
+b: {惟敬五刑，以成三德 @書 呂刑}: "com cuidado nas cinco penas, para completar (成) as três virtudes".
+c: {犧牲不成，粢盛不潔，衣服不備，不敢以祭 @孟 滕文公下}: "se as vítimas não estão prontas (不成), o grão não está limpo e as roupas não estão completas, não se ousa fazer o sacrifício".
+
+## 白
+a: {皎皎白駒，食我場苗 @詩 小雅 白駒}: "o potro branco (白駒), brilhante, come os brotos da minha horta"; {有客有客，亦白其馬 @詩 周頌 有客}: "um hóspede, um hóspede, e os seus cavalos são brancos (白)" (o hóspede é lido como o senhor de 宋, descendente de 殷).
+b: {野有死麕，白茅包之 @詩 國風 野有死麕}: "no campo há uma corça morta, embrulhada no capim branco (白茅)".
+c: {殷人尚白，大事斂用日中，戎事乘翰，牲用白 @禮 檀弓上}: "o povo de 殷 preferia o branco (白): nos funerais, amortalhava ao meio-dia; na guerra, montava cavalos 翰; as vítimas eram brancas".
+
+## 帝
+a: {帝謂文王：無然畔援，無然歆羨 @詩 大雅 皇矣}: "帝 disse ao rei 文: não sejas inconstante, não sejas cobiçoso" (帝 fala ao rei, como uma pessoa).
+b: {帝命不違，至于湯齊 @詩 商頌 長發}: no hino dos descendentes de Shang, "a ordem de 帝 não foi desobedecida, até 湯 (o fundador)".
+c: {其日甲乙。其帝大皡，其神句芒 @禮 月令}: no primeiro mês da primavera (孟春), "os seus dias são 甲 e 乙; o seu 帝 é 大皡, o seu espírito é 句芒": um 帝 para cada estação e direção.
+
+## 幽
+a: {伐木丁丁，鳥鳴嚶嚶。出自幽谷，遷于喬木 @詩 小雅 伐木}: "cortam árvores, tóc tóc; o pássaro canta, ying ying; sai do vale escuro (幽谷) e muda para a árvore alta" (o 幽谷 do [[Hex47L1]]); {秩秩斯干，幽幽南山 @詩 小雅 斯干}: "corre o riacho, fundo (幽幽) é o monte do sul".
+b: {幽王二年，西周三川皆震 @國 周語上}: "no segundo ano do rei 幽 (c. 780 AEC), os três rios de Zhou do Oeste tremeram" (um terremoto: 幽 como nome do rei).
+c: {吾聞出於幽谷遷于喬木者，未聞下喬木而入於幽谷者 @孟 滕文公上}: "ouvi falar de quem sai do vale escuro (幽谷) para a árvore alta; nunca de quem desce da árvore alta para entrar no vale escuro" (citando o poema; o "entrar no vale escuro" é o do [[Hex47L1]]).
+
+## 望
+a: {惟二月既望，越六日乙未，王朝步自周，則至于豐 @書 召誥}: "no segundo mês, passada a lua cheia (既望), seis dias depois, no dia 乙未, o rei partiu de manhã de 周 e chegou a 豐" (既望 como data, como no [[Hex54L5]] de Mawangdui).
+b: {燕燕于飛，差池其羽。之子于歸，遠送于野。瞻望弗及，泣涕如雨 @詩 國風 燕燕}: "as andorinhas vão voando… esta moça vai para a casa do marido; fui levá-la longe, até o campo; olho ao longe (瞻望) e não a alcanço, e choro como chuva".
+c: {民望之，若大旱之望雲霓也 @孟 梁惠王下}: "o povo o esperava (望) como, na grande seca, se espera (望) as nuvens e o arco-íris".
+
+## 習
+a: {習習谷風，維風及雨 @詩 小雅 谷風}: "sopra e sopra (習習) o vento do vale, vento e depois chuva" (習習, o vento que volta e volta).
+b: {乃卜三龜，一習吉 @書 金縢}: "então consultaram três cascos de tartaruga, e todos repetiram (一習) 'fortuna'" (習 como nos ossos: a consulta que dá o mesmo resultado de novo); {學而時習之，不亦說乎 @論 學而}: "aprender e, no tempo certo, praticar (習) o que se aprendeu: não é uma alegria?".
+c: {左右近習 @韓 八姦}: "os da direita e da esquerda, os íntimos (近習)": os que estão sempre perto do senhor.
+
+## 章
+a: {倬彼雲漢，為章于天 @詩 大雅 棫樸}: "vasta, a Via Láctea faz um desenho (章) no céu"; e, logo depois, {追琢其章，金玉其相 @詩 大雅 棫樸}: "gravado e polido o seu padrão (章), de ouro e jade a sua forma".
+b: {吾黨之小子狂簡，斐然成章，不知所以裁之 @論 公冶長}: "os jovens da minha terra são ousados e simples; têm um brilho que já forma um padrão (成章), mas não sabem como cortá-lo (como um tecido)".
+c: {非以刻鏤華文章之色以爲不美也 @墨 非樂上}: "não é que (o mestre 墨) achasse feias as cores das gravuras e dos padrões (文章)".
+
+## 虩
+* Não aparece nos textos transmitidos que temos (edições do Wikisource), fora o Zhouyi e os seus comentários. O [[Shuowen Jiezi]] e o [[Jingdian Shiwen]] (acima) são os mais antigos que o explicam.
+
+## 啞
+c: {又吞炭為啞，變其音 @策 趙 一}: 豫讓, para não ser reconhecido, "engoliu carvão para ficar rouco (啞), mudou a voz": 啞 "mudo, rouco".
+d: {故夫烏之啞啞，鵲之唶唶，豈嘗為寒暑燥溼變其聲哉 @淮 原道訓}: "o corvo faz 啞啞, a pega faz 唶唶: por acaso mudam o canto com o frio ou o calor, a seca ou a chuva?"; {或人啞爾笑曰 @法 01}: "alguém riu, 啞 (às gargalhadas), e disse".
+
+## 鬼
+a: {內奰于中國，覃及鬼方 @詩 大雅 蕩}: "a ira dentro do país do meio chega até os 鬼方" (o 鬼方 do [[Hex63L3]] e do [[Hex64L4]]); {為鬼為蜮，則不可得 @詩 小雅 何人斯}: "se fosses um 鬼 ou um 蜮 (um bicho da água que ataca sem ser visto, segundo a tradição; de memória), não te poderia ver".
+b: {鬼猶求食，若敖氏之鬼，不其餒而 @左 宣公 4}: "os mortos (鬼) ainda pedem comida: os 鬼 do clã 若敖 não vão passar fome?" (quem chora sabe que a família vai acabar, e com ela as oferendas); {鬼有所歸，乃不為厲 @左 昭公 7}: "o 鬼 que tem para onde voltar (歸) não se torna um espírito mau"; {非其鬼而祭之，諂也 @論 爲政}: "fazer oferendas a um 鬼 que não é o seu é bajulação".
+
+## 禴
+a: {禴祠烝嘗，于公先王 @詩 小雅 天保}: as quatro oferendas das estações, 禴, 祠, 烝 e 嘗, "aos senhores e aos reis passados".
+c: {易曰：『東鄰殺牛，不如西鄰之禴祭，寔受其福。』 @禮 坊記}: o 坊記 cita a [[Hex63L5]] (com 寔 por 實) para ensinar que a pobreza não dispensa o rito.
+d: {春祭曰祠，夏祭曰禴，秋祭曰嘗，冬祭曰烝 @說苑 卷19}: "a oferenda da primavera se chama 祠, a do verão 禴, a do outono 嘗, a do inverno 烝".
+
+## 渝
+a: {敬天之渝，無敢馳驅 @詩 大雅 板}: "respeita as mudanças (渝) do céu, não ouses correr à solta".
+b: {有渝此盟，明神殛之 @左 僖公 28}: "quem mudar (渝) este pacto, que os espíritos brilhantes o castiguem"; {專之渝，攘公之羭 @左 僖公 4}: num oráculo da tartaruga (繇), versos rimados: "o favor exclusivo se corrompe (渝), e rouba o carneiro do senhor" (o sentido exato é discutido; 渝 rima com 羭).
+c: {世不渝而民不易 @墨 非命下}: "o mundo não mudou (不渝) e o povo não mudou".
+
+## 錫
+a: {錫爾介圭，以作爾寶 @詩 大雅 崧高}: o rei ao senhor de 申: "dou-te (錫) o grande 圭 de jade, para ser o teu tesouro".
+b: {天王使毛伯來錫公命 @左 文公 1}: "o rei do céu (o rei de Zhou) mandou o senhor 毛 vir dar (錫) ao duque a nomeação (命)" (o 錫命 do [[Hex07L2]]).
+c: {六分其金而錫居一，謂之鐘鼎之齊 @周禮 冬官考工記}: "dividido o metal em seis partes, o estanho (錫) sendo uma, é a liga dos sinos e dos caldeirões" (o bronze; 錫 no sentido de "estanho").
+
+## 躬
+a: {命之不易，無遏爾躬 @詩 大雅 文王}: "o mandato (do céu) não é fácil: que não se acabe em ti (爾躬, 'na tua pessoa')"; {予亦致天之罰于爾躬 @書 多士}: o rei aos de 殷: "eu levarei o castigo do céu à vossa própria pessoa (爾躬)".
+b: {古者言之不出，恥躬之不逮也 @論 里仁}: "os antigos não deixavam sair as palavras: tinham vergonha de que a própria pessoa (躬) não as alcançasse"; {入公門，鞠躬如也 @論 鄉黨}: "ao entrar na porta do senhor, curvava o corpo (鞠躬)"; {躬自厚而薄責於人，則遠怨矣 @論 衞靈公}: "exigir muito de si mesmo (躬自) e pouco dos outros afasta o rancor".
+
+## 幹
+a: {今爾惟時宅爾邑，繼爾居，爾厥有幹有年于兹洛 @書 多士}: o rei aos de 殷, levados para 洛: "agora morai na vossa cidade, continuai a vossa casa, e tereis trabalho (幹) e anos (de vida) aqui em 洛" (o sentido de 幹 aqui é discutido).
+b: {禮，國之幹也 @左 僖公 11}: "o rito é o tronco (幹) do estado"; {愛親明賢，政之幹也 @國 晉語四}: "amar os parentes e reconhecer os capazes é o tronco (幹) do governo".
+c: {皮幹筋角之徵甚重 @管 第80篇}: "os tributos de peles, hastes (幹, a madeira dos arcos), tendões e chifres são muito pesados".
+
+## 維
+a: {皎皎白駒，食我場苗。縶之維之，以永今朝 @詩 小雅 白駒}: "o potro branco, brilhante, come os brotos da minha horta; prendo-o, amarro-o (維之), para que esta manhã dure" (維之, como no [[Hex17L6]]); {王事多難，維其棘矣 @詩 小雅 出車}: "os assuntos do rei têm muitas dificuldades: é (維) urgente" (a palavrinha).
+b: {維鵲有巢，維鳩居之 @詩 國風 鵲巢}: "a pega (維鵲) tem um ninho, a pomba (維鳩) mora nele" (a palavrinha, que abre o verso).
+c: {國有四維。一維絶則傾，二維絶則危，三維絶則覆，四維絶則滅 @管 第01篇}: "o estado tem quatro cabos (維): rompido um, inclina; dois, corre perigo; três, vira; quatro, acaba".
+
+## 介
+a: {祀事孔明，先祖是皇。報以介福，萬壽無疆 @詩 小雅 信南山}: "o rito foi bem feito, os antepassados se alegram, e pagam com grande fortuna (介福), dez mil anos sem fim" (o 介福 do [[Hex35L2]]).
+b: {清人在彭，駟介旁旁 @詩 國風 清人}: "os homens de 清 estão em 彭, as quatro parelhas de couraça (駟介) avançam" (介, a couraça); {天禍鄭國，使介居二大國之閒 @左 襄公 9}: "o céu castigou o país de 鄭, pondo-o entre (介居) dois grandes países".
+c: {唯上介有禽獻 @周禮 秋官司寇}: nas embaixadas, "só o primeiro ajudante (上介) recebe a caça de presente" (介, o acompanhante do enviado).
+
+## 敦
+a: {敦弓既堅，四鍭既鈞 @詩 大雅 行葦}: na competição de arco do banquete, "os arcos 敦 (enfeitados, ou grossos: o sentido é discutido) já estão firmes, as quatro flechas já estão iguais".
+b: {王事敦我，政事一埤遺我 @詩 國風 北門}: "os assuntos do rei me pesam (敦), os do governo se amontoam todos sobre mim".
+c: {聞柳下惠之風者，薄夫敦，鄙夫寬 @孟 盡心下}: "quem ouve falar do jeito de 柳下惠: o mesquinho fica generoso (敦), o tacanho fica largo".
+
+## 曳
+b: {子有衣裳，弗曳弗婁 @詩 國風 山有樞}: "tens roupas e não as arrastas (曳), não as vestes" (as roupas longas que se arrastam no chão); {輿曳柴而從之 @左 襄公 18}: um truque de guerra: "os carros arrastavam (曳) ramos atrás de si" (para levantar poeira e parecer um exército maior; de memória) (o 輿曳 do [[Hex38L3]]).
+c: {寧生而曳尾塗中 @莊 秋水}: a tartaruga: "prefiro viver arrastando (曳) a cauda na lama" (a morrer e ser guardada no templo).
+
+## 藩
+a: {价人維藩，大師維垣 @詩 大雅 板}: "os homens bons são a cerca (藩), a grande tropa é o muro".
+b: {以藩屏周 @左 定公 4}: os senhores feudais foram postos "para ser a cerca e o anteparo (藩屏) de Zhou".
+c: {乃欲西面事秦，稱東藩 @策 韓 一}: "e queres voltar-te para o oeste e servir Qin, chamando-te a cerca (藩) do leste" (um país vassalo).
+
+## 受
+a: {文王受命，有此武功 @詩 大雅 文王有聲}: "o rei 文 recebeu (受) o mandato, e teve esta obra de armas"; {爾受命長矣，茀祿爾康矣 @詩 大雅 卷阿}: "o mandato que recebeste (受) é longo, a fortuna te dá paz".
+b: {商之先后，受命不殆 @詩 商頌 玄鳥}: "os antigos reis de Shang receberam (受) o mandato e não caíram".
+
+## 射
+a: {大侯既抗，弓矢斯張，射夫既同，獻爾發功 @詩 小雅 賓之初筵}: no banquete, "o grande alvo já está erguido, os arcos e flechas esticados, os arqueiros (射夫) reunidos: mostrai o vosso tiro"; {不顯亦臨，無射亦保 @詩 大雅 思齊}: 無射, "sem cansar-se" (o outro sentido, do [[Erya]]).
+b: {若射之有志 @書 盤庚上}: "como atirar (射) com um alvo em mente".
+
+## 莫
+a: {民莫不逸，我獨不敢休 @詩 小雅 十月之交}: "não há ninguém (莫) do povo que não descanse; só eu não ouso parar" (莫, "nenhum").
+b: {折柳樊圃，狂夫瞿瞿。不能辰夜，不夙則莫 @詩 國風 東方未明}: "o louco que vigia a horta cercada de salgueiro não sabe as horas da noite: ou é cedo demais, ou é tarde (莫)" (莫, "o entardecer").
+
+## 焚
+a: {旱魃為虐，如惔如焚 @詩 大雅 雲漢}: na seca, "o demônio da seca faz o mal: é como arder, como queimar (焚)".
+c: {舜使益掌火；益烈山澤而焚之，禽獸逃匿 @孟 滕文公上}: "舜 pôs 益 a cuidar do fogo; 益 incendiou as montanhas e os pântanos, queimou-os (焚), e os bichos fugiram e se esconderam".
+
+## 折
+b: {將仲子兮，無踰我里，無折我樹杞 @詩 國風 將仲子}: a moça pede ao namorado: "não pule o muro da minha aldeia, não quebre (折) as árvores 杞 que plantei"; {折柳樊圃 @詩 國風 東方未明}: "quebrar (折) ramos de salgueiro para cercar a horta".
