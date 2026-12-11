@@ -30,14 +30,14 @@ Ver também: [[Rituais e sacrifícios]], [[Vasos de bronze]], [[Western Zhou]], 
 * **Quem é 震.**
     * Um nome de pessoa, o chefe que atacou os 鬼方: [[Rutt]] (p.30: "um general chamado 震"; p.287) e Shaughnessy, que deixa "Zhen" sem traduzir ([[Origin and Early Development of the Zhou Changes]], p.397).
     * 振, "pôr as tropas em ordem" (como em 振旅): [[Wang Huaping 2020]] (p.443), para quem o 大國 é 殷, e a linha conta que os Zhou atacaram os 鬼方 e receberam um prêmio de 殷.
-    * Há quem identifique 震 com 季歷 (de memória; não achamos a fonte).
+    * Há quem identifique 震 com 季歷: "Zhen may be another name for Ji Li, Duke of Zhou… He defeated Guifang on behalf of the Shang king Wuyi" ([[Rutt]], p.359, que dá o argumento como de Shaughnessy, na sua tese).
     * *(Interpretação nossa)* A [[Hex63L3]] fala do rei de 殷, a [[Hex64L4]] fala de 賞 ("prêmio") e de 大國 ("o grande país"): isso combina com a história de 季歷 no 西羌傳, que combate os 鬼戎 e é nomeado por 殷. Mas o 西羌傳 é tardio, e a semelhança das duas linhas pode ser só a forma de um par de hexagramas ([[Origin and Early Development of the Zhou Changes]], p.397, sobre o par 63/64).
 * **"Três anos".** Para 王玉哲 (1986), 三年 marca o ano (uma data), não a duração da guerra ([[Wang Huaping 2020]], p.436); para [[Rutt]], pode querer dizer "vários anos" (p.358).
 
 ### 王亥 e 有易: o rebanho perdido
 [[Hex34L5]] (喪羊于易; Mawangdui: 亡羊于易) e [[Hex56L6]] (喪牛于易; Mawangdui: 亡牛于易).
 * **Os ossos oraculares.** 王亥 é um ancestral dos Shang, com o título de 高祖, pai de 上甲 (o primeiro a ter o nome de um dos dez dias); acima do seu nome desenha-se muitas vezes um pássaro ([[Allan 1991]], pp.54, 175).
-* **As tiras de 清華, 保訓** (c. 300 AEC; texto do Wikisource): 昔微矵中於河，以復有易，有易伓厥罪: 微 (上甲微; no [[Shiji]], 殷本紀, ele é filho de 振: 冥卒，子振立。振卒，子微立; que 振 seja 王亥 é uma identificação moderna, não conferida) se vinga de 有易, e 有易 responde pelo crime (leitura de memória).
+* **As tiras de 清華, 保訓** (c. 300 AEC; texto do Wikisource): 昔微矵中於河，以復有易，有易伓厥罪: 微 (上甲微; no [[Shiji]], 殷本紀, ele é filho de 振: 冥卒，子振立。振卒，子微立; o 索隱 nota ali que o 系本 escreve 核; e a nota de 郭璞 ao 山海經 (大荒東經) cita o 竹書: 殷王子亥賔于有易而滛焉，有易之君綿臣殺而放之，是故殷王甲微假師于河伯以伐有易, "亥, filho do rei de 殷, foi hóspede em 有易… o senhor de 有易 o matou; por isso 甲微, rei de 殷, pediu tropas ao 河伯 para atacar 有易" (edições do [[Wikisource]]): o pai vingado por 微 é ali 亥, e no Shiji 振; a Wikipedia em chinês (王亥) dá 振 entre os nomes de 王亥) se vinga de 有易, e 有易 responde pelo crime (leitura de memória).
 * **O [[Lushi Chunqiu]]** (勿躬): 王冰作服牛, "王冰 inventou a atrelagem dos bois" (王冰 é lido como 王亥: de memória).
 * **A história** — 王亥 leva os seus rebanhos a 有易 (ou 易), é morto pelo senhor do lugar, por adultério ou por uma disputa de pastos, e perde os animais — vem do 楚辭 天問, do 山海經 e do 竹書紀年 ([[Rutt]], p.327). O 山海經 (大荒東經, texto do Wikisource) diz: 王亥托于有易、河伯僕牛。有易殺王亥，取僕牛, "王亥 confiou os seus bois a 有易 e a 河伯; 有易 matou 王亥 e tomou os bois" (sem dizer o motivo). O 天問 e o 竹書紀年 não foram lidos.
 * **顧頡剛** leu 易 nas duas linhas como 有易, e as linhas como a história de 王亥; 李鏡池 o seguiu ([[Wang Huaping 2020]], p.248; [[Rutt]], pp.29, 327, que lembra que o "carneiro" de 34 pode ter sido posto para combinar com as outras linhas de 34, que falam de carneiros).
@@ -126,7 +126,7 @@ Ver também: [[Rituais e sacrifícios]], [[Vasos de bronze]], [[Western Zhou]], 
 [[Hex42L3]] (中行告公用圭; Mawangdui: 閨) e [[Hex42L4]].
 * 爲壇於南方……周公立焉；植璧秉珪，乃告太王、王季、文王 ([[Shangshu]], 金縢): o duque de Zhou, com o jade 珪 na mão, se dirige aos ancestrais. *(Interpretação nossa)* As duas palavras da linha, 告 e 圭, juntas no mesmo gesto.
 * 以玉作六瑞，以等邦國：王執鎮圭，公執桓圭，侯執信圭 ([[Zhouli]], 春官, 大宗伯): cada posição tem o seu jade. 韓侯入覲，以其介圭，入覲于王 ([[Shijing]], 韓奕). No 覲禮 ([[Yili]]), o senhor põe o 圭 no chão, levanta-o e sobe para dar a sua mensagem (侯氏坐取圭，升致命). 大夫執圭而使，所以申信也 ([[Liji]], 郊特牲; citado por [[Wang Huaping 2020]], p.298). O [[Jingdian Shiwen]]: 王肅 escreve 用桓圭.
-* **[[Hex42L4]] (利用為依遷國).** 孔穎達 lembra 我周之東遷，晉、鄭焉依 ([[Zuozhuan]], 隱公 6), a mudança da capital dos Zhou para o leste (770 AEC, de memória); Wang Huaping acha a ligação forçada. 于省吾 e 高亨 leem 依 como 殷 (uma mudança da capital de 殷). Mawangdui escreve 爲家遷國 ([[Wang Huaping 2020]], p.299).
+* **[[Hex42L4]] (利用為依遷國).** 孔穎達 lembra 我周之東遷，晉、鄭焉依 ([[Zuozhuan]], 隱公 6), a mudança da capital dos Zhou para o leste (depois de 771 AEC, quando a capital do oeste foi saqueada e o rei 幽 morto: Wikipedia em inglês, "Western Zhou"); Wang Huaping acha a ligação forçada. 于省吾 e 高亨 leem 依 como 殷 (uma mudança da capital de 殷). Mawangdui escreve 爲家遷國 ([[Wang Huaping 2020]], p.299).
 
 ### 用史巫紛若: os escribas e os xamãs
 [[Hex57L2]] (Mawangdui: 用使巫忿若).

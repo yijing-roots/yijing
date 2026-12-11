@@ -40,7 +40,7 @@ Imagens do [[Zi Tools]]. O [[CUHK Lexis]] estava fora do ar (2026-12-10): refer�
 * 命:
     * Bronze (Zhou do Oeste, período inicial), 令 com 口: ![bronze](/chinese/pict/hist/命-109_2_0-wbg.png) — [[Zi Tools]] 109_2_0.
     * Tiras de bambu de Chu (包山, c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/命-107_10_0-wbg.png) — [[Zi Tools]] 107_10_0.
-* 命 é um 令 com 口 acrescentado, que aparece nos bronzes de Zhou; nos ossos oraculares só há 令, e nos bronzes os dois são usados para a mesma palavra ("ordem, mandato") (citado de memória, a conferir no [[CUHK Lexis]]).
+* 命 é um 令 com 口 acrescentado, que aparece nos bronzes de Zhou; nos bronzes os dois são usados para a mesma palavra ("ordem, mandato") (林義光, no [[Xiaoxuetang]]: "諸彝器令、命通用，蓋本同字", "nos bronzes 令 e 命 se usam um pelo outro; devem ter sido um só caractere"); que nos ossos oraculares só haja 令 é de memória.
 
 ## Interpretações
 * (interpretação nossa) Sem o 口, o desenho mostra só a pessoa ajoelhada sob o 亼: quem recebe a ordem, sem a boca que a dá. Pode ser só a forma mais antiga da mesma palavra, que os escribas de Chu ainda usavam ao lado de 命.
