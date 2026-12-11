@@ -3719,3 +3719,14 @@ b: {桃之夭夭，灼灼其華 @詩 國風 桃夭}: num poema de casamento: "o 
 
 ## 昏
 a: {覯爾新昏，以慰我心 @詩 小雅 車舝}: "encontrar-te, minha nova esposa (新昏), consola o meu coração"; {彼昏不知，壹醉日富 @詩 小雅 小宛}: "aqueles obtusos (昏), que não sabem, a cada bebedeira ficam mais cheios de si".
+
+## 火
+a: {無若火始燄燄 @書 洛誥}: "não sejas como o fogo (火) que começa pequeno, faiscando" (que depois não se apaga).
+b: {離為火 @左 昭公 5}: na leitura de uma tirada do Zhouyi, "離 é o fogo (火)"; {鶉火中 @左 僖公 5}: "a (estrela) 鶉火 está no meio (do céu)", o fogo como nome de estrelas.
+
+## 走
+a: {駿奔走在廟 @詩 清廟}: "correm (奔走) depressa no templo"; {來朝走馬 @詩 緜}: "veio de manhã, correndo a cavalo (走馬)".
+b: {踰垣而走 @左 僖公 5}: "pulou o muro e fugiu correndo (走)".
+
+## 付
+a: {皇天既付中國民 @書 梓材}: "o Céu augusto já entregou (付) o povo do país do meio"; {付畀四方 @書 康王之誥}: "entregou (付) e deu as quatro direções".

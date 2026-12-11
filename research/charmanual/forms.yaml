@@ -908,3 +908,35 @@
 葯: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['76_7_0', '集篆古文韻海, dinastia Song']]}}
 諱: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [], qinwenzi: [], zt: {}}
 壄: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['383_5_0', '睡虎地, túmulo de c. 217 AEC, forma de 野']]}}
+慼: {jiaguwen: [], jinwen: [], chuwenzi: [0, 1], qinwenzi: []}
+蜚: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['349_6_0', '張家山, túmulo de c. 186 AEC']]}}
+散: {jiaguwen: [0, 1], jinwen: [0, 1], chuwenzi: [], qinwenzi: [0], zt: {}}
+埶: {jiaguwen: [10, 0], jinwen: [0, 1], chuwenzi: [0, 1], qinwenzi: [], zt: {chuanchao: [['1392_7_0', '集篆古文韻海, dinastia Song, forma de 勢']]}}
+佝: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['1070_7_0', '集篆古文韻海, dinastia Song, forma de 怐']]}}
+傷: {jiaguwen: [], jinwen: [], chuwenzi: [0, 1], qinwenzi: [0], zt: {}}
+頯: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {}}
+胥: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['113_6_0', '張家山, túmulo de c. 186 AEC']]}}
+罽: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['750_4_0', '集篆古文韻海, dinastia Song']]}}
+塤: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+枝: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['564_4_1', '汗簡, dinastia Song']]}}
+囷: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {}}
+莡: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+熏: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [], qinwenzi: [], zt: {}}
+嬬: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+蜉: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+肝: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['116_2_0', '嶽麓書院, c. 220 AEC']]}}
+火: {jiaguwen: [6, 0], jinwen: [], chuwenzi: [1, 0], qinwenzi: [0], zt: {jiaguwen: [['605_0_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['871_9_1', '郭店, túmulo de c. 300 AEC']]}}
+走: {jiaguwen: [0, 2], jinwen: [0, 1], chuwenzi: [0, 1], qinwenzi: [0], zt: {chujian: [['127_1_0', '包山, túmulo de c. 316 AEC']]}}
+哥: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {}}
+蜜: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['255_2_1', '古文四聲韻, dinastia Song, forma de 響']]}}
+淒: {jiaguwen: [], jinwen: [], chuwenzi: [0, 1], qinwenzi: [], zt: {chujian: [['944_8_0', '郭店, túmulo de c. 300 AEC']]}}
+涼: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+䂂: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+复: {jiaguwen: [1, 4], jinwen: [0, 1], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['122_4_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC, forma de 復']], chujian: [['525_6_0', '郭店, túmulo de c. 300 AEC']]}}
+橦: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['157_6_0', '張家山, túmulo de c. 186 AEC']]}}
+褐: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {}}
+付: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [0, 1], qinwenzi: [0], zt: {}}
+悸: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [], zt: {chujian: [['926_8_0', '上博, c. 300 AEC']]}}
+悳: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chujian: [['905_6_1', '郭店, túmulo de c. 300 AEC']], hanjian: [['283_3_0', '張家山, túmulo de c. 186 AEC']]}}
+歖: {jiaguwen: [], jinwen: [], chuwenzi: [0, 1], qinwenzi: [], zt: {chuanchao: [['484_6_0', '說文解字, Han do Leste, forma de 喜']]}}
+腸: {jiaguwen: [], jinwen: [], chuwenzi: [2, 3], qinwenzi: [], zt: {chujian: [['411_2_3', '上博, c. 300 AEC']], qinjian: [['116_5_0', '嶽麓書院, c. 220 AEC']]}}
