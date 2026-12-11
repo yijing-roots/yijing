@@ -3399,3 +3399,31 @@ b: {我食吾言，背天地也 @左 僖公 15}: "se eu comer as minhas palavras
 
 ## 惡
 a: {威儀抑抑，德音秩秩。無怨無惡，率由羣匹 @詩 大雅 假樂}: "a postura é grave, a fala virtuosa é ordenada; sem rancor e sem aversão (惡), segue os seus pares"; {元惡大憝，矧惟不孝不友 @書 康誥}: "o maior mal (元惡) e a grande detestação: e ainda mais quem não respeita os pais nem ama os irmãos".
+
+## 掣
+c: {吏方將書，宓子賤從旁時掣搖其肘 @呂 卷十八}: "quando os escribas iam escrever, 宓子賤, ao lado, de vez em quando puxava (掣) e sacudia o cotovelo deles" (e depois se irritava com a letra ruim: uma lição sobre não atrapalhar quem trabalha).
+
+## 張
+a: {弓矢斯張，干戈戚揚，爰方啟行 @詩 大雅 公劉}: "os arcos e as flechas estendidos (張), os escudos, as lanças, os machados grandes e pequenos: e então partiram"; {既張我弓，既挾我矢 @詩 小雅 吉日}: "já estiquei (張) o meu arco, já tenho a flecha entre os dedos".
+
+## 連
+a: {執訊連連，攸馘安安 @詩 大雅 皇矣}: na guerra do rei Wen: "os prisioneiros para interrogar, em fila (連連); as orelhas cortadas, em calma".
+b: {四里為連，連為之長 @國 齊語}: na organização de 管仲: "quatro aldeias (里) formam um 連, e o 連 tem um chefe".
+
+## 遷
+a: {出自幽谷，遷于喬木 @詩 小雅 伐木}: o pássaro "sai do vale escuro e muda-se (遷) para a árvore alta"; {予惟時其遷居西爾 @書 多士}: o rei aos oficiais de Shang: "por isso os mudei (遷) para morar no oeste".
+b: {我周之東遷，晉、鄭焉依 @左 隱公 6}: "quando o nosso Zhou se mudou (遷) para o leste, apoiou-se (依) em 晉 e em 鄭" (遷 e 依 juntos, como no [[Hex42L4]]).
+
+## 問
+a: {肆不殄厥慍，亦不隕厥問 @詩 大雅 緜}: sobre o antepassado 太王: "não acabou com o rancor (dos inimigos), mas também não deixou cair a sua fama (問)".
+b: {知子之順之，雜佩以問之 @詩 國風 女曰鷄鳴}: "sei que você é amável com ele: darei a ele as pedras do meu cinto como presente (問)"; {請問於囚 @左 襄公 26}: "peço que se pergunte (問) ao prisioneiro".
+
+## 立
+a: {廼立皐門，皐門有伉 @詩 大雅 緜}: fundando a capital: "ergueram (立) a porta de fora, e a porta de fora era alta"; {思文后稷，克配彼天。立我烝民，莫匪爾極 @詩 周頌 思文}: "o virtuoso 后稷 pôde igualar-se ao céu; firmou (立) o nosso povo, e não há quem não viva do que ele deu".
+
+## 揚
+a: {虎拜稽首，對揚王休 @詩 大雅 江漢}: "虎 se inclinou até o chão e respondeu exaltando (對揚) o favor do rei" (a fórmula das inscrições dos bronzes); {維師尚父，時維鷹揚 @詩 大雅 大明}: na batalha contra Shang: "o mestre 尚父 era como a águia que se eleva (揚)".
+
+## 慍
+a: {肆不殄厥慍，亦不隕厥問 @詩 大雅 緜}: "não acabou com o rancor (慍) (dos inimigos), mas também não deixou cair a sua fama".
+b: {人不知而不慍，不亦君子乎 @論 學而}: "se os outros não o reconhecem e ele não se ressente (慍), não é um senhor?".

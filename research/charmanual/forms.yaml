@@ -508,7 +508,7 @@
 執: {jiaguwen: [0, 1, 4, 9, 14, 21, 24], jinwen: [1, 5, 9, 12], chuwenzi: [0, 3], qinwenzi: [0]}
 取: {jiaguwen: [0, 4, 9, 13, 17, 21, 26, 38], jinwen: [0, 2, 4, 9, 11, 14, 22], chuwenzi: [0, 8], qinwenzi: [0]}
 祭: {jiaguwen: [0, 1, 7, 8, 13, 16, 20, 23], jinwen: [0, 1, 2, 4], chuwenzi: [0, 4], qinwenzi: [0]}
-立: {jiaguwen: [0, 5, 9, 21], jinwen: [2, 6, 10], chuwenzi: [0], qinwenzi: []}
+立: {jiaguwen: [0, 5, 9, 21], jinwen: [2, 6, 10], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['632_6_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1474_4_0', 商]], chujian: [['893_10_0', '郭店, túmulo de c. 300 AEC']], qinjian: [['307_4_1', '睡虎地, túmulo de c. 217 AEC']]}}
 泣: {jiaguwen: [], jinwen: [], chuwenzi: all, qinwenzi: []}
 差: {jiaguwen: [], jinwen: [0, 1, 6, 7], chuwenzi: [0, 2], qinwenzi: []}
 嗟: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
@@ -775,3 +775,10 @@
 愁: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 地: {jiaguwen: [], jinwen: [1], chuwenzi: [0, 3], qinwenzi: [0], zt: {qinjian: [['377_2_1', '睡虎地, túmulo de c. 217 AEC']]}}
 惡: {jiaguwen: [], jinwen: [], chuwenzi: [3], qinwenzi: [0], zt: {chujian: [['919_10_0', '上博, c. 300 AEC']], qinjian: [['312_5_1', '睡虎地, túmulo de c. 217 AEC']]}}
+掣: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['1226_5_2', '集篆古文韻海, dinastia Song']]}}
+張: {jiaguwen: [], jinwen: [3], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['1772_0_1', 'Reinos Combatentes final, c. 300-221 AEC']], chujian: [['1072_6_3', '郭店, túmulo de c. 300 AEC']], qinjian: [['360_7_0', '睡虎地, túmulo de c. 217 AEC']]}}
+連: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['187_5_0', 'Primaveras e Outonos, 770-476 AEC']], chujian: [['162_3_0', '包山, túmulo de c. 316 AEC']], qinjian: [['43_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
+遷: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [], zt: {qinjian: [['42_1_0', '里耶, c. 222-208 AEC']]}}
+問: {jiaguwen: [0], jinwen: [0], chuwenzi: [], qinwenzi: [0], zt: {jinwen: [['114_0_1', 'Reinos Combatentes final, c. 300-221 AEC']], qinjian: [['30_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+揚: {jiaguwen: [], jinwen: [1, 12], chuwenzi: [0], qinwenzi: []}
+慍: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [], zt: {jinwen: [['1495_3_0', 'Primaveras e Outonos médio, c. 670-570 AEC']]}}
