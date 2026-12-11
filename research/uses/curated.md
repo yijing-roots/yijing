@@ -3283,3 +3283,36 @@ a: {取譬不遠，昊天不忒 @詩 大雅 抑}: "o exemplo não está longe (�
 
 ## 褫
 c: {褫人衣以酤酒，孔丘不問酒之所由來而飲 @墨 非儒下}: numa crítica a 孔子: "(子路) tirou (褫) a roupa de alguém para comprar vinho, e 孔丘 bebeu sem perguntar de onde vinha o vinho".
+
+## 已
+a: {樂只君子，德音不已 @詩 小雅 南山有臺}: "alegre seja o senhor: a sua boa fama não cessa (不已)"; {已！汝惟小子 @書 康誥}: o rei a 康叔: "basta! (已) tu, que és jovem…" (已 como exclamação, no começo de uma fala).
+b: {已焉哉，天實為之，謂之何哉 @詩 國風 北門}: "acabou-se! (已焉哉) foi o céu que o fez; que se há de dizer?"; {三已之，無慍色 @論 公冶長}: 令尹子文 "três vezes foi afastado (已) do cargo, e não mostrou raiva".
+c: {不得已而之景丑氏宿焉 @孟 公孫丑下}: "sem poder evitar (不得已), foi dormir na casa de 景丑".
+
+## 欲
+a: {匪棘其欲，遹追來孝 @詩 大雅 文王有聲}: o rei Wen, ao construir 豐, "não apressou o seu desejo (欲): seguiu o dever para com os antepassados"; {王欲玉女，是用大諫 @詩 大雅 民勞}: "o rei quer (欲) fazer de ti um jade: por isso te advirto com força".
+b: {己所不欲，勿施於人 @論 顏淵}: "o que não queres (不欲) para ti, não o faças aos outros".
+c: {魚，我所欲也；熊掌，亦我所欲也 @孟 告子上}: "o peixe é o que desejo (所欲); a pata de urso também (亦) é o que desejo" (e, se não se pode ter os dois, fica-se com a pata de urso: assim, entre a vida e o dever, o dever).
+
+## 然
+a: {是究是圖，亶其然乎 @詩 小雅 常棣}: "examina, pondera: não é mesmo assim (然)?"; {天之方難，無然憲憲 @詩 大雅 板}: "o céu está mandando desgraças: não fiques assim (然) contente".
+b: {其然！豈其然乎 @論 憲問}: "é assim (然)! Mas será mesmo assim?".
+c: {若火之始然，泉之始達 @孟 公孫丑上}: "como o fogo que começa a arder (然), a fonte que começa a correr" (o sentido antigo, "queimar").
+
+## 茲
+a: {挹彼注茲，可以餴饎 @詩 大雅 泂酌}: "tira-se (a água) daquela (彼) poça e despeja-se nesta (茲): pode servir para cozinhar o arroz"; {念茲戎功 @詩 周頌 烈文}: "pensa neste (茲) grande feito".
+b: {文王既沒，文不在茲乎 @論 子罕}: "o rei Wen morreu: a cultura (文) não está aqui (茲)?"; {昔歲入陳，今茲入鄭 @左 宣公 12}: "no ano passado entramos em 陳, agora (今茲, este ano) em 鄭".
+
+## 故
+a: {昏姻之故，言就爾居 @詩 小雅 我行其野}: "por causa (之故) do casamento, vim morar contigo"; {憯不知其故 @詩 大雅 雲漢}: "e não sabemos a sua causa (故)" (da seca).
+b: {維子之故，使我不能餐兮 @詩 國風 狡童}: "por tua causa (之故), não consigo comer"; {溫故而知新 @論 爲政}: "rever o antigo (故) e conhecer o novo".
+
+## 曷
+a: {山川悠遠，曷其沒矣 @詩 小雅 漸漸之石}: "montes e rios, longe, longe: quando (曷) acabarão?"; {爾曷不惠王熙天之命 @書 多方}: "por que (曷) não seguis o rei, para fazer brilhar a ordem do céu?".
+b: {君子于役，不知其期。曷至哉 @詩 國風 君子于役}: "o meu senhor está no serviço, não sei quando volta: quando (曷) chegará?"; {道之云遠，曷云能來 @詩 國風 雄雉}: "o caminho é longo: quando (曷) poderá vir?".
+c: {時日曷喪？予及汝皆亡 @書 湯誓}: o povo de 夏 contra o rei 桀: "este sol, quando (曷) há de morrer? Nós morreremos contigo".
+
+## 使
+a: {天位殷適，使不挾四方 @詩 大雅 大明}: "o trono do céu era do herdeiro de 殷, mas (o céu) fez com que (使) não tivesse mais os quatro cantos".
+b: {維子之故，使我不能餐兮 @詩 國風 狡童}: "por tua causa, fazes com que (使) eu não consiga comer"; {使民以時 @論 學而}: "empregar (使) o povo no tempo certo (以時)".
+c: {使弈秋誨二人弈 @孟 告子上}: "se mandarem (使) 弈秋 ensinar o jogo de 弈 a dois alunos…".

@@ -743,3 +743,10 @@
 廬: {jiaguwen: [], jinwen: [1], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['277_7_0', '嶽麓書院, c. 220 AEC']]}}
 遠: {jiaguwen: [0], jinwen: [0, 1], chuwenzi: [0], qinwenzi: [0], zt: {jinwen: [['192_0_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['165_10_3', '上博, c. 300 AEC']], qinjian: [['45_0_1', '睡虎地, túmulo de c. 217 AEC']]}}
 褫: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {虒: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['323_5_0', 'grupo 歷, c. 1200-1150 AEC']], qinjian: [['141_0_0', '睡虎地, túmulo de c. 217 AEC']]}}}}
+已: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['419_5_1', '嶽麓書院, c. 220 AEC']]}}
+欲: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0], zt: {qinjian: [['265_1_0', '睡虎地, túmulo de c. 217 AEC']]}}
+然: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [4], qinwenzi: [0], zt: {jinwen: [['1416_2_0', 'Reinos Combatentes final, c. 300-221 AEC']], chujian: [['872_1_0', '郭店, túmulo de c. 300 AEC']], qinjian: [['299_2_2', '龍崗, c. 210 AEC']]}}
+茲: {jiaguwen: [13, 15], jinwen: [0, 4], chuwenzi: [0], qinwenzi: [0]}
+故: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [0], qinwenzi: [0], zt: {chujian: [['303_6_1', '上博, c. 300 AEC']], qinjian: [['90_6_1', '里耶, c. 222-208 AEC']]}}
+曷: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['473_4_3', '古文四聲韻, dinastia Song']]}}
+使: {jiaguwen: [0], jinwen: [0, 3], chuwenzi: [0], qinwenzi: [0], zt: {chujian: [['749_1_0', '上博, c. 300 AEC']], qinjian: [['244_7_3', '關沮, c. 209 AEC']]}}
