@@ -1,0 +1,4 @@
+===== 畟  a:2  b:0  c:0  d:0  x:0
+-- a Zhou do Oeste (c. 1046-771 AEC): 2 occurrences, 1 clusters
+  [畟畟] x2
+     詩經 周頌 良耜 #0: 畟畟良耜  ‖ 畟畟良耜，俶載南畝，播厥百穀，實函斯活。

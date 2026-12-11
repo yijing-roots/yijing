@@ -3672,3 +3672,352 @@ b: {三十九年，戰于千畝，王師敗績于姜氏之戎 @國 周語上}: "
 ## 驚
 a: {徐方繹騷，震驚徐方。如雷如霆，徐方震驚 @詩 大雅 常武}: "a terra de 徐 se agita; (o rei) sacode e assusta (震驚) a terra de 徐; como o trovão, como o raio, 徐 se sacode e se assusta (震驚)" (o mesmo 震驚 do [[Hex51]]); {蕭蕭馬鳴，悠悠斾旌。徒御不驚 @詩 小雅 車攻}: "os cavalos relincham, as bandeiras ondulam; os homens a pé e os cocheiros não se espantam (不驚)".
 b: {金奏作於下。驚而走出 @左 成公 12}: "os sinos tocaram embaixo (da sala): (郤至) assustou-se (驚) e saiu correndo".
+
+## 兇
+b: {眾兇懼 @左 定公 10}: "a multidão teve medo (兇懼)".
+c: {兇年饑歲 @孟 公孫丑下}: "anos ruins (兇年), anos de fome": as colheitas perdidas.
+d: {兵者兇器也 @淮 道應訓}: "as armas são instrumentos nefastos (兇器)".
+
+## 欽
+a: {鼓鍾欽欽 @詩 小雅 鼓鍾}: "tocam os sinos, 欽欽" (o som, ou o respeito, conforme o comentário).
+b: {憂心欽欽 @詩 國風 晨風}: "o coração aflito, 欽欽" (o 爾雅 dá 欽欽 como "preocupado"); {欽念以忱 @書 盤庚中}: "pensar com respeito e com sinceridade".
+c: {欽明文思安安 @書 堯典}: o elogio de 堯: "respeitoso (欽), lúcido, refinado, ponderado, sereno"; {欽哉，勿淫 @書 保訓}: "respeito! nada de excessos" (nas tiras de 清華).
+
+## 禮
+a: {為酒為醴，烝畀祖妣，以洽百禮 @詩 周頌 豐年}: "fazemos vinho e licor doce, oferecemos aos antepassados e às antepassadas, para cumprir todos os ritos (百禮)"; {王肇稱殷禮 @書 洛誥}: "o rei começa a celebrar os grandes ritos (殷禮)".
+b: {相鼠有體，人而無禮 @詩 國風 相鼠}: "olha o rato: tem corpo; e um homem sem rito (無禮)?"; {諱國惡，禮也 @左 僖公 1}: "calar os males do próprio país é o rito (禮也)" (a fórmula com que o Zuozhuan aprova uma conduta).
+
+## 枹
+b: {右援枹而鼓 @左 成公 2}: na batalha de 鞌, o cocheiro ferido "pega com a direita a baqueta (枹) e toca o tambor"; {執枹鼓立於軍門 @國 齊語}: "segurar a baqueta e o tambor à porta do acampamento" (o comandante).
+c: {譬之若枹與鼓 @呂 卷九}: "como a baqueta e o tambor" (um não soa sem o outro).
+
+## 病
+a: {疾大漸，惟幾，病日臻 @書 顧命}: o rei 成王 à morte: "a doença avança muito, é grave; o mal piora (病) a cada dia".
+b: {子疾病，子路使門人爲臣 @論 子罕}: "o mestre ficou gravemente doente (疾病)"; {余病矣 @左 成公 2}: "estou ferido, no fim das forças".
+c: {今日病矣 @孟 公孫丑上}: o homem de 宋 que puxou os brotos para crescerem: "hoje estou exausto (病)".
+
+## 溍
+* Não aparece nos textos transmitidos que temos.
+
+## 羅
+a: {鴛鴦于飛，畢之羅之 @詩 小雅 鴛鴦}: "os patos-mandarim voam: pegam-nos com a rede de cabo (畢), com a rede (羅)".
+b: {有兔爰爰，雉離于羅 @詩 國風 兔爰}: "a lebre anda solta; o faisão cai (離) na rede (羅)" (as duas palavras juntas, como no Zhouyi: o texto recebido 離, Mawangdui 羅).
+d: {飛鳥不動，不絓網羅 @淮 兵略訓}: "o pássaro que não se mexe não se prende na rede (網羅)".
+
+## 卒
+a: {瘨我饑饉，民卒流亡 @詩 大雅 召旻}: "(o céu) nos derruba com a fome: o povo todo (卒) foge e se perde"; {獻醻交錯，禮儀卒度 @詩 小雅 楚茨}: "os brindes se cruzam; os ritos todos (卒) seguem a medida".
+b: {夏，五月，昭公卒 @左 文公 14}: "no verão, no quinto mês, o duque 昭 morreu (卒)" (a palavra das crônicas para a morte de um senhor feudal).
+
+## 毋
+a: {夙興夜寐，毋忝爾所生 @詩 小雅 小宛}: "levanta cedo, deita tarde: não (毋) envergonhes quem te deu a vida".
+b: {毋逝我梁，毋發我笱 @詩 國風 谷風}: "não (毋) vá à minha represa, não (毋) mexa no meu covo de peixes".
+c: {康樂而毋荒 @書 耆夜}: "alegrar-se, mas sem (毋) excessos" (nas tiras de 清華).
+
+## 隋
+c: {既祭，則藏其隋與其服 @周禮 春官宗伯}: "terminado o sacrifício, guarda-se o 隋 (a carne separada para a oferenda) e as roupas (do morto)"; {和氏之璧，隋侯之珠 @墨 耕柱}: "o jade de 和氏 e a pérola do senhor de 隋" (o nome de um país).
+d: {窺面於盤水則員，於杯則隋 @淮 齊俗訓}: "olhando o rosto na água de uma bacia, ele fica redondo; numa taça, alongado (隋)".
+
+## 攺
+* Não aparece nos textos transmitidos que temos, que escrevem [[改]].
+
+## 此
+a: {惠此中國，以綏四方 @詩 大雅 民勞}: "sê bom com este (此) país do meio, para acalmar as quatro direções".
+b: {今夕何夕，見此良人 @詩 國風 綢繆}: "que noite é esta? vejo este (此) bom homem".
+
+## 蘩
+a: {倉庚喈喈，采蘩祁祁 @詩 小雅 出車}: "o papa-figos canta; colhem a artemísia branca (蘩), em grupos".
+b: {蘋蘩蘊藻之菜 @左 隱公 3}: "as ervas aquáticas, a artemísia branca (蘩)…" podem ser oferecidas aos espíritos (quando há confiança, basta pouca coisa).
+
+## 廷
+b: {子有廷內，弗洒弗埽 @詩 國風 山有樞}: "tens pátio e salas, e não os regas nem varres"; {其在宗廟朝廷，便便言，唯謹爾 @論 鄉黨}: (Confúcio) "no templo dos antepassados e na corte (朝廷), falava com clareza, só que com cuidado".
+c: {朝廷莫如爵 @孟 公孫丑下}: "na corte (朝廷), nada vale como o título".
+
+## 灾
+* Nos textos que temos, só nos Han (5 vezes), sempre no sentido de [[災]].
+d: {吉虖告我，凶言其灾 @漢 卷48}: "se é bom, diz-me; se é nefasto, fala da desgraça (灾)".
+
+## 苽
+c: {食：蝸醢而苽食、雉羹 @禮 內則}: "a comida: conserva de caracol com arroz-selvagem (苽食), sopa de faisão"; {魚宜苽 @禮 內則}: "o peixe vai bem com o arroz-selvagem (苽)".
+
+## 迵
+d: {臣意診其脈曰：迵風 @史 卷105}: o médico 淳于意: "examinei o pulso e disse: é o 迵風" (um mal em que o vento atravessa o corpo).
+
+## 愈
+a: {憂心愈愈，是以有侮 @詩 小雅 正月}: "o coração aflito, cada vez mais (愈愈): por isso sofro desprezo".
+b: {不猶愈乎 @左 宣公 12}: "não é melhor (愈)?".
+
+## 畋
+a: {今爾尚宅爾宅，畋爾田 @書 多方}: "agora ainda morais nas vossas casas e cultivais (畋) os vossos campos".
+c: {景公畋于署梁，十有八日而不返 @晏 卷一}: "o duque 景 foi caçar (畋) em 署梁 e não voltou por dezoito dias".
+
+## 朢
+* Não aparece nos textos transmitidos que temos, que escrevem [[望]].
+
+## 工
+a: {工祝致告，徂賚孝孫 @詩 小雅 楚茨}: "o oficiante hábil (工祝) anuncia (a palavra dos antepassados) e vai dar bênçãos ao filho piedoso"; {嗟嗟臣工，敬爾在公 @詩 周頌 臣工}: "ah, ministros e oficiais (臣工), sede atentos no serviço".
+b: {百工叛 @左 昭公 22}: "os artesãos (百工) se revoltaram".
+
+## 亞
+a: {侯主侯伯，侯亞侯旅 @詩 周頌 載芟}: no trabalho do campo: "o chefe e o primogênito, os segundos (亞) e os demais"; {瑣瑣姻亞，則無膴仕 @詩 小雅 節南山}: "os parentes por casamento (姻亞), mesquinhos, não tenham cargos gordos".
+b: {先君是以愛其子，而仕諸秦，為亞卿焉 @左 文公 6}: "por isso o falecido senhor amava o filho e o pôs a serviço de 秦, como ministro de segundo grau (亞卿)".
+
+## 啐
+c: {筵末坐，啐醴 @儀 士冠禮}: no rito do chapéu (a maioridade): "sentado na ponta da esteira, prova (啐) o licor doce".
+
+## 昧
+b: {女曰鷄鳴，士曰昧旦 @詩 國風 女曰鷄鳴}: "a mulher diz: o galo cantou; o homem diz: ainda está escuro (昧旦)"; {時甲子昧爽，王朝至于商郊牧野 @書 牧誓}: "no dia 甲子, antes do amanhecer (昧爽), o rei chegou de manhã ao campo de 牧, perto de 商".
+
+## 巛
+* Nos textos dos Han, 巛 é escrito por 坤: 乘乾車，駕巛馬 ([[Hanshu]], 卷99下), "subir no carro de 乾, atrelar os cavalos de 巛 (坤)"; 小周乘巛策 ([[Hanshu]], 卷21), o número das varetas de 坤 (巛策).
+
+## 䢜
+* Não aparece nos textos transmitidos que temos, que escrevem [[歸]].
+
+## 逨
+* Não aparece nos textos transmitidos que temos, que escrevem [[來]].
+
+## 齒
+b: {諺所謂輔車相依，脣亡齒寒者 @左 僖公 5}: "o provérbio diz: a bochecha e o maxilar se apoiam; perdidos os lábios, os dentes têm frio"; {使與之齒 @左 襄公 23}: "fê-lo sentar-se com eles pela idade (齒)" (齒, os dentes, contam a idade).
+
+## 容
+a: {其容不改，出言有章 @詩 小雅 都人士}: "a sua aparência (容) não muda, a sua fala tem ordem".
+b: {誰謂河廣，曾不容刀 @詩 國風 河廣}: "quem diz que o rio é largo? nem um barquinho cabe (容) nele".
+
+## 委
+b: {羔羊之皮，素絲五紽，退食自公，委蛇委蛇 @詩 國風 羔羊}: "pele de cordeiro, cinco laços de seda branca; voltam da corte para comer, à vontade (委蛇委蛇)"; {委委佗佗，如山如河 @詩 國風 君子偕老}: "graciosa e ondulante (委委佗佗), como a montanha, como o rio".
+
+## 義
+a: {咨女殷商，而秉義類 @詩 大雅 蕩}: "ah, vós de 殷商: segurais (só) os da vossa espécie" (o sentido de 義類 é discutido); {宣昭義問 @詩 大雅 文王}: "fazer brilhar o bom nome".
+b: {見義不爲，無勇也 @論 爲政}: "ver o que é justo (義) e não fazer é falta de coragem".
+
+## 祇
+a: {無將大車，祇自塵兮 @詩 小雅 無將大車}: "não empurres o carro grande: só (祇) te cobres de poeira".
+b: {禱爾于上下神祇 @論 述而}: "rezar por ti aos espíritos de cima e de baixo (神祇)".
+
+## 適
+a: {今適南畝，或耘或耔 @詩 小雅 甫田}: "agora vamos (適) aos campos do sul: uns capinam, outros amontoam a terra"; {寧適不來 @詩 小雅 伐木}: "por que (os convidados) não vieram?" (o sentido de 適 aqui é discutido).
+
+## 訦
+d: {天難訦斯，不易惟王 @外傳 卷第10}: citando o Shijing: "é difícil confiar (訦) no céu; não é fácil ser rei" (a edição de 毛 escreve 忱).
+
+## 宔
+* Não aparece nos textos transmitidos que temos, que escrevem [[主]].
+
+## 回
+a: {厥德不回，以受方國 @詩 大雅 大明}: "a sua virtude não se desviava (不回), e assim recebeu os países das quatro direções"; {倬彼雲漢，昭回于天 @詩 大雅 雲漢}: "brilhante, a Via Láctea, gira (回) luminosa no céu".
+b: {回也，非助我者也 @論 先進}: o discípulo 顏回 (o nome).
+
+## 蜀
+b: {盟于蜀 @左 成公 2}: "fizeram um pacto em 蜀" (um lugar de 魯).
+c: {萇弘死于蜀 @莊 外物}: "萇弘 morreu em 蜀" (o país do sudoeste).
+
+## 疋
+c: {地方二千餘里，帶甲數十萬，車七百乘，騎六千疋 @策 燕 一}: "a terra tem mais de dois mil li, centenas de milhares de soldados, setecentos carros, seis mil cavalos (疋, 'unidades')"; {疋夫徒步之士 @策 燕 一}: "o homem comum (疋夫, por 匹夫), que anda a pé".
+
+## 卤
+* Não aparece nos textos transmitidos que temos.
+
+## 苐
+* Não aparece nos textos transmitidos que temos.
+
+## 抴
+d: {垂旬始以為幓兮，抴彗星而為髾 @史 卷117}: no poema de 司馬相如: "penduro a estrela 旬始 como bandeira, arrasto (抴) o cometa como flâmula".
+
+## 气
+b: {天有六气 @左 昭公 1}: o médico 和: "o céu tem seis 气" (o yin, o yang, o vento, a chuva, a escuridão e a luz).
+
+## 屢
+a: {曰既醉止，威儀幡幡，舍其坐遷，屢舞僊僊 @詩 小雅 賓之初筵}: "embriagados, perdem a compostura, deixam os lugares e dançam sem parar (屢), aos pulos"; {君子屢盟，亂是用長 @詩 小雅 巧言}: "os senhores fazem pactos e mais pactos (屢), e a desordem só cresce".
+
+## 濅
+d: {故朕垂問虖天人之應，上嘉唐虞，下悼桀紂，濅微濅滅濅明濅昌之道 @漢 卷56}: o imperador 武 pergunta pelo "caminho por onde, pouco a pouco (濅), (os reinos) declinam e se apagam, pouco a pouco se iluminam e florescem".
+
+## 寡
+a: {爰及矜人，哀此鰥寡 @詩 小雅 鴻鴈}: "e chega aos desvalidos: tem pena destes viúvos e viúvas (鰥寡)"; {刑于寡妻，至于兄弟 @詩 大雅 思齊}: "dá o exemplo à sua esposa (寡妻), e depois aos irmãos".
+
+## 畟
+a: {畟畟良耜，俶載南畝 @詩 周頌 良耜}: "afiadas (畟畟), as boas relhas começam (a lavrar) os campos do sul".
+
+## 督
+b: {二年春，宋督攻孔氏 @左 桓公 2}: "na primavera do segundo ano, 督 de 宋 atacou a família 孔" (nas Primaveras e Outonos, 督 é quase sempre um nome).
+
+## 騢
+b: {薄言駉者，有駰有騢 @詩 魯頌 駉}: os cavalos fortes do duque: "há cinzentos e há malhados de vermelho e branco (騢)".
+
+## 嚋
+* Não aparece nos textos transmitidos que temos.
+
+## 㫘
+* Não aparece nos textos transmitidos que temos.
+
+## 偶
+a: {汝明勖偶王 @書 君奭}: o duque de 周 a 召公: "esforça-te com clareza para ser o par (偶) do rei".
+c: {其應物也，若偶之 @管 第36篇心術上}: "(o sábio) responde às coisas como quem as encontra de par (偶)".
+
+## 闕
+a: {袞職有闕，維仲山甫補之 @詩 大雅 烝民}: "se o ofício do rei tem uma falha (闕), é 仲山甫 que a remenda".
+b: {盍姑內省德乎，無闕而後動 @左 僖公 19}: "por que não examinar por dentro a própria virtude, e agir só quando não houver falha (闕)?".
+
+## 甬
+b: {請使吳王居甬東 @左 哀公 22}: o rei de 越 vencedor: "peço que o rei de 吳 vá morar em 甬東" (um lugar à beira-mar).
+
+## 患
+a: {予其懲，而毖後患 @詩 周頌 小毖}: o jovem rei: "aprendi com o castigo, e me guardo das desgraças (患) que virão".
+b: {離外之患，而天下不靖晉國 @左 僖公 23}: "(o príncipe) sofreu a desgraça (患) do exílio, e o mundo não deixou 晉 em paz".
+
+## 荷
+b: {有荷蕢而過孔氏之門者 @論 憲問}: "um homem que levava às costas (荷) um cesto passou pela porta da casa de 孔"; {山有扶蘇，隰有荷華 @詩 國風 山有扶蘇}: "no monte há a árvore 扶蘇, no brejo a flor de lótus (荷華)".
+
+## 智
+a: {兹殷多先哲王在天，越厥後王後民，兹服厥命厥終，智藏瘝在 @書 召誥}: o fim de 殷: "os sábios se esconderam (智藏), e ficaram os doentes (os maus)".
+b: {勝無後害，智也 @國 晉語三}: "vencer sem dano depois é sabedoria (智)".
+
+## 闌
+d: {相彊劾繫倡，闌入殿門，奏狀 @漢 卷53}: "acusou o cantor de ter entrado sem licença (闌入) pela porta do palácio".
+
+## 芬
+a: {是烝是享，苾苾芬芬 @詩 小雅 信南山}: "assim oferecemos, assim sacrificamos: perfumado, perfumado (苾苾芬芬)"; {苾芬孝祀，神嗜飲食 @詩 小雅 楚茨}: "perfumado (苾芬) é o sacrifício filial; os espíritos gostam da bebida e da comida".
+
+## 笛
+c: {笙師：掌教吹竽、笙、塤、龠、簫、篪、笛、管 @周禮 春官宗伯}: "o mestre do 笙 ensina a tocar o 竽, o 笙, a ocarina, … a flauta (笛) e o 管".
+
+## 釘
+d: {膠漆分致，釘細要削除鏟靡 @潛 卷三}: os caixões: "a cola e a laca bem repartidas, os pregos (釘) finos, as juntas aplainadas".
+
+## 盡
+a: {或燕燕居息，或盡瘁事國 @詩 小雅 北山}: "uns descansam em casa à vontade, outros se esgotam até o fim (盡瘁) no serviço do país".
+
+## 繱
+* Não aparece nos textos transmitidos que temos.
+
+## 丽
+* Nos textos que temos, só uma vez, no [[Hanshu]] (卷99下), num trecho difícil.
+
+## 守
+a: {不憖遺一老，俾守我王 @詩 小雅 十月之交}: "(o céu) não quis deixar nem um velho para guardar (守) o nosso rei"; {嗣守文武大訓 @書 顧命}: "herdar e guardar (守) os grandes ensinamentos de 文 e de 武".
+b: {城守之木，於是乎用之 @國 楚語上}: "a madeira para a defesa (守) da muralha, é aí que se usa".
+
+## 衖
+* Não aparece nos textos transmitidos que temos, que escrevem [[巷]].
+
+## 遏
+a: {式遏寇虐，憯不畏明 @詩 大雅 民勞}: "detém (遏) os bandidos e os cruéis, que não temem a luz"; {勝殷遏劉，耆定爾功 @詩 周頌 武}: "venceu 殷, deteve (遏) a matança, firmou a tua obra".
+
+## 剋
+c: {湯遂與伊尹謀伐桀，剋之 @莊 讓王}: "湯 planejou com 伊尹 o ataque a 桀, e o venceu (剋)"; {長平之事，秦軍大剋，趙軍大破 @策 中山}: "em 長平, o exército de 秦 venceu (剋) e o de 趙 foi destroçado".
+
+## 夢
+a: {乃寢乃興，乃占我夢 @詩 小雅 斯干}: "deito-me, levanto-me, e interpreto (占) o meu sonho (夢)"; {牧人乃夢，衆維魚矣 @詩 小雅 無羊}: "o pastor sonhou (夢): a multidão eram peixes"; {視爾夢夢，我心慘慘 @詩 大雅 抑}: "vejo-te confuso (夢夢), e o meu coração se aflige".
+
+## 溫
+a: {人之齊聖，飲酒溫克 @詩 小雅 小宛}: "o homem sensato e sábio bebe o vinho e continua brando e senhor de si (溫克)"; {溫溫恭人，如集于木 @詩 小雅 小宛}: "brando (溫溫) e respeitoso, como (o pássaro) pousado na árvore".
+b: {冬，會于溫，討不服也 @左 僖公 28}: "no inverno, reuniram-se em 溫 (um lugar), para punir os que não se submetiam".
+
+## 桒
+* Não aparece nos textos transmitidos que temos.
+
+## 陽
+a: {篤公劉，既溥既長，既景迺岡，相其陰陽，觀其流泉 @詩 大雅 公劉}: 公劉 escolhe o lugar da cidade: "mede a sombra no alto do morro, observa o lado da sombra e o do sol (陰陽), olha as fontes que correm"; {在洽之陽，在渭之涘 @詩 大雅 大明}: "ao norte (陽, o lado do sol) do rio 洽, na margem do 渭".
+
+## 芑
+a: {薄言采芑，于彼新田，于此菑畝 @詩 小雅 采芑}: "vamos colher o 芑, naqueles campos novos, nesta terra recém-aberta"; {誕降嘉種，維秬維秠，維穈維芑 @詩 大雅 生民}: (o céu) "mandou boas sementes: o milhete negro…, o de broto vermelho e o de broto branco (芑)".
+
+## 要
+b: {且晉人慼憂以重我，天地以要我 @左 僖公 15}: "os de 晉 se afligem para nos pesar, e o céu e a terra nos obrigam (要, 'prender pelo compromisso')".
+
+## 暜
+* Não aparece nos textos transmitidos que temos.
+
+## 剭
+d: {彫落洪支，底剭鼎臣 @漢 卷100下}: o 漢書 sobre o imperador 哀: "derrubou os grandes ramos (da família) e castigou (剭) os ministros do caldeirão" (剭 com 鼎, como no [[Hex50L4]]).
+
+## 癘
+b: {在國，天有菑癘，親巡其孤寡 @左 哀公 1}: "no seu país, quando o céu mandava desgraças e epidemias (菑癘), ele mesmo visitava os órfãos e as viúvas".
+
+## 衍
+a: {伐木于阪，釃酒有衍 @詩 小雅 伐木}: "cortam árvores na encosta; o vinho filtrado é abundante (有衍)"; {昊天曰旦，及爾游衍 @詩 大雅 板}: "o vasto céu vê tudo, até os teus passeios à vontade (游衍)".
+
+## 歍
+d: {孟嘗君為之增欷歍唈，流涕狼戾不可止 @淮 覽冥訓}: "孟嘗君 soluçava (歍唈) cada vez mais, e as lágrimas corriam sem parar".
+
+## 憙
+c: {而韓、魏之君無憙志而有憂色 @策 趙 一}: a cidade sitiada está quase debaixo d'água, "e os senhores de 韓 e de 魏 não mostram alegria (憙), mas preocupação".
+
+## 犇
+c: {魯陽虎欲攻三桓，不尅而犇齊 @韓 難四}: "陽虎 de 魯 quis atacar as três famílias 桓; não venceu e fugiu (犇) para 齊".
+
+## 論
+a: {於論鼓鍾，於樂辟廱 @詩 大雅 靈臺}: "ah, em boa ordem (論) os tambores e os sinos; ah, a alegria no 辟廱 (o salão rodeado de água)".
+b: {單襄公論陳必亡 @國 周語中}: "單襄公 argumenta (論) que 陳 vai cair" (o título de um capítulo).
+
+## 腞
+* Nos textos que temos, só uma vez, no [[Zhuangzi]] (達生), num trecho difícil.
+
+## 翡
+c: {輯以翡翠 @韓 外儲說左上}: o homem de 楚 que vendeu a pérola fez para ela uma caixa de magnólia, "enfeitada com penas de martim-pescador (翡翠)" (e o comprador ficou com a caixa e devolveu a pérola).
+
+## 歙
+c: {有一人在其上，則呼張歙之 @莊 山木}: o barco vazio: "se houvesse alguém nele, (o outro) gritaria para que o afastasse ou o puxasse (張歙)".
+d: {開闔張歙，不失其敘 @淮 本經訓}: "abrir e fechar, expandir e contrair (張歙), sem perder a ordem".
+
+## 湶
+* Não aparece nos textos transmitidos que temos, que escrevem [[泉]].
+
+## 敚
+* Não aparece nos textos transmitidos que temos.
+
+## 奠
+a: {或獻或酢，洗爵奠斝 @詩 大雅 行葦}: "uns oferecem, outros retribuem; lavam a taça e pousam (奠) o cálice"; {上下奠瘞，靡神不宗 @詩 大雅 雲漢}: na seca: "em cima e embaixo, pusemos oferendas (奠) e enterramos (瘞); não há espírito que não honremos".
+
+## 陜
+c: {是故谿陜者速涸，逝淺者速竭 @墨 親士}: "por isso o vale estreito (陜) seca depressa, a água rasa logo se esgota".
+
+## 㓷
+* Nos textos que temos, só uma vez, no [[Guanzi]] (揆度), como o castigo.
+
+## 矤
+* Não aparece nos textos transmitidos que temos, que escrevem [[射]].
+
+## 抍
+* Não aparece nos textos transmitidos que temos, que escrevem [[拯]].
+
+## 湟
+d: {遣伏波將軍路博德出桂陽，下湟水 @漢 卷6}: "mandou o general 路博德 sair por 桂陽 e descer o rio 湟".
+
+## 烕
+a: {赫赫宗周，褒姒烕之 @詩 小雅 正月}: "a gloriosa 周 de 宗, (a rainha) 褒姒 a destruiu (烕)".
+
+## 垪
+* Não aparece nos textos transmitidos que temos.
+
+## 蒿
+a: {呦呦鹿鳴，食野之蒿 @詩 小雅 鹿鳴}: "uuu, uuu, gritam os cervos, comem a artemísia (蒿) do campo"; {蓼蓼者莪，匪莪伊蒿 @詩 小雅 蓼莪}: "alta e viçosa, a erva 莪? não é 莪, é 蒿" (o filho que se lamenta por não ter cuidado dos pais).
+
+## 世
+a: {下武維周，世有哲王 @詩 大雅 下武}: "quem continua os passos é 周: geração após geração (世) teve reis sábios"; {文王孫子，本支百世 @詩 大雅 文王}: "os filhos e netos de 文王, o tronco e os ramos, por cem gerações (世)".
+
+## 分
+b: {是役也，鄭石制，實入楚師，將以分鄭 @左 宣公 12}: "nessa campanha, 石制 de 鄭 trouxe o exército de 楚, para repartir (分) 鄭"; {乃不待旦，亦中分其師 @國 吳語}: "sem esperar o amanhecer, dividiu (分) também o seu exército ao meio".
+
+## 謹
+a: {無縱詭隨，以謹無良 @詩 大雅 民勞}: "não deixes à solta os enganadores, para conter (謹) os maus"; {質爾民人，謹爾侯度，用戒不虞 @詩 大雅 抑}: "firma o teu povo, cuida (謹) das tuas medidas de senhor, para te guardares do imprevisto".
+
+## 禔
+c: {紂夷處，不肎事上帝鬼神，禍厥先神禔不祀 @墨 非命上}: o 墨子 citando o 大誓: "紂 vivia à vontade, não servia ao Senhor do Alto nem aos espíritos, e abandonou os espíritos (神禔) dos antepassados sem sacrifícios".
+d: {其爲中也弘深，其爲外也肅括，則可以禔身矣 @法 03}: "por dentro, amplo e profundo; por fora, grave e contido: assim se pode estar em paz (禔) consigo".
+
+## 槃
+b: {考槃在澗，碩人之寬 @詩 國風 考槃}: "fez a sua cabana (槃, o sentido é discutido) junto ao riacho: o homem grande, à vontade"; {一介嫡男，奉槃匜以隨諸御 @國 吳語}: "um filho legítimo, segurando a bacia (槃) e o jarro para servir".
+
+## 妃
+b: {姞，吉人也，后稷之元妃也 @左 宣公 3}: "姞 é gente boa: (dela vem) a primeira esposa (元妃) de 后稷"; {各有妃耦 @左 昭公 32}: "cada um tem o seu par (妃耦)".
+
+## 確
+c: {正而後行，確乎能其事者而已矣 @莊 應帝王}: "ser reto e então agir: ser firme (確) em fazer bem o que se faz, e só".
+
+## 彪
+b: {戊子，晉侯彪卒 @左 昭公 10}: "no dia 戊子, morreu 彪, senhor de 晉" (nos textos das Primaveras e Outonos, 彪 é sempre um nome).
+
+## 秋
+a: {秋日淒淒，百卉具腓 @詩 小雅 四月}: "os dias de outono (秋) são frios; todas as plantas murcham".
+b: {春秋匪解，享祀不忒 @詩 魯頌 閟宮}: "primavera e outono (春秋) sem descanso, os sacrifícios sem falta".

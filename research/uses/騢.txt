@@ -1,0 +1,4 @@
+===== 騢  a:0  b:1  c:0  d:0  x:0
+-- b Primaveras e Outonos (770-c. 450 AEC): 1 occurrences, 1 clusters
+  [有騢] x1
+     詩經 魯頌 駉 #0: 有駰有騢  ‖ 薄言駉者，有駰有騢，有驔有魚，以車祛祛。
