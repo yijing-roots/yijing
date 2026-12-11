@@ -3369,3 +3369,33 @@ b: {采采卷耳，不盈頃筐。嗟我懷人，寘彼周行 @詩 國風 卷耳
 ## 錯
 a: {它山之石，可以為錯 @詩 小雅 鶴鳴}: "a pedra de outro monte pode servir de pedra de amolar (錯)"; {獻醻交錯 @詩 小雅 楚茨}: no banquete do sacrifício, "as taças oferecidas e devolvidas se cruzam (交錯)".
 b: {擧直錯諸枉，則民服 @論 爲政}: "erga os retos e ponha-os (錯) sobre os tortos, e o povo se submeterá".
+
+## 棄
+a: {其車既載，乃棄爾輔 @詩 小雅 正月}: "o carro já está carregado, e você joga fora (棄) as tábuas laterais" (e a carga cai).
+b: {今君雖終，言猶在耳，而棄之，若何 @左 文公 7}: "o senhor (o duque morto) já se foi, mas as suas palavras ainda soam nos ouvidos; abandoná-las (棄), como pode ser?".
+d: {初欲棄之，因名曰棄 @史 卷4}: sobre 后稷, o antepassado de Zhou, que a mãe abandonou ao nascer: "no começo quiseram abandoná-lo (棄), por isso o chamaram 棄".
+
+## 振
+a: {振鷺于飛，于彼西雝 @詩 周頌 振鷺}: "as garças batem as asas (振) e voam, sobre o lago do oeste"; {匪今斯今，振古如茲 @詩 周頌 載芟}: "não é só agora: desde a antiguidade (振古) é assim".
+b: {乃使旁告於諸侯，治兵振旅 @國 晉語五}: "mandou avisar todos os senhores, exercitou as armas e reordenou (振) as tropas".
+
+## 決
+a: {決拾既佽，弓矢既調 @詩 小雅 車攻}: na caça: "os anéis de arqueiro (決) e as braçadeiras já postos, os arcos e as flechas já ajustados".
+b: {卜以決疑，不疑何卜 @左 桓公 11}: "consulta-se o casco para decidir (決) a dúvida; se não há dúvida, por que consultar?".
+
+## 接
+b: {仁以接事 @左 成公 9}: "com bondade se recebem (接) os encargos"; {楚狂接輿，歌而過孔子 @論 微子}: "o louco de 楚, 接輿, passou cantando diante de Confúcio" (接 num nome).
+
+## 摧
+a: {乘馬在廏，摧之秣之 @詩 小雅 鴛鴦}: "os cavalos do carro estão no estábulo: dá-se a eles a palha picada (摧) e o grão" (o 毛傳: "摧，莝也", "摧 é a palha picada").
+b: {我入自外，室人交徧摧我 @詩 國風 北門}: "entro, vindo de fora, e a gente da casa, um após o outro, me abate (摧)" (o 毛傳: "摧，沮也", "abater"; 鄭玄: palavras de censura).
+
+## 愁
+b: {易覯則民愁 @左 成公 6}: sobre uma terra de solo raso, onde a sujeira se acumula: "o mal chega fácil, e o povo se aflige (愁)"; {哀而不愁 @左 襄公 29}: 季札 ouvindo a música: "triste, mas sem aflição (愁)".
+
+## 地
+a: {乃生女子，載寢之地 @詩 小雅 斯干}: "e se nasce uma menina, é deitada no chão (地)"; {謂天蓋高，不敢不局。謂地蓋厚，不敢不蹐 @詩 小雅 正月}: "dizem que o céu é alto, e não ouso não me curvar; dizem que a terra (地) é espessa, e não ouso não andar de mansinho".
+b: {我食吾言，背天地也 @左 僖公 15}: "se eu comer as minhas palavras, terei dado as costas ao céu e à terra (天地)".
+
+## 惡
+a: {威儀抑抑，德音秩秩。無怨無惡，率由羣匹 @詩 大雅 假樂}: "a postura é grave, a fala virtuosa é ordenada; sem rancor e sem aversão (惡), segue os seus pares"; {元惡大憝，矧惟不孝不友 @書 康誥}: "o maior mal (元惡) e a grande detestação: e ainda mais quem não respeita os pais nem ama os irmãos".

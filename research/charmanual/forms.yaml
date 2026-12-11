@@ -767,3 +767,11 @@
 約: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0], zt: {chujian: [['1081_8_0', '上博, c. 300 AEC']], qinjian: [['365_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
 寘: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['724_2_0', '唐代石刻篆文, dinastia Tang']]}}
 錯: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['392_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+棄: {jiaguwen: [0], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['272_4_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['457_0_0', 'Zhou do Oeste final, c. 850-771 AEC']], qinjian: [['110_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
+振: {jiaguwen: [0], jinwen: [0], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['1208_3_3', '古文四聲韻, dinastia Song']]}}
+決: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0], zt: {chujian: [['944_2_0', '上博, c. 300 AEC']], qinjian: [['320_7_0', '睡虎地, túmulo de c. 217 AEC']]}}
+接: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+摧: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['1197_1_0', '集篆古文韻海, dinastia Song']]}}
+愁: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+地: {jiaguwen: [], jinwen: [1], chuwenzi: [0, 3], qinwenzi: [0], zt: {qinjian: [['377_2_1', '睡虎地, túmulo de c. 217 AEC']]}}
+惡: {jiaguwen: [], jinwen: [], chuwenzi: [3], qinwenzi: [0], zt: {chujian: [['919_10_0', '上博, c. 300 AEC']], qinjian: [['312_5_1', '睡虎地, túmulo de c. 217 AEC']]}}
