@@ -93,7 +93,7 @@ def show(n):
         for p in body.get(lab, '').split('\n'):
             q = p.strip()
             if not q or q.startswith('--'): continue
-            m = re.match(r'^《?([^《》曰：]{1,4})》?曰：', q)
+            m = re.match(r'^《?([^《》曰：]{1,4})》?曰[：，]', q)
             if m: ok = m.group(1) in names
             elif q.startswith('案') or q.startswith('[案]'): ok = '李鼎祚' in names
             elif q.startswith('[疏]'): ok = bool(names - {'王弼', '虞翻', '荀爽', '干寶', '幹寶', '九家易', '侯果', '崔覲', '何妥', '李鼎祚', '翟玄', '宋衷', '盧氏', '姚信'})
