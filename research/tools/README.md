@@ -79,6 +79,9 @@ opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
   x-range that `silk.py` prints.
 
 ## Reading and writing the hexagram files
+- `shmarks.py [--write PAGE]` : the coloured marks of the Shanghai manuscript, read from the
+  `sh` values (after the name in the judgement, after the last line in L6): prints the table and
+  the runs of equal marks; `--write "content/studies/Shanghai marks.pt-br.md"` updates that page.
 - `showsh.py HexNN [HexNN...]` : prints sh, sh2 and the name for each line, with Private Use
   Area characters made visible as <EAxx>. ALWAYS use this before comparing with
   Shaughnessy's `sh`: the terminal shows PUA glyphs as nothing, and they look "omitted".
