@@ -15,5 +15,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繫辭** ([[Mawangdui Xici]], col. 15下-16下; [[Jicheng III]] p.71 do PDF): cita 不出戶牖，无咎, como o nosso mw (戶牖, onde o texto recebido tem 戶庭; ver [[Hex60L1 - 戶庭 e 戶牖]]). Confúcio: a desordem nasce das palavras; o governante que não guarda segredo perde o ministro, o ministro perde a vida: por isso o senhor é discreto e não sai.
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷12): o 坤 é a porta (戶), o 艮 o pátio, o 震 o sair.
-* **王弼** ([[Zhouyi Zhengyi]]): no começo da medida, "vai arrumar o disperso e fixar as regras": sabe quando passa e quando fecha, e guarda segredo: daí o 不出戶庭.
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): 泰坤為戶，艮為庭，震為出 — o 坤 é a porta (戶), o 艮 o pátio, o 震 o sair.
+* **王弼** ([[Zhouyi Zhengyi]]): 為節之初，將整離散而立制度者也，故明於通塞，慮於險為，不出戶庭，慎密不失 — no começo da medida, "vai arrumar o disperso e fixar as regras": sabe quando passa e quando fecha, e guarda segredo: daí o 不出戶庭.
