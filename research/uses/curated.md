@@ -3283,3 +3283,32 @@ a: {取譬不遠，昊天不忒 @詩 大雅 抑}: "o exemplo não está longe (�
 
 ## 褫
 c: {褫人衣以酤酒，孔丘不問酒之所由來而飲 @墨 非儒下}: numa crítica a 孔子: "(子路) tirou (褫) a roupa de alguém para comprar vinho, e 孔丘 bebeu sem perguntar de onde vinha o vinho".
+
+## 刑
+a: {儀刑文王，萬邦作孚 @詩 大雅 文王}: "tomem por modelo (儀刑) o rei Wen, e todos os países terão confiança (孚)"; {刑于寡妻，至于兄弟 @詩 大雅 思齊}: "foi o modelo (刑) para a sua esposa, e até para os irmãos".
+b: {禮以行義，信以守禮，刑以正邪 @左 僖公 28}: "o rito serve para praticar o justo, a palavra dada para guardar o rito, a pena (刑) para corrigir o que é torto"; {道之以政，齊之以刑，民免而無恥 @論 爲政}: "guiá-los pelo governo e igualá-los pelas penas (刑): o povo escapa, mas não tem vergonha".
+
+## 速
+a: {既有肥羜，以速諸父 @詩 小雅 伐木}: "já há cordeiros gordos, para convidar (速) os tios paternos".
+b: {誰謂雀無角，何以穿我屋。誰謂女無家，何以速我獄 @詩 國風 行露}: "quem diz que o pardal não tem bico? como furou o meu telhado? quem diz que você não tem família? como me chamou (速) ao tribunal?"; {無欲速，無見小利。欲速，則不達 @論 子路}: "não queira a pressa (速), não olhe o pequeno ganho: quem quer a pressa não chega".
+
+## 長
+a: {纘女維莘，長子維行，篤生武王 @詩 大雅 大明}: sobre a mãe do rei Wu: "a moça que veio depois foi de 莘; a filha mais velha (長子) partiu (para casar), e deu à luz o rei Wu" (長子, como no [[Hex07L5]], aqui para uma filha).
+b: {千夫長、百夫長 @書 牧誓}: no discurso do rei Wu antes da batalha, "os chefes (長) de mil e os chefes de cem".
+
+## 開
+a: {允文文王，克開厥後 @詩 周頌 武}: "o rei Wen, verdadeiramente cultivado, soube abrir (開) o caminho aos que vieram depois"; {其崇如墉，其比如櫛，以開百室 @詩 周頌 良耜}: a colheita: "(as medas) altas como muralhas, juntas como os dentes de um pente; e abrem-se (開) cem casas (para guardar o grão)".
+
+## 內
+b: {作內，吉；作外，凶 @書 洪範}: numa consulta em que o casco concorda e as varetas não: "agir dentro (內) é bom; agir fora (外) é mau"; {子有廷內，弗洒弗埽 @詩 國風 山有樞}: "você tem pátio e aposentos (廷內), e não os lava nem varre".
+
+## 外
+a: {兄弟鬩于牆，外禦其務 @詩 小雅 常棣}: "os irmãos brigam dentro dos muros, mas fora (外) enfrentam juntos a afronta".
+b: {作內，吉；作外，凶 @書 洪範}: numa consulta em que o casco concorda e as varetas não: "agir dentro é bom; agir fora (外) é mau".
+
+## 誡
+b: {鄖人軍其郊，必不誡 @左 桓公 11}: "o exército de 鄖 está acampado nos seus próprios arredores: certamente não estará de guarda (誡)"; {誡莫如豫，豫而後給 @國 晉語一}: "para estar de guarda (誡), nada como preparar-se antes (豫); preparado, se tem o bastante".
+
+## 相
+a: {相彼鳥矣，猶求友聲 @詩 小雅 伐木}: "olhe (相) aquele pássaro: ele também busca a voz de um amigo"; {相其陰陽，觀其流泉 @詩 大雅 公劉}: 公劉, fundando a nova terra, "examinou (相) o lado do sol e o da sombra, olhou as fontes que correm".
+b: {君處北海，寡人處南海，唯是風馬牛不相及也 @左 僖公 4}: o rei de 楚 aos invasores: "o senhor vive no mar do norte, eu no mar do sul: nem os nossos cavalos e bois no cio se alcançariam um ao outro (相及)".
