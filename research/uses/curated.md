@@ -3034,3 +3034,27 @@ c: {今有一人，入人園圃，竊其桃李 @墨 非攻上}: "se um homem ent
 a: {白華菅兮，白茅束兮 @詩 小雅 白華}: "a flor branca, o capim 菅; o capim branco, amarrado (束)"; {生芻一束，其人如玉 @詩 小雅 白駒}: "um feixe (束) de capim fresco: aquele homem é como jade".
 b: {綢繆束薪，三星在天 @詩 國風 綢繆}: "bem amarrado o feixe de lenha (束薪); as três estrelas no céu" (um poema de casamento); {邾茅夷鴻以束帛乘韋，自請救於吳 @左 哀公 7}: "茅夷鴻, de 邾, com um rolo de seda (束帛) e quatro peles, foi por conta própria pedir socorro a 吳".
 c: {納徵：玄纁束帛，儷皮 @儀 士昬禮}: (o casamento) "o presente do noivado: seda amarrada (束帛), escura e vermelha (玄纁), e um par de peles".
+
+## 占
+a: {乃寢乃興，乃占我夢 @詩 小雅 斯干}: "deitei-me e levantei-me; então consultei (占) o meu sonho"; {大人占之，維熊維羆，男子之祥 @詩 小雅 斯干}: "o adivinho (大人) o interpretou (占): ursos e ursos-pardos são presságio de menino".
+b: {立時人作卜筮，三人占，則從二人之言 @書 洪範}: "escolhem-se pessoas para fazer as consultas com o casco e com as varetas; três leem o sinal (占), e segue-se o que dizem duas"; {獻公卜伐驪戎，史蘇占之 @國 晉語一}: "o duque 獻 consultou o casco sobre atacar os 驪戎, e o escriba 蘇 leu o sinal (占)".
+
+## 靈
+a: {經始靈臺，經之營之 @詩 大雅 靈臺}: "começaram a medir o Terraço Espiritual (靈臺), mediram e construíram"; {王在靈囿，麀鹿攸伏 @詩 大雅 靈臺}: "o rei está no Parque Espiritual (靈囿), as corças descansam".
+c: {甘井近竭，招木近伐，靈龜近灼 @墨 親士}: "o poço doce seca primeiro, a árvore alta é cortada primeiro, a tartaruga espiritual (靈龜) é queimada primeiro" (o casco das consultas é queimado para rachar).
+d: {鑽靈龜，卜吉日 @淮 兵略訓}: "furam a tartaruga espiritual (靈龜) e consultam o dia bom" (para a partida do general).
+
+## 腊
+b: {毒之酋腊者，其殺也滋速 @國 鄭語}: "o veneno (毒) mais forte e concentrado (酋腊) mata mais depressa" (腊 e 毒 juntos, como no [[Hex21L3]]).
+c: {任公子得若魚，離而腊之 @莊 外物}: "o príncipe 任 pegou o peixe (gigante), cortou-o e o secou (腊)".
+
+## 毒
+a: {心之憂矣，其毒大苦 @詩 小雅 小明}: "a tristeza do coração: o seu amargo (毒) é muito amargo"; {民之貪亂，寧為荼毒 @詩 大雅 桑柔}: "o povo quer a desordem: prefere o amargo e o veneno (荼毒)".
+b: {莫余毒也已 @左 僖公 28}: o senhor de 晉, ao saber da morte do general de Chu: "ninguém mais me fará mal (毒)!"; {既生既育，比予于毒 @詩 國風 谷風 (邶風)}: (a esposa abandonada) "depois que tivemos e criamos (os filhos), tu me comparas ao veneno (毒)".
+
+## 岐
+a: {古公亶父，來朝走馬。率西水滸，至于岐下 @詩 大雅 緜}: "o antigo senhor 亶父 veio de manhã a cavalo, pela margem do rio do oeste, até o pé do (monte) 岐"; {度其鮮原，居岐之陽 @詩 大雅 皇矣}: "mediu a planície boa e morou no lado sul (ensolarado) do 岐".
+b: {居岐之陽，實始翦商 @詩 魯頌 閟宮}: "morou no lado sul do 岐: foi ali que começou a cortar Shang"; {昔成王盟諸侯于岐陽 @國 晉語八}: "outrora, o rei 成 reuniu os senhores em juramento no lado sul do 岐".
+
+## 階
+a: {王麻冕黼裳，由賓階隮 @書 顧命}: "o rei, de chapéu de cânhamo e saia bordada, subiu pela escada dos hóspedes (賓階)"; {由阼階隮 @書 顧命}: (o grande protetor, com o grande cetro de jade) "subiu pela escada do dono da casa (阼階)"; {無拳無勇，職為亂階 @詩 小雅 巧言}: "sem força e sem coragem, só serve de degrau (階) para a desordem".
