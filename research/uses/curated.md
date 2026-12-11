@@ -3911,3 +3911,53 @@ b: {其在宗廟朝廷，便便言，唯謹爾 @論 鄉黨}: "no templo dos ance
 
 ## 坂
 * Nos textos que temos, só nos Han (escreve-se também 阪).
+
+## 絑
+* Não aparece nos textos transmitidos que temos, que escrevem 朱.
+
+## 酆
+b: {管、蔡、郕、霍、魯、衛、毛、聃、郜、雍、曹、滕、畢、原、酆、郇，文之昭也 @左 僖公 24}: "管, 蔡… 原, 酆 e 郇 são (estados dos) filhos do rei 文".
+
+## 棼
+b: {以亂，猶治絲而棼之也 @左 隱公 4}: "(governar) com a desordem é como arrumar a seda e embaraçá-la (棼)".
+
+## 景
+a: {既景迺岡，相其陰陽 @詩 大雅 公劉}: "mediu as sombras (景) e subiu a colina; examinou o lado do sol e o da sombra"; {高山仰止，景行行止 @詩 小雅 車舝}: "a montanha alta, olhamos para ela; o caminho grande (景行), andamos nele".
+
+## 几
+a: {甲子，王乃洮頮水，相被冕服，憑玉几 @書 顧命}: "no dia 甲子, o rei lavou o rosto e as mãos, puseram-lhe o chapéu e a roupa de cerimônia, e ele se apoiou na mesinha de jade (玉几)"; {或肆之筵，或授之几 @詩 大雅 行葦}: "uns estendem as esteiras, outros oferecem a mesinha (几)".
+
+## 孿
+* Raro nos textos que temos.
+
+## 仿
+b: {王親獨行，屏營仿偟於山林之中 @國 吳語}: "o rei foi sozinho e vagou sem rumo (仿偟) pelas montanhas e florestas".
+
+## 支
+a: {文王孫子，本支百世 @詩 大雅 文王}: "os filhos e netos do rei 文: o tronco e os ramos (本支), por cem gerações".
+b: {盡其四支之敏，以從事於田野 @國 齊語}: "com toda a agilidade dos quatro membros (四支), trabalham nos campos".
+
+## 政
+a: {四國無政，不用其良 @詩 小雅 十月之交}: "os quatro lados não têm governo (政): não empregam os bons"; {賦政于外，四方爰發 @詩 大雅 烝民}: "espalhou o governo (政) para fora, e os quatro lados se puseram em movimento".
+
+## 夾
+a: {爰眾爰有，夾其皇澗 @詩 大雅 公劉}: "muita gente, muitos bens; (as casas) dos dois lados (夾) do riacho 皇"; {四人綦弁，執戈上刃，夾兩階戺 @書 顧命}: "quatro homens de chapéu malhado, segurando as alabardas de lâmina para cima, ladeando (夾) as duas escadas".
+
+## 廢
+a: {王親命之，纘戎祖考，無廢朕命 @詩 大雅 韓奕}: "o rei mesmo lhe ordenou: 'continua os teus ancestrais, não abandones (廢) as minhas ordens'"; {予不敢廢乃命 @書 洛誥}: "não ouso deixar de lado (廢) a tua ordem".
+
+## 孝
+a: {孝子不匱，永錫爾類 @詩 大雅 既醉}: "o filho piedoso (孝子) não se esgota; (o céu) te dá para sempre a tua descendência"; {孝孫有慶，報以介福 @詩 小雅 楚茨}: "o neto piedoso (孝孫) tem a bênção: (os ancestrais) retribuem com grande felicidade".
+
+## 㥶
+* Não aparece nos textos transmitidos que temos, que escrevem 塞.
+
+## 缾
+a: {缾之罄矣，維罍之恥 @詩 小雅 蓼莪}: "se o jarro (缾) está vazio, a vergonha é da talha (que devia enchê-lo)".
+b: {閽以缾水沃廷 @左 定公 3}: "o porteiro jogou a água de um jarro (缾) no pátio".
+
+## 籍
+a: {實墉實壑，實畝實籍 @詩 大雅 韓奕}: "fizeram as muralhas e os fossos, mediram os campos e fizeram o registro (籍)".
+
+## 鄭
+b: {襄王十三年，鄭人伐滑 @國 周語中}: "no ano 13 do rei 襄, o povo de 鄭 atacou 滑".
