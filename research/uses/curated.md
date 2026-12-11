@@ -3453,3 +3453,31 @@ b: {困于石，據于蒺梨，入于其宮，不見其妻，凶 @左 襄公 25}
 
 ## 刖
 * Nos textos antigos, o nome de uma das penas antigas; não citamos os trechos.
+
+## 動
+b: {敷奏其勇，不震不動 @詩 商頌 長發}: "mostrou a sua coragem: não se abalou (震), não se moveu (動)"; {量力而動，其過鮮矣 @左 僖公 20}: "quem mede as forças antes de agir (動) raramente erra".
+
+## 惻
+c: {今人乍見孺子將入於井，皆有怵惕惻隱之心 @孟 公孫丑上}: "se alguém de repente vê uma criança prestes a cair no poço (井), todos sentem susto e compaixão (惻隱)" (o poço e o 惻 juntos, como no [[Hex48L3]]).
+
+## 並
+a: {既醉而出，並受其福 @詩 小雅 賓之初筵}: "embriagados, saem: todos juntos (並) recebem a felicidade" (as mesmas palavras do [[Hex48L3]]).
+b: {既見君子，並坐鼓瑟 @詩 國風 車鄰}: "já vi o senhor: sentamos lado a lado (並) e tocamos a cítara".
+
+## 就
+a: {日就月將，學有緝熙于光明 @詩 周頌 敬之}: "a cada dia se avança (就), a cada mês se progride; o estudo vai juntando luz até a claridade".
+b: {就其深矣，方之舟之 @詩 國風 谷風}: "onde (o rio) é fundo, vou (就) até ele de jangada e de barco".
+
+## 仇
+a: {帝謂文王：詢爾仇方 @詩 大雅 皇矣}: "o Senhor do Alto disse ao rei Wen: consulta os teus aliados (仇方)" (仇, "o par, o companheiro").
+b: {君之仇讎 @左 成公 13}: "o inimigo (仇讎) do senhor".
+
+## 塞
+a: {王猶允塞，徐方既來 @詩 大雅 常武}: "o plano do rei é sincero e sólido (塞), e o país de 徐 já veio (submeter-se)".
+b: {秉心塞淵，騋牝三千 @詩 國風 定之方中}: "o coração firme, cheio (塞) e profundo; e três mil éguas e cavalos"; {塞井夷灶 @左 成公 16}: "tapem (塞) os poços, aplainem os fogões" (para abrir espaço para formar o exército).
+
+## 虧
+b: {不虧不崩，不震不騰 @詩 魯頌 閟宮}: votos ao senhor de 魯: "(como a montanha) não diminua (虧) nem desabe, não trema nem se agite".
+
+## 覆
+a: {顛覆厥德，荒湛于酒 @詩 大雅 抑}: "derruba (顛覆) a sua virtude e se afoga no vinho"; {豈不懷歸？畏此反覆 @詩 小雅 小明}: "como não querer voltar? mas temo as reviravoltas (反覆)".

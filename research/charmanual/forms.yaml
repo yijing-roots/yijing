@@ -790,3 +790,11 @@
 息: {jiaguwen: [], jinwen: [0, 7], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['635_7_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1482_4_0', 商]], qinjian: [['308_7_1', '睡虎地, túmulo de c. 217 AEC']]}}
 據: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['316_2_0', '張家山, túmulo de c. 186 AEC']]}}
 刖: {jiaguwen: [0], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {jiaguwen: [['293_2_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], qinjian: [['124_1_0', '睡虎地, túmulo de c. 217 AEC']]}}
+動: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [], zt: {chuanchao: [['1389_5_2', '汗簡, dinastia Song']]}}
+惻: {jiaguwen: [], jinwen: [], chuwenzi: [0, 4], qinwenzi: []}
+並: {jiaguwen: [0], jinwen: [0], chuwenzi: [0], qinwenzi: []}
+就: {jiaguwen: [0], jinwen: [3], chuwenzi: [0], qinwenzi: [0], zt: {qinjian: [['154_7_0', '睡虎地, túmulo de c. 217 AEC']]}}
+仇: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['796_0_0', '集篆古文韻海, dinastia Song']]}}
+塞: {jiaguwen: [0], jinwen: [], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['782_0_0', 'grupo 無名, c. 1150-1100 AEC']], chujian: [['1139_5_0', '上博, c. 300 AEC']], qinjian: [['381_3_1', '睡虎地, túmulo de c. 217 AEC']]}}
+虧: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['482_7_0', '汗簡, dinastia Song']]}}
+覆: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['234_6_0', '睡虎地, túmulo de c. 217 AEC']]}}
