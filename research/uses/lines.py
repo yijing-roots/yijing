@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Candidate uses of the words of each Zhouyi line in the early texts (research/texts), for the
-context pages (content/yijing/contexto/HexNNLk - contexto.pt-br.md).
+context pages (content/yijing/context/HexNNLk-ctx.pt-br.md).
 
 usage: lines.py HexNN [HexNN...]      candidates for the judgement and every line of these hexagrams
        lines.py Hex01L2 Hex03         single lines (or judgements) work too; Hex01_ALL is 用九

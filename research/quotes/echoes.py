@@ -14,7 +14,7 @@ occurs; formulaic phrases (无咎, 利貞, 君子, 利涉大川…) are removed 
 3-character phrase needs two characters that are not grammar words.
 The hits are only candidates: each must be read (most are coincidences). echoes_images.py
 searches a list of short images (亢龍, 括囊, 牽羊…) the same way. The echoes kept are on the page
-"Citações antigas do Zhouyi", section "Ecos indiretos".
+"Early quotations" (Citações antigas do Zhouyi), section "Ecos indiretos".
 """
 import os, re, sys, glob, math, collections, yaml
 HERE = os.path.dirname(os.path.abspath(__file__))

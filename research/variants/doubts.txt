@@ -12,7 +12,7 @@ Hex31L4 p.228: 釋文 京作X (X looks like 忄 + 童 with something; not entere
 Hex31L5 p.228: 晁氏易 third form 作X (骨 + ?) not entered.
 Hex36L4 p.260: 繆和 獲 → X (禾 + 隹-like; 穫?) not entered.
 Hex38L3 p.272-273: 徐鍇《說文繫傳》 其牛X (疒 + ?) and 釋文 王肅作X for 劓 (鼻/臬 + 危?) not entered.
-DONE (content/history/Hex39 - 蹇 e 謇) CANDIDATE PAGE: Hex39L2 匪躬之故 / 非今之故 (Shanghai 今, 二三子問 今, the 校釋 discussion p.281); Hex39 蹇/謇 (p.278-279, Han stelae).
+DONE (content/studies/Hex39 - 蹇 and 謇) CANDIDATE PAGE: Hex39L2 匪躬之故 / 非今之故 (Shanghai 今, 二三子問 今, the 校釋 discussion p.281); Hex39 蹇/謇 (p.278-279, Han stelae).
 Hex40L6 p.288: 二三子問 隼 → X (隹 + ?) and 帛書繫辭 隼 → X (复-like + 隹?) not entered.
 Hex43L4 p.306: 伯3640 牽 → X (a variant shape) not entered; the 釋文 forms of 次 read at small size.
 Hex46L1 p.324: 說文 夲部 (and 施氏易 via 朱震) 允 → X (夲 + 屮 + 允) not entered.
@@ -29,7 +29,7 @@ Hex55L3 p.387: 釋文 字林作X for 沫 (昧 or 眛) not entered.
 Hex55L6 p.390: 釋文 姚作X and 校勘記 岳本作X其 for 闃 (門 + ?) not entered.
 Hex59L2 p.411: 伯2619 奔 → the glyph read as 犇 (three 牛?) to confirm.
 Hex59L4 p.413: 伯2619 writes a variant form of 夷 (漢魏 stele form) not entered.
-DONE (Hex60L1 - 戶庭 e 戶牖) CANDIDATE PAGE: Hex60L1 戶庭 / 戶牖 (mw, 繫辭; 侯乃峰: 牖 rhymes with 咎; 校釋 p.416).
+DONE (Hex60L1 - 戶庭 and 戶牖) CANDIDATE PAGE: Hex60L1 戶庭 / 戶牖 (mw, 繫辭; 侯乃峰: 牖 rhymes with 咎; 校釋 p.416).
 Hex61 p.419: 伯2619 豚 → 月 + 豕 form; entered as 腞 (月 + 彖), to check.
 Hex61L2 pp.422-423: not entered (glyphs unsure): 鶴 in 繫辭/二三子問/繆和 (雚/隺 + ?), 集解 and 伯3872B 鶴 (隺 over 鳥?), 衆經音義 鳴鶴在渚, 繆和 爵 (省形 with 寸), 伯3872B 爾 (俗寫), 釋文 陸作X and 埤蒼作X for 靡.
 Hex63L4 p.435: not entered: 子夏、王廙 繻 → a variant of 襦 (glyph unclear); 伯3872B a variant form of 濡. 說文 entered as 䋈 (⿱奴糸, as the 說文 itself), 京 and 考工記 as 絮: check the 校釋's glyphs.

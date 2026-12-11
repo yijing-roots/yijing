@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Check the Chinese quotations of the content pages against research/texts.
 
-usage: quotecheck.py [-v] [FILE...]     (default: content/chinese, yijing/contexto, tradition,
+usage: quotecheck.py [-v] [FILE...]     (default: content/chinese, yijing/context, tradition,
                                           history and studies *.pt-br.md)
        writes research/quotes/quotecheck.tsv and prints the counts and the problems.
 
@@ -205,10 +205,10 @@ def xxt_shuowen():
     return _xxt
 
 # phrases that look like quotations but are not (a formula applied by a modern author…): (file name, phrase)
-NOTQUOTE = {('Linhas que mudam.pt-br.md', '遇剝之比'),        # 李學勤's reading of a bronze, in the 左傳's manner
+NOTQUOTE = {('Changing lines.pt-br.md', '遇剝之比'),        # 李學勤's reading of a bronze, in the 左傳's manner
             ('孚.pt-br.md', '鳥之孚卵皆如其期，不失信也。鳥袌恆以爪反覆其卵也'),   # 徐鍇's note, not the 說文
-            ('Citações antigas do Zhouyi.pt-br.md', '何楷《古周易訂詁》'),
-            ('Citações antigas do Zhouyi.pt-br.md', '范雎蔡澤傳'), ('História e costumes no Zhouyi.pt-br.md', '衞康叔世家')}  # chapter names
+            ('Early quotations.pt-br.md', '何楷《古周易訂詁》'),
+            ('Early quotations.pt-br.md', '范雎蔡澤傳'), ('History and customs.pt-br.md', '衞康叔世家')}  # chapter names
 
 def check(ph, book, chap, others=()):
     ps = pieces(ph)
@@ -243,7 +243,7 @@ def main():
     verbose = '-v' in a
     files = [x for x in a if x != '-v']
     if not files:
-        for d in ('chinese', 'yijing/contexto', 'tradition', 'history', 'studies'):
+        for d in ('chinese', 'yijing/context', 'tradition', 'history', 'studies'):
             files += sorted(glob.glob(os.path.join(R, 'content', d, '*.pt-br.md')))
     rows, cnt = [], {}
     for f in files:

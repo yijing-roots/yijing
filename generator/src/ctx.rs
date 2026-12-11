@@ -65,7 +65,7 @@ pub struct Translations
 
   // translations
   pub transl_or: &'static str,
-  /** the link from a line page to its context page (HexNNLk - contexto) */
+  /** the link from a line page to its context page (HexNNLk-ctx) */
   pub context_link: &'static str,
 }
 

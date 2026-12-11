@@ -1,7 +1,7 @@
 # research/excavated
 
 Transcriptions of excavated manuscripts, downloaded to look for quotations and echoes of the Zhouyi
-(2026-12-10, for the "Nos manuscritos" notes on `content/tradition/Citações antigas do Zhouyi.pt-br.md`).
+(2026-12-10, for the "Nos manuscritos" notes on `content/tradition/Early quotations.pt-br.md`).
 
 From zh.wikisource (downloaded with `research/tools/wsget.py BOOK research/excavated/BOOK`; Wikisource texts,
 CC BY-SA / public domain; **the pages do not say which edition they transcribe**, so use them only to search, and

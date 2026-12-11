@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the context pages (content/yijing/contexto/*.pt-br.md).
+"""Check the context pages (content/yijing/context/*.pt-br.md).
 
 Reports: section order and heading names, empty sections, the link to the
 line as the first line, bullet style, Chinese quotations (4+ Han characters
@@ -21,7 +21,7 @@ def check(path):
     if not m:
         return ["no front matter"]
     body = text[m.end():]
-    name = os.path.basename(path).split(" - ")[0]
+    name = os.path.basename(path).split("-ctx")[0]
     first = body.strip().split("\n", 1)[0]
     if first != f"[[{name}]]":
         probs.append(f"first line is not [[{name}]]: {first[:40]}")
@@ -58,7 +58,7 @@ def check(path):
 def main():
     args = [a for a in sys.argv[1:] if a != "-v"]
     verbose = "-v" in sys.argv
-    files = args or sorted(glob.glob("content/yijing/contexto/*.pt-br.md"))
+    files = args or sorted(glob.glob("content/yijing/context/*.pt-br.md"))
     kinds = Counter()
     for f in files:
         p = check(f)

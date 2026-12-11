@@ -1543,7 +1543,7 @@ article.hex .fw {
   text-emphasis-color: #857a5e;
 }
 
-/* a line's companion page (HexNNLk - contexto): one quiet word after the text */
+/* a line's companion page (HexNNLk-ctx): one quiet word after the text */
 .context-link {
   text-align: right;
   font-size: var(--text-small);

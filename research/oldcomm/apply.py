@@ -6,11 +6,11 @@ of the section. The section goes after "Nos comentários de Mawangdui" and befor
 (or "História e costumes"); an existing section is replaced. A missing page is created
 (the .md stub with the titles and the .pt-br.md with only the link and this section)."""
 import sys, os, re
-C = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'content', 'yijing', 'contexto')
+C = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'content', 'yijing', 'context')
 H = '## Comentários antigos'
 def put(page, body):
-    stub = os.path.join(C, page + ' - contexto.md')
-    pt = os.path.join(C, page + ' - contexto.pt-br.md')
+    stub = os.path.join(C, page + '-ctx.md')
+    pt = os.path.join(C, page + '-ctx.pt-br.md')
     sec = H + '\n' + body.strip() + '\n'
     if not os.path.exists(pt):
         if not os.path.exists(stub):

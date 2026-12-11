@@ -34,14 +34,14 @@ fn fw(m: Markup) -> Markup
   maud::PreEscaped(super::formula::mark(&m.into_string()))
 }
 
-/** the url of the page "HexNNLk - contexto" of a line page, if it exists and has content */
+/** the url of the context page "HexNNLk-ctx" of a line page, if it exists and has content */
 fn context_page(ctx: &Ctx, db: &DB, page: &HexPage) -> Option<String>
 {
   if page.seq.is_some() { return None; }
   // the line's file name (Hex01L1), from the file being built
   let file = std::path::Path::new(&ctx.file).file_name()?.to_str()?;
   let stem = file.split('.').next()?;
-  match db.query_page(&format!("{} - contexto", stem))?
+  match db.query_page(&format!("{}-ctx", stem))?
   {
     crate::db::PageOrRef::Page(p) if p.title.get(ctx.t.lang).is_some() =>
       Some(crate::utils::absolute_adress_of_page(p, ctx.t.lang).replace(' ', "%20")),
