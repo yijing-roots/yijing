@@ -3862,3 +3862,52 @@ b: {公田，驪姬受福，乃寘鴆于酒，寘堇于肉 @國 晉語二}: "o d
 
 ## 轝
 * Poucas vezes nos textos antigos (Reinos Combatentes e Han), como "o carro, a liteira".
+
+## 瞿
+a: {一人冕執瞿，立于西垂 @書 顧命}: "um homem de chapéu de cerimônia, segurando a lança 瞿, de pé no lado oeste".
+b: {折柳樊圃，狂夫瞿瞿 @詩 國風 東方未明}: "quebram o salgueiro para cercar a horta; o homem desvairado olha assustado (瞿瞿)".
+
+## 繇
+b: {其繇曰：『士刲羊，亦無衁也 @左 僖公 15}: "o seu oráculo (繇) dizia: 'o homem corta a ovelha, e não há sangue'" (uma linha do [[Hex54L6]]); {其繇曰：『元亨利貞，勿用有攸往，利建侯 @國 晉語四}: "o seu oráculo (繇) dizia: 'grande oferenda, favorável a consultar; não use para ir a algum lugar; favorável instituir senhores'" (o julgamento do [[Hex03]]).
+
+## 噞
+* Só nos Han, nos textos que temos: {水濁者魚噞 @淮 繆稱訓}: "quando a água está turva, os peixes põem a boca para fora (噞)".
+
+## 絰
+b: {許男面縛銜璧，大夫衰絰，士輿櫬 @左 僖公 6}: "o barão de 許, com as mãos atadas nas costas e o jade na boca; os seus grandes oficiais de roupa e faixa de luto (衰絰); os oficiais levando o caixão" (a rendição); {加絰於顙而逃 @左 昭公 8}: "pôs a faixa de luto (絰) na testa e fugiu".
+
+## 壐
+* Não aparece nos textos transmitidos que temos, que escrevem 璽.
+
+## 海
+a: {沔彼流水，朝宗于海 @詩 小雅 沔水}: "transborda a água que corre e vai prestar homenagem ao mar (海)"; {于疆于理，至于南海 @詩 大雅 江漢}: "marcou as fronteiras e as divisões até o mar (海) do sul".
+b: {四海來假，來假祁祁 @詩 商頌 玄鳥}: "dos quatro mares (四海) vêm, vêm em multidão".
+
+## 絜
+a: {絜爾牛羊，以往烝嘗 @詩 小雅 楚茨}: "limpai (絜) os vossos bois e carneiros para as oferendas de inverno e de outono".
+b: {其達士，絜其居，美其服 @國 越語上}: "aos seus oficiais de valor, limpou (絜) a casa e embelezou a roupa".
+
+## 珪
+b: {植璧秉珪，乃告太王、王季、文王 @書 金縢}: "pôs o disco de jade (no altar), segurou o cetro (珪) e falou ao 太王, ao 王季 e ao rei 文"; {朝聘有珪 @左 昭公 5}: "nas audiências e nas visitas há o cetro (珪)".
+
+## 啻
+a: {不啻不敢含怒 @書 無逸}: "não só (不啻) não ousavam guardar raiva…".
+b: {人之彥聖，其心好之，不啻如自其口出 @書 秦誓}: "se os outros são capazes e sábios, ele os ama de coração, mais do que (不啻) se o dissesse com a própria boca".
+
+## 雺
+* Raro: no Shangshu, como um dos sinais das rachaduras da adivinhação: {曰雨，曰霽，曰圛，曰雺，曰克 @書 洪範}: "chama-se 'chuva', 'clareando', 'contínuo', 'névoa' (雺), 'cruzado'".
+
+## 趑
+* Só nos Han, nos textos que temos, e citando o Yi: {易曰：‘臀無膚，其行趑趄 @新序 雜事}: "o Yi diz: 'as nádegas sem pele, o seu andar hesita (趑趄)'".
+
+## 屬
+a: {君子無易由言，耳屬于垣 @詩 小雅 小弁}: "o senhor não fale à toa: há ouvidos colados (屬) ao muro".
+
+## 便
+b: {其在宗廟朝廷，便便言，唯謹爾 @論 鄉黨}: "no templo dos ancestrais e na corte, (Confúcio) falava com fluência (便便), só que com cuidado".
+
+## 齍
+* Raro nos textos transmitidos que temos (uma vez, nos Reinos Combatentes), que escrevem 粢.
+
+## 坂
+* Nos textos que temos, só nos Han (escreve-se também 阪).
