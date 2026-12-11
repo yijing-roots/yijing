@@ -2321,3 +2321,11 @@ c: {寧生而曳尾塗中 @莊 秋水}: a tartaruga: "prefiro viver arrastando (
 a: {价人維藩，大師維垣 @詩 大雅 板}: "os homens bons são a cerca (藩), a grande tropa é o muro".
 b: {以藩屏周 @左 定公 4}: os senhores feudais foram postos "para ser a cerca e o anteparo (藩屏) de Zhou".
 c: {乃欲西面事秦，稱東藩 @策 韓 一}: "e queres voltar-te para o oeste e servir Qin, chamando-te a cerca (藩) do leste" (um país vassalo).
+
+## 受
+a: {文王受命，有此武功 @詩 大雅 文王有聲}: "o rei 文 recebeu (受) o mandato, e teve esta obra de armas"; {爾受命長矣，茀祿爾康矣 @詩 大雅 卷阿}: "o mandato que recebeste (受) é longo, a fortuna te dá paz".
+b: {商之先后，受命不殆 @詩 商頌 玄鳥}: "os antigos reis de Shang receberam (受) o mandato e não caíram".
+
+## 射
+a: {大侯既抗，弓矢斯張，射夫既同，獻爾發功 @詩 小雅 賓之初筵}: no banquete, "o grande alvo já está erguido, os arcos e flechas esticados, os arqueiros (射夫) reunidos: mostrai o vosso tiro"; {不顯亦臨，無射亦保 @詩 大雅 思齊}: 無射, "sem cansar-se" (o outro sentido, do [[Erya]]).
+b: {若射之有志 @書 盤庚上}: "como atirar (射) com um alvo em mente".
