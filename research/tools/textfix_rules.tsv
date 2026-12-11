@@ -1,0 +1,644 @@
+# BOOK	KIND	OLD	NEW	REASON  (see textfix.py)
+# ---- 周易集解: the Wikisource text was converted from a simplified text; the converter chose one
+# traditional character where the simplified one stands for two (云/雲, 干/幹/乾, 后/後, 斗/鬥, 凶/兇, 志/誌,
+# 咸/鹹, 余/餘, 系/係/繫, 发/發/髮, 丑/醜, 尸/屍, 叶/葉, 获/獲/穫, 机/機...). Fixed by sense; 於 (for 于) and 遁 (for 遯) left.
+周易集解	re	(?<![密為坎玄如])雲(?![行雨從生上下中升須當欲如雷不])	云	conversion 云 > 雲: 云 "to say"
+周易集解	lit	幹寶	干寶	conversion 干 > 幹: the name 干寶
+周易集解	lit	比幹	比干	conversion 干 > 幹: the name 比干
+周易集解	lit	幹戈	干戈	conversion 干 > 幹: 干戈 shield and halberd
+周易集解	lit	舜幹羽	舜干羽	conversion 干 > 幹: 干羽 (the dance of shields and feathers)
+周易集解	lit	未幹國政	未干國政	conversion 干 > 幹: 干 "to meddle"
+周易集解	lit	漸於幹	漸於干	conversion 干 > 幹: Hex53L1 鴻漸于干
+周易集解	lit	流下稱幹	流下稱干	conversion 干 > 幹: 干 the river bank (Hex53L1)
+周易集解	lit	噬幹	噬乾	conversion 乾 > 幹: Hex21 噬乾肉 / 噬乾胏
+周易集解	lit	為幹肉	為乾肉	conversion 乾 > 幹: Hex21L5 乾肉
+周易集解	lit	曰：幹肉	曰：乾肉	conversion 乾 > 幹: Hex21L5 乾肉
+周易集解	lit	故幹肉也。幹金黃	故乾肉也。乾金黃	conversion 乾 > 幹: 乾肉; 乾 the trigram (metal)
+周易集解	lit	骨之幹胏	骨之乾胏	conversion 乾 > 幹: Hex21L4 乾胏
+周易集解	lit	火能幹燥	火能乾燥	conversion 乾 > 幹: 乾燥 "to dry"
+周易集解	re	(?<!犬)鬥	斗	conversion 斗 > 鬥: 斗 the Dipper / the measure (鼎五斗)
+周易集解	lit	建醜	建丑	conversion 丑 > 醜: the branch 丑
+周易集解	lit	兇	凶	conversion 凶 > 兇: 吉凶, 貞凶 (the 集解 writes 凶)
+周易集解	lit	誌	志	conversion 志 > 誌: 志 "will, aim"
+周易集解	lit	鹹	咸	conversion 咸 > 鹹: Hex31 咸 and 咸 "all"
+周易集解	lit	余	餘	conversion 餘 > 余: 餘慶, 有餘, 其餘
+周易集解	lit	屍	尸	conversion 尸 > 屍: Hex07 輿尸
+周易集解	lit	鬒發	鬒髮	conversion 髮 > 發: hair
+周易集解	lit	佛發	佛髮	conversion 髮 > 發: hair (Hex63L2, 虞翻)
+周易集解	lit	故稱發	故稱髮	conversion 髮 > 發: hair (Hex63L2, 虞翻)
+周易集解	lit	宣發	宣髮	conversion 髮 > 發: 說卦 巽 為宣髮 / 寡髮
+周易集解	lit	寡發	寡髮	conversion 髮 > 發: 說卦 巽 為寡髮
+周易集解	lit	被發	被髮	conversion 髮 > 發: 被髮 "loose hair"
+周易集解	lit	羑裏	羑里	conversion 里 > 裏: the place 羑里
+周易集解	lit	七百裏	七百里	conversion 里 > 裏: 里 the measure
+周易集解	lit	耕獲	耕穫	conversion 穫 > 獲: Hex25L2 不耕穫 (harvest)
+周易集解	lit	百谷	百穀	conversion 穀 > 谷: 百穀 "the grains"
+周易集解	lit	《谷梁	《穀梁	conversion 穀 > 谷: the 穀梁傳
+周易集解	lit	諦自既	禘自既	conversion 禘 > 諦: 論語 禘自既灌而往者
+周易集解	lit	變曆險	變歷險	conversion 歷 > 曆: 歷 "to go through" (歷險)
+周易集解	lit	澤鐘金	澤鍾金	conversion 鍾 > 鐘: 鍾 "to gather"
+周易集解	lit	折沖	折衝	conversion 衝 > 沖: 折衝 "to repel the war chariots"
+周易集解	lit	渙奔其機	渙奔其机	conversion 机 > 機: Hex59L2 渙奔其机
+周易集解	lit	憑機之象	憑机之象	conversion 机 > 機: the 机 (table) of Hex59L2
+周易集解	lit	故設機	故設机	conversion 机 > 機: the 机 (table) of Hex59L2
+周易集解	lit	葉鬼神	叶鬼神	conversion 叶 > 葉: 叶 (= 協) "to accord"
+周易集解	lit	人神葉從	人神叶從	conversion 叶 > 葉: 叶 (= 協) "to accord"
+周易集解	lit	人謀允葉	人謀允叶	conversion 叶 > 葉: 叶 (= 協) "to accord"
+周易集解	lit	此則葉夏正	此則叶夏正	conversion 叶 > 葉: 叶 (= 協) "to accord"
+周易集解	lit	時乘六龍以禦天	時乘六龍以御天	conversion 御 > 禦: Hex01 彖 以御天
+周易集解	lit	統禦天地	統御天地	conversion 御 > 禦: 御 "to drive, to rule"
+周易集解	re	(?<=\n)以禦天也	以御天也	conversion 御 > 禦: Hex01 彖 以御天
+周易集解	lit	禦者，行也	御者，行也	conversion 御 > 禦: 荀爽 on 以御天
+周易集解	lit	下禦列國	下御列國	conversion 御 > 禦: 御 "to rule"
+周易集解	lit	寵禦	寵御	conversion 御 > 禦: 寵御 (the favour of the ruler's women)
+周易集解	lit	嬪婦禦女	嬪婦御女	conversion 御 > 禦: 御女
+周易集解	lit	管禦百靈	管御百靈	conversion 御 > 禦: 御 "to rule"
+周易集解	re	(?<=[\n：])後以(?=(財成|施命))	后以	conversion 后 > 後: 象傳 后以 "the ruler"
+周易集解	lit	後不省方	后不省方	conversion 后 > 後: Hex24 象 后不省方
+周易集解	lit	後繼體之君	后繼體之君	conversion 后 > 後: 后 "the ruler"
+周易集解	lit	故稱「後」	故稱「后」	conversion 后 > 後: 后 "the ruler"
+周易集解	lit	泰稱後同義	泰稱后同義	conversion 后 > 後: 后 "the ruler"
+周易集解	lit	女主，故稱後	女主，故稱后	conversion 后 > 後: 后 "the ruler"
+周易集解	lit	後夫人	后夫人	conversion 后 > 後: 后夫人 "the queen and the ladies"
+# 系 (simplified for 係 and 繫): 繫辭 and the lines with 繫 (Hex12L5, Hex25L3, Hex44L1), 係 for Hex17, Hex29L6, Hex33L3
+周易集解	re	系(?=辭|》|屬|彖|《彖)	繫	conversion 繫 > 系: 繫辭, 繫屬
+周易集解	re	(?<=[上下])系(?=[》終])	繫	conversion 繫 > 系: 上繫, 下繫
+周易集解	re	(?<=《[上下])系	繫	conversion 繫 > 系: 上繫, 下繫
+周易集解	re	系(?=於[包苞金])	繫	conversion 繫 > 系: Hex12L5 繫于苞桑, Hex44L1 繫于金柅
+周易集解	lit	絲系於柅，猶女系男，故以喻初宜系二	絲繫於柅，猶女繫男，故以喻初宜繫二	conversion 繫 > 系: Hex44L1 (九家易)
+周易集解	lit	系柅	繫柅	conversion 繫 > 系: Hex44L1
+周易集解	lit	所以系豕	所以繫豕	conversion 繫 > 系: Hex44L1
+周易集解	lit	包系，根深	包繫，根深	conversion 繫 > 系: Hex12L5
+周易集解	lit	系其本體	繫其本體	conversion 繫 > 系: Hex12L5
+周易集解	lit	巽繩系也	巽繩繫也	conversion 繫 > 系: Hex12L5
+周易集解	lit	或系之牛	或繫之牛	conversion 繫 > 系: Hex25L3 或繫之牛
+周易集解	lit	系牛鼻	繫牛鼻	conversion 繫 > 系: Hex25L3
+周易集解	lit	三系於四，故「邑人	三繫於四，故「邑人	conversion 繫 > 系: Hex25L3
+周易集解	lit	而系於獄	而繫於獄	conversion 繫 > 系: 繫獄 "put in prison"
+周易集解	lit	系在坎獄	繫在坎獄	conversion 繫 > 系: 繫獄 "put in prison"
+周易集解	lit	所系之辭	所繫之辭	conversion 繫 > 系: 繫辭
+周易集解	lit	系庖犧	繫庖犧	conversion 繫 > 系: 繫 "to attach (the words)"
+周易集解	lit	系以黃帝	繫以黃帝	conversion 繫 > 系: 繫 "to attach (the words)"
+周易集解	lit	以系伏羲	以繫伏羲	conversion 繫 > 系: 繫 "to attach (the words)"
+周易集解	lit	所以系象	所以繫象	conversion 繫 > 系: 繫 "to attach (the words)"
+周易集解	lit	而不系之離	而不繫之離	conversion 繫 > 系: 繫 "to attach"
+周易集解	lit	系小子	係小子	conversion 係 > 系: Hex17L2 係小子
+周易集解	lit	系丈夫	係丈夫	conversion 係 > 系: Hex17L3 係丈夫
+周易集解	lit	故稱系。小子	故稱係。小子	conversion 係 > 系: Hex17L2
+周易集解	lit	已系於五	已係於五	conversion 係 > 系: Hex17L2
+周易集解	lit	上系於四，失初	上係於四，失初	conversion 係 > 系: Hex17L3
+周易集解	lit	舍初系四	舍初係四	conversion 係 > 系: Hex17L3
+周易集解	lit	以系於人	以係於人	conversion 係 > 系: Hex17L3
+周易集解	lit	拘系之	拘係之	conversion 係 > 系: Hex17L6 拘係之
+周易集解	lit	兩系稱維	兩係稱維	conversion 係 > 系: Hex17L6
+周易集解	lit	系用徽	係用徽	conversion 係 > 系: Hex29L6 係用徽纆
+周易集解	lit	系遁	係遁	conversion 係 > 系: Hex33L3 係遯
+周易集解	lit	三上系於二	三上係於二	conversion 係 > 系: Hex33L3
+周易集解	lit	病此系執	病此係執	conversion 係 > 系: Hex33L3
+周易集解	lit	小人系戀	小人係戀	conversion 係 > 系: Hex33L4
+# 己 written 已 (and 巳 for 已 / 已 for 巳), by sense
+周易集解	re	(?<=[應修正克總妲恕])已(?![矣也上])	己	已 for 己 (oneself) by sense
+周易集解	lit	明已之受命	明己之受命	已 for 己 (oneself) by sense
+周易集解	lit	二隨於已	二隨於己	已 for 己 (oneself) by sense
+周易集解	lit	亦欲於已隨之	亦欲於己隨之	已 for 己 (oneself) by sense
+周易集解	lit	從已合簪	從己合簪	已 for 己 (oneself) by sense
+周易集解	lit	不納於已	不納於己	已 for 己 (oneself) by sense
+周易集解	lit	在於已身	在於己身	已 for 己 (oneself) by sense
+周易集解	lit	為已任	為己任	已 for 己 (oneself) by sense
+周易集解	lit	四乃畜已	四乃畜己	已 for 己 (oneself) by sense (王弼; the 正義 has 畜巳)
+周易集解	lit	以為已惠	以為己惠	已 for 己 (oneself) by sense
+周易集解	lit	非妨已應	非妨己應	已 for 己 (oneself) by sense
+周易集解	lit	非已所乘	非己所乘	已 for 己 (oneself) by sense
+周易集解	lit	能舍已同人	能舍己同人	已 for 己 (oneself) by sense
+周易集解	lit	乾立於已	乾立於巳	已 for 巳 (the branch, against 坤建於亥)
+周易集解	re	(?<=[三五])巳(?=[變反])	已	巳 for 已 by sense
+周易集解	lit	上巳為龍	上已為龍	巳 for 已 by sense
+# ---- 周易正義: a few conversion slips (the text is mostly traditional), and many 巳 / 已 / 己 confusions
+周易正義	lit	漸于幹	漸于干	conversion 干 > 幹: Hex53L1 鴻漸于干
+周易正義	lit	漸於幹	漸於干	conversion 干 > 幹: Hex53L1 鴻漸于干
+周易正義	lit	履于幹	履于干	conversion 干 > 幹: 干 the river bank (Hex53L1)
+周易正義	lit	幹，水涯也	干，水涯也	conversion 干 > 幹: 干 the river bank (Hex53L1)
+周易正義	lit	河之幹	河之干	conversion 干 > 幹: 河之干 (Shijing)
+周易正義	lit	屍	尸	conversion 尸 > 屍: Hex07 輿尸
+周易正義	lit	臘	腊	conversion 腊 > 臘: Hex21L3 噬腊肉 (dried meat)
+周易正義	lit	鬥柄	斗柄	conversion 斗 > 鬥: the handle of the Dipper
+周易正義	lit	星如鬥	星如斗	conversion 斗 > 鬥: the Dipper
+周易正義	lit	寅醜	寅丑	conversion 丑 > 醜: the branch 丑
+周易正義	lit	醜為前歲	丑為前歲	conversion 丑 > 醜: the branch 丑
+周易正義	lit	離、鹹	離、咸	conversion 咸 > 鹹: Hex31 咸
+周易正義	lit	稱「後以	稱「后以	conversion 后 > 後: 象傳 后以 "the ruler"
+周易正義	lit	貞兇	貞凶	conversion 凶 > 兇: 貞凶
+周易正義	lit	其義兇	其義凶	conversion 凶 > 兇: 其義凶也
+周易正義	lit	宜其兇也	宜其凶也	conversion 凶 > 兇: 凶
+周易正義	re	系(?=辭|》)	繫	conversion 繫 > 系: 繫辭
+周易正義	lit	咸系離	咸繫離	conversion 繫 > 系: 序卦 不以咸繫離
+周易正義	lit	系于苞	繫于苞	conversion 繫 > 系: Hex12L5 繫于苞桑
+周易正義	lit	系于桑	繫于桑	conversion 繫 > 系: Hex12L5 繫于苞桑
+周易正義	lit	系于金	繫于金	conversion 繫 > 系: Hex44L1 繫于金柅
+周易正義	lit	不系金柅	不繫金柅	conversion 繫 > 系: Hex44L1 繫于金柅
+周易正義	lit	必系于正應	必繫于正應	conversion 繫 > 系: Hex44L1
+周易正義	lit	或系之牛	或繫之牛	conversion 繫 > 系: Hex25L3 或繫之牛
+周易正義	lit	或系其牛	或繫其牛	conversion 繫 > 系: Hex25L3
+周易正義	lit	系用徽	係用徽	conversion 係 > 系: Hex29L6 係用徽纆
+周易正義	lit	系小子	係小子	conversion 係 > 系: Hex17L2 係小子
+周易正義	lit	系丈夫	係丈夫	conversion 係 > 系: Hex17L3 係丈夫
+周易正義	lit	以系于人	以係于人	conversion 係 > 系: Hex17L3
+周易正義	lit	是系于「丈夫」	是係于「丈夫」	conversion 係 > 系: Hex17L3
+周易正義	lit	拘系	拘係	conversion 係 > 系: Hex17L6 拘係之
+周易正義	lit	系遯	係遯	conversion 係 > 系: Hex33L3 係遯
+周易正義	lit	宜遯而系	宜遯而係	conversion 係 > 系: Hex33L3
+周易正義	lit	意有所系，故曰	意有所係，故曰	conversion 係 > 系: Hex33L3
+# 已 written for 己 in the 正義
+周易正義	re	(?<=[害潔])已(?![矣也])	己	已 for 己 (oneself) by sense
+周易正義	re	(?<=應)已(?=[，之])	己	已 for 己 (oneself) by sense
+周易正義	re	(?<=[非為])已(?=[所應難寇援之乘惠])	己	已 for 己 (oneself) by sense
+周易正義	lit	不妨已路	不妨己路	已 for 己 (oneself) by sense
+周易正義	lit	納已以否	納己以否	已 for 己 (oneself) by sense
+周易正義	lit	不距已者	不距己者	已 for 己 (oneself) by sense
+周易正義	lit	於已無咎	於己無咎	已 for 己 (oneself) by sense
+周易正義	lit	亦於已不自有失	亦於己不自有失	已 for 己 (oneself) by sense
+周易正義	lit	與已同其志願	與己同其志願	已 for 己 (oneself) by sense
+周易正義	lit	自已之邑	自己之邑	已 for 己 (oneself) by sense
+周易正義	lit	故已猶豫	故己猶豫	已 for 己 (oneself) by sense
+周易正義	lit	自已所致	自己所致	已 for 己 (oneself) by sense
+周易正義	lit	由已之招	由己之招	已 for 己 (oneself) by sense
+周易正義	lit	脩已德	脩己德	已 for 己 (oneself) by sense
+周易正義	lit	能番已度	能番己度	已 for 己 (oneself) by sense
+周易正義	lit	非已造	非己造	已 for 己 (oneself) by sense
+周易正義	lit	事在已量	事在己量	已 for 己 (oneself) by sense
+周易正義	lit	而已比之，棄已委二	而己比之，棄己委二	已 for 己 (oneself) by sense
+周易正義	lit	若能棄已委二	若能棄己委二	已 for 己 (oneself) by sense
+周易正義	lit	禍自已	禍自己	已 for 己 (oneself) by sense
+周易正義	lit	四處已上	四處己上	已 for 己 (oneself) by sense (Hex17L3: 初 below, 四 above oneself)
+# 己 written for 已 in the 正義
+周易正義	re	而己(?=[。，])	而已	己 for 已 by sense
+周易正義	lit	盛而不己	盛而不已	己 for 已 by sense
+周易正義	lit	而不己也	而不已也	己 for 已 by sense
+周易正義	lit	不獲己而訟	不獲已而訟	己 for 已 by sense
+周易正義	lit	聖人己出在世	聖人已出在世	己 for 已 by sense
+周易正義	lit	此己下說	此已下說	己 for 已 by sense (已下 = 以下)
+周易正義	lit	否道己成	否道已成	己 for 已 by sense
+周易正義	lit	」己下，別明	」已下，別明	己 for 已 by sense (已下 = 以下)
+周易正義	lit	自此己下	自此已下	己 for 已 by sense (已下 = 以下)
+# ---- 巳 for 已 / 己 in other places of the texts that the generated rules below do not cover
+釋名/卷一.txt	lit	新氣升故氣巳也	新氣升故氣已也	巳 for 已 by sense (祀，巳也 left: a sound gloss, 巳 or 已)
+釋名/卷一.txt	lit	巳，巳也，陽氣畢布巳也	巳，已也，陽氣畢布已也	巳 for 已 by sense (the 釋名 entry 巳: 已也)
+釋名/卷七.txt	lit	戰戰恭巳而巳也	戰戰恭己而已也	巳 for 己 / 已 by sense
+經典釋文	lit	利巳〈夷止反下及注巳則能	利已〈夷止反下及注已則能	巳 for 已 by sense (夷止反 = 已)
+周禮注疏/卷二.txt	lit	上巳云祀五帝	上已云祀五帝	巳 for 已 by sense
+周禮注疏/卷六.txt	lit	上巳釋訖	上已釋訖	巳 for 已 by sense
+毛詩正義/卷十四.txt	lit	上巳有孚甲	上已有孚甲	巳 for 已 by sense
+# 己 / 已 confusions elsewhere, found with the same patterns
+周禮注疏	re	而己(?=[。，])	而已	己 for 已 by sense
+後漢書	re	(?<=[折國])而己(?=[。，])	而已	己 for 已 by sense
+列子/天瑞篇.txt	lit	吾既己行年九十	吾既已行年九十	己 for 已 by sense
+儀禮注疏/卷四.txt	lit	非已所得	非己所得	已 for 己 (oneself) by sense
+論語注疏/卷十五.txt	lit	責已厚	責己厚	已 for 己 (oneself) by sense
+論語注疏/卷十五.txt	lit	恕已	恕己	已 for 己 (oneself) by sense
+後漢書	lit	妲已	妲己	已 for 己 (the name 妲己)
+後漢書	lit	要在責已	要在責己	已 for 己 (oneself) by sense
+儀禮注疏/卷四.txt	re	(?<=、大門而)巳(?=。廟在)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=。以其前)巳(?=有下達)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=。則大夫)巳(?=上皆以)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=」是大夫)巳(?=上尊，)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=之夏篆。)巳(?=上有木)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=則知大夫)巳(?=上嫁女)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=口之物，)巳(?=所當得)	己	巳 for 己 (oneself) by sense
+儀禮注疏/卷四.txt	re	(?<=古謂黃帝)巳(?=前。以)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=壻。大夫)巳(?=下有貳)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=常法。鄉)巳(?=行納采)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=幣則昬禮)巳(?=成，女)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=未行納采)巳(?=前，男)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=法，自士)巳(?=上至孤)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=男稱婿，)巳(?=下皆然)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=者，女氏)巳(?=許，故)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=行一辭而)巳(?=。\n\n)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=賔主之情)巳(?=通矣，)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=醴字，彼)巳(?=破從禮)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=，自卿​)巳(?=上更有)	已	巳 for 已 by sense
+儀禮注疏/卷四.txt	re	(?<=，自納采)巳(?=下皆使)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=也。因其)巳(?=終、巳)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=也」，此)巳(?=下論乾)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=其已終、)巳(?=至之時)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=明數事而)巳(?=。此則)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=者，保全)巳(?=成之物)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=者，自此)巳(?=下，明)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=舉大綱而)巳(?=。\n\n)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=言幾」而)巳(?=。\n\n)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=，是下卦)巳(?=極，將)	已	巳 for 已 by sense
+周易正義/01乾.txt	re	(?<=，當保守)巳(?=終之業)	已	巳 for 已 by sense
+周易正義/01屯.txt	re	(?<=。慮二妨)巳(?=路，故)	己	巳 for 己 (oneself) by sense
+周易正義/01屯.txt	re	(?<=之事，事)巳(?=顯者，)	已	巳 for 已 by sense
+周易正義/01屯.txt	re	(?<=即初不害)巳(?=也。乃)	己	巳 for 己 (oneself) by sense
+周易正義/01屯.txt	re	(?<=唯男女而)巳(?=。諸爻)	已	巳 for 已 by sense
+周易正義/01屯.txt	re	(?<=從，不害)巳(?=志者也)	己	巳 for 己 (oneself) by sense
+周易正義/01屯.txt	re	(?<=有初九與)巳(?=作寇害)	己	巳 for 己 (oneself) by sense
+周易正義/01屯.txt	re	(?<=知二不害)巳(?=志，是)	己	巳 for 己 (oneself) by sense
+周易正義/01屯.txt	re	(?<=虞」，是)巳(?=成之事)	已	巳 for 已 by sense
+周易正義/01屯.txt	re	(?<=，知初納)巳(?=，知二)	己	巳 for 己 (oneself) by sense
+周易正義/01蒙.txt	re	(?<=二，不勞)巳(?=之聰明)	己	巳 for 己 (oneself) by sense
+周易正義/01蒙.txt	re	(?<=婦者，配)巳(?=而成德)	己	巳 for 己 (oneself) by sense
+周易正義/02否.txt	re	(?<=義。否道)巳(?=終，通)	已	巳 for 已 by sense
+周易正義/02否.txt	re	(?<=道；否道)巳(?=傾之後)	已	巳 for 已 by sense
+周易正義/02大有.txt	re	(?<=之義。由)巳(?=誠信，)	己	巳 for 己 (oneself) by sense
+周易正義/02大有.txt	re	(?<=乘剛，而)巳(?=獨乘柔)	己	巳 for 己 (oneself) by sense
+周易正義/02大有.txt	re	(?<=信德，而)巳(?=履焉，)	己	巳 for 己 (oneself) by sense
+周易正義/02大有.txt	re	(?<=德，從天)巳(?=下，悉)	已	巳 for 已 by sense
+周易正義/02比.txt	re	(?<=者，皆非)巳(?=親，故)	己	巳 for 己 (oneself) by sense
+周易正義/02泰.txt	re	(?<=難，自今)巳(?=後，時)	已	巳 for 已 by sense
+周易正義/02謙.txt	re	(?<=故有名而)巳(?=，志功)	已	巳 for 已 by sense
+周易正義/02謙.txt	re	(?<=旁國邑而)巳(?=，不能)	已	巳 for 已 by sense
+周易正義/02謙.txt	re	(?<=者，從此)巳(?=下，廣)	已	巳 for 已 by sense
+周易正義/02謙.txt	re	(?<=邑一國而)巳(?=。）\ )	已	巳 for 已 by sense
+周易正義/02豫.txt	re	(?<=。過豫不)巳(?=，何可)	已	巳 for 已 by sense
+周易正義/02豫.txt	re	(?<=《頤》事)巳(?=行了，)	已	巳 for 已 by sense
+周易正義/02豫.txt	re	(?<=不死」而)巳(?=。\ ）)	已	巳 for 已 by sense
+周易正義/02豫.txt	re	(?<=之事，事)巳(?=行了，)	已	巳 for 已 by sense
+周易正義/02豫.txt	re	(?<=也。自此)巳(?=上，釋)	已	巳 for 已 by sense
+周易正義/02豫.txt	re	(?<=執制，非)巳(?=所乘，)	己	巳 for 己 (oneself) by sense
+周易正義/02豫.txt	re	(?<=得不死而)巳(?=。\ \n)	已	巳 for 已 by sense
+周易正義/02豫.txt	re	(?<=，不能休)巳(?=，滅亡)	已	巳 for 已 by sense
+周易正義/02需.txt	re	(?<=也。雨是)巳(?=下之物)	已	巳 for 已 by sense
+周易正義/03噬嗑.txt	re	(?<=。足懲而)巳(?=，故不)	已	巳 for 已 by sense
+周易正義/03噬嗑.txt	re	(?<=之在足，)巳(?=沒其趾)	已	巳 for 已 by sense
+周易正義/03噬嗑.txt	re	(?<=咎」者，)巳(?=雖不正)	己	巳 for 己 (oneself) by sense
+周易正義/03噬嗑.txt	re	(?<=善也。罪)巳(?=「及首)	已	巳 for 已 by sense
+周易正義/03噬嗑.txt	re	(?<=薄刑之不)巳(?=，遂至)	已	巳 for 已 by sense
+周易正義/03大畜.txt	re	(?<=。唯利休)巳(?=，不須)	已	巳 for 已 by sense
+周易正義/03大畜.txt	re	(?<=「有厲利)巳(?=」，不)	已	巳 for 已 by sense
+周易正義/03大畜.txt	re	(?<=（四乃畜)巳(?=，未可)	己	巳 for 己 (oneself) by sense
+周易正義/03大畜.txt	re	(?<=，故能利)巳(?=。\ ）)	已	巳 for 已 by sense
+周易正義/03大畜.txt	re	(?<=：有厲利)巳(?=。（四)	已	巳 for 已 by sense
+周易正義/03大過.txt	re	(?<=生華」而)巳(?=。言其)	已	巳 for 已 by sense
+周易正義/03復.txt	re	(?<=六之迷，)巳(?=失復遠)	已	巳 for 已 by sense
+周易正義/03復.txt	re	(?<=有二陰，)巳(?=獨應初)	己	巳 for 己 (oneself) by sense
+周易正義/03臨.txt	re	(?<=剛長，而)巳(?=應之，)	己	巳 for 己 (oneself) by sense
+周易正義/03臨.txt	re	(?<=思念無窮)巳(?=也，欲)	已	巳 for 已 by sense
+周易正義/03蠱.txt	re	(?<=之殷勤不)巳(?=，若天)	已	巳 for 已 by sense
+周易正義/03蠱.txt	re	(?<=令，告之)巳(?=終，更)	已	巳 for 已 by sense
+周易正義/03蠱.txt	re	(?<=意承考而)巳(?=。對文)	已	巳 for 已 by sense
+周易正義/03蠱.txt	re	(?<=時矣。物)巳(?=說隨，)	已	巳 for 已 by sense
+周易正義/03觀.txt	re	(?<=。巽順而)巳(?=，無所)	已	巳 for 已 by sense
+周易正義/03觀.txt	re	(?<=在順從而)巳(?=，無所)	已	巳 for 已 by sense
+周易正義/03觀.txt	re	(?<=天下觀其)巳(?=之道，)	己	巳 for 己 (oneself) by sense
+周易正義/03觀.txt	re	(?<=，從順而)巳(?=。猶有)	已	巳 for 已 by sense
+周易正義/03觀.txt	re	(?<=，闚觀而)巳(?=，誠「)	已	巳 for 已 by sense
+周易正義/03賁.txt	re	(?<=亢，故以)巳(?=九二居)	己	巳 for 己 (oneself) by sense
+周易正義/03賁.txt	re	(?<=首，故以)巳(?=上六下)	己	巳 for 己 (oneself) by sense
+周易正義/03隨.txt	re	(?<=下卦，二)巳(?=據初，)	已	巳 for 已 by sense
+周易正義/03隨.txt	re	(?<=也。隨道)巳(?=成而特)	已	巳 for 已 by sense
+周易正義/03隨.txt	re	(?<=也。隨道)巳(?=成，而)	已	巳 for 已 by sense
+周易正義/03隨.txt	re	(?<=卦之三德)巳(?=下，其)	已	巳 for 已 by sense
+周易正義/03隨.txt	re	(?<=，亦欲于)巳(?=隨之，)	己	巳 for 己 (oneself) by sense
+周易正義/03隨.txt	re	(?<=，行之不)巳(?=，久必)	已	巳 for 已 by sense
+周易正義/04大壯.txt	re	(?<=上陰不罔)巳(?=路，故)	己	巳 for 己 (oneself) by sense
+周易正義/04大壯.txt	re	(?<=亡」也。)巳(?=得其壯)	己	巳 for 己 (oneself) by sense
+周易正義/04大壯.txt	re	(?<=為羅罔於)巳(?=，故曰)	己	巳 for 己 (oneself) by sense
+周易正義/04大壯.txt	re	(?<=爻「不罔)巳(?=路，故)	己	巳 for 己 (oneself) by sense
+周易正義/04大壯.txt	re	(?<=爻浸長，)巳(?=至於四)	已	巳 for 已 by sense
+周易正義/04大壯.txt	re	(?<=，正大而)巳(?=矣。弘)	已	巳 for 已 by sense
+周易正義/04大壯.txt	re	(?<=，疑之不)巳(?=，故不)	已	巳 for 已 by sense
+周易正義/04家人.txt	re	(?<=在家內而)巳(?=。\ ）)	已	巳 for 已 by sense
+周易正義/04家人.txt	re	(?<=，巽順而)巳(?=，是以)	已	巳 for 已 by sense
+周易正義/04恒.txt	re	(?<=「恒」，)巳(?=如彖釋)	已	巳 for 已 by sense
+周易正義/04恒.txt	re	(?<=久，故不)巳(?=也。\ )	已	巳 for 已 by sense
+周易正義/04恒.txt	re	(?<=恒久而不)巳(?=也。（)	已	巳 for 已 by sense
+周易正義/04恒.txt	re	(?<=恒久而不)巳(?=也，故)	已	巳 for 已 by sense
+周易正義/04恒.txt	re	(?<=，從唱而)巳(?=，是婦)	已	巳 for 已 by sense
+周易正義/04損.txt	re	(?<=\n初九：)巳(?=事遄往)	已	巳 for 已 by sense
+周易正義/04損.txt	re	(?<=》曰：「)巳(?=事遄往)	已	巳 for 已 by sense
+周易正義/04損.txt	re	(?<=咎」者，)巳(?=，竟也)	已	巳 for 已 by sense
+周易正義/04損.txt	re	(?<=正。初九)巳(?=損剛以)	已	巳 for 已 by sense
+周易正義/04損.txt	re	(?<=義曰：「)巳(?=事遄往)	已	巳 for 已 by sense
+周易正義/04損.txt	re	(?<=謂自六三)巳(?=上三陰)	已	巳 for 已 by sense
+周易正義/04損.txt	re	(?<=，故曰「)巳(?=事遄往)	已	巳 for 已 by sense
+周易正義/04明夷.txt	re	(?<=，其日固)巳(?=久矣。)	已	巳 for 已 by sense
+周易正義/04明夷.txt	re	(?<=，門庭而)巳(?=，故曰)	已	巳 for 已 by sense
+周易正義/04明夷.txt	re	(?<=，門庭而)巳(?=，能不)	已	巳 for 已 by sense
+周易正義/04晉.txt	re	(?<=將夷焉，)巳(?=在乎角)	已	巳 for 已 by sense
+周易正義/04晉.txt	re	(?<=用錫馬」)巳(?=下也。)	已	巳 for 已 by sense
+周易正義/04晉.txt	re	(?<=皆欲進，)巳(?=應於上)	己	巳 for 己 (oneself) by sense
+周易正義/04晉.txt	re	(?<=過於中，)巳(?=在於角)	已	巳 for 已 by sense
+周易正義/04晉.txt	re	(?<=，過亢不)巳(?=，不能)	已	巳 for 已 by sense
+周易正義/04睽.txt	re	(?<=五，又與)巳(?=乖。欲)	己	巳 for 己 (oneself) by sense
+周易正義/04睽.txt	re	(?<=五，皆與)巳(?=乖，處)	己	巳 for 己 (oneself) by sense
+周易正義/04睽.txt	re	(?<=噬，非妨)巳(?=應者也)	己	巳 for 己 (oneself) by sense
+周易正義/04睽.txt	re	(?<=睽孤」。)巳(?=居炎極)	己	巳 for 己 (oneself) by sense
+周易正義/04睽.txt	re	(?<=者也。而)巳(?=失位，)	己	巳 for 己 (oneself) by sense
+周易正義/04睽.txt	re	(?<=被曳，失)巳(?=所載也)	己	巳 for 己 (oneself) by sense
+周易正義/04解.txt	re	(?<=盜知其非)巳(?=所有，)	己	巳 for 己 (oneself) by sense
+周易正義/04遯.txt	re	(?<=則不能勝)巳(?=解脫而)	己	巳 for 己 (oneself) by sense
+周易正義/04遯.txt	re	(?<=遠害，亦)巳(?=憊矣，)	已	巳 for 已 by sense
+周易正義/04遯.txt	re	(?<=，物皆棄)巳(?=而遯，)	己	巳 for 己 (oneself) by sense
+周易正義/04遯.txt	re	(?<=，物皆遯)巳(?=，何以)	己	巳 for 己 (oneself) by sense
+周易正義/05井.txt	re	(?<=。（井以)巳(?=成為功)	已	巳 for 已 by sense
+周易正義/05井.txt	re	(?<=上極，水)巳(?=出井，)	已	巳 for 已 by sense
+周易正義/05井.txt	re	(?<=也。井功)巳(?=成，若)	已	巳 for 已 by sense
+周易正義/05井.txt	re	(?<=宜上，井)巳(?=下矣，)	已	巳 for 已 by sense
+周易正義/05井.txt	re	(?<=未繘井，)巳(?=來至而)	已	巳 for 已 by sense
+周易正義/05井.txt	re	(?<=極，「水)巳(?=出井，)	已	巳 for 已 by sense
+周易正義/05井.txt	re	(?<=見食，脩)巳(?=全潔而)	己	巳 for 己 (oneself) by sense
+周易正義/05井.txt	re	(?<=（井道以)巳(?=出為功)	已	巳 for 已 by sense
+周易正義/05井.txt	re	(?<=，無有窮)巳(?=也。「)	已	巳 for 已 by sense
+周易正義/05井.txt	re	(?<=，猶人脩)巳(?=全潔而)	己	巳 for 己 (oneself) by sense
+周易正義/05井.txt	re	(?<=，自守而)巳(?=，不能)	已	巳 for 已 by sense
+周易正義/05井.txt	re	(?<=，補過而)巳(?=。）\ )	已	巳 for 已 by sense
+周易正義/05艮.txt	re	(?<=列。六四)巳(?=入上體)	已	巳 for 已 by sense
+周易正義/05艮.txt	re	(?<=置一山，)巳(?=能鎮止)	已	巳 for 已 by sense
+周易正義/05震.txt	re	(?<=牲薦鬯而)巳(?=，其餘)	已	巳 for 已 by sense
+周易正義/05震.txt	re	(?<=鬯」，則)巳(?=「出可)	已	巳 for 已 by sense
+周易正義/05革.txt	re	(?<=「從革」)巳(?=矣，而)	已	巳 for 已 by sense
+周易正義/05革.txt	re	(?<=制，變道)巳(?=成，功)	已	巳 for 已 by sense
+周易正義/05革.txt	re	(?<=曰：革道)巳(?=成，宜)	已	巳 for 已 by sense
+周易正義/05革.txt	re	(?<=終，變道)巳(?=成，君)	已	巳 for 已 by sense
+周易正義/05革.txt	re	(?<=自革，革)巳(?=乃能從)	已	巳 for 已 by sense
+周易正義/05革.txt	re	(?<=色順上而)巳(?=，故曰)	已	巳 for 已 by sense
+周易正義/05鼎.txt	re	(?<=上行，體)巳(?=獲通，)	已	巳 for 已 by sense
+周易正義/05鼎.txt	re	(?<=且施，非)巳(?=所堪，)	己	巳 for 己 (oneself) by sense
+周易正義/05鼎.txt	re	(?<=也。自此)巳(?=往，所)	已	巳 for 已 by sense
+周易正義/05鼎.txt	re	(?<=事而助於)巳(?=，明目)	己	巳 for 己 (oneself) by sense
+周易正義/05鼎.txt	re	(?<=取。才任)巳(?=極，不)	已	巳 for 已 by sense
+周易正義/05鼎.txt	re	(?<=所盛，則)巳(?=絜矣，)	已	巳 for 已 by sense
+周易正義/05鼎.txt	re	(?<=獲養，則)巳(?=不為而)	己	巳 for 己 (oneself) by sense
+周易正義/06小過.txt	re	(?<=謂之妣。)巳(?=過於初)	已	巳 for 已 by sense
+周易正義/06巽.txt	re	(?<=則懼罪及)巳(?=，志意)	己	巳 for 己 (oneself) by sense
+周易正義/06巽.txt	re	(?<=窮，不得)巳(?=之謂也)	已	巳 for 已 by sense
+周易正義/06旅.txt	re	(?<=，小亨而)巳(?=，故曰)	已	巳 for 已 by sense
+周易正義/06旅.txt	re	(?<=，義足而)巳(?=。）\ )	已	巳 for 已 by sense
+周易正義/06既濟.txt	re	(?<=。過惟不)巳(?=，則遇)	已	巳 for 已 by sense
+周易正義/06未濟.txt	re	(?<=不知極，)巳(?=沒其身)	已	巳 for 已 by sense
+周易正義/06渙.txt	re	(?<=在坎上，)巳(?=逾於險)	已	巳 for 已 by sense
+周易正義/06節.txt	re	(?<=哀嗟。自)巳(?=所致，)	己	巳 for 己 (oneself) by sense
+周易正義/06節.txt	re	(?<=義曰：初)巳(?=制法，)	已	巳 for 已 by sense
+周易正義/06豐.txt	re	(?<=三年豐道)巳(?=成，而)	已	巳 for 已 by sense
+周易正義/06豐.txt	re	(?<=亨，憂未)巳(?=也，故)	已	巳 for 已 by sense
+周易正義/06豐.txt	re	(?<=以自守而)巳(?=，未足)	已	巳 for 已 by sense
+周易正義/06豐.txt	re	(?<=位，為闇)巳(?=甚，更)	已	巳 for 已 by sense
+周易正義/06豐.txt	re	(?<=俱陰，二)巳(?=見斗之)	已	巳 for 已 by sense
+周易正義/06豐.txt	re	(?<=則見沬而)巳(?=，施用)	已	巳 for 已 by sense
+周易正義/06豐.txt	re	(?<=豐，施於)巳(?=盈則方)	已	巳 for 已 by sense
+周易正義/06豐.txt	re	(?<=，自守而)巳(?=，乃得)	已	巳 for 已 by sense
+周易正義/07.01.txt	re	(?<=云知也。)巳(?=成之物)	已	巳 for 已 by sense
+周易正義/07.02.txt	re	(?<=以憂虞不)巳(?=，未是)	已	巳 for 已 by sense
+周易正義/07.02.txt	re	(?<=者，其事)巳(?=過，意)	已	巳 for 已 by sense
+周易正義/07.02.txt	re	(?<=致憂虞而)巳(?=，故曰)	已	巳 for 已 by sense
+周易正義/07.06.txt	re	(?<=」。自此)巳(?=上，結)	已	巳 for 已 by sense
+周易正義/07.06.txt	re	(?<=辭，前語)巳(?=絕，故)	已	巳 for 已 by sense
+周易正義/07.07.txt	re	(?<=，使來淫)巳(?=也。以)	己	巳 for 己 (oneself) by sense
+周易正義/07.09.txt	re	(?<=象。遺忘)巳(?=象者，)	己	巳 for 己 (oneself) by sense
+周易正義/07.12.txt	re	(?<=以盡意」)巳(?=下，至)	已	巳 for 已 by sense
+周易正義/07.12.txt	re	(?<=文也。且)巳(?=下又云)	已	巳 for 已 by sense
+周易正義/08.1.txt	re	(?<=存，存乎)巳(?=變之義)	已	巳 for 已 by sense
+周易正義/08.2.txt	re	(?<=」也。此)巳(?=下三事)	已	巳 for 已 by sense
+周易正義/08.2.txt	re	(?<=不同者，)巳(?=前未造)	已	巳 for 已 by sense
+周易正義/08.2.txt	re	(?<=數，在堯)巳(?=前，而)	已	巳 for 已 by sense
+周易正義/08.2.txt	re	(?<=物之前，)巳(?=更別有)	已	巳 for 已 by sense
+周易正義/08.2.txt	re	(?<=皮，亦是)巳(?=前有用)	已	巳 for 已 by sense
+周易正義/08.2.txt	re	(?<=第七也。)巳(?=前不云)	已	巳 for 已 by sense
+周易正義/08.4.txt	re	(?<=。此第三)巳(?=下，皆)	已	巳 for 已 by sense
+周易正義/08.4.txt	re	(?<=微也。是)巳(?=動之微)	已	巳 for 已 by sense
+周易正義/08.7.txt	re	(?<=上爻，事)巳(?=終極，)	已	巳 for 已 by sense
+周易正義/08.7.txt	re	(?<=極，成敗)巳(?=見，故)	已	巳 for 已 by sense
+周易正義/08.8.txt	re	(?<=章。自此)巳(?=下終篇)	已	巳 for 已 by sense
+周易正義/08.9.txt	re	(?<=」者，此)巳(?=下說人)	已	巳 for 已 by sense
+周易正義/08.9.txt	re	(?<=也。自此)巳(?=上，論)	已	巳 for 已 by sense
+周易正義/08.9.txt	re	(?<=將欲違叛)巳(?=者，貌)	己	巳 for 己 (oneself) by sense
+周易正義/08.9.txt	re	(?<=曰：自此)巳(?=下，又)	已	巳 for 已 by sense
+周易正義/09.01.txt	re	(?<=下《繫》)巳(?=云「包)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=。升而不)巳(?=必困，)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=。損而不)巳(?=必益，)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=。益而不)巳(?=必決，)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=。過而不)巳(?=，則陷)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=》之名，)巳(?=具論之)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=》卦之初)巳(?=論之矣)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=》，其言)巳(?=畢。更)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=以苟合而)巳(?=，故受)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=信也，既)巳(?=有節，)	已	巳 for 已 by sense
+周易正義/10.txt	re	(?<=濟者，以)巳(?=窮物者)	己	巳 for 己 (oneself) by sense
+周易正義/10.txt	re	(?<=，益而不)巳(?=，則盈)	已	巳 for 已 by sense
+周易集解/卷二.txt	re	(?<=」。謂五)巳(?=變，上)	已	巳 for 已 by sense
+周易集解/卷二.txt	re	(?<=也。謂三)巳(?=反正，)	已	巳 for 已 by sense
+周易集解/卷二.txt	re	(?<=也。謂三)巳(?=變坎，)	已	巳 for 已 by sense
+周禮注疏/卷三十六.txt	re	(?<=罪雜屨而)巳(?=。畫象)	已	巳 for 已 by sense
+周禮注疏/卷二.txt	re	(?<=亦從六鄉)巳(?=下出也)	已	巳 for 已 by sense
+周禮注疏/卷二.txt	re	(?<=唯據公卿)巳(?=上，大)	已	巳 for 已 by sense
+周禮注疏/卷二.txt	re	(?<=建其牧」)巳(?=下是也)	已	巳 for 已 by sense
+周禮注疏/卷二.txt	re	(?<=王牲事」)巳(?=上。不)	已	巳 for 已 by sense
+周禮注疏/卷二.txt	re	(?<=，對大夫)巳(?=下不用)	已	巳 for 已 by sense
+周禮注疏/卷六.txt	re	(?<=》，上公)巳(?=下並是)	已	巳 for 已 by sense
+後漢書/卷37.txt	re	(?<=\]\*陳留)巳(?=吾長據)	己	巳 for 己 (oneself) by sense
+後漢書/卷37.txt	re	(?<=義。後爲)巳(?=吾、汲)	己	巳 for 己 (oneself) by sense
+後漢書/注補續漢書八志序.txt	re	(?<=世，少能)巳(?=畢。遷)	已	巳 for 已 by sense
+春秋左氏傳/哀公.txt	re	(?<=弗可改也)巳(?=．若猶)	已	巳 for 已 by sense
+春秋左氏傳/哀公.txt	re	(?<=，不可食)巳(?=。姬之)	已	巳 for 已 by sense
+春秋左氏傳/定公.txt	re	(?<=不度．心)巳(?=亡矣．)	已	巳 for 已 by sense
+春秋左氏傳/昭公.txt	re	(?<=亦無及．)巳(?=．王曰)	已	巳 for 已 by sense
+春秋左氏傳/昭公.txt	re	(?<=於郢．守)巳(?=小矣．)	已	巳 for 已 by sense
+春秋左氏傳/昭公.txt	re	(?<=楚而不獲)巳(?=．是以)	已	巳 for 已 by sense
+春秋左氏傳/昭公.txt	re	(?<=無為也．)巳(?=．救宋)	已	巳 for 已 by sense
+春秋左氏傳/昭公.txt	re	(?<=辱．為惠)巳(?=甚．吾)	已	巳 for 已 by sense
+春秋左氏傳/昭公.txt	re	(?<=．請藩而)巳(?=．乃藩)	已	巳 for 已 by sense
+毛詩正義/卷一.txt	re	(?<=而食，則)巳(?=至夫家)	已	巳 for 已 by sense
+毛詩正義/卷三.txt	re	(?<=侯，言狄)巳(?=去，言)	已	巳 for 已 by sense
+毛詩正義/卷三.txt	re	(?<=家乏穀食)巳(?=三歲，)	已	巳 for 已 by sense
+毛詩正義/卷三.txt	re	(?<=幽王之時)巳(?=為卿士)	已	巳 for 已 by sense
+毛詩正義/卷三.txt	re	(?<=歸，故說)巳(?=歸意以)	己	巳 for 己 (oneself) by sense
+毛詩正義/卷三.txt	re	(?<=漢之郡境)巳(?=不同，)	已	巳 for 已 by sense
+毛詩正義/卷三.txt	re	(?<=者。下以)巳(?=情恕而)	己	巳 for 己 (oneself) by sense
+毛詩正義/卷三.txt	re	(?<=者，衛國)巳(?=滅，非)	已	巳 for 已 by sense
+毛詩正義/卷三.txt	re	(?<=裳，以喻)巳(?=欲與之)	己	巳 for 己 (oneself) by sense
+毛詩正義/卷三.txt	re	(?<=，馬六尺)巳(?=上也；)	已	巳 for 已 by sense
+毛詩正義/卷十一.txt	re	(?<=「於穆不)巳(?=」，師)	已	巳 for 已 by sense
+毛詩正義/卷十一.txt	re	(?<=專恣，是)巳(?=然之事)	已	巳 for 已 by sense
+毛詩正義/卷十七.txt	re	(?<=之。若前)巳(?=禋祀，)	已	巳 for 已 by sense
+毛詩正義/卷十七.txt	re	(?<=欲明自此)巳(?=前未有)	已	巳 for 已 by sense
+毛詩正義/卷十九.txt	re	(?<=。此王既)巳(?=政教光)	已	巳 for 已 by sense
+毛詩正義/卷十九.txt	re	(?<=人也，今)巳(?=是維暮)	已	巳 for 已 by sense
+毛詩正義/卷十九.txt	re	(?<=位，此時)巳(?=三年矣)	已	巳 for 已 by sense
+毛詩正義/卷十九.txt	re	(?<=經中之命)巳(?=訓為信)	已	巳 for 已 by sense
+毛詩正義/卷十九.txt	re	(?<=臣，皆非)巳(?=德所及)	己	巳 for 己 (oneself) by sense
+毛詩正義/卷十九.txt	re	(?<=，紂身既)巳(?=被誅，)	已	巳 for 已 by sense
+毛詩正義/卷十二.txt	re	(?<=伐，其國)巳(?=盡絕滅)	已	巳 for 已 by sense
+毛詩正義/卷十五.txt	re	(?<=役人士卒)巳(?=久而疲)	已	巳 for 已 by sense
+毛詩正義/卷十五.txt	re	(?<=恨，故知)巳(?=自傷逢)	己	巳 for 己 (oneself) by sense
+毛詩正義/卷十五.txt	re	(?<=柔，謂殺)巳(?=多日而)	已	巳 for 已 by sense
+毛詩正義/卷十五.txt	re	(?<=稱荊，亦)巳(?=久矣。)	已	巳 for 已 by sense
+毛詩正義/卷十五.txt	re	(?<=華其色既)巳(?=衰矣，)	已	巳 for 已 by sense
+毛詩正義/卷十八.txt	re	(?<=如是，既)巳(?=愆過於)	已	巳 for 已 by sense
+毛詩正義/卷十八.txt	re	(?<=王言旱勢)巳(?=太甚矣)	已	巳 for 已 by sense
+毛詩正義/卷十八.txt	re	(?<=者，自以)巳(?=身獨有)	己	巳 for 己 (oneself) by sense
+毛詩正義/卷十六.txt	re	(?<=周。大王)巳(?=來居此)	已	巳 for 已 by sense
+毛詩正義/卷十六.txt	re	(?<=，由未遷)巳(?=得民心)	已	巳 for 已 by sense
+毛詩正義/卷十四.txt	re	(?<=。今此雖)巳(?=除父喪)	已	巳 for 已 by sense
+毛詩正義/卷十四.txt	re	(?<=具器，既)巳(?=周備矣)	已	巳 for 已 by sense
+毛詩正義/卷十四.txt	re	(?<=曰盛，據)巳(?=盛於器)	已	巳 for 已 by sense
+毛詩正義/卷十四.txt	re	(?<=，鍾鼓既)巳(?=改設，)	已	巳 for 已 by sense
+毛詩正義/卷四.txt	re	(?<=恩施，今)巳(?=遠棄族)	已	巳 for 已 by sense
+毛詩正義/卷四.txt	re	(?<=起；士曰)巳(?=昧旦矣)	已	巳 for 已 by sense
+毛詩正義/卷四.txt	re	(?<=（言小星)巳(?=不見也)	已	巳 for 已 by sense
+毛詩正義/序.txt	re	(?<=之時，詩)巳(?=作也。)	已	巳 for 已 by sense
+毛詩正義/序.txt	re	(?<=受命之前)巳(?=行王德)	已	巳 for 已 by sense
+漢書/卷045.txt	re	(?<=度河。齊)巳(?=聽酈生)	已	巳 for 已 by sense
+白虎通/卷01.txt	re	(?<=也，欲言)巳(?=材能當)	己	巳 for 己 (oneself) by sense
+白虎通/卷01.txt	re	(?<=以明天命)巳(?=著，欲)	已	巳 for 已 by sense
+白虎通/卷01.txt	re	(?<=變也。周)巳(?=後用意)	已	巳 for 已 by sense
+白虎通/卷01.txt	re	(?<=，欲顯揚)巳(?=於天下)	己	巳 for 己 (oneself) by sense
+經典釋文/卷第二.txt	re	(?<=同鄭云旣)巳(?=也盡也)	已	巳 for 已 by sense
+經典釋文/卷第二.txt	re	(?<=孟作浴〉)巳(?=事\n\n)	已	巳 for 已 by sense
+說文解字/03.txt	re	(?<=\n只：語)巳(?=詞也。)	已	巳 for 已 by sense
+說文解字/06.txt	re	(?<=;：桼垸)巳(?=，復桼)	已	巳 for 已 by sense
+說文解字/08.txt	re	(?<=，顉之而)巳(?=。”\n)	已	巳 for 已 by sense
+說文解字/10.txt	re	(?<=：“有司)巳(?=事而竣)	已	巳 for 已 by sense
+說文解字/12.txt	re	(?<=\n闋：事)巳(?=，閉門)	已	巳 for 已 by sense
+說文解字/12.txt	re	(?<=捎：自關)巳(?=西，凡)	已	巳 for 已 by sense
+論衡/11.txt	re	(?<=乎？然既)巳(?=貴，如)	已	巳 for 已 by sense
+論語注疏/卷十五.txt	re	(?<=不虛譽而)巳(?=也。「)	已	巳 for 已 by sense
+論語注疏/卷十五.txt	re	(?<=人，但患)巳(?=無聖人)	己	巳 for 己 (oneself) by sense
+論語注疏/卷十五.txt	re	(?<=子曰：「)巳(?=矣乎！)	已	巳 for 已 by sense
+釋名/卷一.txt	re	(?<=也。\n\*)巳(?=，紀也)	己	巳 for 己 (oneself) by sense
+釋名/卷一.txt	re	(?<=有所為畢)巳(?=而還入)	已	巳 for 已 by sense
+釋名/卷一.txt	re	(?<=汜；汜，)巳(?=也，如)	已	巳 for 已 by sense
+釋名/卷七.txt	re	(?<=備儀容而)巳(?=\n\*剪)	已	巳 for 已 by sense
+釋名/卷七.txt	re	(?<=用斧伐木)巳(?=乃制之)	已	巳 for 已 by sense
+釋名/卷三.txt	re	(?<=中此人與)巳(?=姊妹有)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=也。來歸)巳(?=內為妻)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=也，來歸)巳(?=也。\n)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=也，含生)巳(?=也。\n)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=也，始生)巳(?=也。\n)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=也，言與)巳(?=妻相長)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=亦言隨從)巳(?=祖以為)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=其女來在)巳(?=內也。)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=外來謂至)巳(?=家為婦)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=孫，言去)巳(?=遠如浮)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=意回來就)巳(?=也，亦)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=故也，言)巳(?=為久故)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=曰兄忪是)巳(?=所敬見)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=父母言從)巳(?=親祖別)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=言其先來)巳(?=所當法)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=頓之使順)巳(?=也。\n)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=養，道而)巳(?=也。\n)	已	巳 for 已 by sense
+釋名/卷三.txt	re	(?<=，使畏攝)巳(?=也。\n)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=，弟也，)巳(?=後來也)	己	巳 for 己 (oneself) by sense
+釋名/卷三.txt	re	(?<=，言遠離)巳(?=也。\n)	己	巳 for 己 (oneself) by sense
+釋名/卷八.txt	re	(?<=也\n\*人)巳(?=在棺曰)	已	巳 for 已 by sense
+釋名/卷八.txt	re	(?<=使葬腐而)巳(?=也\n\*)	已	巳 for 已 by sense
+釋名/卷八.txt	re	(?<=哭朝夕而)巳(?=也\n\*)	已	巳 for 已 by sense
+釋名/卷八.txt	re	(?<=惡也\n\*)巳(?=衣所以)	已	巳 for 已 by sense
+釋名/卷八.txt	re	(?<=直翦斬而)巳(?=期曰齋)	已	巳 for 已 by sense
+釋名/卷八.txt	re	(?<=終盡也生)巳(?=久遠氣)	已	巳 for 已 by sense
+釋名/卷六.txt	re	(?<=使覺悟知)巳(?=意也\n)	己	巳 for 己 (oneself) by sense
+釋名/卷四.txt	re	(?<=有酒味而)巳(?=也。\n)	已	巳 for 已 by sense
+釋名/卷四.txt	re	(?<=朴素也。)巳(?=織則供)	已	巳 for 已 by sense
+釋名/卷四.txt	re	(?<=薑椒鹽豉)巳(?=乃以肉)	已	巳 for 已 by sense
+釋名/卷四.txt	re	(?<=，使來入)巳(?=哀之。)	己	巳 for 己 (oneself) by sense
+# ---- other books: 雲 for 云 "to say" (and the sentence-final 云)
+新序	re	(?<=詩)雲(?=[：「])	云	conversion 云 > 雲: 云 "to say"
+新序/刺奢.txt	lit	壞不築，雲待時者	壞不築，云待時者	conversion 云 > 雲: 云 "to say"
+淮南子	re	(?<=詩)雲(?=[：「“])	云	conversion 云 > 雲: 云 "to say"
+淮南子	re	(?<=詩》)雲(?=[：「“])	云	conversion 云 > 雲: 云 "to say"
+潛夫論	re	(?<=[詩經》而尚苟豈咸])雲(?=[：「“不但無當邊])	云	conversion 云 > 雲: 云 "to say"
+潛夫論	lit	變化雲為	變化云為	conversion 云 > 雲: 云為 (繫辭)
+論衡	re	(?<=[公當書可而])雲(?=[「有])	云	conversion 云 > 雲: 云 "to say"
+論衡	re	(?<=[，。])雲(?=「)	云	conversion 云 > 雲: 云 "to say"
+論衡	lit	雖雲怪變	雖云怪變	conversion 云 > 雲: 云 "to say"
+晏子春秋	lit	使人卜，雲祟	使人卜，云祟	conversion 云 > 雲: 云 "to say"
+毛詩正義/卷十一.txt	lit	又雲南其戶	又云南其戶	conversion 云 > 雲: 云 "to say"
+漢書/卷091.txt	lit	《管子》雲	《管子》云	conversion 云 > 雲: 云 "to say"
+漢書/卷088.txt	lit	必若雲，是高皇帝	必若云，是高皇帝	conversion 云 > 雲: 云 "to say"
+漢書	re	(寬厚|徙杜陵|封侯傳世|舉大義|稱馬氏|以傳世變|以配椒房|大月氏種|「昆彌」|留守墳墓|與銅墨)雲(?=。)	\1云	conversion 云 > 雲: the sentence-final 云
+史記	re	(因以祭|佐候其氣|報德星|若有光|獲若石|其聲殷)雲	\1云	conversion 云 > 雲: the sentence-final 云
+後漢書	re	(讖記|涕泣，|唯|不肯，|俗傳|注|音義|圖|考證|經注|謝承書，|淑傳|束□傳|此傳|格下|趙岐注|論者猶|亦|既|多|當|則|而|故|乃|皆|一說)雲(?![中陽夢氣披既])	\1云	conversion 云 > 雲: 云 "to say"
+後漢書	re	(執璧|朱鬣|左氏說》|賜續家|名臣|賴義|出就爵|為其頌|略載之|嘗著論|東京名族|皆知名|牧豕|二十篇|報瓚|之稱號|爲侯君|多亡|改火|諸侯|故嘗著論|『伏不鬥』)雲(?=。)	\1云	conversion 云 > 雲: the sentence-final 云
+# 鬥 for 斗
+後漢書	lit	以鬥酒隻雞	以斗酒隻雞	conversion 斗 > 鬥: 斗酒
+潛夫論	lit	薄鬥極	薄斗極	conversion 斗 > 鬥: the Dipper
+儀禮/聘禮.txt	lit	十鬥曰斛，十六鬥曰籔	十斗曰斛，十六斗曰籔	conversion 斗 > 鬥: 斗 the measure
+儀禮/聘禮.txt	lit	二百四十鬥	二百四十斗	conversion 斗 > 鬥: 斗 the measure
+# 臘 for 腊 (dried meat)
+周禮	re	臘(?=人)	腊	conversion 腊 > 臘: 腊人 (the officer of dried meat)
+周禮	lit	之脯、臘、膴	之脯、腊、膴	conversion 腊 > 臘: dried meat
+周禮	lit	其脯、臘，凡乾	其脯、腊，凡乾	conversion 腊 > 臘: dried meat
+周禮	lit	凡臘物	凡腊物	conversion 腊 > 臘: dried meat
+周禮	lit	、魚、臘。凡賓	、魚、腊。凡賓	conversion 腊 > 臘: dried meat
+儀禮	re	(?<=[魚鮮升，])臘	腊	conversion 腊 > 臘: dried meat
+儀禮	lit	臘特	腊特	conversion 腊 > 臘: dried meat
+毛詩正義	lit	魚臘	魚腊	conversion 腊 > 臘: dried meat
+毛詩正義	lit	脯臘	脯腊	conversion 腊 > 臘: dried meat
+孔子家語	lit	豕臘	豕腊	conversion 腊 > 臘: dried meat
+# 後 for 后 "ruler, queen"
+.	re	夏後(?!遼)	夏后	conversion 后 > 後: 夏后 (the Xia ruler, 夏后氏)
+.	lit	太後	太后	conversion 后 > 後: 太后
+.	lit	皇後	皇后	conversion 后 > 後: 皇后
+.	re	(?<=[群羣])後(?=[之惡，不])	后	conversion 后 > 後: 群后 "the lords"
+.	lit	後妃	后妃	conversion 后 > 後: 后妃
+.	re	(?<=[祭瘞告為曰如。])後土	后土	conversion 后 > 後: 后土
+漢書	lit	曰「後以財	曰「后以財	conversion 后 > 後: 象傳 后以
+後漢書	lit	：『後以施	：『后以施	conversion 后 > 後: 象傳 后以
+周易正義	lit	君後掩閉	君后掩閉	conversion 后 > 後: 后 "the ruler"
+毛詩正義	re	(?<![二三文])王後(?=[織之犯同則尊夫不親寧必。])	王后	conversion 后 > 後: 王后 "the queen"
+毛詩正義	lit	當為王後	當為王后	conversion 后 > 後: 王后 "the queen"
+毛詩正義	lit	明王後則親	明王后則親	conversion 后 > 後: 王后 "the queen"
+孔子家語	lit	古者王後親織	古者王后親織	conversion 后 > 後: 王后 "the queen"
+# 幹 for 干 / 乾
+.	lit	段幹木	段干木	conversion 干 > 幹: the name 段干木
+.	lit	比幹	比干	conversion 干 > 幹: the name 比干
+.	re	(?<!氣)幹將	干將	conversion 干 > 幹: the sword 干將
+.	lit	幹溪	乾溪	conversion 乾 > 幹: the place 乾溪
+.	re	幹(?=[遂隧])	干	conversion 干 > 幹: the place 干遂
+.	lit	幹戈	干戈	conversion 干 > 幹: 干戈
+.	lit	幹犯	干犯	conversion 干 > 幹: 干 "to offend"
+.	lit	幹櫓	干櫓	conversion 干 > 幹: 干 the shield
+.	lit	總幹	總干	conversion 干 > 幹: 干 the shield
+.	lit	朱幹	朱干	conversion 干 > 幹: 干 the shield
+.	lit	幹鏚	干鏚	conversion 干 > 幹: 干 the shield
+.	lit	斯幹》	斯干》	conversion 干 > 幹: the ode 斯干
+.	lit	《幹旄》	《干旄》	conversion 干 > 幹: the ode 干旄
+.	lit	河之幹兮	河之干兮	conversion 干 > 幹: 河之干 (the river bank)
+.	lit	協支幹	協支干	conversion 干 > 幹: 支干 (branches and stems)
+.	re	(?<!木)幹(?=(湯|萬乘|霸王|時主|世主|齊桓|闔閭|福|名。|嬰之|君|主之過|上|突|法|度|及|求|國之紀|王政|雲))	干	conversion 干 > 幹: 干 "to seek, to meddle, to offend"
+新序/節士.txt	lit	而幹之不止	而干之不止	conversion 干 > 幹: 干 "to seek"
+鹽鐵論	lit	儒墨或幹之	儒墨或干之	conversion 干 > 幹: 干 "to seek"
+晏子春秋	lit	政平而不幹	政平而不干	conversion 干 > 幹: 干 "to meddle"
+潛夫論	lit	利害不幹	利害不干	conversion 干 > 幹: 干 "to concern"
+淮南子	lit	風以幹之	風以乾之	conversion 乾 > 幹: 乾 "to dry"
+淮南子	lit	四時幹乖	四時干乖	conversion 干 > 幹: 干 "to disturb"
+# 鹹 for 咸 "all" (and the place 咸, the hexagram 咸, names)
+.	re	(?<=[于有])鹹(?=[。，．而之])	咸	conversion 咸 > 鹹: the place 咸 (春秋)
+春秋左氏傳	lit	二叔之不鹹	二叔之不咸	conversion 咸 > 鹹: 咸 "in harmony" (known slip)
+後漢書	re	鹹(?![鹵苦酸甘淡辛鹺味水土])	咸	conversion 咸 > 鹹: 咸 "all" (and names: 包咸, 李咸, 陳咸)
+潛夫論	re	鹹(?=[各氏欲填以當求痛])	咸	conversion 咸 > 鹹: 咸 "all" (and the name 陳咸, the clan 咸氏)
+潛夫論	lit	陳鹹	陳咸	conversion 咸 > 鹹: the name 陳咸
+史記	re	鹹(?=[克獲五])	咸	conversion 咸 > 鹹: 咸 "all"
+新序	lit	鹹得其所	咸得其所	conversion 咸 > 鹹: 咸 "all"
+毛詩正義	re	鹹(?=[得在被》])	咸	conversion 咸 > 鹹: 咸 "all" / the hexagram 咸
+淮南子	re	鹹(?=[譽有在])	咸	conversion 咸 > 鹹: 咸 "all" / 巫咸
+漢書	re	鹹(?=[嗣之入會尊樂立])	咸	conversion 咸 > 鹹: 咸 "all" / names / the place 咸
+白虎通	lit	鹹盥漱	咸盥漱	conversion 咸 > 鹹: 咸 "all"
+# 誌 for 志
+後漢書	lit	誌	志	conversion 志 > 誌
+毛詩正義	lit	誌	志	conversion 志 > 誌
+潛夫論	lit	誌	志	conversion 志 > 誌
+孔子家語	lit	誌	志	conversion 志 > 誌
+鹽鐵論	lit	誌	志	conversion 志 > 誌
+禮記	lit	誌	志	conversion 志 > 誌
+列子	lit	誌	志	conversion 志 > 誌
+論衡	lit	誌	志	conversion 志 > 誌
+# 余 for 餘 (numbers, 有餘, 其餘, the calendar's 大餘 / 小餘)
+後漢書	re	(?<=[十百千萬万有其大小閏度朔月歲丈尺])余	餘	conversion 餘 > 余
+新序	re	(?<=[十百千])余	餘	conversion 餘 > 余
+史記	lit	百余里	百餘里	conversion 餘 > 余
+論衡	re	(?<=[百有])余(?=歲)	餘	conversion 餘 > 余
+漢書	re	(?<=[贏無歲])余(?=[，財益以])	餘	conversion 餘 > 余
+後漢書	lit	冬至日直鬥	冬至日直斗	conversion 斗 > 鬥: the Dipper (the lodge 斗)
+周易正義	lit	災非已招	災非己招	已 for 己 (oneself) by sense
+周易正義	lit	而復損已以益柔	而復損己以益柔	已 for 己 (oneself) by sense
+周易集解	lit	，已獨乘柔順	，己獨乘柔順	已 for 己 (oneself) by sense (王弼; the 正義 has 己)
+周易集解	lit	而已履焉	而己履焉	已 for 己 (oneself) by sense (王弼; the 正義 has 己)
+
+# not changed: the 說文 entry 巳 (巳，巳也，四月陽气巳出…): the 小學堂 prints it so; the 說文 has no 已.
+周易正義	lit	非固已者也	非固己者也	已 for 己 (oneself) by sense
+周易正義	lit	五處已上，初處已下	五處己上，初處己下	已 for 己 (oneself) by sense (Hex17L2: 5 above, 1 below oneself)
+周易正義	lit	必有系也	必有係也	conversion 係 > 系: Hex17 (王弼)
+周易正義	lit	舍初系四	舍初係四	conversion 係 > 系: Hex17L3
+周易正義	lit	系於所在	係於所在	conversion 係 > 系: Hex33L3
+周易正義	lit	小人系戀	小人係戀	conversion 係 > 系: Hex33L4
