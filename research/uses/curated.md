@@ -3312,3 +3312,29 @@ b: {鄖人軍其郊，必不誡 @左 桓公 11}: "o exército de 鄖 está acamp
 ## 相
 a: {相彼鳥矣，猶求友聲 @詩 小雅 伐木}: "olhe (相) aquele pássaro: ele também busca a voz de um amigo"; {相其陰陽，觀其流泉 @詩 大雅 公劉}: 公劉, fundando a nova terra, "examinou (相) o lado do sol e o da sombra, olhou as fontes que correm".
 b: {君處北海，寡人處南海，唯是風馬牛不相及也 @左 僖公 4}: o rei de 楚 aos invasores: "o senhor vive no mar do norte, eu no mar do sul: nem os nossos cavalos e bois no cio se alcançariam um ao outro (相及)".
+
+## 害
+a: {民莫不穀，我獨何害 @詩 小雅 四月}: "todo o povo vive bem; só eu, que dano (害) é este?"; {王害不違卜 @書 大誥}: "por que (害, aqui lido como 曷) o rei não seguiria a consulta?".
+
+## 祐
+b: {良臣不生，天命不祐 @國 晉語八}: "não nascem bons ministros, e o mandato do céu não ajuda (祐)".
+* Nos textos mais antigos a palavra se escreve 右.
+
+## 勞
+a: {哀哀父母，生我劬勞 @詩 小雅 蓼莪}: "ai, ai, pai e mãe, que me geraram com tanto esforço (劬勞)".
+b: {四國有王，郇伯勞之 @詩 國風 下泉}: "os quatro países tinham o seu rei, e o senhor de 郇 os confortava (勞)" (勞, "reconhecer e aliviar o esforço de alguém").
+
+## 官
+b: {百官象物而動，軍政不戒而備 @左 宣公 12}: o exército de 楚 em marcha: "os oficiais (百官) se movem segundo as insígnias, e as tropas se preparam sem precisar de aviso (不戒)".
+
+## 功
+a: {文王受命，有此武功 @詩 大雅 文王有聲}: "o rei Wen recebeu o mandato e realizou este feito (功) guerreiro"; {勝殷遏劉，耆定爾功 @詩 周頌 武}: "venceu Yin, deteve a matança, firmou a tua obra (功)".
+
+## 拘
+b: {公說，乃拘宛春於衛 @左 僖公 28}: "o duque concordou, e então prenderam (拘) 宛春 (o enviado de 楚) em 衛".
+
+## 徒
+a: {之子于苗，選徒嚻嚻 @詩 小雅 車攻}: "o senhor vai à caça; escolhem-se os homens a pé (徒), com alarido"; {皇父卿士，番維司徒 @詩 小雅 十月之交}: "皇父 é o ministro; 番 é o 司徒" (o encarregado da gente e dos trabalhos).
+
+## 辨
+b: {周子有兄而無慧，不能辨菽麥，故不可立 @左 成公 18}: "周子 tinha um irmão mais velho sem juízo, que não sabia distinguir (辨) o feijão do trigo; por isso não podia ser posto no trono".
