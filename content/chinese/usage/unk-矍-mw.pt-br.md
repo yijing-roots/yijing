@@ -32,7 +32,7 @@ No [[Hex51L6]] (震索索，視矍矍), o texto recebido tem 矍矍. Os editores
 
 * [[Ding Sixin 2011]] e [[Hou Naifeng 2009]] também transcrevem 懼懼.
 * **Composição** do 懼 impresso: ⿰忄瞿
-    * 忄 ([[心]]): o coração.
+    * 忄 (心): o coração.
     * 瞿: dois olhos (目目) sobre um pássaro (隹).
 * Na foto (observação nossa, 2026-12-10): em cima, à esquerda, um olho (uma caixa com traços horizontais) e outro olho ao lado; embaixo, um traço vertical, talvez do 隹. A borda esquerda do caractere está alinhada com a do 示 do 視, logo acima: não há lugar para um 忄. O lado direito da seda está rasgado nessa altura; não se vê o resto do caractere. O ＝ embaixo dele aparece em parte.
 * A coluna 32上 começa com o fim do [[Hex51L5]]: …事乚尚六辰昔＝視…＝正凶辰不于亓[[⿱宀躳-mw]]于亓鄰…
