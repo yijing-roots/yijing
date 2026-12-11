@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """compuse.py X [X...] : the characters of our site that contain the component X, read from their pages
-(the **Composição:** bullet with its sub-bullets, the IDS strings ⿰..⿻ outside [[links]], the page name and the title of every
+(the **Composição:** bullet with its sub-bullets, the IDS strings ⿰..⿻ outside [[links]] (not on the component pages,
+which name the IDS of the characters that contain them), the page name and the title of every
 content/chinese page, usage pages included). Prints, for each X, the top-level character pages
 (bare characters, linked automatically on the site) and the usage pages (X-sh / X-mw ...).
   --md   print the result as the bullet used on the component pages."""
@@ -47,7 +48,8 @@ def comp_text(path):
             for l2 in ls[k + 1:]:
                 if l2.strip() and len(l2) - len(l2.lstrip()) > ind: out.append(l2)
                 else: break
-    out += IDS.findall(re.sub(r'\[\[[^\]]*\]\]', '', t))   # IDS written on the page, not those of links to other pages
+    if 'Nos nossos caracteres, ' not in t:   # component pages name the IDS of the characters that contain them
+        out += IDS.findall(re.sub(r'\[\[[^\]]*\]\]', '', t))   # IDS written on the page, not those of links to other pages
     out.append(os.path.basename(path).split('.')[0])
     return '\n'.join(out)
 
