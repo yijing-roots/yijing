@@ -711,7 +711,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Sem diferenças.
 * [[Hex47L6]]
     * Shaughnessy: 上六困于䔞蘲于㓷□曰迖𢘓又𢘓征吉[[sh-outer-red]]
-    * Nosso: 上六困于䔞[[⿳艹𤳳土-sh]]于㓷�曰迖[[𢘓-sh]]又[[𢘓-sh]]征吉[[sh-outer-red]]
+    * Nosso: 上六困于[[䔞-sh]][[⿳艹𤳳土-sh]]于㓷�曰迖[[𢘓-sh]]又[[𢘓-sh]]征吉[[sh-outer-red]]
     * Diferenças: 蘲 → [[⿳艹𤳳土-sh]]; □ → �
 
 ## [[Hex48]]
@@ -734,7 +734,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 襒 → 䘷
 * [[Hex48L3]]
     * Shaughnessy: 九晶汬朻不飤為我心可以汲王明並受其福
-    * Nosso: 九晶汬朻不飤為我心㥶可㠯汲王明並受丌福
+    * Nosso: 九晶汬[[朻-sh]]不飤為我心㥶可㠯汲王明並受丌福
     * Diferenças:  → 㥶; 以 → 㠯; 其 → 丌
 * [[Hex48L4]]
     * Shaughnessy: 六四汬[[⿰鼠膚-sh]]亡咎
@@ -746,7 +746,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 泉 → 湶
 * [[Hex48L6]]
     * Shaughnessy: 上六汬朻勿寞又孚元吉[[sh-outer-red]]
-    * Nosso: 上六汬朻勿寞又孚元吉[[sh-outer-red]]
+    * Nosso: 上六汬[[朻-sh]]勿寞又孚元吉[[sh-outer-red]]
     * Sem diferenças.
 
 ## [[Hex49]]
@@ -842,7 +842,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 其 → 丌; 芖 → [[茇-sh]]; 其 → 丌; 肱 → 拡
 * [[Hex55L4]]
     * Shaughnessy: 九四豐其坿日中見遇其夷主吉
-    * Nosso: 九四豐丌坿日中見斗遇丌[[𡰥-sh]]宔吉
+    * Nosso: 九四豐丌[[坿-sh]]日中見斗遇丌[[𡰥-sh]]宔吉
     * Diferenças: 其 → 丌;  → 斗; 其夷主 → 丌[[𡰥-sh]]宔
 * [[Hex55L5]]
     * Shaughnessy: 六五[[莝-sh]]章又慶懙吉
@@ -850,7 +850,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças: 懙 → [[㦛-sh]]
 * [[Hex55L6]]
     * Shaughnessy: 上六豐其芾坿其[[⿱⺈豕-sh]]閨其㦿[[𡥹-sh]]其亡人晶歲不覿凶[[sh-outer-black]]
-    * Nosso: 上六豐丌芾坿丌[[⿱⺈豕-sh]]閨丌[[床-sh]][[𡥹-sh]]丌亡人晶[[⿰⿱止月戈-sh]]不覿凶[[sh-outer-black]]
+    * Nosso: 上六豐丌芾[[坿-sh]]丌[[⿱⺈豕-sh]]閨丌[[床-sh]][[𡥹-sh]]丌亡人晶[[⿰⿱止月戈-sh]]不覿凶[[sh-outer-black]]
     * Diferenças: 其 → 丌; 其 → 丌; 其㦿 → 丌[[床-sh]]; 其 → 丌; 歲 → [[⿰⿱止月戈-sh]]
 
 ## [[Hex56]]

@@ -28,7 +28,7 @@ No [[Hex48L3]] (井渫不食), onde o texto recebido tem 渫 ("limpar, tirar o l
     * 丗 (世): segundo muitos, três 十 ligados ("trinta anos", uma geração), ou os brotos de um galho; dá o som (shì, perto de 泄 xiè e 曳 yè).
     * 止: o pé, o passo.
 * 世, 泄, 渫 e 枼 têm som próximo; 泄 é "deixar sair (a água)", e 渫 "limpar o poço, tirar o lodo".
-* O Manuscrito de Xangai tem 朻 neste lugar (e também no [[Hex48L6]], onde os outros textos têm 收).
+* O Manuscrito de Xangai tem [[朻-sh]] neste lugar (e também no [[Hex48L6]], onde os outros textos têm 收).
 * O nome ⿱丗止 só descreve a forma impressa; não existe no Unicode.
 * O [[Shuowen Jiezi]] explica 世 como "三十年爲一世。从卅而曳長之" ("trinta anos são uma geração; de 卅 (trinta), com o traço alongado").
 * Nos outros textos de Mawangdui, o [[CUHK Lexis]] mostra 世 sem 止 (老子甲本卷後古佚書 297 e 407, 戰國縱橫家書 132-207, 老子乙本卷前古佚書 121-131, 十問 72).
