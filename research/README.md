@@ -10,7 +10,7 @@ the site content: the pages cite the source pages in `content/sources`.
 - `texts/`: classical texts downloaded from zh.wikisource (public domain; `tools/wsget.py`).
   The commentary editions (`wsget.py --notes`; the commentary in （ ） or 〈 〉,
   not in `periods.yaml`, so `ancientuses.py` skips them; `quotes/find.py` and `quotes/yiyue.py` skip them by name): `毛詩正義` (毛傳, 鄭箋, 孔穎達; whole),
-  `周易正義` (王弼, 孔穎達; whole), `周易集解` (李鼎祚; whole, 17 卷, from 周易集解 (李鼎祚); the Wikisource text has conversion slips: 幹寶 = 干寶, 雲 = 云), `經典釋文` (卷第二 only, the 周易音義, 四部叢刊 ed.), and chapters only: `周禮注疏` (阮元 ed., 卷二, 卷六, 卷三十六),
+  `周易正義` (王弼, 孔穎達; whole), `周易集解` (李鼎祚; whole, 17 卷, from 周易集解 (李鼎祚); machine-converted from simplified characters: its slips are corrected, see below; 于 is still written 於 and 遯 遁), `經典釋文` (卷第二 only, the 周易音義, 四部叢刊 ed.), and chapters only: `周禮注疏` (阮元 ed., 卷二, 卷六, 卷三十六),
   `春秋左傳正義` (卷03, 卷33), `禮記正義` (08-11, 檀弓上), `論語注疏` (阮元 ed., 卷十五), `儀禮注疏`
   (阮元 ed., 卷四, 士昏禮), `山海經` (大荒東經, without 郭璞's notes), `楚辭章句` (卷03 天問: the Wikisource
   page is incomplete).
@@ -33,8 +33,13 @@ the site content: the pages cite the source pages in `content/sources`.
   Not kept: the 全覽 pages (the whole book again on one page) and the 潛夫論 附錄 (later biographies and prefaces).
   The 論語 page shows three conjectural readings as its text (`{{另|德|直}}` …, from modern papers): we put back the
   received 吾黨有直躬者, 以直報怨 and 詩、書、執禮. `wsget.py` now lists the `{{另}}` templates it meets.
-  Known slips of the Wikisource texts (left as they are): 左傳 僖公 24 二叔之不鹹 (for 咸), 爾雅 大陵詓阿 (for 曰),
-  釋名 就巳 (for 己), 經典釋文 辯則曰訟 (for 財), parts of 後漢書 卷78 in simplified characters.
+  Corrected 2026-12-11 (`tools/textfix.py`, rules in `tools/textfix_rules.tsv`, rerun after a new download): the
+  slips of the simplified-to-traditional conversion (雲 for 云 "to say", 幹 for 干/乾, 後 for 后, 鬥 for 斗, 兇 for 凶,
+  誌 for 志, 鹹 for 咸, 余 for 餘, 系 for 係/繫, 屍 for 尸, 臘 for 腊, 禦 for 御…) and the 巳/已/己 confusions,
+  judged by sense, only where the reading is clear. Every change is logged in `texts/CORRECTIONS.tsv` (file, line,
+  was, now, reason). Left as they are: genuine textual variants, the 革 巳日 cases, the 說文 entry 巳 (巳，巳也…), the
+  uncertain cases listed in notes/review.md, 爾雅 大陵詓阿 (for 曰), 經典釋文 辯則曰訟 (for 財), the simplified
+  characters inside 後漢書 and 儀禮; 已/己 in the other 注疏 texts were fixed only where a pattern was clear.
   Checks: `tools/textcheck.py` (short files, leftover markup); `tools/quotecheck.py` (the Chinese quotations of the
   content pages against these texts, output `quotes/quotecheck.tsv`).
 - `excavated/`: transcriptions of excavated manuscripts from zh.wikisource (郭店, 清華, 戰國縱橫家書…), to search for Zhouyi quotations; see its README.
