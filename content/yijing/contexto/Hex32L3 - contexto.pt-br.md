@@ -9,6 +9,7 @@ title: Hex32L3 - contexto
 
 ## Ecos
 * [[Lunyu]], 子路: 孔子 cita um provérbio do sul, 人而無恆，不可以作巫醫, "quem não tem constância não pode ser nem xamã nem médico", e diz: 善夫！『不恆其德，或承之羞』. E acrescenta: 不占而已矣, "é só não consultar" (ver [[Citações antigas do Zhouyi]]). É a única linha do Zhouyi citada no 論語 que encontramos.
+* Nos manuscritos: no Lunyu em tiras de 定州 (c. 55 AEC; [[Dingzhou Lunyu]]) sobrou só o fim, ……德，或承之羞, igual. O [[Liji]] (緇衣) cita a linha depois do mesmo provérbio, mas os 緇衣 das tiras de [[Guodian]] e do [[Shangbo I]] não têm a citação (ver [[Citações antigas do Zhouyi]]).
 
 ## Nos comentários de Mawangdui
 

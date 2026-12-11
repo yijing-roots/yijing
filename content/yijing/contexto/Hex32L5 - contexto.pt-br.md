@@ -9,6 +9,9 @@ title: Hex32L5 - contexto
     * 婦人送迎不出門，見兄弟不踰閾 ([[Zuozhuan]], 僖公 22, 638 AEC): o juízo do 君子: "a mulher, ao receber e despedir, não passa da porta; ao ver os irmãos, não cruza a soleira".
 * **恆其德**: ver [[Hex32L3 - contexto]] (論語).
 
+## Ecos
+* [[Liji]], 緇衣: 恆其德偵，婦人吉，夫子凶 (偵 por 貞), depois de [[Hex32L3]]. Os 緇衣 das tiras de Chu de [[Guodian]] e do [[Shangbo I]] (c. 300 AEC) não têm esta citação (ver [[Citações antigas do Zhouyi]]).
+
 ## Nos comentários de Mawangdui
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
