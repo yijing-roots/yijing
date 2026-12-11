@@ -940,3 +940,9 @@
 悳: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chujian: [['905_6_1', '郭店, túmulo de c. 300 AEC']], hanjian: [['283_3_0', '張家山, túmulo de c. 186 AEC']]}}
 歖: {jiaguwen: [], jinwen: [], chuwenzi: [0, 1], qinwenzi: [], zt: {chuanchao: [['484_6_0', '說文解字, Han do Leste, forma de 喜']]}}
 腸: {jiaguwen: [], jinwen: [], chuwenzi: [2, 3], qinwenzi: [], zt: {chujian: [['411_2_3', '上博, c. 300 AEC']], qinjian: [['116_5_0', '嶽麓書院, c. 220 AEC']]}}
+危: {jiaguwen: [0, 1], jinwen: [], chuwenzi: [0], qinwenzi: [0], zt: {chujian: [['823_0_0', '郭店, túmulo de c. 300 AEC']]}}
+卑: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [0, 1], qinwenzi: [], zt: {jiaguwen: [['198_7_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['287_6_0', '郭店, túmulo de c. 300 AEC']], qinjian: [['82_7_0', '嶽麓書院, c. 220 AEC']]}}
+荼: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['16_3_0', '龍崗, c. 210 AEC']]}}
+巟: {jiaguwen: [], jinwen: [1], chuwenzi: [0, 1], qinwenzi: [], zt: {chujian: [['953_3_1', '郭店, túmulo de c. 300 AEC']]}}
+溓: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [], qinwenzi: []}
+寑: {jiaguwen: [4, 6], jinwen: [0, 1], chuwenzi: [0, 1], qinwenzi: [], zt: {}}
