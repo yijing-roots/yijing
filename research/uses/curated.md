@@ -2772,3 +2772,14 @@ d: {夫禍之與福，何異糾纆 @漢 卷48}: 賈誼: "a desgraça e a felicid
 ## 叢
 a: {怨有同，是叢于厥身 @書 無逸}: "os ressentimentos se juntam e se amontoam (叢) sobre ele".
 c: {爲淵驅魚者，獺也；爲叢驅爵者，鹯也 @孟 離婁上}: "quem empurra os peixes para o fundo da água é a lontra; quem empurra os pardais para a moita (叢) é o gavião"; {問其叢社大祠 @呂 卷七}: "perguntou pelos seus 叢社 (os altares da terra no bosque) e grandes templos".
+
+## 匕
+a: {有饛簋飧，有捄棘匕 @詩 小雅 大東}: "o vaso 簋 cheio de comida cozida, a colher (匕) de espinheiro, comprida e curva".
+b: {匕入者三寸 @左 昭公 26}: "a ponta (匕, a ponta da flecha) entrou três polegadas".
+
+## 鬯
+a: {釐爾圭瓚，秬鬯一卣，告于文人 @詩 大雅 江漢}: o rei a 召虎: "dou-te a concha de jade (圭瓚) e um vaso 卣 de vinho de milho preto (秬鬯), para anunciar aos teus antepassados"; {乃命寧予以秬鬯二卣 @書 洛誥}: "mandou-me de presente dois vasos 卣 de 秬鬯".
+b: {秬鬯一卣，虎賁三百人 @左 僖公 28}: o rei dá ao duque de 晉, entre outros presentes, "um vaso 卣 de 秬鬯 e trezentos guardas".
+
+## 餗
+d: {其在易曰：鼎折足，覆公餗。夫鼎折足者，任非其人也，覆公餗者，國家傾也 @繁露 卷3}: "o 易 diz: 鼎折足，覆公餗. O pé quebrado do caldeirão é o cargo dado à pessoa errada; o 餗 derramado é o país que cai"; {易曰鼎折足，覆公餗，不勝其任也 @漢 卷100上}: "… quer dizer: não aguentar o seu cargo".
