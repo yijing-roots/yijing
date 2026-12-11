@@ -3824,3 +3824,12 @@ a: {眇眇予末小子，其能而亂四方，以敬忌天威 @書 顧命}: o no
 
 ## 斛
 c: {爲之斗斛以量之，則并與斗斛而竊之 @莊 胠篋}: "fazem-se medidas (斗斛) para medir, e então roubam-se as medidas junto (com o grão)".
+
+## 台
+a: {黃耇台背，以引以翼 @詩 大雅 行葦}: "os velhos de cabelo amarelo e costas manchadas (台背, como o peixe 鮐), que são guiados e amparados".
+
+## 弓
+a: {弓矢斯張，干戈戚揚，爰方啟行 @詩 大雅 公劉}: "arcos e flechas armados, escudos, lanças e machados erguidos: e então partiram"; {敦弓既堅，四鍭既鈞 @詩 大雅 行葦}: "os arcos enfeitados já firmes, as quatro flechas já iguais".
+
+## 裏
+b: {綠兮衣兮，綠衣黃裏 @詩 國風 綠衣}: "verde, a roupa; roupa verde com forro (裏) amarelo".

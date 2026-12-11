@@ -902,3 +902,6 @@
 閒: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [0]}
 忌: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [0]}
 斛: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: []}
+台: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [0], qinwenzi: [0]}
+弓: {jiaguwen: [0, 1], jinwen: [0, 3], chuwenzi: [0], qinwenzi: [0]}
+裏: {jiaguwen: [], jinwen: [0, 3], chuwenzi: [0], qinwenzi: [0]}
