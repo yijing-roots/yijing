@@ -2813,3 +2813,16 @@ b: {誰謂鼠無牙？何以穿我墉 @詩 國風 行露}: "quem diz que o rato 
 ## 翼
 a: {維此文王，小心翼翼 @詩 大雅 大明}: "este rei 文王, cuidadoso, respeitoso (翼翼)"; {有馮有翼，有孝有德 @詩 大雅 卷阿}: "tens apoio e asas (翼, quem te ajuda), tens piedade e virtude".
 b: {維鵜在梁，不濡其翼 @詩 國風 候人}: "o pelicano está na represa e não molha as asas (翼)".
+
+## 沛
+a: {人亦有言，顛沛之揭 @詩 大雅 蕩}: "como diz o povo: quando (a árvore) cai (顛沛), arranca as raízes".
+b: {君子無終食之閒違仁，造次必於是，顛沛必於是 @論 里仁}: "o nobre não se afasta da bondade nem o tempo de uma refeição: na pressa, é nela que está; na queda (顛沛), é nela que está".
+c: {天油然作雲，沛然下雨，則苗浡然興之矣 @孟 梁惠王上}: "o céu se enche de nuvens, cai a chuva em abundância (沛然), e os brotos se levantam"; {園囿污地沛澤多，而禽獸至 @孟 滕文公下}: "parques, terras alagadas, charcos (沛澤): e vieram as feras".
+
+## 沬
+b: {爰采唐矣，沬之鄉矣 @詩 國風 桑中}: "fui colher a cuscuta, na terra de 沬" (沬, um lugar de 衛).
+d: {於易在豐之震曰：豐其沛，日中見昧，折其右肱，亡咎 @漢 卷27}: no tratado dos sinais do céu: "no 易, no 豐 que vai para o 震, está: 豐其沛，日中見昧…" (com 昧); {乃者日中見昧，陰薄陽，黑氣為變 @漢 卷99下}: 王莽, quando o sol ficou preto: "há pouco, 'ao meio-dia viu-se o 昧': o yin invadiu o yang, um vapor negro fez a mudança".
+* O [[Hanshu]] escreve 昧 (o sol escuro) onde o texto recebido tem 沬.
+
+## 闃
+d: {易曰：豐其屋，蔀其家，窺其戶，闃其無人。無人者，非無眾庶也，言無聖人以統理之也 @淮 泰族訓}: "o 易 diz: … 闃其無人. 'Ninguém' não quer dizer que não haja gente: quer dizer que não há sábio que a governe"; {窺其戶，闃其無人也。非其無人也，無賢人也 @衡 27}: "… 闃其無人. Não é que não haja gente: não há homens capazes".

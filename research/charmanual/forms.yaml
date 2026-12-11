@@ -617,3 +617,6 @@
 肥: {jiaguwen: [], jinwen: [], chuwenzi: [0, 8], qinwenzi: [0], zt: {chujian: [['415_2_0', '上博, c. 300 AEC']], qinjian: [['120_1_0', '睡虎地, túmulo de c. 217 AEC']]}}
 牙: {jiaguwen: [], jinwen: [0, 3, 4], chuwenzi: [0, 3], qinwenzi: [], zt: {jinwen: [['224_3_0', 'Zhou do Oeste médio, c. 950-850 AEC']]}}
 翼: {jiaguwen: [1, 6, 13], jinwen: [3, 4], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['683_5_3', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['964_10_0', '曾侯乙墓, túmulo de c. 433 AEC, forma de 𩙺']], qinjian: [['329_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
+沛: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['294_0_0', '張家山, túmulo de c. 186 AEC']]}}
+沬: {jiaguwen: [1], jinwen: [0, 9, 36], chuwenzi: [], qinwenzi: []}
+闃: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
