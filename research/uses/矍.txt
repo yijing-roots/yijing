@@ -1,0 +1,9 @@
+===== 矍  a:0  b:0  c:3  d:1  x:3
+-- c Reinos Combatentes (c. 450-221 AEC): 3 occurrences, 2 clusters
+  [矍然] x2
+     莊子 徐無鬼 #0: 子綦矍然喜曰  ‖ 」子綦矍然喜曰：「奚若？
+  [請矍] x1
+     管子? 第26篇戒 #0: 君請矍已乎  ‖ 」管仲對曰：「君請矍已乎。
+-- d Han (206 AEC - 220 EC): 1 occurrences, 1 clusters
+  [靈矍] x1
+     漢書 卷87 #0: 河靈矍踼  ‖ 河靈矍踼，𤓯華蹈衰。

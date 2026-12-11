@@ -2547,3 +2547,19 @@ b: {奏鼓簡簡，衎我烈祖 @詩 商頌 那}: "tocam-se os tambores, bum, bu
 ## 瑣
 a: {瑣瑣姻亞，則無膴仕 @詩 小雅 節南山}: "aos parentes por casamento, gente miúda, não dês os postos gordos".
 b: {瑣兮尾兮，流離之子 @詩 國風 旄丘}: "pequenos, tão pequenos, filhos perdidos e errantes".
+
+## 嗃
+c: {夫吹管也，猶有嗃也 @莊 則陽}: 惠子: "soprar num tubo ainda faz um som (嗃)" (e soprar no punho da espada, só um sopro).
+
+## 嘻
+a: {噫嘻成王，既昭假爾 @詩 周頌 噫嘻}: "ah! o rei 成 já veio até vós, luminoso" (噫嘻, uma exclamação).
+c: {嘻！聖人！請祝聖人 @莊 天地}: o guarda da fronteira de 華, vendo 堯: "ah! o sábio! deixa-me fazer votos pelo sábio!".
+
+## 蘇
+b: {史蘇占之，曰：不吉 @左 僖公 15}: "o adivinho 蘇 interpretou (a consulta) e disse: 'não é bom'" (o casamento da filha do duque de 晉 com 秦); {王孫蘇奔晉 @左 宣公 16}: "王孫蘇 fugiu para 晉".
+
+## 索
+b: {晝爾于茅，宵爾索綯 @詩 國風 七月}: "de dia, vai buscar capim; de noite, torce as cordas"; {悉索敝賦 @左 襄公 8}: "juntamos todas as nossas pobres tropas".
+
+## 矍
+c: {子綦矍然喜曰：奚若 @莊 徐無鬼}: "子綦, sobressaltado de alegria, disse: 'como assim?'".
