@@ -22,6 +22,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 39下-40下; [[Jicheng III]] p.108 do PDF): o senhor fala do que está fora da culpa; quando não é hora, fecha-se e observa. Cita 聒囊，无咎, e Confúcio diz: "é não falar"; e calar também não traz louvor.
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷2): 括，結也, "amarrar": o saco amarrado com corda.
-* [[Jingdian Shiwen]]: 括 é 結; o 方言: 閉, "fechar"; o 廣雅: 塞, "tapar".
-* **干寶** (via [[Zhouyi Jijie]], 卷2): o 8º mês: céu e terra vão se fechar, o sábio se esconde e espera.
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 括，結也。……坤為囊，艮為手，巽為繩 — "amarrar": o saco amarrado com corda.
+* [[Jingdian Shiwen]]: 括〈古活反結也方言云閉也廣雅云塞也〉 — 括 é 結; o 方言: 閉, "fechar"; o 廣雅: 塞, "tapar".
+* **干寶** (via [[Zhouyi Jijie]], 卷2): 陰氣在四，八月之時，自觀來也。天地將閉，賢人必隱，懷智茍容，以觀時釁 — o 8º mês: céu e terra vão se fechar, o sábio se esconde e espera.

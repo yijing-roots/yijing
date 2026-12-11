@@ -12,8 +12,8 @@ title: Hex61 - contexto
 * [[Xinxu]], 雜事: 中孚處魚吉 (ver [[Citações antigas do Zhouyi]]).
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 孚 é 信, "confiança, sinceridade".
-* **虞翻** (via [[Zhouyi Jijie]], 卷12): a confiança (坎) está no meio, na linha 2: daí 中孚.
-* **李鼎祚** ([[Zhouyi Jijie]], 卷12): o 坎 é o porco (豚), o 巽 o peixe: "a confiança chega até os porcos e os peixes"; critica **虞翻**, que leu 豚魚 como 遯魚 (o peixe do 遯), "uma imagem forçada".
-* [[Jingdian Shiwen]]: **黃穎** também escreve 遯.
-* **虞翻** (via [[Zhouyi Jijie]], 卷12): o 渙 (madeira sobre a água) é "a imagem do barco e do remo": "montar a madeira, o barco vazio" (do 彖).
+* [[Jingdian Shiwen]]: 中孚〈芳夫反信也艮宫遊魂卦〉 — 孚 é 信, "confiança, sinceridade".
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): 坎孚象在中，謂二也，故稱「中孚」。 — a confiança (坎) está no meio, na linha 2: daí 中孚.
+* **李鼎祚** ([[Zhouyi Jijie]], 卷12): 坎為豕。訟四降初折坎，稱「豚」。初陰升四，體巽為魚。……故「信及豚魚」，吉矣。虞氏以三至上體遯，便以豚魚為遁魚，雖生曲象之異見，乃失化邦之中信也。 — o 坎 é o porco (豚), o 巽 o peixe: "a confiança chega até os porcos e os peixes"; critica **虞翻**, que leu 豚魚 como 遯魚 (o peixe do 遯), "uma imagem forçada".
+* [[Jingdian Shiwen]]: 豚〈徒尊反黃作遯〉 — **黃穎** também escreve 遯.
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): 坎為大川。……渙，舟楫象。故「利涉大川，乘木舟虛也」。 — o 渙 (madeira sobre a água) é "a imagem do barco e do remo": "montar a madeira, o barco vazio" (do 彖).

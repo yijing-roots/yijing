@@ -18,7 +18,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繫辭** ([[Mawangdui Xici]], col. 40下-41下; [[Jicheng III]] p.82 do PDF): cita a linha com 獲之. Confúcio: o pássaro é a caça, o arco é a ferramenta, quem atira é o homem; o senhor guarda a ferramenta consigo e espera a hora de agir. É o texto do 繫辭下 recebido.
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 隼 é, no comentário de 毛詩 sobre plantas e bichos, o 鷂 (o gavião); **馬融**: 墉 é 城, "a muralha". O texto do [[Zhouyi Jijie]] tem 庸.
-* **虞翻** (via [[Zhouyi Jijie]], 卷8): o 公 é a linha 3; 離 é o gavião.
-* **李鼎祚** ([[Zhouyi Jijie]], 卷8): 艮 é a montanha e o palácio; a 3, no meio da montanha, é o muro alto.
-* **王弼** ([[Zhouyi Zhengyi]]): o muro não é lugar de gavião, nem o alto é lugar da linha 3: no extremo do desatar, tira-se a desordem; "agir só no extremo, levantar-se só com tudo pronto": daí o 獲之.
+* [[Jingdian Shiwen]]: 隼〈荀尹反毛詩草木鳥獸䟽云鷂〉髙墉〈音容馬云城也〉 — 隼 é, no comentário de 毛詩 sobre plantas e bichos, o 鷂 (o gavião); **馬融**: 墉 é 城, "a muralha". O texto do [[Zhouyi Jijie]] tem 庸.
+* **虞翻** (via [[Zhouyi Jijie]], 卷8): 公，謂三伏陽也。離為隼。 — o 公 é a linha 3; 離 é o gavião.
+* **李鼎祚** ([[Zhouyi Jijie]], 卷8): 二變時體艮。艮為山，為宮闕，三在山半，高塘之象也。 — 艮 é a montanha e o palácio; a 3, no meio da montanha, é o muro alto.
+* **王弼** ([[Zhouyi Zhengyi]]): 墉非隼之所處，高非三之所履，上六居動之上，為解之極，將解荒悖而除穢亂者也。故用射之，極則後動，成而後舉，故必「獲之」 — o muro não é lugar de gavião, nem o alto é lugar da linha 3: no extremo do desatar, tira-se a desordem; "agir só no extremo, levantar-se só com tudo pronto": daí o 獲之.

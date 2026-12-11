@@ -13,6 +13,6 @@ title: Hex04L2 - contexto
 * [[Shuoyuan]], 卷17: a água 受惡不讓，似包蒙, "recebe a sujeira sem recusar: parece o 包蒙".
 
 ## Comentários antigos
-* **鄭玄** (via [[Jingdian Shiwen]]): 包 deve ser 彪, "listrado, com desenhos" (o 彪 é a pele do tigre).
-* **虞翻** (via [[Zhouyi Jijie]], 卷2): 坤 é "envolver" (包); o trovão (震) é o filho mais velho, "o que cuida dos vasos (do culto)", e a linha 2 é a casa: daí 子克家, "o filho dá conta da casa".
-* **王弼** ([[Zhouyi Zhengyi]]): envolve os ignorantes sem rejeitá-los, e os de perto e de longe vêm; a esposa é "a que se junta a ele para completar a virtude".
+* **鄭玄** (via [[Jingdian Shiwen]]): 包蒙〈如字鄭云苞當作彪彪文也〉 — 包 (que ele escreve 苞) deve ser 彪, "listrado, com desenhos" (o 彪 é a pele do tigre).
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 坤為包。……二稱家。震，長子，主器者。納婦成初。故有「子克家」也。 — 坤 é "envolver" (包); o trovão (震) é o filho mais velho, "o que cuida dos vasos (do culto)", e a linha 2 é a casa: daí 子克家, "o filho dá conta da casa".
+* **王弼** ([[Zhouyi Zhengyi]]): 以剛居中，童蒙所歸，包而不距則遠近咸至，故「包蒙吉」也。婦者，配巳而成德者也。 — envolve os ignorantes sem rejeitá-los, e os de perto e de longe vêm; a esposa é "a que se junta a ele para completar a virtude".

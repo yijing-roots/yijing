@@ -9,5 +9,5 @@ title: Hex57 - contexto
     * 《巽》，風也 ([[Zuozhuan]], 莊公 22, 672 AEC): o historiador de Zhou: "巽 é o vento" (ver [[Hex20L4 - contexto]]).
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 巽 é 入, "entrar"; o 廣雅: 順, "dócil"; o trigrama é o vento e a madeira.
-* **王弼** ([[Zhouyi Zhengyi]]): os dois trigramas dóceis, em cima e embaixo, não contrariam a ordem: "a ordem anda"; no tempo de "repetir as ordens" (申命, do 彖), todos devem ser dóceis.
+* [[Jingdian Shiwen]]: 巽〈孫問反入也廣雅云順也八純卦象風象木〉 — 巽 é 入, "entrar"; o 廣雅: 順, "dócil"; o trigrama é o vento e a madeira.
+* **王弼** ([[Zhouyi Zhengyi]]): 上下皆巽，不違其令，命乃行也。故申命行事之時，上下不可以不巽也。 — os dois trigramas dóceis, em cima e embaixo, não contrariam a ordem: "a ordem anda"; no tempo de "repetir as ordens" (申命, do 彖), todos devem ser dóceis.

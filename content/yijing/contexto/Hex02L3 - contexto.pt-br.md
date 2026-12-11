@@ -28,6 +28,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 38下-39下; [[Jicheng III]] p.108 do PDF): o letrado, quando age, nas coisas pequenas agrada, nas grandes obedece, e busca a brandura. Cita 或從王事，无成有終, e Confúcio diz: "fala dos 詩 e dos 書" (o Clássico dos Poemas e o dos Documentos).
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷2): 貞，正也; 含章: o yin que envolve um yang.
-* **干寶** (via [[Zhouyi Jijie]], 卷2): o 7º mês; 坤 é 文, "padrão, ornamento", e por isso 章; vê os reis 平 e 襄 dos Zhou do Leste, sustentados pelos senhores de 晉 e 鄭.
-* **王弼** ([[Zhouyi Zhengyi]]): não começa as coisas, espera o chamado para responder: 含美而可正, "guarda dentro a beleza e pode ser reto"; serve ao rei sem se pôr como dono da obra.
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 貞，正也。以陰包陽，故「含章」。 — 含章: o yin que envolve um yang.
+* **干寶** (via [[Zhouyi Jijie]], 卷2): 陰氣在三，七月之時，自否來也。……坤為文，坤象既成，故曰「含章可貞」。此蓋平襄之王垂拱以晉鄭之輔也。 — o 7º mês; 坤 é 文, "padrão, ornamento", e por isso 章; vê os reis 平 e 襄 dos Zhou do Leste, sustentados pelos senhores de 晉 e 鄭.
+* **王弼** ([[Zhouyi Zhengyi]]): 不為事始，須唱乃應，待命乃發，含美而可正者也，故曰「含章可貞」也。有事則從，不敢為首，故曰「或從王事」也。不為事主，順命而終，故曰「無成有終」也。 — não começa as coisas, espera o chamado para responder: 含美而可正, "guarda dentro a beleza e pode ser reto"; serve ao rei sem se pôr como dono da obra.

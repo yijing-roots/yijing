@@ -3004,6 +3004,162 @@ a: {我田既臧，農夫之慶 @詩 小雅 甫田}: "os meus campos já estão 
 a: {南山律律，飄風弗弗 @詩 小雅 蓼莪}: "o monte do sul, alto e escarpado (律律); o vento forte sopra e sopra".
 b: {聲以和樂，律以平聲 @國 周語下}: "o som faz a música harmoniosa; os tubos (律) acertam o som"; {周易有之，在師之臨曰：『師出以律，否臧凶。』 @左 宣公 12}: uma consulta que cita o [[Hex07L1]] (veja No Zhouyi).
 
+## 箕
+a: {維南有箕，不可以簸揚 @詩 小雅 大東}: "no sul há o Cesto (箕, a constelação), mas não serve para joeirar".
+b: {惟十有三祀，王訪于箕子 @書 洪範}: "no décimo terceiro ano, o rei (武) foi consultar 箕子" (o 箕子 do [[Hex36L5]]); {一介嫡女，執箕箒以晐姓於王宮 @國 吳語}: (句踐, vencido, ao rei de 吳) "uma filha legítima, para segurar o cesto e a vassoura (箕箒) no palácio do rei".
+c: {執箕膺揲，厥中有帚 @管 第59篇弟子職}: (o aluno que varre) "segura o cesto (箕) contra o peito, com a vassoura dentro".
+
+## 陰
+a: {既景迺岡，相其陰陽，觀其流泉 @詩 大雅 公劉}: (公劉 escolhe onde morar) "mediu as sombras no alto do morro, olhou o lado da sombra e o do sol (陰陽), viu as fontes que correm"; {終其永懷，又窘陰雨 @詩 小雅 正月}: "no fim, a longa tristeza; e ainda o aperto da chuva escura (陰雨)".
+b: {芃芃黍苗，陰雨膏之 @詩 國風 下泉}: "o milhete cresce viçoso: a chuva das nuvens (陰雨) o unta"; {是陰陽之事，非吉凶所生也 @左 僖公 16}: (sobre pedras caídas do céu e pássaros que voam para trás) "são coisas do 陰 e do 陽, não é daí que nascem a sorte e o azar".
+
+## 玄
+a: {玄袞及黼 @詩 小雅 采菽}: "(o rei dá) o manto escuro (玄) com dragões e a saia bordada"; {何草不玄 @詩 小雅 何草不黃}: "que erva não fica escura (玄)?" (murcha).
+b: {七月鳴鵙，八月載績，載玄載黃 @詩 國風 七月}: "no sétimo mês canta o picanço; no oitavo, fiamos; tingimos de escuro (玄), tingimos de amarelo (黃)"; {陟彼高岡，我馬玄黃 @詩 國風 卷耳}: "subo aquele alto do morro: os meus cavalos estão 玄黃 (esgotados)"; {天命玄鳥，降而生商 @詩 商頌 玄鳥}: "o céu mandou o pássaro escuro (玄鳥, a andorinha), que desceu e gerou Shang".
+
+## 赤
+a: {赤芾金舄，會同有繹 @詩 小雅 車攻}: "a faixa vermelha (赤芾), os sapatos dourados: a reunião (dos senhores) em ordem"; {若保赤子，惟民其康乂 @書 康誥}: "como quem cuida de um recém-nascido (赤子, 'a criança vermelha'): assim o povo fica em paz".
+b: {彼其之子，三百赤芾 @詩 國風 候人}: "aqueles lá, trezentos de faixa vermelha (赤芾)" (gente demais com cargo); {赤狄侵齊 @左 宣公 3}: "os 狄 vermelhos (赤狄) invadiram 齊" (um povo do norte).
+
+## 朱
+a: {其泣喤喤，朱芾斯皇，室家君王 @詩 小雅 斯干}: (o menino que nasce) "o seu choro é forte; a faixa vermelha (朱芾) brilhará: senhor da casa, rei"; {皆布乘黃朱 @書 康王之誥}: "todos apresentam quatro cavalos amarelos de crina vermelha (黃朱)".
+b: {素衣朱襮，從子于沃 @詩 國風 揚之水 (唐風)}: "roupa branca de gola vermelha (朱): sigo-te a 沃".
+
+## 園
+a: {樂彼之園，爰有樹檀，其下維蘀 @詩 小雅 鶴鳴}: "que alegria aquele jardim (園): há sândalos plantados, e embaixo, as folhas caídas" (o poema da garça, como o [[Hex61L2]]).
+b: {園有桃，其實之殽 @詩 國風 園有桃}: "no pomar (園) há pessegueiros: os frutos são o nosso prato"; {將仲子兮，無踰我園，無折我樹檀 @詩 國風 將仲子}: "ó 仲子, não pules o muro do meu jardim (園), não quebres os meus sândalos".
+c: {今有一人，入人園圃，竊其桃李 @墨 非攻上}: "se um homem entra no pomar (園圃) dos outros e rouba os pêssegos e as ameixas".
+
+## 束
+a: {白華菅兮，白茅束兮 @詩 小雅 白華}: "a flor branca, o capim 菅; o capim branco, amarrado (束)"; {生芻一束，其人如玉 @詩 小雅 白駒}: "um feixe (束) de capim fresco: aquele homem é como jade".
+b: {綢繆束薪，三星在天 @詩 國風 綢繆}: "bem amarrado o feixe de lenha (束薪); as três estrelas no céu" (um poema de casamento); {邾茅夷鴻以束帛乘韋，自請救於吳 @左 哀公 7}: "茅夷鴻, de 邾, com um rolo de seda (束帛) e quatro peles, foi por conta própria pedir socorro a 吳".
+c: {納徵：玄纁束帛，儷皮 @儀 士昬禮}: (o casamento) "o presente do noivado: seda amarrada (束帛), escura e vermelha (玄纁), e um par de peles".
+
+## 占
+a: {乃寢乃興，乃占我夢 @詩 小雅 斯干}: "deitei-me e levantei-me; então consultei (占) o meu sonho"; {大人占之，維熊維羆，男子之祥 @詩 小雅 斯干}: "o adivinho (大人) o interpretou (占): ursos e ursos-pardos são presságio de menino".
+b: {立時人作卜筮，三人占，則從二人之言 @書 洪範}: "escolhem-se pessoas para fazer as consultas com o casco e com as varetas; três leem o sinal (占), e segue-se o que dizem duas"; {獻公卜伐驪戎，史蘇占之 @國 晉語一}: "o duque 獻 consultou o casco sobre atacar os 驪戎, e o escriba 蘇 leu o sinal (占)".
+
+## 靈
+a: {經始靈臺，經之營之 @詩 大雅 靈臺}: "começaram a medir o Terraço Espiritual (靈臺), mediram e construíram"; {王在靈囿，麀鹿攸伏 @詩 大雅 靈臺}: "o rei está no Parque Espiritual (靈囿), as corças descansam".
+c: {甘井近竭，招木近伐，靈龜近灼 @墨 親士}: "o poço doce seca primeiro, a árvore alta é cortada primeiro, a tartaruga espiritual (靈龜) é queimada primeiro" (o casco das consultas é queimado para rachar).
+d: {鑽靈龜，卜吉日 @淮 兵略訓}: "furam a tartaruga espiritual (靈龜) e consultam o dia bom" (para a partida do general).
+
+## 腊
+b: {毒之酋腊者，其殺也滋速 @國 鄭語}: "o veneno (毒) mais forte e concentrado (酋腊) mata mais depressa" (腊 e 毒 juntos, como no [[Hex21L3]]).
+c: {任公子得若魚，離而腊之 @莊 外物}: "o príncipe 任 pegou o peixe (gigante), cortou-o e o secou (腊)".
+
+## 毒
+a: {心之憂矣，其毒大苦 @詩 小雅 小明}: "a tristeza do coração: o seu amargo (毒) é muito amargo"; {民之貪亂，寧為荼毒 @詩 大雅 桑柔}: "o povo quer a desordem: prefere o amargo e o veneno (荼毒)".
+b: {莫余毒也已 @左 僖公 28}: o senhor de 晉, ao saber da morte do general de Chu: "ninguém mais me fará mal (毒)!"; {既生既育，比予于毒 @詩 國風 谷風 (邶風)}: (a esposa abandonada) "depois que tivemos e criamos (os filhos), tu me comparas ao veneno (毒)".
+
+## 岐
+a: {古公亶父，來朝走馬。率西水滸，至于岐下 @詩 大雅 緜}: "o antigo senhor 亶父 veio de manhã a cavalo, pela margem do rio do oeste, até o pé do (monte) 岐"; {度其鮮原，居岐之陽 @詩 大雅 皇矣}: "mediu a planície boa e morou no lado sul (ensolarado) do 岐".
+b: {居岐之陽，實始翦商 @詩 魯頌 閟宮}: "morou no lado sul do 岐: foi ali que começou a cortar Shang"; {昔成王盟諸侯于岐陽 @國 晉語八}: "outrora, o rei 成 reuniu os senhores em juramento no lado sul do 岐".
+
+## 階
+a: {王麻冕黼裳，由賓階隮 @書 顧命}: "o rei, de chapéu de cânhamo e saia bordada, subiu pela escada dos hóspedes (賓階)"; {由阼階隮 @書 顧命}: (o grande protetor, com o grande cetro de jade) "subiu pela escada do dono da casa (阼階)"; {無拳無勇，職為亂階 @詩 小雅 巧言}: "sem força e sem coragem, só serve de degrau (階) para a desordem".
+
+## 康
+a: {明昭上帝，迄用康年 @詩 周頌 臣工}: "o luminoso Senhor do Alto nos dá enfim um ano farto (康年)"; {別求聞由古先哲王，用康保民 @書 康誥}: "busca também ouvir dos sábios reis antigos como dar paz (康) e proteger o povo".
+b: {自天降康，豐年穰穰 @詩 商頌 烈祖}: "do céu desce a paz (康): o ano farto, colheitas e colheitas"; {無已大康，職思其居 @詩 國風 蟋蟀}: "não te entregues demais ao prazer (大康): pensa no teu lugar".
+
+## 蕃
+a: {四國于蕃，四方于宣 @詩 大雅 崧高}: (o senhor de 申) "a cerca (蕃) dos quatro países, o que espalha (a virtude) nas quatro direções".
+b: {椒聊之實，蕃衍盈升 @詩 國風 椒聊}: "os frutos da pimenteira se multiplicam (蕃衍) e enchem a medida"; {天或啟之，必將為君，其後必蕃 @左 宣公 3}: "o céu talvez lhe abra o caminho: certamente será senhor, e a sua descendência será numerosa (蕃)".
+
+## 庶
+a: {中原有菽，庶民采之 @詩 小雅 小宛}: "no meio da planície há feijão: o povo comum (庶民) o colhe"; {庶幾夙夜，以永終譽 @詩 周頌 振鷺}: "que seja (庶幾) assim de manhã e de noite, para guardar a boa fama até o fim"; {庶邦侯、甸、男、衛 @書 康王之誥}: (o rei fala aos) "senhores dos muitos países (庶邦)".
+b: {用敷錫厥庶民 @書 洪範}: "(as cinco felicidades) para espalhá-las e dá-las ao povo, aos muitos (庶民)".
+
+## 戚
+a: {弓矢斯張，干戈戚揚，爰方啟行 @詩 大雅 公劉}: "os arcos e as flechas prontos, os escudos e as lanças, os machados (戚) e as machadinhas: então partiram"; {心之憂矣，自詒伊戚 @詩 小雅 小明}: "a tristeza do coração: eu mesmo me dei esta aflição (戚)"; {戚戚兄弟，莫遠具爾 @詩 大雅 行葦}: "irmãos tão chegados (戚戚): ninguém longe, todos perto".
+b: {昭舊族，愛親戚 @國 晉語四}: "honrar as famílias antigas, amar os parentes (親戚)".
+
+## 醜
+a: {執訊獲醜，薄言還歸 @詩 小雅 出車}: "prendemos os que interrogar, pegamos os inimigos (獲醜), e voltamos para casa" (a mesma fórmula do [[Hex30L6]]); {日有食之，亦孔之醜 @詩 小雅 十月之交}: "o sol foi comido (um eclipse): que coisa muito feia (醜)"; {升彼大阜，從其羣醜 @詩 小雅 吉日}: (a caçada) "subimos a grande colina, seguimos os bandos (羣醜) (de bichos)".
+
+## 商
+a: {摯仲氏任，自彼殷商，來嫁于周 @詩 大雅 大明}: "任, a segunda filha de 摯, veio de 殷商 casar-se em Zhou"; {殷商之旅，其會如林 @詩 大雅 大明}: "o exército de 殷商, reunido como uma floresta".
+b: {鄭商人弦高將市於周 @左 僖公 33}: "弦高, um mercador (商人) de 鄭, ia vender em Zhou" (e salvou o seu país enganando o exército de 秦).
+
+## 輻
+a: {無棄爾輔，員于爾輻 @詩 小雅 正月}: "não jogues fora as tuas talas (輔), reforça os teus raios (輻)".
+b: {坎坎伐輻兮，寘之河之側兮 @詩 國風 伐檀}: "toc, toc, cortamos (madeira para) os raios (輻), e a deixamos na margem do rio".
+c: {轂已破碎，乃大其輻 @荀 法行篇}: "o cubo já está quebrado, e só então se engrossam os raios (輻)" (tarde demais).
+
+## 藥
+a: {多將熇熇，不可救藥 @詩 大雅 板}: "tanto fogo e fúria: não há remédio (藥) que salve".
+b: {贈之以勺藥 @詩 國風 溱洧}: "e lhe dá de presente uma peônia (勺藥)"; {若藥不瞑眩，厥疾不瘳 @國 楚語上}: "se o remédio (藥) não dá tontura, a doença não sara" (citando o 書).
+
+## 沱
+a: {月離于畢，俾滂沱矣 @詩 小雅 漸漸之石}: "a lua passa pela constelação 畢: vai chover a cântaros (滂沱)".
+b: {江有沱，之子歸，不我過 @詩 國風 江有汜}: "o 江 tem o seu braço (沱): a moça se casou e não passou por mim"; {寤寐無為，涕泗滂沱 @詩 國風 澤陂}: "acordado ou dormindo, nada faço: as lágrimas e o ranho escorrem aos montes (滂沱)".
+
+## 浚
+a: {莫高匪山，莫浚匪泉 @詩 小雅 小弁}: "nada é mais alto que a montanha, nada é mais fundo (浚) que a fonte".
+b: {冬，浚洙 @左 莊公 9}: "no inverno, dragaram (浚) o rio 洙"; {浚民之膏澤以實之 @國 晉語九}: "espremer (浚) a gordura do povo para encher (o tesouro)".
+
+## 垂
+a: {彼都人士，垂帶而厲 @詩 小雅 都人士}: "aqueles senhores da cidade: deixam cair (垂) a faixa da cintura, e ela pende"; {一人冕執戣，立于東垂 @書 顧命}: "um homem de chapéu, com a lança 戣, de pé na borda (垂) do leste".
+
+## 塗
+a: {今我來思，雨雪載塗 @詩 小雅 出車}: "agora que volto, a chuva e a neve enchem o caminho de lama (塗)"; {若作室家，既勤垣墉，惟其塗墍茨 @書 梓材}: "como quem faz a casa: depois de erguer os muros, falta rebocar (塗) e cobrir de palha".
+b: {司空視塗 @國 周語中}: (quando chega um hóspede de outro estado) "o ministro das obras olha os caminhos (塗)".
+
+## 洟
+c: {已乃涕洟而去 @晏 卷二}: "depois, chorando (涕洟), foi embora"; {升降出入揖遊，不敢噦噫、嚏咳、欠伸、跛倚、睇視，不敢唾洟 @禮 內則}: (diante dos pais) "não ousa arrotar, espirrar, bocejar…, não ousa cuspir nem assoar (洟)".
+
+## 汗
+c: {御寇伏地，汗流至踵 @莊 田子方}: "列御寇 se deitou no chão, o suor (汗) escorrendo até os calcanhares"; {張袂成陰，揮汗成雨 @晏 卷六}: (a cidade de 臨淄) "as mangas abertas fazem sombra, o suor (汗) sacudido faz chuva".
+
+## 机
+b: {設机而不倚 @左 昭公 5}: "põe-se a mesinha de apoio (机) e não se encosta nela" (num banquete de cerimônia); {投之以机 @左 襄公 10}: "atirou-lhe a mesinha (机)".
+
+## 突
+b: {未幾見兮，突而弁兮 @詩 國風 甫田 (齊風)}: "pouco tempo sem vê-lo, e de repente (突) já usa o chapéu (de adulto)"; {狐突御戎 @左 閔公 2}: "狐突 conduzia o carro de guerra" (突 em nomes de pessoas).
+
+## 薰
+a: {我心憚暑，憂心如薰 @詩 大雅 雲漢}: (na seca) "o meu coração teme o calor: o coração aflito está como defumado (薰)".
+b: {一薰一蕕，十年尚猶有臭 @左 僖公 4}: (uma consulta) "uma erva perfumada (薰) e uma erva fedida: dez anos depois, ainda há o cheiro".
+c: {越人薰之以艾 @莊 讓王}: (o príncipe escondido na caverna) "a gente de 越 o tirou com a fumaça (薰) de artemísia".
+
+## 鞏
+a: {藐藐昊天，無不克鞏 @詩 大雅 瞻卬}: "o vasto céu: não há nada que ele não possa firmar (鞏)".
+b: {鞏朔、韓穿為上軍大夫 @左 宣公 12}: "鞏朔 e 韓穿 eram oficiais do exército de cima" (鞏 em nomes de pessoas e de um feudo de Zhou).
+
+## 渥
+a: {益之以霢霂，既優既渥 @詩 小雅 信南山}: "e ainda a garoa: (a terra) fica farta, encharcada (渥)".
+b: {赫如渥赭，公言錫爵 @詩 國風 簡兮}: (o dançarino) "vermelho como se banhado (渥) em ocre: o senhor manda dar-lhe uma taça".
+
+## 面
+a: {匪面命之，言提其耳 @詩 大雅 抑}: "não só te ordenei cara a cara (面): puxei-te pela orelha"; {有靦面目，視人罔極 @詩 小雅 何人斯}: "tens rosto (面目) e olhos de gente, mas olhas os outros sem limite".
+
+## 朝
+a: {終朝采綠，不盈一匊 @詩 小雅 采綠}: "a manhã inteira (終朝) colhendo o capim verde, e não enche as duas mãos" (o 終朝 do [[Hex06L6]]); {古公亶父，來朝走馬 @詩 大雅 緜}: "o antigo senhor 亶父 veio de manhã (朝) a cavalo"; {鐘鼓既設，一朝饗之 @詩 小雅 彤弓}: "os sinos e os tambores estão postos: numa manhã (一朝) o banquete".
+
+## 驅
+a: {載馳載驅，周爰咨諏 @詩 小雅 皇皇者華}: "galopo, toco os cavalos (驅), e em toda parte pergunto e me informo".
+b: {伯也執殳，爲王前驅 @詩 國風 伯兮}: "o meu senhor leva o bastão de guerra e vai na frente (前驅) do rei".
+
+## 狩
+a: {東有甫草，駕言行狩 @詩 小雅 車攻}: "no leste há o grande capinzal: atrelamos e vamos caçar (狩)"; {之子于狩，言韔其弓 @詩 小雅 采綠}: "se ele for caçar (狩), eu guardo o seu arco na capa".
+b: {公狩于郎 @左 桓公 4}: "o duque caçou (狩) em 郎"; {不狩不獵，胡瞻爾庭有縣貆兮 @詩 國風 伐檀}: "não caças (狩) nem montas armadilhas: como é que há texugos pendurados no teu pátio?".
+
+## 握
+a: {握粟出卜，自何能穀 @詩 小雅 小宛}: "com um punhado (握) de grão vou consultar a sorte: de onde virá o bem?" (o grão como pagamento do adivinho).
+b: {視爾如荍，貽我握椒 @詩 國風 東門之枌}: "olho-te como uma malva; tu me dás um punhado (握) de pimenta".
+
+## 漏
+a: {相在爾室，尚不愧于屋漏 @詩 大雅 抑}: "olha (como estás) no teu quarto: que não tenhas vergonha nem diante do canto escondido (屋漏)".
+b: {齊寺人貂始漏師于多魚 @左 僖公 2}: "o eunuco 貂, de 齊, foi o primeiro a vazar (漏) (os planos d)o exército em 多魚".
+
+## 敝
+b: {公子辱於敝邑 @國 晉語八}: "o príncipe se humilha vindo à nossa pobre cidade (敝邑)"; {國家之敝 @左 襄公 13}: "o desgaste (敝) do país".
+
+## 隕
+a: {心之憂矣，涕既隕之 @詩 小雅 小弁}: "a tristeza do coração: as lágrimas já caíram (隕)".
+b: {桑之落矣，其黃而隕 @詩 國風 氓}: "quando a amoreira perde as folhas, elas amarelam e caem (隕)"; {隕石于宋五 @左 僖公 16}: "caíram (隕) pedras em 宋, cinco"; {隕霜殺菽 @左 定公 1}: "caiu (隕) geada e matou o feijão".
+
 ## 帥
 b: {夫帥師，專行謀，誓車旅，君與國政之所圖也，非大子之事也 @左 閔公 2}: quando o duque de 晉 manda o herdeiro, 申生, comandar uma expedição, 里克 protesta: "comandar o exército (帥師), decidir sozinho os planos, fazer o juramento às tropas: isso cabe ao senhor e ao chefe do governo, não ao herdeiro" (e o herdeiro vai assim mesmo: 大子帥師); {子帥以正，孰敢不正 @論 顏淵}: "se o senhor conduz (帥) pelo que é reto, quem ousará não ser reto?".
 c: {將帥不嚴威，民心不專一 @管 第15篇}: "se os comandantes (將帥) não são firmes, o povo não tem um só coração".

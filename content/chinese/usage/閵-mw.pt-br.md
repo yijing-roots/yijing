@@ -45,7 +45,12 @@ e no [[Hex57L3]], depois de 九三編筭:
 * Mawangdui escreve 閵 nas 19 linhas que no texto recebido têm 吝: [[Hex04L1]] (巳往閵), [[Hex04L4]] (蒙閵), [[Hex11L6]] (貞閵), [[Hex13L2]] (同人于宗閵), [[Hex18L4]] (往見閵), [[Hex20L1]] (君子閵), [[Hex21L3]] (少閵), [[Hex22L5]] (閵終), [[Hex28L4]] (有它閵), [[Hex31L3]] (執亓遀閵), [[Hex32L3]] (貞閵), [[Hex35L6]] (貞閵), [[Hex37L3]] (終閵), [[Hex40L3]] (貞閵), [[Hex44L6]] (狗亓角閵), [[Hex45L3]] (少閵), [[Hex47L4]] (車閵), [[Hex57L3]] (編筭閵) e [[Hex64L1]] (濡亓尾閵).
 * A única exceção é o [[Hex03L3]] (往吝), onde a seda escreve [[𡜓-mw]] ([[Ding Sixin 2011]]: "吝，帛本作𡜓僅此一見，餘均作閵").
 * Xangai escreve 吝 nas linhas que as tiras guardam ([[Hex04L4]], [[Hex31L3]], [[Hex32L3]], [[Hex44L6]]); no [[Hex64L1]] o caractere está quebrado e os editores leem 閵 (veja [[unk-吝-sh]]). Fuyang também tem 吝 no [[Hex03L3]].
-* Conferimos nas fotos os dois lugares acima ([[Hex13L2]] e [[Hex57L3]]) e o [[Hex45L3]] (coluna 59下, mais apagado, mas com a mesma forma). Os outros 16 seguem o [[Jicheng III]] e a nossa transcrição.
+* Conferimos nas fotos os dois lugares acima ([[Hex13L2]] e [[Hex57L3]]) e o [[Hex45L3]] (coluna 59下, mais apagado, mas com a mesma forma). Depois, na foto do Museu de Hunan, contando a partir dos números das linhas, mais onze, todos com a mesma forma:
+
+  ![Foto do Museu de Hunan, onze ocorrências](/chinese/pict/閵-mw-hn-3.png)
+
+  Da esquerda para a direita: [[Hex18L4]] (coluna 20下), [[Hex20L1]] (85上), [[Hex21L3]] (79上), [[Hex22L5]] (17下), [[Hex28L4]] (68下), [[Hex31L3]] (61上), [[Hex32L3]] (43下), [[Hex35L6]] (72上), [[Hex40L3]] (39下), [[Hex44L6]] (9下) e [[Hex64L1]] (77上) — [[Hunan Museum]], fotos de 2009.
+* Nos outros cinco só resta uma parte do caractere: no [[Hex04L1]] (15上) o alto do 門, só na foto de [[Zhang Zhenglang]]; no [[Hex04L4]] (15下), no [[Hex11L6]] (47上) e no [[Hex47L4]] (63上) a folha esquerda do 門; no [[Hex37L3]] (91下) dois traços de baixo. Nada ali contradiz 閵, mas não se pode ler: seguimos o [[Jicheng III]].
 * O [[Shuowen Jiezi]]: 「閵，今閵，似鴝鵒而黄。从隹，𨳏省聲。𨶄，籀文不省」: "閵 é o pássaro 今閵, parecido com o mainá (鴝鵒), mas amarelo; tem 隹, e o som vem de 𨳏, abreviado". Ou seja, para o 說文 o 門 é o resto de um sinal de som.
 
 ### Formas antigas

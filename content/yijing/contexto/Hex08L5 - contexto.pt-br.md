@@ -21,11 +21,11 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **昭力** ([[Zhao Li]], col. 9下-11上; [[Jicheng III]] p.154 do PDF): o governante sábio trata o povo com largueza, ensina a justiça e previne com as penas; "o que se perde na frente serve de aviso para os de trás": é ensinar e avisar. Cita 王參毆，失前禽，邑人不戒，吉.
 
 ## Comentários antigos
-* **馬融** (via [[Jingdian Shiwen]]): 三驅 são as três finalidades da caçada: carne seca para as oferendas (乾豆), para os hóspedes, para a cozinha do senhor.
-* **鄭玄** (via [[Jingdian Shiwen]]): escreve 敺.
-* **王弼** ([[Zhouyi Zhengyi]]): no rito das três batidas, o animal que vem na direção do caçador é poupado e o que foge é flechado (禽逆來趣己則舍之，背己而走則射之): por isso sempre se "perde a presa da frente".
-* **孔穎達** ([[Zhouyi Zhengyi]]): os antigos mestres liam "bater a caça três vezes, e parar" (三度驅禽而射之也。三度則已); **褚氏** e outros, "cercar a caça por três lados" (三面著人驅禽: esquerda, direita, atrás), deixando a frente aberta.
-* **虞翻** (via [[Zhouyi Jijie]], 卷3): 震 é o veado que se assusta e foge.
+* **馬融** (via [[Jingdian Shiwen]]): 三驅〈……馬云三驅者一曰乾豆二曰賔客三曰君庖〉 — 三驅 são as três finalidades da caçada: carne seca para as oferendas (乾豆), para os hóspedes, para a cozinha do senhor.
+* **鄭玄** (via [[Jingdian Shiwen]]): 三驅〈匡愚反徐云鄭作敺……〉 — escreve 敺.
+* **王弼** ([[Zhouyi Zhengyi]]): 夫三驅之禮，禽逆來趣已則舍之，背已而走則射之，愛於來而惡於去也，故其所施，常「失前禽」也。 — no rito das três batidas, o animal que vem na direção do caçador é poupado e o que foge é flechado: por isso sempre se "perde a presa da frente".
+* **孔穎達** ([[Zhouyi Zhengyi]]): 夫三驅之禮者，先儒皆云「三度驅禽而射之也」。三度則已，今亦從之，去則射之。褚氏諸儒皆以「為三面著人驅禽」，必知「三面」者，禽唯有背己、向己、趣己，故左右及於後皆有驅之。 — os antigos mestres liam "bater a caça três vezes, e parar"; **褚氏** e outros, "cercar a caça por três lados" (esquerda, direita, atrás), deixando a frente aberta.
+* **虞翻** (via [[Zhouyi Jijie]], 卷3): 謂初已變成震，震為鹿，為驚走，鹿之斯奔，則「失前禽」也。 — 震 é o veado que se assusta e foge.
 
 ## Leituras
 * [[Wang Huaping 2020]] (pp.71-72) resume as leituras de 三驅: os três usos da caça (馬融), "tocar a caça três vezes" (鄭玄), o cerco de três lados com a frente aberta (程頤).

@@ -10,6 +10,6 @@ title: Hex05L3 - contexto
 * **寇**: ver 寇.
 
 ## Comentários antigos
-* **荀爽** (via [[Zhouyi Jijie]], 卷2): está colado ao 坎 (a água), por isso "lama".
-* **鄭玄** e **王肅** (via [[Jingdian Shiwen]]): escrevem 戎, "guerreiros, inimigos armados", onde o texto recebido tem 寇.
-* **王弼** ([[Zhouyi Zhengyi]]): avança firme contra o perigo e ele mesmo chama o inimigo; com cuidado, ainda pode não ser vencido.
+* **荀爽** (via [[Zhouyi Jijie]], 卷2): 親與坎接，故稱「泥」。 — está colado ao 坎 (a água), por isso "lama".
+* **鄭玄** e **王肅** (via [[Jingdian Shiwen]]): 致寇〈如字鄭王肅本作戎〉 — escrevem 戎, "guerreiros, inimigos armados", onde o texto recebido tem 寇.
+* **王弼** ([[Zhouyi Zhengyi]]): 以剛逼難，欲進其道，所以招寇而致敵也。猶有須焉，不陷其剛。寇之來也，自我所招，敬慎防備，可以不敗。 — avança firme contra o perigo e ele mesmo chama o inimigo; com cuidado, ainda pode não ser vencido.

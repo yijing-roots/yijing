@@ -9,8 +9,8 @@ title: Hex21L5 - contexto
 * **金**: ver [[Hex21L4 - contexto]] (o metal depositado nos processos).
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷5): 陰稱肉, "o yin se chama carne"; no meio do 離, o sol forte do meio-dia: "carne seca"; 貞，正。厲，危也.
-* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): 乾肉，堅也。黃，中也。金，剛也, "a carne seca é dura; o amarelo é o meio; o ouro, o firme": não reto, mas no lugar do soberano e no meio, aplica a pena com justeza.
+* **虞翻** (via [[Zhouyi Jijie]], 卷5): 陰稱肉，位當離，日中烈，故幹肉也。……貞，正。厲，危也。 — "o yin se chama carne"; no meio do 離, o sol forte do meio-dia: "carne seca"; 貞，正。厲，危也.
+* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): 乾肉，堅也。黃，中也。金，剛也。……然處得尊位，以柔乘剛而居於中，能行其戮者也。 — "a carne seca é dura; o amarelo é o meio; o ouro, o firme": não reto, mas no lugar do soberano e no meio, aplica a pena com justeza.
 
 ## Leituras
 * A seda tem 愚毒 onde o texto recebido tem 得黃金 (o mesmo 愚毒 do [[Hex21L3]]). Nas duas fotos (a do [[Zhang Zhenglang]], coluna 79下, e a do [[Hunan Museum]]) 毒 é nítido; de 愚 resta só a parte de baixo (心): a de cima caiu com a seda. O [[Jicheng III]] imprime 愚(遇)毒 sem colchetes, com a nota de 張政烺: 「愚毒，王弼本作『得黃金』」. Fuyang tem 得…黃金, como o texto recebido.

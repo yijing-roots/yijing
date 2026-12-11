@@ -12,8 +12,9 @@ title: Hex05 - contexto
     * 永言配命，成王之孚 ([[Shijing]], 大雅 下武): "sempre à altura do mandato: a confiança (孚) de um rei completo".
 
 ## Comentários antigos
-* **鄭玄** (via [[Jingdian Shiwen]]): lia 需 como 秀, "espigar": o sopro yang espiga mas não avança direto, porque teme o 坎 (o perigo) de cima.* [[Jingdian Shiwen]]: 需 é também 養, "nutrir"; o mestre (de 陸德明) cortava a frase depois de 光; 馬融 e 鄭玄 liam 有孚光亨貞吉 de uma vez só.
-* **何妥** (via [[Zhouyi Jijie]], 卷2): 大川者，大難也, "o grande rio é a grande dificuldade"; esperar com confiança permite atravessá-la.
+* **鄭玄** (via [[Jingdian Shiwen]]): 需〈……鄭讀爲秀解云陽氣秀而不直前者畏上坎也……〉 — lia 需 como 秀, "espigar": o sopro yang espiga mas não avança direto, porque teme o 坎 (o perigo) de cima.
+* [[Jingdian Shiwen]]: 需〈音須字從兩重而者非飲食之道也訓養……〉有孚〈徐音敷信也又作旉〉光〈師讀絶句〉亨貞吉〈一句馬鄭揔爲一句〉 — 需 é também 養, "nutrir"; o mestre (de 陸德明) cortava a frase depois de 光; 馬融 e 鄭玄 liam 有孚光亨貞吉 de uma vez só.
+* **何妥** (via [[Zhouyi Jijie]], 卷2): 大川者，大難也。須之待時，本欲涉難，既能以信而待，故可以「利涉大川」矣。 — "o grande rio é a grande dificuldade"; esperar com confiança permite atravessá-la.
 
 ## Leituras
 * O nome nas tiras: 陳斯鵬 lê o caractere como 伺, "ficar à espreita" (伺於郊, 伺於沙…); os organizadores do [[Shangbo Jishi III]] preferem 孺, lido 需 (pp.24-26; ver [[⿹勹子-sh]]).

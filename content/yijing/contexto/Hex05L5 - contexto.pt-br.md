@@ -10,5 +10,5 @@ title: Hex05L5 - contexto
     * Em contraste, 荒湛于酒 ([[Shijing]], 大雅 抑): "afundado no vinho", o vício dos reis que perdem o reino.
 
 ## Comentários antigos
-* **荀爽** (via [[Zhouyi Jijie]], 卷2): a água (坎) sobre o fogo (o 離 escondido nas linhas 3-5) é a imagem do vinho e da comida: 需者，飲食之道, "需 é o caminho de comer e beber".
-* **王弼** ([[Zhouyi Zhengyi]]): já no lugar do céu, não tem mais o que esperar: só vinho e comida.
+* **荀爽** (via [[Zhouyi Jijie]], 卷2): 五互離，坎水在火上，酒食之象。需者，飲食之道。 — a água (坎) sobre o fogo (o 離 escondido nas linhas 3-5) é a imagem do vinho e da comida: 需者，飲食之道, "需 é o caminho de comer e beber".
+* **王弼** ([[Zhouyi Zhengyi]]): 已得天位，暢其中正，無所復須，故酒食而已獲「貞吉」也。 — já no lugar do céu, não tem mais o que esperar: só vinho e comida.

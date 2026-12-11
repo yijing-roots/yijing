@@ -19,6 +19,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繫辭** ([[Mawangdui Xici]], col. 13下-14上; [[Jicheng III]] p.69 do PDF): cita 同人，先號逃而後哭 (o [[Jicheng III]] lê 哭 como erro por 笑; o nosso mw tem 號桃後芺). Confúcio: o caminho do senhor é sair ou ficar, calar ou falar; duas pessoas com um só coração cortam o metal, e as suas palavras cheiram como a orquídea. É o texto do 繫辭 recebido.
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 號咷 é "chorar e gritar".
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 巽 é o grito, 震 o riso.
-* **王弼** ([[Zhouyi Zhengyi]]): duas linhas fortes a separam do seu par (a 2): primeiro chora; mas no lugar do soberano vence; como não faz as coisas virem por si, precisa de um grande exército para o encontro.
+* [[Jingdian Shiwen]]: 號〈户羔反〉咷〈道刀反號咷啼呼也〉 — 號咷 é "chorar e gritar".
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 巽為號咷，乾為先，故「先號咷」。師震在下，故「後笑」。震為後笑也。 — 巽 é o grito, 震 o riso.
+* **王弼** ([[Zhouyi Zhengyi]]): 執剛用直，無所未從，故近隔乎二剛，未獲厥志，是以「先號咷」也。居中處尊，戰必克勝，故「後笑」也。不能使物自歸而用其強直，故必須大師克之，然後相遇也。 — duas linhas fortes a separam do seu par (a 2): primeiro chora; mas no lugar do soberano vence; como não faz as coisas virem por si, precisa de um grande exército para o encontro.
