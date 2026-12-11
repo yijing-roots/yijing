@@ -1640,12 +1640,12 @@ a: {南有嘉魚，烝然罩罩 @詩 小雅 南有嘉魚}: "no sul há bons peix
 b: {皇天嘉之，祚以天下 @國 周語下}: sobre 禹: "o augusto céu o aprovou (嘉) e lhe deu o mundo".
 c: {嘉爵速飲，後爵乃從 @書 耆夜}: no brinde de 耆夜 (tiras de 清華, c. 305 AEC): "bebei depressa a boa taça (嘉爵), a seguinte virá depois"; {歌《南有嘉魚》，笙《崇丘》 @儀 燕禮}: no rito do banquete, "canta-se 南有嘉魚 e toca-se no 笙 o 崇丘".
 ## 腓
-a: {牛羊腓字之 @詩 大雅 生民}: o menino 后稷, abandonado no beco, é "abrigado e amamentado pelos bois e carneiros" (腓 lido "abrigar", de memória); {百卉具腓 @詩 小雅 四月}: no outono frio, "todas as plantas murcham" (腓 lido "murchar", de memória).
+a: {牛羊腓字之 @詩 大雅 生民}: o menino 后稷, abandonado no beco, é "abrigado e amamentado pelos bois e carneiros" (o 毛傳: "腓，辟", "afastar-se": os animais desviam dele; 鄭玄, no 采薇, lê 腓 como 芘, "abrigar"; [[Maoshi Zhengyi]]); {百卉具腓 @詩 小雅 四月}: no outono frio, "todas as plantas adoecem" (o 毛傳: "腓，病也"; [[Maoshi Zhengyi]]).
 c: {腓无胈，脛无毛 @莊 天下}: 禹 trabalhou tanto abrindo os rios que "a barriga da perna ficou sem carne (胈), a canela sem pelos"; {腓大於股，難以趣走 @韓 揚權}: "se a barriga da perna for maior que a coxa, é difícil correr".
 
 ## 輔
 a: {其車既載，乃棄爾輔 @詩 小雅 正月}: "o carro já está carregado, e tu jogas fora os teus 輔" (as varas que seguram a carga; veja o [[CUHK Lexis]], acima).
-b: {輔車相依，脣亡齒寒 @左 僖公 5}: o provérbio que o ministro 宮之奇 lembra ao duque de 虞, para que não deixe o exército de 晉 passar para atacar o vizinho 虢: "o 輔 e o 車 dependem um do outro; perdidos os lábios, os dentes passam frio" (de memória, a nota de 杜預: 輔 é o osso da bochecha, 車 o maxilar que leva os dentes); {以夾輔周室 @左 僖公 4}: "para amparar dos dois lados (夾輔) a casa de Zhou".
+b: {輔車相依，脣亡齒寒 @左 僖公 5}: o provérbio que o ministro 宮之奇 lembra ao duque de 虞, para que não deixe o exército de 晉 passar para atacar o vizinho 虢: "o 輔 e o 車 dependem um do outro; perdidos os lábios, os dentes passam frio" (a nota de 杜預: "輔，頰輔；車，牙車", "輔 é a bochecha, 車 é o maxilar"; como a cita o 太平御覽, 卷303, [[Wikisource]]); {以夾輔周室 @左 僖公 4}: "para amparar dos dois lados (夾輔) a casa de Zhou".
 c: {輔之翼之 @孟 滕文公上}: "ajudá-los, dar-lhes asas" (as palavras do sábio 堯 sobre o povo).
 
 ## 頰
@@ -1659,7 +1659,7 @@ c: {反舌無聲 @呂 卷五}: no quinto mês, "o 反舌 (um pássaro, 'a língu
 
 ## 背
 a: {黃耇台背，以引以翼 @詩 大雅 行葦}: "os velhos de cabelo amarelado e costas de 台 (manchadas, como o peixe 鮐; veja o [[Erya]], acima), que são conduzidos e amparados" (o banquete dos anciãos).
-b: {焉得諼草？言樹之背 @詩 國風 伯兮}: a mulher cujo marido foi para a guerra: "onde achar a erva do esquecimento? Vou plantá-la atrás (da casa)" (de memória, os comentadores leem 背 como 北堂, a sala do lado norte); {背盟不祥 @左 成公 1}: "romper um juramento (virar-lhe as costas) traz desgraça".
+b: {焉得諼草？言樹之背 @詩 國風 伯兮}: a mulher cujo marido foi para a guerra: "onde achar a erva do esquecimento? Vou plantá-la atrás (da casa)" (o 毛傳: "背，北堂也", "背 é a sala do norte"; [[Maoshi Zhengyi]]); {背盟不祥 @左 成公 1}: "romper um juramento (virar-lhe as costas) traz desgraça".
 c: {睟然見於面、盎於背 @孟 盡心上}: a bondade do homem nobre "aparece clara no rosto, e cheia nas costas".
 
 ## 腹
@@ -1677,7 +1677,7 @@ c: {有父母而無牝牡者與 @荀 賦篇}: a adivinha do bicho-da-seda: "tem 
 d: {牝而驪 @淮 道應訓}: o avaliador de cavalos 九方皋 diz que achou "um macho amarelo"; vão buscá-lo, e é "uma fêmea negra". 伯樂 explica ao duque que ele olha o que importa no cavalo e esquece a cor e o sexo (牝牡) — e o cavalo era de fato excelente.
 
 ## 羝
-a: {取蕭祭脂，取羝以軷 @詩 大雅 生民}: o sacrifício da colheita: "tomam a artemísia e a gordura, tomam um carneiro para o sacrifício 軷" (de memória, 軷 é o sacrifício aos caminhos).
+a: {取蕭祭脂，取羝以軷 @詩 大雅 生民}: o sacrifício da colheita: "tomam a artemísia e a gordura, tomam um carneiro para o sacrifício 軷" (o 毛傳: "軷，道祭也", "軷 é o sacrifício do caminho"; [[Maoshi Zhengyi]]).
 d: {使牧羝，羝乳乃得歸 @漢 卷54}: os Xiongnu mandam 蘇武 para o mar do Norte, "para pastorear carneiros machos: quando os machos derem leite, poderá voltar" (isto é, nunca).
 
 ## 隼
@@ -1938,7 +1938,7 @@ d: {繕宮室 @淮 時則訓}: "consertar as casas" (uma das tarefas do outono).
 o: 宮人, "a gente do 宮": {宮人：掌王之六寢之修 @周禮 天官冢宰}: o cargo que "cuida dos seis aposentos do rei" (limpeza, água, banho); {出舊宮人 @左 昭公 18}: num incêndio, "tiraram os antigos 宮人" para longe do fogo.
 
 ## 食
-a: {食之飲之 @詩 大雅 公劉}: "dava-lhes de comer, dava-lhes de beber" (食 = alimentar); {彼月而食 @詩 小雅 十月之交}: "aquela lua foi comida" (o eclipse; no mesmo poema, 日有食之, "o sol foi comido"); {惟洛食 @書 洛誥}: na escolha do lugar da nova cidade, "só o 洛 comeu": a resposta favorável da tartaruga (segundo o comentário 孔傳, a rachadura "come", segue, a linha de tinta traçada no casco; de memória).
+a: {食之飲之 @詩 大雅 公劉}: "dava-lhes de comer, dava-lhes de beber" (食 = alimentar); {彼月而食 @詩 小雅 十月之交}: "aquela lua foi comida" (o eclipse; no mesmo poema, 日有食之, "o sol foi comido"); {惟洛食 @書 洛誥}: na escolha do lugar da nova cidade, "só o 洛 comeu": a resposta favorável da tartaruga (o comentário 孔傳: "卜必先墨畫龜，然後灼之，兆順食墨", "primeiro se traça o casco com tinta, depois se queima; a rachadura segue, come, a tinta"; como o cita o 康熙字典, [[Wikisource]]).
 b: {七月食瓜 @詩 國風 七月}: "no sétimo mês come-se o melão"; {食我農夫 @詩 國風 七月}: "alimentamos os nossos lavradores"; {公賜之食，食舍肉 @左 隱公 1}: "o duque deu-lhe de comer; ele comeu e pôs de lado a carne" (潁考叔, que a guardava para a mãe).
 c: {食、色，性也 @孟 告子上}: "comer e o desejo são a natureza" (palavras de 告子, que 孟子 discute).
 d: {王者以民為天，而民以食為天 @漢 卷43}: "o rei tem o povo como o seu céu, e o povo tem a comida como o seu céu".
@@ -2635,7 +2635,7 @@ c: {又吞炭為啞，變其音 @策 趙 一}: 豫讓, para não ser reconhecido
 d: {故夫烏之啞啞，鵲之唶唶，豈嘗為寒暑燥溼變其聲哉 @淮 原道訓}: "o corvo faz 啞啞, a pega faz 唶唶: por acaso mudam o canto com o frio ou o calor, a seca ou a chuva?"; {或人啞爾笑曰 @法 01}: "alguém riu, 啞 (às gargalhadas), e disse".
 
 ## 鬼
-a: {內奰于中國，覃及鬼方 @詩 大雅 蕩}: "a ira dentro do país do meio chega até os 鬼方" (o 鬼方 do [[Hex63L3]] e do [[Hex64L4]]); {為鬼為蜮，則不可得 @詩 小雅 何人斯}: "se fosses um 鬼 ou um 蜮 (um bicho da água que ataca sem ser visto, segundo a tradição; de memória), não te poderia ver".
+a: {內奰于中國，覃及鬼方 @詩 大雅 蕩}: "a ira dentro do país do meio chega até os 鬼方" (o 鬼方 do [[Hex63L3]] e do [[Hex64L4]]); {為鬼為蜮，則不可得 @詩 小雅 何人斯}: "se fosses um 鬼 ou um 蜮 (o 毛傳: "蜮，短狐也"; 陸德明: "在水中含沙射人", "na água, com areia na boca, atira nas pessoas"; [[Maoshi Zhengyi]]), não te poderia ver".
 b: {鬼猶求食，若敖氏之鬼，不其餒而 @左 宣公 4}: "os mortos (鬼) ainda pedem comida: os 鬼 do clã 若敖 não vão passar fome?" (quem chora sabe que a família vai acabar, e com ela as oferendas); {鬼有所歸，乃不為厲 @左 昭公 7}: "o 鬼 que tem para onde voltar (歸) não se torna um espírito mau"; {非其鬼而祭之，諂也 @論 爲政}: "fazer oferendas a um 鬼 que não é o seu é bajulação".
 
 ## 禴
@@ -2678,7 +2678,7 @@ b: {王事敦我，政事一埤遺我 @詩 國風 北門}: "os assuntos do rei m
 c: {聞柳下惠之風者，薄夫敦，鄙夫寬 @孟 盡心下}: "quem ouve falar do jeito de 柳下惠: o mesquinho fica generoso (敦), o tacanho fica largo".
 
 ## 曳
-b: {子有衣裳，弗曳弗婁 @詩 國風 山有樞}: "tens roupas e não as arrastas (曳), não as vestes" (as roupas longas que se arrastam no chão); {輿曳柴而從之 @左 襄公 18}: um truque de guerra: "os carros arrastavam (曳) ramos atrás de si" (para levantar poeira e parecer um exército maior; de memória) (o 輿曳 do [[Hex38L3]]).
+b: {子有衣裳，弗曳弗婁 @詩 國風 山有樞}: "tens roupas e não as arrastas (曳), não as vestes" (as roupas longas que se arrastam no chão); {輿曳柴而從之 @左 襄公 18}: um truque de guerra: "os carros arrastavam (曳) ramos atrás de si" (o 太平御覽, 卷282, cita a frase com 以揚塵, "para levantar poeira"; [[Wikisource]]; o senhor de 齊 "teme que sejam muitos", 畏其眾也) (o 輿曳 do [[Hex38L3]]).
 c: {寧生而曳尾塗中 @莊 秋水}: a tartaruga: "prefiro viver arrastando (曳) a cauda na lama" (a morrer e ser guardada no templo).
 
 ## 藩
@@ -3283,3 +3283,111 @@ a: {取譬不遠，昊天不忒 @詩 大雅 抑}: "o exemplo não está longe (�
 
 ## 褫
 c: {褫人衣以酤酒，孔丘不問酒之所由來而飲 @墨 非儒下}: numa crítica a 孔子: "(子路) tirou (褫) a roupa de alguém para comprar vinho, e 孔丘 bebeu sem perguntar de onde vinha o vinho".
+
+## 已
+a: {樂只君子，德音不已 @詩 小雅 南山有臺}: "alegre seja o senhor: a sua boa fama não cessa (不已)"; {已！汝惟小子 @書 康誥}: o rei a 康叔: "basta! (已) tu, que és jovem…" (已 como exclamação, no começo de uma fala).
+b: {已焉哉，天實為之，謂之何哉 @詩 國風 北門}: "acabou-se! (已焉哉) foi o céu que o fez; que se há de dizer?"; {三已之，無慍色 @論 公冶長}: 令尹子文 "três vezes foi afastado (已) do cargo, e não mostrou raiva".
+c: {不得已而之景丑氏宿焉 @孟 公孫丑下}: "sem poder evitar (不得已), foi dormir na casa de 景丑".
+
+## 欲
+a: {匪棘其欲，遹追來孝 @詩 大雅 文王有聲}: o rei Wen, ao construir 豐, "não apressou o seu desejo (欲): seguiu o dever para com os antepassados"; {王欲玉女，是用大諫 @詩 大雅 民勞}: "o rei quer (欲) fazer de ti um jade: por isso te advirto com força".
+b: {己所不欲，勿施於人 @論 顏淵}: "o que não queres (不欲) para ti, não o faças aos outros".
+c: {魚，我所欲也；熊掌，亦我所欲也 @孟 告子上}: "o peixe é o que desejo (所欲); a pata de urso também (亦) é o que desejo" (e, se não se pode ter os dois, fica-se com a pata de urso: assim, entre a vida e o dever, o dever).
+
+## 然
+a: {是究是圖，亶其然乎 @詩 小雅 常棣}: "examina, pondera: não é mesmo assim (然)?"; {天之方難，無然憲憲 @詩 大雅 板}: "o céu está mandando desgraças: não fiques assim (然) contente".
+b: {其然！豈其然乎 @論 憲問}: "é assim (然)! Mas será mesmo assim?".
+c: {若火之始然，泉之始達 @孟 公孫丑上}: "como o fogo que começa a arder (然), a fonte que começa a correr" (o sentido antigo, "queimar").
+
+## 茲
+a: {挹彼注茲，可以餴饎 @詩 大雅 泂酌}: "tira-se (a água) daquela (彼) poça e despeja-se nesta (茲): pode servir para cozinhar o arroz"; {念茲戎功 @詩 周頌 烈文}: "pensa neste (茲) grande feito".
+b: {文王既沒，文不在茲乎 @論 子罕}: "o rei Wen morreu: a cultura (文) não está aqui (茲)?"; {昔歲入陳，今茲入鄭 @左 宣公 12}: "no ano passado entramos em 陳, agora (今茲, este ano) em 鄭".
+
+## 故
+a: {昏姻之故，言就爾居 @詩 小雅 我行其野}: "por causa (之故) do casamento, vim morar contigo"; {憯不知其故 @詩 大雅 雲漢}: "e não sabemos a sua causa (故)" (da seca).
+b: {維子之故，使我不能餐兮 @詩 國風 狡童}: "por tua causa (之故), não consigo comer"; {溫故而知新 @論 爲政}: "rever o antigo (故) e conhecer o novo".
+
+## 曷
+a: {山川悠遠，曷其沒矣 @詩 小雅 漸漸之石}: "montes e rios, longe, longe: quando (曷) acabarão?"; {爾曷不惠王熙天之命 @書 多方}: "por que (曷) não seguis o rei, para fazer brilhar a ordem do céu?".
+b: {君子于役，不知其期。曷至哉 @詩 國風 君子于役}: "o meu senhor está no serviço, não sei quando volta: quando (曷) chegará?"; {道之云遠，曷云能來 @詩 國風 雄雉}: "o caminho é longo: quando (曷) poderá vir?".
+c: {時日曷喪？予及汝皆亡 @書 湯誓}: o povo de 夏 contra o rei 桀: "este sol, quando (曷) há de morrer? Nós morreremos contigo".
+
+## 使
+a: {天位殷適，使不挾四方 @詩 大雅 大明}: "o trono do céu era do herdeiro de 殷, mas (o céu) fez com que (使) não tivesse mais os quatro cantos".
+b: {維子之故，使我不能餐兮 @詩 國風 狡童}: "por tua causa, fazes com que (使) eu não consiga comer"; {使民以時 @論 學而}: "empregar (使) o povo no tempo certo (以時)".
+c: {使弈秋誨二人弈 @孟 告子上}: "se mandarem (使) 弈秋 ensinar o jogo de 弈 a dois alunos…".
+
+## 作
+a: {天作高山，大王荒之 @詩 周頌 天作}: "o céu fez (作) a alta montanha; o grande rei a desbravou"; {既伐于崇，作邑于豐 @詩 大雅 文王有聲}: "depois de atacar 崇, (o rei Wen) construiu (作) a cidade de 豐"; {之子于垣，百堵皆作 @詩 小雅 鴻鴈}: "esses homens erguem muros: cem paredes se levantam (作) juntas".
+b: {述而不作，信而好古 @論 述而}: "transmito e não crio (不作); confio no antigo e o amo".
+
+## 依
+a: {昔我往矣，楊柳依依 @詩 小雅 采薇}: "quando parti, os salgueiros pendiam (依依)" (encostados, balançando); {篤公劉，于京斯依 @詩 大雅 公劉}: "o firme 公劉 se estabeleceu (依) na capital"; {先知稼穡之艱難，乃逸，則知小人之依 @書 無逸}: "quem primeiro conhece o trabalho duro de plantar e colher, e só depois descansa, conhece aquilo em que a gente simples se apoia (依)".
+b: {我周之東遷，晉、鄭焉依 @左 隱公 6}: "quando o nosso Zhou mudou para o leste, foi em 晉 e 鄭 que se apoiou (依)" (o 疏 do 周易正義 cita estas palavras no [[Hex42L4]]); {依於仁，游於藝 @論 述而}: "apoiar-se (依) no 仁, passear nas artes".
+
+## 亦
+a: {日有食之，亦孔之醜 @詩 小雅 十月之交}: "o sol foi comido (eclipse): isso também (亦) é muito feio"; {人亦有言，靡哲不愚 @詩 大雅 抑}: "as pessoas também (亦) têm um ditado: não há sábio que não seja tolo (alguma vez)".
+b: {亦既見止，亦既覯止，我心則降 @詩 國風 草蟲}: "e (亦) quando já o vir, quando já o encontrar, o meu coração se acalmará"; {學而時習之，不亦說乎 @論 學而}: "aprender e praticar no tempo certo: não é (不亦) uma alegria?".
+
+## 意
+a: {終踰絕險，曾是不意 @詩 小雅 正月}: "no fim, passarás o desfiladeiro: não pensaste (不意) nisso?".
+b: {子絕四：毋意，毋必，毋固，毋我 @論 子罕}: "o Mestre estava livre de quatro coisas: não supunha (毋意), não tinha certezas fixas (毋必), não se agarrava, não tinha 'eu'".
+c: {欲正其心者，先誠其意 @禮 大學}: "quem quer endireitar o coração primeiro torna sincera a intenção (意)".
+
+## 時
+a: {京師之野，于時處處 @詩 大雅 公劉}: "no campo da capital, ali (于時, 'neste lugar') moraram" (時 = 是, "este"); {維師尚父，時維鷹揚 @詩 大雅 大明}: "o mestre 尚父, ele (時) era como uma águia que se eleva".
+b: {學而時習之 @論 學而}: "aprender e praticar no tempo certo (時)"; {使民以時 @論 學而}: "empregar o povo de acordo com as estações (以時)".
+c: {不違農時，穀不可勝食也 @孟 梁惠王上}: "não contrariar as estações da lavoura (農時): haverá mais grão do que se pode comer".
+
+## 雖
+a: {雖無好友，式燕且喜 @詩 小雅 車舝}: "ainda que (雖) não haja bons amigos, haverá banquete e alegria".
+b: {魴魚赬尾，王室如燬，雖則如燬，父母孔邇 @詩 國風 汝墳}: "o peixe tem a cauda vermelha; a casa do rei arde como fogo; ainda que (雖) arda como fogo, pai e mãe estão bem perto"; {言忠信，行篤敬，雖蠻貊之邦行矣 @論 衞靈公}: "palavras leais e fiéis, conduta firme e respeitosa: ainda que (雖) entre os bárbaros, assim se anda".
+
+## 吾
+* Não aparece nos textos de Zhou do Oeste que temos (o Shijing e o Shangshu).
+b: {吾十有五而志于學 @論 爲政}: "eu (吾), aos quinze anos, pus o coração no estudo"; {參乎！吾道一以貫之 @論 里仁}: "曾參! o meu (吾) caminho é atravessado por um só fio".
+c: {我知言，我善養吾浩然之氣 @孟 公孫丑上}: "eu (我) conheço as palavras; eu (我) cuido bem do meu (吾) sopro largo e imenso" (我 e 吾 na mesma frase, como no [[Hex61L2]]).
+
+## 與
+a: {將恐將懼，維予與女 @詩 小雅 谷風}: "no tempo do medo e do temor, éramos só eu e (與) tu".
+b: {死生契闊，與子成說。執子之手，與子偕老 @詩 國風 擊鼓}: "na morte e na vida, longe ou perto, fiz contigo (與子) o juramento: pegar a tua mão e envelhecer contigo (與子)"; {吾與點也 @論 先進}: "eu estou com (與) 點" (o Mestre concorda com o discípulo que só queria banhar-se no rio e voltar cantando).
+
+## 靡
+a: {靡不有初，鮮克有終 @詩 大雅 蕩}: "não há (靡) quem não tenha começo; poucos chegam ao fim"; {靡室靡家，玁狁之故 @詩 小雅 采薇}: "sem (靡) casa, sem família, por causa dos 玁狁".
+b: {彼黍離離，彼稷之苗。行邁靡靡，中心搖搖 @詩 國風 黍離}: "aquele milhete, em fileiras; aquele painço, em broto; ando devagar, devagar (靡靡), o coração balança".
+
+## 及
+a: {古公亶父，來朝走馬。率西水滸，至于岐下。爰及姜女 @詩 大雅 緜}: o antepassado 古公亶父 "veio de manhã a cavalo, pela margem do rio, do oeste, até o pé do 岐; e com ele (爰及) a senhora 姜"; {習習谷風，維風及雨 @詩 小雅 谷風}: "sopra o vento do vale: vento e (及) chuva".
+b: {及爾偕老，老使我怨 @詩 國風 氓}: "envelhecer junto contigo (及爾): a velhice me deu mágoa"; {過猶不及 @論 先進}: "passar do ponto (過) é como não chegar (不及)".
+
+## 必
+a: {維桑與梓，必恭敬止 @詩 小雅 小弁}: "a amoreira e a catalpa (que os pais plantaram), é preciso (必) respeitá-las".
+b: {取妻如之何？必告父母 @詩 國風 南山}: "como se toma uma esposa? É preciso (必) avisar o pai e a mãe"; {必也正名乎 @論 子路}: "o que é preciso (必) é corrigir os nomes!"; {子絕四：毋意，毋必，毋固，毋我 @論 子罕}: "o Mestre estava livre de quatro coisas: não supunha, não tinha certezas fixas (毋必), não se agarrava, não tinha 'eu'".
+
+## 彼
+a: {依彼平林，有集維鷮 @詩 小雅 車舝}: "naquela (彼) floresta da planície, pousam os faisões"; {挹彼注茲 @詩 大雅 泂酌}: "tira-se daquela (彼) poça e despeja-se nesta (茲)".
+b: {彼黍離離，彼稷之苗 @詩 國風 黍離}: "aquele (彼) milhete, em fileiras; aquele (彼) painço, em broto"; {問子西。曰：彼哉彼哉 @論 憲問}: perguntaram sobre 子西; o Mestre: "aquele! aquele!" (sem mais nada a dizer).
+
+## 謂
+a: {謂天蓋高，不敢不局。謂地蓋厚，不敢不蹐 @詩 小雅 正月}: "dizem (謂) que o céu é alto: não ouso não me curvar; dizem que a terra é grossa: não ouso não andar na ponta dos pés"; {帝謂文王 @詩 大雅 皇矣}: "o Senhor do alto disse (謂) ao rei Wen".
+b: {知我者，謂我心憂，不知我者，謂我何求 @詩 國風 黍離}: "os que me conhecem dizem (謂) que o meu coração está triste; os que não me conhecem dizem: 'o que ele procura?'"; {子謂韶：盡美矣，又盡善也 @論 八佾}: "o Mestre disse (謂) da música 韶: 'toda bela, e toda boa'".
+
+## 知
+a: {不識不知，順帝之則 @詩 大雅 皇矣}: "sem saber, sem conhecer (不知), segue a regra do Senhor do alto"; {爾罔不知 @書 多方}: "não há nada que vós não saibais (罔不知)".
+b: {知之爲知之，不知爲不知，是知也 @論 爲政}: "saber que se sabe o que se sabe, e que não se sabe o que não se sabe: isso é saber (知; ou 'sabedoria')"; {知者不惑，仁者不憂，勇者不懼 @論 子罕}: "o sábio (知者) não se confunde, o bom não se aflige, o corajoso não teme".
+
+## 惟
+a: {予永念曰：天惟喪殷 @書 大誥}: "eu sempre pensei: o céu (惟) destruiu 殷" (惟 só marca a frase, sem sentido próprio); {我惟時其教告之 @書 多方}: "eu (惟) vos ensinei e avisei".
+b: {惟仁者能好人，能惡人 @論 里仁}: "só (惟) o homem do 仁 sabe amar os outros e sabe detestá-los".
+
+## 再
+a: {我惟時其教告之，我惟時其戰要囚之，至于再，至于三 @書 多方}: "eu vos ensinei e avisei; eu vos combati e prendi; até a segunda (再) vez, até a terceira"; {王再拜，興 @書 顧命}: "o rei se inclinou duas vezes (再拜) e se levantou".
+b: {季文子三思而後行。子聞之曰：再，斯可矣 @論 公冶長}: "季文子 pensava três vezes antes de agir. O Mestre, ao saber: 'duas (再) bastam'"; {夫戰，勇氣也，一鼓作氣，再而衰，三而竭 @左 莊公 10}: "a batalha é coragem: ao primeiro tambor, o ânimo se levanta; ao segundo (再), cai; ao terceiro, acaba".
+
+## 戰
+a: {戰戰兢兢，如履薄冰 @詩 小雅 小宛}: "tremendo (戰戰), com cuidado, como quem pisa em gelo fino" (戰 como "tremer").
+b: {三十九年，戰于千畝，王師敗績于姜氏之戎 @國 周語上}: "no ano 39 (do rei 宣), combateram (戰) em 千畝: o exército do rei foi derrotado pelos 戎 de 姜"; {夫戰，勇氣也 @左 莊公 10}: "a batalha (戰) é coragem".
+
+## 驚
+a: {徐方繹騷，震驚徐方。如雷如霆，徐方震驚 @詩 大雅 常武}: "a terra de 徐 se agita; (o rei) sacode e assusta (震驚) a terra de 徐; como o trovão, como o raio, 徐 se sacode e se assusta (震驚)" (o mesmo 震驚 do [[Hex51]]); {蕭蕭馬鳴，悠悠斾旌。徒御不驚 @詩 小雅 車攻}: "os cavalos relincham, as bandeiras ondulam; os homens a pé e os cocheiros não se espantam (不驚)".
+b: {金奏作於下。驚而走出 @左 成公 12}: "os sinos tocaram embaixo (da sala): (郤至) assustou-se (驚) e saiu correndo".
