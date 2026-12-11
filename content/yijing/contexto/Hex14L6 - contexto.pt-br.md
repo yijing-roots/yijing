@@ -19,5 +19,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繫辭** ([[Mawangdui Xici]], col. 25下-26上; [[Jicheng III]] p.75 do PDF): 右 "é ajudar": o céu ajuda quem obedece, as pessoas ajudam quem é de confiança.
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 右，助也, "ajudar", com as palavras do 繫辭 (ver acima).
-* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): é a única linha sobre uma linha branda; pisa a 5, que é a confiança; na abundância, as coisas não lhe pesam no coração: "estima os sábios". Três virtudes, como diz o 繫辭.
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 右，助也。……天之所助者順，人之所助者信。履信思順，又以尚賢，故「自天右之，吉無不利」。 — "ajudar", com as palavras do 繫辭 (ver acima).
+* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): 餘爻皆乘剛，而巳獨乘柔順也。五為信德，而巳履焉，履信之謂也。……居豐有之世，而不以物累其心，高尚其志，尚賢者也。爻有三德，盡夫助道，故《系辭》具焉。 — é a única linha sobre uma linha branda; pisa a 5, que é a confiança; na abundância, as coisas não lhe pesam no coração: "estima os sábios". Três virtudes, como diz o 繫辭.

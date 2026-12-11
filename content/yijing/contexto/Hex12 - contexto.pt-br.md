@@ -10,5 +10,5 @@ title: Hex12 - contexto
 * **大往小來**: o contrário do 小往大來 de [[Hex11 - contexto]].
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 否 é 閉, 塞, "fechado, tapado".
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): o yin consome o 乾: é o súdito que mata o soberano, o filho que mata o pai: por isso 匪人; céu e terra não se unem, e as coisas não passam.
+* [[Jingdian Shiwen]]: 否〈備鄙反卦内同閉也塞也乾宫三世卦〉 — 否 é 閉, 塞, "fechado, tapado".
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 陰消乾，又反泰也。謂三。比坤滅乾，以臣弒其君子弒其父，故曰「匪人」。……則是天地不交而萬物不通 — o yin consome o 乾: é o súdito que mata o soberano, o filho que mata o pai: por isso 匪人; céu e terra não se unem, e as coisas não passam.
