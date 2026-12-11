@@ -3347,3 +3347,31 @@ b: {魴魚赬尾，王室如燬，雖則如燬，父母孔邇 @詩 國風 汝墳
 * Não aparece nos textos de Zhou do Oeste que temos (o Shijing e o Shangshu).
 b: {吾十有五而志于學 @論 爲政}: "eu (吾), aos quinze anos, pus o coração no estudo"; {參乎！吾道一以貫之 @論 里仁}: "曾參! o meu (吾) caminho é atravessado por um só fio".
 c: {我知言，我善養吾浩然之氣 @孟 公孫丑上}: "eu (我) conheço as palavras; eu (我) cuido bem do meu (吾) sopro largo e imenso" (我 e 吾 na mesma frase, como no [[Hex61L2]]).
+
+## 與
+a: {將恐將懼，維予與女 @詩 小雅 谷風}: "no tempo do medo e do temor, éramos só eu e (與) tu".
+b: {死生契闊，與子成說。執子之手，與子偕老 @詩 國風 擊鼓}: "na morte e na vida, longe ou perto, fiz contigo (與子) o juramento: pegar a tua mão e envelhecer contigo (與子)"; {吾與點也 @論 先進}: "eu estou com (與) 點" (o Mestre concorda com o discípulo que só queria banhar-se no rio e voltar cantando).
+
+## 靡
+a: {靡不有初，鮮克有終 @詩 大雅 蕩}: "não há (靡) quem não tenha começo; poucos chegam ao fim"; {靡室靡家，玁狁之故 @詩 小雅 采薇}: "sem (靡) casa, sem família, por causa dos 玁狁".
+b: {彼黍離離，彼稷之苗。行邁靡靡，中心搖搖 @詩 國風 黍離}: "aquele milhete, em fileiras; aquele painço, em broto; ando devagar, devagar (靡靡), o coração balança".
+
+## 及
+a: {古公亶父，來朝走馬。率西水滸，至于岐下。爰及姜女 @詩 大雅 緜}: o antepassado 古公亶父 "veio de manhã a cavalo, pela margem do rio, do oeste, até o pé do 岐; e com ele (爰及) a senhora 姜"; {習習谷風，維風及雨 @詩 小雅 谷風}: "sopra o vento do vale: vento e (及) chuva".
+b: {及爾偕老，老使我怨 @詩 國風 氓}: "envelhecer junto contigo (及爾): a velhice me deu mágoa"; {過猶不及 @論 先進}: "passar do ponto (過) é como não chegar (不及)".
+
+## 必
+a: {維桑與梓，必恭敬止 @詩 小雅 小弁}: "a amoreira e a catalpa (que os pais plantaram), é preciso (必) respeitá-las".
+b: {取妻如之何？必告父母 @詩 國風 南山}: "como se toma uma esposa? É preciso (必) avisar o pai e a mãe"; {必也正名乎 @論 子路}: "o que é preciso (必) é corrigir os nomes!"; {子絕四：毋意，毋必，毋固，毋我 @論 子罕}: "o Mestre estava livre de quatro coisas: não supunha, não tinha certezas fixas (毋必), não se agarrava, não tinha 'eu'".
+
+## 彼
+a: {依彼平林，有集維鷮 @詩 小雅 車舝}: "naquela (彼) floresta da planície, pousam os faisões"; {挹彼注茲 @詩 大雅 泂酌}: "tira-se daquela (彼) poça e despeja-se nesta (茲)".
+b: {彼黍離離，彼稷之苗 @詩 國風 黍離}: "aquele (彼) milhete, em fileiras; aquele (彼) painço, em broto"; {問子西。曰：彼哉彼哉 @論 憲問}: perguntaram sobre 子西; o Mestre: "aquele! aquele!" (sem mais nada a dizer).
+
+## 謂
+a: {謂天蓋高，不敢不局。謂地蓋厚，不敢不蹐 @詩 小雅 正月}: "dizem (謂) que o céu é alto: não ouso não me curvar; dizem que a terra é grossa: não ouso não andar na ponta dos pés"; {帝謂文王 @詩 大雅 皇矣}: "o Senhor do alto disse (謂) ao rei Wen".
+b: {知我者，謂我心憂，不知我者，謂我何求 @詩 國風 黍離}: "os que me conhecem dizem (謂) que o meu coração está triste; os que não me conhecem dizem: 'o que ele procura?'"; {子謂韶：盡美矣，又盡善也 @論 八佾}: "o Mestre disse (謂) da música 韶: 'toda bela, e toda boa'".
+
+## 知
+a: {不識不知，順帝之則 @詩 大雅 皇矣}: "sem saber, sem conhecer (不知), segue a regra do Senhor do alto"; {爾罔不知 @書 多方}: "não há nada que vós não saibais (罔不知)".
+b: {知之爲知之，不知爲不知，是知也 @論 爲政}: "saber que se sabe o que se sabe, e que não se sabe o que não se sabe: isso é saber (知; ou 'sabedoria')"; {知者不惑，仁者不憂，勇者不懼 @論 子罕}: "o sábio (知者) não se confunde, o bom não se aflige, o corajoso não teme".
