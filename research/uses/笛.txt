@@ -1,0 +1,4 @@
+===== 笛  a:0  b:0  c:1  d:0  x:2
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [笛] x1
+     周禮? 春官宗伯 #0: 笛  ‖ 笙師：掌教吹竽、笙、塤、龠、簫、篪、笛、管，舂牘、應、雅，以教祴樂。

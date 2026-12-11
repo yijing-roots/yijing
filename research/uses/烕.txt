@@ -1,0 +1,7 @@
+===== 烕  a:1  b:0  c:1  d:0  x:0
+-- a Zhou do Oeste (c. 1046-771 AEC): 1 occurrences, 1 clusters
+  [姒烕] x1
+     詩經? 小雅 正月 #0: 褒姒烕之  ‖ 赫赫宗周，褒姒烕之。
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [烕] x1
+     尚書? 甘誓 #0: 烕  ‖ 有扈氏威〈烕—蔑〉侮五行，怠弃三正，天用剿絕其命。
