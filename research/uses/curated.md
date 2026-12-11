@@ -3799,3 +3799,28 @@ b: {邦有道，不廢；邦無道，免於刑戮 @論 公冶長}: sobre 南容:
 
 ## 疥
 b: {齊侯疥，遂痁 @左 昭公 20}: "o senhor de 齊 teve sarna (疥), e depois febre"; {夫齊、魯譬諸疾，疥癬也 @國 吳語}: "齊 e 魯, comparados a doenças, são a sarna (疥癬)" (um mal pequeno, de pele).
+
+## 尊
+b: {尊貴、明賢、庸勳、長老、愛親、禮新、親舊 @國 周語中}: "honrar (尊) os nobres, distinguir os sábios, empregar os de mérito, respeitar os velhos, amar os parentes, tratar com ritos os novos, aproximar os antigos".
+
+## 簠
+b: {潔其酒醴，品其百籩，修其簠簋，奉其犧象 @國 周語中}: sobre o banquete do rei: "limpar o vinho, ordenar os cem pratos de bambu, preparar os vasos de cereais (簠簋), oferecer os vasos em forma de boi e de elefante".
+
+## 皆
+a: {百堵皆興，鼛鼓弗勝 @詩 大雅 緜}: "cem muros se erguem todos (皆) juntos, e o tambor grande não dá conta (de marcar o ritmo)"; {為酒為醴，烝畀祖妣，以洽百禮，降福孔皆 @詩 周頌 豐年}: "fazemos vinho e licor doce, oferecemos aos antepassados, completamos os cem ritos: as bênçãos descem sobre todos (孔皆)".
+
+## 徙
+b: {使公孫登徙大龜 @左 昭公 18}: no incêndio da capital de 鄭: "mandou 公孫登 levar para outro lugar (徙) a grande tartaruga (do oráculo)"; {使祝史徙主祐於周廟 @左 昭公 18}: "mandou os sacerdotes levar (徙) as tábuas dos antepassados para o templo de 周".
+
+## 差
+a: {吉日庚午，既差我馬 @詩 小雅 吉日}: "no dia bom, 庚午, já escolhemos (差) os nossos cavalos".
+b: {參差荇菜，左右流之 @詩 國風 關雎}: "a erva-d'água 荇, desigual (參差), que se colhe à direita e à esquerda".
+
+## 閒
+b: {子之還兮，遭我乎峱之閒兮 @詩 國風 還}: "como és ágil! Encontraste-me entre (閒) os montes 峱"; {使立於高國之閒 @左 成公 16}: "fez com que se pusesse entre (閒) 高 e 國" (os dois ministros).
+
+## 忌
+a: {眇眇予末小子，其能而亂四方，以敬忌天威 @書 顧命}: o novo rei: "eu, pequeno e último dos filhos, como poderei governar as quatro direções, respeitando e temendo (敬忌) a majestade do Céu?"; {匪言不能，胡斯畏忌 @詩 大雅 桑柔}: "não é que eu não saiba falar: por que este temor (畏忌)?".
+
+## 斛
+c: {爲之斗斛以量之，則并與斗斛而竊之 @莊 胠篋}: "fazem-se medidas (斗斛) para medir, e então roubam-se as medidas junto (com o grão)".
