@@ -20,12 +20,12 @@ zhouyi: # judgement
   sources:
     re: |
       革：巳日乃孚，元亨利貞，悔亡。
-    mw: �茞日乃復元亨利貞[[悔-mw]]亡乚
+    mw: �茝日乃復元亨利貞[[悔-mw]]亡乚
     sh: 革[[sh-outer-black]]攺日卤孚元羕貞[[𥝢-sh]]貞[[呣-sh]]亡
 variants:
   - s: mw-zh
     r: "巳日"
-    v: "茞日"
+    v: "茝日"
     p: "[[Wang Huaping 2020]] p.342"
 tuanzhuan: # commentary
   sources:

@@ -2704,3 +2704,91 @@ c: {舜使益掌火；益烈山澤而焚之，禽獸逃匿 @孟 滕文公上}: "
 
 ## 折
 b: {將仲子兮，無踰我里，無折我樹杞 @詩 國風 將仲子}: a moça pede ao namorado: "não pule o muro da minha aldeia, não quebre (折) as árvores 杞 que plantei"; {折柳樊圃 @詩 國風 東方未明}: "quebrar (折) ramos de salgueiro para cercar a horta".
+
+## 滅
+a: {燎之方揚，寧或滅之。赫赫宗周，褒姒烕之 @詩 小雅 正月}: "a queimada está no auge: quem poderia apagá-la (滅)? A gloriosa Zhou, 褒姒 a extinguiu (烕)": o fogo que se apaga e a dinastia que acaba, com 滅 e 烕 lado a lado (褒姒 era a rainha do rei 幽, o último de Zhou do Oeste).
+b: {若火之燎于原，不可嚮邇，其猶可撲滅 @書 盤庚上}: "como o fogo que queima a planície: não se pode chegar perto; e ainda assim pode ser batido até apagar (撲滅)?"; {楚人滅弦 @左 僖公 5}: "a gente de Chu acabou com (滅) o estado de 弦" (o uso mais comum nas crônicas: pôr fim a um estado).
+c: {无以人滅天 @莊 秋水}: "não apagues (滅) o que é do céu com o que é do homem".
+
+## 羸
+b: {天方授楚，楚之羸，其誘我也 @左 桓公 6}: "o céu está favorecendo Chu; a fraqueza (羸) que Chu mostra é para nos atrair" (um exército que finge estar fraco); {民之羸餒，日已甚矣 @國 楚語下}: "a magreza (羸) e a fome do povo pioram a cada dia".
+c: {兇年饑歲，子之民老羸轉於溝壑 @孟 公孫丑下}: "nos anos maus, de fome, os velhos e os fracos (老羸) do teu povo rolam para as valas".
+d: {夫載重而馬羸，雖造父不能以致遠 @淮 主術訓}: "se a carga é pesada e o cavalo é magro (羸), nem 造父 (o grande cocheiro) consegue ir longe".
+
+## 假
+a: {假哉天命，有商孫子 @詩 大雅 文王}: "grande (假) é o mandato do céu: (a ele se submetem até) os filhos e netos de Shang" (假, "grande", como lê 陸績 no [[Hex37L5]]).
+b: {來假來饗，降福無疆 @詩 商頌 烈祖}: os antepassados "vêm (假) e aceitam o banquete, e descem bênçãos sem fim" (假 "vir", como no 王假有廟 do [[Hex45]]); {晉侯將伐曹，假道于衛 @左 僖公 28}: "o senhor de 晉 ia atacar 曹 e pediu passagem emprestada (假道) a 衛".
+c: {久假而不歸，惡知其非有也 @孟 盡心上}: "quem toma emprestado (假) por muito tempo e não devolve, como saber que não é dono?".
+
+## 建
+a: {設此旐矣，建彼旄矣 @詩 小雅 出車}: "armamos este estandarte, erguemos (建) aquele de cauda de iaque"; {乃命建侯樹屏，在我後之人 @書 康王之誥}: "ordenou então que se estabelecessem senhores (建侯) e se plantassem biombos (樹屏) para nós, os que vêm depois" (os senhores como proteção do rei: o 建侯 do Zhouyi).
+b: {筮告我曰：『利建侯』，得國之務也 @國 晉語四}: "a milfolhas me disse: 'é proveitoso estabelecer senhores (利建侯)': é a tarefa de quem ganha um país" (uma consulta que cita o Zhouyi).
+c: {建邦國，先告後土 @周禮 春官宗伯}: "para fundar (建) um estado, primeiro se avisa a Terra (後土)".
+
+## 戎
+a: {脩爾車馬，弓矢戎兵 @詩 大雅 抑}: "prepara os teus carros e cavalos, os arcos, as flechas e as armas (戎兵)"; {赫赫南仲，薄伐西戎 @詩 小雅 出車}: "o glorioso 南仲 foi combater os 戎 do oeste" (戎, o nome de povos vizinhos).
+b: {國之大事，在祀與戎 @左 成公 13}: "os grandes assuntos do estado são os sacrifícios e a guerra (戎)".
+
+## 拂
+a: {是伐是肆，是絕是忽，四方以無拂 @詩 大雅 皇矣}: "atacou-os, destruiu-os, cortou-os, aniquilou-os: nas quatro direções ninguém mais se opôs (無拂)".
+b: {吾將許越成，而無拂吾慮 @國 吳語}: o rei de 吳: "vou aceitar a paz com 越; não contrariem (拂) o meu plano".
+c: {入則無法家拂士、出則無敵國外患者，國恒亡 @孟 告子下}: "um país sem, dentro, famílias de leis e conselheiros que corrigem (拂士), e sem, fora, estados inimigos, sempre se perde" (拂 = 弼, "endireitar, corrigir", como no 子夏傳); {行拂亂其所為 @孟 告子下}: o céu, antes de dar uma grande tarefa a alguém, "contraria e desarruma (拂亂) tudo o que ele faz".
+
+## 勝
+a: {既克有定，靡人弗勝 @詩 小雅 正月}: "quando (o céu) decide, não há ninguém que ele não vença (勝)".
+b: {聞牛談有力，請與之戲，弗勝 @國 晉語九}: 少室周 "ouviu que 牛談 era forte, pediu para lutar com ele por brincadeira, e não conseguiu vencê-lo (弗勝)".
+c: {數罟不入洿池，魚鼈不可勝食也 @孟 梁惠王上}: "se as redes de malha fina não entram nos lagos, os peixes e as tartarugas serão tantos que não se conseguirá (不可勝) comê-los todos" (勝 "dar conta de", como no 莫之勝說 do [[Hex33L2]]).
+
+## 徐
+a: {率彼淮浦，省此徐土 @詩 大雅 常武}: "seguem a margem do rio 淮 e inspecionam a terra de 徐" (徐, o nome de um povo e de uma terra no leste).
+c: {徐行後長者，謂之弟；疾行先長者，謂之不弟 @孟 告子下}: "andar devagar (徐行), atrás dos mais velhos, é ser um bom irmão mais novo; andar depressa, à frente deles, é não ser"; {斲輪，徐則甘而不固，疾則苦而不入 @莊 天道}: o fazedor de rodas: "ao talhar a roda, se vou devagar (徐), a peça fica frouxa e não firma; se vou depressa, fica dura e não entra".
+
+## 改
+a: {皇天上帝，改厥元子兹大國殷之命 @書 召誥}: "o augusto Céu, o Senhor do alto, mudou (改) o mandato do seu filho mais velho, este grande país de Yin" (改…命, como o 改命 do [[Hex49L4]]); {其容不改，出言有章 @詩 小雅 都人士}: "a sua aparência não muda (不改); o que fala tem ordem".
+b: {人誰無過，過而能改，善莫大焉 @左 宣公 2}: "quem não erra? errar e saber mudar (改): não há bem maior"; {過則勿憚改 @論 學而}: "se errares, não tenhas medo de mudar (改)".
+
+## 潛
+a: {魚潛在淵，或在于渚 @詩 小雅 鶴鳴}: "o peixe mergulha (潛) no poço fundo (淵), ou está na ilhota" (潛 e 淵 juntos, como no [[Hex01L1]] e no [[Hex01L4]]); {潛雖伏矣，亦孔之炤 @詩 小雅 正月}: "mesmo mergulhado (潛) e escondido, ainda se vê muito bem" (o peixe no tanque).
+b: {訓卒利兵，秣馬蓐食，潛師夜起 @左 文公 7}: "treinaram os soldados, afiaram as armas, alimentaram os cavalos, comeram na esteira, e a tropa saiu de noite, escondida (潛)".
+
+## 躍
+a: {鳶飛戾天，魚躍于淵 @詩 大雅 旱麓}: "o milhafre voa até o céu, o peixe salta (躍) no poço fundo (淵)"; {躍躍毚兔，遇犬獲之 @詩 小雅 巧言}: "a lebre esperta salta, salta (躍躍): encontra o cão e é pega".
+b: {擊鼓其鏜，踴躍用兵 @詩 國風 擊鼓}: "batem os tambores, tang; pulam e saltam (踴躍) com as armas".
+
+## 亢
+b: {背惠食言，以亢其讎 @左 僖公 28}: "virar as costas a um favor, comer a palavra, para se erguer contra (亢) o seu inimigo".
+c: {仲夏之月：日在東井，昏亢中 @呂 卷五}: "no mês do meio do verão, o sol está em 東井, e ao anoitecer (a mansão) 亢 está no meio do céu" (亢, a constelação do [[Erya]]).
+
+## 括
+a: {匪飢匪渴，德音來括 @詩 小雅 車舝}: "não é fome, não é sede: a boa fama vem nos unir (括)" (括 "juntar, reunir").
+c: {故《易》曰：「括囊，無咎無譽。」腐儒之謂也 @荀 非相篇}: "por isso o Yi diz: 'amarrar o saco, sem culpa e sem louvor': fala do letrado estragado" (que não fala; a frase do [[Hex02L4]]).
+
+## 裳
+a: {載衣之裳，載弄之璋 @詩 小雅 斯干}: "(nascendo um menino) vestem-no com a saia (裳), dão-lhe para brincar um 璋 (uma placa de jade)"; {王麻冕黼裳，由賓階隮 @書 顧命}: "o rei, com o chapéu de cânhamo e a saia bordada (黼裳), subiu pela escada dos hóspedes".
+b: {淇水湯湯，漸車帷裳 @詩 國風 氓}: "o rio 淇 corre largo e molha as cortinas (帷裳) do carro"; {子有衣裳，弗曳弗婁 @詩 國風 山有樞}: "tens roupa de cima e de baixo (衣裳), e não as vestes nem as arrastas".
+
+## 桓
+a: {桓桓武王，保有厥士 @詩 周頌 桓}: "imponente (桓桓), o rei 武 guardou os seus homens".
+b: {季桓子穿井，獲如土缶，其中有羊焉 @國 魯語下}: "季桓子 cavou um poço e achou uma coisa como um jarro de barro, e dentro havia um carneiro" (桓, aqui, parte de um nome; o mais comum nos textos: 桓公, 桓子).
+
+## 漣
+b: {坎坎伐檀兮，寘之河之干兮，河水清且漣猗 @詩 國風 伐檀}: "tóc, tóc (坎坎), cortam o sândalo, deixam-no na margem; a água do rio é clara, com ondinhas (漣)"; {不見復關，泣涕漣漣 @詩 國風 氓}: "não vejo 復關 (o lugar do amado), e choro, as lágrimas correndo (漣漣)" (no mesmo poema: 爾卜爾筮，體無咎言, "consultaste a carapaça e a milfolhas, e a figura não disse culpa").
+
+## 逋
+a: {予得吉卜，以惟以爾庶邦于伐殷逋播臣 @書 大誥}: "tive uma consulta favorável; com vocês, os muitos estados, vou atacar os servos fugidos e dispersos (逋播) de Yin".
+b: {馬牛其風，臣妾逋逃，勿敢越逐 @書 費誓}: "se os cavalos e os bois se soltarem, se os servos e as servas fugirem (逋逃), não ousem sair do lugar para persegui-los" (e quem os devolver será premiado); {姪其從姑，六年其逋，逃歸其國，而棄其家 @左 僖公 15}: numa consulta: "o sobrinho seguirá a tia; em seis anos fugirá (逋), voltará escondido ao seu país e abandonará a sua casa".
+
+## 鞶
+b: {藻、率、鞞、鞛，鞶、厲、游、纓，昭其數也 @左 桓公 2}: "os panos dos jades, as faixas, as bainhas, os enfeites das bainhas, os cintos largos (鞶), as pontas pendentes, as franjas, as fitas: mostram a posição de cada um".
+c: {男鞶革，女鞶絲 @禮記 內則}: "o menino (leva) um 鞶 de couro, a menina um 鞶 de seda" (a bolsinha pendurada no cinto); {庶母及門內，施鞶 @儀禮 士昬禮}: no casamento, "a segunda mãe (a acompanha) até dentro do portão e lhe põe o 鞶", dizendo: "sê respeitosa…".
+
+## 窒
+b: {穹窒熏鼠，塞向墐戶 @詩 國風 七月}: no fim do outono, "tapam todos os buracos (穹窒) e defumam os ratos, fecham a janela do norte e barram a porta com barro".
+c: {外空井盡窒之，無可得汲也 @墨 號令}: na defesa de uma cidade, "os poços vazios de fora, tapem (窒) todos, para que não se possa tirar água".
+
+## 臧
+a: {我田既臧，農夫之慶 @詩 小雅 甫田}: "os meus campos já estão bons (臧): é a alegria dos lavradores"; {於乎小子，未知臧否 @詩 大雅 抑}: "ai, menino, ainda não sabes o bom e o mau (臧否)" (臧 e 否 juntos, como no [[Hex07L1]]); {此日而食，于何不臧 @詩 小雅 十月之交}: "neste dia o sol foi comido (um eclipse): que coisa não é boa (不臧)?".
+
+## 律
+a: {南山律律，飄風弗弗 @詩 小雅 蓼莪}: "o monte do sul, alto e escarpado (律律); o vento forte sopra e sopra".
+b: {聲以和樂，律以平聲 @國 周語下}: "o som faz a música harmoniosa; os tubos (律) acertam o som"; {周易有之，在師之臨曰：『師出以律，否臧凶。』 @左 宣公 12}: uma consulta que cita o [[Hex07L1]] (veja No Zhouyi).

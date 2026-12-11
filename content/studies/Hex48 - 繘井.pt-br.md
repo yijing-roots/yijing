@@ -9,7 +9,7 @@ O julgamento do [[Hex48]] é escrito de jeitos bem diferentes no texto recebido,
 ### As grafias
 * Texto recebido: 井：改邑不改井，无喪无得，往來井井。汔至亦未繘井，羸其瓶，凶。
 * 井 ("poço"): Xangai escreve sempre 汬 (o poço com 水, "água"), Mawangdui e o 衷 escrevem 丼 (o poço com um ponto no meio).
-* 改 ("mudar"): Xangai tem 攺, Mawangdui tem 茞. O [[Wang Huaping 2020]] diz que a pedra de [[Xiping]] também tem 攺. Para ele, 攺 é a forma antiga de 改 (a forma mudou depois), e o caractere de Mawangdui tem, talvez, 巳 como som, que soa como 攺.
+* 改 ("mudar"): Xangai tem 攺, Mawangdui tem 茝. O [[Wang Huaping 2020]] diz que a pedra de [[Xiping]] também tem 攺. Para ele, 攺 é a forma antiga de 改 (a forma mudou depois), e o caractere de Mawangdui tem, talvez, 巳 como som, que soa como 攺.
     * **A conferir:** a nossa transcrição da pedra (`xp`, feita a partir da impressão do [[Ma Heng Jicun]]) tem 改. Na impressão, o lado esquerdo parece 己 (改), mas o tamanho não deixa decidir entre 己 e 巳; falta olhar o decalque da pedra.
 * 喪 ("perder"): Mawangdui tem 亡.
 * 汔 ("quase"): Xangai tem 气, Mawangdui tem 歖; os dois se leem 汔.

@@ -10,7 +10,7 @@ zhouyi: # judgement
     fu: ・初九屢校威…毄囚者桎梏吉不兇
     mw: 初九句…止无咎乚
     sh: …
-    xp: 初九屨校威止无咎
+    xp: 初九屨校烕止无咎
 variants:
   - s: mw-zh
     r: "屨"
