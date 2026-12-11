@@ -2532,3 +2532,17 @@ c: {久假而不歸，惡知其非有也 @孟 盡心上}: "quem toma emprestado 
 a: {設此旐矣，建彼旄矣 @詩 小雅 出車}: "armamos este estandarte, erguemos (建) aquele de cauda de iaque"; {乃命建侯樹屏，在我後之人 @書 康王之誥}: "ordenou então que se estabelecessem senhores (建侯) e se plantassem biombos (樹屏) para nós, os que vêm depois" (os senhores como proteção do rei: o 建侯 do Zhouyi).
 b: {筮告我曰：『利建侯』，得國之務也 @國 晉語四}: "a milfolhas me disse: 'é proveitoso estabelecer senhores (利建侯)': é a tarefa de quem ganha um país" (uma consulta que cita o Zhouyi).
 c: {建邦國，先告後土 @周禮 春官宗伯}: "para fundar (建) um estado, primeiro se avisa a Terra (後土)".
+
+## 戎
+a: {脩爾車馬，弓矢戎兵 @詩 大雅 抑}: "prepara os teus carros e cavalos, os arcos, as flechas e as armas (戎兵)"; {赫赫南仲，薄伐西戎 @詩 小雅 出車}: "o glorioso 南仲 foi combater os 戎 do oeste" (戎, o nome de povos vizinhos).
+b: {國之大事，在祀與戎 @左 成公 13}: "os grandes assuntos do estado são os sacrifícios e a guerra (戎)".
+
+## 拂
+a: {是伐是肆，是絕是忽，四方以無拂 @詩 大雅 皇矣}: "atacou-os, destruiu-os, cortou-os, aniquilou-os: nas quatro direções ninguém mais se opôs (無拂)".
+b: {吾將許越成，而無拂吾慮 @國 吳語}: o rei de 吳: "vou aceitar a paz com 越; não contrariem (拂) o meu plano".
+c: {入則無法家拂士、出則無敵國外患者，國恒亡 @孟 告子下}: "um país sem, dentro, famílias de leis e conselheiros que corrigem (拂士), e sem, fora, estados inimigos, sempre se perde" (拂 = 弼, "endireitar, corrigir", como no 子夏傳); {行拂亂其所為 @孟 告子下}: o céu, antes de dar uma grande tarefa a alguém, "contraria e desarruma (拂亂) tudo o que ele faz".
+
+## 勝
+a: {既克有定，靡人弗勝 @詩 小雅 正月}: "quando (o céu) decide, não há ninguém que ele não vença (勝)".
+b: {聞牛談有力，請與之戲，弗勝 @國 晉語九}: 少室周 "ouviu que 牛談 era forte, pediu para lutar com ele por brincadeira, e não conseguiu vencê-lo (弗勝)".
+c: {數罟不入洿池，魚鼈不可勝食也 @孟 梁惠王上}: "se as redes de malha fina não entram nos lagos, os peixes e as tartarugas serão tantos que não se conseguirá (不可勝) comê-los todos" (勝 "dar conta de", como no 莫之勝說 do [[Hex33L2]]).

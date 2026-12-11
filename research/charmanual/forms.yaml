@@ -546,3 +546,6 @@
 羸: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['107_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
 假: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {叚: {jiaguwen: [], jinwen: [0, 2, 7], chuwenzi: [], qinwenzi: [0]}}, zt: {qinjian: [['243_4_0', '龍崗, c. 210 AEC']]}}
 建: {jiaguwen: [0], jinwen: [1, 3, 7], chuwenzi: [0, 3], qinwenzi: [0], zt: {jiaguwen: [['134_0_0', 'grupo 黃, reinados de 帝乙 e 帝辛, c. 1100-1046 AEC']], jinwen: [['218_1_0', 商]], chujian: [['187_6_0', '曾侯乙墓, túmulo de c. 433 AEC']]}}
+戎: {jiaguwen: [0, 1], jinwen: [1, 2, 4], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['738_4_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['1051_0_0', '郭店, túmulo de c. 300 AEC']]}}
+拂: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], comp: {弗: {jiaguwen: [0, 11, 17], jinwen: [0, 2], chuwenzi: [0], qinwenzi: [0]}}, zt: {chuanchao: [['1218_4_0', '集篆古文韻海, dinastia Song']]}}
+勝: {jiaguwen: [], jinwen: [0], chuwenzi: [0, 8], qinwenzi: [0], zt: {qinjian: [['388_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
