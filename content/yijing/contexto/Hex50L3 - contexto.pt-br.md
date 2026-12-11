@@ -16,6 +16,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 亓行塞 mostra "o caminho (道) que não alcança".
 
 ## Comentários antigos
-* **鄭玄** (via [[Jingdian Shiwen]]): 雉膏食之美者, "a gordura de faisão é a comida mais saborosa".
-* **虞翻** (via [[Zhouyi Jijie]], 卷10): o 坎 é a orelha, o 離 o faisão, o 坎 a gordura; o 坤 é "o quadrado", o 坎 a chuva.
-* **王弼** ([[Zhouyi Zhengyi]]): o 鼎 "fica vazio no meio para receber"; a orelha deve ficar vazia para a barra (鉉) passar, e está cheia: não anda; a chuva é "o yin e o yang em harmonia".
+* **鄭玄** (via [[Jingdian Shiwen]]): 雉膏〈如字鄭云雉膏食之美者〉 — "a gordura de faisão é a comida mais saborosa".
+* **虞翻** (via [[Zhouyi Jijie]], 卷10): 動成兩坎，坎為耳……離為雉，坎為膏。……坤為方，坎為雨，故曰「方雨」。 — o 坎 é a orelha, o 離 o faisão, o 坎 a gordura; o 坤 é "o quadrado", o 坎 a chuva.
+* **王弼** ([[Zhouyi Zhengyi]]): 「鼎」之為義，虛中以待物者也。……耳宜空以待鉉，而反全其實塞，故曰「鼎耳革，其行塞」……雨者，陰陽交和，不偏亢者也 — o 鼎 "fica vazio no meio para receber"; a orelha deve ficar vazia para a barra (鉉) passar, e está cheia: não anda; a chuva é "o yin e o yang em harmonia".
