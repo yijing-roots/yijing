@@ -3481,3 +3481,29 @@ b: {不虧不崩，不震不騰 @詩 魯頌 閟宮}: votos ao senhor de 魯: "(c
 
 ## 覆
 a: {顛覆厥德，荒湛于酒 @詩 大雅 抑}: "derruba (顛覆) a sua virtude e se afoga no vinho"; {豈不懷歸？畏此反覆 @詩 小雅 小明}: "como não querer voltar? mas temo as reviravoltas (反覆)".
+
+## 形
+b: {人自生之，天地形之，聖人因而成之 @國 越語下}: "o homem faz (as coisas) nascer, o céu e a terra lhes dão forma (形), e o sábio, seguindo-as, as completa".
+
+## 里
+a: {維此聖人，瞻言百里 @詩 大雅 桑柔}: "este sábio vê a cem 里"; {我服既成，于三十里 @詩 小雅 六月}: na expedição: "as nossas vestes de guerra já estão prontas; (marchamos) trinta 里 (por dia)".
+
+## 億
+a: {豐年多黍多稌，亦有高廩，萬億及秭 @詩 周頌 豐年}: "ano farto, muito milho e muito arroz; e há celeiros altos: dez mil, cem mil (億), até milhões (de medidas)"; {商之孫子，其麗不億 @詩 大雅 文王}: "os descendentes de Shang eram tantos que nem cem mil (億) os contariam".
+
+## 躋
+a: {如跂斯翼，如矢斯棘，如鳥斯革，如翬斯飛，君子攸躋 @詩 小雅 斯干}: o novo palácio: "como quem se ergue na ponta dos pés, como a flecha, como a ave que abre as asas, como o faisão que voa: por ali sobe (躋) o senhor".
+b: {躋彼公堂，稱彼兕觥 @詩 國風 七月}: no fim do ano: "subimos (躋) ao salão do senhor e erguemos a taça de chifre".
+
+## 限
+c: {齊之清濟濁河，足以爲限 @韓 初見秦}: "o rio 濟, claro, e o 河, turvo, de 齊 bastavam como limite (限, a barreira)".
+
+## 列
+b: {宋人既成列，楚人未既濟 @左 僖公 22}: "os de 宋 já estavam em formação (成列), e os de 楚 ainda não tinham acabado de atravessar (o rio)" (e o duque de 宋 não quis atacar antes que eles se formassem).
+
+## 序
+a: {舍矢既鈞，序賓以賢 @詩 大雅 行葦}: no tiro com arco: "soltadas as flechas, todas acertam; ordenam-se (序) os convidados pela habilidade"; {大玉、夷玉、天球、河圖，在東序 @書 顧命}: nos funerais do rei 成: "o grande jade, o jade de 夷, a esfera celeste e o 河圖 estavam junto à parede leste (東序)".
+
+## 干
+a: {弓矢斯張，干戈戚揚 @詩 大雅 公劉}: "os arcos e as flechas estendidos; os escudos (干), as lanças, os machados grandes e pequenos".
+b: {坎坎伐檀兮，寘之河之干兮 @詩 國風 伐檀}: "tóc, tóc, cortam o sândalo, e o deixam na margem (干) do rio" (干, "a margem", como no [[Hex53L1]]).
