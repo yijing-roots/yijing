@@ -343,3 +343,5 @@ Decisions and uncertain points that the user has not reviewed yet (newest first)
     * 校: the only bronze filed under 校 in both catalogues (焂戒鼎) does not look like 木 + 交 (rather like 叀): left out of the forms, mentioned in the text as uncertain.
     * 祗: the Western Zhou bronze forms the catalogues file under 祗 look like 叀 (the spindle), with 示 below only from the Spring and Autumn; the page says it is only the look (not checked in the studies).
     * 戔: 朱熹's "戔戔，淺小之意" is "de memória" (we do not have the 本義).
+* (ws/words10, cont.) The well words of Hex48: 渫 汲 甃 洌 寒 泉. Facts from our mw/sh/fu/xp values and the usage pages already there (⿱丗止-mw, 𣐹-mw, ⿰鼠膚-sh, ⿱㓹水-sh); 毛傳's 洌 = 寒 checked in the 毛詩正義. Shanghai writes 朻 both for 渫 (L3) and for 收 (L6): no usage page for 朻-sh yet. Mawangdui 涼 for 泉 (L5) and 汲 for 繘 in the judgement, from our transcription (photos not rechecked).
+    * 寒: the oracle-bone form shown (zi.tools 464_7_1, 何組, a roof with plants) is the catalogue's identification; the 賓組 one it proposed did not look like a roof and was left out.

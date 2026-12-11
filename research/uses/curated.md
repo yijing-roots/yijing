@@ -2722,3 +2722,26 @@ c: {巖居窞路 @韓 詭使}: (letrados que) "moram nos rochedos e nas covas (�
 
 ## 戔
 * Não aparece nos textos transmitidos que temos (o [[Lushi Chunqiu]] escreve com 戔 o caractere 剗, "cortar").
+
+## 渫
+c: {今侯渫過而弗辭 @呂 卷二十}: "agora passou direto (渫, 'deixar passar') e não se despediu".
+d: {粟有所渫 @漢 卷24}: (vendendo grão ao governo) "o grão tem por onde escoar (渫)".
+
+## 汲
+c: {褚小者不可以懷大，綆短者不可以汲深 @莊 至樂}: "um saco pequeno não guarda o que é grande; uma corda curta não tira água (汲) do fundo"; {今有負其子而汲者，隊其子於井中，其母必從而道之 @墨 七患}: "se alguém, com o filho nas costas, tirando água (汲), deixa o filho cair no poço, a mãe vai atrás para tirá-lo"; {管人汲，不說繘，屈之 @儀 士喪禮}: (no banho do morto) "o encarregado tira a água (汲), não solta a corda do poço (繘), enrola-a"; {宋之丁氏，家無井而出溉汲 @呂 卷二十二}: "a família 丁 de 宋 não tinha poço e saía para buscar água (汲)" (até cavar um poço e "ganhar um homem").
+o: dobrado, 汲汲, "com pressa, sem descanso": {其往送也，望望然，汲汲然，如有追而弗及也 @禮 問喪}: "ao levar (o morto), olha e olha, apressado (汲汲), como quem persegue e não alcança".
+
+## 甃
+c: {吾跳梁乎井幹之上，入休乎缺甃之崖 @莊 秋水}: o sapo do poço: "pulo no parapeito do poço (井幹) e descanso na beira do 甃 quebrado (a parede de tijolos)"; {甃屋行水 @管 第40篇四時}: (na primavera) "revestir (甃) as casas e deixar a água correr".
+
+## 洌
+a: {有洌氿泉，無浸穫薪 @詩 小雅 大東}: "a fonte que sai de lado, fria (洌): não molhes a lenha cortada" (毛傳: "洌，寒意也").
+b: {洌彼下泉，浸彼苞稂 @詩 國風 下泉}: "fria (洌), a fonte lá embaixo, encharca as touceiras de capim" (毛傳: "洌，寒也").
+
+## 寒
+a: {誕寘之寒冰，鳥覆翼之 @詩 大雅 生民}: o menino 后稷 "foi posto sobre o gelo frio (寒冰), e os pássaros o cobriram com as asas"; {二月初吉，載離寒暑 @詩 小雅 小明}: "no começo do segundo mês, (parti), e passei pelo frio e pelo calor".
+b: {爰有寒泉，在浚之下 @詩 國風 凱風}: "há uma fonte fria (寒泉), lá embaixo, em 浚"; {脣亡齒寒 @左 僖公 5}: o provérbio: "sem os lábios, os dentes têm frio".
+
+## 泉
+a: {相彼泉水，載清載濁 @詩 小雅 四月}: "olha a água da fonte: ora clara, ora turva"; {無飲我泉，我泉我池 @詩 大雅 皇矣}: "não bebas da nossa fonte: a fonte é nossa, o tanque é nosso"; {觱沸檻泉，維其深矣 @詩 大雅 瞻卬}: "borbulha a fonte que jorra: como é funda".
+b: {爰有寒泉，在浚之下 @詩 國風 凱風}: "há uma fonte fria (寒泉), lá embaixo, em 浚" (寒泉, como no [[Hex48L5]]).
