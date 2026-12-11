@@ -1,7 +1,7 @@
 ---
-title: 苿 por 沫 (manuscrito de Mawangdui)
+title: 苿 por 沬 (manuscrito de Mawangdui)
 ---
-No [[Hex55L3]] (日中見沫), onde o texto recebido tem 沫, o Manuscrito de Mawangdui escreve 艹 sobre 未:
+No [[Hex55L3]] (日中見沬), onde o texto recebido tem 沬, o Manuscrito de Mawangdui escreve 艹 sobre 未:
 
 ![Foto do Museu de Hunan](/chinese/pict/苿-mw-hn.png)
 
@@ -21,6 +21,7 @@ No [[Hex55L3]] (日中見沫), onde o texto recebido tem 沫, o Manuscrito de Ma
 
 ## Fatos
 * [[Jicheng III]] lê o caractere como 苿 (艹 + 未), e não 茉 (艹 + 末), e o lê como 沫.
+* O nosso texto recebido tem 沬 (mèi, com 未: é também a forma do [[Jingdian Shiwen]] e do 周易正義; muitas edições e estudos imprimem 沫, mò, com 末, "espuma": as duas formas se confundem, e os estudiosos citados abaixo discutem qual é a certa).
 * **Composição:** ⿱艹未
     * 艹: as plantas.
     * 未: a árvore com os galhos de cima cheios; dá o som (wèi, perto de 沫 mò e 昧 mèi).

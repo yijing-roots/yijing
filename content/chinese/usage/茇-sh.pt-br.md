@@ -1,7 +1,7 @@
 ---
-title: 茇 por 沫 (manuscrito de Xangai)
+title: 茇 por 沬 (manuscrito de Xangai)
 ---
-No [[Hex55L3]] (豐其沛，日中見沫, no texto recebido), onde o texto recebido tem 沫 ("uma estrela pequena", ou "a luz fraca"), o Manuscrito de Xangai escreve 艹 sobre uma forma parecida com 犬 (o cão):
+No [[Hex55L3]] (豐其沛，日中見沬, no texto recebido), onde o texto recebido tem 沬 ("uma estrela pequena", ou "a luz fraca"), o Manuscrito de Xangai escreve 艹 sobre uma forma parecida com 犬 (o cão):
 
 ![Manuscrito](/chinese/pict/茇-sh-original.png)
 
@@ -27,7 +27,7 @@ O 芾 do começo da mesma linha (豐丌芾), para comparar:
     * 艹: as plantas.
     * 犮: o cão (犬) com um traço que lhe prende ou cruza a perna: "o cão que corre"; dá o som (bá, perto de 沫 mò e de 昧 mèi).
 * Para comparar: 芾 é ⿱艹巿; 巿 é o avental de cerimônia, a peça que cobre os joelhos.
-* O Manuscrito de Mawangdui tem [[苿-mw]]; o texto recebido, 沫.
+* O Manuscrito de Mawangdui tem [[苿-mw]]; o texto recebido, 沬 (mèi, com 未: é a forma do [[Jingdian Shiwen]] e do 周易正義; muitas edições e estudos imprimem 沫, mò, com 末, "espuma": as duas formas se confundem, e os estudiosos citados abaixo discutem qual é a certa).
 
 ### Formas antigas
 Imagens do [[Zi Tools]] e do [[CUHK Lexis]].

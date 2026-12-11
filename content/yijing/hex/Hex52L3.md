@@ -43,7 +43,7 @@ variants:
     d: "séc. II AEC (韓嬰)"
     r: "厲"
     v: "危"
-    p: "[[Wang Huaping 2020]] p.366"
+    p: "[[Wang Huaping 2020]] p.366 (a edição do 韓詩外傳 no Wikisource, 卷2, traz 厲薰心, como o texto recebido)"
   - s: jd
     e: "荀"
     et: "edição de Xun Shuang (荀)"

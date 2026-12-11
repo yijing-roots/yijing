@@ -13,12 +13,13 @@ zhouyi: # judgement
     sh: 上六係而敂之從乃[[𥍋-sh]]之王用亯于西山[[sh-solid-black]]
     xp: …六拘係之乃從維□王用亨…
 variants:
-  - s: jd
+  - s: yin
     e: "京房"
-    et: "edição de Jing Fang (京房)"
+    et: "Jing Fang (京房)"
+    d: "séc. I AEC"
     r: "亨"
     v: "享"
-    p: "[[Wang Huaping 2020]] p.134"
+    p: "[[Wang Huaping 2020]] p.134 (sem dizer a fonte; não está no [[Jingdian Shiwen]] desta linha)"
 tuanzhuan: # commentary
   sources:
     re: |

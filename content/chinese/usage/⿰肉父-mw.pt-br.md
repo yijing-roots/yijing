@@ -55,7 +55,7 @@ O Manuscrito de Mawangdui escreve este caractere (肉 "carne" + 父) em duas lin
 * [[Edward - Classic of Changes]] identifica esse caractere como ⿰月父: ![Shaughnessy](/chinese/pict/⿰肉父-mw-edward-wbg.png).
 * O Jicheng não traz nota sobre este caractere. No [[Hex31L6]], a nota da linha trata do caractere seguinte, 陜 (lido 頰), que a equipe de edição tinha impresso por engano como 陝 ([[Jicheng III]], p.32 do PDF, nota 5).
 * 父 é o componente fonético de 甫, que por sua vez é o fonético de 輔.
-* O Manuscrito de Xangai escreve o lugar do [[Hex31L6]] com [[⿰父頁-sh]], 父 ao lado de 頁 (cabeça): os dois manuscritos usam 父 para o som, e mudam só a parte que indica o sentido. No [[Hex52L5]], Xangai escreve 頰 ("bochecha") no lugar de 輔.
+* O Manuscrito de Xangai escreve o lugar do [[Hex31L6]] com [[⿰父頁-sh]], 父 ao lado de 頁 (cabeça): os dois manuscritos usam 父 para o som, e mudam só a parte que indica o sentido. No [[Hex52L5]], Xangai escreve o mesmo [[⿰父頁-sh]] (a nossa transcrição tinha ali 頰, "bochecha", até 2026-12-08; veja essa página).
 * O caractere não existe no Unicode. Nosso mw do [[Hex52L5]] tinha 肞 (U+809E), que parece com ele mas é outro caractere (月 com 叉/义, segundo o [[Zi Tools]]); foi trocado pelo link para esta página.
 * Esta página juntou, em 2026-12-07, as antigas páginas ⿰月父-mw ([[Hex31L6]]) e ⿰肉父-mw ([[Hex52L5]]).
 
