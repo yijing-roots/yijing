@@ -10,7 +10,7 @@
 * **荀爽** (via [[Jingdian Shiwen]]): 遄〈市專反速也荀作顓〉 — escreve 顓 por 遄.
 
 @Hex41L2
-* **虞翻** (via [[Zhouyi Jijie]], 卷8): 征，行也。震為征，失正毀折，故「不征」。 — .
+* **虞翻** (via [[Zhouyi Jijie]], 卷8): 征，行也。震為征，失正毀折，故「不征」。 — 征 é "andar".
 * **王弼** ([[Zhouyi Zhengyi]]): 柔下可全益，剛不可全削，下不可以無正。初九巳損剛以順柔，九二履中，而復損已以益柔，則剝道成焉 — o brando pode ser todo aumentado, o firme não pode ser todo cortado: a linha 1 já se diminuiu; se a 2 também se diminuísse, seria o desgaste (剝): daí o 弗損益之.
 
 @Hex41L3
