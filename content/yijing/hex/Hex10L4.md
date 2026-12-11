@@ -32,7 +32,7 @@ variants:
     d: "c. 239 AEC"
     r: "履虎尾，愬愬終吉"
     v: "愬愬履虎尾，終吉"
-    p: "[[Lushi Chunqiu]] 慎大 · [[Citações antigas do Zhouyi]]"
+    p: "[[Lushi Chunqiu]] 慎大 · [[Early quotations]]"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -81,7 +81,7 @@ b: {無衣無褐，何以卒歲 @詩 國風 七月}: "sem roupa, sem manta de l�
 c: {以五十步笑百步 @孟 梁惠王上}: o soldado que fugiu cinquenta passos "rir (por causa dos seus cinquenta passos) de quem fugiu cem".
 
 ## 偵
-c: {恆其德偵 @禮 緇衣}: a citação de [[Hex32L5]] no 緇衣, com 偵 por 貞 (veja [[Citações antigas do Zhouyi]]).
+c: {恆其德偵 @禮 緇衣}: a citação de [[Hex32L5]] no 緇衣, com 偵 por 貞 (veja [[Early quotations]]).
 o: nos outros textos que temos, só num nome de pessoa: {復塗偵謂君曰 @策 趙 三}.
 
 ## 人
@@ -324,7 +324,7 @@ b: {齊師、宋師、曹伯次于聶北 @左 僖公 1}: "o exército de 齊", q
 c: {作之君，作之師 @孟 梁惠王下}: "(o céu) fez para o povo um senhor e um mestre" (citando o Shujing); {吾於子思則師之矣 @孟 萬章下}: "ter como mestre".
 
 ## 屯
-b: {初，畢萬筮仕於晉，遇屯之比 @左 閔公 1}: o hexagrama, numa consulta (veja [[Citações antigas do Zhouyi]]); {夫屯，晝夜九日 @左 哀公 1}: "os soldados ficaram acampados, dia e noite, nove dias" (o cerco de 蔡).
+b: {初，畢萬筮仕於晉，遇屯之比 @左 閔公 1}: o hexagrama, numa consulta (veja [[Early quotations]]); {夫屯，晝夜九日 @左 哀公 1}: "os soldados ficaram acampados, dia e noite, nove dias" (o cerco de 蔡).
 c: {心若縣於天地之間，慰暋沈屯 @莊 外物}: 沈屯, "abatido, apertado" (o coração suspenso entre o céu e a terra, angustiado e abatido; o sentido exato é discutido): perto do "dificuldade" do 說文; {置屯道 @墨 號令}: "postos de guarda".
 d: {則守屯田 @漢 卷64下}: 屯田, as colônias agrícolas dos soldados na fronteira.
 
@@ -1350,7 +1350,7 @@ d: {萬民為臣妾 @淮 原道訓}: "ter todo o povo por servos e servas" (e ne
 
 ## 主
 a: {曾孫維主，酒醴維醹 @詩 大雅 行葦}: "o descendente é o anfitrião; o vinho é forte": 主, quem recebe e preside o banquete do sacrifício; {百神爾主矣 @詩 大雅 卷阿}: "dos cem espíritos tu és o anfitrião" (quem lhes faz as oferendas); {誕作民主 @書 多方}: "tornou-se senhor do povo".
-b: {民，神之主也 @左 僖公 19}: "o povo é o anfitrião (o sustento) dos espíritos"; {主人有言 @左 昭公 5}: a frase do [[Hex36L1]], citada numa consulta da milfolhas (veja [[Citações antigas do Zhouyi]]); {晉為盟主 @左 成公 3}: "o chefe da aliança".
+b: {民，神之主也 @左 僖公 19}: "o povo é o anfitrião (o sustento) dos espíritos"; {主人有言 @左 昭公 5}: a frase do [[Hex36L1]], citada numa consulta da milfolhas (veja [[Early quotations]]); {晉為盟主 @左 成公 3}: "o chefe da aliança".
 c: {使之主祭而百神享之 @孟 萬章上}: "fizeram-no presidir o sacrifício, e os cem espíritos o aceitaram": assim o céu aceitou o novo soberano.
 d: {為文王木主，載以車 @史 卷4}: o 木主, a tabuleta de madeira do pai morto (o rei 文), levada num carro na campanha do rei 武.
 
@@ -1769,7 +1769,7 @@ c: {期三百有六旬有六日 @書 堯典}: "o ano tem trezentos e seis 旬 e 
 
 ## 八
 a: {每懷靡及，四牡彭彭，八鸞鏘鏘 @詩 大雅 烝民}: "quatro cavalos a galope, oito guizos (鸞) tilintando"; {於粲洒埽，陳饋八簋 @詩 小雅 伐木}: "a casa varrida e brilhante: servem-se oito tigelas (簋)".
-b: {七月流火，八月萑葦 @詩 國風 七月}: "no sétimo mês a estrela do Fogo desce; no oitavo, (corta-se) o junco"; {遇艮之八 @左 襄公 9}: 穆姜 consulta o milefólio e "encontra o oito de 艮" (veja [[Linhas que mudam]]); {臣筮之，得泰之八 @國 晉語四}: "consultei o milefólio e obtive o oito de 泰".
+b: {七月流火，八月萑葦 @詩 國風 七月}: "no sétimo mês a estrela do Fogo desce; no oitavo, (corta-se) o junco"; {遇艮之八 @左 襄公 9}: 穆姜 consulta o milefólio e "encontra o oito de 艮" (veja [[Changing lines]]); {臣筮之，得泰之八 @國 晉語四}: "consultei o milefólio e obtive o oito de 泰".
 c: {百畝之糞，上農夫食九人，上次食八人 @孟 萬章下}: "cem 畝 adubados: o melhor lavrador alimenta nove pessoas, o seguinte oito"; {武王八年征伐耆 @書 耆夜}: "no oitavo ano, o rei 武 atacou 耆" (tiras de 清華, c. 305 AEC).
 
 ## 前

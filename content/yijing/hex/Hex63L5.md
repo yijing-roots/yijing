@@ -19,7 +19,7 @@ variants:
     d: "séc. IV-II AEC (compilado no séc. I AEC)"
     r: "實"
     v: "寔"
-    p: "[[Liji]] 坊記 · [[Citações antigas do Zhouyi]]"
+    p: "[[Liji]] 坊記 · [[Early quotations]]"
 tuanzhuan: # commentary
   sources:
     re: |

@@ -24,7 +24,7 @@ variants:
     d: "séc. I EC"
     r: "藉"
     v: "借"
-    p: "[[Hanshu]] 宣元六王傳 · [[Citações antigas do Zhouyi]]"
+    p: "[[Hanshu]] 宣元六王傳 · [[Early quotations]]"
 tuanzhuan: # commentary
   sources:
     re: |

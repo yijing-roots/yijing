@@ -19,5 +19,5 @@ Nas páginas dos hexagramas, os valores `wj` (Wangjiatai) e `ma` (馬國翰) vê
     * erros de cópia: 介 por 豫 (de 余), 瞿 por 睽, 中絕 por 中孚 (o 色 dos Reinos Combatentes parece 孚), 䒢 por 既濟.
     * Alguns nomes que pareciam de hexagramas (熒惑 etc.) são nomes de adivinhos.
 * **Conclusão:** é um livro de adivinhação do fim dos Reinos Combatentes; um 歸藏 que, em parte, ainda existia na dinastia Song.
-* Sobre as figuras: nas tiras de Wangjiatai os hexagramas são escritos com dois sinais, um traço (yang) e dois traços oblíquos (yin), e cada consulta tem **um** hexagrama só, enquanto os registros de Chu (天星觀, 包山) têm pares (p.279-283; ver [[Linhas que mudam]]). Segundo a tradição que ele segue, o 連山 e o 歸藏 liam pelo 七 e pelo 八 (linhas que não mudam), o 周易 pelo 九 e pelo 六.
+* Sobre as figuras: nas tiras de Wangjiatai os hexagramas são escritos com dois sinais, um traço (yang) e dois traços oblíquos (yin), e cada consulta tem **um** hexagrama só, enquanto os registros de Chu (天星觀, 包山) têm pares (p.279-283; ver [[Changing lines]]). Segundo a tradição que ele segue, o 連山 e o 歸藏 liam pelo 七 e pelo 八 (linhas que não mudam), o 周易 pelo 九 e pelo 六.
 * No cap. 5 (pp.333-335) ele cita 于豪亮 e 饒宗頤: nomes como 欽 (= 咸) e 林 (= 臨) só aparecem na seda de Mawangdui e no 歸藏 transmitido; portanto os nomes do 歸藏 citados pelos eruditos têm base e não são invenção tardia.

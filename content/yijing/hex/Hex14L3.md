@@ -23,7 +23,7 @@ variants:
     d: "fato de 635 AEC; texto séc. IV AEC"
     r: "亨"
     v: "享"
-    p: "[[Zuozhuan]] 僖公二十五年 · [[Citações antigas do Zhouyi]]"
+    p: "[[Zuozhuan]] 僖公二十五年 · [[Early quotations]]"
 tuanzhuan: # commentary
   sources:
     re: |
