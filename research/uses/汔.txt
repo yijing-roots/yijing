@@ -1,0 +1,13 @@
+===== 汔  a:5  b:1  c:1  d:1  x:2
+-- a Zhou do Oeste (c. 1046-771 AEC): 5 occurrences, 1 clusters
+  [汔可] x5
+     詩經 大雅 民勞 #0: 汔可小康  ‖ 民亦勞止，汔可小康。
+-- b Primaveras e Outonos (770-c. 450 AEC): 1 occurrences, 1 clusters
+  [汔可] x1
+     春秋左氏傳 昭公 20 (522 AEC) #0: 汔可小康  ‖ 汔可小康．
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [汔盡] x1
+     呂氏春秋 卷十三 #0: 汔盡窮屈  ‖ 老弱凍餒，夭膌壯狡，汔盡窮屈，加以死虜；
+-- d Han (206 AEC - 220 EC): 1 occurrences, 1 clusters
+  [狐汔] x1
+     韓詩外傳 卷第8 #0: 小狐汔濟  ‖ 《易》曰：「小狐汔濟，濡其尾。
