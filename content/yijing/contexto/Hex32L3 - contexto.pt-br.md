@@ -18,6 +18,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 53上-54上; [[Jicheng III]] p.142 do PDF): cita 不恆亓德，或承之羞，貞閵 (o nosso mw tem [[𢪻-mw]] onde o 繆和 tem 承). "Fala da conduta sem constância": então não se distingue o próximo do distante.
 
 ## Comentários antigos
-* **荀爽** (via [[Zhouyi Jijie]], 卷7): quer a linha 1, a 2 o separa; quer alegrar a 5, a 4 o separa: "a intenção não tem onde se firmar".
-* [[Jingdian Shiwen]]: 或 é 有, "haver", ou 常, "sempre"; **鄭玄** escreve 咸承.
-* **王弼** ([[Zhouyi Zhengyi]]): nem em cima nem embaixo nem no meio: "a sua parte não se fixa"; a conduta sem constância se contradiz.
+* **荀爽** (via [[Zhouyi Jijie]], 卷7): 與初同象，欲據初，隔二。與五為兌，欲悅之，隔四。意無所定，故「不恒其德」。 — quer a linha 1, a 2 o separa; quer alegrar a 5, a 4 o separa: "a intenção não tem onde se firmar".
+* [[Jingdian Shiwen]]: 或承〈或有也一云常也鄭本作咸承〉 — 或 é 有, "haver", ou 常, "sempre"; **鄭玄** escreve 咸承.
+* **王弼** ([[Zhouyi Zhengyi]]): 上不至尊，下不至卑，中不在體，體在乎恒，而分無所定，無恒者也。德行無恒，自相違錯 — nem em cima nem embaixo nem no meio: "a sua parte não se fixa"; a conduta sem constância se contradiz.

@@ -16,5 +16,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 54下-55下; [[Jicheng III]] p.143 do PDF): cita 恆亓德，貞婦人吉，夫子凶 (o 吉 está onde o nosso mw perdeu um caractere). A virtude da mulher é a de uma pessoa só, que não pode ter outro; o homem deve dar a cada um o que lhe cabe: por isso, sozinho e constante, tem azar.
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷7): a mulher é a linha 1 (巽): "fica com um só até o fim"; o 夫子 é o 震, filho do 乾, marido do 巽.
-* **王弼** ([[Zhouyi Zhengyi]]): no lugar do senhor, não sabe "decidir o justo" (制義): só segue quem canta primeiro (o par, linha 2); daí o 婦人吉，夫子凶.
+* **虞翻** (via [[Zhouyi Jijie]], 卷7): 婦人謂初。巽為婦。終變成益，震四復初，婦得歸陽，從一而終……震，乾之子，而為巽夫，故曰「夫子」。 — a mulher é a linha 1 (巽): "fica com um só até o fim"; o 夫子 é o 震, filho do 乾, marido do 巽.
+* **王弼** ([[Zhouyi Zhengyi]]): 居得尊位，為恒之主，不能「制義」，而系應在二，用心專貞，從唱而已。婦人之吉，夫子之凶也。 — no lugar do senhor, não sabe "decidir o justo" (制義): só segue quem canta primeiro (o par, linha 2); daí o 婦人吉，夫子凶.

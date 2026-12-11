@@ -22,7 +22,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 R = os.path.join(D, '..')
 TOOL = os.path.join(R, 'tools', 'oldcomm.py')
 CJK = r'㐀-鿿豈-﫿\U00020000-\U0003ffff'
-HEADRE = re.compile(r'(\*\*[^*\n]+\*\*(?: e \*\*[^*\n]+\*\*)*(?: \([^()\n]*(?:\([^()\n]*\)[^()\n]*)*\))?|\[\[Jingdian Shiwen\]\]): ')
+HEADRE = re.compile(r'(\*\*[^*\n]+\*\*(?:(?:, | e )\*\*[^*\n]+\*\*)*(?: \([^()\n]*(?:\([^()\n]*\)[^()\n]*)*\))?|\[\[Jingdian Shiwen\]\]): ')
 PASS = re.compile(r'([%s，。、；：「」『』？！〈〉（）《》·…＝・\[\]　]+?) — ' % CJK)
 
 _corp = {}
