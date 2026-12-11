@@ -8,7 +8,7 @@ O livro do editor das tiras de bambu de Fuyang (阜陽, túmulo do marquês de �
 ## O nosso `fu`
 Até 2026-12-09, o nosso `fu` era copiado de [[Unearthing the Changes]] (Shaughnessy, 2014). Em 2026-12-09 ele foi refeito a partir do 釋文 deste livro, tira por tira (tiras 1-221, as que o editor põe sob uma linha). O valor de cada linha foi montado assim:
 
-* Cada tira é um pedaço: entre duas tiras, e antes ou depois de uma tira quebrada, escrevemos … (texto perdido). □ do editor (um caractere perdido) vira �.
+* Cada tira é um pedaço: entre duas tiras, e antes ou depois de uma tira quebrada, escrevemos … (texto perdido). □ do editor (um caractere perdido) vira □.
 * Seguimos a atribuição do editor (a nota 今本與帛書 depois de cada tira). Quando ele diz (按) que a tira poderia ir em outra linha, a nossa nota registra isso: tiras 3, 12, 45, 46, 159, 166, 188, 194, 195, 196, 218.
 * O ponto redondo de tinta antes de cada título de linha (爻題前均有圓墨點間隔, p.46 do livro) é escrito ・. A figura do hexagrama no alto da tira que começa um hexagrama é escrita com o caractere do hexagrama (䷍, ䷒, ䷕, ䷛, ䷝).
 * 〔X〕 do editor (um caractere que estava na tira e se perdeu na limpeza, como o 十 da tira 134) é escrito X.

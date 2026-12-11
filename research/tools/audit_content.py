@@ -18,7 +18,7 @@ Categories:
    NOINLINE (stub of a rare character without inline_img / inline_text), NOPTBR,
    FIGINLIST (a `::: figcaption` inside a list).
  4 Placeholders in source values: GAP1 (… where the received text has exactly one
-   character between the same neighbours: a candidate for �, check the photo),
+   character between the same neighbours: a candidate for □, check the photo),
    PUNCT (editorial punctuation in mw/sh), BRACKET ([ ] outside links), QMARK (ASCII ?).
  5 NOTITLE (content/chinese pt-br page without a front-matter title), NOSTUB (X.pt-br.md
    without X.md), NOIMG (image path, in markdown or front matter, that does not exist),
@@ -274,8 +274,8 @@ def main():
                 rt = ''.join(c for c in str(re_txt) if is_han(c))
                 v2 = LINK.sub(lambda m: (m.group(1).split('-')[0] if len(m.group(1).split('-')[0]) == 1 else '\x00'), val)
                 for m in re.finditer('…', v2):
-                    a = ''.join(c for c in v2[:m.start()] if is_han(c) or c == '\x00' or c in '…�')[-2:]
-                    b = ''.join(c for c in v2[m.end():] if is_han(c) or c == '\x00' or c in '…�')[:2]
+                    a = ''.join(c for c in v2[:m.start()] if is_han(c) or c == '\x00' or c in '…□')[-2:]
+                    b = ''.join(c for c in v2[m.end():] if is_han(c) or c == '\x00' or c in '…□')[:2]
                     if len(a) < 2 or len(b) < 2 or not all(is_han(c) for c in a + b):
                         continue
                     hits = [x.start() for x in re.finditer(re.escape(a) + '(.)' + re.escape(b), rt)]

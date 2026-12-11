@@ -6,7 +6,7 @@ Os manuscritos de Dunhuang: rolos de papel encontrados em 1900 numa gruta selada
 ## Como transcrevemos
 * A fonte `dh` traz só o texto do Zhouyi (o julgamento e as linhas), sem o 彖, o 象 e as notas de 王弼, lido por nós nas fotos. Cada linha vem de um só manuscrito; a lista abaixo diz qual.
 * As formas de caligrafia comuns da época foram escritas na forma padrão (乗 → 乘, 淂 → 得, 𦤺 → 致, 剥 → 剝, 来 → 來, 兊 → 兌, 户 → 戶, as formas Tang do 寇, do 吝, do 射, do 爾, do 寧…). Mantivemos o que é outro caractere ou outra grafia registrada nos dicionários: 無, 巳, 祇, 栂, 剋, 珪, 恒, 灾, 梯, 辯, 犇, 几, 羣, 隣, 腞, 他, 哥, 蜜, 泏, 楊, 趑趄, 暮…
-* � marca um caractere perdido, … mais de um (ou um número desconhecido). Sem pontuação. A marca de repetição (dois traços pequenos depois do caractere) é escrita ＝, como em Mawangdui. Os pontos pretos que alguns copistas puseram depois de certas linhas não foram transcritos.
+* □ marca um caractere perdido, … mais de um (ou um número desconhecido). Sem pontuação. A marca de repetição (dois traços pequenos depois do caractere) é escrita ＝, como em Mawangdui. Os pontos pretos que alguns copistas puseram depois de certas linhas não foram transcritos.
 * O desenho do hexagrama (䷅…) é escrito no começo do julgamento só quando o manuscrito o desenha.
 * Imagens: Pelliot chinois, Bibliothèque nationale de France (fonte: gallica.bnf.fr / BnF), em domínio público para uso não comercial.
 

@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       六五：恆其德，貞，婦人吉，夫子凶。
-    mw: 六五[[亙-mw]]亓德貞婦人�夫子凶
+    mw: 六五[[亙-mw]]亓德貞婦人□夫子凶
     sh: 六五[[⿰糸𠄨-sh]]丌㥁貞婦人吉夫子凶
 variants:
   - s: yin

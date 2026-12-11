@@ -1,0 +1,14 @@
+===== 啻  a:2  b:2  c:2  d:0  x:1
+-- a Zhou do Oeste (c. 1046-771 AEC): 2 occurrences, 1 clusters
+  [不啻] x2
+     尚書? 無逸 #0: 不啻不敢含怒  ‖ 』不啻不敢含怒。
+-- b Primaveras e Outonos (770-c. 450 AEC): 2 occurrences, 2 clusters
+  [不啻] x1
+     尚書 秦誓 #0: 不啻如自其口出  ‖ 人之彥聖，其心好之，不啻如自其口出，是能容之。
+  [奚啻] x1
+     國語 魯語上 #0: 奚啻其聞之也  ‖ 」對曰：「臣以死奮筆，奚啻其聞之也！
+-- c Reinos Combatentes (c. 450-221 AEC): 2 occurrences, 2 clusters
+  [奚啻] x1
+     呂氏春秋 卷十一 #0: “奚啻其有道也  ‖ ”跖曰：“奚啻其有道也？
+  [不啻] x1
+     禮記? 大學 #0: 不啻若自其口出  ‖ 人之彦聖，其心好之，不啻若自其口出。

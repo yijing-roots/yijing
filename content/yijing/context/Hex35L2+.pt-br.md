@@ -10,7 +10,7 @@ title: Hex35L2 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **衷** ([[Yi zhi yi]], col. 10上-11上; [[Jicheng III]] p.97 do PDF): cita □如秋如 (o [[Jicheng III]] lê o primeiro como 晉 e 秋 como 愁): "é para evitar a raiva". O 秋 preenche o caractere perdido do nosso mw (溍如�如).
+* **衷** ([[Yi zhi yi]], col. 10上-11上; [[Jicheng III]] p.97 do PDF): cita □如秋如 (o [[Jicheng III]] lê o primeiro como 晉 e 秋 como 愁): "é para evitar a raiva". O 秋 preenche o caractere perdido do nosso mw (溍如□如).
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 愁〈狀由反鄭子小反云變色貌〉介〈音戒大也馬同〉 — **鄭玄** lê 愁 com outra pronúncia: "o jeito de quem muda de cor"; 介 é 大, "grande" (assim também **馬融**; **虞翻**, via [[Zhouyi Jijie]], 卷7, igual).

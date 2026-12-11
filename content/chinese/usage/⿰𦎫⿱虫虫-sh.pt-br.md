@@ -20,7 +20,7 @@ No [[Hex27L4]] (虎視眈眈), o Manuscrito de Xangai escreve 眈 ("olhar fixo")
     * 𦎫 (⿱亯羊): o carneiro (羊) oferecido no templo (亯); dá o som (veja [[𦎫-sh]]).
     * 虫 + 虫: duas serpentes ou vermes, um sobre o outro (a parte de baixo de 蟲, "bicho").
     * Segundo vários estudiosos, a parte esquerda seria 墉 (a muralha), e o caractere é o 融 de Chu (veja "Na literatura").
-* Mawangdui tem dois caracteres perdidos (��) nesse lugar; o texto recebido tem 眈眈.
+* Mawangdui tem dois caracteres perdidos (□□) nesse lugar; o texto recebido tem 眈眈.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
