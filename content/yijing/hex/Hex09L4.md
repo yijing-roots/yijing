@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六四：有孚，血去惕出，无咎。
     fu: …四有復血去易…
-    mw: 六四有復血去湯�无咎乚
+    mw: 六四有復血去湯□无咎乚
     sh: …
     dh: 六四有孚血去惕出无咎也
   source_notes:

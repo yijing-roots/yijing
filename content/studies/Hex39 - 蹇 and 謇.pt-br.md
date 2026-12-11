@@ -20,7 +20,7 @@ O nome do [[Hex39]] e o par 蹇蹇 do [[Hex39L2]] são escritos de cinco jeitos 
 * O manuscrito de Xangai não tem 貞吉 no fim do julgamento.
 
 ### No Hex39L2: 躬 ou 今
-* O texto recebido tem 匪躬之故; Xangai tem 非今之古, e o 二三子問 de Mawangdui também tem 今. No texto de Mawangdui, esse caractere se perdeu (nosso `mw`: 非�之故); 張政烺, e depois [[Ding Sixin 2011]] (p.279), o restauram como 今, a partir do 二三子問 e de Xangai. 張政烺 diz que 躬 e 今 podiam ser usados um pelo outro.
+* O texto recebido tem 匪躬之故; Xangai tem 非今之古, e o 二三子問 de Mawangdui também tem 今. No texto de Mawangdui, esse caractere se perdeu (nosso `mw`: 非□之故); 張政烺, e depois [[Ding Sixin 2011]] (p.279), o restauram como 今, a partir do 二三子問 e de Xangai. 張政烺 diz que 躬 e 今 podiam ser usados um pelo outro.
 * Mawangdui tem 僕 ("servo") onde o texto recebido tem 臣 ("ministro, servo"): para o [[Wang Huaping 2020]], é a troca por uma palavra de mesmo sentido.
 
 ### O que diz o Wang Huaping

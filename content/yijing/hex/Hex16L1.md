@@ -7,7 +7,7 @@ zhouyi: # judgement
   sources:
     re: |
       初六：鳴豫，凶。
-    fu: …六鳴豫兇卜求有得也後必�…
+    fu: …六鳴豫兇卜求有得也後必□…
     mw: 初六鳴餘凶乚
     sh: 初六鳴[[⿸余彡-sh]]凶
 tuanzhuan: # commentary

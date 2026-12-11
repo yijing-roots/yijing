@@ -6,7 +6,7 @@ title:
 zhouyi: # judgement
   sources:
     re: 六三：含章可貞。或從王事，无成有終。
-    mw: 六三合章可貞或從王事无�有終
+    mw: 六三合章可貞或從王事无□有終
     sh: …
 variants:
   - s: mw-zh
