@@ -2512,3 +2512,13 @@ c: {舜使益掌火；益烈山澤而焚之，禽獸逃匿 @孟 滕文公上}: "
 
 ## 折
 b: {將仲子兮，無踰我里，無折我樹杞 @詩 國風 將仲子}: a moça pede ao namorado: "não pule o muro da minha aldeia, não quebre (折) as árvores 杞 que plantei"; {折柳樊圃 @詩 國風 東方未明}: "quebrar (折) ramos de salgueiro para cercar a horta".
+
+## 滅
+a: {燎之方揚，寧或滅之。赫赫宗周，褒姒烕之 @詩 小雅 正月}: "a queimada está no auge: quem poderia apagá-la (滅)? A gloriosa Zhou, 褒姒 a extinguiu (烕)": o fogo que se apaga e a dinastia que acaba, com 滅 e 烕 lado a lado (褒姒 era a rainha do rei 幽, o último de Zhou do Oeste).
+b: {若火之燎于原，不可嚮邇，其猶可撲滅 @書 盤庚上}: "como o fogo que queima a planície: não se pode chegar perto; e ainda assim pode ser batido até apagar (撲滅)?"; {楚人滅弦 @左 僖公 5}: "a gente de Chu acabou com (滅) o estado de 弦" (o uso mais comum nas crônicas: pôr fim a um estado).
+c: {无以人滅天 @莊 秋水}: "não apagues (滅) o que é do céu com o que é do homem".
+
+## 羸
+b: {天方授楚，楚之羸，其誘我也 @左 桓公 6}: "o céu está favorecendo Chu; a fraqueza (羸) que Chu mostra é para nos atrair" (um exército que finge estar fraco); {民之羸餒，日已甚矣 @國 楚語下}: "a magreza (羸) e a fome do povo pioram a cada dia".
+c: {兇年饑歲，子之民老羸轉於溝壑 @孟 公孫丑下}: "nos anos maus, de fome, os velhos e os fracos (老羸) do teu povo rolam para as valas".
+d: {夫載重而馬羸，雖造父不能以致遠 @淮 主術訓}: "se a carga é pesada e o cavalo é magro (羸), nem 造父 (o grande cocheiro) consegue ir longe".

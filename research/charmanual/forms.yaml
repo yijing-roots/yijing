@@ -542,3 +542,5 @@
 莫: {jiaguwen: [0, 14, 28, 38], jinwen: [0, 3], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['53_1_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['76_10_0', '郭店, túmulo de c. 300 AEC']]}}
 焚: {jiaguwen: [0, 5, 12, 18], jinwen: [0, 1], chuwenzi: [1], qinwenzi: [0], zt: {jiaguwen: [['608_2_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC, forma de 樊']], jinwen: [['1417_1_0', 'Zhou do Oeste final, c. 850-771 AEC, forma de 燓']], chujian: [['872_10_0', '新蔡葛陵, túmulo de c. 340 AEC, forma de 燓']]}}
 折: {jiaguwen: [0, 1], jinwen: [0, 2, 13], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['50_5_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC, forma de 㪿']], jinwen: [['75_3_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['67_2_0', '郭店, túmulo de c. 300 AEC']]}}
+滅: {jiaguwen: [], jinwen: [2], chuwenzi: [0], qinwenzi: [], zt: {jinwen: [['1520_4_0', 'Primaveras e Outonos médio, c. 670-570 AEC']], hanjian: [['300_1_0', '張家山, túmulo de c. 186 AEC']]}}
+羸: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {qinjian: [['107_4_0', '睡虎地, túmulo de c. 217 AEC']]}}
