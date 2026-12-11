@@ -2745,3 +2745,30 @@ b: {爰有寒泉，在浚之下 @詩 國風 凱風}: "há uma fonte fria (寒泉
 ## 泉
 a: {相彼泉水，載清載濁 @詩 小雅 四月}: "olha a água da fonte: ora clara, ora turva"; {無飲我泉，我泉我池 @詩 大雅 皇矣}: "não bebas da nossa fonte: a fonte é nossa, o tanque é nosso"; {觱沸檻泉，維其深矣 @詩 大雅 瞻卬}: "borbulha a fonte que jorra: como é funda".
 b: {爰有寒泉，在浚之下 @詩 國風 凱風}: "há uma fonte fria (寒泉), lá embaixo, em 浚" (寒泉, como no [[Hex48L5]]).
+
+## 鮒
+b: {晉樂王鮒求貨於穆子 @國 魯語下}: "樂王鮒, de 晉, pediu um suborno a 穆子" (鮒 em nomes de pessoas, como muitas vezes no [[Zuozhuan]]).
+c: {周顧視車轍中，有鮒魚焉 @莊 外物}: 莊周: "olhei para trás e, no sulco da roda do carro, havia um peixe 鮒" (que pede só um balde de água para viver).
+
+## 收
+a: {假以溢我，我其收之 @詩 周頌 維天之命}: "(a virtude de 文王) transborda sobre nós: nós a recolhemos (收)"; {此宜無罪，女反收之 @詩 大雅 瞻卬}: "este não tinha culpa, e tu o prendeste (收)".
+b: {小戎俴收 @詩 國風 小戎}: "o carro de guerra pequeno, com a caixa (收) rasa".
+c: {以天屬者，迫窮禍患害，相收也 @莊 山木}: "os ligados pelo céu (os parentes), no aperto e na desgraça, recolhem-se (收) uns aos outros"; {去三年不反，然後收其田里 @孟 離婁下}: "partiu e não voltou em três anos: só então se recolhem (收) as suas terras".
+
+## 幕
+b: {張幕矣。曰：虔卜於先君也。徹幕矣。曰：將發命也 @左 成公 16}: antes da batalha de 鄢陵, o rei de 楚 observa o acampamento de 晉: "armaram a tenda (幕)." — "É para consultar (卜) com reverência os antigos senhores." — "Desarmaram a tenda." — "Vão dar as ordens"; {濟濡帷幕 @左 哀公 3}: (num incêndio) "molhar as cortinas e os toldos (帷幕)".
+
+## 枕
+b: {飯疏食，飮水，曲肱而枕之，樂亦在其中矣 @論 述而}: "comer arroz grosso, beber água, dobrar o braço e usá-lo como travesseiro (枕): também aí há alegria"; {寤寐無為，輾轉伏枕 @詩 國風 澤陂}: "acordado ou dormindo, nada a fazer: viro de um lado para o outro, de bruços no travesseiro"; {角枕粲兮，錦衾爛兮 @詩 國風 葛生}: "o travesseiro de chifre brilha, a coberta de brocado reluz" (a viúva); {公知其無罪也，枕之股而哭之 @左 僖公 28}: "o duque soube que ele não tinha culpa, apoiou a cabeça (do morto) na própria coxa (枕之股) e chorou".
+
+## 徽
+a: {大姒嗣徽音，則百斯男 @詩 大雅 思齊}: "大姒 herdou a boa fama (徽音), e teve cem filhos"; {君子有徽猷，小人與屬 @詩 小雅 角弓}: "se o nobre tem bons planos (徽猷), a gente miúda o segue"; {予旦已受人之徽言 @書 立政}: o duque 旦: "eu já recebi as boas palavras (徽言) dos outros".
+c: {殊徽號，異器械 @禮 大傳}: (um novo rei) "muda as insígnias (徽號) e os instrumentos".
+
+## 纆
+c: {約束不以纆索 @莊 駢拇}: "o que se prende, (por natureza), não se prende com cordas (纆索)"; {外重纆繳，睆睆然在纆繳之中 @莊 天地}: "por fora, muitas cordas (纆): olham, espantados, de dentro das cordas" (os que se acham livres).
+d: {夫禍之與福，何異糾纆 @漢 卷48}: 賈誼: "a desgraça e a felicidade: em que diferem de uma corda trançada (糾纆)?".
+
+## 叢
+a: {怨有同，是叢于厥身 @書 無逸}: "os ressentimentos se juntam e se amontoam (叢) sobre ele".
+c: {爲淵驅魚者，獺也；爲叢驅爵者，鹯也 @孟 離婁上}: "quem empurra os peixes para o fundo da água é a lontra; quem empurra os pardais para a moita (叢) é o gavião"; {問其叢社大祠 @呂 卷七}: "perguntou pelos seus 叢社 (os altares da terra no bosque) e grandes templos".
