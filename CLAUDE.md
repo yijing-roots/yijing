@@ -99,12 +99,12 @@ Front-matter formats (full examples, `source_notes`, `translations`): see [notes
 
 Here are some guidelines for these texts:
 * Please, as an AI, do not provide any translation to them
-* Use � to represent a single missing character from the manuscripts, and … to represent multiple (note that this currently isn't consistent - as in … is used when there is a single missing character, and if you encounter such a case, please correct it)
+* Use □ to represent a single missing character from the manuscripts, and … to represent multiple (note that this currently isn't consistent - as in … is used when there is a single missing character, and if you encounter such a case, please correct it) (□ replaced the earlier � on 2026-12-11, the person asked: � is the computer's "encoding error" sign; □ is what the Chinese editions of excavated texts use for a lost character)
 * Apart from the translation section, everything else here should be considered a fact and thus should be handled with the utmost care
 
 Transcription conventions for `mw` and `sh` (agreed while transcribing; see `content/chinese/usage` for many examples). Both are our own transcriptions, made from the photos; the editions (Jicheng, 上博（三）) and Shaughnessy are references, not rules (the user, 2026-12-08). Until 2026-12-08 our Shanghai transcription was the key `sh2` and `sh` was Shaughnessy's; they were merged (the user agreed), and Shaughnessy's text, with a list of its differences from ours, is in `content/sources/Unearthing the Changes - Xangai.pt-br.md`. In older notes (notes/), "sh2" means our transcription:
 * Write exactly what is on the manuscript: no editorial punctuation, and the character as written, not the reading. Jicheng prints `X(Y)` for "X read as Y" and `X〈Y〉` for "X, a mistake for Y": we keep X in both cases (e.g. Hex05L5 is written 六五 on the silk, though Jicheng corrects it to 九五).
-* Jicheng's `【X】` means X is lost on the silk and restored by the editors: we write � (exactly one character clearly lost) or … (more, or an unknown count). Never copy the received text (or biroco's `[ ]`) into a gap.
+* Jicheng's `【X】` means X is lost on the silk and restored by the editors: we write □ (exactly one character clearly lost) or … (more, or an unknown count). Never copy the received text (or biroco's `[ ]`) into a gap.
 * Keep the silk's marks: the hook-shaped 句讀 mark on the silk (Jicheng prints it as 乚) is written 乚; the ditto mark 重文號 is written ＝ (e.g. 童＝蒙＝ = 童蒙童蒙). A small round dot between the lines (Hex41L1; Jicheng: there it is a 句讀 mark like 乚) is written ・.
 * A wholly lost line is written `mw: …` / `sh: …` (so we know it was checked).
 * `〔X〕` (with 〔 〕) marks a character restored by us from the same manuscript's own surviving text, where the strip or silk with it is lost (丁四新 uses the same brackets); never from the received text. So far only Hex04 `name.sources.sh`: 〔[[尨-sh]]〕, from the 尨 of lines 4-6 (the user asked, 2026-12-10).

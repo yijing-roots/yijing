@@ -21,7 +21,7 @@ zhouyi: # judgement
   sources:
     re: |
       姤：女壯，勿用取女。
-    mw: �女壯勿用取女乚
+    mw: □女壯勿用取女乚
     sh: 敂[[sh-outer-red]]女藏勿用取女
 variants:
   - s: jd
