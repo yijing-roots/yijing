@@ -4549,3 +4549,300 @@ b: {戊子，晉侯彪卒 @左 昭公 10}: "no dia 戊子, morreu 彪, senhor de
 ## 秋
 a: {秋日淒淒，百卉具腓 @詩 小雅 四月}: "os dias de outono (秋) são frios; todas as plantas murcham".
 b: {春秋匪解，享祀不忒 @詩 魯頌 閟宮}: "primavera e outono (春秋) sem descanso, os sacrifícios sem falta".
+
+## 隱
+b: {天下有道則見，無道則隱 @論 泰伯}: 孔子: "quando o mundo tem o caminho, mostra-te; quando não tem, esconde-te (隱)"; {耿耿不寐，如有隱憂 @詩 國風 柏舟}: "acordado, sem dormir, como quem tem uma dor escondida (隱憂)".
+c: {惻隱之心，人皆有之 @孟 告子上}: "o coração que se compadece (惻隱), todos os homens o têm".
+d: {隱而不窮 @淮 詮言訓}: o sábio: "escondido (隱), e não acabado".
+
+## 悶
+c: {悶然而後應 @莊 德充符}: 哀駘它, o homem feio que todos amavam: "abafado, calado (悶然), só depois respondia".
+d: {其政悶悶，其民純純 @淮 道應訓}: citando o 老子: "quando o governo é fechado, obscuro (悶悶), o povo é simples".
+
+## 普
+b: {謂民力之普存也 @左 桓公 6}: o sacrifício de animais gordos mostra "que a força do povo está em toda parte (普) preservada".
+c: {普天之下，莫非王土 @孟 萬章上}: citando o Shijing: "sob todo o céu (普天), não há terra que não seja do rei" (o Shijing que temos escreve 溥天).
+d: {普施利物，不於其身 @史 卷1}: o imperador 嚳: "distribuía a todos (普) e beneficiava as coisas, não a si mesmo".
+
+## 誠
+a: {謝于誠歸 @詩 大雅 崧高}: 申伯 volta para o sul: "para 謝 ele volta de verdade (誠)".
+b: {明允篤誠 @左 文公 18}: os oito homens de talento de 高陽氏: "claros, fiéis, firmes e sinceros (誠)".
+c: {反身而誠，樂莫大焉 @孟 盡心上}: "voltar-se para si e achar-se verdadeiro (誠): não há alegria maior".
+
+## 化
+a: {肆予大化誘我友邦君 @書 大誥}: o rei: "por isso eu, muito, transformo (化) e conduzo os senhores dos países aliados".
+b: {人生始化曰魄 @左 昭公 7}: "quando o homem nasce, a primeira transformação (化) se chama 魄 (a alma do corpo)".
+c: {有如時雨化之者 @孟 盡心上}: os modos de ensinar do senhor: "há os que transformam (化) como a chuva no tempo certo".
+
+## 造
+a: {造舟為梁，不顯其光 @詩 大雅 大明}: o casamento do rei 文: "juntou (造) barcos para fazer uma ponte; não é brilhante o seu esplendor?"; {肆成人有德，小子有造 @詩 大雅 思齊}: "os adultos têm virtude, os jovens têm realização (造)".
+b: {文王所以造周，不是過也 @左 宣公 15}: "o modo como o rei 文 fundou (造) Zhou não foi além disso".
+c: {今病小愈，趨造於朝 @孟 公孫丑下}: "agora que a doença melhorou um pouco, ele correu para ir (造) à corte".
+
+## 水
+a: {豐水東注，維禹之績 @詩 大雅 文王有聲}: "o rio 豐 (豐水) corre para o leste: é obra de 禹"; {相彼泉水，載清載濁 @詩 小雅 四月}: "vejo a água (水) da fonte: ora limpa, ora turva".
+c: {平地注水，水流濕 @荀 大略篇}: "derramando água no chão plano, a água corre para o úmido (濕)" — a mesma imagem do 文言 do [[Hex01L5]], para dizer que cada um busca o seu igual.
+
+## 燥
+b: {以辟燥濕寒暑 @左 襄公 17}: a casa serve "para se proteger do seco e do úmido (燥濕), do frio e do calor".
+c: {均薪施火，火就燥 @荀 大略篇}: "pondo a lenha por igual e acendendo o fogo, o fogo vai para o seco (燥)" (como no 文言).
+d: {故寒暑燥濕，以類相從 @淮 泰族訓}: "por isso o frio e o calor, o seco (燥) e o úmido seguem cada um a sua espécie".
+
+## 萬
+a: {綏萬邦，婁豐年 @詩 周頌 桓}: "pacifica os dez mil (萬) países, dá anos de fartura muitas vezes"; {畀我尸賓，壽考萬年 @詩 小雅 信南山}: "dá ao nosso representante dos mortos e aos hóspedes vida longa, dez mil (萬) anos".
+b: {五鄉一帥，故萬人為一軍 @國 齊語}: "cinco distritos têm um comandante: assim, dez mil (萬) homens fazem um exército".
+c: {萬物皆備於我矣 @孟 盡心上}: "as dez mil coisas (萬物) estão todas completas em mim".
+
+## 本
+a: {文王孫子，本支百世 @詩 大雅 文王}: "os filhos e netos do rei 文: o tronco (本) e os ramos, por cem gerações"; {枝葉未有害，本實先撥 @詩 大雅 蕩}: "os ramos e as folhas ainda não sofreram, mas a raiz (本) já foi arrancada".
+b: {德、義，利之本也 @左 僖公 27}: "a virtude e o justo são a raiz (本) do proveito".
+c: {不揣其本，而齊其末 @孟 告子下}: "sem medir a base (本), igualar as pontas".
+
+## 民
+a: {民之失德，乾餱以愆 @詩 小雅 伐木}: "quando o povo (民) perde a boa vontade, é por um bolo seco (uma falta pequena)".
+b: {邾子曰，苟利於民，孤之利也 @左 文公 13}: o senhor de 邾, sobre mudar a capital: "se é proveito para o povo (民), é o meu proveito".
+c: {民為貴，社稷次之，君為輕 @孟 盡心下}: "o povo (民) é o mais importante; os altares do país vêm depois; o senhor é o menos".
+
+## 統
+c: {然後恭敬以先之，忠信以統之 @荀 仲尼篇}: "depois, adiante, o respeito; e a lealdade e a confiança para conduzir (統) tudo".
+d: {若夫總方略，一統類，齊言行 @外傳 卷第4}: o grande letrado: "reúne os planos, une (統) as categorias, iguala as palavras e os atos".
+
+## 體
+a: {方苞方體，維葉泥泥 @詩 大雅 行葦}: os juncos à beira do caminho: "começam a brotar, começam a tomar corpo (體); as folhas são lustrosas".
+b: {相鼠有體，人而無禮 @詩 國風 相鼠}: "olha o rato: tem corpo (體); um homem, e sem ritos!".
+c: {人之有是四端也，猶其有四體也 @孟 公孫丑上}: "o homem tem estes quatro começos (da virtude) como tem quatro membros (四體)".
+
+## 凝
+b: {手如柔荑，膚如凝脂 @詩 國風 碩人}: a noiva: "as mãos como brotos macios, a pele como gordura coalhada (凝脂)".
+c: {用志不分，乃凝於神 @莊 達生}: o velho corcunda que pegava cigarras: "a vontade sem se dividir se concentra (凝) no espírito".
+d: {無所凝滯 @淮 俶真訓}: o espírito livre "não tem onde coalhar e parar (凝滯)".
+
+## 賤
+b: {昭文章，明貴賤，辨等列 @左 隱公 5}: para que servem os ritos da caça: "mostrar os ornamentos, esclarecer o nobre e o baixo (貴賤), distinguir as categorias".
+c: {體有貴賤，有小大 @孟 告子上}: "o corpo tem partes nobres e baixas (貴賤), pequenas e grandes".
+d: {雖貧賤，不以利累形 @淮 道應訓}: "mesmo pobre e de baixa condição (貧賤), não prende o corpo ao lucro".
+
+## 雷
+a: {如雷如霆，徐方震驚 @詩 大雅 常武}: o exército do rei: "como o trovão (雷), como o raio: o país de 徐 treme de medo (震驚)".
+b: {秋大熟，未穫，天大雷電以風 @書 金縢}: "no outono, a colheita madura e ainda não colhida, o céu trovejou (雷), relampejou e ventou"; {主震雷，長也，故曰元 @國 晉語四}: numa consulta do Yi: "o (trigrama) 震 é o trovão (雷), o mais velho: por isso diz 元".
+c: {戶內之煩壤，雷霆處之 @莊 達生}: "no lixo dentro de casa mora (o espírito chamado) 雷霆".
+
+## 養
+a: {於鑠王師，遵養時晦 @詩 周頌 酌}: "ah, o brilhante exército do rei! seguiu e cuidou (養) dele no tempo escuro".
+b: {命在養民 @左 文公 13}: o senhor de 邾, que mudou a capital mesmo com o presságio ruim para ele: "o (meu) mandato está em nutrir (養) o povo".
+c: {以天下養，養之至也 @孟 萬章上}: "sustentar (os pais) com o mundo inteiro é o máximo do sustento (養)".
+
+## 陷
+b: {將食，張，如廁，陷而卒 @左 成公 10}: o senhor de 晉, que sonhara com um demônio: "ia comer, sentiu o ventre inchar, foi à latrina, caiu (陷) e morreu".
+c: {及陷於罪，然後從而刑之，是罔民也 @孟 梁惠王上}: "esperar que caiam (陷) no crime e então castigá-los é armar uma rede para o povo".
+
+## 掇
+b: {采采芣苢，薄言掇之 @詩 國風 芣苢}: "colhe, colhe a tanchagem: vamos apanhá-la (掇)".
+c: {見痀僂者承蜩，猶掇之也 @莊 達生}: o corcunda que pegava cigarras com a vara "como quem as apanha (掇) com a mão".
+
+## 諸
+a: {既有肥羜，以速諸父 @詩 小雅 伐木}: "já temos cordeiros gordos: convidemos os tios (諸父, os irmãos do pai)"; {邦君諸侯，莫肯朝夕 @詩 小雅 雨無正}: "os senhores dos países, os príncipes (諸侯), nenhum vem de manhã e de tarde (à corte)".
+b: {秋，諸侯盟 @左 僖公 5}: "no outono, os príncipes (諸侯) fizeram aliança".
+c: {諸侯之寶三：土地、人民、政事 @孟 盡心下}: "os tesouros dos príncipes (諸侯) são três: a terra, o povo e o governo".
+
+## 疚
+a: {匪載匪來，憂心孔疚 @詩 小雅 杕杜}: a mulher do soldado: "não vem o carro, não vem ele: o coração aflito sofre muito (孔疚)".
+b: {行禮不疚，義也 @國 周語上}: "cumprir os ritos sem falha (不疚) é o justo"; {煢煢余在疚 @左 哀公 16}: o duque 哀 na morte de 孔子: "sozinho, estou no luto (疚)".
+c: {故內省而不疚於道 @呂 卷十四}: "por isso, olhando para dentro, não acha mal (不疚) no caminho".
+
+## 通
+b: {贄幣不通 @左 襄公 14}: "os presentes de visita não circulam (不通)" (entre os 戎 e os chineses).
+c: {子不通功易事，以羨補不足 @孟 滕文公下}: "se não fazes circular (通) os trabalhos e trocar os produtos, para o que sobra suprir o que falta…".
+d: {天下之物，無不通者 @淮 主術訓}: "das coisas do mundo, nenhuma deixa de passar (通)".
+
+## 財
+b: {竊人之財，猶謂之盜 @左 僖公 24}: "roubar os bens (財) de alguém se chama ladrão".
+c: {此爲輟民之事，靡民之財 @墨 節葬下}: o enterro luxuoso "interrompe o trabalho do povo e gasta os bens (財) do povo".
+d: {散財物，焚甲兵 @淮 原道訓}: 禹 "distribuiu os bens (財物), queimou as armaduras e as armas".
+
+## 榮
+b: {合諸侯以為榮也 @左 襄公 3}: "reunir os príncipes é tido como glória (榮)".
+c: {榮辱立，然後覩所病 @莊 則陽}: "quando a glória e a vergonha (榮辱) se firmam, aí se vê o que faz sofrer".
+
+## 牧
+a: {爾牧來思，何蓑何笠 @詩 小雅 無羊}: "teus pastores (牧) vêm, com capa de palha e chapéu"; {矢于牧野，維予侯興 @詩 大雅 大明}: "juraram no campo de 牧 (牧野, a batalha contra Shang)".
+b: {不有行者，誰扞牧圉 @左 僖公 28}: "se ninguém partir, quem vai guardar os pastores e os cavalariços (牧圉)?".
+c: {牛羊又從而牧之 @孟 告子上}: a montanha 牛山: "os bois e os carneiros ainda vêm pastar (牧) os brotos".
+
+## 罰
+a: {克明德慎罰 @書 康誥}: o rei 文 "soube fazer brilhar a virtude e ser cuidadoso com as punições (罰)".
+c: {省刑罰，薄稅斂 @孟 梁惠王上}: "diminuir as punições (刑罰), aliviar os impostos".
+
+## 崇
+a: {臨衝閑閑，崇墉言言 @詩 大雅 皇矣}: o ataque a 崇: "as torres de assalto avançam devagar; as muralhas altas (崇墉) são imponentes"; {既伐于崇，作邑于豐 @詩 大雅 文王有聲}: "depois de atacar 崇 (o país), fundou a cidade de 豐".
+b: {誰謂宋遠，曾不崇朝 @詩 國風 河廣}: "quem diz que 宋 é longe? não leva nem uma manhã inteira (崇朝)"; {尊秦也，謂之崇德 @左 文公 2}: "honrar 秦: isso se chama elevar (崇) a virtude".
+
+## 教
+a: {飲之食之，教之誨之 @詩 小雅 緜蠻}: "dá-lhe de beber e de comer, ensina-o (教) e instrui-o"; {教誨爾子，式穀似之 @詩 小雅 小宛}: "ensina (教) teus filhos, para que sejam bons como tu".
+b: {子之能仕，父教之忠，古之制也 @左 僖公 23}: "quando o filho pode servir, o pai lhe ensina (教) a lealdade: é a regra antiga".
+c: {制其田里，教之樹畜 @孟 盡心上}: o rei 文 "repartiu os campos e lhes ensinou (教) a plantar e a criar animais".
+
+## 敕
+c: {景公敕五子之傅而失言晏子諫 @晏 卷一}: o título de uma história: "o duque 景 dá ordens (敕) aos tutores dos cinco filhos e fala mal; 晏子 o adverte".
+d: {方刺史奏事時，宜明申敕 @漢 卷83}: "quando os inspetores vierem relatar, é preciso dar instruções (申敕) claras".
+
+## 閉
+a: {予不敢閉于天降威 @書 大誥}: o rei: "não ouso fechar-me (閉) ao castigo que o céu manda".
+b: {秦饑，晉閉之糴，故秦伯伐晉 @左 僖公 15}: "秦 passava fome; 晉 fechou (閉) a venda de grãos: por isso o senhor de 秦 atacou 晉".
+c: {水之性，不雜則清，莫動則平，鬱閉而不流 @莊 刻意}: "a natureza da água: sem mistura, é limpa; sem movimento, é plana; mas fechada (閉) e parada, não corre (e não fica limpa)".
+
+## 篤
+a: {篤公劉，匪居匪康 @詩 大雅 公劉}: "o firme (篤) 公劉 não ficou parado, não descansou".
+b: {盡力莫如敦篤 @左 成公 13}: "para dar toda a força, nada como ser sólido e firme (敦篤)".
+c: {夏蟲不可以語於冰者，篤於時也 @莊 秋水}: "não se pode falar do gelo com o inseto do verão: ele está preso (篤) à sua estação".
+
+## 多
+a: {思皇多士，生此王國 @詩 大雅 文王}: "os muitos (多) oficiais ilustres nasceram neste reino"; {惟爾多方，罔堪顧之 @書 多方}: "vós, os muitos (多) países, nenhum foi capaz de olhar (o céu)".
+b: {死而多怨 @左 成公 17}: "morreu, e com muitos (多) rancores".
+c: {萬取千焉，千取百焉，不為不多矣 @孟 梁惠王上}: "de dez mil, tomar mil; de mil, tomar cem: não é pouco (不多)".
+
+## 土
+a: {克恤西土 @書 康王之誥}: os reis 文 e 武 "souberam cuidar da terra (土) do oeste"; {旻天疾威，敷于下土 @詩 小雅 小旻}: "o céu severo espalha sua cólera sobre a terra (土) de baixo".
+b: {《坤》，土也 @左 莊公 22}: numa consulta do Yi (sobre o menino 敬仲): "坤 é a terra (土)".
+c: {率土之濱，莫非王臣 @孟 萬章上}: citando o Shijing: "até as margens da terra (土), não há quem não seja súdito do rei".
+
+## 照
+a: {明明上天，照臨下土 @詩 小雅 小明}: "o céu brilhante de cima ilumina (照) a terra de baixo".
+b: {日居月諸，照臨下土 @詩 國風 日月}: "ó sol, ó lua, que iluminais (照) a terra de baixo".
+c: {日月之所照，舟車之所及 @墨 尚賢下}: "onde o sol e a lua iluminam (照), onde os barcos e os carros chegam".
+
+## 男
+a: {大人占之，維熊維羆，男子之祥 @詩 小雅 斯干}: o adivinho interpreta o sonho: "ursos e ursos-pardos: são sinal de menino (男子)".
+b: {男女同姓，其生不蕃 @左 僖公 23}: "se o homem e a mulher (男女) têm o mesmo sobrenome, os filhos não prosperam".
+c: {男女居室，人之大倫也 @孟 萬章上}: "o homem e a mulher (男女) morarem juntos é a grande relação humana".
+
+## 昭
+a: {君子萬年，介爾昭明 @詩 大雅 既醉}: "senhor, por dez mil anos, que te seja dada a luz clara (昭明)".
+b: {臧哀伯諫曰：君人者，將昭德塞違 @左 桓公 2}: "quem governa os homens deve fazer brilhar (昭) a virtude e fechar o caminho ao erro".
+
+## 嚴
+a: {有嚴有翼，共武之服 @詩 小雅 六月}: os soldados: "severos (嚴) e respeitosos, cumprem juntos o serviço das armas".
+b: {天命降監，下民有嚴 @詩 商頌 殷武}: "o mandato do céu desce e vigia; o povo de baixo é respeitoso (嚴)".
+c: {凡聽：威嚴猛厲，而不好假道人，則下畏恐而不親 @荀 王制篇}: "ao ouvir (os casos): se é severo (威嚴) e duro e não gosta de abrir caminho às pessoas, os de baixo têm medo e não se aproximam".
+
+## 定
+a: {天保定爾，亦孔之固 @詩 小雅 天保}: "o céu te protege e te firma (定), muito sólido"; {文定厥祥，親迎于渭 @詩 大雅 大明}: "o rei 文 fixou (定) o bom presságio e foi em pessoa buscar a noiva no 渭".
+b: {命于帝廷，溥有四方，以定尔子孫于下地 @書 金縢}: "recebeu o mandato na corte do Senhor, para ter as quatro direções e firmar (定) os vossos descendentes na terra de baixo".
+
+## 赦
+b: {遂赦之 @左 昭公 7}: "e então o perdoou (赦)".
+c: {斷罪不赦 @墨 迎敵祠}: "julga a culpa e não perdoa (不赦)".
+
+## 疆
+a: {報以介福，萬壽無疆 @詩 小雅 信南山}: "retribui-se com grande felicidade: dez mil anos de vida, sem limite (無疆)"; {式辟四方，徹我疆土 @詩 大雅 江漢}: "abriu as quatro direções, demarcou as nossas terras (疆土)".
+b: {疆埸日駭 @左 昭公 27}: "as fronteiras (疆埸) se alarmam a cada dia".
+c: {域民不以封疆之界 @孟 公孫丑下}: "não é com as fronteiras (封疆) que se guarda o povo".
+
+## 聚
+b: {敬，德之聚也 @左 僖公 33}: "o respeito é onde a virtude se junta (聚)".
+c: {得其心有道：所欲，與之聚之 @孟 離婁上}: "há um caminho para ganhar o coração (do povo): o que ele deseja, juntar (聚) para ele".
+
+## 掩
+c: {存乎人者，莫良於眸子，眸子不能掩其惡 @孟 離婁上}: "no homem, nada é melhor que a pupila: a pupila não consegue esconder (掩) o mal".
+d: {故先王之法，畋不掩群 @淮 主術訓}: "a lei dos reis antigos: na caça, não cercar (掩) o bando inteiro".
+
+## 飪
+b: {失飪不食，不時不食 @論 鄉黨}: 孔子: "comida mal cozida (失飪) não comia; fora da hora não comia".
+c: {宰夫朝服設飧：飪一牢 @儀 聘禮}: o intendente arruma a refeição do hóspede: "um conjunto de animais cozidos (飪)".
+
+## 俗
+c: {由今之道，無變今之俗 @孟 告子下}: "seguindo o caminho de hoje, sem mudar os costumes (俗) de hoje…".
+d: {法度者，所以論民俗而節緩急也 @淮 氾論訓}: "as leis servem para considerar os costumes (俗) do povo e regular o lento e o urgente".
+
+## 留
+a: {不留不處，三事就緒 @詩 大雅 常武}: o exército do rei: "sem demorar (不留), sem ficar, as três tarefas se cumprem".
+b: {丘中有麻，彼留子嗟 @詩 國風 丘中有麻}: "no morro há cânhamo; lá está 子嗟 da família 留" (um nome).
+c: {善無主於心者不留 @墨 修身}: "o bem que não tem raiz no coração não fica (不留)".
+
+## 講
+b: {間朝以講禮 @左 昭公 13}: "entre as audiências, estudam e discutem (講) os ritos".
+c: {協於藝，講於仁，得之者強 @禮 禮運}: "harmonizar-se nas artes, exercitar-se (講) na bondade: quem o consegue é forte".
+d: {相與共講習讀之 @史 卷24}: "juntos discutem, praticam (講習) e leem (os textos)".
+
+## 度
+a: {其軍三單，度其隰原 @詩 大雅 公劉}: 公劉 "mediu (度) as terras baixas e os planaltos"; {他人有心，予忖度之 @詩 小雅 巧言}: "o outro tem o seu pensamento: eu o adivinho (忖度)".
+b: {不度德，不量力 @左 隱公 11}: "não mediu (度) a virtude, não pesou a força (e atacou)".
+c: {故禮義法度者，應時而變者也 @莊 天運}: "os ritos, o justo e as medidas (法度) mudam conforme o tempo".
+
+## 絕
+a: {是伐是肆，是絕是忽 @詩 大雅 皇矣}: o ataque a 崇: "atacaram, avançaram, cortaram (絕), destruíram".
+b: {見惡，如農夫之務去草焉，芟夷蘊崇之，絕其本根 @左 隱公 6}: "vendo o mal, (faz-se) como o lavrador que arranca as ervas: corta, amontoa, e corta (絕) a raiz".
+d: {中國之不絕如線 @淮 要略}: no tempo do duque 桓: "o país do meio não se rompia (不絕), como um fio (por um fio)".
+
+## 恭
+a: {溫溫恭人，如集于木 @詩 小雅 小宛}: "o homem brando e respeitoso (恭), como (o pássaro) pousado na árvore (com cuidado)".
+b: {不忘恭敬，民之主也 @左 宣公 2}: o assassino enviado, vendo 趙盾 já vestido para a corte de madrugada: "não esquece o respeito (恭敬): é um senhor do povo".
+c: {恭敬者，幣之未將者也 @孟 盡心上}: "o respeito (恭敬) é o presente antes de ser entregue".
+
+## 因
+a: {維此王季，因心則友 @詩 大雅 皇矣}: "este 王季, seguindo (因) o coração, era bom irmão"; {因是謝人，以作爾庸 @詩 大雅 崧高}: "apoiado (因) nesta gente de 謝, faz a tua cidade".
+b: {出因其資，入用其寵 @左 僖公 15}: "(o senhor de 晉) saiu apoiado (因) nos recursos de 秦, entrou (no seu país) com o favor de 秦".
+c: {因其國家，去其無用，足以倍之 @墨 節用上}: "apoiando-se (因) no próprio país, tirando o inútil, basta para dobrar (a riqueza)".
+
+## 異
+a: {成不以富，亦祗以異 @詩 小雅 我行其野}: "não é pela riqueza, é só pela diferença (異, um novo amor)".
+b: {有異志焉 @左 成公 15}: "tinha outras intenções (異志)".
+c: {不為者與不能者之形，何以異 @孟 梁惠王上}: "a aparência de quem não faz e de quem não pode: em que diferem (異)?".
+
+## 敢
+a: {黽勉從事，不敢告勞 @詩 小雅 十月之交}: "esforço-me no serviço e não ouso (不敢) dizer que estou cansado"; {敬天之怒，無敢戲豫 @詩 大雅 板}: "respeita a cólera do céu: não ouses (無敢) brincar e folgar".
+b: {豈不爾思，畏子不敢 @詩 國風 大車}: "como não pensaria em ti? mas te temo e não ouso (不敢)".
+c: {敢問 @孟 萬章上}: a fórmula de quem pergunta: "ouso perguntar (敢問)…".
+
+## 懼
+a: {將恐將懼，維予與女 @詩 小雅 谷風}: "no tempo do medo, do temor (懼), éramos só eu e tu".
+b: {見之，懼而歸 @左 宣公 4}: o senhor de 邧 vê a tigresa amamentando o menino abandonado: "assustou-se (懼) e voltou".
+c: {能無懼而已矣 @孟 公孫丑上}: sobre a coragem: "basta ser capaz de não ter medo (無懼)".
+
+## 靜
+a: {爾庶邦君越庶士、御事，罔不反曰：艱大，民不靜 @書 大誥}: "vós, senhores dos países, oficiais e administradores, todos respondestes: 'é muito difícil, o povo não está quieto (不靜)'".
+b: {靜女其姝，俟我於城隅 @詩 國風 靜女}: "a moça tranquila (靜女) é bonita; espera por mim no canto da muralha".
+c: {全而无非，動靜无過 @莊 天下}: "inteiro e sem erro: no movimento e na quietude (動靜), sem falta".
+
+## 社
+a: {以我齊明，與我犧羊，以社以方 @詩 小雅 甫田}: "com os nossos grãos puros e os nossos carneiros, sacrificamos ao deus da terra (社) e às quatro direções".
+b: {禮，經國家、定社稷、序民人、利後嗣者也 @左 隱公 11}: "os ritos ordenam o país, firmam os altares da terra e dos grãos (社稷), põem em ordem o povo e beneficiam os descendentes".
+c: {民為貴，社稷次之，君為輕 @孟 盡心下}: "o povo é o mais importante; os altares da terra e dos grãos (社稷) vêm depois; o senhor é o menos".
+
+## 深
+a: {戰戰兢兢，如臨深淵，如履薄冰 @詩 小雅 小旻}: "tremendo, com cuidado, como à beira de um abismo fundo (深淵), como quem pisa gelo fino"; {高岸為谷，深谷為陵 @詩 小雅 十月之交}: "as margens altas viram vale, os vales fundos (深谷) viram colina".
+b: {就其深矣，方之舟之 @詩 國風 谷風}: "onde (o rio) é fundo (深), atravessa de jangada e de barco".
+c: {居之安則資之深 @孟 離婁下}: "quem mora em paz (no que aprendeu) tira dele fundo (深)".
+
+## 稱
+a: {惟兹惟德稱，用乂厥辟 @書 君奭}: "só por isso, pela virtude que se ergueu (稱), ajudaram o seu soberano".
+b: {彼其之子，不稱其服 @詩 國風 候人}: "aquele senhor não está à altura (不稱) da roupa que veste"; {是行也，祭仲知之，故稱疾不往 @左 桓公 18}: "祭仲 sabia (do perigo da viagem): por isso alegou (稱) doença e não foi".
+c: {厚親不稱行，而類行 @墨 大取}: "amar muito os parentes não se mede (稱) pela conduta".
+
+## 族
+a: {言旋言歸，復我邦族 @詩 小雅 黃鳥}: "volto, regresso, de novo ao meu país e ao meu clã (族)".
+b: {麟之角，振振公族 @詩 國風 麟之趾}: "os chifres do 麟: numerosos e nobres, os do clã (族) do senhor".
+c: {內者宗族，外者鄉里 @墨 明鬼下}: "os de dentro, a família e o clã (宗族); os de fora, a aldeia".
+
+## 宅
+a: {公不敢不敬天之休，來相宅 @書 洛誥}: o rei a 周公: "vós não ousastes deixar de respeitar a graça do céu: viestes ver o lugar da morada (宅)".
+b: {宅殷土芒芒 @詩 商頌 玄鳥}: "(o povo de Shang) morou (宅) na terra de 殷, imensa".
+c: {曠安宅而弗居，舍正路而不由，哀哉 @孟 離婁上}: "deixar vazia a casa (宅) segura e não morar nela, largar o caminho certo e não andar nele: que pena!".
+
+## 誥
+a: {我不惟多誥，我惟祗告爾命 @書 多方}: o rei: "não faço muitos anúncios (誥): só vos anuncio com respeito o mandato".
+b: {康誥曰：父不慈，子不祗，兄不友，弟不共，不相及也 @左 僖公 33}: citando o 康誥: "se o pai não é bom, se o filho não é respeitoso…, (a culpa de um) não passa ao outro".
+
+## 懲
+a: {民之訛言，寧莫之懲 @詩 小雅 正月}: "os boatos do povo: ninguém os corrige (懲)"; {哀今之人，胡憯莫懲 @詩 小雅 十月之交}: "pobre gente de hoje: por que ninguém se corrige (懲)?".
+b: {古者明王，伐不敬，取其鯨鯢而封之，以為大戮，於是乎有京觀，以懲淫慝 @左 宣公 12}: "os reis sábios antigos… fizeram os montes (de corpos) para advertir (懲) os maus" (o fim de uma batalha).
+
+## 茂
+a: {如彼歲旱，草不潰茂 @詩 大雅 召旻}: "como num ano de seca, as ervas não crescem fartas (茂)"; {樂只君子，德音是茂 @詩 小雅 南山有臺}: "alegre o senhor: sua boa fama é abundante (茂)".
+b: {子之茂兮，遭我乎峱之道兮 @詩 國風 還}: "como és belo (茂)! encontraste-me no caminho de 峱".
+c: {天寒旣至，霜雪旣降，吾是以知松柏之茂也 @莊 讓王}: "quando chega o frio e caem a geada e a neve, é que se vê o verde (茂) dos pinheiros e ciprestes".
+
+## 今
+a: {心之憂矣，寧自今矣 @詩 大雅 瞻卬}: "a aflição do coração: será só de agora (今)?"; {哀今之人，胡憯莫懲 @詩 小雅 十月之交}: "pobre gente de hoje (今)…".
+b: {今君即位，其無蒲、狄乎 @左 僖公 24}: "agora (今) que vós subistes ao trono, não haverá mais (casos como os de) 蒲 e 狄?".
+c: {今之人，修其天爵以要人爵 @孟 告子上}: "os homens de hoje (今) cultivam a nobreza do céu para conseguir a nobreza dos homens".
