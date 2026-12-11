@@ -3672,3 +3672,68 @@ b: {三十九年，戰于千畝，王師敗績于姜氏之戎 @國 周語上}: "
 ## 驚
 a: {徐方繹騷，震驚徐方。如雷如霆，徐方震驚 @詩 大雅 常武}: "a terra de 徐 se agita; (o rei) sacode e assusta (震驚) a terra de 徐; como o trovão, como o raio, 徐 se sacode e se assusta (震驚)" (o mesmo 震驚 do [[Hex51]]); {蕭蕭馬鳴，悠悠斾旌。徒御不驚 @詩 小雅 車攻}: "os cavalos relincham, as bandeiras ondulam; os homens a pé e os cocheiros não se espantam (不驚)".
 b: {金奏作於下。驚而走出 @左 成公 12}: "os sinos tocaram embaixo (da sala): (郤至) assustou-se (驚) e saiu correndo".
+
+## 根
+b: {絕其本根 @左 隱公 6}: "cortar a raiz (本根)" (das ervas daninhas, como faz o lavrador); {本根猶樹，枝葉益長 @國 晉語八}: "se a raiz (本根) ainda está plantada, os galhos e as folhas crescem mais".
+
+## 止
+a: {營營青蠅，止于棘 @詩 小雅 青蠅}: "zunindo, as moscas varejeiras pousam (止) no espinheiro"; {鳳皇于飛，翽翽其羽，亦集爰止 @詩 大雅 卷阿}: "a fênix voa, as asas batendo; também se junta e pousa (止)"; {庭燎之光，君子至止 @詩 小雅 庭燎}: "a luz das tochas do pátio: o senhor chegou" (止 no fim do verso, sem sentido próprio).
+b: {今日之事，不愆于六步、七步，乃止齊焉 @書 牧誓}: "na tarefa de hoje, não passem de seis, sete passos: então parem (止) e alinhem-se"; {公怒，止之 @左 僖公 14}: "o duque se irritou e a reteve (止)".
+
+## 訐
+b: {且往觀乎，洧之外，洵訐且樂 @詩 國風 溱洧}: "vamos ver? além do rio 洧 é de fato amplo (訐) e alegre"; {惡訐以爲直者 @論 陽貨}: "detesto quem acusa (訐) os outros e acha que isso é ser reto".
+
+## 餘
+a: {匪伊垂之，帶則有餘 @詩 小雅 都人士}: "não é que ele a deixe cair: a faixa é que tem sobra (有餘)"; {周餘黎民，靡有孑遺 @詩 大雅 雲漢}: "do povo que restou (餘) de Zhou, não sobrou ninguém" (a seca).
+b: {於我乎，夏屋渠渠，今也每食無餘 @詩 國風 權輿}: "ah, para mim: as casas grandes, enormes; e hoje, em cada refeição, não sobra (無餘) nada"; {畏首畏尾，身其餘幾 @左 文公 17}: "temer pela cabeça e temer pela cauda: o que sobra (餘) do corpo?".
+
+## 奪
+a: {人有民人，女覆奪之 @詩 大雅 瞻卬}: "os outros tinham a sua gente; tu, ao contrário, a tomaste (奪)".
+b: {王奪鄭伯政，鄭伯不朝 @左 桓公 5}: "o rei tirou (奪) do conde de 鄭 o governo; o conde de 鄭 não veio mais à corte"; {不奪民時 @國 周語中}: "não tirar (奪) do povo o tempo (do trabalho no campo)".
+
+## 省
+a: {帝省其山，柞棫斯拔 @詩 大雅 皇矣}: "o Senhor do alto examinou (省) aquelas montanhas: os carvalhos foram arrancados"; {爾丕克遠省 @書 大誥}: "vós sabeis olhar (省) longe (para trás)".
+b: {內省不疚，夫何憂何懼 @論 顏淵}: "se, examinando-se (省) por dentro, não há doença, o que temer?"; {貶食省用 @左 僖公 21}: "comer menos e reduzir (省) os gastos" (numa seca).
+
+## 吏
+b: {軍吏曰：「請待之 @左 僖公 25}: "os oficiais (吏) do exército disseram: 'peço que o esperemos'"; {王乃使司徒咸戒公卿、百吏、庶民 @國 周語上}: "o rei mandou o 司徒 avisar todos os ministros, os cem oficiais (百吏) e o povo" (o 百吏 de Fuyang, [[Hex29L5]]).
+
+## 罪
+* Os textos que temos são, quase todos, cópias feitas depois de Qin, que escrevem 罪 também onde o texto antigo teria 辠.
+a: {無罪無辜，讒口嚻嚻 @詩 小雅 十月之交}: "sem culpa (罪), sem crime, e as bocas caluniosas gritam"; {天降罪罟 @詩 大雅 召旻}: "o céu fez descer a rede (罟) da culpa (罪)".
+
+## 孟
+a: {孟侯，朕其弟，小子封 @書 康誥}: "príncipe mais velho (孟侯), meu irmão mais novo, jovem 封".
+b: {季文子、孟獻子皆儉 @國 周語中}: "季文子 e 孟獻子 eram ambos frugais" (孟 como nome de família: a casa dos 孟 de 魯, os descendentes do filho mais velho).
+
+## 唯
+a: {無非無儀，唯酒食是議 @詩 小雅 斯干}: "(a filha) não faz o mal nem o bem: só (唯) do vinho e da comida se ocupa".
+b: {唯命是聽 @國 晉語四}: "só (唯) a ordem (do senhor) eu ouço"; {唯是脯資，餼牽竭矣 @左 僖公 33}: "só (唯) a carne seca e as provisões…: os animais vivos acabaram".
+
+## 椽
+* Poucas vezes nos textos antigos: {以大宮之椽歸，為盧門之椽 @左 桓公 14}: "levaram os caibros (椽) do grande templo e fizeram deles os caibros da porta 盧".
+
+## 楑
+* Não aparece nos textos transmitidos que temos.
+
+## 賜
+b: {王賜之命，而惰於受瑞 @左 僖公 11}: "o rei lhe deu (賜) a investidura, e ele recebeu o sinete com desleixo" (como o 王三錫命 do [[Hex07L2]]); {子犯曰：「天賜也 @國 晉語四}: "子犯 disse: 'é um presente (賜) do céu'".
+
+## 邦
+a: {綏萬邦，婁豐年 @詩 周頌 桓}: "(o rei) pacifica os dez mil países (萬邦), e há anos de fartura seguidos"; {越小大邦用喪 @書 酒誥}: "e os países (邦) pequenos e grandes se perderam (pelo vinho)".
+b: {邦有道，貧且賤焉，恥也 @論 泰伯}: "quando o país (邦) tem o caminho, ser pobre e humilde é uma vergonha".
+
+## 晶
+* Não aparece nos textos transmitidos que temos (até os Han).
+
+## 丼
+* Os textos transmitidos que temos escrevem 井.
+
+## 贛
+* Nos textos antigos, quase só em nomes: 子贛 (o discípulo de Confúcio que os textos de hoje escrevem 子貢) e o rio 贛.
+
+## 寋
+* Quase não aparece nos textos que temos, que escrevem 蹇.
+
+## 鍵
+* Poucas vezes nos textos antigos (Reinos Combatentes e Han), como "tranca, fechadura".
