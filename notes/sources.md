@@ -9,7 +9,7 @@ Page numbers below are **PDF page numbers** (the books' printed numbers differ).
     * pp.7-14: overview photos of the strips
     * pp.17-74: strip close-ups, strip N on about p.16+N, several pieces per page read right to left. The editors' transcription is printed beside the strips (red marks printed in red). This is the view for character crops.
     * pp.135-218: 釋文考釋 (transcription + notes), strip 1 on p.140. Use as a _reference_ (not the source of truth) and quote its explanations.
-    * pp.220-254: comparison table (Shanghai, Mawangdui, received); pp.255-263: notes on the red/black marks
+    * pp.220-254: comparison table (Shanghai, Mawangdui, received); pp.255-264: notes on the red/black marks (附録二 關於符號的說明, book pp.251-260; book page = PDF page − 4 here); used for [[Shanghai marks]]
 * mawangdui-hi.pdf: 張政烺《馬王堆帛書周易經傳校讀》 — source page [[Zhang Zhenglang]]
     * pp.14-25: the silk photos of the Zhouyi. Upper (上) and lower (下) halves of the same columns are on facing pages, with column numbers printed at the bottom (p.14: 1上-16上, p.15: 1下-16下, p.16-17: 17-31, p.18-19: 32-46, p.20-21: 47-64, p.22-23: 65-80, p.24-25: 81-96). Grayscale, about 300 dpi. A hexagram does not always start a new column.
 * mawangdui-tudo.pdf: the whole of 張政烺's book (the same as mawangdui-hi.pdf, which has only the photos; 235 pages, image-only; found 2026-12-08). Book page = PDF page - 11 in the 校勘記 part. Contents: photos, 《六十四卦》釋文 (book p.45), 《六十四卦》校勘記 (book pp.69-94, PDF pp.80-105: a facsimile of 張政烺's handwritten collation notes, two manuscript sheets per page, numbered by note; messy and hard to read, but the source of Jicheng's notes), then the 二三子問, 繫辭, 易之義, 要 and 繆和 transcriptions and notes. For the Mawangdui literature pass.
