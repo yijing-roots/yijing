@@ -2484,3 +2484,27 @@ c: {己頻戚曰：惡用是鶃鶃者為哉 @孟 滕文公下}: "ele franziu o r
 ## 蔑
 a: {喪亂蔑資，曾莫惠我師 @詩 大雅 板}: "na morte e na desordem, não há recursos, ninguém ajuda o nosso povo".
 b: {若重問以召之，臣出晉君，君納重耳，蔑不濟矣 @左 僖公 10}: "se o chamardes com ricos presentes, eu expulso o senhor de 晉, vós instalais 重耳: não há o que não se consiga"; {狄，豺狼之德也，鄭未失周典，王而蔑之 @國 周語中}: "os 狄 têm a natureza dos chacais e lobos; 鄭 não perdeu as leis de Zhou, e o rei o despreza".
+
+## 音
+a: {威儀抑抑，德音秩秩 @詩 大雅 假樂}: "a sua dignidade é grave, a sua fala virtuosa é ordenada" (德音, "a boa fama, a palavra virtuosa"); {笙磬同音 @詩 小雅 鼓鍾}: "o órgão de boca e as pedras sonoras soam juntos".
+b: {睍睆黃鳥，載好其音 @詩 國風 凱風}: "o pássaro amarelo, tão bonito, e tão bela a sua voz".
+
+## 登
+a: {卬盛于豆，于豆于登 @詩 大雅 生民}: "enchemos os vasos 豆, os vasos 豆 e os vasos 登" (o sacrifício de 后稷); {弗惟德馨香，祀登聞于天 @書 酒誥}: "não é o perfume da virtude que sobe: o sacrifício (de 紂) chega ao céu (só com o cheiro do vinho)"; {誕先登于岸 @詩 大雅 皇矣}: "o Senhor do alto disse ao rei 文: … sobe primeiro à margem".
+b: {鳥獸之肉不登於俎 @左 隱公 5}: "a carne das aves e dos bichos que não sobe à mesa dos sacrifícios" (o duque não caça o que não serve aos ritos).
+
+## 引
+a: {子子孫孫，勿替引之 @詩 小雅 楚茨}: "filhos dos filhos, netos dos netos, não deixem de continuar (os ritos)"; {以引以翼 @詩 大雅 卷阿}: "para conduzir e para amparar".
+c: {君子引而不發，躍如也 @孟 盡心上}: "o nobre puxa (o arco) e não dispara: fica como quem vai saltar".
+
+## 經
+a: {經始靈臺，經之營之 @詩 大雅 靈臺}: "começou a medir a Torre do Espírito, a medi-la e a planejá-la"; {經德秉哲 @書 酒誥}: "(os antigos reis de 殷) seguiam a virtude constante e se apegavam à sabedoria".
+c: {經德不回，非以干祿也 @孟 盡心下}: "seguir a virtude sem se desviar não é para buscar salário".
+
+## 罔
+a: {天之降罔，維其優矣 @詩 大雅 瞻卬}: "a rede que o céu faz cair é tão vasta"; {有靦面目，視人罔極 @詩 小雅 何人斯}: "tens rosto e olhos, e olhas as pessoas sem limite (sem regra)".
+b: {學而不思則罔 @論 爲政}: "aprender sem pensar é ficar perdido (enredado)".
+
+## 觸
+b: {觸槐而死 @左 宣公 2}: "(鉏麑) atirou-se contra a acácia e morreu" (mandado matar 趙盾, não quis matar um homem justo).
+c: {羊起而觸之，折其腳 @墨 明鬼下}: no juramento diante dos espíritos, "o carneiro se ergueu, marrou-o e quebrou-lhe a perna" (ao culpado).
