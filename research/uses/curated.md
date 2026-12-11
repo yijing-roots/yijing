@@ -2847,3 +2847,26 @@ c: {桎梏死者，非正命也 @孟 盡心上}: "quem morre nos grilhões (桎�
 
 ## 梏
 c: {仁義之不爲桎梏鑿枘也 @莊 在宥}: "(como saber se) a bondade e a justiça não são grilhões (桎梏) e encaixes".
+
+## 柅
+d: {乘雲蜺之旖柅兮，望昆侖以樛流 @漢 卷87}: 揚雄: "subo no arco-íris que ondula (旖柅) e olho para o 昆侖, dando voltas" (旖柅, "ondulante", só pelo som).
+
+## 晦
+a: {既愆爾止，靡明靡晦；式號式呼，俾晝作夜 @詩 大雅 蕩}: "já erraste no teu porte: não sabes o que é claro e o que é escuro (晦); gritas e berras, e fazes do dia (晝) a noite (夜)".
+b: {風雨如晦，雞鳴不已 @詩 國風 風雨}: "vento e chuva, escuro (晦) como a noite; o galo não para de cantar"; {己卯晦，震夷伯之廟 @左 僖公 15}: "no dia 己卯, o último do mês (晦), um raio caiu no templo de 夷伯".
+
+## 晝
+b: {晝爾于茅，宵爾索綯 @詩 國風 七月}: "de dia (晝), vai buscar o capim; de noite, trança a corda"; {眾師晝掠 @左 哀公 7}: "os soldados saqueavam de dia (晝)" (e, depois, de noite).
+
+## 夜
+a: {夜如何其？夜未央。庭燎之光 @詩 小雅 庭燎}: "como vai a noite (夜)? A noite ainda não chegou ao meio. A luz das tochas no pátio"; {我日斯邁，而月斯征。夙興夜寐 @詩 小雅 小宛}: "eu avanço dia a dia, mês a mês: levanto cedo, deito de noite (夜)".
+
+## 夕
+a: {哀我征夫，朝夕不暇 @詩 小雅 何草不黃}: "pobres de nós, soldados em marcha: de manhã à noite (朝夕), sem descanso"; {度其夕陽，豳居允荒 @詩 大雅 公劉}: "(公劉) mediu as terras do lado do sol da tarde (夕陽); a morada de 豳 ficou bem grande".
+
+## 昃
+a: {自朝至于日中昃，不遑暇食 @書 無逸}: (o rei 文王) "da manhã até o sol passar do meio (日中昃), não tinha tempo de comer".
+b: {文王至於日中昃，不皇暇食 @國 楚語上}: citando o 周書: "文王, até o sol passar do meio (昃), não tinha tempo de comer".
+
+## 耋
+b: {既見君子，並坐鼓瑟。今者不樂，逝者其耋 @詩 國風 車鄰}: "vimos o senhor: sentamos lado a lado e tocamos a cítara. Se não nos alegramos agora, o tempo passa e chega a velhice (耋)"; {以伯舅耋老，加勞賜一級，無下拜 @左 僖公 9}: o rei ao duque 桓 de 齊: "como o tio já é muito velho (耋老), recebe um grau a mais, e não precisa descer para se curvar".

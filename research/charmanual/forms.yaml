@@ -628,3 +628,10 @@
 袽: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 桎: {jiaguwen: [], jinwen: [], chuwenzi: [0, 3], qinwenzi: [], zt: {chujian: [['552_2_0', '上博, c. 300 AEC']]}}
 梏: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+柅: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+晦: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0], zt: {qinjian: [['199_0_0', '睡虎地, túmulo de c. 217 AEC']]}}
+晝: {jiaguwen: [0], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['200_7_0', 'grupo 出, reinados de 祖庚 e 祖甲, c. 1190-1150 AEC']], jinwen: [['361_4_0', 'Zhou do Oeste final, c. 850-771 AEC']], chujian: [['294_0_0', 子彈庫]], qinjian: [['85_0_1', '睡虎地, túmulo de c. 217 AEC']]}}
+夜: {jiaguwen: [], jinwen: [0, 9], chuwenzi: [0, 5], qinwenzi: [0], zt: {jiaguwen: [['435_6_0', 'Zhou do Oeste, c. 1046-771 AEC']], jinwen: [['902_1_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['662_7_1', '上博, c. 300 AEC']], qinjian: [['205_2_1', '睡虎地, túmulo de c. 217 AEC']]}}
+夕: {jiaguwen: [0, 10], jinwen: [0], chuwenzi: [0], qinwenzi: [0], zt: {jiaguwen: [['435_1_1', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['900_4_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['661_7_0', '天星觀, túmulo do séc. IV AEC']], qinjian: [['204_7_1', '睡虎地, túmulo de c. 217 AEC']]}}
+昃: {jiaguwen: [0, 8, 16], jinwen: [], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['420_0_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], chujian: [['645_10_0', '包山, túmulo de c. 316 AEC']]}}
+耋: {jiaguwen: [0], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {chuanchao: [['835_4_0', '集篆古文韻海, dinastia Song']]}}
