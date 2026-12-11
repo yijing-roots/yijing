@@ -2563,3 +2563,16 @@ b: {晝爾于茅，宵爾索綯 @詩 國風 七月}: "de dia, vai buscar capim; 
 
 ## 矍
 c: {子綦矍然喜曰：奚若 @莊 徐無鬼}: "子綦, sobressaltado de alegria, disse: 'como assim?'".
+
+## 肉
+b: {肉食者鄙，未能遠謀 @左 莊公 10}: 曹劌: "os que comem carne (os poderosos) são tacanhos, não sabem planejar longe"; {所謂生死而肉骨也 @左 昭公 25}: "é o que se chama dar vida aos mortos e carne aos ossos".
+
+## 須
+a: {伯相命士須材 @書 顧命}: "o ministro mandou os oficiais (preparar e) esperar com o material" (須, "esperar").
+b: {摩厲以須 @左 昭公 12}: "afio (a espada) e espero".
+
+## 祀
+a: {與其黍稷，以享以祀，以介景福 @詩 小雅 大田}: "com o milhete e o painço, oferecemos e sacrificamos, para ter grande ventura"; {祀事孔明，先祖是皇 @詩 小雅 信南山}: "o sacrifício foi perfeito: os antepassados se alegram".
+
+## 是
+a: {祀事孔明，先祖是皇 @詩 小雅 信南山}: 是 põe o objeto antes do verbo ("os antepassados, a eles a glória"); {天子是若 @詩 大雅 烝民}: "a este Filho do Céu se obedece".
