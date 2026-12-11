@@ -83,7 +83,7 @@ Em quatro linhas, onde o texto recebido tem 躬 ("o corpo, a si mesmo") ou 身 (
 * O texto recebido tem 身 no [[Hex52L4]] e 躬 nas outras três linhas. O Manuscrito de Xangai tem 躳 no [[Hex04L3]] e no [[Hex59L3]].
 * 竆 é 穴 sobre 躳 (身 + 呂), forma antiga de 窮 ("esgotar, o fim"); 躳 é forma antiga de 躬.
 * Comparação com outros caracteres da mesma seda (fotos do [[Zhang Zhenglang]]):
-    * 宮 "palácio" ([[Hex23L5]], 以宮人籠, p.15 do PDF, coluna 12下): ![palácio na seda](/chinese/pict/⿱宀躳-mw-cmp-gong-wbg.png)
+    * 宮 "palácio" ([[Hex23L5]], 食宮人龍, p.15 do PDF, coluna 12下): ![palácio na seda](/chinese/pict/⿱宀躳-mw-cmp-gong-wbg.png)
     * 宮 ([[Hex47L3]], 入于亓宮, p.21 do PDF, coluna 62下): ![palácio na seda](/chinese/pict/⿱宀躳-mw-cmp-gong-2-wbg.png)
     * 客 "hóspede", com 宀 ([[Hex05L6]], p.17 do PDF, coluna 22下): ![hóspede na seda](/chinese/pict/⿱宀躳-mw-cmp-ke-wbg.png)
     * 穴 "caverna" ([[Hex05L6]], 入于穴, mesma coluna): ![caverna na seda](/chinese/pict/⿱宀躳-mw-cmp-xue-wbg.png)
