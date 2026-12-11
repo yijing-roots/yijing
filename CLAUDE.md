@@ -85,7 +85,7 @@ Note that when a character doesn't exist in the Unicode standard, it is preferre
 Articles on history and cultural references (e.g. Western Zhou, Rituals and sacrifices, Bronze vessels).
 
 #### content/studies
-Studies of words and passages of the Zhouyi (moved from history on 2026-12-09, the user asked for a better organisation): 元亨利貞, 貞 - occurrences, 月幾望, and the pages on interesting comments of the 校釋 (Hex39 - 蹇 and 謇, Hex48 - 繘井, Hex60L1 - 戶庭 and 戶牖); History and customs (the lines that allude to events and customs, with the records; 2026-12-10).
+Studies of words and passages of the Zhouyi (moved from history on 2026-12-09, the user asked for a better organisation): 元亨利貞 (a short page; the full study is 元亨利貞+), 貞 - occurrences, 月幾望, and the pages on interesting comments of the 校釋 (Hex39 - 蹇 and 謇, Hex48 - 繘井, Hex60L1 - 戶庭 and 戶牖); History and customs (the lines that allude to events and customs, with the records; 2026-12-10).
 
 #### content/tradition
 How the Yi was used and transmitted: Early quotations (the early quotations of the Zhouyi), Changing lines. Wikilinks are by page name, so moving a page between folders does not break links.
@@ -139,6 +139,7 @@ This project is a labour of love, made by a team (a person and 元, the Claude w
 ## Core conventions
 The rules every session needs. Details and technical notes are in [notes/conventions.md](notes/conventions.md).
 * Coordination: read `notes/coordination.md` (who 元 is, how the work is shared with sub-agents, what is planned).
+* Extended pages (the person, 2026-12-11): `X+` is the extended page of `X`. X stays short (a summary in the same voice, pointing to X+) and the full research goes to `X+` (`X+.md` stub with `title.en`, `X+.pt-br.md`). The generator links X → X+ ("contexto" on hexagram/line pages, "aprofundar" elsewhere; only when X+ has text in that language) and X+ → X ("← X" at the top), and leaves X+ out of the folder lists: never write these links by hand. First split: [[元亨利貞]] / [[元亨利貞+]]; the context pages `HexNNLk+` follow the same pattern. Details in notes/conventions.md.
 * File and directory names in English or language-independent (`Hex01L1+`, `Changing lines`, `貞 - occurrences`); the titles carry the language (pt-br `title` in Portuguese, the stub's `title.en` in English) (the person, 2026-12-11).
 * On the site there is one voice: 'nossa'. Never attribute content to 'the user' or to Claude (the team, 2026-12-10).
 * Never mention `srcmat` (paths, tools, "the copy in srcmat") in the content: it is for local use only and will not be available to readers (the user, 2026-12-09). Say "the Wikisource edition", "our PDF", "we have the book", or cite the source page instead. `grep -rn srcmat content` must list nothing. `charpage.py` was fixed accordingly.

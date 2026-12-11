@@ -47,7 +47,7 @@ Moved from CLAUDE.md on 2026-12-10.
 
 
 ## Current work
-Started 2026-12-09 (the user asked): `content/studies/元亨利貞.pt-br.md`, a working page gathering every view of 元, 亨, 利, 貞 (facts first, with pre-Confucian uses; then the readings, ancient to modern and non-academic). The user wants many points of view, not only academic ones, preferably the oldest words used for them; to be explored together.
+Started 2026-12-09 (the user asked): `content/studies/元亨利貞.pt-br.md` (since 2026-12-11 the full page is `元亨利貞+.pt-br.md`, and `元亨利貞.pt-br.md` a short summary), a working page gathering every view of 元, 亨, 利, 貞 (facts first, with pre-Confucian uses; then the readings, ancient to modern and non-academic). The user wants many points of view, not only academic ones, preferably the oldest words used for them; to be explored together.
 
 Character pages for testing the reading of 貞 as "pôr em prática" (the user, 2026-12-09, overnight): every word of the hard 貞 cases (Hex03L2, Hex03L5, Hex07, Hex16L5, Hex32L5, Hex47, Hex56L2), of the Hex40 judgement (the answer the user got when asking the Yi about this reading) and 元亨利 have a page `content/chinese/X.pt-br.md` (O desenho, Formas antigas, Usos antigos with OBI/bronze/Chu uses and quotes from the early texts, No Zhouyi with the manuscript variants, Interpretações). Built with `research/tools/charpage.py` from hand-written templates in `research/charmanual/` (keep them to rebuild). The user will refine the layout with us; the user's own view of 元亨利貞 is not written yet (they asked to wait). Titles describe the drawing, not a meaning (the user, 2026-12-09); the old forms come from 小學堂 and show every distinct early drawing; each page quotes the 說文 and other early dictionaries.
 
