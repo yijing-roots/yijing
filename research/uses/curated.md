@@ -2826,3 +2826,24 @@ d: {於易在豐之震曰：豐其沛，日中見昧，折其右肱，亡咎 @�
 
 ## 闃
 d: {易曰：豐其屋，蔀其家，窺其戶，闃其無人。無人者，非無眾庶也，言無聖人以統理之也 @淮 泰族訓}: "o 易 diz: … 闃其無人. 'Ninguém' não quer dizer que não haja gente: quer dizer que não há sábio que a governe"; {窺其戶，闃其無人也。非其無人也，無賢人也 @衡 27}: "… 闃其無人. Não é que não haja gente: não há homens capazes".
+
+## 臲
+* Não aparece nos textos transmitidos que temos.
+
+
+## 蹢
+a: {有豕白蹢，烝涉波矣 @詩 小雅 漸漸之石}: "porcos de cascos brancos (蹢) entram juntos na água".
+c: {過其故鄉，翔回焉，鳴號焉，蹢䠱焉，踟蹰焉，然後乃能去之 @禮 三年問}: (o animal que perdeu o par) "passa pelo lugar de antes: dá voltas, grita, anda sem sair do lugar (蹢䠱), hesita, e só depois consegue ir embora".
+
+## 躅
+d: {嬰兒豎子樵採薪蕘者，蹢躅其足而歌其上 @說苑 卷11}: (sobre o túmulo de 孟嘗君) "as crianças e os rapazes que vêm buscar lenha pisam e repisam (蹢躅) e cantam em cima dele".
+
+## 繻
+b: {戰于繻葛 @左 桓公 5}: "lutaram em 繻葛" (o lugar onde o rei de Zhou foi ferido por 鄭); {子如立公子繻 @左 成公 10}: "子如 pôs no trono o príncipe 繻" (繻 em nomes).
+
+
+## 桎
+c: {桎梏死者，非正命也 @孟 盡心上}: "quem morre nos grilhões (桎梏) não teve o destino certo".
+
+## 梏
+c: {仁義之不爲桎梏鑿枘也 @莊 在宥}: "(como saber se) a bondade e a justiça não são grilhões (桎梏) e encaixes".
