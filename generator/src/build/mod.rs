@@ -23,7 +23,7 @@ use crate::model::{BasePage, ChinesePage, Language};
 use crate::utils::relative_adress_of_page;
 use crate::view::chinese;
 use crate::view::yijing::{hex, nav};
-use crate::view::{cast, guide, index};
+use crate::view::{cast, guide, index, plus};
 use crate::view::main::layout;
 use crate::{error, info, warn};
 
@@ -117,7 +117,7 @@ fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAM
     let nav = nav::hex_nav(ctx, hexes, &stem);
     let fig = nav::line_figure(ctx, hexes, &stem);
     let drawn = !fig.0.is_empty();
-    let body = hex::body(ctx, db, &meta, drawn);
+    let body = hex::body(ctx, db, &meta, page, drawn);
     return Ok(Some((maud::html! { (nav) (fig) (body) }, "hex")));
   }
 
@@ -131,16 +131,21 @@ fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAM
     let mut name = entry.to_path_buf();
     while name.extension().is_some() { name.set_extension(""); }
     let name = name.file_name().and_then(|n| n.to_str()).unwrap_or("").to_owned();
-    return Ok(Some((chinese::body(ctx, db, &meta, &name, html_body), "dict")));
+    let body = chinese::body(ctx, db, &meta, &name, html_body);
+    let more = plus::link(ctx, db, page, ctx.t.extended_link);
+    return Ok(Some((maud::html! { (body) (more) }, "dict")));
   }
 
-  // the page title, unless the page writes its own
-  let body = if html_body.contains("<h1") { html_body } else {
-    format!("{}{}", maud::html! {
+  // the page title, unless the page writes its own; an extended page X+ starts with the way back to X
+  let back = plus::back(ctx, db, page).into_string();
+  let body = if html_body.contains("<h1") { format!("{}{}", back, html_body) } else {
+    format!("{}{}{}", back, maud::html! {
       @if let Some(img) = &page.inline_img { img.title-glyph src=(img) alt=""; }
       h1.page-title { (PreEscaped(db.text_with_glyphs(title, &mut ctx.all_chars))) }
     }.into_string(), html_body)
   };
+  // the extended page X+, when there is one
+  let body = format!("{}{}", body, plus::link(ctx, db, page, ctx.t.extended_link).into_string());
   Ok(Some((PreEscaped(body), "wiki")))
 }
 

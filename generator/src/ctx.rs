@@ -65,8 +65,10 @@ pub struct Translations
 
   // translations
   pub transl_or: &'static str,
-  /** the link from a line page to its context page (HexNNLk-ctx) */
+  /** the link from a hexagram or line page to its context page (HexNNLk+) */
   pub context_link: &'static str,
+  /** the link from any other page X to its extended page X+ */
+  pub extended_link: &'static str,
 }
 
 impl Translations
@@ -126,6 +128,7 @@ impl Translations
 
       transl_or: "ou",
       context_link: "contexto",
+      extended_link: "aprofundar",
     }
   }
 
@@ -184,6 +187,7 @@ impl Translations
 
       transl_or: "or",
       context_link: "context",
+      extended_link: "in depth",
     }
   }
 }

@@ -1543,7 +1543,7 @@ article.hex .fw {
   text-emphasis-color: #857a5e;
 }
 
-/* a line's companion page (HexNNLk-ctx): one quiet word after the text */
+/* the link from a page X to its extended page X+ ("contexto" on the hexagram and line pages, "aprofundar" elsewhere): one quiet word after the text */
 .context-link {
   text-align: right;
   font-size: var(--text-small);
@@ -1551,3 +1551,11 @@ article.hex .fw {
 }
 .context-link a { color: var(--muted); text-decoration: none; }
 .context-link a:hover, .context-link a:focus-visible { color: var(--color); text-decoration: underline; }
+
+/* on an extended page X+, the way back to X, above the title */
+.plus-back {
+  font-size: var(--text-small);
+  margin: 0 0 0.5rem;
+}
+.plus-back a { color: var(--muted); text-decoration: none; }
+.plus-back a:hover, .plus-back a:focus-visible { color: var(--color); text-decoration: underline; }

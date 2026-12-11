@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Check the context pages (content/yijing/context/*.pt-br.md).
 
-Reports: section order and heading names, empty sections, the link to the
-line as the first line, bullet style, Chinese quotations (4+ Han characters
+Reports: section order and heading names, empty sections, a [[line]] link as
+the first line (the generator adds "← line" itself), bullet style, Chinese quotations (4+ Han characters
 in a row) repeated in two sections of the same page, and words that should
 not appear (srcmat, research, tools). Usage: ctxcheck.py [-v] [file...]
 """
@@ -21,10 +21,10 @@ def check(path):
     if not m:
         return ["no front matter"]
     body = text[m.end():]
-    name = os.path.basename(path).split("-ctx")[0]
+    name = os.path.basename(path).split("+")[0]
     first = body.strip().split("\n", 1)[0]
-    if first != f"[[{name}]]":
-        probs.append(f"first line is not [[{name}]]: {first[:40]}")
+    if first == f"[[{name}]]":
+        probs.append(f"first line [[{name}]]: the generator already links back to the line")
     secs = re.split(r"^## (.*)$", body, flags=re.M)
     heads = secs[1::2]
     conts = secs[2::2]

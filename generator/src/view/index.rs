@@ -15,11 +15,11 @@ pub fn sections(ctx: &Ctx) -> Vec<(&'static str, &'static str, &'static str)>
   ]
 }
 
-/** the pages of a folder that exist in the current language */
+/** the pages of a folder that exist in the current language (not the extended pages X+: X links to them) */
 pub fn folder_pages<'a>(ctx: &Ctx, db: &'a DB, folder: &str) -> Vec<(&'a BasePage, String)>
 {
   let mut v: Vec<(&BasePage, String)> = db.pages_in(&[folder]).into_iter()
-    .filter(|p| !p.is_empty && p.path.last().map_or(true, |l| l != "index"))
+    .filter(|p| !p.is_empty && p.path.last().map_or(true, |l| l != "index" && !l.ends_with('+')))
     .filter_map(|p| p.title.get(ctx.t.lang).map(|t| (p, t.to_owned())))
     .collect();
   v.sort_by(|a, b| a.1.to_lowercase().cmp(&b.1.to_lowercase()));

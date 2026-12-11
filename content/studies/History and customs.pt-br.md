@@ -77,7 +77,7 @@ Ver também: [[Rituals and sacrifices]], [[Bronze vessels]], [[Western Zhou]], [
 * *(Interpretação nossa)* A linha põe lado a lado 寇 (o bando que ataca) e 婚媾 (o casamento, com o cortejo que vem buscar a noiva): um grupo de cavaleiros chegando ao entardecer podia parecer as duas coisas.
 
 ### 虞: o guarda das matas
-[[Hex03L3]] (即鹿无虞). O [[Zhouli]] (地官) tem o 山虞, "o 虞 dos montes", que cuida das matas e, na grande caçada, prepara o terreno e reúne a caça (若大田獵，則萊山田之野；及弊田，植虞旗于中，致禽而珥焉). A história do 虞人 de 齊 está em [[Hex03L3-ctx]].
+[[Hex03L3]] (即鹿无虞). O [[Zhouli]] (地官) tem o 山虞, "o 虞 dos montes", que cuida das matas e, na grande caçada, prepara o terreno e reúne a caça (若大田獵，則萊山田之野；及弊田，植虞旗于中，致禽而珥焉). A história do 虞人 de 齊 está em [[Hex03L3+]].
 
 ### 王用三驅，失前禽: a caçada do rei
 [[Hex08L5]]; também [[Hex57L4]] (田獲三品).

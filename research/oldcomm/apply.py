@@ -9,13 +9,13 @@ import sys, os, re
 C = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'content', 'yijing', 'context')
 H = '## Comentários antigos'
 def put(page, body):
-    stub = os.path.join(C, page + '-ctx.md')
-    pt = os.path.join(C, page + '-ctx.pt-br.md')
+    stub = os.path.join(C, page + '+.md')
+    pt = os.path.join(C, page + '+.pt-br.md')
     sec = H + '\n' + body.strip() + '\n'
     if not os.path.exists(pt):
         if not os.path.exists(stub):
             open(stub, 'w').write('---\ntitle:\n  en: %s - context\n  pt-br: %s - contexto\n---\n' % (page, page))
-        open(pt, 'w').write('---\ntitle: %s - contexto\n---\n[[%s]]\n\n%s' % (page, page, sec))
+        open(pt, 'w').write('---\ntitle: %s - contexto\n---\n%s' % (page, sec))  # the generator links back to the line
         return 'new'
     t = open(pt).read()
     if H in t:

@@ -34,21 +34,6 @@ fn fw(m: Markup) -> Markup
   maud::PreEscaped(super::formula::mark(&m.into_string()))
 }
 
-/** the url of the context page "HexNNLk-ctx" of a line page, if it exists and has content */
-fn context_page(ctx: &Ctx, db: &DB, page: &HexPage) -> Option<String>
-{
-  if page.seq.is_some() { return None; }
-  // the line's file name (Hex01L1), from the file being built
-  let file = std::path::Path::new(&ctx.file).file_name()?.to_str()?;
-  let stem = file.split('.').next()?;
-  match db.query_page(&format!("{}-ctx", stem))?
-  {
-    crate::db::PageOrRef::Page(p) if p.title.get(ctx.t.lang).is_some() =>
-      Some(crate::utils::absolute_adress_of_page(p, ctx.t.lang).replace(' ', "%20")),
-    _ => None,
-  }
-}
-
 /** the source's alias, linked to the page that explains it */
 fn source_cite(ctx: &Ctx, source: HexSource) -> Markup
 {
@@ -197,7 +182,8 @@ fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model
 }
 
 /** `drawn`: the figure is drawn line by line above (nav::line_figure), so the glyph is kept only for screen readers */
-pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, drawn: bool) -> Markup
+/** `base`: the page in the DB (its path finds the context page HexNN+ / HexNNLk+) */
+pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePage, drawn: bool) -> Markup
 {
   let mut docs = Document::new();
   html!
@@ -228,11 +214,8 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, drawn: bool) -> Markup
     @if page.name.is_some() { h2 { ("Zhou Yi") } }
     (msl(ctx, db, &mut docs, &page.zhouyi, "zhouyi"))
 
-    // a line's companion page (the ancient uses of its words, the echoes in other texts), when there is one
-    @if let Some(href) = context_page(ctx, db, page)
-    {
-      p.context-link { a href=(href) { (ctx.t.context_link) } }
-    }
+    // the context page HexNN+ / HexNNLk+ (the words in their time, the echoes in other texts), when there is one
+    (crate::view::plus::link(ctx, db, base, ctx.t.context_link))
 
     @if !page.variants.is_empty()
     {

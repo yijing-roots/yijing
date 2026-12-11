@@ -91,7 +91,7 @@ Studies of words and passages of the Zhouyi (moved from history on 2026-12-09, t
 How the Yi was used and transmitted: Early quotations (the early quotations of the Zhouyi), Changing lines. Wikilinks are by page name, so moving a page between folders does not break links.
 
 #### content/yijing/context
-The companion pages of the hexagrams and lines (the words in their time, the manuscripts, the old commentaries, readings): `Hex01-ctx` (judgement), `Hex01L1-ctx` (line), `Hex01_ALL-ctx` (用九/用六); the line page links to its own (`hex::context_page`). Titles stay "Hex01L1 - contexto" (pt-br) / "Hex01L1 - context" (en).
+The companion pages of the hexagrams and lines (the words in their time, the manuscripts, the old commentaries, readings): `Hex01+` (judgement), `Hex01L1+` (line), `Hex01_ALL+` (用九/用六): they are the extended pages (`X+`, see Core conventions) of the hexagram and line pages, which link to them ("contexto") and are linked back ("← Hex01L1") by the generator. Titles stay "Hex01L1 - contexto" (pt-br) / "Hex01L1 - context" (en).
 
 #### content/yijing/hex
 The actual content of the hexagrams. They are split into the main hexagrams (e.g. Hex01.md), and lines (e.g. Hex01L1.md)
@@ -139,7 +139,7 @@ This project is a labour of love, made by a team (a person and 元, the Claude w
 ## Core conventions
 The rules every session needs. Details and technical notes are in [notes/conventions.md](notes/conventions.md).
 * Coordination: read `notes/coordination.md` (who 元 is, how the work is shared with sub-agents, what is planned).
-* File and directory names in English or language-independent (`Hex01L1-ctx`, `Changing lines`, `貞 - occurrences`); the titles carry the language (pt-br `title` in Portuguese, the stub's `title.en` in English) (the person, 2026-12-11).
+* File and directory names in English or language-independent (`Hex01L1+`, `Changing lines`, `貞 - occurrences`); the titles carry the language (pt-br `title` in Portuguese, the stub's `title.en` in English) (the person, 2026-12-11).
 * On the site there is one voice: 'nossa'. Never attribute content to 'the user' or to Claude (the team, 2026-12-10).
 * Never mention `srcmat` (paths, tools, "the copy in srcmat") in the content: it is for local use only and will not be available to readers (the user, 2026-12-09). Say "the Wikisource edition", "our PDF", "we have the book", or cite the source page instead. `grep -rn srcmat content` must list nothing. `charpage.py` was fixed accordingly.
 * Helper scripts live in `research/tools/` (in git; documented in `research/tools/README.md`). The session scratchpad is wiped between sessions, so put any tool worth keeping there. `srcmat/.tmp` holds temporary images and `srcmat/web` is the cache of zi.tools / CUHK pages.
