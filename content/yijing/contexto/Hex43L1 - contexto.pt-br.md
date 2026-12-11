@@ -10,6 +10,6 @@ title: Hex43L1 - contexto
 * **壯于**: ver [[Hex34L1 - contexto]].
 
 ## Comentários antigos
-* **虞翻** (via [[Zhouyi Jijie]], 卷9): o 震 é o pé, "na frente".
-* **荀爽** (via [[Jingdian Shiwen]]): escreve 止.
-* **王弼** ([[Zhouyi Zhengyi]]): no começo da decisão, convém estudar o plano antes de agir; força só nos dedos do pé, vai e não vence.
+* **虞翻** (via [[Zhouyi Jijie]], 卷9): 夬變大壯，大壯震為趾，位在前，故「壯於前」。 — o 震 é o pé, "na frente".
+* **荀爽** (via [[Jingdian Shiwen]]): 前趾〈荀作止〉 — escreve 止.
+* **王弼** ([[Zhouyi Zhengyi]]): 居健之初，為決之始，宜審其策，以行其事。壯其前趾，往而不勝，宜其咎也。 — no começo da decisão, convém estudar o plano antes de agir; força só nos dedos do pé, vai e não vence.
