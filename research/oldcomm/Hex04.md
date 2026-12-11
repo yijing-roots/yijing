@@ -14,7 +14,7 @@
 @Hex04L2
 * **鄭玄** (via [[Jingdian Shiwen]]): 包蒙〈如字鄭云苞當作彪彪文也〉 — 包 (que ele escreve 苞) deve ser 彪, "listrado, com desenhos" (o 彪 é a pele do tigre).
 * **虞翻** (via [[Zhouyi Jijie]], 卷2): 坤為包。……二稱家。震，長子，主器者。納婦成初。故有「子克家」也。 — 坤 é "envolver" (包); o trovão (震) é o filho mais velho, "o que cuida dos vasos (do culto)", e a linha 2 é a casa: daí 子克家, "o filho dá conta da casa".
-* **王弼** ([[Zhouyi Zhengyi]]): 以剛居中，童蒙所歸，包而不距則遠近咸至，故「包蒙吉」也。婦者，配巳而成德者也。 — envolve os ignorantes sem rejeitá-los, e os de perto e de longe vêm; a esposa é "a que se junta a ele para completar a virtude".
+* **王弼** ([[Zhouyi Zhengyi]]): 以剛居中，童蒙所歸，包而不距則遠近咸至，故「包蒙吉」也。婦者，配己而成德者也。 — envolve os ignorantes sem rejeitá-los, e os de perto e de longe vêm; a esposa é "a que se junta a ele para completar a virtude".
 
 @Hex04L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷2): 金夫謂二。……陽稱金。……坤身稱躬 — "o yang se chama ouro (metal)": o 金夫 é a linha 2; 躬 é o corpo (坤).

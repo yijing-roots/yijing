@@ -392,7 +392,8 @@ def render(c, save=True):
     return '\n'.join(l for l, n in render_lines(c, save))
 
 def build(c):
-    open(os.path.join(R, 'content/chinese', c + '.pt-br.md'), 'w').write(render(c))
+    text = render(c)  # render first: opening the file for writing before render() fails would empty the page
+    open(os.path.join(R, 'content/chinese', c + '.pt-br.md'), 'w').write(text)
     print('wrote', c)
 
 if __name__ == '__main__':

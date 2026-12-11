@@ -1894,7 +1894,7 @@ b: {南有樛木，葛藟纍之 @詩 國風 樛木}: "no sul há uma árvore de 
 d: {黼衣朱紱，四牡龍旂 @漢 卷73}: o poema de 韋孟 sobre os antepassados: "a roupa bordada e o 紱 vermelho-vivo, os quatro cavalos e a bandeira de dragões"; {將率既至，授單于印紱 @漢 卷94下}: "os generais chegaram e entregaram ao 單于 o selo e a sua fita (紱)".
 
 ## 蒺
-b: {困于石，往不濟也。據于蒺梨，可恃傷也 @左 襄公 25}: 陳文子 explica a linha do [[Hex47L3]] que 崔杼 tirou: "困于石: ir e não atravessar; 據于蒺梨: aquilo em que se apoia fere".
+b: {困于石，往不濟也。據于蒺梨，可恃傷也 @左 襄公 25}: 陳文子 explica a linha do [[Hex47L3]] que 崔杼 tirou: "困于石: ir e não atravessar; 據于蒺梨: aquilo em que se apoia fere" (可恃 na edição simples do 左傳 no Wikisource; o 春秋左傳正義 traz 所恃傷也).
 c: {皆積絫石、蒺蔾 @墨 備城門}: na defesa da muralha, "em todo lugar, juntar pedras empilhadas e estrepes (蒺蔾)".
 d: {春樹蒺藜，夏不可採其葉，秋得其刺焉 @外傳 卷第7}: "quem planta abrolho na primavera não colhe folhas no verão, e no outono recebe os espinhos" (quem ajuda gente ruim).
 
@@ -3449,7 +3449,7 @@ b: {咨親為詢 @左 襄公 4}: "consultar (咨) os parentes chama-se 詢".
 a: {或燕燕居息，或盡瘁事國 @詩 小雅 北山}: "uns descansam (息) em casa à vontade, outros se esgotam no serviço do país"; {民亦勞止，汔可小息 @詩 大雅 民勞}: "o povo está cansado; que possa descansar (息) um pouco".
 
 ## 據
-b: {困于石，據于蒺梨，入于其宮，不見其妻，凶 @左 襄公 25}: uma consulta das varetas cita a linha do [[Hex47L3]], e o leitor a explica: "據于蒺梨，所恃傷也", "apoiar-se (據) nos espinheiros: aquilo em que se confia fere"; {亦有兄弟，不可以據 @詩 國風 柏舟}: "tenho irmãos também, mas não posso me apoiar (據) neles".
+b: {困于石，據于蒺梨，入于其宮，不見其妻，凶 @左 襄公 25}: uma consulta das varetas cita a linha do [[Hex47L3]], e o leitor a explica: "據于蒺梨，所恃傷也", "apoiar-se (據) nos espinheiros: aquilo em que se confia fere" (所恃 no 春秋左傳正義; a edição simples do 左傳 no Wikisource traz 可恃傷也); {亦有兄弟，不可以據 @詩 國風 柏舟}: "tenho irmãos também, mas não posso me apoiar (據) neles".
 
 ## 刖
 * Nos textos antigos, o nome de uma das penas antigas; não citamos os trechos.
