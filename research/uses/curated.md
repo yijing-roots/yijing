@@ -3672,3 +3672,28 @@ b: {三十九年，戰于千畝，王師敗績于姜氏之戎 @國 周語上}: "
 ## 驚
 a: {徐方繹騷，震驚徐方。如雷如霆，徐方震驚 @詩 大雅 常武}: "a terra de 徐 se agita; (o rei) sacode e assusta (震驚) a terra de 徐; como o trovão, como o raio, 徐 se sacode e se assusta (震驚)" (o mesmo 震驚 do [[Hex51]]); {蕭蕭馬鳴，悠悠斾旌。徒御不驚 @詩 小雅 車攻}: "os cavalos relincham, as bandeiras ondulam; os homens a pé e os cocheiros não se espantam (不驚)".
 b: {金奏作於下。驚而走出 @左 成公 12}: "os sinos tocaram embaixo (da sala): (郤至) assustou-se (驚) e saiu correndo".
+
+## 卜
+a: {予得吉卜 @書 大誥}: o rei, antes da campanha contra os rebeldes de 殷: "eu obtive uma rachadura (卜) favorável"; {太保朝至于洛，卜宅 @書 召誥}: "o grande protetor chegou de manhã a 洛 e consultou a rachadura (卜) sobre o lugar da cidade".
+b: {擇建立卜筮人，乃命卜筮，曰雨，曰霽，曰圛，曰雺，曰克，曰貞，曰悔 @書 洪範}: "escolhe e nomeia os homens da tartaruga e dos talos (卜筮), e manda-os consultar: (as rachaduras) chamam-se chuva, céu limpo, …; (os talos) chamam-se 貞 e 悔"; {卜人曰：筮短龜長，不如從長 @左 僖公 4}: "o homem da tartaruga (卜人) disse: os talos são curtos, a tartaruga é longa: melhor seguir a longa".
+
+## 少
+a: {天降割于我家，不少延 @書 大誥}: "o Céu mandou a desgraça à nossa casa, sem a demorar nem um pouco (不少)".
+b: {其少也，周史有以周易見陳侯者 @左 莊公 22}: sobre 敬仲 de 陳: "quando ele era jovem (少), um historiador de Zhou foi ver o senhor de 陳 com o Zhouyi" (e o senhor mandou consultar os talos para o menino); {可以少安 @左 僖公 5}: "assim se pode ter um pouco (少) de paz".
+
+## 卿
+a: {百辟卿士，媚于天子 @詩 大雅 假樂}: "os cem senhores e os altos dignitários (卿士) servem com afeto o Filho do Céu".
+b: {汝則從、龜從、筮從、卿士從、庶民從，是之謂大同 @書 洪範}: "se tu concordas, a tartaruga concorda, os talos concordam, os altos dignitários (卿士) concordam e o povo concorda, a isso se chama a grande harmonia".
+
+## 愚
+a: {人亦有言，靡哲不愚 @詩 大雅 抑}: "como diz o povo: não há sábio que não seja também tolo (愚)".
+b: {其知可及也，其愚不可及也 @論 公冶長}: Confúcio sobre 甯武子: "a sua sabedoria pode ser igualada; a sua tolice (愚: fingir-se de simples nos tempos maus) não pode".
+
+## 者
+a: {彼譖人者，亦已大甚 @詩 小雅 巷伯}: "aquele que (者) calunia os outros passou de todos os limites"; {菁菁者莪，在彼中阿 @詩 小雅 菁菁者莪}: "a artemísia, que (者) cresce viçosa, no meio da encosta".
+
+## 忘
+a: {不愆不忘，率由舊章 @詩 大雅 假樂}: "sem errar e sem esquecer (不忘), segue as regras antigas"; {中心藏之，何日忘之 @詩 小雅 隰桑}: "guardo-o no fundo do coração: que dia o esquecerei (忘)?".
+
+## 才
+b: {如有周公之才之美，使驕且吝，其餘不足觀也已 @論 泰伯}: "mesmo quem tivesse os talentos (才) e as qualidades do duque de Zhou, se fosse orgulhoso e mesquinho, o resto não valeria a pena olhar"; {臣不才，無能益焉 @國 楚語上}: "eu não tenho talento (不才): não conseguiria melhorá-lo".

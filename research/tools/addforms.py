@@ -171,7 +171,7 @@ CHEAD = cp.ZTHEAD
 def char_lab(f, c):
     k, i, ch, p = f; w = p[-1]
     if k == 'jiaguwen': d = cp.OBI.get(w, w)
-    elif k == 'jinwen': d = ', '.join(cp.SHORT.get(w, (w,)))
+    elif k == 'jinwen': d = ', '.join(cp.SHORT.get(w, ('Shang', 'antes de 1046 AEC') if w.startswith('商') else (w,)))
     elif k == 'chuanchao': d = f"{p[2]}, {DYN.get(p[1], p[1])}"
     else: d = w + (', ' + cp.SLIP[w] if w in cp.SLIP else '')
     return d + (f', forma de {ch}' if ch != c else '')
