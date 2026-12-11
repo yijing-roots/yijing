@@ -3003,3 +3003,34 @@ a: {我田既臧，農夫之慶 @詩 小雅 甫田}: "os meus campos já estão 
 ## 律
 a: {南山律律，飄風弗弗 @詩 小雅 蓼莪}: "o monte do sul, alto e escarpado (律律); o vento forte sopra e sopra".
 b: {聲以和樂，律以平聲 @國 周語下}: "o som faz a música harmoniosa; os tubos (律) acertam o som"; {周易有之，在師之臨曰：『師出以律，否臧凶。』 @左 宣公 12}: uma consulta que cita o [[Hex07L1]] (veja No Zhouyi).
+
+## 箕
+a: {維南有箕，不可以簸揚 @詩 小雅 大東}: "no sul há o Cesto (箕, a constelação), mas não serve para joeirar".
+b: {惟十有三祀，王訪于箕子 @書 洪範}: "no décimo terceiro ano, o rei (武) foi consultar 箕子" (o 箕子 do [[Hex36L5]]); {一介嫡女，執箕箒以晐姓於王宮 @國 吳語}: (句踐, vencido, ao rei de 吳) "uma filha legítima, para segurar o cesto e a vassoura (箕箒) no palácio do rei".
+c: {執箕膺揲，厥中有帚 @管 第59篇弟子職}: (o aluno que varre) "segura o cesto (箕) contra o peito, com a vassoura dentro".
+
+## 陰
+a: {既景迺岡，相其陰陽，觀其流泉 @詩 大雅 公劉}: (公劉 escolhe onde morar) "mediu as sombras no alto do morro, olhou o lado da sombra e o do sol (陰陽), viu as fontes que correm"; {終其永懷，又窘陰雨 @詩 小雅 正月}: "no fim, a longa tristeza; e ainda o aperto da chuva escura (陰雨)".
+b: {芃芃黍苗，陰雨膏之 @詩 國風 下泉}: "o milhete cresce viçoso: a chuva das nuvens (陰雨) o unta"; {是陰陽之事，非吉凶所生也 @左 僖公 16}: (sobre pedras caídas do céu e pássaros que voam para trás) "são coisas do 陰 e do 陽, não é daí que nascem a sorte e o azar".
+
+## 玄
+a: {玄袞及黼 @詩 小雅 采菽}: "(o rei dá) o manto escuro (玄) com dragões e a saia bordada"; {何草不玄 @詩 小雅 何草不黃}: "que erva não fica escura (玄)?" (murcha).
+b: {七月鳴鵙，八月載績，載玄載黃 @詩 國風 七月}: "no sétimo mês canta o picanço; no oitavo, fiamos; tingimos de escuro (玄), tingimos de amarelo (黃)"; {陟彼高岡，我馬玄黃 @詩 國風 卷耳}: "subo aquele alto do morro: os meus cavalos estão 玄黃 (esgotados)"; {天命玄鳥，降而生商 @詩 商頌 玄鳥}: "o céu mandou o pássaro escuro (玄鳥, a andorinha), que desceu e gerou Shang".
+
+## 赤
+a: {赤芾金舄，會同有繹 @詩 小雅 車攻}: "a faixa vermelha (赤芾), os sapatos dourados: a reunião (dos senhores) em ordem"; {若保赤子，惟民其康乂 @書 康誥}: "como quem cuida de um recém-nascido (赤子, 'a criança vermelha'): assim o povo fica em paz".
+b: {彼其之子，三百赤芾 @詩 國風 候人}: "aqueles lá, trezentos de faixa vermelha (赤芾)" (gente demais com cargo); {赤狄侵齊 @左 宣公 3}: "os 狄 vermelhos (赤狄) invadiram 齊" (um povo do norte).
+
+## 朱
+a: {其泣喤喤，朱芾斯皇，室家君王 @詩 小雅 斯干}: (o menino que nasce) "o seu choro é forte; a faixa vermelha (朱芾) brilhará: senhor da casa, rei"; {皆布乘黃朱 @書 康王之誥}: "todos apresentam quatro cavalos amarelos de crina vermelha (黃朱)".
+b: {素衣朱襮，從子于沃 @詩 國風 揚之水 (唐風)}: "roupa branca de gola vermelha (朱): sigo-te a 沃".
+
+## 園
+a: {樂彼之園，爰有樹檀，其下維蘀 @詩 小雅 鶴鳴}: "que alegria aquele jardim (園): há sândalos plantados, e embaixo, as folhas caídas" (o poema da garça, como o [[Hex61L2]]).
+b: {園有桃，其實之殽 @詩 國風 園有桃}: "no pomar (園) há pessegueiros: os frutos são o nosso prato"; {將仲子兮，無踰我園，無折我樹檀 @詩 國風 將仲子}: "ó 仲子, não pules o muro do meu jardim (園), não quebres os meus sândalos".
+c: {今有一人，入人園圃，竊其桃李 @墨 非攻上}: "se um homem entra no pomar (園圃) dos outros e rouba os pêssegos e as ameixas".
+
+## 束
+a: {白華菅兮，白茅束兮 @詩 小雅 白華}: "a flor branca, o capim 菅; o capim branco, amarrado (束)"; {生芻一束，其人如玉 @詩 小雅 白駒}: "um feixe (束) de capim fresco: aquele homem é como jade".
+b: {綢繆束薪，三星在天 @詩 國風 綢繆}: "bem amarrado o feixe de lenha (束薪); as três estrelas no céu" (um poema de casamento); {邾茅夷鴻以束帛乘韋，自請救於吳 @左 哀公 7}: "茅夷鴻, de 邾, com um rolo de seda (束帛) e quatro peles, foi por conta própria pedir socorro a 吳".
+c: {納徵：玄纁束帛，儷皮 @儀 士昬禮}: (o casamento) "o presente do noivado: seda amarrada (束帛), escura e vermelha (玄纁), e um par de peles".
