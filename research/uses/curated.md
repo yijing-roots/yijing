@@ -3375,3 +3375,19 @@ b: {知我者，謂我心憂，不知我者，謂我何求 @詩 國風 黍離}: 
 ## 知
 a: {不識不知，順帝之則 @詩 大雅 皇矣}: "sem saber, sem conhecer (不知), segue a regra do Senhor do alto"; {爾罔不知 @書 多方}: "não há nada que vós não saibais (罔不知)".
 b: {知之爲知之，不知爲不知，是知也 @論 爲政}: "saber que se sabe o que se sabe, e que não se sabe o que não se sabe: isso é saber (知; ou 'sabedoria')"; {知者不惑，仁者不憂，勇者不懼 @論 子罕}: "o sábio (知者) não se confunde, o bom não se aflige, o corajoso não teme".
+
+## 惟
+a: {予永念曰：天惟喪殷 @書 大誥}: "eu sempre pensei: o céu (惟) destruiu 殷" (惟 só marca a frase, sem sentido próprio); {我惟時其教告之 @書 多方}: "eu (惟) vos ensinei e avisei".
+b: {惟仁者能好人，能惡人 @論 里仁}: "só (惟) o homem do 仁 sabe amar os outros e sabe detestá-los".
+
+## 再
+a: {我惟時其教告之，我惟時其戰要囚之，至于再，至于三 @書 多方}: "eu vos ensinei e avisei; eu vos combati e prendi; até a segunda (再) vez, até a terceira"; {王再拜，興 @書 顧命}: "o rei se inclinou duas vezes (再拜) e se levantou".
+b: {季文子三思而後行。子聞之曰：再，斯可矣 @論 公冶長}: "季文子 pensava três vezes antes de agir. O Mestre, ao saber: 'duas (再) bastam'"; {夫戰，勇氣也，一鼓作氣，再而衰，三而竭 @左 莊公 10}: "a batalha é coragem: ao primeiro tambor, o ânimo se levanta; ao segundo (再), cai; ao terceiro, acaba".
+
+## 戰
+a: {戰戰兢兢，如履薄冰 @詩 小雅 小宛}: "tremendo (戰戰), com cuidado, como quem pisa em gelo fino" (戰 como "tremer").
+b: {三十九年，戰于千畝，王師敗績于姜氏之戎 @國 周語上}: "no ano 39 (do rei 宣), combateram (戰) em 千畝: o exército do rei foi derrotado pelos 戎 de 姜"; {夫戰，勇氣也 @左 莊公 10}: "a batalha (戰) é coragem".
+
+## 驚
+a: {徐方繹騷，震驚徐方。如雷如霆，徐方震驚 @詩 大雅 常武}: "a terra de 徐 se agita; (o rei) sacode e assusta (震驚) a terra de 徐; como o trovão, como o raio, 徐 se sacode e se assusta (震驚)" (o mesmo 震驚 do [[Hex51]]); {蕭蕭馬鳴，悠悠斾旌。徒御不驚 @詩 小雅 車攻}: "os cavalos relincham, as bandeiras ondulam; os homens a pé e os cocheiros não se espantam (不驚)".
+b: {金奏作於下。驚而走出 @左 成公 12}: "os sinos tocaram embaixo (da sala): (郤至) assustou-se (驚) e saiu correndo".
