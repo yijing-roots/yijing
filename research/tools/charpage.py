@@ -256,7 +256,9 @@ def zhouyi_block(c, maxlist=20):
     rows = zhouyi_rows()
     hits = [(n, r) for n, r in rows if c in r]
     tot = sum(r.count(c) for n, r in hits)
-    if not hits: return '* Não aparece no texto recebido.'
+    if not hits:   # a character of the manuscripts or of the variants only: still list the variants
+        vb = variants_block(c)
+        return '* Não aparece no texto recebido.' + ('\n' + vb if vb else '')
     out = [f'* {tot} vez{"es" if tot > 1 else ""} no texto recebido, em {len(hits)} trecho{"s" if len(hits) > 1 else ""}.']
     if len(hits) <= maxlist:
         for n, r in hits: out.append(f'    * [[{n}]]: ' + r.replace(c, f'**{c}**').replace('****', ''))
