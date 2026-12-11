@@ -3797,3 +3797,68 @@ a: {靖共爾位，正直是與 @詩 小雅 小明}: "cuida com respeito (共) d
 
 ## 脤
 b: {受命於廟，受脤於社 @國 晉語五}: "recebe-se a ordem no templo dos ancestrais e a carne do sacrifício (脤) no altar da terra" (antes da guerra); {天王使石尚來歸脤 @左 定公 14}: "o rei mandou 石尚 trazer a carne do sacrifício (脤)".
+
+## 綸
+a: {之子于釣，言綸之繩 @詩 小雅 采綠}: "quando ele ia pescar, eu enrolava (綸) a sua linha".
+
+## 句
+a: {敦弓既句，既挾四鍭 @詩 大雅 行葦}: "o arco pintado já está curvado (句, armado), já se seguram as quatro flechas".
+b: {句踐能親而務施 @左 哀公 1}: "句踐 sabe se fazer próximo e se esforça em dar" (句踐, o rei de 越).
+
+## 各
+a: {各敬爾儀，天命不又 @詩 小雅 小宛}: "cada um (各) cuide da sua conduta: o mandato do céu não volta"; {其維愚人，覆謂我僭，民各有心 @詩 大雅 抑}: "os tolos, ao contrário, dizem que sou falso: cada (各) pessoa tem o seu coração".
+b: {女子善懷，亦各有行 @詩 國風 載馳}: "a mulher tem muitas saudades, e cada (各) uma tem o seu caminho".
+
+## 參
+b: {嘒彼小星，維參與昴 @詩 國風 小星}: "pequenas e fracas aquelas estrelas: são 參 e 昴"; {參差荇菜，左右流之 @詩 國風 關雎}: "desiguais (參差) as plantas 荇 da água: à esquerda e à direita ela as procura".
+
+## 俞
+b: {甯俞貨醫，使薄其酖，不死 @左 僖公 30}: "甯俞 subornou o médico para que fizesse fraco o veneno: (o senhor de 衛) não morreu" (俞 como nome).
+
+## 聿
+a: {無念爾祖，聿脩厥德 @詩 大雅 文王}: "não penses (só) nos teus ancestrais: cultiva (聿) a tua virtude"; {爰及姜女，聿來胥宇 @詩 大雅 緜}: "com a senhora 姜, vieram (聿來) ver o lugar da casa".
+
+## 矣
+a: {心之憂矣，云如之何 @詩 小雅 小弁}: "a tristeza do coração: o que fazer?"; {孺子王矣 @書 立政}: "o jovem já é rei (王矣)".
+
+## 䜌
+* Não aparece nos textos transmitidos que temos (até os Han), que escrevem 攣, 戀 ou 變.
+
+## 增
+a: {如川之方至，以莫不增 @詩 小雅 天保}: "como o rio que vem chegando: tudo cresce (增)".
+b: {公徒三萬，貝冑朱綅，烝徒增增 @詩 魯頌 閟宮}: "os soldados do duque, trinta mil, os capacetes de conchas com cordões vermelhos: a multidão, numerosa (增增)".
+
+## 波
+a: {有豕白蹢，烝涉波矣 @詩 小雅 漸漸之石}: "porcos de patas brancas, em bando, atravessam as ondas (波)".
+b: {其波及晉國者，君之餘也 @左 僖公 23}: "o que chegou, como uma onda (波), ao país de 晉, é a sobra (do benefício) de vós".
+
+## 法
+a: {若考作室，既厎法，厥子乃弗肯堂 @書 大誥}: "como um pai que constrói a casa: já fixou o plano (法), e o filho não quer fazer os alicerces".
+b: {先王違世，猶詒之法 @左 文公 6}: "os reis antigos, ao deixar o mundo, ainda lhes deixavam as suas regras (法)"; {委質而策死，古之法也 @國 晉語九}: "entregar-se (ao senhor) e registrar-se até a morte: é a regra (法) antiga".
+
+## 氒
+* Não aparece nos textos transmitidos que temos, que escrevem 厥.
+
+## 譌
+* Os textos que temos escrevem a palavra com 訛 (o 民之訛言 do Shijing).
+
+## 難
+a: {天方艱難，曰喪厥國 @詩 大雅 抑}: "o céu agora está difícil (艱難): diz que vai destruir o teu país"; {王事多難，維其棘矣 @詩 小雅 出車}: "o serviço do rei tem muitas dificuldades (多難): é urgente".
+
+## 灌
+a: {老夫灌灌，小子蹻蹻 @詩 大雅 板}: "o velho fala com toda a sinceridade (灌灌), os jovens são arrogantes".
+b: {葛之覃兮，施于中谷，維葉萋萋，黃鳥于飛，集于灌木 @詩 國風 葛覃}: "a trepadeira se estende pelo meio do vale, as folhas viçosas; os pássaros amarelos voam e pousam no arbusto (灌木)".
+
+## 提
+a: {匪面命之，言提其耳 @詩 大雅 抑}: "não só te dei ordens na cara: puxei-te (提) pela orelha".
+b: {好人提提，宛然左辟 @詩 國風 葛屨}: "a bela, tranquila (提提), cede o lugar à esquerda, com graça".
+
+## 堇
+a: {周原膴膴，堇荼如飴 @詩 大雅 緜}: "a planície de 周 é fértil: até o 堇 e a serralha (amargos) são doces como mel".
+b: {公田，驪姬受福，乃寘鴆于酒，寘堇于肉 @國 晉語二}: "o duque estava caçando; 驪姬 recebeu a carne do sacrifício, pôs veneno de 鴆 no vinho e 堇 (o acônito) na carne".
+
+## 禺
+* Poucas vezes nos textos antigos, quase só em nomes de lugar e como parte de outros caracteres.
+
+## 轝
+* Poucas vezes nos textos antigos (Reinos Combatentes e Han), como "o carro, a liteira".
