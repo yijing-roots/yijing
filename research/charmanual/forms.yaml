@@ -1715,6 +1715,99 @@
 昕: {jiaguwen: [0], jinwen: [], chuwenzi: [], qinwenzi: []}
 采: {jiaguwen: [4, 5], jinwen: [0, 1], chuwenzi: [0], qinwenzi: [0]}
 緐: {char: 繁, jiaguwen: [], jinwen: [0, 1], chuwenzi: [0], qinwenzi: []}
+睿: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+青: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [4], qinwenzi: [0]}
+彡: {jiaguwen: [4, 6, 7], jinwen: [], chuwenzi: [], qinwenzi: []}
+亍: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+廾: {jiaguwen: [0, 1, 2], jinwen: [], chuwenzi: [], qinwenzi: []}
+龠: {jiaguwen: [0, 1, 2], jinwen: [1, 2, 3], chuwenzi: [], qinwenzi: [0]}
+歹: {jiaguwen: [0, 7, 9], jinwen: [], chuwenzi: [], qinwenzi: []}
+吅: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+爭: {jiaguwen: [2, 6, 7], jinwen: [], chuwenzi: [0], qinwenzi: [0]}
+㓹: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+广: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+貨: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0]}
+尹: {jiaguwen: [0, 9, 10], jinwen: [0], chuwenzi: [0], qinwenzi: []}
+巾: {jiaguwen: [0, 1], jinwen: [0, 1], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['235_0_0', '睡虎地, túmulo de c. 217 AEC']]}}
+䢅: {jiaguwen: [0], jinwen: [0, 3, 4], chuwenzi: [1], qinwenzi: []}
+攴: {jiaguwen: [0], jinwen: [0, 4], chuwenzi: [], qinwenzi: []}
+賣: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [], qinwenzi: []}
+甫: {jiaguwen: [0, 1, 7], jinwen: [1, 2, 3], chuwenzi: [0], qinwenzi: []}
+彖: {jiaguwen: [], jinwen: [0, 1, 3], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['575_4_1', 'Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}}
+戌: {jiaguwen: [1, 3, 5], jinwen: [0, 1, 2], chuwenzi: [0], qinwenzi: [0]}
+壴: {jiaguwen: [0, 1, 4], jinwen: [0], chuwenzi: [0], qinwenzi: []}
+朁: {jiaguwen: [], jinwen: [2], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['309_0_0', 'Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}}
+臼: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0]}
+坴: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+侖: {jiaguwen: [0], jinwen: [0], chuwenzi: [0], qinwenzi: []}
+袁: {jiaguwen: [0, 1, 2], jinwen: [], chuwenzi: [], qinwenzi: []}
+呂: {jiaguwen: [0, 1, 2], jinwen: [1, 2, 3], chuwenzi: [0], qinwenzi: [0]}
+廴: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+軍: {jiaguwen: [], jinwen: [0, 3, 4], chuwenzi: [0], qinwenzi: [0]}
+隺: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+咼: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}
+盧: {jiaguwen: [0, 1, 2], jinwen: [0, 3, 4], chuwenzi: [], qinwenzi: [], zt: {qinjian: [['141_2_0', '嶽麓書院, c. 220 AEC']]}}
+區: {jiaguwen: [0, 1, 2], jinwen: [0], chuwenzi: [0], qinwenzi: [], zt: {qinjian: [['358_6_0', '關沮, c. 209 AEC']]}}
+䀠: {jiaguwen: [], jinwen: [0, 2, 3], chuwenzi: [], qinwenzi: []}
+亏: {jiaguwen: [3, 5, 6], jinwen: [0, 1, 2], chuwenzi: [8], qinwenzi: [0]}
+甶: {jiaguwen: [0, 1], jinwen: [0], chuwenzi: [], qinwenzi: []}
+戊: {jiaguwen: [0, 1, 2], jinwen: [0, 3, 7], chuwenzi: [0], qinwenzi: [0]}
+丸: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['553_4_1', 'Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], qinjian: [['280_6_0', '關沮, c. 209 AEC']]}}
+臤: {jiaguwen: all, jinwen: [0, 1, 3, 5, 6], chuwenzi: [0, 1], qinwenzi: [0]}
+黑: {jiaguwen: [2, 4, 5], jinwen: [0], chuwenzi: [0], qinwenzi: [0]}
+勻: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [1], qinwenzi: [], zt: {jiaguwen: [['553_5_0', 'Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}}
+髟: {jiaguwen: [0, 4, 6], jinwen: [0], chuwenzi: [0], qinwenzi: []}
+丩: {jiaguwen: [0, 1, 2], jinwen: [], chuwenzi: [0], qinwenzi: []}
+圥: {jiaguwen: [0], jinwen: [0, 1, 2], chuwenzi: [0], qinwenzi: []}
+㫗: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+臥: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}
+殿: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}
+彑: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+潘: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: []}
+乞: {jiaguwen: [0, 1, 2], jinwen: [], chuwenzi: [], qinwenzi: []}
+亘: {jiaguwen: [2, 3, 4], jinwen: [], chuwenzi: [], qinwenzi: []}
+耒: {jiaguwen: [], jinwen: [0, 2], chuwenzi: [], qinwenzi: []}
+戉: {jiaguwen: [2, 5, 8], jinwen: [0, 1, 3], chuwenzi: [], qinwenzi: []}
+侌: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: []}
+雍: {jiaguwen: [0, 1, 2], jinwen: [0, 1, 2], chuwenzi: [1], qinwenzi: [0]}
+狊: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+囟: {jiaguwen: [0, 1], jinwen: [0], chuwenzi: [0], qinwenzi: []}
+肰: {jiaguwen: [], jinwen: [], chuwenzi: [3], qinwenzi: []}
+处: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: []}
+狄: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [], qinwenzi: []}
+更: {jiaguwen: [0, 1, 3], jinwen: [0, 2, 4], chuwenzi: [0], qinwenzi: [0]}
+曾: {jiaguwen: [0, 1, 4], jinwen: [1, 2, 5], chuwenzi: [], qinwenzi: []}
+具: {jiaguwen: [0, 1], jinwen: [0, 2, 4], chuwenzi: [0], qinwenzi: [0]}
+希: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}
+黽: {jiaguwen: [0, 1, 4], jinwen: [0, 1, 2], chuwenzi: [], qinwenzi: []}
+翕: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {hanjian: [['101_0_0', '張家山, túmulo de c. 186 AEC']]}}
+叔: {jiaguwen: [0], jinwen: [2, 3], chuwenzi: [], qinwenzi: [0]}
+呆: {jiaguwen: [], jinwen: [0], chuwenzi: [1], qinwenzi: []}
+向: {jiaguwen: [0, 1, 7], jinwen: [1, 2], chuwenzi: [0], qinwenzi: []}
+釆: {jiaguwen: [0, 1, 2], jinwen: [0, 1], chuwenzi: [0], qinwenzi: []}
+亥: {jiaguwen: [0, 1, 2], jinwen: [0, 1, 7], chuwenzi: [0], qinwenzi: [0]}
+喬: {jiaguwen: [], jinwen: [5], chuwenzi: [0], qinwenzi: []}
+專: {jiaguwen: [0, 1, 2], jinwen: [0], chuwenzi: [], qinwenzi: []}
+叕: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [], qinwenzi: [0]}
+析: {jiaguwen: [0, 1, 5], jinwen: [0, 2, 3], chuwenzi: [], qinwenzi: [0]}
+喿: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [0]}
+爯: {jiaguwen: [4, 5, 6], jinwen: [0, 1, 3], chuwenzi: [0], qinwenzi: []}
+完: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}
+壬: {jiaguwen: [0, 1, 7], jinwen: [0, 5, 7], chuwenzi: [1], qinwenzi: [0]}
+午: {jiaguwen: [1, 2, 3], jinwen: [0, 1, 2], chuwenzi: [0], qinwenzi: [0]}
+厤: {jiaguwen: [], jinwen: [0], chuwenzi: [], qinwenzi: []}
+肖: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [], qinwenzi: [0]}
+𢛳: {jiaguwen: [], jinwen: [0, 1, 2], chuwenzi: [0], qinwenzi: []}
+秀: {jiaguwen: [], jinwen: [], chuwenzi: [0], qinwenzi: [0]}
+云: {jiaguwen: [0, 1, 11], jinwen: [], chuwenzi: [1], qinwenzi: [0]}
+阪: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}
+昆: {jiaguwen: [], jinwen: [0], chuwenzi: [0], qinwenzi: [0]}
+夅: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+隸: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0]}
+𠔿: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+艸: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
+阜: {jiaguwen: [4, 5, 6], jinwen: [], chuwenzi: [], qinwenzi: []}
+爪: {jiaguwen: [0], jinwen: [0, 1], chuwenzi: [], qinwenzi: []}
 幺: {jiaguwen: [], jinwen: [0, 1, 4], chuwenzi: [0], qinwenzi: [], zt: {jinwen: [['459_0_0', 'Shang, antes de 1046 AEC']]}}
 彳: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
 𠦝: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: []}
