@@ -13,12 +13,12 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 處豫之時，得位履中，安夫貞正，不求苟「豫」者也。順不苟從，豫不違中，是以上交不諂，下交不瀆。明禍福之所生，故不苟說；辯必然之理，故不改其操介如石焉。「不終日」明矣。 — não busca a alegria fácil; "com os de cima não bajula, com os de baixo não abusa"; não muda a sua firmeza, "dura como pedra", e percebe as coisas antes do fim do dia.
 
 @Hex16L3
-* **向秀** (via [[Zhouyi Jijie]], 卷4, e [[Jingdian Shiwen]]): 雎盱，小人喜說、佞媚之貌也。……盱〈香于反睢盱也向云〉〈睢盱小人喜恱之貌王肅云盱大也鄭云誇也文云張目也字林火反又火于反子夏作紆京作汙姚作旴云日始出引〉 — 睢盱 é "o jeito alegre e bajulador do homem pequeno". No [[Jingdian Shiwen]]: **王肅**: 盱 é 大, "grande"; **鄭玄**: 誇, "gabar-se"; o 說文: 張目, "arregalar os olhos"; o **子夏傳** escreve 紆, **京房** 汙, **姚信** 旴, "o sol que nasce".
+* **向秀** (via [[Zhouyi Jijie]], 卷4, e [[Jingdian Shiwen]]): 雎盱，小人喜說、佞媚之貌也。……盱〈香于反睢盱也向云〉〈睢盱小人喜恱之貌王肅云盱大也鄭云誇也文云張目也字林火反又火于反子夏作紆京作汙姚作旴云日始出引〉 — 睢盱 é "o jeito alegre e bajulador do homem pequeno". No [[Jingdian Shiwen]]: **王肅**: 盱 é 大, "grande"; **鄭玄**: 誇, "gabar-se"; o [[Shuowen Jiezi]]: 張目, "arregalar os olhos"; o **[[Zixia Zhuan]]** escreve 紆, **京房** 汙, **姚信** 旴, "o sol que nasce".
 * **王弼** ([[Zhouyi Zhengyi]]): 居下體之極，處兩卦之際，履非其位，承「動豫」之主。若其睢盱而豫，悔亦生焉。遲而不從，豫之所疾 — está logo abaixo do senhor da alegria (linha 4): se o olha de olhos arregalados para agradá-lo, tem arrependimento; se demora a segui-lo, também.
 
 @Hex16L4
 * [[Jingdian Shiwen]]: 由豫〈由從也鄭云用也馬作猶云猶豫疑也〉 — 由 é 從, "a partir de"; **鄭玄**: 用, "usar"; **馬融** escreve 猶 e lê 猶豫, "hesitar".
-* [[Jingdian Shiwen]]: 簪〈徐側林反子夏傳同疾也鄭云速也埤蒼同王肅又祖感反古文作貸京作撍馬作臧荀作宗虞作〉〈戠戠叢合也蜀才本依京義從鄭〉 — 簪 é 疾, "rápido" (o **子夏傳**; **鄭玄**: 速); outros escrevem 撍 (京房), 臧 (馬融), 宗 (荀爽), 戠 (虞翻).
+* [[Jingdian Shiwen]]: 簪〈徐側林反子夏傳同疾也鄭云速也埤蒼同王肅又祖感反古文作貸京作撍馬作臧荀作宗虞作〉〈戠戠叢合也蜀才本依京義從鄭〉 — 簪 é 疾, "rápido" (o **[[Zixia Zhuan]]**; **鄭玄**: 速); outros escrevem 撍 (京房), 臧 (馬融), 宗 (荀爽), 戠 (虞翻).
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 盍，合也，坤為盍。戠，聚會也。坎為聚，坤為眾，眾陰並應，故「朋盍戠」。戠，舊讀作撍，作宗也。 — 戠 é "juntar-se, reunir-se": as linhas yin se juntam todas.
 * **侯果** (via [[Zhouyi Jijie]], 卷4): 為豫之主，眾陰所宗，莫不由之以得其豫。體剛心直，志不懷疑，故得群物依歸，朋從大合，若以簪菾之固括也。 — como o grampo (簪) que prende o cabelo.
 * **王弼** ([[Zhouyi Zhengyi]]): 處豫之時，居動之始，獨體陽爻，眾陰所從，莫不由之以得其豫，故曰「由豫，大有得」也。夫不信於物，物亦疑焉，故勿疑則朋合疾也。盍，合也。簪，疾也。 — a única linha yang, que todas as yin seguem: dela vem a alegria; 盍，合也。簪，疾也: lê 朋盍簪 como os amigos que se juntam depressa, quando não há dúvida.

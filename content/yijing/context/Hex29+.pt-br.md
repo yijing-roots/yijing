@@ -12,5 +12,5 @@ title: Hex29 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): 「坎」，險陷之名也。「習」謂便習之。……剛正在內，「有孚」者也。陽不外發而在乎內，「心亨」者也。 — "坎 é o nome do perigo e do buraco; 習 é estar acostumado a ele"; o firme está dentro (as linhas yang no meio): daí a confiança e o 維心亨.
 
 ## Leituras
-* 李學勤 (via [[Hou Naifeng 2009]] p.257): o 歸藏 chama este hexagrama 勞 / 犖, e o 說卦 diz 勞乎坎: 坎 "é" a labuta.
+* 李學勤 (via [[Hou Naifeng 2009]] p.257): o [[Guicang]] chama este hexagrama 勞 / 犖, e o [[Shuogua]] diz 勞乎坎: 坎 "é" a labuta.
 * [[Wang Huaping 2020]] (pp.211-215), com 屈萬里: 坎 seria a cova onde se prendia o culpado (囚, "uma pessoa num buraco"); a comida entra pela janela ([[Hex29L4]]); os espinheiros (叢棘) cercam a prisão ([[Hex29L6]]).

@@ -5,7 +5,7 @@
 * [[Jingdian Shiwen]]: 復〈音服反也還也坤宫一世卦〉朋來〈如字京作萠〉……商旅〈鄭云資貨而行曰商旅客也〉 — 復 é 反, 還, "voltar"; **京房** escreve 萠 (broto) por 朋. No 象 (商旅不行): **鄭玄**: 資貨而行曰商, "quem anda com mercadorias é 商"; 旅 é "viajante".
 
 @Hex24L1
-* [[Jingdian Shiwen]]: 无祗〈音支辭也馬同音之是反韓伯祁支反云大也鄭云〉〈病也王肅作禔時支反陸云禔安也九家本作㩼字音支〉 — 祗 é palavra vazia (辭), assim também **馬融**; **韓康伯**: 大, "grande"; **鄭玄**: 病, "doença"; **王肅** escreve 禔, e **陸績** explica 禔 como 安, "tranquilo"; o **九家易** escreve 㩼.
+* [[Jingdian Shiwen]]: 无祗〈音支辭也馬同音之是反韓伯祁支反云大也鄭云〉〈病也王肅作禔時支反陸云禔安也九家本作㩼字音支〉 — 祗 é palavra vazia (辭), assim também **馬融**; **韓康伯**: 大, "grande"; **鄭玄**: 病, "doença"; **王肅** escreve 禔, e **陸績** explica 禔 como 安, "tranquilo"; o **[[Jiujia Yi]]** escreve 㩼.
 * **崔覲** (via [[Zhouyi Jijie]], 卷6): 從坤反震，而變此爻，不遠復也。 — do 坤 volta-se ao 震 mudando esta linha: daí o 不遠復.
 * **王弼** ([[Zhouyi Zhengyi]]): 復之不速，遂至迷凶，不遠而復，幾悔而反，以此修身，患難遠矣。 — quem não volta depressa se perde; voltar logo, "perto do arrependimento, volta atrás": assim os males ficam longe.
 

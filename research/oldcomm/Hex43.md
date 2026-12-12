@@ -21,7 +21,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 頄，面權也，謂上六也。……夬為剛長，而三獨應上六，助於小人，是以凶也。君子處之，必能棄夫情累，決之不疑，故曰「夬夬」也。 — "a maçã do rosto" (a linha 6); ajudar o yin quando o yang cresce é desgraça; o 君子 "larga o apego e decide sem dúvida".
 
 @Hex43L4
-* [[Jingdian Shiwen]]: 次〈本亦作趑或作𨀥文及鄭作〉……〈趀同七私反注下同馬云郤行不前也文倉卒也下卦放此〉且〈本亦作趄或作跙同七餘反注及下同馬云語助也王肅〉〈云趑趄行止之礙也下卦放此〉牽羊〈苦年反子夏作掔〉 — 次且 (também 趑趄): **馬融**: "andar para trás, sem avançar"; o 說文: "apressado"; **王肅**: "o obstáculo de andar e parar". O **子夏傳** escreve 掔 por 牽.
+* [[Jingdian Shiwen]]: 次〈本亦作趑或作𨀥文及鄭作〉……〈趀同七私反注下同馬云郤行不前也文倉卒也下卦放此〉且〈本亦作趄或作跙同七餘反注及下同馬云語助也王肅〉〈云趑趄行止之礙也下卦放此〉牽羊〈苦年反子夏作掔〉 — 次且 (também 趑趄): **馬融**: "andar para trás, sem avançar"; o [[Shuowen Jiezi]]: "apressado"; **王肅**: "o obstáculo de andar e parar". O **[[Zixia Zhuan]]** escreve 掔 por 牽.
 * **虞翻** (via [[Zhouyi Jijie]], 卷9): 二四已變，坎為臀。剝艮為膚，毀滅不見。故「臀無膚」。……兌為羊，二變巽為繩，剝艮手持繩，故「牽羊」。……坎為耳 — o 坎 é a nádega; o 艮 é a pele, que some: daí o 臀无膚; o 兌 é a ovelha, o 巽 a corda, o 艮 a mão: daí o 牽羊; o 坎 é a orelha.
 * **王弼** ([[Zhouyi Zhengyi]]): 羊者，抵狠難移之物，謂五也。……剛亢不能納言，自任所處，聞言不信 — "a ovelha (o carneiro) é bicho teimoso que chifra e é difícil de mover": é a linha 5; firme e alto, não aceita conselhos.
 
@@ -30,7 +30,7 @@
 * **馬融**, **鄭玄** e **王肅** (via [[Zhouyi Zhengyi]] e [[Jingdian Shiwen]]): 馬融、鄭玄、王肅皆云「莧陸，一名商陸」，皆以莧陸為一。……陸〈如字馬鄭云莧陸商陸也……〉 — "莧陸, também chamado 商陸" (uma só planta).
 * **宋衷** (via [[Jingdian Shiwen]]): 陸〈……宋衷云莧莧菜〉〈也陸商陸也……〉 — 莧 é o amaranto, 陸 o 商陸.
 * **荀爽** (via [[Zhouyi Jijie]], 卷9): 莧謂五，陸謂三。……莧者，葉柔而根堅且赤，以言陰在上六也。陸亦取葉柔根堅也。 — duas plantas de folha mole e raiz dura e vermelha, figurando a linha 5 e a 3.
-* **虞翻** (via [[Zhouyi Jijie]], 卷9): 莧，說也。莧，讀夫子莧爾而笑之莧。睦，和睦也。……舊讀言莧陸，字之誤也。馬君、荀氏皆從俗，言莧陸非也。 — 莧 é "alegre", como em "o Mestre sorriu" (莧爾而笑, 論語), e lê 睦, "harmonia", em vez de 陸 (como **蜀才**, [[Jingdian Shiwen]]): "as plantas são erro de escrita; 馬融 e 荀爽 seguiram o vulgar".
+* **虞翻** (via [[Zhouyi Jijie]], 卷9): 莧，說也。莧，讀夫子莧爾而笑之莧。睦，和睦也。……舊讀言莧陸，字之誤也。馬君、荀氏皆從俗，言莧陸非也。 — 莧 é "alegre", como em "o Mestre sorriu" (莧爾而笑, [[Lunyu]]), e lê 睦, "harmonia", em vez de 陸 (como **蜀才**, [[Jingdian Shiwen]]): "as plantas são erro de escrita; 馬融 e 荀爽 seguiram o vulgar".
 * **王弼** ([[Zhouyi Zhengyi]]): 莧陸，草之柔脆者也。決之至易，故曰「夬夬」也。……以至尊而敵至賤，雖其克勝，未足多也。處中而行，足以免咎而已，未足光也。 — "uma erva mole e quebradiça": cortá-la é fácil; mas o soberano que decide ele mesmo contra o mais baixo não ganha mérito: só escapa da falta.
 
 @Hex43L6

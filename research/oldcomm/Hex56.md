@@ -1,5 +1,5 @@
 @Hex56
-* [[Jingdian Shiwen]]: 旅〈力舉反羇旅也序卦云旅而无所容雜卦云親寡旅是也離宫一世卦王肅等以爲軍旅〉 — 旅 é "estar de viagem, hospedado fora"; o 序卦: "no 旅 não se tem onde ficar"; o 雜卦: "poucos íntimos: 旅"; mas **王肅** e outros o leem como "exército" (軍旅).
+* [[Jingdian Shiwen]]: 旅〈力舉反羇旅也序卦云旅而无所容雜卦云親寡旅是也離宫一世卦王肅等以爲軍旅〉 — 旅 é "estar de viagem, hospedado fora"; o [[Xugua]]: "no 旅 não se tem onde ficar"; o [[Zagua]]: "poucos íntimos: 旅"; mas **王肅** e outros o leem como "exército" (軍旅).
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): 小，謂柔得貴位而順剛。麗乎大明。……再言旅者，謂四凶惡，進退無恒，無所容處。 — o brando no lugar nobre, seguindo o firme, "preso à grande luz"; repete 旅 porque a linha 4, má, "não tem onde ficar".
 * **王弼** ([[Zhouyi Zhengyi]]): 不足全夫貞吉之道，唯足以為旅之貞吉 — não basta para toda a retidão, só para o 旅貞.
 
@@ -17,7 +17,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 居下體之上，與二相得，以寄旅之身而為施下之道，與萌侵權，主之所疑也，故次焚仆喪，而身危也。 — hóspede, trata os de baixo como se fosse o dono, "começa a tomar o poder": o dono desconfia: daí o 焚其次 e o 喪其童僕.
 
 @Hex56L4
-* [[Jingdian Shiwen]]: 得其資斧〈如字子夏傳及衆家並作齊斧張𮜿云齊斧蓋黃鉞斧也張晏云整齊也應劭云齊利也虞喜志林云齊〉〈當作齋齋戒入廟而受斧下卦同〉 — o **子夏傳** e "todos os outros" têm 齊斧: **張軌**: "o machado amarelo" (o 鉞 de comando); **張晏**: 齊 é "bem arrumado"; **應劭**: "afiado"; **虞喜**: deve ser 齋, "jejuar": "jejua, entra no templo e recebe o machado".
+* [[Jingdian Shiwen]]: 得其資斧〈如字子夏傳及衆家並作齊斧張𮜿云齊斧蓋黃鉞斧也張晏云整齊也應劭云齊利也虞喜志林云齊〉〈當作齋齋戒入廟而受斧下卦同〉 — o **[[Zixia Zhuan]]** e "todos os outros" têm 齊斧: **張軌**: "o machado amarelo" (o 鉞 de comando); **張晏**: 齊 é "bem arrumado"; **應劭**: "afiado"; **虞喜**: deve ser 齋, "jejuar": "jejua, entra no templo e recebe o machado".
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): 巽為處。……離為資斧 — o 巽 é o lugar onde se mora; o 離 é o machado.
 * **王弼** ([[Zhouyi Zhengyi]]): 斧所以斫除荊棘，以安其舍者也。……不獲平坦之地，客於所處，不得其次，而得其資斧之地，故其心不快也。 — "o machado serve para cortar os espinhos e ajeitar o lugar": tem o machado, mas não um chão plano: daí o 我心不快.
 

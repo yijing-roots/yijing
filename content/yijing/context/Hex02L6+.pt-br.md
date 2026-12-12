@@ -10,7 +10,7 @@ title: Hex02L6 - contexto
 * **其血**
     * 執其鸞刀，以啟其毛，取其血膋 ([[Shijing]], 小雅 信南山): no sacrifício aos ancestrais, "pega a faca de guizos, abre o pelo, tira o sangue e a gordura" (da vítima).
 * **玄黃**
-    * 陟彼高岡，我馬玄黃 ([[Shijing]], 國風 卷耳): "subo a colina alta, o meu cavalo está 玄黃" (doente: o 毛傳 diz 玄馬病則黃, "o cavalo preto, doente, fica amarelo"; 毛詩正義, 卷一).
+    * 陟彼高岡，我馬玄黃 ([[Shijing]], 國風 卷耳): "subo a colina alta, o meu cavalo está 玄黃" (doente: o [[Mao Zhuan]] diz 玄馬病則黃, "o cavalo preto, doente, fica amarelo"; [[Maoshi Zhengyi]], 卷一).
     * 篚厥玄黃 ([[Mengzi]], 滕文公下, citando um trecho do 書 que não está no [[Shangshu]] que usamos): "cestos com seu (tecido) negro e amarelo", o presente com que o povo recebe o rei de Zhou.
 
 ## Ecos

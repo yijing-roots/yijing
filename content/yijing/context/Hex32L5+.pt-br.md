@@ -5,7 +5,7 @@ title: Hex32L5 - contexto
 * **婦人**
     * 亂匪降自天，生自婦人 ([[Shijing]], 大雅 瞻卬): "a desordem não desce do céu, nasce da mulher" (contra a rainha 褒姒).
     * 婦人送迎不出門，見兄弟不踰閾 ([[Zuozhuan]], 僖公 22, 638 AEC): o juízo do 君子: "a mulher, ao receber e despedir, não passa da porta; ao ver os irmãos, não cruza a soleira".
-* **恆其德**: ver [[Hex32L3+]] (論語).
+* **恆其德**: ver [[Hex32L3+]] ([[Lunyu]]).
 
 ## Ecos
 * [[Liji]], 緇衣: 恆其德偵，婦人吉，夫子凶 (偵 por 貞), depois de [[Hex32L3]]. Os 緇衣 das tiras de Chu de [[Guodian]] e do [[Shangbo I]] (c. 300 AEC) não têm esta citação (ver [[Early quotations]]).

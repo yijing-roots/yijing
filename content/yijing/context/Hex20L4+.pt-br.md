@@ -13,7 +13,7 @@ title: Hex20L4 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **繆和** ([[Miao He]], col. 70上-71下; [[Jicheng III]] p.149 do PDF): 趙簡子 quer atacar 衛 e manda o adivinho 史墨 ver; 史墨 volta atrasado e diz: em 衛 estão 蘧伯玉, 子路, 孔子, 子貢…, homens capazes de governar o mundo: como atacar? Cita 觀國之光，利用賓于王 (com 利, onde o nosso mw perdeu um caractere).
-* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 觀國之光 mostra "a clareza (明) que alcança".
+* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do [[Miao He]]: 觀國之光 mostra "a clareza (明) que alcança".
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 坤為國。……四在王庭，賓事於五。故「利用賓於王」矣。《詩》曰：莫敢不來賓，莫敢不來王。是其義也。 — 坤 é o país; a linha 4 está na corte do rei e o serve como hóspede, e cita o [[Shijing]]: 莫敢不來享，莫敢不來王 (商頌 殷武; ele cita 莫敢不來賓).

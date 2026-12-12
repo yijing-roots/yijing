@@ -1,5 +1,5 @@
 @Hex23
-* **馬融** (via [[Jingdian Shiwen]]): 剥〈……馬云落也文云裂也……〉 — 剝 é 落, "cair (as folhas)"; o 說文: 裂, "rasgar".
+* **馬融** (via [[Jingdian Shiwen]]): 剥〈……馬云落也文云裂也……〉 — 剝 é 落, "cair (as folhas)"; o [[Shuowen Jiezi]]: 裂, "rasgar".
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 陰消乾也，與夬旁通。以柔變剛，小人道長 — o yin consome o 乾, o brando muda o firme: "o caminho dos pequenos cresce".
 
 @Hex23L1

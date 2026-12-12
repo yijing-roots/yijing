@@ -1,5 +1,5 @@
 @Hex20
-* **馬融** (via [[Zhouyi Jijie]], 卷5): 盥者，進爵灌地，以降神也。此是祭祀盛時，及神降薦牲，其禮簡略，不足允也。……故孔子曰：禘自既灌而往者，吾不欲觀之矣。……孚，信。颙，敬也。 — "o 盥 é oferecer a taça e derramar (o vinho) na terra, para fazer descer os espíritos": é o auge do sacrifício; depois, a oferta das vítimas (薦) é simples e "não vale a pena olhar". Cita Confúcio: "no sacrifício 禘, do derramamento em diante, não quero mais olhar" (論語 八佾). 孚，信。顒，敬也: o povo, olhando de baixo, confia e respeita.
+* **馬融** (via [[Zhouyi Jijie]], 卷5): 盥者，進爵灌地，以降神也。此是祭祀盛時，及神降薦牲，其禮簡略，不足允也。……故孔子曰：禘自既灌而往者，吾不欲觀之矣。……孚，信。颙，敬也。 — "o 盥 é oferecer a taça e derramar (o vinho) na terra, para fazer descer os espíritos": é o auge do sacrifício; depois, a oferta das vítimas (薦) é simples e "não vale a pena olhar". Cita Confúcio: "no sacrifício 禘, do derramamento em diante, não quero mais olhar" ([[Lunyu]] 八佾). 孚，信。顒，敬也: o povo, olhando de baixo, confia e respeita.
 * **鄭玄** (via [[Zhouyi Jijie]], 卷5): 坤為地，為眾。巽為木，為風。九五，天子之爻。互體有艮。艮為鬼門，又為宮闕。地上有木。而為鬼門宮闕者，天子宗廟之象也。 — 坤 é a terra e a multidão, 巽 a madeira e o vento; dentro do hexagrama há 艮, que é "a porta dos espíritos" e o palácio: madeira sobre a terra, porta dos espíritos: "a imagem do templo dos antepassados do Filho do Céu".
 * **王弼** ([[Zhouyi Zhengyi]]): 王道之可觀者，莫盛乎宗廟。宗廟之可觀者，莫盛於盥也。至薦簡略，不足復觀，故觀盥而不觀薦也。 — "do caminho do rei, o que mais se olha é o templo; do templo, o que mais se olha é o 盥".
 * **王肅** (via [[Jingdian Shiwen]]): 而不薦〈……王肅本作而觀薦〉 — tem 盥而觀薦.
@@ -24,7 +24,7 @@
 
 @Hex20L5
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 我，身也，謂我生。生，謂生民。 — 生 é "o povo".
-* **王弼** ([[Zhouyi Zhengyi]]): 上之化下，猶風之靡草，故觀民之俗，以察己道，百姓有罪，在於一人。 — o governo de cima muda os de baixo "como o vento deita a erva" (論語); por isso o soberano olha os costumes do povo para julgar o seu próprio caminho: "se o povo erra, a culpa é de um só".
+* **王弼** ([[Zhouyi Zhengyi]]): 上之化下，猶風之靡草，故觀民之俗，以察己道，百姓有罪，在於一人。 — o governo de cima muda os de baixo "como o vento deita a erva" ([[Lunyu]]); por isso o soberano olha os costumes do povo para julgar o seu próprio caminho: "se o povo erra, a culpa é de um só".
 
 @Hex20L6
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 應在三，三體臨震，故「觀其生」。 — o par está na linha 3 (o 震, que é nascer).

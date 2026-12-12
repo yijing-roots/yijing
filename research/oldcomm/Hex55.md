@@ -17,7 +17,7 @@
 @Hex55L3
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): 日在雲下稱沛。沛，不明也。沫，小星也。……兌為折，為右。噬嗑艮為肱。 — "o sol debaixo das nuvens se chama 沛: não claro"; 沫 é "a estrela pequena"; o 兌 é quebrar e a direita, o 艮 o braço.
 * **九家易** (via [[Zhouyi Jijie]], 卷11): 大暗謂之沛。沫，斗杓後小星也。 — 大暗謂之沛, "o grande escuro"; 沫，斗杓後小星也, "a estrela pequena atrás do cabo da Ursa".
-* [[Jingdian Shiwen]]: 沛〈本或〉〈作旆謂幡幔也又普貝反姚云滂沛也王廙豐蓋反又補賴反徐普蓋反子夏作芾傳云小也鄭干作韋云祭祀之蔽膝〉沬〈徐武蓋反又亡對反微昧之光也字林作昧亡太反云斗杓後星王肅云音妹鄭作昧服虔云日中而昬也子夏傳〉〈云昧星之小者馬同薛云輔星也〉肱〈古弘反姚作股〉 — 沛 também se escreve 旆, "a cortina de pano"; **姚信**: "o jorrar" (滂沛); o **子夏傳** escreve 芾, "pequeno"; **鄭玄** e **干寶** 韋, "o avental (蔽膝) do sacrifício". 沬 é "a luz fraca"; o 字林: "a estrela atrás do cabo da Ursa"; **服虔**: "escurecer ao meio-dia"; o **子夏傳** e **馬融**: "as estrelas pequenas"; **薛虞**: 輔星, "a estrela ajudante" (junto da Ursa). **姚信** escreve 股, "coxa", por 肱.
+* [[Jingdian Shiwen]]: 沛〈本或〉〈作旆謂幡幔也又普貝反姚云滂沛也王廙豐蓋反又補賴反徐普蓋反子夏作芾傳云小也鄭干作韋云祭祀之蔽膝〉沬〈徐武蓋反又亡對反微昧之光也字林作昧亡太反云斗杓後星王肅云音妹鄭作昧服虔云日中而昬也子夏傳〉〈云昧星之小者馬同薛云輔星也〉肱〈古弘反姚作股〉 — 沛 também se escreve 旆, "a cortina de pano"; **姚信**: "o jorrar" (滂沛); o **[[Zixia Zhuan]]** escreve 芾, "pequeno"; **鄭玄** e **干寶** 韋, "o avental (蔽膝) do sacrifício". 沬 é "a luz fraca"; o 字林: "a estrela atrás do cabo da Ursa"; **服虔**: "escurecer ao meio-dia"; o **[[Zixia Zhuan]]** e **馬融**: "as estrelas pequenas"; **薛虞**: 輔星, "a estrela ajudante" (junto da Ursa). **姚信** escreve 股, "coxa", por 肱.
 * **王弼** ([[Zhouyi Zhengyi]]): 沛，幡幔，所以禦盛光也。沬，微昧之明也。 — "a cortina, para deter a luz forte"; 沬，微昧之明也, "a luz fraca".
 
 @Hex55L4
@@ -30,7 +30,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 以陰之質，來適尊陽之位，能自光大，章顯其德，獲慶譽也。 — o yin que chega ao lugar do yang "sabe engrandecer-se e mostrar a sua virtude".
 
 @Hex55L6
-* **馬融** e **鄭玄** (via [[Jingdian Shiwen]]): 𨵙〈苦鵙反徐苦鶂反一〉〈音苦馘反馬鄭云无人貌字林云靜也姚作䦧孟作窒並通〉……豐其屋〈文作豐云大屋也〉 — 闃 é "o jeito de lugar sem gente"; o 字林: 靜, "silêncio"; o 說文 escreve 寷: "casa grande".
+* **馬融** e **鄭玄** (via [[Jingdian Shiwen]]): 𨵙〈苦鵙反徐苦鶂反一〉〈音苦馘反馬鄭云无人貌字林云靜也姚作䦧孟作窒並通〉……豐其屋〈文作豐云大屋也〉 — 闃 é "o jeito de lugar sem gente"; o 字林: 靜, "silêncio"; o [[Shuowen Jiezi]] escreve 寷: "casa grande".
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): 豐，大。蔀，小也。……闃，空也。 — 豐 é "grande", 蔀 "pequeno"; 闃 é "vazio".
 * **干寶** (via [[Zhouyi Jijie]], 卷11): 此蓋記紂之侈，造為璿室玉臺也。蔀其家者，以記紂多傾國之女也。社稷既亡，宮室虛曠……三者，天地人之數也。凡國於天地有興亡焉。故王者之亡其家也。必天示其祥，地出其妖，人反其常 — é o luxo de 紂, que fez "a sala de jade e o terraço de pedras preciosas", e as muitas mulheres "que derrubam países"; caído o país, os palácios vazios; três é o número de céu, terra e homem: quando uma casa real cai, "o céu mostra sinais, a terra produz prodígios, os homens saem do normal".
 * **王弼** ([[Zhouyi Zhengyi]]): 屋，藏蔭之物，以陰處極而最在外，不履於位，深自幽隱，絕跡深藏者也。……大道既濟，而猶不見，隱不為賢，更為反道，凶其宜也。 — o 屋 é "o que guarda e cobre": esconde-se ao extremo; "esconder-se quando o grande caminho já se completou não é sabedoria, é ir contra o caminho".

@@ -10,7 +10,7 @@
 @Hex63L2
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 佛髮，謂鬒髮也。一名婦人之首飾。坎為玄雲，故稱髮。《詩》曰：鬒髮如雲。……佛，或作茀。俗說以佛為婦人蔽膝之茀，非也。 — sobre 佛/茀: 佛 é "o cabelo cheio", ou "o enfeite de cabeça da mulher"; cita o [[Shijing]]: 鬒髮如雲, "o cabelo negro como nuvens"; e diz que ler 茀 como "o avental da mulher" "está errado".
 * **王肅** (via [[Zhouyi Jijie]], 卷12): 佛，首飾。 — 佛 é "o enfeite da cabeça".
-* [[Jingdian Shiwen]]: 其茀〈方拂反首〉〈飾也馬同干云馬髴也鄭云車蔽也子夏作髴荀作紱董作髢〉 — 茀 é 首飾 (assim **馬融**); **干寶**: 馬髴; **鄭玄**: 車蔽, "a cortina do carro"; o **子夏傳** escreve 髴, **荀爽** 紱, **董遇** 髢 ("cabelo postiço").
+* [[Jingdian Shiwen]]: 其茀〈方拂反首〉〈飾也馬同干云馬髴也鄭云車蔽也子夏作髴荀作紱董作髢〉 — 茀 é 首飾 (assim **馬融**); **干寶**: 馬髴; **鄭玄**: 車蔽, "a cortina do carro"; o **[[Zixia Zhuan]]** escreve 髴, **荀爽** 紱, **董遇** 髢 ("cabelo postiço").
 * **王弼** ([[Zhouyi Zhengyi]]): 稱「婦」者，以明自有夫，而它人侵之也。茀，首飾也。……處既濟之時，不容邪道者也。時既明峻，眾又助之，竊之者逃竄而莫之歸矣。量斯勢也，不過七日，不須已逐，而自得也。 — 茀 é "o enfeite da cabeça"; "mulher" mostra que ela tem marido e outro a assalta; no tempo de 既濟, claro e severo, todos a ajudam: o ladrão foge: daí o 勿逐，七日得.
 
 @Hex63L3
@@ -21,7 +21,7 @@
 @Hex63L4
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 乾為衣，故稱「繻」。袽，敗衣也。……謂伐鬼方三年乃克。旅人勤勞，衣服皆敗，鬼方之民，猶或寇竊，故「終日戒」也。 — o 乾 é a roupa; 袽 é "roupa gasta": na campanha de três anos contra o 鬼方 "as roupas se gastaram", e o povo de lá ainda roubava: daí o 終日戒.
 * **王弼** ([[Zhouyi Zhengyi]]): 繻宜曰濡，衣袽，所以塞舟漏也。……夫有隙之棄舟，而得濟者，有衣袽也。 — 繻 deve ser 濡, "molhar"; 衣袽 são "trapos para tapar o furo do barco": um barco furado atravessa se tem trapos.
-* [[Jingdian Shiwen]]: 衣袽〈女居反絲袽也王肅音如文作絮云緼也廣雅云絮塞也子夏作茹京作絮〉 — 袽 é "trapo de seda"; o 說文 escreve 絮, "estopa"; o 廣雅: 絮 é 塞, "tapar"; o **子夏傳** escreve 茹, **京房** 絮.
+* [[Jingdian Shiwen]]: 衣袽〈女居反絲袽也王肅音如文作絮云緼也廣雅云絮塞也子夏作茹京作絮〉 — 袽 é "trapo de seda"; o [[Shuowen Jiezi]] escreve 絮, "estopa"; o [[Guangya]]: 絮 é 塞, "tapar"; o **[[Zixia Zhuan]]** escreve 茹, **京房** 絮.
 
 @Hex63L5
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 泰震為東，兌為西，坤為牛……禴，夏祭也。離為夏。 — o 震 é o leste, o 兌 o oeste, o 坤 o boi; 禴，夏祭也, "o sacrifício do verão" (o 離 é o verão).

@@ -7,7 +7,7 @@
 * [[Jingdian Shiwen]]: 利已〈夷止反下及注已則能己同或音紀姚同〉 — 已 se lê "parar" (夷止反); **姚信** o lê 紀 (己, "si mesmo").
 
 @Hex26L2
-* [[Jingdian Shiwen]]: 〈吐活反注及下同馬云解也〉輹〈音服又音福蜀才本同或作輻一云車旁作复音服車下縛也作畐〉〈者音福老子所云三十輻共一轂是也釋名云輹似人屐又曰伏菟在軸上似之又曰輹伏於軸上〉……萃坤為車，為腹 — 說 é "soltar" (**馬融**: 解); o 輹 é "a amarração debaixo do carro"; o 釋名: "parece uma sandália de madeira", "é o 伏菟, deitado sobre o eixo"; quem escreve 輻 (o raio da roda) pensa no 老子: "trinta raios num cubo". O texto do [[Zhouyi Jijie]] tem 腹, "barriga" (虞翻: 坤 é o carro e a barriga).
+* [[Jingdian Shiwen]]: 〈吐活反注及下同馬云解也〉輹〈音服又音福蜀才本同或作輻一云車旁作复音服車下縛也作畐〉〈者音福老子所云三十輻共一轂是也釋名云輹似人屐又曰伏菟在軸上似之又曰輹伏於軸上〉……萃坤為車，為腹 — 說 é "soltar" (**馬融**: 解); o 輹 é "a amarração debaixo do carro"; o [[Shiming]]: "parece uma sandália de madeira", "é o 伏菟, deitado sobre o eixo"; quem escreve 輻 (o raio da roda) pensa no [[Laozi]]: "trinta raios num cubo". O texto do [[Zhouyi Jijie]] tem 腹, "barriga" (虞翻: 坤 é o carro e a barriga).
 * **王弼** ([[Zhouyi Zhengyi]]): 五處畜盛，未可犯也。遇斯而進，故「輿說輹」也。居得其中，能以其中不為馮河，死而無悔，遇難能止，故「無尤」也。 — a linha 5 está no auge da retenção: avançar contra ela solta a peça do carro; no meio, sabe parar diante da dificuldade.
 
 @Hex26L3
@@ -16,7 +16,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 凡物極則反，故畜極則通。……而上九處天衢之亨，途徑大通，進無違距，可以馳騁，故曰「良馬逐」也。……閑，閡也。衛，護也。 — "todo extremo se inverte: no auge da retenção, abre-se"; o de cima está na "encruzilhada do céu": pode galopar; 閑，閡也。衛，護也, "obstáculo; proteger".
 
 @Hex26L4
-* [[Jingdian Shiwen]]: 童牛〈無角牛也廣蒼作犝劉云〉〈童妾也〉牿〈古毒反劉云牿之言角也陸云牿當作角九家作告文同云牛觸角著橫木所以告人〉 — 童牛 é "boi sem chifres"; 牿: **劉**: "quer dizer chifre"; **陸績**: deve ser 角; o **九家易** escreve 告, e o 說文: "o boi que chifra: uma madeira atravessada nos chifres, para avisar (告) as pessoas".
+* [[Jingdian Shiwen]]: 童牛〈無角牛也廣蒼作犝劉云〉〈童妾也〉牿〈古毒反劉云牿之言角也陸云牿當作角九家作告文同云牛觸角著橫木所以告人〉 — 童牛 é "boi sem chifres"; 牿: **劉**: "quer dizer chifre"; **陸績**: deve ser 角; o **[[Jiujia Yi]]** escreve 告, e o [[Shuowen Jiezi]]: "o boi que chifra: uma madeira atravessada nos chifres, para avisar (告) as pessoas".
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 告謂以木楅其角。大畜，畜物之家，惡其觸害。艮為手，為小木。巽為繩。繩縛小木，橫著牛角，故曰「童牛之告」。 — "告 é prender uma madeira nos chifres": 艮 é a mão e a madeirinha, 巽 a corda: "amarra-se a madeirinha atravessada nos chifres do boi", porque quem cria animais teme os seus golpes.
 * **王弼** ([[Zhouyi Zhengyi]]): 處艮之始，履得其位，能止健初，距不以角，柔以止剛，剛不敢犯。抑銳之始，以息強爭 — segura o forte de baixo "sem usar os chifres": o brando para o firme logo no começo, e acalma a briga.
 
@@ -24,7 +24,7 @@
 * [[Jingdian Shiwen]]: 豶〈符云反劉云豕去勢曰豶〉之牙〈徐五加反〉〈鄭讀爲互〉 — **劉**: 豕去勢曰豶, "porco castrado se chama 豶"; **鄭玄** lê 牙 como 互 (uma estaca, um cercado).
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 劇豕稱豮。令不害物。 — 劇豕稱豶 (o porco cortado), "para que não fira as coisas".
 * **王弼** ([[Zhouyi Zhengyi]]): 豕牙橫猾，剛暴難制之物，謂二也。五處得尊位，為畜之主。二剛而進，能豶其牙，柔能制健 — o dente do porco é "duro e violento, difícil de conter": é a linha 2, que a 5 consegue domar.
-* **褚氏** (via 孔穎達): 褚氏云：「豶除也。除其牙也。然豶之為除，《爾雅》無訓。案《爾雅》云：「墳，大防。」則墳是隄防之義。此「豶其牙」，謂防止其牙。 — 豶 é 除, "tirar"; **孔穎達** objeta que o 爾雅 não dá esse sentido, e lê 豶 como 墳, "dique": "conter o dente".
+* **褚氏** (via 孔穎達): 褚氏云：「豶除也。除其牙也。然豶之為除，《爾雅》無訓。案《爾雅》云：「墳，大防。」則墳是隄防之義。此「豶其牙」，謂防止其牙。 — 豶 é 除, "tirar"; **孔穎達** objeta que o [[Erya]] não dá esse sentido, e lê 豶 como 墳, "dique": "conter o dente".
 
 @Hex26L6
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 何，當也。衢，四交道。 — "estar diante de, carregar"; 衢，四交道, "o cruzamento de quatro caminhos".

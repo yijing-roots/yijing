@@ -1,5 +1,5 @@
 @Hex19
-* **鄭玄** (via [[Zhouyi Jijie]], 卷5): 臨，大也。陽氣自此浸而長大，陽浸長矣。……人之情盛則奢淫，奢淫則將亡，故戒以凶。臨卦斗建丑而用事，殷之正月也。……臨自周二月用事，訖其七月，至八月而遁卦受之 — "grande" (o 序卦 diz o mesmo, segundo o [[Jingdian Shiwen]]): o yang cresce pouco a pouco; mas "quando as paixões das pessoas estão no auge, vêm o luxo e o excesso, e depois a ruína": daí o aviso. 臨 é o mês 丑, o primeiro mês do calendário dos Shang; vai do 2º ao 7º mês dos Zhou, e no 8º vem 遯: um aviso aos Shang no tempo de 文王.
+* **鄭玄** (via [[Zhouyi Jijie]], 卷5): 臨，大也。陽氣自此浸而長大，陽浸長矣。……人之情盛則奢淫，奢淫則將亡，故戒以凶。臨卦斗建丑而用事，殷之正月也。……臨自周二月用事，訖其七月，至八月而遁卦受之 — "grande" (o [[Xugua]] diz o mesmo, segundo o [[Jingdian Shiwen]]): o yang cresce pouco a pouco; mas "quando as paixões das pessoas estão no auge, vêm o luxo e o excesso, e depois a ruína": daí o aviso. 臨 é o mês 丑, o primeiro mês do calendário dos Shang; vai do 2º ao 7º mês dos Zhou, e no 8º vem 遯: um aviso aos Shang no tempo de 文王.
 * **八月**: 臨消於遁，六月卦也。於周為八月。遁弒君父，故「至於八月有凶」。荀公以兌為八月，兌於周為十月。言八月，失之甚矣。……何氏云：「從建子陽生至建未為八月。」褚氏云：「自建寅至建酉為八月。」今案：此注云「小人道長，君子道消」，宜據否卦之時，故以臨卦建丑，而至否卦建申為八月也。 — cada um conta de um jeito: **虞翻** (via [[Zhouyi Jijie]], 卷5) acha que é o 遯 (6º mês, "8º dos Zhou") e critica **荀爽**, que fazia de 兌 o 8º mês; **何氏** (via [[Zhouyi Zhengyi]]) conta do mês 子 ao 未; **褚氏** (também no [[Zhouyi Zhengyi]]), do 寅 ao 酉; **孔穎達**, do 臨 (丑) ao 否 (申).
 
 @Hex19L1
@@ -11,7 +11,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 剛勝則柔危，而五體柔，非能同斯志者也。若順於五，則剛德不長，何由得「吉無不利」乎？全與相違，則失於感應，其得「咸臨，吉無不利」，必未順命也。 — o par (linha 5) é brando; se a 2 o seguisse, a sua força não cresceria: tem sorte justamente porque "ainda não obedece à ordem" (未順命).
 
 @Hex19L3
-* **虞翻** (via [[Zhouyi Jijie]], 卷5): 兌為口，坤為土，土爰稼穡作甘。兌口銜坤，故曰「甘臨」。 — 兌 é a boca, 坤 a terra, e "a terra que se planta e se colhe dá o doce" (do 尚書 洪範): a boca com a terra é o 甘臨.
+* **虞翻** (via [[Zhouyi Jijie]], 卷5): 兌為口，坤為土，土爰稼穡作甘。兌口銜坤，故曰「甘臨」。 — 兌 é a boca, 坤 a terra, e "a terra que se planta e se colhe dá o doce" (do [[Shangshu]] 洪範): a boca com a terra é o 甘臨.
 * **王弼** ([[Zhouyi Zhengyi]]): 甘者，佞邪說媚不正之名也。……若能盡憂其危，改脩其道，剛不害正，故「咎不長」。 — "doce é o nome da fala bajuladora e torta"; se se preocupa com o perigo e se corrige, a falta não dura.
 
 @Hex19L4

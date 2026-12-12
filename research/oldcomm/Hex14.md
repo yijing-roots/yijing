@@ -18,7 +18,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 處「大有」之時，居下體之極，乘剛健之上，而履得其位，與五同功，威權之盛，莫此過焉。公用斯位，乃得通乎天子之道也。小人不克，害可待也。 — é o maior poder abaixo do rei; o duque nesse lugar "passa até o caminho do Filho do Céu"; o pequeno não aguentaria.
 
 @Hex14L4
-* [[Jingdian Shiwen]]: 其彭〈歩郎反子夏作旁干云彭亨驕滿貌王肅云壯也虞作尪姚云彭旁徐音〉 — 彭 tem muitas leituras: o **子夏傳** escreve 旁, "ao lado"; **干寶**: 彭亨, "o jeito de quem está inchado de orgulho"; **王肅**: 壯, "forte"; **虞翻** escreve 尪, "aleijado".
+* [[Jingdian Shiwen]]: 其彭〈歩郎反子夏作旁干云彭亨驕滿貌王肅云壯也虞作尪姚云彭旁徐音〉 — 彭 tem muitas leituras: o **[[Zixia Zhuan]]** escreve 旁, "ao lado"; **干寶**: 彭亨, "o jeito de quem está inchado de orgulho"; **王肅**: 壯, "forte"; **虞翻** escreve 尪, "aleijado".
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 足尫，體行不正，四失位，折震足，故「尫」。……尫或作彭，作旁聲，字之誤。 — "o pé torto, o corpo anda torto": a linha fora do lugar; 彭 seria um erro de escrita.
 * **王弼** ([[Zhouyi Zhengyi]]): 三雖至盛，五不可舍，能辯斯數，專心承五，常匪其旁，則「無咎」矣。旁謂三也。 — lê 旁, "o vizinho" (a linha 3, poderosa): servindo só à 5 e não ao vizinho, escapa do perigo.
 
@@ -27,5 +27,5 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 君尊以柔，處大以中，無私於物，上下應之，信以發志，故其孚交如也。夫不私於物，物亦公焉。不疑於物，物亦誠焉。既公且信，何難何備？不言而教行，何為而不威如？ — o soberano brando e no meio "não tem nada de seu": todos lhe respondem; "não se desconfia das coisas, e elas são sinceras": sem falar, o ensino corre, e por isso tem majestade.
 
 @Hex14L6
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 右，助也。……天之所助者順，人之所助者信。履信思順，又以尚賢，故「自天右之，吉無不利」。 — "ajudar", com as palavras do 繫辭 (ver acima).
-* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): 餘爻皆乘剛，而己獨乘柔順也。五為信德，而己履焉，履信之謂也。……居豐有之世，而不以物累其心，高尚其志，尚賢者也。爻有三德，盡夫助道，故《繫辭》具焉。 — é a única linha sobre uma linha branda; pisa a 5, que é a confiança; na abundância, as coisas não lhe pesam no coração: "estima os sábios". Três virtudes, como diz o 繫辭.
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 右，助也。……天之所助者順，人之所助者信。履信思順，又以尚賢，故「自天右之，吉無不利」。 — "ajudar", com as palavras do [[Xici]] (ver acima).
+* **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): 餘爻皆乘剛，而己獨乘柔順也。五為信德，而己履焉，履信之謂也。……居豐有之世，而不以物累其心，高尚其志，尚賢者也。爻有三德，盡夫助道，故《繫辭》具焉。 — é a única linha sobre uma linha branda; pisa a 5, que é a confiança; na abundância, as coisas não lhe pesam no coração: "estima os sábios". Três virtudes, como diz o [[Xici]].

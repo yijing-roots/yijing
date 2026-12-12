@@ -13,4 +13,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **王弼** ([[Zhouyi Zhengyi]]): 左者，取其順也。入于左腹，得其心意，故雖近不危。隨時辟難，門庭而已，能不逆忤也。 — "esquerda quer dizer o lado dócil": entrando no ventre, conhece a intenção, e mesmo perto não corre perigo; foge do perigo só até o portão.
 
 ## Leituras
-* [[Wang Huaping 2020]] (pp.260-261): 入于左腹 é erro de cópia; a seda tem 眀夷＝于左腹, isto é, 明夷，夷于左腹, "ferido no lado esquerdo" (王輝: o segundo 夷 parece 人, e 人 / 入 se confundem). O 繆和 já tem 入: o erro é antigo.
+* [[Wang Huaping 2020]] (pp.260-261): 入于左腹 é erro de cópia; a seda tem 眀夷＝于左腹, isto é, 明夷，夷于左腹, "ferido no lado esquerdo" (王輝: o segundo 夷 parece 人, e 人 / 入 se confundem). O [[Miao He]] já tem 入: o erro é antigo.

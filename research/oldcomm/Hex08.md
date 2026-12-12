@@ -1,10 +1,10 @@
 @Hex08
 * **子夏傳** (via [[Zhouyi Jijie]], 卷3, e [[Jingdian Shiwen]]): 地得水而柔，水得土而流，比之象也。 — "a terra recebe a água e fica macia, a água recebe a terra e corre: é a imagem de 比" (juntar-se, ficar ao lado).
-* **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫凶」也。 — "原 é consultar o casco": o 周禮 tem três modos de consulta, e o primeiro se chama 原兆. Lembra a consulta dos Zhou para fundar 洛 (卜惟洛食, do 尚書) e o tripé posto em 郟鄏, com "trinta gerações e setecentos anos" de reino previstos; 後夫 é quem se submete por último.
+* **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫凶」也。 — "原 é consultar o casco": o [[Zhouli]] tem três modos de consulta, e o primeiro se chama 原兆. Lembra a consulta dos Zhou para fundar 洛 (卜惟洛食, do [[Shangshu]]) e o tripé posto em 郟鄏, com "trinta gerações e setecentos anos" de reino previstos; 後夫 é quem se submete por último.
 * [[Jingdian Shiwen]]: 比〈毗志反卦内並同云輔也……〉 — 比 é 輔, "apoiar, ajudar".
 
 @Hex08L1
-* **鄭玄** (via [[Jingdian Shiwen]]): 缶〈方有反瓦器也鄭云汲器也爾〉〈雅云盎謂之缶〉 — o 缶 é 汲器, "o vaso de tirar água"; o [[Jingdian Shiwen]] diz que é de barro (瓦器), e o 爾雅: 盎謂之缶.
+* **鄭玄** (via [[Jingdian Shiwen]]): 缶〈方有反瓦器也鄭云汲器也爾〉〈雅云盎謂之缶〉 — o 缶 é 汲器, "o vaso de tirar água"; o [[Jingdian Shiwen]] diz que é de barro (瓦器), e o [[Erya]]: 盎謂之缶.
 * **荀爽** (via [[Zhouyi Jijie]], 卷3): 初在應外，以喻殊俗，聖王之信，光被四表。絕域殊俗，皆來親比，故「無咎」也。 — a linha está fora do par: são os povos de costumes estranhos, que vêm se juntar pela confiança do rei sábio.
 * **王弼** ([[Zhouyi Zhengyi]]): 著信立誠，盈溢乎質素之器，則物終來無衰竭也。親乎天下，著信盈缶，應者豈一道而來？故必「有他吉」也。 — a confiança "enche o vaso simples" (盈溢乎質素之器): então as coisas vêm sem se esgotar, e de mais de um caminho (有它).
 

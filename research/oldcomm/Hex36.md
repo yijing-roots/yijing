@@ -8,7 +8,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 明夷之主，在於上六。上六為至闇者也。初處卦之始，最遠於難也。遠難過甚，「明夷」遠遯，絕跡匿形……懷懼而行，行不敢顯，故曰「垂其翼」也。……志急於行，饑不遑食，故曰「三日不食」也。 — o senhor do escuro é a linha 6; a 1 é a mais longe do perigo e foge "apagando as pegadas"; com medo, não mostra as asas; "com pressa de ir, a fome não lhe dá tempo de comer".
 
 @Hex36L2
-* [[Jingdian Shiwen]]: 夷于〈如字子夏作睇鄭陸同云旁視曰睇亦作眱〉左股〈音古馬王肅作般云〉〈旋也日隨天左旋也姚作右槃云自辰右旋入丑〉用拯〈拯救之拯注同文云舉也鄭云承也子夏作抍字林云〉 — o **子夏傳** escreve 睇 por 夷 (assim também **鄭玄** e **陸績**): 旁視曰睇, "olhar de lado"; **馬融** e **王肅** escrevem 般 por 股, "girar: o sol gira para a esquerda com o céu"; 拯 é, no 說文, 舉, "erguer"; **鄭玄**: 承, "receber"; o **子夏傳** escreve 抍.
+* [[Jingdian Shiwen]]: 夷于〈如字子夏作睇鄭陸同云旁視曰睇亦作眱〉左股〈音古馬王肅作般云〉〈旋也日隨天左旋也姚作右槃云自辰右旋入丑〉用拯〈拯救之拯注同文云舉也鄭云承也子夏作抍字林云〉 — o **[[Zixia Zhuan]]** escreve 睇 por 夷 (assim também **鄭玄** e **陸績**): 旁視曰睇, "olhar de lado"; **馬融** e **王肅** escrevem 般 por 股, "girar: o sol gira para a esquerda com o céu"; 拯 é, no [[Shuowen Jiezi]], 舉, "erguer"; **鄭玄**: 承, "receber"; o **[[Zixia Zhuan]]** escreve 抍.
 * **九家易** (via [[Zhouyi Jijie]], 卷7): 左股謂初，為二所夷也。……九三體坎，坎為馬也。 — a coxa esquerda é a linha 1, ferida pela 2; o 坎 é o cavalo.
 * **李鼎祚** ([[Zhouyi Jijie]], 卷7): 二互體坎。坎主左方，左股之象也。 — o 坎 governa o lado esquerdo.
 * **王弼** ([[Zhouyi Zhengyi]]): 夷于左股」，是行不能壯也。以柔居中，用夷其明，進不殊類，退不近難，不見疑憚，「順以則」也，故可用拯馬而壯吉也。 — ferido na coxa, não anda forte; mas, brando no meio, não desperta suspeita e pode ser salvo por um cavalo forte.

@@ -16,4 +16,4 @@ Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuoz
 
 ## Com os desenhos
 
-* 元: a cabeça é o alto e o começo do corpo; o 說文 explica 元 como "o começo". O Um que Chevalier & Gheerbrant ligam à cabeça é também o sentido que os comentários dão a 元 (interpretação nossa).
+* 元: a cabeça é o alto e o começo do corpo; o [[Shuowen Jiezi]] explica 元 como "o começo". O Um que Chevalier & Gheerbrant ligam à cabeça é também o sentido que os comentários dão a 元 (interpretação nossa).

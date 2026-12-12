@@ -11,7 +11,7 @@ title: Hex41L3 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **要** ([[Yao]], col. 10下-11上; [[Jicheng III]] p.118 do PDF): céu e terra se apertam e as coisas se umedecem; homem e mulher juntam as essências e as coisas se formam. Cita 三人行，則損一人；一人行，則得亓友 (o nosso mw tem os mesmos caracteres, escritos com o sinal de repetição ＝): "fala de chegar ao um". O mesmo trecho está no 繫辭下 recebido, mas não no 繫辭 da seda.
+* **要** ([[Yao]], col. 10下-11上; [[Jicheng III]] p.118 do PDF): céu e terra se apertam e as coisas se umedecem; homem e mulher juntam as essências e as coisas se formam. Cita 三人行，則損一人；一人行，則得亓友 (o nosso mw tem os mesmos caracteres, escritos com o sinal de repetição ＝): "fala de chegar ao um". O mesmo trecho está no 繫辭下 recebido, mas não no [[Xici]] da seda.
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 泰乾三爻，為三人；震為行，故「三人行」。損初之上，故「則損一人」。……兌為友，初之上，據坤應兌，故「則得其友」。言致一也。 — as três linhas do 乾 (no hexagrama 泰, de onde vem 損) são os três homens; um deles sobe para cima: daí o 損一人; o 兌 é o amigo; "é chegar ao um".

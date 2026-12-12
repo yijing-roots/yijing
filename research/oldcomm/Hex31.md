@@ -4,7 +4,7 @@
 * **周氏** (via [[Zhouyi Zhengyi]]): 天地各卦，夫婦共卦者，周氏云：「尊天地之道，略於人事，猶如三才，天地為二，人止為一也。 — o céu e a terra têm cada um o seu hexagrama (乾, 坤), marido e mulher dividem um só (咸): "honra-se o caminho do céu e da terra, e se é breve nas coisas humanas".
 
 @Hex31L1
-* **馬融**, **鄭玄** e **薛虞** (via [[Jingdian Shiwen]]): 拇〈𫇮后反馬鄭薛云足大指也子夏作𧿹荀作母云隂位之尊〉 — 拇 é "o dedão do pé"; o **子夏傳** escreve 𧿹, **荀爽** 母 ("o lugar nobre do yin").
+* **馬融**, **鄭玄** e **薛虞** (via [[Jingdian Shiwen]]): 拇〈𫇮后反馬鄭薛云足大指也子夏作𧿹荀作母云隂位之尊〉 — 拇 é "o dedão do pé"; o **[[Zixia Zhuan]]** escreve 𧿹, **荀爽** 母 ("o lugar nobre do yin").
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 母，足大指也。艮為指。坤為母，故「咸其母」。 — também escreve 母: 母，足大指也, "o dedão do pé"; 艮 é o dedo.
 * **王弼** ([[Zhouyi Zhengyi]]): 處咸之初，為感之始，所感在末，故有志而已。 — no começo da comoção, o que se toca é a ponta: "só há intenção".
 
@@ -18,12 +18,12 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 股之為物，隨足者也。進不能制動，退不能靜處，所感在股，「志在隨人」者也。 — "a coxa é coisa que segue o pé": nem domina o movimento, nem fica quieta: "o seu desejo é seguir os outros".
 
 @Hex31L4
-* [[Jingdian Shiwen]]: 憧憧〈昌容反馬〉……〈云行貌王肅云往來不絶貌廣雅云往來也劉云意未定也徐又音童又音鍾京作𢝆字林云𢝆遲也丈冢反〉 — **馬融**: 憧憧 é "o jeito de andar"; **王肅**: "ir e vir sem parar"; o 廣雅: "ir e vir"; **劉**: "a intenção ainda não firme"; **京房** escreve 𢝆, "lento" (字林).
+* [[Jingdian Shiwen]]: 憧憧〈昌容反馬〉……〈云行貌王肅云往來不絶貌廣雅云往來也劉云意未定也徐又音童又音鍾京作𢝆字林云𢝆遲也丈冢反〉 — **馬融**: 憧憧 é "o jeito de andar"; **王肅**: "ir e vir sem parar"; o [[Guangya]]: "ir e vir"; **劉**: "a intenção ainda não firme"; **京房** escreve 𢝆, "lento" (字林).
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 憧憧，懷思慮也。……艮初變之四，坎心為思 — "trazer pensamentos e cuidados"; 坎 é o coração, o pensar.
 * **王弼** ([[Zhouyi Zhengyi]]): 居體之中，在股之上，二體始相交感，以通其志，心神始感者也。……始在於感，未盡感極，不能至於無思以得其黨，故有「憧憧往來」 — acima da coxa, no meio do corpo: é onde "o coração e o espírito começam a sentir"; ainda não chegou a "não pensar", e por isso vai e vem.
 
 @Hex31L5
-* **孔穎達** ([[Zhouyi Zhengyi]]): 子夏《易傳》曰：「在脊曰脢。」馬融云：「脢，背也。」鄭玄云：「脢，脊肉也」。王肅云：「脢在背而夾脊。」《說文》云：「脢，背肉也。 — reúne as leituras de 脢: o **子夏傳**: 在脊曰脢, "o que fica na espinha"; **馬融**: 背, "as costas"; **鄭玄**: 脊肉, "a carne da espinha"; **王肅**: "nas costas, dos dois lados da espinha"; o 說文: 背肉, "a carne das costas".
+* **孔穎達** ([[Zhouyi Zhengyi]]): 子夏《易傳》曰：「在脊曰脢。」馬融云：「脢，背也。」鄭玄云：「脢，脊肉也」。王肅云：「脢在背而夾脊。」《說文》云：「脢，背肉也。 — reúne as leituras de 脢: o **[[Zixia Zhuan]]**: 在脊曰脢, "o que fica na espinha"; **馬融**: 背, "as costas"; **鄭玄**: 脊肉, "a carne da espinha"; **王肅**: "nas costas, dos dois lados da espinha"; o [[Shuowen Jiezi]]: 背肉, "a carne das costas".
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 脢，夾脊肉也。 — "a carne dos dois lados da espinha".
 * **王弼** ([[Zhouyi Zhengyi]]): 「脢」者，心之上，口之下，進不能大感，退亦不為無志，其志淺末，故「無悔」而已。 — "acima do coração, abaixo da boca": não toca fundo, mas também não é sem intenção: daí só o 无悔.
 

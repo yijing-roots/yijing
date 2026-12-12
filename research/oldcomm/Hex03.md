@@ -1,6 +1,6 @@
 @Hex03
 * [[Jingdian Shiwen]]: 屯〈張倫反難也盈也坎宫二世卦〉 — 屯 é 難, "dificuldade", e também 盈, "encher".
-* **虞翻** (via [[Zhouyi Jijie]], 卷2): 震為侯，初剛難拔，故利以建侯。老子曰：善建者，拔也。 — 震 (o trigrama de baixo) é "senhor feudal" (侯); a linha 1, firme, é difícil de arrancar: por isso "estabelecer senhores", e cita o 老子: "quem estabelece bem não é arrancado" (善建者不拔).
+* **虞翻** (via [[Zhouyi Jijie]], 卷2): 震為侯，初剛難拔，故利以建侯。老子曰：善建者，拔也。 — 震 (o trigrama de baixo) é "senhor feudal" (侯); a linha 1, firme, é difícil de arrancar: por isso "estabelecer senhores", e cita o [[Laozi]]: "quem estabelece bem não é arrancado" (善建者不拔).
 * **王弼** ([[Zhouyi Zhengyi]]): 剛柔始交，是以「屯」也。……得王則定。 — 屯 é o primeiro encontro do firme e do flexível, quando nasce a dificuldade; 得王則定, "achando um rei, tudo se firma".
 
 @Hex03L1
@@ -33,5 +33,5 @@
 
 @Hex03L6
 * **九家易** (via [[Zhouyi Jijie]], 卷2): 體坎為血，伏離為目，互艮為手，掩目流血，泣之象也。 — o trigrama 坎 é o sangue, o 離 escondido é o olho, o 艮 é a mão: "tapar os olhos e verter sangue, a imagem do choro".
-* [[Jingdian Shiwen]]: 漣如〈音連文云泣下也〉 — o 說文 diz que 漣 é "lágrimas caindo".
+* [[Jingdian Shiwen]]: 漣如〈音連文云泣下也〉 — o [[Shuowen Jiezi]] diz que 漣 é "lágrimas caindo".
 * **王弼** ([[Zhouyi Zhengyi]]): 處險難之極，下無應援，進無所適，……窮困闉厄，無所委仰，故「泣血漣如」。 — no extremo do perigo, sem par embaixo e sem para onde ir, "não tem em quem se apoiar".

@@ -1,7 +1,7 @@
 @Hex15
 * **鄭玄** (via [[Zhouyi Jijie]], 卷4): 艮為山，坤為地。山體高，今在地下，其於人道，高能下下，謙之象。亨者，嘉會之禮，以謙而為主。謙者，自貶損以下人 — 艮 é a montanha, 坤 a terra: a montanha, alta, está debaixo da terra: "alto, sabe se pôr abaixo dos de baixo". 謙 é "rebaixar-se para ficar abaixo dos outros"; 亨 é "o rito dos bons encontros", em que a humildade é a principal.
 * **子夏傳** (via [[Jingdian Shiwen]]): 謙〈卑退爲義屈己下物也兊宫五世卦子夏作嗛云嗛謙也〉 — escreve 嗛 e explica: 嗛，謙也. O [[Jingdian Shiwen]]: 謙 é "recuar e se abaixar, curvar-se diante dos outros".
-* **虞翻** (via [[Zhouyi Jijie]], 卷4): 君子謂三。艮終萬物，故「君子有終」。 — 艮 "termina as dez mil coisas" (do 說卦): por isso 有終.
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 君子謂三。艮終萬物，故「君子有終」。 — 艮 "termina as dez mil coisas" (do [[Shuogua]]): por isso 有終.
 
 @Hex15L1
 * **荀爽** (via [[Zhouyi Jijie]], 卷4): 初最在下，為謙。二陰承陽，亦為謙。故曰「謙謙」也。 — a linha 1 é a mais baixa, e as duas yin sob o yang também são humildes: daí o 謙謙.
@@ -17,7 +17,7 @@
 
 @Hex15L4
 * **荀爽** (via [[Zhouyi Jijie]], 卷4): 陰欲捴三，使上居五，故曰「捴謙」。捴，猶舉也。 — "erguer" (ele escreve 捴 por 撝).
-* [[Jingdian Shiwen]]: 撝〈毁皮反指撝也義與麾同書云右秉白旄〉……〈以麾是也馬云撝猶離也鄭讀爲宣〉 — 撝 é "apontar, comandar", o mesmo que 麾, a bandeira de comando (o 尚書: "na direita segurava o estandarte branco para comandar"); **馬融**: 撝 é 離, "afastar"; **鄭玄** lê 宣, "espalhar".
+* [[Jingdian Shiwen]]: 撝〈毁皮反指撝也義與麾同書云右秉白旄〉……〈以麾是也馬云撝猶離也鄭讀爲宣〉 — 撝 é "apontar, comandar", o mesmo que 麾, a bandeira de comando (o [[Shangshu]]: "na direita segurava o estandarte branco para comandar"); **馬融**: 撝 é 離, "afastar"; **鄭玄** lê 宣, "espalhar".
 * **王弼** ([[Zhouyi Zhengyi]]): 處三之上，而用謙焉，則是自上下下之義也。承五而用謙順，則是上行之道也。盡乎奉上下下之道，故「無不利」。指撝皆謙，不違則也。 — acima da linha 3, é humilde com ela; abaixo da 5, é dócil: "em tudo o que aponta e comanda, é humilde".
 
 @Hex15L5

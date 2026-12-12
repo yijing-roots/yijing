@@ -15,4 +15,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **王弼** ([[Zhouyi Zhengyi]]): 最處事上而不累於位，「不事王侯，高尚其事」也。 — acima de todos os assuntos, "não se deixa prender pela posição".
 
 ## Leituras
-* A seda tem 高尚亓德，兇. [[Wang Huaping 2020]] (p.141): com o 兇, a linha critica quem recusa servir e se põe acima dos outros; o 象 (志可則也) só louva a intenção. [[Lian Shaoming 2012]] (pp.56-57) lê esse 兇 como "o fim, o vazio" (釋名: 凶，空也).
+* A seda tem 高尚亓德，兇. [[Wang Huaping 2020]] (p.141): com o 兇, a linha critica quem recusa servir e se põe acima dos outros; o 象 (志可則也) só louva a intenção. [[Lian Shaoming 2012]] (pp.56-57) lê esse 兇 como "o fim, o vazio" ([[Shiming]]: 凶，空也).

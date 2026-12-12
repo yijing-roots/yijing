@@ -10,7 +10,7 @@
 
 @Hex11L2
 * **翟玄** (via [[Zhouyi Jijie]], 卷4): 荒，虛也。二五相應，五虛無陽，二上包之。 — "vazio": a linha 5 é vazia (yin), e a 2 a envolve.
-* [[Jingdian Shiwen]]: 荒〈本亦作㐬音同鄭注禮云穢也文水廣也又大也鄭讀爲康〉〈云虚也〉 — 荒 também se escreve 㐬; **鄭玄** (nas notas aos ritos) o explica como 穢, "mato, sujeira", e aqui o lê como 康, "vazio"; o 說文: "água larga".
+* [[Jingdian Shiwen]]: 荒〈本亦作㐬音同鄭注禮云穢也文水廣也又大也鄭讀爲康〉〈云虚也〉 — 荒 também se escreve 㐬; **鄭玄** (nas notas aos ritos) o explica como 穢, "mato, sujeira", e aqui o lê como 康, "vazio"; o [[Shuowen Jiezi]]: "água larga".
 * **荀爽** (via [[Zhouyi Jijie]], 卷4): 河出於乾，行於地中。……馮河而上，不用舟航。自地升天 — o rio nasce em 乾 e corre pela terra: subir pelo rio "sem barco", do chão até o céu.
 * **王弼** ([[Zhouyi Zhengyi]]): 體健居中而用乎「泰」，能包含荒穢，受納「馮河」者也。用心弘大，無所遐棄，故曰「不遐遺」也。……尚，尤配也。「中行」，謂五。 — lê 包荒 como "envolver o mato e a sujeira", e acolhe quem atravessa o rio a pé: o coração largo não rejeita os de longe; 尚 é "ser par"; 中行 é a linha 5.
 
@@ -20,7 +20,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 乾本上也，坤本下也，而得泰者，降與升也。而三處天地之際，將復其所處。復其所處，則上守其尊，下守其卑，是故無往而不復也，無平而不陂也。 — 乾 é de cima e 坤 de baixo; o 泰 vem de um descer e do outro subir, e a linha 3, na fronteira do céu e da terra, vê cada um voltar ao seu lugar: é o 无平不陂，无往不復.
 
 @Hex11L4
-* [[Jingdian Shiwen]]: 篇篇〈如字子夏傳作翩翩向本同云輕舉〉〈貌古文作偏偏〉 — o texto dele tem 篇篇; o **子夏傳** e **向秀** escrevem 翩翩, "o jeito de se erguer leve" (voar); o texto antigo (古文): 偏偏.
+* [[Jingdian Shiwen]]: 篇篇〈如字子夏傳作翩翩向本同云輕舉〉〈貌古文作偏偏〉 — o texto dele tem 篇篇; o **[[Zixia Zhuan]]** e **向秀** escrevem 翩翩, "o jeito de se erguer leve" (voar); o texto antigo (古文): 偏偏.
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 二五變時，四體離飛，故「翩翩」。坤虛無陽，故「不富」。 — 離 é o voar; 坤 é vazio de yang: daí o 不富.
 * **王弼** ([[Zhouyi Zhengyi]]): 乾樂上復，坤樂下復，四處坤首，不固所居，見命則退，故曰「翩翩」也。坤爻皆樂下，已退則從，故不待富而用其鄰也。莫不與己同其志願，故不待戒而自孚也。 — 乾 gosta de voltar para cima, 坤 para baixo: a linha 4, à frente do 坤, não se prende ao lugar e desce leve, com as vizinhas, sem precisar de aviso.
 

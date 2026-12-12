@@ -1,9 +1,9 @@
 @Hex59
-* [[Jingdian Shiwen]]: 渙〈呼亂反散也序卦云離也離宫五世卦〉 — 渙 é 散, "dispersar"; o 序卦: 離, "separar-se".
+* [[Jingdian Shiwen]]: 渙〈呼亂反散也序卦云離也離宫五世卦〉 — 渙 é 散, "dispersar"; o [[Xugua]]: 離, "separar-se".
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 乾為王。假，至也。否體觀。艮為宗廟……坎為大川。渙，舟楫象。 — o 艮 é o templo dos antepassados; o 坎 é o grande rio, e o 渙 (madeira, 巽, sobre a água) é "a imagem do barco e do remo".
 
 @Hex59L1
-* [[Jingdian Shiwen]]: 用拯〈拯救之拯馬云舉也〉……〈伏曼容云濟也王肅云拔也子夏作抍抍取也〉 — **馬融**: 拯 é 舉, "erguer"; **伏曼容**: 濟, "socorrer"; **王肅**: 拔, "puxar para fora"; o **子夏傳** escreve 抍: "tomar".
+* [[Jingdian Shiwen]]: 用拯〈拯救之拯馬云舉也〉……〈伏曼容云濟也王肅云拔也子夏作抍抍取也〉 — **馬融**: 拯 é 舉, "erguer"; **伏曼容**: 濟, "socorrer"; **王肅**: 拔, "puxar para fora"; o **[[Zixia Zhuan]]** escreve 抍: "tomar".
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 坎為馬。 — o 坎 é o cavalo.
 * **王弼** ([[Zhouyi Zhengyi]]): 渙，散也。處散之初，乖散未甚，故可以遊行，得其志而違於難也，不在危劇而後乃逃竄 — no começo da dispersão, ainda pouca, pode-se partir e escapar das dificuldades, sem esperar o perigo extremo para fugir.
 

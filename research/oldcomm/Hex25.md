@@ -1,5 +1,5 @@
 @Hex25
-* [[Jingdian Shiwen]]: 无妄〈亡亮反无妄无虚妄也文云妄亂也馬鄭王肅皆云妄猶望謂无所希望也巽宫四世卦〉 — 无妄 é "sem falsidade, sem vazio"; o 說文: 妄 é 亂, "desordem"; **馬融**, **鄭玄** e **王肅**: 妄 é como 望, "esperar, desejar": 无妄 é "não esperar nada".
+* [[Jingdian Shiwen]]: 无妄〈亡亮反无妄无虚妄也文云妄亂也馬鄭王肅皆云妄猶望謂无所希望也巽宫四世卦〉 — 无妄 é "sem falsidade, sem vazio"; o [[Shuowen Jiezi]]: 妄 é 亂, "desordem"; **馬融**, **鄭玄** e **王肅**: 妄 é como 望, "esperar, desejar": 无妄 é "não esperar nada".
 * **何妥** (via [[Zhouyi Jijie]], 卷6): 乾上震下，天威下行，物皆絜齊，不敢虛妄也。 — o céu (乾) em cima e o trovão (震) embaixo: "a majestade do céu desce, as coisas todas se purificam e não ousam ser falsas".
 
 @Hex25L1
@@ -8,7 +8,7 @@
 
 @Hex25L2
 * **馬融** (via [[Jingdian Shiwen]]): 不葘〈側其〉〈反馬云田一歳也董云反草也〉畬〈音餘馬曰田三歳也……〉 — 菑 é "o campo de um ano", 畬 "o campo de três anos".
-* **董遇** (via [[Jingdian Shiwen]]): 不葘〈……董云反草也〉畬〈……董云悉耨曰畬文云二歳治田也……〉 — 菑 é "virar o mato", 畬 é "o campo todo capinado"; o 說文: 畬 é "o campo trabalhado há dois anos".
+* **董遇** (via [[Jingdian Shiwen]]): 不葘〈……董云反草也〉畬〈……董云悉耨曰畬文云二歳治田也……〉 — 菑 é "virar o mato", 畬 é "o campo todo capinado"; o [[Shuowen Jiezi]]: 畬 é "o campo trabalhado há dois anos".
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 震為禾稼，艮為手，禾在手中，故稱「獲」。田在初，一歲曰「菑」。在二、二歲曰「畬」。 — "o de um ano é 菑, o de dois é 畬"; 震 é o grão, 艮 a mão: "o grão na mão" é a colheita.
 * **王弼** ([[Zhouyi Zhengyi]]): 不耕而獲，不菑而畬，代終已成而不造也。不擅其美，乃盡臣道 — lê 不耕穫，不菑畬 como completar o que outro começou, sem criar; não toma para si o mérito, e assim cumpre o caminho do ministro.
 * [[Jingdian Shiwen]]: 不耕穫〈黃郭反或依注作不耕而穫非下句亦然〉 — ler 不耕而穫 (acrescentando 而) "seguindo a nota" é erro.
@@ -21,7 +21,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 以陽居陰，以剛乘柔，履於謙順，比近至尊，故可以任正，固有所守而「無咎」也。 — yang em lugar yin, humilde e perto do soberano: pode ficar firme no que guarda.
 
 @Hex25L5
-* **虞翻** (via [[Zhouyi Jijie]], 卷6): 巽為木，艮為石，故稱「藥」。坎為多眚，藥不可試，故「勿藥有喜」。康子饋藥，丘未達，故不嘗，此之謂也。 — 巽 é a madeira, 艮 a pedra: por isso "remédio"; e lembra Confúcio, que recebeu um remédio de 康子 e não o provou, "porque não o conhecia" (論語 鄉黨).
+* **虞翻** (via [[Zhouyi Jijie]], 卷6): 巽為木，艮為石，故稱「藥」。坎為多眚，藥不可試，故「勿藥有喜」。康子饋藥，丘未達，故不嘗，此之謂也。 — 巽 é a madeira, 艮 a pedra: por isso "remédio"; e lembra Confúcio, que recebeu um remédio de 康子 e não o provou, "porque não o conhecia" ([[Lunyu]] 鄉黨).
 * **王弼** ([[Zhouyi Zhengyi]]): 下皆「無妄」，害非所致而取藥焉，疾之甚也。非妄之災，勿治自復 — o mal que não foi causado por falta própria se cura sozinho; tomar remédio para ele é a pior doença.
 
 @Hex25L6

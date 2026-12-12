@@ -15,4 +15,4 @@ title: Hex07L1 - contexto
 * [[Jingdian Shiwen]]: 否〈音鄙惡也注同馬鄭王肅方有反〉臧〈作郎反善也〉 — 否 é "mau", 臧 é "bom"; 馬融, 鄭玄 e 王肅 leem 否 com outra pronúncia (方有反, = 不).
 
 ## Leituras
-* [[Wang Huaping 2020]] (pp.57-58), com 惠棟, 李零 e 屈萬里: 律 são os tubos musicais: no dia da partida tocava-se o tubo e, pelo som, sabia-se se a guerra seria boa (周禮; 史記 律書). Um regulamento (王弼) não seria "bom ou mau" (否臧); um presságio, sim.
+* [[Wang Huaping 2020]] (pp.57-58), com 惠棟, 李零 e 屈萬里: 律 são os tubos musicais: no dia da partida tocava-se o tubo e, pelo som, sabia-se se a guerra seria boa ([[Zhouli]]; [[Shiji]] 律書). Um regulamento (王弼) não seria "bom ou mau" (否臧); um presságio, sim.

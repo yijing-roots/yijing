@@ -17,7 +17,7 @@
 * **王弼** ([[Zhouyi Zhengyi]]): 履夫不正，以養於上，納上以諂者也。拂養正之義，故曰「拂頤貞凶」也。處頤而為此行，十年見棄者也。 — torta, nutre o de cima com bajulação: vai contra o sentido de "nutrir o reto"; daí o 十年勿用.
 
 @Hex27L4
-* **馬融** (via [[Jingdian Shiwen]]): 眈眈〈丁南反威而不猛也馬云虎下視貌一音大南反〉逐逐〈如字敦實也薛云速也子夏傳作攸攸志林云攸當爲逐蘇林音迪荀作悠悠劉作跾云逺也文跾音式六反〉 — 眈眈 é "o jeito do tigre olhando para baixo"; o [[Jingdian Shiwen]]: "majestoso sem ser feroz". 逐逐: "espesso e cheio" (敦實); **薛虞**: 速, "rápido"; o **子夏傳** escreve 攸攸, **荀爽** 悠悠, **劉** 跾, "longe".
+* **馬融** (via [[Jingdian Shiwen]]): 眈眈〈丁南反威而不猛也馬云虎下視貌一音大南反〉逐逐〈如字敦實也薛云速也子夏傳作攸攸志林云攸當爲逐蘇林音迪荀作悠悠劉作跾云逺也文跾音式六反〉 — 眈眈 é "o jeito do tigre olhando para baixo"; o [[Jingdian Shiwen]]: "majestoso sem ser feroz". 逐逐: "espesso e cheio" (敦實); **薛虞**: 速, "rápido"; o **[[Zixia Zhuan]]** escreve 攸攸, **荀爽** 悠悠, **劉** 跾, "longe".
 * **王弼** ([[Zhouyi Zhengyi]]; também no [[Zhouyi Jijie]]): 以上養下，得頤之義，故曰「顛頤吉」也。下交不可以瀆，故「虎視耽耽」，威而不猛，不惡而嚴。養德施賢，何可有利？故「其欲逐逐」，尚敦實也。 — de cima, nutre o de baixo (o seu par, a linha 1); mas "a relação com os de baixo não pode ser íntima demais": por isso o olhar de tigre, "majestoso, não feroz"; o desejo "preza o espesso e o cheio".
 
 @Hex27L5

@@ -1,6 +1,6 @@
 @Hex01
 * **子夏傳** (via [[Zhouyi Jijie]], 卷1): 元，始也。亨，通也。利，和也。貞，正也。……是以君子法乾而行四德 — 元 é "começo", 亨 "passar, comunicar", 利 "harmonia", 貞 "retidão". É a leitura das "quatro virtudes" (四德) que toda a tradição seguiu.
-* **孔穎達** ([[Zhouyi Zhengyi]]): 故《說卦》云：「乾，健也」。言天之體，以健為用。……欲使人法天之用，不法天之體，故名「乾」，不名天也。 — o hexagrama se chama 乾 e não 天 ("céu") porque 天 é o nome do corpo e 乾 o do seu agir: o 說卦 diz 乾，健也, "vigor".
+* **孔穎達** ([[Zhouyi Zhengyi]]): 故《說卦》云：「乾，健也」。言天之體，以健為用。……欲使人法天之用，不法天之體，故名「乾」，不名天也。 — o hexagrama se chama 乾 e não 天 ("céu") porque 天 é o nome do corpo e 乾 o do seu agir: o [[Shuogua]] diz 乾，健也, "vigor".
 
 @Hex01L1
 * **馬融** (via [[Zhouyi Jijie]], 卷1): 物莫大於龍，故借龍以喻天之陽氣也。初九，建子之月。陽氣始動於黃泉，既未萌芽，猶是潛伏，故曰「潛龍」也。 — "nada é maior que o dragão; por isso o dragão figura o sopro yang do céu". A linha 1 é o 11º mês (o do solstício de inverno): o yang começa a se mover nas Fontes Amarelas (黃泉, debaixo da terra), ainda sem brotar: por isso "escondido".
@@ -18,7 +18,7 @@
 
 @Hex01L4
 * **干寶** (via [[Zhouyi Jijie]], 卷1): 躍者，暫起之言，既不安於地，而未能飛於天也。四，以初為應。淵，謂初九甲子，龍之所由升也。或之者，疑之也。此武王舉兵孟津，觀釁而退之爻也。 — "saltar é erguer-se por um instante": já não está na terra e ainda não voa no céu; o 淵 ("abismo") é a linha 1, de onde o dragão sobe; 或 é dúvida. Para ele, 武王 que avança até 孟津 e recua.
-* [[Jingdian Shiwen]]: 或躍〈羊灼反廣雅云上也上音時掌反〉 — o 廣雅 explica 躍 como 上, "subir".
+* [[Jingdian Shiwen]]: 或躍〈羊灼反廣雅云上也上音時掌反〉 — o [[Guangya]] explica 躍 como 上, "subir".
 
 @Hex01L5
 * **鄭玄** (via [[Zhouyi Jijie]], 卷1): 五於三才為天道。天者，清明無形，而龍在焉，飛之象也。 — a linha 5 é a camada do céu: 天者，清明無形，而龍在焉，飛之象也, "o céu é claro e sem forma, e o dragão está nele: é a imagem do voo".
@@ -26,7 +26,7 @@
 * **干寶** (via [[Zhouyi Jijie]], 卷1): 此武王克紂正位之爻也。 — 武王 vencendo 紂 e assumindo o trono.
 
 @Hex01L6
-* **子夏傳** (via [[Jingdian Shiwen]]): 亢〈苦浪反子夏傳云極也廣雅云髙也〉 — 亢 é 極, "o extremo"; o 廣雅: 高, "alto".
+* **子夏傳** (via [[Jingdian Shiwen]]): 亢〈苦浪反子夏傳云極也廣雅云髙也〉 — 亢 é 極, "o extremo"; o [[Guangya]]: 高, "alto".
 * **王肅** (via [[Zhouyi Jijie]], 卷1): 窮高曰亢。知進忘退，故「悔」也。 — "subir até o fim é 亢": sabe avançar e esquece de recuar, por isso o arrependimento.
 * **干寶** (via [[Zhouyi Jijie]], 卷1): 亢，過也。……武功既成，義在止戈。盈而不反，必陷於「悔」。 — 亢 é 過, "passar da medida": a vitória militar já feita, o sentido das armas é parar.
 * **孔穎達** ([[Zhouyi Zhengyi]]): 純陽雖極，未至大凶，但有悔吝而已。……故鄭引堯之末年，四凶在朝，是以有悔未大凶也。 — conta que 鄭玄 dava como exemplo os últimos anos de 堯, com os "quatro malvados" (四凶) na corte: arrependimento, mas sem grande desgraça.

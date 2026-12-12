@@ -1,18 +1,18 @@
 @Hex38
 * **鄭玄** (via [[Zhouyi Jijie]], 卷8): 睽，乖也。火欲上，澤欲下，猶人同居而志異也，故謂之「睽」。二五相應，君陰臣陽，君而應臣，故「小事吉。」。 — "divergir": o fogo quer subir, o pântano descer: "como pessoas que moram juntas e querem coisas diferentes". O soberano (linha 5) é yin e responde ao ministro yang: só as coisas pequenas dão certo.
-* [[Jingdian Shiwen]]: 睽〈苦圭反馬鄭王肅徐吕忱並音圭序卦云乖也雜卦云外也文云目不相視也艮宫四世卦〉 — o 序卦: 乖; o 雜卦: 外, "de fora"; o 說文: "olhos que não se olham".
+* [[Jingdian Shiwen]]: 睽〈苦圭反馬鄭王肅徐吕忱並音圭序卦云乖也雜卦云外也文云目不相視也艮宫四世卦〉 — o [[Xugua]]: 乖; o [[Zagua]]: 外, "de fora"; o [[Shuowen Jiezi]]: "olhos que não se olham".
 
 @Hex38L1
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 應在於坎，坎為馬。……坤為喪。……震為逐，艮為止，故「勿逐」。……離為見。惡人謂四 — 坎 é o cavalo, 坤 o perder, 震 o perseguir, 艮 o parar; o "homem mau" é a linha 4.
 * **王弼** ([[Zhouyi Zhengyi]]): 馬者，必顯之物。處物之始，乖而喪其馬，物莫能同，其私必相顯也，故「勿逐」而「自復」也。……顯德自異，為惡所害，故「見惡人」乃得免咎也。 — 馬者，必顯之物, "o cavalo é coisa que sempre aparece": por isso o 勿逐自復; embaixo, sem apoio, se mostrar a sua diferença os maus o feririam: daí o 見惡人, que o faz escapar.
 
 @Hex38L2
-* [[Jingdian Shiwen]]: 于巷〈戸絳反文云里中道也廣雅云居也字書作衖〉 — o 說文: 巷 é "o caminho dentro do bairro"; o 廣雅: "morada".
+* [[Jingdian Shiwen]]: 于巷〈戸絳反文云里中道也廣雅云居也字書作衖〉 — o [[Shuowen Jiezi]]: 巷 é "o caminho dentro do bairro"; o [[Guangya]]: "morada".
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 二動體震。震為主，為大塗，艮為徑路。大道而有徑路，故稱「巷」。 — 震 é o senhor e a estrada grande, 艮 a trilha: "uma estrada que tem trilhas é o 巷".
 * **王弼** ([[Zhouyi Zhengyi]]): 處睽失位，將無所安。然五亦失位，俱求其黨，出門同趣，不期而遇，故曰「遇主於巷」也。 — as linhas 2 e 5, ambas fora do lugar, procuram os seus; saem pela porta e "se encontram sem marcar".
 
 @Hex38L3
-* [[Jingdian Shiwen]]: 掣〈昌逝反鄭作㸷云牛角皆踊曰㸷徐〉〈市制反文作觢之世反云角一俯一仰子夏作𢍆傳云一角仰也荀作觭劉本從文解依鄭〉 — **鄭玄** escreve 㸷: "o boi com os dois chifres erguidos"; o 說文 tem 觢: "um chifre para baixo, outro para cima"; o **子夏傳**: "um chifre erguido"; **荀爽** escreve 觭.
+* [[Jingdian Shiwen]]: 掣〈昌逝反鄭作㸷云牛角皆踊曰㸷徐〉〈市制反文作觢之世反云角一俯一仰子夏作𢍆傳云一角仰也荀作觭劉本從文解依鄭〉 — **鄭玄** escreve 㸷: "o boi com os dois chifres erguidos"; o [[Shuowen Jiezi]] tem 觢: "um chifre para baixo, outro para cima"; o **[[Zixia Zhuan]]**: "um chifre erguido"; **荀爽** escreve 觭.
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 牛角一低一仰，故稱「觢」。 — "os chifres do boi, um baixo e um alto".
 * **馬融** (via [[Jingdian Shiwen]]): 其人天〈天剠也馬云剠鑿其額曰天〉劓〈魚器反截鼻也王肅作臲臲魚一反〉 — 天 é marcar a testa (uma pena); 劓 é cortar o nariz (já no [[Shangshu]], 康誥); **王肅** escreve 臲.
 * **王弼** ([[Zhouyi Zhengyi]]): 「輿曳」者，履非其位，失所載也。「其牛掣」者，滯隔所在，不獲進也。……而應在上九，執志不回。初雖受困，終獲剛助。 — o carro puxado para trás "perdeu a carga"; o boi preso não avança; mas a linha mantém o seu par (a 6): no começo sofre, no fim encontra o forte que a ajuda.
