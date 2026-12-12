@@ -4,8 +4,8 @@
 # person_pages: pages whose text has lines written by the person (git blame; `transsync.py --person`):
 # they are translated only through a PR the person reviews. hold: pages of an open PR (not touched).
 
-pt-br: b38aa372f0557cee53d6fd11cc4648e64647f6f5
-en: b38aa372f0557cee53d6fd11cc4648e64647f6f5
+pt-br: 1d13873016b98a931076473ac01380013bf63535
+en: 1d13873016b98a931076473ac01380013bf63535
 hold:
   - "content/studies/元亨利貞.md"
   - "content/studies/元亨利貞.pt-br.md"
