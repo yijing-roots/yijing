@@ -1594,7 +1594,7 @@ article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, artic
    - the same place for both marks: centred under the glyph, a small gap below its lowest stroke
      (.zh-elt has position: relative, its box ends at the descent of JetBrains Mono, ~0.3em below the
      baseline, while the CJK glyph ends ~0.12em below it);
-   - the ring is about twice the dot (0.26em against 0.12em), both on the same centre line, its line about the weight of the
+   - the ring is only a little larger than the dot (0.16em against 0.12em; it was 0.26em until the person found it too big), both on the same centre line, its line about the weight of the
      font's thinner strokes at text size (0.04em, never under 1px), so it reads as the same hand as the text;
    - the gold of the ring is a little softened, and the dot stays a quiet grey-gold: the dot marks, the
      ring names. The same rule serves the sources, the translation column and characters drawn as images
@@ -1618,11 +1618,11 @@ article.hex .fw::after {
   pointer-events: none;
 }
 article.hex .fw.fw-four::after {
-  top: calc(100% - 0.02em);
-  width: max(6px, 0.26em);   /* on phones a 1px ring under 5px reads as a dot */
-  height: max(6px, 0.26em);
+  top: calc(100% + 0.03em);  /* the same centre line as the dot (0.11em below the box) */
+  width: max(5px, 0.16em);   /* only a little larger than the dot (2026-12-12, the person: 0.26em was too big) */
+  height: max(5px, 0.16em);
   background: none;
-  border: max(1px, 0.04em) solid var(--four-mark);
+  border: max(1px, 0.03em) solid var(--four-mark);
 }
 /* the four words in a translation, [[元|primordial]] (class fw-tr, see input/markdown/mapper.rs): a ring does
    not suit Latin letters, so the same gold on the word and a thin solid underline in a faint gold, set low
