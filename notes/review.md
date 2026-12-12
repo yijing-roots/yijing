@@ -57,6 +57,7 @@ Doubts about what the manuscript shows, left open until the line is translated (
 * Hex48L2 (sh): 隹-sh (changed from the editors' 佳 on 2026-12-10, see Pending review): the photo is small and its left side faded; confirm there is no separate 亻.
 
 ## Pending review by the user
+* **Decided 2026-12-12 (the person):** keep the 无 title; short phrase translations may stay, but avoid single-word glosses that bias the reading, above all in the page summaries (ws/summaries flagged 建 裳 括 妹 濟 保 偕). Titles of the other characters are given as we translate.
 * (2026-12-11, branch ws/comp2) **Pages for the components of our IDS descriptions (list 2)** (the person asked: "seria bom fazer as páginas dos termos que a compõe"). Short pages; every IDS and every bare mention on the site now links them.
     * Side forms, pointer pages (no template): 艹 (→ new page 艸), 阝 (→ new page 阜, and 邑; the page lists the left and the right 阝 apart), 衤 (→ 衣), 罒 (net 网 vs the eye lying down, listed apart), 耂 (→ 老), 㔾 (→ 卩, page made by the comp3 list), 爫 (→ new page 爪), 糹 (→ 糸), 𦍌 (→ 羊), 𠃛 (→ 門).
     * Strokes and shapes with no meaning of their own: 丿 丶 (with their 說文 entries), 䒑 𠂉 𠂒 开 (each says which different drawings the modern shape stands for), 个.
