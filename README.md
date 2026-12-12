@@ -2,6 +2,8 @@
 
 *Voltar às raízes do Livro das Mutações.* · *Back to the roots of the Book of Changes.*
 
+**🌱 [yiji.ng](https://yiji.ng)**: o site · the site
+
 As palavras mudam de sentido ao longo dos séculos; os desenhos que as escrevem guardam a memória do que elas foram. Este projeto lê o Zhouyi (周易), o texto antigo do Yi Jing, **caractere por caractere**, voltando a cada desenho em sua forma mais antiga: a pessoa com a cabeça marcada (元), o grão e a faca (利), o caldeirão (貞).
 
 - **Os manuscritos lado a lado:** o texto recebido, a seda de Mawangdui, as tiras de bambu de Xangai e de Fuyang, as pedras de Xiping, Dunhuang, Tsinghua: o que está escrito em cada um, tal como está, com □ onde o tempo levou um caractere.
