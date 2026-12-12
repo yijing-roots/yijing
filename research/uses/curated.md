@@ -4095,9 +4095,9 @@ b: {羔羊之皮，素絲五紽 @詩 國風 羔羊}: "a pele (皮) do cordeiro, 
 a: {摯仲氏任，自彼殷商，來嫁于周 @詩 大雅 大明}: "a segunda filha da casa de 摯, 任, veio de Shang casar-se (嫁) em 周" (a mãe do rei Wen).
 b: {及卒，顆嫁之 @左 宣公 15}: "quando (o pai) morreu, 顆 casou-a (嫁)" (a concubina do pai, em vez de enterrá-la com ele).
 
-## 啓
+## 啟
 b: {大啓爾宇，爲周室輔 @詩 魯頌 閟宮}: ao senhor de 魯: "abri (啓) largamente o vosso território, sede o apoio da casa de 周"; {王與大夫盡弁，以啓金縢之書 @書 金縢}: "o rei e os grandes oficiais, todos com o chapéu de cerimônia, abriram (啓) o cofre atado com metal".
-* Nos textos que temos, a mesma palavra também é escrita 啟.
+* Os dois exemplos escrevem 啓, a outra escrita de 啟 (nos textos que temos, as duas escritas se alternam).
 
 ## 强
 c: {天下之人皆相愛，强不執弱，衆不劫寡 @墨 兼愛中}: "se todos sob o céu se amassem, o forte (强) não prenderia o fraco, os muitos não roubariam os poucos".
