@@ -85,7 +85,7 @@ Note that when a character doesn't exist in the Unicode standard, it is preferre
 Articles on history and cultural references (e.g. Western Zhou, Rituals and sacrifices, Bronze vessels).
 
 #### content/studies
-Studies of words and passages of the Zhouyi (moved from history on 2026-12-09, the user asked for a better organisation): 元亨利貞 (a short page; the full study is 元亨利貞+), 貞 - occurrences, 月幾望, and the pages on interesting comments of the 校釋 (Hex39 - 蹇 and 謇, Hex48 - 繘井, Hex60L1 - 戶庭 and 戶牖); History and customs (the lines that allude to events and customs, with the records; 2026-12-10); Shanghai marks (the red and black marks of the Shanghai strips: a table computed by `research/tools/shmarks.py` from the `sh` values, and the theories; 2026-12-11).
+Studies of words and passages of the Zhouyi (moved from history on 2026-12-09, the user asked for a better organisation): 元亨利貞 (a short page; the full study is 元亨利貞+), 貞 - occurrences, 月幾望, and the pages on interesting comments of the 校釋 (Hex39 - 蹇 and 謇, Hex48 - 繘井, Hex60L1 - 戶庭 and 戶牖); History and customs (the lines that allude to events and customs, with the records; 2026-12-10); Shanghai marks (the red and black marks of the Shanghai strips: a table computed by `research/tools/shmarks.py` from the `sh` values, and the theories; 2026-12-11); Hidden speech (聞一多 on the 象 of the Yi and the 興 of the Shijing as 隱, the fish as the hidden word for the mate; 2026-12-12).
 
 #### content/tradition
 How the Yi was used and transmitted: Early quotations (the early quotations of the Zhouyi), Changing lines. Wikilinks are by page name, so moving a page between folders does not break links.

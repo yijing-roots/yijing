@@ -8,3 +8,6 @@ title: Hex44 - contexto
 * [[Jingdian Shiwen]]: 姤〈古豆反薛云古文作遘鄭同序卦及皆云遇也乾宫一世卦〉 — **薛虞**: o texto antigo (古文) escreve 遘, e **鄭玄** também; o 序卦: 遇, "encontrar".
 * **虞翻** (via [[Zhouyi Jijie]], 卷9): 巽，長女；女壯，傷也。陰傷陽，柔消剛，故「女壯」也。 — o 巽 é a filha mais velha; 壯 é 傷, "ferir": o yin fere o yang, o brando gasta o firme.
 * **王弼** ([[Zhouyi Zhengyi]]): 施之於人，即女遇男也。一女而遇五男，為壯至甚，故不可取也。 — uma só linha yin encontra cinco yang: daí o 勿用取女.
+
+## Leituras
+* **O peixe e o encontro** *(interpretação nossa)*: para 聞一多 ([[Wen Yiduo]], 說魚), no Yi e nos poemas o peixe é a palavra escondida para o par. O 姤 fala de uma mulher no julgamento (女壯，勿用取女) e de peixe na cozinha nas linhas (包有魚, L2; 包无魚, L4): lido assim, o par está ou não está ali. Não sabemos se ele mesmo leu assim este hexagrama. Ver [[Hidden speech]].
