@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Compose a character svg from glyph outlines of the site font (LXGW WenKai TC).
 usage: compose_svg.py OUT.svg PART [PART...]
-PART = CHAR:x0,y0,x1,y1[:clip=cy0,cy1]  (target box in a 1000x1000 em, y down;
-clip keeps only the glyph's vertical band cy0..cy1, as fractions of its bbox, top=0).
+PART = CHAR:x0,y0,x1,y1[:clip=cy0,cy1[,cx0,cx1]]  (target box in a 1000x1000 em, y down;
+clip keeps only the glyph's band cy0..cy1 (top=0) and, if given, cx0..cx1 (left=0), as fractions
+of its bbox: e.g. the left half of 卯 is 卯:...:clip=0,1,0,0.5).
 Needs fontTools (unzip the py3-none-any wheel and set FT_PATH to it)."""
 import sys, os
 sys.path.insert(0, os.environ.get('FT_PATH', ''))
@@ -20,9 +21,11 @@ for n, part in enumerate(sys.argv[2:]):
         clip = tuple(map(float, bits[2][5:].split(',')))
     g = gs[cm[ord(ch)]]
     bp = BoundsPen(gs); g.draw(bp); bx0, by0, bx1, by1 = bp.bounds  # font units, y up
-    if clip:  # keep band from top
+    if clip:  # keep band from top (and from the left)
         top = by1 - clip[0] * (by1 - by0); bot = by1 - clip[1] * (by1 - by0)
         by0, by1 = bot, top
+        if len(clip) == 4:
+            bx0, bx1 = bx0 + clip[2] * (bx1 - bx0), bx0 + clip[3] * (bx1 - bx0)
     sx = (x1 - x0) / (bx1 - bx0); sy = (y1 - y0) / (by1 - by0)
     # map font (x,y) -> svg (x0 + (x-bx0)*sx, y0 + (by1-y)*sy)
     sp = SVGPathPen(gs)
