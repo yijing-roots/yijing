@@ -97,6 +97,8 @@ pub struct Built
   pub ttfs: Vec<PathBuf>,
   /** the html files written, with the content file each comes from */
   pub pages: Vec<(PathBuf, PathBuf)>,
+  /** every file of dist/ that this build wrote or copied, or that the font thread writes (the rest is stale) */
+  pub files: HashSet<PathBuf>,
 }
 
 /** one page in one language: its html body and its css class, or None when it cannot be built */
@@ -152,10 +154,11 @@ fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAM
   Ok(Some((PreEscaped(body), "wiki")))
 }
 
+/** writes a page, with the base path (`--base`) put in front of its root-absolute urls */
 fn write(dest: &Path, contents: &str) -> anyhow::Result<()>
 {
   if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
-  fs::write(dest, contents)?;
+  fs::write(dest, crate::utils::rebase_html(contents, config::base()))?;
   Ok(())
 }
 
@@ -168,7 +171,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
 
   let matter = Matter::<YAML>::new();
   let mut ctx = Ctx::new(Language::PtBr);
-  let mut built = Built { chars: HashSet::new(), ttfs: Vec::new(), pages: Vec::new() };
+  let mut built = Built { chars: HashSet::new(), ttfs: Vec::new(), pages: Vec::new(), files: HashSet::new() };
   let hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
   for (li, &lang) in Language::ALL.iter().enumerate()
   {
@@ -200,12 +203,14 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
         if path.extension().map_or(false, |ext| ext == "ttf")
         {
           built.ttfs.push(path.to_path_buf());
+          built.files.insert(dist.join(path.strip_prefix(config::content())?).with_extension("woff2"));
           continue;
         }
         let dest = dist.join(path.strip_prefix(config::content())?);
         if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
         info!("copy {} to {:?}", shown(path), dest);
-        fs::copy(path, dest)?;
+        fs::copy(path, &dest)?;
+        built.files.insert(dest);
       }
     }
 
@@ -236,8 +241,11 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
   }
 
   // the site root: go to the reader's language
-  fs::write(dist.join("index.html"), ROOT_INDEX)?;
-  write(&dist.join("cast/index.html"), cast::CAST_ROOT)?;
+  // (the urls in their scripts are made with the base here; `write` adds it to the href/src)
+  write(&dist.join("index.html"), &ROOT_INDEX.replace("{base}", config::base()))?;
+  write(&dist.join("cast/index.html"), &cast::CAST_ROOT.replace("{base}", config::base()))?;
+  built.files.extend([dist.join("index.html"), dist.join("cast/index.html")]);
+  built.files.extend(built.pages.iter().map(|(dest, _)| dest.clone()));
   println!("Done!");
   built.chars = std::mem::take(&mut ctx.all_chars);
   // the characters collected above are only the Chinese ones: the CJK punctuation (。，：「」〈〉…), the
@@ -251,5 +259,71 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
 }
 
 const ROOT_INDEX: &str = r#"<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Yi Jing</title>
-<script>location.replace((navigator.languages || [navigator.language || ""]).some(l => /^pt/i.test(l)) ? "/pt-br/index.html" : "/en/index.html");</script>
+<script>location.replace((navigator.languages || [navigator.language || ""]).some(l => /^pt/i.test(l)) ? "{base}/pt-br/index.html" : "{base}/en/index.html");</script>
 <link rel="stylesheet" href="/assets/main.css"></head><body><main><p><a href="/pt-br/index.html">Português</a> · <a href="/en/index.html">English</a></p></main></body></html>"#;
+
+/** removes from dist/ the files this build did not write (pages deleted or renamed in the content, old copies),
+ * and then the folders left empty; prints each one. Only the files under dist/ are looked at (links are not
+ * followed), the hidden ones (`.nojekyll`…) and `CNAME` are kept, and nothing is done when the content folder
+ * is inside dist/ or dist/ looks like a repository. Returns the files removed. */
+pub fn remove_stale(built: &Built) -> Vec<PathBuf> { remove_stale_in(config::dist(), config::content(), &built.files) }
+
+fn remove_stale_in(dist: &Path, content: &Path, files: &HashSet<PathBuf>) -> Vec<PathBuf>
+{
+  let (Ok(d), Ok(c)) = (dist.canonicalize(), content.canonicalize()) else { return Vec::new() };
+  if c.starts_with(&d) || d.join(".git").exists() || files.is_empty()
+  {
+    warn!("{}: not cleaned (it holds the content or a repository)", dist.display());
+    return Vec::new();
+  }
+  let keep = |e: &walkdir::DirEntry| {
+    let name = e.file_name().to_string_lossy();
+    e.depth() > 0 && (name.starts_with('.') || (e.depth() == 1 && name == "CNAME"))
+  };
+  let mut removed = Vec::new();
+  let mut dirs = Vec::new();
+  for entry in walkdir::WalkDir::new(dist).follow_links(false).into_iter().filter_entry(|e| !keep(e)).filter_map(|e| e.ok())
+  {
+    let path = entry.path();
+    if !path.starts_with(dist) { continue; }
+    if entry.file_type().is_dir() { if entry.depth() > 0 { dirs.push(path.to_path_buf()); } continue; }
+    if files.contains(path) { continue; }
+    match fs::remove_file(path) {
+      Ok(()) => { println!("removed {} (not in this build)", path.display()); removed.push(path.to_path_buf()); }
+      Err(e) => warn!("{}: could not remove: {}", path.display(), e),
+    }
+  }
+  // the deepest first; a folder that still has files is not removed (remove_dir fails)
+  for dir in dirs.iter().rev() { if fs::remove_dir(dir).is_ok() { println!("removed {}/ (empty)", dir.display()); } }
+  removed
+}
+
+#[cfg(test)]
+mod tests
+{
+  use std::collections::HashSet;
+  use std::fs;
+  use std::path::PathBuf;
+
+  #[test]
+  fn remove_stale()
+  {
+    let root = std::env::temp_dir().join(format!("yijing-stale-{}", std::process::id()));
+    let _ = fs::remove_dir_all(&root);
+    let (dist, content) = (root.join("dist"), root.join("content"));
+    for f in ["pt-br/a.html", "pt-br/old/b.html", "assets/f.woff2", ".nojekyll", "CNAME", "pt-br/a b+.html"] {
+      let p = dist.join(f); fs::create_dir_all(p.parent().unwrap()).unwrap(); fs::write(p, "x").unwrap();
+    }
+    fs::create_dir_all(&content).unwrap();
+    let keep: HashSet<PathBuf> = ["pt-br/a.html", "assets/f.woff2"].iter().map(|f| dist.join(f)).collect();
+    let mut removed = super::remove_stale_in(&dist, &content, &keep);
+    removed.sort();
+    assert_eq!(removed, vec![dist.join("pt-br/a b+.html"), dist.join("pt-br/old/b.html")]);
+    assert!(!dist.join("pt-br/old").exists());
+    for f in ["pt-br/a.html", "assets/f.woff2", ".nojekyll", "CNAME"] { assert!(dist.join(f).exists(), "{}", f); }
+    // never when the content is inside the folder to clean
+    assert!(super::remove_stale_in(&root, &content, &keep).is_empty());
+    assert!(dist.join(".nojekyll").exists());
+    fs::remove_dir_all(&root).unwrap();
+  }
+}

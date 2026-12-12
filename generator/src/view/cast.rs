@@ -23,7 +23,8 @@ fn data(ctx: &Ctx, hexes: &[HexInfo]) -> String
     (0..6).filter(|k| h.lines[*k]).map(|k| 1 << k).sum::<u8>(),
     h.all,
   ])).collect();
-  let base = nav::hex_url(lang, 1);
+  // (a json value, not an href: the base path is put here)
+  let base = crate::utils::site_url(&nav::hex_url(lang, 1));
   let base = base.trim_end_matches("Hex01.html");
   let t = |p: &str, e: &str| if pt { p.to_owned() } else { e.to_owned() };
   let v = serde_json::json!({
@@ -81,5 +82,5 @@ pub fn body(ctx: &mut Ctx, hexes: &[HexInfo]) -> Markup
 
 /** /cast/: goes to the reader's language, keeping the fragment (and the query of the old links) */
 pub const CAST_ROOT: &str = r#"<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Yi Jing</title>
-<script>location.replace(((navigator.languages || [navigator.language || ""]).some(l => /^pt/i.test(l)) ? "/pt-br/cast/" : "/en/cast/") + location.search + location.hash);</script>
+<script>location.replace(((navigator.languages || [navigator.language || ""]).some(l => /^pt/i.test(l)) ? "{base}/pt-br/cast/" : "{base}/en/cast/") + location.search + location.hash);</script>
 <link rel="stylesheet" href="/assets/main.css"></head><body><main><p><a href="/pt-br/cast/">Português</a> · <a href="/en/cast/">English</a></p></main></body></html>"#;

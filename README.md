@@ -28,7 +28,12 @@ This project requires [rust and cargo](https://doc.rust-lang.org/cargo/getting-s
 ```bash
 cargo run              # builds the site into dist/ and keeps watching for changes
 cargo run -- --check   # builds once and lists the problems
+cargo run -- --help    # the other options
 ```
+
+Each build removes from `dist/` the files it did not write (pages deleted or renamed in `content/`).
+
+The site is published at **https://yiji.ng/** (GitHub Pages): every push to `main` builds it (`.github/workflows/pages.yml`, with the fonts, failing on any content error) and deploys it. The urls of the site start at the root of its host; to serve it under a sub-path, build with `--base`, e.g. `cargo run -- --check --base /yijing` for https://yijing-roots.github.io/yijing/ (in the workflow: `SITE_BASE`).
 
 ## Licence
 Content under CC BY-NC 4.0, code under PolyForm Noncommercial 1.0.0; see [LICENSE.md](LICENSE.md).

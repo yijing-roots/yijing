@@ -14,7 +14,10 @@ const USAGE: &str = "usage: cargo run [-- OPTIONS]
   --no-fonts     do not subset the web fonts (faster; the fonts in dist/ are left as they are)
   --verbose      print every file read and written
   --content DIR  read the content from DIR (default ../content)
-  --dist DIR     write the site to DIR (default ../dist)";
+  --dist DIR     write the site to DIR (default ../dist)
+  --base PATH    the path the site is served under, put in front of every url from the root
+                 (default none: the site is the root of its host; `--base /yijing` for
+                 https://yijing-roots.github.io/yijing/). dist/ itself is laid out the same";
 
 struct Options { check: bool, fonts: bool }
 
@@ -31,6 +34,7 @@ fn parse_args() -> Options
       "--verbose" | "-v" => config::set_verbose(true),
       "--content" => config::set_content(PathBuf::from(args.next().expect("--content needs a folder"))),
       "--dist" => config::set_dist(PathBuf::from(args.next().expect("--dist needs a folder"))),
+      "--base" => config::set_base(&args.next().expect("--base needs a path, e.g. /yijing")),
       "-h" | "--help" => { println!("{}", USAGE); std::process::exit(0); }
       _ => { eprintln!("unknown option {}\n{}", a, USAGE); std::process::exit(2); }
     }
@@ -46,6 +50,7 @@ fn build_once(opts: &Options, fonts: &FontWorker) -> bool
   match result {
     Ok(built) => {
       check::missing_images(&built);
+      build::remove_stale(&built);
       if opts.fonts { fonts.request(&built.ttfs, &built.chars); }
       true
     }
