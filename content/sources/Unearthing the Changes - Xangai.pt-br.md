@@ -711,7 +711,7 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
 * [[Hex47L6]]
     * Shaughnessy: 上六困于䔞蘲于㓷□曰迖𢘓又𢘓征吉[[sh-outer-red]]
     * Nosso: 上六困于[[䔞-sh]][[⿳艹𤳳土-sh]]于㓷□曰迖[[𢘓-sh]]又[[𢘓-sh]]征吉[[sh-outer-red]]
-    * Diferenças: 蘲 → [[⿳艹𤳳土-sh]]; □ → □
+    * Diferenças: 蘲 → [[⿳艹𤳳土-sh]]
 
 ## [[Hex48]]
 

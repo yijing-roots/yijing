@@ -1651,3 +1651,13 @@ a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decorati
 }
 .plus-back a { color: var(--muted); text-decoration: none; }
 .plus-back a:hover, .plus-back a:focus-visible { color: var(--color); text-decoration: underline; }
+
+/* a page with no text in the reader's language: a quiet note, with the link to the language it has (plus::untranslated) */
+.untranslated {
+  color: var(--muted);
+  font-size: var(--text-small);
+  text-align: center;
+  margin: 1rem 0 2rem;
+}
+.untranslated a { color: var(--muted); }
+.untranslated a:hover, .untranslated a:focus-visible { color: var(--color); }

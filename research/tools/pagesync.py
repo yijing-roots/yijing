@@ -4,7 +4,8 @@
 usage: pagesync.py [--diff] [--adopt] [--out DIR] [C...]
 
 For every template research/charmanual/C.md (or the ones named), builds the page with charpage.render
-(no downloads) into DIR (default: a new temporary dir) and compares it with content/chinese/C.pt-br.md.
+(no downloads) into DIR (default: a new temporary dir) and compares it with content/chinese/C.pt-br.md;
+the same for the English template C.en.md, when there is one, and content/chinese/C.en.md.
 Lists the pages that differ, with the number of changed lines; --diff prints the differences
 (- the page, + what charpage.py would write). It also lists the characters whose curated.md section
 no longer matches the template (see research/uses/apply.py --drift). Exit code 1 when there is
@@ -26,10 +27,10 @@ import sys, os, glob, difflib, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import charpage as cp
 
-def hunks(c, page):
+def hunks(c, page, lang='pt-br'):
     """the differences page -> template: ([(lo, hi, page lines)] to copy into the template, number of block hunks)"""
-    gen = cp.render_lines(c, save=False)
-    ntpl = len(open(os.path.join(cp.MAN, c + '.md')).read().split('\n'))
+    gen = cp.render_lines(c, save=False, lang=lang)
+    ntpl = len(open(cp.template(c, lang)).read().split('\n'))
     pl = page.split('\n'); gl = [l for l, n in gen]
     edits, left = [], 0
     for op, a, b, i, j in difflib.SequenceMatcher(None, pl, gl, autojunk=False).get_opcodes():
@@ -45,8 +46,8 @@ def hunks(c, page):
         edits.append((lo, hi, pl[a:b]))
     return edits, left
 
-def adopt(c, edits):
-    path = os.path.join(cp.MAN, c + '.md'); tpl = open(path).read().split('\n')
+def adopt(c, edits, lang='pt-br'):
+    path = cp.template(c, lang); tpl = open(path).read().split('\n')
     for lo, hi, new in sorted(edits, reverse=True): tpl[lo:hi] = new
     open(path, 'w').write('\n'.join(tpl))
 
@@ -57,21 +58,22 @@ def main(a):
     if '--out' in a: k = a.index('--out'); out = a[k + 1]; del a[k:k + 2]
     out = out or tempfile.mkdtemp(prefix='pagesync-')
     os.makedirs(out, exist_ok=True)
-    cs = a or sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(cp.MAN, '*.md')))
+    cs = a or sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(cp.MAN, '*.md')) if '.' not in os.path.basename(f)[:-3])  # C.en.md is C's English template
     hand, data = [], []
-    for c in cs:
-        pg = os.path.join(cp.R, 'content/chinese', c + '.pt-br.md')
-        gen = cp.render(c, save=False)
-        open(os.path.join(out, c + '.pt-br.md'), 'w').write(gen)
+    for c, lang in [(c, l) for c in cs for l in cp.langs(c)]:
+        name = c if lang == 'pt-br' else f'{c}.{lang}'
+        pg = os.path.join(cp.R, 'content/chinese', f'{c}.{lang}.md')
+        gen = cp.render(c, save=False, lang=lang)
+        open(os.path.join(out, f'{c}.{lang}.md'), 'w').write(gen)
         old = open(pg).read() if os.path.exists(pg) else ''
         if gen == old: continue
-        d = list(difflib.unified_diff(old.splitlines(), gen.splitlines(), f'content/chinese/{c}.pt-br.md', f'charpage {c}', n=0, lineterm=''))
+        d = list(difflib.unified_diff(old.splitlines(), gen.splitlines(), f'content/chinese/{c}.{lang}.md', f'charpage {name}', n=0, lineterm=''))
         n = sum(1 for l in d if l[:1] in '+-' and not l.startswith(('+++', '---')))
-        if not old: print(c, 'no page'); hand.append(c); continue
-        edits, left = hunks(c, old)
-        (hand if edits else data).append(c)
-        print(c, f'{n} line(s):', f'{len(edits)} hand-written hunk(s)' + (' (copied into the template)' if adopt_ and edits else ''), f'{left} in a block' if left else '')
-        if adopt_ and edits: adopt(c, edits)
+        if not old: print(name, 'no page'); hand.append(name); continue
+        edits, left = hunks(c, old, lang)
+        (hand if edits else data).append(name)
+        print(name, f'{n} line(s):', f'{len(edits)} hand-written hunk(s)' + (' (copied into the template)' if adopt_ and edits else ''), f'{left} in a block' if left else '')
+        if adopt_ and edits: adopt(c, edits, lang)
         if show: print('\n'.join(d))
     sys.path.insert(0, os.path.join(cp.R, 'research/uses')); import apply
     cur = apply.drift([c for c in cs if c in apply.sections()] if a else None)

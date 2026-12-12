@@ -136,19 +136,22 @@ fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAM
     let mut name = entry.to_path_buf();
     while name.extension().is_some() { name.set_extension(""); }
     let name = name.file_name().and_then(|n| n.to_str()).unwrap_or("").to_owned();
-    let body = chinese::body(ctx, db, &meta, &name, html_body);
+    let note = plus::untranslated(ctx, page);
+    let body = chinese::body(ctx, db, &meta, &name, html_body, note);
     let more = plus::link(ctx, db, page, ctx.t.extended_link);
     return Ok(Some((maud::html! { (body) (more) }, "dict")));
   }
 
   // the page title, unless the page starts with its own (a `# heading` first in the body; a `#` heading further
   // down is a part of the page, and the title still leads); a companion page X+ / X~ starts with the way back to X
+  // a page with no text in this language says so after its title, with a link to the language it has
   let back = plus::back(ctx, db, page).into_string();
-  let body = if html_body.trim_start().starts_with("<h1") { format!("{}{}", back, html_body) } else {
-    format!("{}{}{}", back, maud::html! {
+  let note = plus::untranslated(ctx, page).into_string();
+  let body = if html_body.trim_start().starts_with("<h1") { format!("{}{}{}", back, note, html_body) } else {
+    format!("{}{}{}{}", back, maud::html! {
       @if let Some(img) = &page.inline_img { img.title-glyph src=(img) alt=""; }
       h1.page-title { (PreEscaped(db.text_with_glyphs(title, &mut ctx.all_chars))) }
-    }.into_string(), html_body)
+    }.into_string(), note, html_body)
   };
   // the extended page X+, when there is one
   let body = format!("{}{}", body, plus::link(ctx, db, page, ctx.t.extended_link).into_string());

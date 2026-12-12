@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Build a character page (content/chinese/C.pt-br.md) from a hand-written template.
 
-usage: charpage.py C [C...]          (templates in research/charmanual/C.md)
+usage: charpage.py C [C...]          (templates in research/charmanual/C.md; when C.en.md is there too, it also
+                                     writes the English page content/chinese/C.en.md, its blocks put into English
+                                     by charpage_en.py)
        charpage.py --data C          print the raw data for C (forms, CUHK refs, Zhouyi, classics)
 
 The template is the page with these markers, filled in automatically:
@@ -381,27 +383,41 @@ def examples(c, per=4, books=('詩經', '尚書', '春秋左氏傳', '國語', '
 
 MARK = re.compile(r'@(FORMS|FORMS:.|ZHOUYI|TEXTS)@')
 
-def render_lines(c, save=True):
+def template(c, lang='pt-br'):
+    """the template of C's page in LANG: research/charmanual/C.md (Portuguese) or C.en.md (English)"""
+    return os.path.join(MAN, c + ('.md' if lang == 'pt-br' else f'.{lang}.md'))
+
+def render_lines(c, save=True, lang='pt-br'):
     """the page for C as (line, n): n = the template line it comes from, None for the lines of a filled-in block"""
     out = []
-    for n, l in enumerate(open(os.path.join(MAN, c + '.md')).read().split('\n')):
+    import charpage_en
+    for n, l in enumerate(open(template(c, lang)).read().split('\n')):
         m = MARK.fullmatch(l)
         if not m: out.append((l, n)); continue
         k = m.group(1)
         b = forms_block(c, save=save, comp=k[-1]) if k.startswith('FORMS:') else forms_block(c, save=save) if k == 'FORMS' else zhouyi_block(c) if k == 'ZHOUYI' else texts_block(c)
+        if b and lang == 'en':
+            b = charpage_en.to_en(b)
+            for x in b.split('\n'):
+                if charpage_en.leftover(x): print(f'charpage {c}.en: Portuguese left in a block line ({", ".join(charpage_en.leftover(x))}): {x}', file=sys.stderr)
         out += [(x, None) for x in b.split('\n')] if b else []   # an empty block takes its line with it
     fm = [i for i, (l, n) in enumerate(out) if l == '---'][:2]
     body = fm[1] + 1 if len(fm) == 2 and fm[0] == 0 else 0
     return [(l if i < body else srcnames.convert_line(l), n) for i, (l, n) in enumerate(out)]
 
-def render(c, save=True):
+def render(c, save=True, lang='pt-br'):
     """the page text for C, from its template (research/tools/pagesync.py compares it with the page)"""
-    return '\n'.join(l for l, n in render_lines(c, save))
+    return '\n'.join(l for l, n in render_lines(c, save, lang))
+
+def langs(c):
+    """the languages C has a template in"""
+    return [l for l in ('pt-br', 'en') if os.path.exists(template(c, l))]
 
 def build(c):
-    text = render(c)  # render first: opening the file for writing before render() fails would empty the page
-    open(os.path.join(R, 'content/chinese', c + '.pt-br.md'), 'w').write(text)
-    print('wrote', c)
+    for lang in langs(c):
+        text = render(c, lang=lang)  # render first: opening the file for writing before render() fails would empty the page
+        open(os.path.join(R, 'content/chinese', f'{c}.{lang}.md'), 'w').write(text)
+        print('wrote', c, lang)
 
 if __name__ == '__main__':
     a = sys.argv[1:]
