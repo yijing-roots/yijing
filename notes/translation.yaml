@@ -5,7 +5,7 @@
 # they are translated only through a PR the person reviews. hold: pages of an open PR (not touched).
 
 pt-br: 1d13873016b98a931076473ac01380013bf63535
-en: 1d13873016b98a931076473ac01380013bf63535
+en: ae5267b3c3bb46a518ef859835244782840d1586
 hold:
   - "content/studies/元亨利貞.md"
   - "content/studies/元亨利貞.pt-br.md"
