@@ -2,7 +2,7 @@ use std::{collections::{HashSet, VecDeque}, ops::Range};
 use maud::{PreEscaped, html};
 use pulldown_cmark::{CowStr, Event, LinkType, OffsetIter, Tag, TagEnd};
 
-use crate::{db::{PageOrRef, DB}, error, input::markdown::{Transformer, document::Document, ext::{MarkdownExt, MarkdownExtIter}}, utils::absolute_adress_of_page};
+use crate::{db::{PageOrRef, DB}, error, warn, input::markdown::{Transformer, document::Document, ext::{MarkdownExt, MarkdownExtIter}}, utils::absolute_adress_of_page};
 
 /** escapes a value for an html attribute */
 fn attr(s: &str) -> String
@@ -270,6 +270,7 @@ impl<'a> MarkdownMapper<'a>
           match self.transformer.db.query_page(&char_string)
           {
             Some(PageOrRef::Page(page)) => {
+              let page = self.transformer.db.follow(page);
 
               // a character the font lacks: its page's image, or the one of a usage page (X-mw, X-sh…)
               let img = page.inline_img.as_deref()
@@ -398,6 +399,14 @@ impl<'a> MarkdownMapper<'a>
           return false; // did not handle
         }
         PageOrRef::Page(page) => {
+          // an old name (a redirect): the link goes to the new page, and the check asks for the new name
+          let page = match self.transformer.db.redirect_target(page) {
+            Some(Ok(target)) => {
+              warn!("{}: [[{}]] is an old name, now [[{}]]: write the new name (research/tools/rename.py rewrites the links)", self.transformer.mk_pos(range.clone()), dest_url, page.redirect.as_deref().unwrap_or(""));
+              target
+            }
+            _ => page,
+          };
           let (title, should_include_title): (CowStr, bool) = if let Some(title) = page.title.get(self.transformer.lang) {
             (title.to_owned().into(), true)
           } else {
@@ -702,6 +711,25 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     db.on_populated_pages();
     let mut transformer = Transformer::new(&db, crate::model::Language::En, text, "test".to_owned(), 0);
     transformer.transform_markdown(&mut Document::new(), &mut std::collections::HashSet::new(), text).trim().to_owned()
+  }
+
+  /** a wikilink to an old name (a redirect) links to the new page, with its title */
+  #[test]
+  fn wikilink_redirect()
+  {
+    let mut db = DB::new();
+    for (path, title, redirect) in [("sources/Jiyun", "Jiyun", None), ("sources/集韻", "old title", Some("Jiyun"))]
+    {
+      let mut page = BasePage::default();
+      page.title = crate::model::MultiLang::Single(title.to_owned());
+      page.redirect = redirect.map(|r: &str| r.to_owned());
+      db.add_page(&mut PathBuf::from(path), page, redirect.is_some());
+    }
+    db.on_populated_pages();
+    let text = "see [[集韻]]";
+    let mut transformer = Transformer::new(&db, crate::model::Language::En, text, "test".to_owned(), 0);
+    let html = transformer.transform_markdown(&mut Document::new(), &mut std::collections::HashSet::new(), text);
+    assert_eq!(html.trim(), "<p>see <a href=\"/en/sources/Jiyun.html\" title=\"Jiyun\">Jiyun</a></p>");
   }
 
   /** [[X|text]] shows the text, linked to X; to one of the four words 元亨利貞, with their class */

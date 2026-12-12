@@ -55,7 +55,7 @@ impl<'a> Transformer<'a>
       let name = super::photos::url_page_name(href)?;
       match db.query_page(&name)?
       {
-        crate::db::PageOrRef::Page(p) => p.short.as_ref()?.get(lang).map(|s| s.to_owned()),
+        crate::db::PageOrRef::Page(p) => db.follow(p).short.as_ref()?.get(lang).map(|s| s.to_owned()),
         _ => None,
       }
     })

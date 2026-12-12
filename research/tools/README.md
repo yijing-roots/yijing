@@ -39,6 +39,14 @@ opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
 - `hexdet.py` / `jicheng.py`: hexagram-glyph positions in Jicheng (`jicheng_glyphs.json`).
 
 ## Writing
+- `rename.py OLD NEW [--no-redirect] [-n|--dry-run]`: renames a page of the site (OLD: a name as in
+  [[OLD]] or a content path; NEW: a name, or `folder/Name` to move it): `git mv` of its own files (OLD.md,
+  OLD.pt-br.md, OLD.en.md; it says when the companions OLD+ / OLD~ exist), a redirect stub OLD.md (`title`
+  kept, `redirect: NEW`: the generator writes a page that sends the reader to NEW, keeping the #fragment),
+  every [[OLD]] / [[OLD|…]] link rewritten in content/ and research/ (charmanual, oldcomm, uses/curated.md,
+  scripts…), with the list of the files changed and of the lines to check by hand (file names, 'OLD' as a
+  string in a script, e.g. srcnames.py). `--no-redirect` leaves nothing at the old name. Then run the check:
+  an [[OLD]] left anywhere is a warning naming the new page.
 - `setsrc.py FILE KEY VALUE [--section zhouyi|name]`: sets one source key in a hexagram
   file (`-` deletes it); values starting with `[[` are written as `|` blocks, and the file
   is not written if its front matter would not parse.
