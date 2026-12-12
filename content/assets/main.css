@@ -41,6 +41,26 @@
   src: url('./LXGWWenKaiMonoTC-Medium.woff2') format('woff2');
 }
 
+/* the variant forms that LXGW WenKai TC draws alike (為/爲, 眞/真…) come from Iansui (OFL, same Klee One
+   base): declared after LXGW, so these code points are drawn with it. Made by research/tools/variantfont.py */
+@font-face {
+  font-family: 'LXGW WenKai TC';
+  font-style: normal;
+  font-weight: 400;
+  src: url('./IansuiVariants-Regular.woff2') format('woff2');
+  unicode-range: U+4FDE, U+507D, U+50DE, U+5167, U+516A, U+5185, U+518A, U+518C, U+525D, U+5265, U+5373, U+537D, U+543F, U+544A, U+5910, U+5F5D, U+5F5E, U+5F65, U+5F66, U+60B3, U+60EA, U+6120, U+613C, U+614D, U+614E, U+654E, U+6559, U+657B, U+65E2, U+65E3, U+6A2A, U+6A6B, U+6C92, U+6CA1, U+6DF8, U+6E05, U+6E29, U+6EAB, U+70BA, U+7232, U+7522, U+7523, U+771E, U+771F, U+7814, U+784F, U+797F, U+7984, U+7B04, U+7B53, U+7D55, U+7D76, U+865A, U+865B, U+9109, U+9115, U+985A, U+985B, U+98EE, U+98F2, U+9EC3, U+9EC4;
+}
+
+/* the variant forms that LXGW WenKai TC draws alike (為/爲, 眞/真…) come from Iansui (OFL, same Klee One
+   base): declared after LXGW, so these code points are drawn with it. Made by research/tools/variantfont.py */
+@font-face {
+  font-family: 'LXGW WenKai TC';
+  font-style: normal;
+  font-weight: 500;
+  src: url('./IansuiVariants-Regular.woff2') format('woff2');
+  unicode-range: U+4FDE, U+507D, U+50DE, U+5167, U+516A, U+5185, U+518A, U+518C, U+525D, U+5265, U+5373, U+537D, U+543F, U+544A, U+5910, U+5F5D, U+5F5E, U+5F65, U+5F66, U+60B3, U+60EA, U+6120, U+613C, U+614D, U+614E, U+654E, U+6559, U+657B, U+65E2, U+65E3, U+6A2A, U+6A6B, U+6C92, U+6CA1, U+6DF8, U+6E05, U+6E29, U+6EAB, U+70BA, U+7232, U+7522, U+7523, U+771E, U+771F, U+7814, U+784F, U+797F, U+7984, U+7B04, U+7B53, U+7D55, U+7D76, U+865A, U+865B, U+9109, U+9115, U+985A, U+985B, U+98EE, U+98F2, U+9EC3, U+9EC4;
+}
+
 @font-face {
   font-family: 'Deja Vu Hexagrams';
   font-style: normal;
