@@ -10,3 +10,6 @@ title: Hex30 - contexto
 * [[Jingdian Shiwen]]: 離〈列池反麗也麗著也八純卦象日象火〉……草木麗〈如字文作䕻〉 — 離 é 麗, 著, "prender-se a, estar pegado" ("as plantas pegadas à terra"); o trigrama é o sol e o fogo.
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 畜，養也。坤為牝牛。……俗說皆以離為牝牛，失之矣。 — "criar"; a vaca é 坤; e critica os "vulgares" que fazem de 離 a vaca.
 * **王弼** ([[Zhouyi Zhengyi]]): 柔處於內而履正中，牝之善也。外強而內順，牛之善也。離之為體，以柔順為主者也。故不可以畜剛猛之物，而「吉」於「畜牝牛」也。 — o brando dentro, no meio: "o bom da fêmea"; forte por fora e dócil por dentro: "o bom do boi"; o 離 não pode criar bichos violentos: só a vaca.
+
+## Leituras
+* **A rede e o pássaro** *(o eco é nosso)*: o verso do 新臺 em que 離 é "cair na rede" (魚網之設，鴻則離之, "armaram a rede de peixes, e foi um ganso que caiu nela") é lido por 聞一多 ([[Wen Yiduo]], 說魚) como fala escondida: a rede era para o moço (o peixe), e quem caiu foi o velho senhor (鴻, que soa como 公). A mesma palavra 離 é "ser apanhado" e "soltar-se, partir". Ver [[Hidden speech]].
