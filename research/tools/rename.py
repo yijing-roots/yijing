@@ -13,7 +13,7 @@ What it does (run from the repository root):
 * writes the redirect stub OLD.md: the titles of the old files and `redirect: NEW` (the generator writes it as
   a small page that sends the reader to NEW in the same language); with --no-redirect, nothing is left;
 * rewrites the links [[OLD]], [[OLD|text]] and [[folder/OLD…]] to NEW in content/ and in research/ (the
-  templates and data: charmanual, oldcomm, uses/curated.md, the scripts…; not research/texts and images),
+  templates and data: chardata, oldcomm, uses/curated.md, the scripts…; not research/texts and images),
   and lists the files changed;
 * lists the lines of research/ and notes/ that name the old files (`OLD.md`, `OLD.pt-br.md`…), and the lines of
   the scripts that have 'OLD' as a string (e.g. the srcnames.py table), to check by hand.

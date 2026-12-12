@@ -36,8 +36,7 @@ CH = os.path.join(R, 'srcmat/.tmp/chars')
 HIST = os.path.join(R, 'content/chinese/pict/hist')
 OUT = os.path.join(R, 'research/chardata/forms.json')
 SEL = os.path.join(R, 'research/chardata/forms.yaml')
-if not os.path.exists(SEL): SEL = os.path.join(R, 'research/charmanual/forms.yaml')   # before the templates moved
-PAGES = [os.path.join(R, 'content/chinese'), os.path.join(R, 'research/charmanual')]
+PAGES = [os.path.join(R, 'content/chinese')]
 
 # --- tables (also used by addforms.py to write the zi.tools labels of forms.yaml) ---
 OBI = {'𠂤組': 'grupo 𠂤, reinado de 武丁, c. 1250-1190 AEC', '𠂤賓間': 'entre os grupos 𠂤 e 賓, reinado de 武丁, c. 1250-1190 AEC',
@@ -247,7 +246,7 @@ def to_en(s):
 # --- the pages ---
 MARK = re.compile(r'^@FORMS(?::(.))?@$', re.M)
 def markers():
-    """{C: set of components X (None for @FORMS@)} of every page (content/chinese/C.{pt-br,en}.md, and the old templates)"""
+    """{C: set of components X (None for @FORMS@)} of every page (content/chinese/C.{pt-br,en}.md)"""
     out = {}
     for d in PAGES:
         for p in glob.glob(os.path.join(d, '*.md')):

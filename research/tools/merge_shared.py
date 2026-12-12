@@ -2,9 +2,9 @@
 """merge_shared.py: a section-aware three-way merge for the shared files that every agent appends to.
 
   research/uses/curated.md, notes/review.md   sections by heading ("## X"); lines merged (diff3) within their section
-  research/charmanual/forms.yaml              one entry per key ("C: {...}"); entries changed on both sides are
+  research/chardata/forms.yaml                one entry per key ("C: {...}"); entries changed on both sides are
                                               merged field by field (zt, comp, the index lists)
-  research/charmanual/titles.tsv              one line per character (first column)
+  titles.tsv (any)                            one line per character (first column; the old research/charmanual/titles.tsv)
 
 Each section or entry is merged with its base (the common ancestor): what one side added is kept, what one
 side changed or removed (and the other left as it was) is changed or removed, and new lines go under their own
