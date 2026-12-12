@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """merge_shared.py: a section-aware three-way merge for the shared files that every agent appends to.
 
-  research/uses/curated.md, notes/review.md   sections by heading ("## X"); lines merged (diff3) within their section
+  notes/review.md (and any markdown)          sections by heading ("## X"); lines merged (diff3) within their section
   research/chardata/forms.yaml                one entry per key ("C: {...}"); entries changed on both sides are
                                               merged field by field (zt, comp, the index lists)
   titles.tsv (any)                            one line per character (first column; the old research/charmanual/titles.tsv)
@@ -10,7 +10,7 @@ Each section or entry is merged with its base (the common ancestor): what one si
 side changed or removed (and the other left as it was) is changed or removed, and new lines go under their own
 heading, after the line that comes before them on their side. When both sides changed the same thing, ours is
 kept, theirs is added after it (markdown) or reported (forms.yaml, titles.tsv): check the lines printed as
-"CONFLICT". Then run research/uses/apply.py --check and the build.
+"CONFLICT". Then run the build (and research/uses/check.py when Usos antigos changed).
 
 usage:
   merge_shared.py BASE OURS THEIRS [PATH]   as a git merge driver: writes the result into OURS; exit code 1 when

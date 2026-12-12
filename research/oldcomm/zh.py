@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
-"""The Chinese passages of the "Comentários antigos" bullets (research/oldcomm/HexNN.md).
+"""The Chinese passages of the "Comentários antigos" bullets of the context pages (content/yijing/context/
+HexNNLk+.pt-br.md; until 2026-12-12 they were written from drafts, research/oldcomm/HexNN.md, by apply.py:
+both are in research/tools/old/oldcomm now, and this reads and writes the pages themselves).
 Each commentator's segment is written `HEAD: 原文…… — resumo`: the commentator's own words,
 exactly as in our copy (the relevant sentences only, …… for cuts), then the summary.
 usage:
   zh.py --show NN        the draft's bullets of hexagram NN, numbered, with the sources
                          (集解 notes, 王弼's notes, 疏 sentences that quote someone, 釋文)
-  zh.py --put FILE...    insert passages into the drafts. FILE has blocks "@HexNNLk" and lines
+  zh.py --put FILE...    insert passages into the pages. FILE has blocks "@HexNNLk" and lines
                          "KEY<TAB>PASSAGE[<TAB>-PREFIX]": KEY is a name (the first segment
                          headed **NAME** (…): , or a bullet starting **NAME**: , that has no
                          passage yet; NAME#2 = the second), 釋文 for [[Jingdian Shiwen]]: , or
                          a bullet number (n, or n.k for its k-th head). -PREFIX: text removed
                          from the start of the summary (a Chinese quote now redundant).
                          Every passage is checked first; nothing is written if one fails.
-  zh.py --check [NN...]  check every passage of the drafts against the sources; list the
+  zh.py --check [NN...]  check every passage of the pages against the sources; list the
                          segments still without a passage.
 A passage is checked piece by piece (split on ……): the pieces must be found, in order, in
 the hexagram's (in one paragraph, or each piece in some paragraph) 集解 / 周易正義 (full 疏) / 經典釋文 (as oldcomm.py --full
@@ -58,11 +60,28 @@ def verify(n, passage):
     bad = [p for p in pieces if not any(p in q for q in corpus(n))]
     return 'NOTFOUND ' + ' | '.join(bad or ['(order)'])
 
-def blocks(f):
-    parts = re.split(r'^@', open(f).read(), flags=re.M)
-    return parts[0], [(b.partition('\n')[0].strip(), b.partition('\n')[2]) for b in parts[1:]]
-def write(f, pre, bl):
-    open(f, 'w').write(pre + ''.join('@%s\n%s' % (h, b) for h, b in bl))
+CTX = os.path.join(R, '..', 'content', 'yijing', 'context')
+SEC = '## Comentários antigos\n'
+def _pages(n):
+    """the context pages of hexagram N that have the section, in the order judgement, lines, 用九/用六"""
+    out = []
+    for h in ['Hex%02d' % n] + ['Hex%02dL%d' % (n, k) for k in range(1, 7)] + ['Hex%02d_ALL' % n]:
+        p = os.path.join(CTX, h + '+.pt-br.md')
+        if os.path.exists(p) and SEC in open(p).read(): out.append((h, p))
+    return out
+def _span(t):
+    a = t.index(SEC) + len(SEC); e = t.find('\n## ', a)
+    return a, (len(t) if e < 0 else e + 1)
+def blocks(n):
+    """(None, [(page, the bullets of its section)])"""
+    bl = []
+    for h, p in _pages(n):
+        t = open(p).read(); a, e = _span(t); bl.append((h, t[a:e]))
+    return None, bl
+def write(n, pre, bl):
+    for h, b in bl:
+        p = os.path.join(CTX, h + '+.pt-br.md'); t = open(p).read(); a, e = _span(t)
+        if t[a:e] != b: open(p, 'w').write(t[:a] + b + t[e:])
 def heads(line):
     """the segment heads of a bullet line: [(start, end_of_head)]"""
     out = []
@@ -74,8 +93,7 @@ def has_passage(line, end):
     return bool(PASS.match(line, end))
 
 def show(n):
-    f = os.path.join(D, 'Hex%02d.md' % n)
-    _, bl = blocks(f)
+    _, bl = blocks(n)
     out = subprocess.run([sys.executable, TOOL, str(n)], capture_output=True, text=True).stdout
     secs = re.split(r'\n======== ', out)
     labs = [s.partition('\n')[0] for s in secs[1:]]
@@ -146,8 +164,7 @@ def put(files):
     byfile = {}
     for h in todo: byfile.setdefault(int(re.match(r'Hex(\d+)', h).group(1)), []).append(h)
     for n, hs in byfile.items():
-        f = os.path.join(D, 'Hex%02d.md' % n)
-        pre, bl = blocks(f)
+        pre, bl = blocks(n)
         bl = [list(x) for x in bl]
         for blk in bl:
             if blk[0] not in hs: continue
@@ -161,16 +178,15 @@ def put(files):
                     rest = rest[len(pref):].lstrip(' ,;:')
                 lines[i] = lines[i][:e] + p + ' — ' + rest
             blk[1] = '\n'.join(lines)
-        write(f, pre, [tuple(x) for x in bl])
+        write(n, pre, [tuple(x) for x in bl])
     print('written', sum(len(v) for v in todo.values()))
     return 0
 
 def check(ns):
     ok = miss = bad = other = 0
-    for f in sorted(glob.glob(os.path.join(D, 'Hex*.md'))):
-        n = int(re.search(r'Hex(\d+)', f).group(1))
+    for n in range(1, 65):
         if ns and n not in ns: continue
-        for h, b in blocks(f)[1]:
+        for h, b in blocks(n)[1]:
             for l in b.split('\n'):
                 if not l.startswith('* '): continue
                 for s, e in heads(l):

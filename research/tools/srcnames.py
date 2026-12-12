@@ -8,7 +8,7 @@ The person asked (2026-12-12): a Chinese title alone is confusing for a reader w
 
 In Python: `convert(text)` (a whole page, front matter skipped), `convert_line(line)`.
 The generators that write pt-br prose (compuse.py, the generator's blocks: generator/src/charblocks/srcnames.rs has a copy of the table,
-research/oldcomm/apply.py, research/symbols/pages.py, research/tsinghua/*.py) pass their output through it,
+research/symbols/pages.py, research/tsinghua/*.py) pass their output through it,
 so a rebuild keeps the links.
 
 What is left alone: the Chinese text itself. A name is converted only when it stands in the prose: not
@@ -20,7 +20,8 @@ is a gloss and stays. Ambiguous names are not in the list (釋文 is also "the e
 """
 import re, sys
 
-# Chinese title -> page in content/sources (longest names first in the regex)
+# Chinese title -> page in content/sources (longest names first in the regex); the generator has a copy of this table
+# (generator/src/charblocks/srcnames.rs, for the blocks of the character pages): change both together
 NAMES = {
     '說文解字注': 'Duanzhu Shuowen', '段注': 'Duanzhu Shuowen',
     '說文解字': 'Shuowen Jiezi', '說文': 'Shuowen Jiezi',

@@ -1,5 +1,5 @@
 # Periods of the early texts in research/texts, oldest first.
-# One place for the table used by research/tools/ancientuses.py (and charpage.py).
+# One place for the table used by research/tools/ancientuses.py (and the generator: generator/src/charblocks/texts.rs counts @TEXTS@ the same way).
 # Dates are approximate (from the source pages in content/sources, notes/sources.md, and
 # common knowledge: marked "from memory" where not checked). "uncertain: true" marks a
 # dating that is disputed; such texts are shown with a "?" in the candidate lists.
