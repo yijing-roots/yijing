@@ -1,0 +1,13 @@
+---
+title: Hex46 - context
+---
+## The words in their time
+* **南征**
+    * 昭王南征而不復，寡人是問 ([[Zuozhuan]], 僖公 4, 656 BCE): 管仲 to 楚: "king 昭 went on campaign to the south (南征) and did not come back: that is what I ask about".
+* **勿恤**: see [[Hex35L5+]].
+
+## Old commentaries
+* **鄭玄** (via [[Zhouyi Jijie]], 卷9): 升，上也。坤地巽木，木生地中，日長而上，猶聖人在諸侯之中，明德日益高大也，故謂之「升」。 — "to rise": 坤 is the earth, 巽 wood: "the tree is born inside the earth and every day grows upwards", like the sage among the lords, whose bright virtue grows higher every day.
+* [[Jingdian Shiwen]]: 升〈式陵反序卦云上也上音時掌反鄭本作昇馬云髙也震宫四世卦〉 — **鄭玄** writes 昇; **馬融**: 高, "high".
+* **虞翻** (via [[Zhouyi Jijie]], 卷9): 離，南方卦，二之五成離，故「南征吉，志行也」。 — 離 is the trigram of the south: hence the 南征.
+* **王弼** ([[Zhouyi Zhengyi]]): 以柔之南，則麗乎大明也。 — going gently to the south "is clinging to the great light".

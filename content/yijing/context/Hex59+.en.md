@@ -1,0 +1,19 @@
+---
+title: Hex59 - context
+---
+## The words in their time
+* **渙**
+    * 溱與洧，方渙渙兮。士與女，方秉蕑兮 ([[Shijing]], 國風 溱洧): "the rivers 溱 and 洧 flow free, in flood (渙渙); the young men and women carry orchids" (the spring festival).
+    * 將予就之，繼猶判渙 ([[Shijing]], 周頌 訪落): the young king: "I want to follow him (my father), but the way is still scattered (判渙)".
+* **有廟**: see [[Hex45+]].
+
+## In the Mawangdui commentaries
+
+The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) quote this hexagram:
+
+* **衷** ([[Yi zhi yi]], col. 28上; [[Jicheng III]] PDF p.102): the text of the judgement of 渙 is "martial and knows peace".
+* **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] PDF p.110): in the list of the hexagrams of virtue, 渙 is in the place of the 巽 of the received 繫辭下: 渙 is "the rule of virtue".
+
+## Old commentaries
+* [[Jingdian Shiwen]]: 渙〈呼亂反散也序卦云離也離宫五世卦〉 — 渙 is 散, "to disperse"; the [[Xugua]]: 離, "to separate".
+* **虞翻** (via [[Zhouyi Jijie]], 卷12): 乾為王。假，至也。否體觀。艮為宗廟……坎為大川。渙，舟楫象。 — 艮 is the ancestral temple; 坎 is the great river, and 渙 (wood, 巽, over water) is "the image of the boat and the oar".

@@ -1,0 +1,9 @@
+---
+title: Hex19 - context
+---
+## Echoes
+* [[Liji]], 玉藻: 至于八月不雨，君不舉, "if it has not rained by the eighth month, the lord holds no banquet"; compare the 至于八月 of the judgement (see [[Early quotations]]).
+
+## Old commentaries
+* **鄭玄** (via [[Zhouyi Jijie]], 卷5): 臨，大也。陽氣自此浸而長大，陽浸長矣。……人之情盛則奢淫，奢淫則將亡，故戒以凶。臨卦斗建丑而用事，殷之正月也。……臨自周二月用事，訖其七月，至八月而遁卦受之 — "great" (the [[Xugua]] says the same, according to the [[Jingdian Shiwen]]): the yang grows little by little; but "when people's passions are at their height, luxury and excess come, and then ruin": hence the warning. 臨 is the month 丑, the first month of the Shang calendar; it runs from the 2nd to the 7th month of the Zhou, and in the 8th comes 遯: a warning to the Shang in the time of 文王.
+* **八月**: 臨消於遁，六月卦也。於周為八月。遁弒君父，故「至於八月有凶」。荀公以兌為八月，兌於周為十月。言八月，失之甚矣。……何氏云：「從建子陽生至建未為八月。」褚氏云：「自建寅至建酉為八月。」今案：此注云「小人道長，君子道消」，宜據否卦之時，故以臨卦建丑，而至否卦建申為八月也。 — each counts in his own way: **虞翻** (via [[Zhouyi Jijie]], 卷5) thinks it is 遯 (the 6th month, "8th of the Zhou") and criticises **荀爽**, who made 兌 the 8th month; **何氏** (via [[Zhouyi Zhengyi]]) counts from the month 子 to 未; **褚氏** (also in the [[Zhouyi Zhengyi]]), from 寅 to 酉; **孔穎達**, from 臨 (丑) to 否 (申).

@@ -28,7 +28,7 @@ No [[Hex53L2]] (飲食衎衎), onde o texto recebido tem 衎衎 ("contente, à v
     * 傿 (em cima): 亻 (a pessoa) ao lado de 焉 (um pássaro; segundo 黃人二, a forma de 鳶, "o milhafre", que dá o som).
     * 䖵 (embaixo): dois 虫 (o bicho, a serpente).
 * Na nota ([[Shangbo III]], p.208 do PDF), dizem que é um 重文 (caractere repetido) e que o caractere "fica por examinar" (字待考); o manuscrito de seda e o texto recebido têm 衎衎, entendido como "aparência de harmonia e alegria".
-* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode: U+EB0D ([[]]), que parece 侃 sobre dois 虫; a imagem usada no texto é a dele.
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode: U+EB0D ([[]]), que parece 侃 sobre dois 虫; a imagem usada no texto é a dele.
 * O Manuscrito de Mawangdui tem 衎＝.
 * O caractere não existe no Unicode.
 
