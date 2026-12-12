@@ -2309,3 +2309,4 @@ file	line	was	now	reason
 周易正義/04遯.txt	50	，以陽附陰，系於所在，不能遠害，	，以陽附陰，係於所在，不能遠害，	conversion 係 > 系: Hex33L3
 周易正義/04遯.txt	50	辱而危厲也。系於所在，「畜臣妾」	辱而危厲也。係於所在，「畜臣妾」	conversion 係 > 系: Hex33L3
 周易正義/04遯.txt	58	，故能舍之，小人系戀，是以「否」	，故能舍之，小人係戀，是以「否」	conversion 係 > 系: Hex33L4
+說文解字/14.txt	993	尢：異也。从乙又聲。	尤：異也。从乙又聲。	slip: this is the entry of 尤 (異也, 从乙又聲); the real 尢 entry is 尣 (10.txt:1005)
