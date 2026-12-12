@@ -1554,6 +1554,7 @@ article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, artic
 
 /* the structuring words of the Zhouyi (元亨利貞, 吉 凶 悔 吝 厲 无咎; see view/yijing/formula.rs): the Chinese
    emphasis dot (著重號) under each character, faint; the character itself unchanged */
+:root { --four-color: #c9a24e; } /* 元亨利貞: a warm gold, legible on the dark background */
 article.hex .fw {
   -webkit-text-emphasis: filled dot;
   text-emphasis: filled dot;
@@ -1562,6 +1563,36 @@ article.hex .fw {
   -webkit-text-emphasis-color: #857a5e;
   text-emphasis-color: #857a5e;
 }
+/* the four words 元亨利貞 (also 享 / 卿 for 亨 and 𥝢 for 利 in the manuscripts; classes fw-four and
+   fw-yuan / fw-heng / fw-li / fw-zhen): an emphasis of their own, the open circle of the old
+   punctuation (圈點) in gold, while the verdicts keep the faint dot */
+article.hex .fw.fw-four {
+  -webkit-text-emphasis: open circle;
+  text-emphasis: open circle;
+  -webkit-text-emphasis-color: var(--four-color);
+  text-emphasis-color: var(--four-color);
+}
+/* a character drawn as an image (𥝢 of Shanghai) has no text for the circle: it is drawn below it */
+article.hex .fw.fw-four:has(img.inline-img)::after {
+  content: "◦";
+  position: absolute;
+  left: 0; right: 0;
+  bottom: -0.95em;
+  text-align: center;
+  font-size: 0.6em;
+  line-height: 1;
+  color: var(--four-color);
+  pointer-events: none;
+}
+/* the four words in a translation, [[元|primordial]] (class fw-tr, see input/markdown/mapper.rs): circles
+   do not suit Latin letters, so the same gold with a thin dotted underline */
+.fw-tr, a.fw-tr {
+  color: var(--four-color);
+  text-decoration: underline dotted var(--four-color);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+}
+a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decoration-style: solid; }
 
 /* the link from a page X to its extended page X+ ("contexto" on the hexagram and line pages, with "interpretação" for X~ beside it; "aprofundar" elsewhere): quiet words after the text */
 .context-link {

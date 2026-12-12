@@ -45,6 +45,21 @@ pub struct MarkdownMapper<'a>
   file_contents: &'a str,
 
   is_cite: bool,
+  /** inside `[[X|text]]`: what closes it instead of the link's end (`""` or `</span>` for a page without a body) */
+  pothole_close: Option<&'static str>,
+}
+
+/** the class `utfN` of the one character a page shows (its `inline_text`, or the name of its image), so the
+ * link is highlighted with that character, and the structuring words see it (view/yijing/formula.rs) */
+fn shown_char_cls(page: &crate::model::BasePage) -> String
+{
+  let text = page.inline_text.clone().or_else(|| DB::copy_text(page)).unwrap_or_default();
+  let mut cs = text.chars();
+  match (cs.next(), cs.next())
+  {
+    (Some(c), None) => format!(" utf{}", c as u32),
+    _ => String::new(),
+  }
 }
 
 impl<'a> MarkdownMapper<'a>
@@ -63,7 +78,8 @@ impl<'a> MarkdownMapper<'a>
 
       file_contents,
 
-      is_cite: false
+      is_cite: false,
+      pothole_close: None,
     }
   }
 
@@ -129,6 +145,8 @@ impl<'a> MarkdownMapper<'a>
           if !self.wikilink(range.clone(), &dest_url, &title, &id, *has_pothole)
           {
             self.deque.push_back(Event::InlineHtml("<a class=\"broken\">".into()));
+          } else if self.deque.is_empty() {
+            self.advance(); // [[X|text]] to a page without a body puts nothing before the text
           }
         }
 
@@ -136,6 +154,13 @@ impl<'a> MarkdownMapper<'a>
           self.is_cite = true;
           self.deque.push_back(Event::InlineHtml("<cite>".into()));
           self.deque.push_back(event);
+        }
+
+        Event::End(TagEnd::Link) if self.pothole_close.is_some() => {
+          let close = self.pothole_close.take().unwrap_or_default();
+          if close == "</a>" { self.deque.push_back(event); }
+          else if !close.is_empty() { self.deque.push_back(Event::InlineHtml(close.into())); }
+          else { self.advance(); }
         }
 
         Event::End(TagEnd::Link) if self.is_cite => {
@@ -373,24 +398,38 @@ impl<'a> MarkdownMapper<'a>
           return false; // did not handle
         }
         PageOrRef::Page(page) => {
-          let (title, should_include_title) = if has_pothole && title.len() > 0 {
-            (title.clone(), false)
+          let (title, should_include_title): (CowStr, bool) = if let Some(title) = page.title.get(self.transformer.lang) {
+            (title.to_owned().into(), true)
           } else {
-            if let Some(title) = page.title.get(self.transformer.lang) {
-              (title.to_owned().into(), true)
-            } else {
-              error!("{}: invalid wikilink [[{}]]: the page has no version in {}", self.transformer.mk_pos(range), dest_url, self.transformer.lang);
-              return false;
-            }
+            error!("{}: invalid wikilink [[{}]]: the page has no version in {}", self.transformer.mk_pos(range), dest_url, self.transformer.lang);
+            return false;
           };
+
+          if has_pothole
+          {
+            // [[X|text]]: the text, linked to X, with X's title as the tooltip; a link to one of the four words
+            // 元亨利貞 (or a manuscript's form of it) gets their class (view/yijing/formula.rs)
+            let four = crate::view::yijing::formula::four_page(dest_url);
+            let cls = four.as_ref().map(|c| format!(" class=\"{}\"", c)).unwrap_or_default();
+            if page.is_empty
+            {
+              self.pothole_close = Some(if four.is_some() { "</span>" } else { "" });
+              if four.is_some() { self.deque.push_back(Event::InlineHtml(format!("<span{} data-tooltip=\"{}\">", cls, attr(&title)).into())); }
+            } else {
+              let href = absolute_adress_of_page(page, self.transformer.lang);
+              self.pothole_close = Some("</a>");
+              self.deque.push_back(Event::InlineHtml(format!("<a{} href=\"{}\" data-tooltip=\"{}\">", cls, attr(&href), attr(&title)).into()));
+            }
+            return true;
+          }
 
           if page.is_empty
           {
             if let Some(img) = &page.inline_img
             {
-              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img\" data-tooltip=\"{}\">{}</span>", attr(&title), DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img{}\" data-tooltip=\"{}\">{}</span>", shown_char_cls(page), attr(&title), DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
             } else if let Some(text) = &page.inline_text {
-              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt\" data-tooltip=\"{}\">", attr(&title)).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt{}\" data-tooltip=\"{}\">", shown_char_cls(page), attr(&title)).into()));
               self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
               self.deque.push_back(Event::InlineHtml("</span>".into()));
             } else if should_include_title {
@@ -413,10 +452,10 @@ impl<'a> MarkdownMapper<'a>
           if let Some(img) = &page.inline_img
           {
             // a character drawn as an image: same tooltip and colour as the other characters
-            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt zh-img\" data-tooltip=\"{}\" href=\"{}\">{}", attr(&title), dest_url, DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt zh-img{}\" data-tooltip=\"{}\" href=\"{}\">{}", shown_char_cls(page), attr(&title), dest_url, DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
             self.consume_until_tag(TagEnd::Link, true);
           } else if let Some(text) = &page.inline_text {
-            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt\" data-tooltip=\"{}\" href=\"{}\">", attr(&title), dest_url).into()));
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt{}\" data-tooltip=\"{}\" href=\"{}\">", shown_char_cls(page), attr(&title), dest_url).into()));
             self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
             self.consume_until_tag(TagEnd::Link, true);
           } else if should_include_title {
@@ -646,6 +685,46 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
       assert_eq!(mapper.next(), None);
       assert_no_error();
     });
+  }
+
+  /** the html of a markdown text, with pages 元 and 𥝢-sh (both with a body), "page" and "empty" (without one) */
+  fn pothole_html(text: &str) -> String
+  {
+    let mut db = DB::new();
+    for (path, title, inline, empty) in [("chinese/元", "head", None, false), ("chinese/usage/𥝢-sh", "𥝢 for 利", Some("𥝢"), false),
+      ("chinese/貞", "consult", None, true), ("page", "some title", None, false), ("empty", "a term", None, true)]
+    {
+      let mut page = BasePage::default();
+      page.title = crate::model::MultiLang::Single(title.to_owned());
+      page.inline_text = inline.map(|s: &str| s.to_owned());
+      db.add_page(&mut PathBuf::from(path), page, empty);
+    }
+    db.on_populated_pages();
+    let mut transformer = Transformer::new(&db, crate::model::Language::En, text, "test".to_owned(), 0);
+    transformer.transform_markdown(&mut Document::new(), &mut std::collections::HashSet::new(), text).trim().to_owned()
+  }
+
+  /** [[X|text]] shows the text, linked to X; to one of the four words 元亨利貞, with their class */
+  #[test]
+  fn pothole()
+  {
+    assert_eq!(pothole_html("a [[page|other words]] b"), "<p>a <a href=\"/en/page.html\" data-tooltip=\"some title\">other words</a> b</p>");
+    assert_eq!(pothole_html("[[page|*it*]]"), "<p><a href=\"/en/page.html\" data-tooltip=\"some title\"><em>it</em></a></p>");
+    assert_eq!(pothole_html("[[元|primordial]] offering"),
+      "<p><a class=\"fw-four fw-tr fw-yuan\" href=\"/en/chinese/元.html\" data-tooltip=\"head\">primordial</a> offering</p>");
+    assert_eq!(pothole_html("[[𥝢-sh|favourable]]"),
+      "<p><a class=\"fw-four fw-tr fw-li\" href=\"/en/chinese/usage/𥝢-sh.html\" data-tooltip=\"𥝢 for 利\">favourable</a></p>");
+    // a page without a body: no link; the text alone, or in a span for the four words
+    assert_eq!(pothole_html("[[empty|words]] [[貞|test]]"),
+      "<p>words <span class=\"fw-four fw-tr fw-zhen\" data-tooltip=\"consult\">test</span></p>");
+    // the plain forms keep working, and a link after a pothole ends normally
+    assert_eq!(pothole_html("[[page|x]] [[page]] [x](http://a.b)"),
+      "<p><a href=\"/en/page.html\" data-tooltip=\"some title\">x</a> <a href=\"/en/page.html\" title=\"some title\">some title</a> <a href=\"http://a.b\">x</a></p>");
+    assert_eq!(pothole_html("[[元]]"), "<p><a href=\"/en/chinese/%E5%85%83.html\" title=\"head\">head</a></p>");
+    // a page that shows one character: its class utfN (the 𥝢 of Shanghai is seen as 利 by formula.rs)
+    assert_eq!(pothole_html("[[𥝢-sh]]"),
+      "<p><a class=\"zh-elt utf153442\" data-tooltip=\"𥝢 for 利\" href=\"/en/chinese/usage/𥝢-sh.html\">𥝢</a></p>");
+    assert_no_error();
   }
 
   /** the html of a markdown text, with the interpretation pages Hex07~, Hex07L1~, Hex08~ in the db */
