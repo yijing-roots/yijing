@@ -1,5 +1,5 @@
 ---
 title:
-  pt-br: 集韻 (Jíyùn) - Coleção de Rimas
-  en: 集韻 (Jíyùn) - Assembled Rhymes
+  en: "Jiyun (集韻, 1037), Assembled Rhymes"
+  pt-br: "Jiyun (集韻, 1037), Coleção de Rimas"
 ---

@@ -22,7 +22,7 @@ Na ordem das tiras (trigrama de cima; nomes como os editores os leem):
 * Tira 5 (☷): 泰, 謙, 臨, 師, 明夷, 復, 升
 * Tira 6 (☱): 夬, 萃, 咸, 困, 革, 隨, 大過
 * Tira 7 (☲): 大有 (escrito 少又, "pouco ter"), 晉, 旅, 睽, 未濟, 噬嗑, 鼎
-* Tira 8 (☴): 小畜, 觀, 漸, 中孚, 渙, 家人 (escrito com 連, como o 散 do 歸藏 de 王家臺), 益
+* Tira 8 (☴): 小畜, 觀, 漸, 中孚, 渙, 家人 (escrito com 連, como o 散 do [[Guicang]] de 王家臺), 益
 
 Os trigramas acima foram deduzidos por nós dos nomes (os editores dizem que o trigrama da tira é o de cima de cada hexagrama; não lemos os traços nas fotos um por um); os hexagramas da tira 3 são os que têm ☵ em cima e não estão nas outras tiras: o manuscrito não os tem.
 
