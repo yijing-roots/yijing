@@ -1,3 +1,4 @@
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), '..', 'tools')); import srcnames
 import sys,os,re
 sys.path.insert(0,'/home/machina/.claude/jobs/093c431c/tmp/scripts')
 from pages import P
@@ -23,5 +24,5 @@ for o,hs in M.items():
         L.append('É a mesma forma que a dos editores do [[Tsinghua IV]], mas só uma parte do 合文 (dois caracteres num só bloco, com a marca ＝): na tira, a outra parte ('+{'unk-char-guo':'大 ou 少','unk-char-cang':'大','unk-char-yi-2':'亡'}[o]+') está no mesmo bloco. A foto, a nota dos editores e a composição estão em '+', '.join(f'[[{P[h][0]}-tsi]]' for h in hs)+'.')
     else:
         L.append(SAME+' A foto da tira, a nota dos editores e a composição estão em '+', '.join(f'[[{P[h][0]}-tsi]]' for h in hs)+'.')
-    open(f'{C}/{o}.pt-br.md','w').write('\n'.join(L)+'\n')
+    open(f'{C}/{o}.pt-br.md','w').write(srcnames.convert('\n'.join(L)+'\n'))  # 說文 -> [[Shuowen Jiezi]]…
     print(o, hs)

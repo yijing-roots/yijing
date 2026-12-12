@@ -11,6 +11,8 @@ The template is the page with these markers, filled in automatically:
 Data comes from srcmat/.tmp/chars/C.zt and C.cuhk (zt.py / cuhk.py output).
 """
 import sys, os, re, glob, subprocess, collections, yaml
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import srcnames  # a source named only in Chinese (說文, 彖傳…) becomes its [[Latin-name]] link
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 CH = os.path.join(R, 'srcmat/.tmp/chars'); MAN = os.path.join(R, 'research/charmanual')
 HIST = os.path.join(R, 'content/chinese/pict/hist')
@@ -277,10 +279,10 @@ def zhouyi_block(c, maxlist=20):
 
 VPAGE = {'tsi-sf': 'Tsinghua Shifa', 'sw': 'Shuowen Jiezi', 'jd': 'Jingdian Shiwen', 'jj': 'Zhouyi Jijie',
          'ts': 'Tang Stone Classics', 'sn': 'Nan Song Chukeben', 'jk': 'Ruan Yuan Jiaokanji'}
-VMW = {'mw-ezw': '二三子問', 'mw-xc': '繫辭', 'mw-zh': '衷', 'mw-yao': '要', 'mw-mh': '繆和', 'mw-zl': '昭力'}
+VMW = {'mw-ezw': 'Ersanzi wen', 'mw-xc': 'Mawangdui Xici', 'mw-zh': 'Yi zhi yi', 'mw-yao': 'Yao', 'mw-mh': 'Miao He', 'mw-zl': 'Zhao Li'}  # the Mawangdui commentaries
 MAIN = {'re', 'si', 'sg', 'mw', 'sh', 'tsi', 'wj', 'fu', 'xp', 'dh', 'ma'}
 def vsrc(s, e):
-    if s in VMW: n = f'[[Mawangdui Yizhuan]] ({VMW[s]})'
+    if s in VMW: n = f'[[{VMW[s]}]]'
     elif s == 'yin': return e or 'citação'
     else: n = f'[[{VPAGE.get(s, s)}]]'
     return n + (f' ({e})' if e else '')
@@ -303,13 +305,16 @@ def variant_rows():
                     v, e = (m.group(1), m.group(2)) if m else (part.strip(), None)
                     _vrows.append((n, str(ns['re']).strip(), v, vsrc(k, e), ''))
         for v in y.get('variants') or []:
-            _vrows.append((n, str(v['r']), str(v['v']), vsrc(v['s'], v.get('e')), re.sub(r'\[\[Wang Huaping 2020\]\] ', '', str(v.get('p') or ''))))
+            ref = re.sub(r'\[\[Wang Huaping 2020\]\] ', '', str(v.get('p') or ''))
+            # a quotation whose reference already links the book: the reference alone (not "韓詩外傳 卷3, [[Hanshi Waizhuan]] 卷3")
+            lab = '' if v['s'] == 'yin' and ref.startswith('[[') else vsrc(v['s'], v.get('e'))
+            _vrows.append((n, str(v['r']), str(v['v']), lab, ref))
     return _vrows
 
 def _vgroup(rows):
     by = collections.OrderedDict()
     for n, r, v, s, p in rows: by.setdefault((n, r, v), []).append((s, p))
-    return [f'    * [[{n}]]: {r} → {v} — ' + '; '.join(s + (f', {p}' if p else '') for s, p in ss) for (n, r, v), ss in by.items()]
+    return [f'    * [[{n}]]: {r} → {v} — ' + '; '.join(s + (f', {p}' if p and s else p) for s, p in ss) for (n, r, v), ss in by.items()]
 
 def variants_block(c):
     vr = variant_rows()
@@ -385,7 +390,9 @@ def render_lines(c, save=True):
         k = m.group(1)
         b = forms_block(c, save=save, comp=k[-1]) if k.startswith('FORMS:') else forms_block(c, save=save) if k == 'FORMS' else zhouyi_block(c) if k == 'ZHOUYI' else texts_block(c)
         out += [(x, None) for x in b.split('\n')] if b else []   # an empty block takes its line with it
-    return out
+    fm = [i for i, (l, n) in enumerate(out) if l == '---'][:2]
+    body = fm[1] + 1 if len(fm) == 2 and fm[0] == 0 else 0
+    return [(l if i < body else srcnames.convert_line(l), n) for i, (l, n) in enumerate(out)]
 
 def render(c, save=True):
     """the page text for C, from its template (research/tools/pagesync.py compares it with the page)"""

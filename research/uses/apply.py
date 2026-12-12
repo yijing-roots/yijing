@@ -21,6 +21,7 @@ replaces the same lines, keeping @TEXTS@ (the counts line, now per period) at th
 import os, re, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..', 'tools'))
 import ancientuses as u
+import srcnames  # a source named only in Chinese becomes its [[Latin-name]] link
 R = u.R
 ABBR = {'詩': '詩經', '書': '尚書', '左': '春秋左氏傳', '國': '國語', '論': '論語', '孟': '孟子', '墨': '墨子', '莊': '莊子',
         '荀': '荀子', '韓': '韓非子', '管': '管子', '呂': '呂氏春秋', '禮': '禮記', '周禮': '周禮', '儀': '儀禮', '公羊': '春秋公羊傳',
@@ -58,7 +59,7 @@ def find(phrase, book, chap):
     return ok, [h[0] for h in hits]
 
 def render(c, lines):
-    if all(l.startswith('* ') for l in lines): return Q.sub(lambda m: f'{m.group(1)} ([[{u.page(ABBR.get(m.group(2), m.group(2)))}]], {m.group(3).strip()})', '\n'.join(lines))
+    if all(l.startswith('* ') for l in lines): return '\n'.join(srcnames.convert_line(l) for l in Q.sub(lambda m: f'{m.group(1)} ([[{u.page(ABBR.get(m.group(2), m.group(2)))}]], {m.group(3).strip()})', '\n'.join(lines)).split('\n'))
     out = [HEAD]
     for l in lines:
         m = re.match(r'([abcdo]):\s*(.*)', l)
@@ -72,7 +73,7 @@ def render(c, lines):
     def rq(m):
         ph, bk, ch = m.groups(); b = ABBR.get(bk, bk)
         return f'{ph} ([[{u.page(b)}]], {ch.strip()})'
-    return Q.sub(rq, s)
+    return '\n'.join(srcnames.convert_line(l) for l in Q.sub(rq, s).split('\n'))
 
 def check(cs):
     secs = sections(); bad = 0

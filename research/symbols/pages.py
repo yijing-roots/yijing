@@ -272,11 +272,14 @@ S = [
  ['即: chegar ao vaso cheio de comida, "ir até, estar junto". Nos ritos, a comida no vaso era também a oferta aos ancestrais.']),
 ]
 
+import sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools'))
+import srcnames
+
 def write(fn, en, pt, body):
     with open(os.path.join(OUT, fn + '.md'), 'w') as f:
         f.write(f'---\ntitle:\n  en: {en}\n  pt-br: {pt}\n---\n')
     with open(os.path.join(OUT, fn + '.pt-br.md'), 'w') as f:
-        f.write(f'---\ntitle: {pt}\n---\n' + body)  # without front matter the generator skips the file
+        f.write(f'---\ntitle: {pt}\n---\n' + srcnames.convert(body))  # 說文 -> [[Shuowen Jiezi]]…  # without front matter the generator skips the file
 
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from china import CN
