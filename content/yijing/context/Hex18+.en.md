@@ -1,0 +1,22 @@
+---
+title: Hex18 - context
+---
+## The words in their time
+* **蠱**
+    * 疾不可為也，是謂近女室，疾如蠱 ([[Zuozhuan]], 昭公 1, 541 BCE): the physician 和 about the duke of 晉: "the illness has no cure; it comes from getting too close to women: an illness like the 蠱". And he explains: 皿蟲為蠱，穀之飛亦為蠱。在周易，女惑男，風落山，謂之蠱, "the worms in the dish are 蠱; the grain that flies (mouldy) too; in the Zhouyi, the woman who seduces the man, the wind that strips (the leaves of) the mountain, are called 蠱".
+* **甲 … 三日** (the days counted by the cycle)
+    * 惟丙午朏，越三日戊申，太保朝至于洛，卜宅 ([[Shangshu]], 召誥): "on the day 丙午, the new moon; three days later, on 戊申, the Grand Protector arrived at 洛 in the morning and consulted (the shell) about the site". 甲 is the first of the ten days of the cycle.
+
+## Echoes
+* [[Zuozhuan]], 僖公 15 (645 BCE): 其卦遇蠱, in a consultation with another text (千乘三去…); see [[Early quotations]].
+* [[Fayan]], 9: 先甲一日易，後甲一日難, "one day before 甲 is easy, one day after is hard".
+
+## Old commentaries
+* [[Jingdian Shiwen]]: 蠱〈音古事也惑也亂也左傳云於文皿蟲爲蠱又云女惑男風落山謂之蠱……〉 — 蠱 is 事, 惑, 亂, "matter; delusion; disorder"; and it quotes the [[Zuozhuan]] (see above), with 於文皿蟲為蠱, "in writing, 皿 (vessel) and 蟲 (worms) make 蠱".
+* **伏曼容** (via [[Zhouyi Jijie]], 卷5): 蠱，惑亂也。萬事從惑而起，故以蠱為事也。 — "every matter arises from a disorder".
+* **子夏傳** (via [[Zhouyi Jijie]], 卷5): 先甲三日者，辛、壬、癸也。後甲三日者，乙、丙、丁也。 — the three days before 甲 are 辛 壬 癸, the three after are 乙 丙 丁 (of the ten-day cycle).
+* **馬融** (via [[Zhouyi Jijie]], 卷5): 甲在東方，艮在東北，故云「先甲」。巽在東南，故云「後甲」。……甲為十日之首，蠱為造事之端，故舉初而明事始也。言所以三日者，不令而誅謂之暴，故令先後各三日，欲使百姓遍習，行而不犯也。 — 甲 is the east; 艮 (northeast) comes before, 巽 (southeast) after; 甲 is the first of the ten days, as 蠱 is the beginning of matters; three days before and after because "punishing without having warned is tyranny": the people must learn the order.
+* **鄭玄** (and 褚氏, 何氏, 周氏, via [[Zhouyi Zhengyi]]): 其褚氏、何氏、周氏等並同鄭義，以為「甲」者造作新令之日，甲前三日，取改過自新，故用辛也。 — 甲 is the day of issuing a new order; three days before is 辛, which is read 新, "to renew oneself".
+
+## History and customs
+* The Shang gave each ancestor offerings on the day of his name, in a ten-day week ([[Allan 1991]], pp.50-51); 外事以剛日，內事以柔日 ([[Liji]], 曲禮上). Readings of 先甲三日 (子夏易傳, 馬融, 鄭玄, 王引之) in [[Wang Huaping 2020]] (pp.136-137) and in [[History and customs]].
