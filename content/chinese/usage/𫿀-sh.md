@@ -1,6 +1,6 @@
 ---
 title:
   en: 𫿀 for 就 (shanghai manuscript)
-inline_text: 𫿀
+inline_img: "/chinese/pict/𫿀-sh-wbg.svg"
 pinyin: jiù
 ---
