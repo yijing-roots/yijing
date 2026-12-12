@@ -78,7 +78,9 @@ pub fn build_db() -> anyhow::Result<DB>
     let Some(meta) = front_matter::<BasePage>(entry.path(), json) else { continue };
     let mut path = entry.path().strip_prefix(config::content())?.to_path_buf();
     path.set_extension("");
-    let is_empty = parsed.content.trim().is_empty();
+    // the hexagram and line pages (yijing/hex) are written from their front matter: never empty, so that
+    // [[Hex07L3]] is a link (found 2026-12-12: links to the line pages showed only the title)
+    let is_empty = parsed.content.trim().is_empty() && !path.starts_with("yijing/hex");
     db.add_page(&mut path, meta, is_empty);
   }
 
