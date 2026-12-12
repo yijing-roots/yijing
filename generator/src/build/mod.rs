@@ -136,7 +136,7 @@ fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAM
     return Ok(Some((maud::html! { (body) (more) }, "dict")));
   }
 
-  // the page title, unless the page writes its own; an extended page X+ starts with the way back to X
+  // the page title, unless the page writes its own; a companion page X+ / X~ starts with the way back to X
   let back = plus::back(ctx, db, page).into_string();
   let body = if html_body.contains("<h1") { format!("{}{}", back, html_body) } else {
     format!("{}{}{}", back, maud::html! {
@@ -179,6 +179,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
         let Some(page) = db.query_path(path, lang) else { continue };
         let Some(title) = page.title.get(lang) else { continue };
         info!("building {} ({})", shown(path), lang);
+        if li == 0 { if let Some(problem) = plus::check_interpretation(db, page) { crate::warn!("{}: {}", shown(path), problem); } }
         // the title is shown too (h1, tooltips, lists): keep its characters in the stripped font
         ctx.all_chars.extend(title.chars());
 

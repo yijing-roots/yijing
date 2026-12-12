@@ -1563,7 +1563,7 @@ article.hex .fw {
   text-emphasis-color: #857a5e;
 }
 
-/* the link from a page X to its extended page X+ ("contexto" on the hexagram and line pages, "aprofundar" elsewhere): one quiet word after the text */
+/* the link from a page X to its extended page X+ ("contexto" on the hexagram and line pages, with "interpretação" for X~ beside it; "aprofundar" elsewhere): quiet words after the text */
 .context-link {
   text-align: right;
   font-size: var(--text-small);
@@ -1572,7 +1572,7 @@ article.hex .fw {
 .context-link a { color: var(--muted); text-decoration: none; }
 .context-link a:hover, .context-link a:focus-visible { color: var(--color); text-decoration: underline; }
 
-/* on an extended page X+, the way back to X, above the title */
+/* on a companion page X+ / X~, the way back to X, above the title */
 .plus-back {
   font-size: var(--text-small);
   margin: 0 0 0.5rem;

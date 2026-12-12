@@ -214,8 +214,9 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
     @if page.name.is_some() { h2 { ("Zhou Yi") } }
     (msl(ctx, db, &mut docs, &page.zhouyi, "zhouyi"))
 
-    // the context page HexNN+ / HexNNLk+ (the words in their time, the echoes in other texts), when there is one
-    (crate::view::plus::link(ctx, db, base, ctx.t.context_link))
+    // the context page HexNN+ / HexNNLk+ (the words in their time, the echoes in other texts)
+    // and the interpretation page HexNN~ / HexNNLk~ (our readings), when there are
+    (crate::view::plus::hex_links(ctx, db, base))
 
     @if !page.variants.is_empty()
     {

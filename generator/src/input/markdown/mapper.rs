@@ -647,4 +647,38 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
       assert_no_error();
     });
   }
+
+  /** the html of a markdown text, with the interpretation pages Hex07~, Hex07L1~, Hex08~ in the db */
+  fn tilde_html(text: &str) -> String
+  {
+    let mut db = DB::new();
+    for name in ["Hex07~", "Hex07L1~", "Hex08~"]
+    {
+      let mut page = BasePage::default();
+      page.title = crate::model::MultiLang::Single(format!("{} - interpretation", name.trim_end_matches('~')));
+      db.add_page(&mut PathBuf::from(format!("yijing/interpretation/{}", name)), page, false);
+    }
+    db.on_populated_pages();
+    let mut transformer = Transformer::new(&db, crate::model::Language::En, text, "test".to_owned(), 0);
+    transformer.transform_markdown(&mut Document::new(), &mut std::collections::HashSet::new(), text)
+  }
+
+  /** the interpretation pages X~: wikilinks work (several in one paragraph), and the ~ of a page name in prose is
+   * literal (pulldown-cmark does not open or close a subscript with a ~ right after a letter or digit) */
+  #[test]
+  fn tilde_pages()
+  {
+    assert_eq!(tilde_html("[[Hex07~]] e [[Hex07L1~]] e [[Hex08~]]").trim(),
+      "<p><a href=\"/en/yijing/interpretation/Hex07~.html\" title=\"Hex07 - interpretation\">Hex07 - interpretation</a> e \
+<a href=\"/en/yijing/interpretation/Hex07L1~.html\" title=\"Hex07L1 - interpretation\">Hex07L1 - interpretation</a> e \
+<a href=\"/en/yijing/interpretation/Hex08~.html\" title=\"Hex08 - interpretation\">Hex08 - interpretation</a></p>");
+    for prose in ["Hex07~ e Hex08~", "Hex07~, Hex08~ (Hex07L1~/Hex08~).", "Hex07~a e Hex08~b", "shǎo ~ shā"]
+    {
+      assert_eq!(tilde_html(prose).trim(), format!("<p>{}</p>", prose));
+    }
+    // subscript and strikethrough still work where they are meant
+    assert_eq!(tilde_html("a ~b~ c").trim(), "<p>a <sub>b</sub> c</p>");
+    assert_eq!(tilde_html("a ~~b~~ c").trim(), "<p>a <del>b</del> c</p>");
+    assert_no_error();
+  }
 }

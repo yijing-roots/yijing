@@ -67,6 +67,8 @@ pub struct Translations
   pub transl_or: &'static str,
   /** the link from a hexagram or line page to its context page (HexNNLk+) */
   pub context_link: &'static str,
+  /** the link from a hexagram or line page to its interpretation page (HexNNLk~) */
+  pub interpretation_link: &'static str,
   /** the link from any other page X to its extended page X+ */
   pub extended_link: &'static str,
 }
@@ -128,6 +130,7 @@ impl Translations
 
       transl_or: "ou",
       context_link: "contexto",
+      interpretation_link: "interpretação",
       extended_link: "aprofundar",
     }
   }
@@ -187,6 +190,7 @@ impl Translations
 
       transl_or: "or",
       context_link: "context",
+      interpretation_link: "interpretation",
       extended_link: "in depth",
     }
   }
