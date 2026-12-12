@@ -47,7 +47,7 @@ No [[Hex53L4]], onde o texto recebido tem um só caractere, [[桷]] ("o caibro")
     * Na foto (observação nossa): os três traços de cima, à esquerda, estão bem claros; embaixo deles a seda está gasta, e na foto do museu sobra só um traço curvo, que pode ser o resto do 弓. O lado direito parece mais 攴 (um traço curto em cima, um X embaixo) do que 殳; o [[Hou Naifeng 2009]] também diz que o lado direito é 攴.
 * A nota 5 do [[Jicheng III]] \[p.39-40 do PDF] resume as leituras:
     * O grupo que editou a seda pela primeira vez leu o caractere como o mesmo de [[⿰壽戈-mw]] (o 醜 do [[Hex30L6]]); 張政烺 leu outro caractere. 張政烺 diz que o texto de 王弼 não tem esse caractere, e que 直 = 得 e 寇 = 桷 pelo som.
-    * 于豪亮 (1984): o caractere é da família de 㱿, que o 說文 explica como "bater de cima para baixo" (从上擊下).
+    * 于豪亮 (1984): o caractere é da família de 㱿, que o [[Shuowen Jiezi]] explica como "bater de cima para baixo" (从上擊下).
     * 侯乃峰 (2009): lê 彀, porque o resto de traço embaixo, à esquerda, parece o 弓; e porque 彀, como 木 e 桷, está no mesmo grupo de rima (屋部), e a frase rima.
     * 秦倞 (2008): 寇 e 彀 soavam muito parecido; talvez as cópias tivessem cada uma um caractere de empréstimo diferente, e a seda juntou as duas por engano; ou a seda repetiu por engano um caractere de som parecido.
     * O [[Jicheng III]] segue 侯乃峰.

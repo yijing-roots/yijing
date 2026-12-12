@@ -26,11 +26,11 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Reinos Combatentes, período final, c. 300-221 AEC): ![bronze](/chinese/pict/hist/齒-224_2_1-wbg.png) — [[Zi Tools]] 224_2_1.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/齒-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 仰25.25 (24 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/齒-53_2_1-wbg.png) — [[Zi Tools]] 53_2_1.
-    * 《說文》：“齒，口齗骨也。象口齒之形。止聲。𠚒，古文齒字。”
+    * [[Shuowen Jiezi]]: “齒，口齗骨也。象口齒之形。止聲。𠚒，古文齒字。”
 * 欠:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/欠-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 鄴初下.32.8 合32344 歷組 (5 formas no total).
     * Ossos oraculares (grupo 賓, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/欠-537_4_1-wbg.png) — [[Zi Tools]] 537_4_1.
-    * 《說文》：“欠，張口气悟也。象气从人上出之形。”
+    * [[Shuowen Jiezi]]: “欠，張口气悟也。象气从人上出之形。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 34: Está por 噬 ("morder"), pelo som de 欠; os dentes e a mão dão o sentido. Ainda não lemos outros estudos sobre esta forma.

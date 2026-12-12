@@ -66,12 +66,12 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.10 do PDF].
-* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 108 (sobre o [[Hex45L3]]; p.94 do PDF; escrita à mão; nossa leitura): "䦈，王弼本作嗟。《爾雅·釋詁》『嗟、咨，𧨅也』。釋文云『本或作䦈』。字林云皆古嗟字" — o texto de 王弼 tem 嗟 ("ai!"); o 經典釋文 (séc. VII) registra que **outro texto do Yijing também escrevia 䦈**; e o 字林 os dá como formas antigas de 嗟. Ou seja, a forma da seda não é um erro do copista: ela circulava em outras versões. (Antes líamos ⿰馬左 nesta nota; relida em 2026-12-10, o lado esquerdo é 長.)
+* [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 108 (sobre o [[Hex45L3]]; p.94 do PDF; escrita à mão; nossa leitura): "䦈，王弼本作嗟。《爾雅·釋詁》『嗟、咨，𧨅也』。釋文云『本或作䦈』。字林云皆古嗟字" — o texto de 王弼 tem 嗟 ("ai!"); o [[Jingdian Shiwen]] (séc. VII) registra que **outro texto do Yijing também escrevia 䦈**; e o 字林 os dá como formas antigas de 嗟. Ou seja, a forma da seda não é um erro do copista: ela circulava em outras versões. (Antes líamos ⿰馬左 nesta nota; relida em 2026-12-10, o lado esquerdo é 長.)
 * [[Wang Huaping 2020]] p.320: 䦈, "forma antiga de 嗟".
 * [[Hou Naifeng 2009]] (p.369): imprime 足 à esquerda (⿰足左); não comenta a forma. Na seda o alto é 長 (镸), não 足; talvez uma troca de fonte.
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações
-* (張政烺) Forma antiga de 嗟, registrada também pelo 經典釋文 em outro texto do Yijing.
+* (張政烺) Forma antiga de 嗟, registrada também pelo [[Jingdian Shiwen]] em outro texto do Yijing.
 * (Jicheng) Usado por 嗟, pelo som.
 * *(Interpretação nossa)* Se o desenho fala além do som: 長, a pessoa de cabelos longos, sobre 左, a mão que ajuda. Quem se reúne e suspira (萃如嗟如) estende a mão pedindo apoio; ou o suspiro longo (長) de quem não encontra apoio (无攸利).

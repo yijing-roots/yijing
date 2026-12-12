@@ -10,11 +10,11 @@ Em [[Hex13L5]], a adivinhação das tiras de Fuyang diz 卜𣪠囚 ("consultando
 :::
 
 ## Fatos
-* O 釋文 imprime:
+* A transcrição do editor imprime:
 
   ![Han Ziqiang](/chinese/pict/𣪠-fu-han-wbg.png) — [[Fuyang]] \[p.64 do PDF, tira 62]
 
-* O 釋文 imprime a forma 毄 (𣪠 é uma variante dela no Unicode; na impressão, nesta resolução, as duas são iguais). Em [[Unearthing the Changes]] o caractere é 𣪠.
+* A transcrição do editor imprime a forma 毄 (𣪠 é uma variante dela no Unicode; na impressão, nesta resolução, as duas são iguais). Em [[Unearthing the Changes]] o caractere é 𣪠.
 * No desenho: à esquerda uma parte alta com 車 embaixo, à direita 殳 (a mão com um bastão). A foto está apagada.
 * **Composição:** ⿰𨊥殳 (毄)
     * 𨊥 / 軎: 車, a carroça (o eixo com as rodas), com uma marca em cima: "a ponta do eixo".
@@ -23,7 +23,7 @@ Em [[Hex13L5]], a adivinhação das tiras de Fuyang diz 卜𣪠囚 ("consultando
 * As imagens do livro são pequenas: o desenho e a foto só permitem conferir a forma geral (observação nossa, 2026-12-10).
 
 ### Formas antigas
-Imagens do [[Zi Tools]] e do [[Xiaoxuetang]] (nenhum dos dois tem 𣪠; mostramos 毄, que o 釋文 lê aqui).
+Imagens do [[Zi Tools]] e do [[Xiaoxuetang]] (nenhum dos dois tem 𣪠; mostramos 毄, que a transcrição lê aqui).
 * 毄, escrita de Qin (tiras de 睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/毄-87_0_1-wbg.png) — [[Zi Tools]] 87_0_1; ![escrita de Qin](/chinese/pict/hist/毄-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.法132.
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 

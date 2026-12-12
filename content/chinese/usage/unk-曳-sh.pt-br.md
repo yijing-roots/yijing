@@ -14,7 +14,7 @@ No [[Hex64L2]] (曳其輪), onde o texto recebido tem 曳 ("arrastar, puxar"), o
 
   ![Transcrito](/chinese/pict/unk-曳-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.218 do PDF) dizem: "o caractere ainda precisa ser estudado (字待考); pelo manuscrito de seda e pelo texto recebido, pode ser lido como 抴 ou 曳". Citam o 《集韻》 (抴 = "puxar") e o 《左傳》 (僖公二十八年: 使輿曳柴而偽遁, "fez as carroças arrastarem lenha e fingiu fugir").
+* Na nota ([[Shangbo III]], p.218 do PDF) dizem: "o caractere ainda precisa ser estudado (字待考); pelo manuscrito de seda e pelo texto recebido, pode ser lido como 抴 ou 曳". Citam o [[Jiyun]] (抴 = "puxar") e o [[Zuozhuan]] (僖公二十八年: 使輿曳柴而偽遁, "fez as carroças arrastarem lenha e fingiu fugir").
 * **Composição** (incerta; cada estudioso a analisa de um modo):
     * Na forma impressa: 厂 (um rochedo, ou uma linha que cobre) por fora; dentro, algo como 日 sobre 氺 (a água).
     * Segundo 李零: em cima, 兔 (a lebre) com 肉 (a carne), a mesma parte que está em 逸 ("fugir", a lebre que escapa).
@@ -44,7 +44,7 @@ Segundo o [[Shangbo Jishi III]], p.147-148 do livro (p.151-152 do PDF), que reú
 
 * Os editores do [[Shangbo III]]: a forma impressa (veja acima); lida 曳, como o texto recebido, ou 抴, como Mawangdui.
 * 何琳儀 e 程燕 (2004-05-16): o caractere está danificado em cima e embaixo; restauram a parte esquerda como 爿, o que o aproxima da forma "antiga" (古文) de 逸 ("escapar") na pedra de três escritas (三體石經). 曳 e 逸 têm sons próximos (rimas 月 e 質).
-* 何琳儀, 程燕 (2005-04) e 何琳儀, 程燕, 房振三 (2006-01): "逸其輪" seria "曳其淪": o 廣韻 diz "水中曳船曰淪", "puxar o barco pela água chama-se 淪". A linha seria "puxar o barco pela água".
+* 何琳儀, 程燕 (2005-04) e 何琳儀, 程燕, 房振三 (2006-01): "逸其輪" seria "曳其淪": o [[Guangyun]] diz "水中曳船曰淪", "puxar o barco pela água chama-se 淪". A linha seria "puxar o barco pela água".
 * 黃人二 (citado por 侯乃峰, 2009-03, p.486-487): o caractere tem 月 dando o som; lê 曳 ou 抴.
 * 李零 (2006-04): a metade de cima é 兔 (a lebre) com 肉 (月), o elemento de 逸; 逸 e 曳 têm sons próximos.
 * 何琳儀 (2007-11) e 陳劍 (2007-12-29): lêem 逸, cada um com uma transcrição um pouco diferente (氵 ou 月 ao lado da lebre).

@@ -28,12 +28,12 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/亡-1741_3_1-wbg.png) — [[Zi Tools]] 1741_3_1.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/亡-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛甲1.24 (100 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/亡-357_7_1-wbg.png) — [[Zi Tools]] 357_7_1.
-    * 《說文》：“亡，逃也。从入，从𠃊。”
+    * [[Shuowen Jiezi]]: “亡，逃也。从入，从𠃊。”
 * 孟:
     * Bronze (dinastia Zhou): ![bronze](/chinese/pict/hist/孟-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 父乙孟觚 商代晚期 集成7099 (78 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/孟-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 上(2).容.51 (1 forma no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/孟-416_0_0-wbg.png) — [[Zi Tools]] 416_0_0.
-    * 《說文》：“孟，長也。从子，皿聲。𣎼，古文孟。”
+    * [[Shuowen Jiezi]]: “孟，長也。从子，皿聲。𣎼，古文孟。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 3: 亡孟 = 无妄, pelo som. Ainda não lemos outros estudos sobre esta forma.

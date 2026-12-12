@@ -16,11 +16,11 @@ No [[Hex26L6]], onde o texto recebido tem 何天之衢 (何, "carregar", ou "que
 
 * Nota dos editores \[p.172 do PDF]: "字待考，疑兵器": o caractere ainda precisa ser estudado, e talvez seja o nome de uma arma. Eles lembram que Mawangdui tem 瞿, que alguns também explicam como uma arma, e citam o 《書·顧命》: "一人冕，執瞿" ("um homem, de chapéu cerimonial, segura o *qú*"). Ali, 瞿 é uma arma de haste, carregada numa cerimônia da corte.
 * **Composição** (incerta; o caractere não foi identificado):
-    * Em cima: um elemento que os editores e outros veem como 丘 (o monte de duas corcovas) ou 斤 (o machado de cabo curvo); segundo [[Hou Naifeng 2006]] e 徐在國, é o 𦍌 do 說文, "os chifres do carneiro", e o conjunto é 釪 (a pá de duas lâminas).
+    * Em cima: um elemento que os editores e outros veem como 丘 (o monte de duas corcovas) ou 斤 (o machado de cabo curvo); segundo [[Hou Naifeng 2006]] e 徐在國, é o 𦍌 do [[Shuowen Jiezi]], "os chifres do carneiro", e o conjunto é 釪 (a pá de duas lâminas).
     * Embaixo: 木, a árvore ou a madeira (para 侯乃峰, o cabo da pá).
 * [[Unearthing the Changes]] usa o caractere ![Shaughnessy](/chinese/pict/unk-衢-sh-edward-wbg.png), com o mesmo desenho.
 * Nas outras fontes: Mawangdui tem 何天之瞿 ([[Hex26L6]]), e o texto recebido tem 何天之衢.
-* No mesmo verso, Xangai escreve 何 como ⿰力可 (力 + 可). Os editores dizem que é composto de 力 com o som de 可, que aparece também nas tiras de 包山, e que seria 抲, que o 《集韻》 liga a 荷 ("carregar").
+* No mesmo verso, Xangai escreve 何 como ⿰力可 (力 + 可). Os editores dizem que é composto de 力 com o som de 可, que aparece também nas tiras de 包山, e que seria 抲, que o [[Jiyun]] liga a 荷 ("carregar").
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -45,12 +45,12 @@ Lido em 2026-12-08 (por meio de um resumo feito por outro agente; as citações 
     * Lê a forma como "從木，丘聲" (木 com 丘 dando o som), "即'休'之異體": uma variante de 休 ("descanso, proteção"), e o verso seria 何天之休, "receber a proteção (ou a bênção) do céu", como no 《詩·商頌·長發》 ("何天之休"). Segue 高亨, que já lia 衢 como 休.
     * Rejeita 逵 (季旭昇) e 逵 / 釪 (徐在國): "皆有未妥".
 * O [[Shangbo Jishi III]], p.76-77 do livro (p.80-81 do PDF), reúne as leituras publicadas (lido diretamente na página):
-    * Os editores do [[Shangbo III]]: transcrevem ⿱丘木, "字待考，疑兵器", "caractere ainda a estudar; talvez uma arma"; o caractere ⿰力可 seria 抲, que o 集韻 diz equivaler a 荷 / 何.
+    * Os editores do [[Shangbo III]]: transcrevem ⿱丘木, "字待考，疑兵器", "caractere ainda a estudar; talvez uma arma"; o caractere ⿰力可 seria 抲, que o [[Jiyun]] diz equivaler a 荷 / 何.
     * 廖名春 (2004-04-16): se 丘 dá o som, lê-se 衢 ou 瞿; 衢 = "caminho", e 天之衢 = "o caminho do céu"; 何 seria "可", "aprovar, seguir". Também cita a leitura 荷天之道, "carregar o mandato do céu, andar no caminho do céu" (黃沛榮).
     * 季旭昇 (2004-04-19): ou se lê direto 衢; ou primeiro 逵, trocado depois de Qin e Han por 衢, que tem o mesmo sentido e um som próximo.
     * 徐在國 (2004-04-24): o caractere é 𦍌 sobre 木 ("chifres de carneiro"), e se escreve também com 金 e 于, 釪: uma ferramenta agrícola para revolver a terra, mais tarde escrita 鏵 (arado de ferro); está no lugar de 瞿 / 衢 pelo som. **Isto resolve a dúvida anterior: 徐在國 lê 釪, não 逵.**
     * 黃人二 (citado por 侯乃峰, 2009-03, p.230): variante de 休, lida 衢.
-    * 禤健聰 (2006-01): 𦍌, 釪 e 鏵 são o mesmo caractere; o 瞿 de Mawangdui e o 衢 recebido estão no lugar de 㮚 (o 說文: "臿也", a pá de duas lâminas). Uma ferramenta de madeira para revolver a terra.
+    * 禤健聰 (2006-01): 𦍌, 釪 e 鏵 são o mesmo caractere; o 瞿 de Mawangdui e o 衢 recebido estão no lugar de 㮚 (o [[Shuowen Jiezi]]: "臿也", a pá de duas lâminas). Uma ferramenta de madeira para revolver a terra.
     * 李零 (2006-04): 木 com 丘 dando o som; pode estar no lugar de 衢.
     * 侯乃峰 (2006-11): 𦍌 (veja acima). 鄭萬耕 (2007-05): segue 高亨 (衢 seria 休); o antigo 庥 se parece com ⿱丘木 e teria sido confundido.
     * 林志鵬 (2007-10-30): veja acima.

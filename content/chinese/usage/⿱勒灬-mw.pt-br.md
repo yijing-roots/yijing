@@ -31,7 +31,7 @@ No [[Hex43L5]] (莧陸夬夬), onde o texto recebido tem 陸, o Manuscrito de Ma
     * 灬 (火): o fogo.
 * Na nota, o Jicheng cita Zhang Zhenglang ([[Jicheng III]], pp.31-32 do PDF, nota 5): "o texto de 王弼 tem 陸. ⿱勒灬 é de 火 (fogo), com o som de 勒, e não está nos dicionários. O 《淮南子·俶真》 tem 「窮領天地，襲九窾，重九⿱勒灬」, e ali 九⿱勒灬 se refere às nove terras. ⿱勒灬 e 陸 têm som próximo (mesma inicial), e se usam um pelo outro".
 * O Jicheng discorda em parte:
-    * 王念孫 (《讀書雜志》) considera o caractere do 《淮南子》 um erro por 墊, "limite"; então esse exemplo não serve de prova;
+    * 王念孫 (《讀書雜志》) considera o caractere do [[Huainanzi]] um erro por 墊, "limite"; então esse exemplo não serve de prova;
     * na parte de cima à direita, a forma da seda não é bem 力; e 勒 dificilmente tem som próximo de 陸;
     * por isso, sem o 火 de baixo, o resto do caractere talvez não seja 勒, e sim uma forma deturpada do componente fonético de 鞫 e 鞠, que é o desenho original de 梏 ("algemas, cepo"); 鞫 e 梏 têm som próximo de 陸;
     * o texto de Xangai tem [[𦬩-sh]], outra variante de som próximo;

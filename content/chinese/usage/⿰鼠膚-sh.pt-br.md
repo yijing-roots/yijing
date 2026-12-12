@@ -14,7 +14,7 @@ No [[Hex48L4]] (井甃), onde o texto recebido tem 甃, o Manuscrito de Xangai e
 
   ![Transcrito](/chinese/pict/⿰鼠膚-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota, explicam ([[Shangbo III]], p.202 do PDF): "de 鼠, com o som de 膚; se lê 扶" ("apoiar, proteger"), e citam o 《說文》 (扶, 左也, "ajudar") e o 《釋名》 (扶, 傅也, "estar junto, proteger"). 汬⿰鼠膚 seria "o poço é consertado e protegido".
+* Na nota, explicam ([[Shangbo III]], p.202 do PDF): "de 鼠, com o som de 膚; se lê 扶" ("apoiar, proteger"), e citam o [[Shuowen Jiezi]] (扶, 左也, "ajudar") e o [[Shiming]] (扶, 傅也, "estar junto, proteger"). 汬⿰鼠膚 seria "o poço é consertado e protegido".
 * **Composição:** ⿰鼠膚
     * 鼠: o rato, com os dentes em cima e o corpo e a cauda embaixo.
     * 膚: 虍 (a cabeça do tigre, que dá o som) sobre 胃 / 月 (a carne): "a pele"; dá o som (fū).
@@ -39,7 +39,7 @@ Segundo o [[Shangbo Jishi III]], p.124 do livro (p.128 do PDF), sobre o [[Hex48L
 
 * Os editores: de 鼠, com o som de 膚; entre parênteses, 甃 (o texto recebido: "revestir o poço de tijolos"), lido 扶, "ajudar, proteger": o poço consertado e protegido. Mawangdui tem 椒 (na nossa transcrição, [[𣐹-mw]], a forma da seda, que o [[Jicheng III]] identifica com 椒).
 * 劉大鈞 (2004-06): Mawangdui seria 俶, que se troca com o 甃 recebido.
-* 孟蓬生 (2005-03-31; 2006-08; 2009-05): os dois lados, 鼠 e 膚, dão o som; lido 抒 ("tirar a água, esvaziar"; o 說文: 抒 = 挹, "tirar com concha"): o poço foi limpo.
+* 孟蓬生 (2005-03-31; 2006-08; 2009-05): os dois lados, 鼠 e 膚, dão o som; lido 抒 ("tirar a água, esvaziar"; o [[Shuowen Jiezi]]: 抒 = 挹, "tirar com concha"): o poço foi limpo.
 * 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.128): lido 疏, "limpar"; 疏 e 甃 têm os dois o sentido de "arrumar".
 * 李零 (2006-04): tem 膚; talvez corresponda ao 渫 ("limpar o poço") do [[Hex48L3]].
 * 何琳儀 (2007-11): o sentido fica por examinar.

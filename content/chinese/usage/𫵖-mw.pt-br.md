@@ -27,7 +27,7 @@ No [[Hex07L3]] e no [[Hex07L5]], onde o texto recebido tem 輿尸, o Manuscrito 
 * **Composição:** ⿸尸示
     * 尸: a pessoa sentada, vista de lado (também o representante do morto no sacrifício).
     * 示: o altar, a pedra das oferendas.
-* A nota 〔二〕 de [[Jicheng III]] cita 張政烺: "层 (= 𫵖): o texto de 王弼 tem 尸. O 《說文》 diz: 『尸，陳也』 (尸 = expor, dispor). 层 é formado por 尸 e 示, e deve ser uma variante de 尸. O 鄂君啟節 (credencial de bronze de Chu, séc. IV a.C.) escreve 『夏层之月』 (o mês 夏尸) e também escreve o caractere assim."
+* A nota 〔二〕 de [[Jicheng III]] cita 張政烺: "层 (= 𫵖): o texto de 王弼 tem 尸. O [[Shuowen Jiezi]] diz: 『尸，陳也』 (尸 = expor, dispor). 层 é formado por 尸 e 示, e deve ser uma variante de 尸. O 鄂君啟節 (credencial de bronze de Chu, séc. IV a.C.) escreve 『夏层之月』 (o mês 夏尸) e também escreve o caractere assim."
 * No Manuscrito de Xangai o caractere correspondente é outro, com 歹 (osso, morte) e 示 (), e 輿 é escrito com 止 () — ver [[Hex07L3]].
 * [[Edward - Classic of Changes]] também transcreve 层:
 
@@ -43,9 +43,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma pessoa sentada de joelhos dobrados: ![ossos oraculares](/chinese/pict/hist/尸-521_6_3-wbg.png) — [[Zi Tools]] 521_6_3.
     * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/尸-1197_5_2-wbg.png) — [[Zi Tools]] 1197_5_2.
 * Segundo o [[CUHK Lexis]]:
-    * Nos ossos e nos bronzes, 尸 desenha uma pessoa sentada; o sentido original é "sentar" ("寢不尸", "ao dormir, não se senta assim", no 《論語》). Há três opiniões sobre a postura: sentado no alto, num banco (李孝定); sentado no chão de joelhos dobrados (沈培); de cócoras (徐中舒). O [[CUHK Lexis]] prefere as duas primeiras.
+    * Nos ossos e nos bronzes, 尸 desenha uma pessoa sentada; o sentido original é "sentar" ("寢不尸", "ao dormir, não se senta assim", no [[Lunyu]]). Há três opiniões sobre a postura: sentado no alto, num banco (李孝定); sentado no chão de joelhos dobrados (沈培); de cócoras (徐中舒). O [[CUHK Lexis]] prefere as duas primeiras.
     * Nos sacrifícios, um vivo, o 尸, tomava o lugar do morto e recebia as oferendas e a comida. Como só o 尸 se sentava assim durante o rito, a postura deu nome à função. Os textos falam em "坐尸" e "立尸" (o 尸 sentado ou de pé, conforme a dinastia).
-    * 尸 também designava a tabuleta do morto: "載尸以行", "levar o 尸 no carro e partir", no 《史記》.
+    * 尸 também designava a tabuleta do morto: "載尸以行", "levar o 尸 no carro e partir", no [[Shiji]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.9 do PDF].

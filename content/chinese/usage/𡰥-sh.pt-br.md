@@ -14,7 +14,7 @@ No [[Hex55L4]] (遇其夷主), onde o texto recebido e o Manuscrito de Mawangdui
 
   ![Transcrito](/chinese/pict/𡰥-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.210 do PDF): 𡰥 é o mesmo que 夷; o 《集韻》 diz que 夷 ("plano; os povos do leste") "também se escreve 𡰥 ou 尼".
+* Na nota ([[Shangbo III]], p.210 do PDF): 𡰥 é o mesmo que 夷; o [[Jiyun]] diz que 夷 ("plano; os povos do leste") "também se escreve 𡰥 ou 尼".
 * **Composição:** ⿸尸二
     * 尸: uma pessoa sentada ou agachada, vista de lado (para muitos, o 夷, "o povo do leste", que se senta de cócoras).
     * 二: dois traços (embaixo da pessoa: talvez a esteira, ou só uma marca).

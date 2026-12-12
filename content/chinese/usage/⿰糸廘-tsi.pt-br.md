@@ -27,13 +27,13 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/鹿-1398_3_2-wbg.png) — [[Zi Tools]] 1398_3_2.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/鹿-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.179 (12 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/鹿-292_7_0-wbg.png) — [[Zi Tools]] 292_7_0.
-    * 《說文》：“鹿，獸也。象頭角四足之形。鳥、鹿足相似，从匕。”
+    * [[Shuowen Jiezi]]: “鹿，獸也。象頭角四足之形。鳥、鹿足相似，从匕。”
 * 解:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/解-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 陳97 (1 forma no total).
     * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/解-502_0_1-wbg.png) — [[Zi Tools]] 502_0_1.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/解-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.144 (28 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/解-126_5_0-wbg.png) — [[Zi Tools]] 126_5_0.
-    * 《說文》：“解，判也。从刀判牛角。一曰解廌，獸也。”
+    * [[Shuowen Jiezi]]: “解，判也。从刀判牛角。一曰解廌，獸也。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 16: 鹿 (ou 廌) dá o som; está por 解. Ainda não lemos outros estudos sobre esta forma.

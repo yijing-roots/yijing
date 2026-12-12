@@ -19,7 +19,7 @@ Uma das duas formas do nome do trigrama 震 ([[Hex51]]) no [[Tsinghua Shifa]] (o
     * 日: o sol, embaixo.
     * Na foto: as duas mãos dos lados, 辰 no meio e um 日 embaixo, como na impressão.
 * Não existe no Unicode; o nome ⿱䢅日 é só uma descrição da forma impressa.
-* O 《說文》 (seção 䢅): “䢅：早昧爽也。从𦥑从辰。辰，時也。辰亦聲。” ("䢅: o raiar do dia, quando ainda está escuro"; do nosso texto do 說文).
+* O [[Shuowen Jiezi]] (seção 䢅): “䢅：早昧爽也。从𦥑从辰。辰，時也。辰亦聲。” ("䢅: o raiar do dia, quando ainda está escuro"; do nosso texto do [[Shuowen Jiezi]]).
 * O texto da seção 24 ([[Tsinghua IV]], p.123 do PDF, na leitura dos editores): “奚故謂之震？司雷，是故謂之震” ("por que se chama 震? Rege o trovão: por isso se chama 震"); no mesmo quadro, o leste é “木也，青色” (a madeira, o verde). Os editores (nota, p.124 do PDF): os quatro trigramas dos lados regem 雷, 樹, 收, 藏 (trovão, árvores, colheita, guardar), parecido com "a primavera gera, o verão cresce, o outono colhe, o inverno guarda".
 * O [[Wang Huaping 2020]] (p.357) registra as duas formas (來 e esta), ambas lidas 震 pelos editores.
 * Os outros textos: veja o [[Hex51]] (Mawangdui tem 辰).
@@ -34,7 +34,7 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Escrita de Qin (睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/晨-202_4_0-wbg.png) — [[Zi Tools]] 202_4_0.
 * 震:
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/震-xxt-jg1-wbg.png) — [[Xiaoxuetang]], 拾4.9 合17361.
-    * 《說文》：“震，劈歷振物者。从雨，辰聲。” (citado do [[Xiaoxuetang]])
+    * [[Shuowen Jiezi]]: “震，劈歷振物者。从雨，辰聲。” (citado do [[Xiaoxuetang]])
 * O [[CUHK Lexis]] estava fora do ar quando esta página foi feita (2026-12-10).
 
 ### Na literatura

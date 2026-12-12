@@ -14,7 +14,7 @@ No [[Hex27L4]] (虎視眈眈), o Manuscrito de Xangai escreve 眈 ("olhar fixo")
 
   ![Transcrito](/chinese/pict/⿰𦎫⿱虫虫-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na mesma nota, os editores leem 見 como 視 ("olhar"), e lembram que o par seguinte (逐逐 no texto recebido) aparece como 攸攸 no 《子夏傳》, como 悠悠 em 荀爽 e como 跾 em 劉表 ("longe"); o manuscrito, com 攸＝, concorda com o 《子夏傳》.
+* Na mesma nota, os editores leem 見 como 視 ("olhar"), e lembram que o par seguinte (逐逐 no texto recebido) aparece como 攸攸 no [[Zixia Zhuan]], como 悠悠 em 荀爽 e como 跾 em 劉表 ("longe"); o manuscrito, com 攸＝, concorda com o [[Zixia Zhuan]].
 * O caractere não existe no Unicode; ⿰𦎫⿱虫虫 descreve a forma impressa. A nota da tira conta "41 caracteres, com dois sinais de repetição".
 * **Composição** (da forma impressa): ⿰𦎫⿱虫虫
     * 𦎫 (⿱亯羊): o carneiro (羊) oferecido no templo (亯); dá o som (veja [[𦎫-sh]]).

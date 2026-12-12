@@ -10,7 +10,7 @@ Em [[Hex28L2]], a adivinhação das tiras de Fuyang termina em 有罪而𠨧徙 
 :::
 
 ## Fatos
-* O 釋文 imprime:
+* A transcrição do editor imprime:
 
   ![Han Ziqiang](/chinese/pict/𠨧-fu-han-wbg.png) — [[Fuyang]] \[p.72 do PDF, tira 143]
 

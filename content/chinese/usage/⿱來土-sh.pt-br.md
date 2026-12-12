@@ -37,7 +37,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
-    * Nas linhas do [[Hex39]], lê 來 como 徠 ("vir"), 反 como 辯 e 連 como 戾 ("raiva"), citando 范麗梅 e o 楚辭 (懷沙: "懲連改忿").
+    * Nas linhas do [[Hex39]], lê 來 como 徠 ("vir"), 反 como 辯 e 連 como 戾 ("raiva"), citando 范麗梅 e o [[Chuci]] (懷沙: "懲連改忿").
 
 Segundo o [[Shangbo Jishi III]], p.103-104 do livro (p.107-108 do PDF), sobre o [[Hex39]]:
 

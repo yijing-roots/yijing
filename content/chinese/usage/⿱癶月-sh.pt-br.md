@@ -34,7 +34,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 Segundo o [[Shangbo Jishi III]], p.86-88 do livro (p.90-92 do PDF):
 
 * Os editores: o caractere "precisa de estudo"; pela forma, há três candidatos: 臀 (as nádegas, a coxa), 股 (a coxa) e 腨 (a barriga da perna); o mais próximo é 腨. Mawangdui tem um caractere com 足 (o pé), o texto recebido 腓 ("barriga da perna") no [[Hex31L2]] e 股 ("coxa") no [[Hex31L3]].
-* 廖名春 (2004-04-16): variante de 腓, com outra parte dando o som (uma forma abreviada que o 說文 dá, junto com 𢏚, como 古文 de 弼); caracteres com 弗 e com 非 se trocam. No [[Hex31L3]], segue 俞樾: o 股 recebido seria um erro; a frase é como 艮其腓，不拯其隨 do [[Hex52L2]].
+* 廖名春 (2004-04-16): variante de 腓, com outra parte dando o som (uma forma abreviada que o [[Shuowen Jiezi]] dá, junto com 𢏚, como 古文 de 弼); caracteres com 弗 e com 非 se trocam. No [[Hex31L3]], segue 俞樾: o 股 recebido seria um erro; a frase é como 艮其腓，不拯其隨 do [[Hex52L2]].
 * 季旭昇 (2004-05-16): 肉 com 發 dando o som; talvez variante de 腓, ou ao menos empréstimo; 發 e 非 têm sons ligados.
 * 陳斯鵬 (2005-04-25): 肉 com 𢏚 dando o som; 𢏚 (弓 e 攴) seria a forma original de 發; variante de 腓.
 * 徐寶貴 (2005-03): 肉 com a forma original de 發; variante de 腓.

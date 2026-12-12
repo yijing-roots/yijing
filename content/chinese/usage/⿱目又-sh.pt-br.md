@@ -31,10 +31,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC), sem 彳, **目 sobre 又**: ![tiras de Chu](/chinese/pict/hist/㝵-182_10_0-wbg.png) — [[Zi Tools]] 182_10_0.
     * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/㝵-183_0_1-wbg.png) — [[Zi Tools]] 183_0_1. O [[Zi Tools]] classifica estas formas sob 㝵 e tem a mesma forma em 包山, 望山, 新蔡 e 九店: **era a forma comum de 得 em Chu**, igual à desta tira.
 * Segundo o [[CUHK Lexis]]:
-    * 得 é 貝 (a concha, o dinheiro) com 又 (a mão), às vezes com 彳: achar dinheiro no caminho; "obter riqueza", depois "obter". **Nos textos mais tardios, o 貝 se deforma em 目 ou 日**; no selo, em 見. Cita vários usos nas tiras de 郭店 e 上博 ("不貴難得之貨", "não dar valor aos bens difíceis de obter", 老子).
+    * 得 é 貝 (a concha, o dinheiro) com 又 (a mão), às vezes com 彳: achar dinheiro no caminho; "obter riqueza", depois "obter". **Nos textos mais tardios, o 貝 se deforma em 目 ou 日**; no selo, em 見. Cita vários usos nas tiras de 郭店 e 上博 ("不貴難得之貨", "não dar valor aos bens difíceis de obter", [[Laozi]]).
 
 ### Na literatura
-Segundo o [[Shangbo Jishi III]], p.58 do livro (p.62 do PDF), sobre o [[Hex17L3]] (隨有求得): os editores leem 得 ("obter"). 劉大鈞 (2004-05): este caractere é o 古文 de 得 (o mesmo que o 說文 registra como forma antiga). 廖名春 (2004-04-16) lê a frase 隨，求有得: "seguindo, o que se busca se obtém". Nas outras linhas (Hex16L4, Hex25L3, Hex40L2, Hex48, Hex56L2) ninguém discute a forma.
+Segundo o [[Shangbo Jishi III]], p.58 do livro (p.62 do PDF), sobre o [[Hex17L3]] (隨有求得): os editores leem 得 ("obter"). 劉大鈞 (2004-05): este caractere é o 古文 de 得 (o mesmo que o [[Shuowen Jiezi]] registra como forma antiga). 廖名春 (2004-04-16) lê a frase 隨，求有得: "seguindo, o que se busca se obtém". Nas outras linhas (Hex16L4, Hex25L3, Hex40L2, Hex48, Hex56L2) ninguém discute a forma.
 
 ## Interpretações
 * (Editores) É uma forma de 得, "obter".

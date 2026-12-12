@@ -52,7 +52,7 @@ Segundo o [[Shangbo Jishi III]], p.40-42 do livro (p.44-46 do PDF):
 
 * Os editores: lido 海; "有孚海缶" = ter confiança e sinceridade como o mar e o jarro, que recebem quem vem, perto de todos sem preferência. Mawangdui tem, no fim da linha, 冬來或池，吉.
 * 李學勤 (2004-01): erro por 滿 ("cheio"); 盈 e 滿 têm o mesmo sentido e se trocam nos livros antigos.
-* 廖名春 (2004-04-16): o 玉篇 diz 「海，大也」; 海 tem o sentido de "grande, rico", próximo de 盈.
+* 廖名春 (2004-04-16): o [[Yupian]] diz 「海，大也」; 海 tem o sentido de "grande, rico", próximo de 盈.
 * 何琳儀 e 程燕 (2004-05-16; 2005-04): talvez 水 com 企 dando o som; lido 盈. 陳劍 (2005-12): o mesmo.
 * 楊澤生 (2004-05-29): transcreve 氵 com 歺 (歹); talvez uma variante de 渴 ("seco"). 渴缶 = o jarro sem água; e o 池 de Mawangdui no fim da linha resolveria esse "jarro seco", por isso "吉".
 * 黃錫全 (2004-06-22; 2006-01): a direita tem 旻; transcreve 𣸎, forma abreviada de 瀴, lido 罌缶, um jarro de boca pequena e barriga grande. Lê 孚 como 浮, "flutuar": um jarro que flutua.

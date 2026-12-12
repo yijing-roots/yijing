@@ -14,7 +14,7 @@ No [[Hex26L6]] (何天之衢), o Manuscrito de Xangai escreve 何 ("que?"; ou "c
 
   ![Transcrito](/chinese/pict/⿰力可-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota, explicam: "com 力, e 可 dando o som; aparece também nas tiras de 包山; provavelmente é 抲". O 《集韻》 diz que 抲 se usa por 荷 ("carregar nas costas") e por 何 ([[Shangbo III]], p.172 do PDF).
+* Na nota, explicam: "com 力, e 可 dando o som; aparece também nas tiras de 包山; provavelmente é 抲". O [[Jiyun]] diz que 抲 se usa por 荷 ("carregar nas costas") e por 何 ([[Shangbo III]], p.172 do PDF).
 * Na foto, o componente da esquerda tem a forma do 力 de Chu, que lembra um arado; à primeira vista parece 彳 ou 亻.
 * **Composição:** ⿰力可
     * 力: o arado de pau (o 耒), a força do braço que puxa.
@@ -35,7 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 力: a ferramenta de lavrar, uma vara de ponta, desenvolvida a partir do pau de cavar; o traço curto é o apoio para o pé (segue 裘錫圭). Lavrar exige força: daí "força". Dela vem o arado 耜, de lâmina larga.
 
 ### Na literatura
-Segundo o [[Shangbo Jishi III]], p.76 do livro (p.80 do PDF): os editores leem 何 (e o caractere talvez seja 抲, que o 集韻 usa por 荷 e 何). 廖名春 (2004-04-16): 何 se leria 可, "aprovar, seguir": seguir o caminho do céu. Ele cita também 黃沛榮: 何天之衢 = 荷天之道, "carregar nos ombros o mandato do céu".
+Segundo o [[Shangbo Jishi III]], p.76 do livro (p.80 do PDF): os editores leem 何 (e o caractere talvez seja 抲, que o [[Jiyun]] usa por 荷 e 何). 廖名春 (2004-04-16): 何 se leria 可, "aprovar, seguir": seguir o caminho do céu. Ele cita também 黃沛榮: 何天之衢 = 荷天之道, "carregar nos ombros o mandato do céu".
 
 ## Interpretações
 * (黃沛榮, citado por 廖名春) 荷, "carregar nos ombros".

@@ -10,7 +10,7 @@ No [[Hex59L1]] (用拯馬壯，吉, no texto recebido), onde o texto recebido te
 :::
 
 ## Fatos
-* Os editores do [[Shangbo III]] não imprimem a forma: escrevem direto a leitura, 拯 (扌 ao lado de 丞), e citam o 類篇, onde o 說文 e o 易 escrevem 抍 (抍馬壯，吉), "ou 承, 撜, 拯, 丞".
+* Os editores do [[Shangbo III]] não imprimem a forma: escrevem direto a leitura, 拯 (扌 ao lado de 丞), e citam o 類篇, onde o [[Shuowen Jiezi]] e o 易 escrevem 抍 (抍馬壯，吉), "ou 承, 撜, 拯, 丞".
 * **Na foto** (nossa observação, 2026-12-08): à esquerda, uma forma curva com pontos, como o 升 das tiras de Chu (郭店); à direita, 攵 (攴). Não há 扌 nem 丞. A nossa transcrição tinha 拯, seguindo os editores; mudado para ⿰升攵 em 2026-12-08, como transcrevem 徐在國, 陳斯鵬 e outros (veja "Na literatura"). O nome da página descreve a foto; a imagem do caractere no texto é composta por nós com a fonte do site.
 * **Composição:** ⿰升攵
     * 升: a concha de cabo comprido (斗) com um ponto, o grão ou o vinho que transborda: "a medida pequena; levantar, oferecer"; dá o som (shēng, perto de 拯 zhěng e 撜 chéng).
@@ -44,7 +44,7 @@ Segundo o [[Shangbo Jishi III]], p.142 do livro (p.146 do PDF), sobre o [[Hex59L
 
 * Os editores: 拯 (veja acima); 藏 se lê 壯 ("forte"); Mawangdui não tem esse caractere; 悔亡 está também em Mawangdui, não no texto recebido.
 * 徐在國 (2004-04-24): de 攴, com 升 dando o som; transcreve 抍, variante de 撜; 抍 e 拯 tinham o mesmo som.
-* 陳斯鵬 (2005-04-25; 2007-12, p.75): de 升 e 攵; transcreve ⿰升攵, que o 說文 escreve 抍; Mawangdui tem 撜, como a variante do 說文. Na linha, o sentido deve ser "oferecer" (como 升 e 登 nos textos antigos): "o cavalo oferecido é forte; bom".
+* 陳斯鵬 (2005-04-25; 2007-12, p.75): de 升 e 攵; transcreve ⿰升攵, que o [[Shuowen Jiezi]] escreve 抍; Mawangdui tem 撜, como a variante do [[Shuowen Jiezi]]. Na linha, o sentido deve ser "oferecer" (como 升 e 登 nos textos antigos): "o cavalo oferecido é forte; bom".
 * 李零 (2006-04): é 敕, que na verdade é 整; o 正 de 整 foi acrescentado depois para dar o som; 撜 e 拯 são empréstimos.
 * 李守奎, 曲冰 e 孫偉龍 (2007-12, p.823, 833): transcrevem com 升 e 攵.
 * 謝向榮 (2009-12-07): transcreve com 升, 攴 e 止; variante de 抍; 拯 devia ser 抍, "levantar, erguer" (承上); o julgamento fala do rei que vai ao templo dos antepassados (王假有廟), e no sacrifício convém oferecer um cavalo forte.

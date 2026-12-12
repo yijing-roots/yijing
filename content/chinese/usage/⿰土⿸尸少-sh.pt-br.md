@@ -16,7 +16,7 @@ onde o texto recebido e o Manuscrito de Mawangdui têm 沙 (areia).
 
   ![Transcrito](/chinese/pict/⿰土⿸尸少-sh-transcr-wbg.png) — [[Shangbo III]] \[p.142 do PDF]
 
-  e comentam: 「《說文》所無，从土、从尾，少聲，讀爲『沙』」, "não está no 說文; tem 土 (terra) e 尾 (o rabo), com 少 dando o som; lê-se 沙". Ou seja, **os próprios editores analisam a parte de cima como 尾**, embora a forma impressa mostre só 尸 sobre 少 (o 少 ocupa o lugar dos pelos do 尾). Uma versão anterior desta página dizia, por engano, que eles escreviam 尸 (conferido na nota, 2026-12-08). Nos 《包山楚簡》 (outros textos de bambu do reino de Chu), ⿸尸少 é usado por 沙, como em 長⿸尸少 = 長沙 (o nome do lugar, 包山楚簡 59, 61).
+  e comentam: 「《說文》所無，从土、从尾，少聲，讀爲『沙』」, "não está no [[Shuowen Jiezi]]; tem 土 (terra) e 尾 (o rabo), com 少 dando o som; lê-se 沙". Ou seja, **os próprios editores analisam a parte de cima como 尾**, embora a forma impressa mostre só 尸 sobre 少 (o 少 ocupa o lugar dos pelos do 尾). Uma versão anterior desta página dizia, por engano, que eles escreviam 尸 (conferido na nota, 2026-12-08). Nos 《包山楚簡》 (outros textos de bambu do reino de Chu), ⿸尸少 é usado por 沙, como em 長⿸尸少 = 長沙 (o nome do lugar, 包山楚簡 59, 61).
 * **Composição:** ⿰土⿸尸少 na forma impressa; pela nota dos editores, 土 + 尾 + 少.
     * 土: a terra, um monte de terra sobre o chão.
     * 尾: o rabo.
@@ -29,7 +29,7 @@ onde o texto recebido e o Manuscrito de Mawangdui têm 沙 (areia).
   ![biroco](/chinese/pict/⿰土⿸尸少-sh-biroco-wbg.png) — biroco \[p.5 do PDF]
 
 * 沙 hoje é 氵 (água) + 少. Aqui, no lugar da água, aparece 土 (terra). O componente 少 (pouco, pequeno) é o mesmo, e é ele que dá o som (shǎo ~ shā).
-* O 《周易正義》 de 孔穎達 explica o 沙 da linha: 「沙是水傍之地，去水漸近」 — "a areia é o terreno ao lado da água, já próximo dela".
+* O [[Zhouyi Zhengyi]] de 孔穎達 explica o 沙 da linha: 「沙是水傍之地，去水漸近」 — "a areia é o terreno ao lado da água, já próximo dela".
 
 * (Observação nossa sobre a foto, 2026-12-07) Na foto da tira, vê-se 土 embaixo à esquerda, um traço longo e curvo que desce da parte de cima (o 尸) e, à direita, quatro ou cinco traços curtos paralelos. Esses traços paralelos lembram os pelos (毛) do 尾 de Chu (veja o 尾 de 曾侯乙 acima) mais do que o 少 de Chu (小 com um traço inclinado). A foto é pequena demais para decidir; por isso a nossa transcrição continua com a forma dos editores, ⿰土⿸尸少.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA6A ([[]]). A imagem usada no texto é a dele.
@@ -62,8 +62,8 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Mantém a leitura 沙, mas analisa a forma como 土 (o sentido) com 尾 acrescentado para dar o som, uma variante do tipo de 徙 (segue 李家浩, sobre as tiras de 九店). Isso apoia a observação do [[CUHK Lexis]] de que o "尸" impresso pelos editores é o 尾 de Chu.
 * O [[Shangbo Jishi III]], p.27 do livro (p.31 do PDF), reúne as leituras:
     * 黃錫全 (2004-04-29; 2006-01): o 需于沙 da linha pode ser entendido como "agachar-se escondido na areia da margem" (ele lê o nome do hexagrama como 俛, "agachar-se"; veja [[⿹勹子-sh]]).
-    * 黃人二 (2005-08, citado por 侯乃峰 2009-03, p.54), 林志鵬 (2007-10-30) e 何琳儀 (2007-11): a parte da direita, 尾 com 少, é a forma "antiga" (古文) de 徙 ("mudar de lugar") no 說文. 林志鵬: 土 com 少 seria uma variante de 沙, e o 尾 um som acrescentado. 何琳儀: a forma do 說文 tem a parte de baixo à direita um pouco deformada; na verdade tem 少 dando o som.
-    * Os organizadores do [[Shangbo Jishi III]]: aceitam que é o 古文 de 徙 do 說文, mas lembram que nem esta forma nem a do 說文 são o caractere original de 徙; aqui ela é usada pelo som (lida 沙).
+    * 黃人二 (2005-08, citado por 侯乃峰 2009-03, p.54), 林志鵬 (2007-10-30) e 何琳儀 (2007-11): a parte da direita, 尾 com 少, é a forma "antiga" (古文) de 徙 ("mudar de lugar") no [[Shuowen Jiezi]]. 林志鵬: 土 com 少 seria uma variante de 沙, e o 尾 um som acrescentado. 何琳儀: a forma do [[Shuowen Jiezi]] tem a parte de baixo à direita um pouco deformada; na verdade tem 少 dando o som.
+    * Os organizadores do [[Shangbo Jishi III]]: aceitam que é o 古文 de 徙 do [[Shuowen Jiezi]], mas lembram que nem esta forma nem a do [[Shuowen Jiezi]] são o caractere original de 徙; aqui ela é usada pelo som (lida 沙).
 
 Segundo o [[Shangbo Duben III]] (陳惠玲, p.8):
 

@@ -44,7 +44,7 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 * As formas de 隹 estão na página [[隹-sh]].
 
 ### Na literatura
-* [[Ding Sixin 2011]] (p.300-301, lido na imagem da página): Xangai tem 佳 (a leitura dos editores), que "vem de 雝 abreviado" (從雝省); "唯 e 佳 se leem os dois 甕" (「唯」、「佳」均讀作「甕」). Ele cita 于豪亮 (《帛書〈周易〉》, 《文物》 1984-3, p.18), que lia 唯 como 維 ("amarrar", pelo 廣雅) e 敝句 como 敝笱 ("a nassa rasgada"), e recusa essa leitura (望文生義, "tira o sentido da letra").
+* [[Ding Sixin 2011]] (p.300-301, lido na imagem da página): Xangai tem 佳 (a leitura dos editores), que "vem de 雝 abreviado" (從雝省); "唯 e 佳 se leem os dois 甕" (「唯」、「佳」均讀作「甕」). Ele cita 于豪亮 (《帛書〈周易〉》, 《文物》 1984-3, p.18), que lia 唯 como 維 ("amarrar", pelo [[Guangya]]) e 敝句 como 敝笱 ("a nassa rasgada"), e recusa essa leitura (望文生義, "tira o sentido da letra").
 * [[Wang Huaping 2020]] (p.338, lido na imagem da página): escreve a linha com (甕)[唯], isto é, corrige 甕 para 唯. Os dois manuscritos não têm 甕; ele segue 何琳儀 (2007) e 李零 (2013), para quem o 甕 do texto recebido é um erro por 唯 (今本「甕」是「唯」字之訛).
 * [[Li Xueqin 2006]] (p.288): o contrário; o 隹 de Xangai e o 唯 da seda "devem ser erros vindos de um caractere danificado", e só o texto recebido combina com o sentido do hexagrama (veja [[隹-sh]]).
 * O [[Jingdian Shiwen]] não conhece outra palavra neste lugar, só outras formas do jarro: para 鄭玄, "um vaso que guarda água" (停水器也); o [[Shuowen Jiezi]] escreve 罋, "o jarro de tirar água" (汲缾也). Na edição que temos, a forma de 鄭玄 é impressa 甕, igual ao texto; eruditos Qing (盧, 惠, citados por [[Hou Naifeng 2009]], p.408 do PDF) pensavam que o texto tinha ali 雍, que 鄭玄 lia 甕.

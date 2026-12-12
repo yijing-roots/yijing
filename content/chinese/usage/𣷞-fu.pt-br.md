@@ -10,7 +10,7 @@ Em [[Hex38L3]] (見輿曳其牛), o texto recebido escreve 曳 ("puxar, arrastar
 :::
 
 ## Fatos
-* O 釋文 imprime:
+* A transcrição do editor imprime:
 
   ![Han Ziqiang](/chinese/pict/𣷞-fu-han-wbg.png) — [[Fuyang]] \[p.76 do PDF, tira 178]
 
@@ -30,7 +30,7 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura
-* [[Unearthing the Changes]] escreve 𣷞, como o 釋文.
+* [[Unearthing the Changes]] escreve 𣷞, como a transcrição.
 
 ## Interpretações
 * (leitura comum) Por 曳, pelo som (yè).

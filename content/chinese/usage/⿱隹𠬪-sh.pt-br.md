@@ -33,7 +33,7 @@ O mesmo caractere aparece no [[Hex40L2]] (田獲三狐, no texto recebido) e no 
 
   ![Transcrito](/chinese/pict/⿱隹𠬪-sh-transcr-wbg.png) — [[Shangbo III]] \[p.33 do PDF]
 
-* Na nota, explicam: é o primeiro caractere da tira 17; "de 隹 e de 𠬪, é o caractere 隻, a forma original de 獲; aparece nos ossos oraculares", com exemplos do 《京都大學人文科學研究所藏甲骨文字》 e do 《殷虛書契》, onde a forma "parece duas mãos agarrando um pássaro" (象雙手捕獲鳥之形). O 《說文》 explica 隻 como "um pássaro; com a mão (又) segurando um pássaro (隹)" ([[Shangbo III]], p.163-164 do PDF).
+* Na nota, explicam: é o primeiro caractere da tira 17; "de 隹 e de 𠬪, é o caractere 隻, a forma original de 獲; aparece nos ossos oraculares", com exemplos do 《京都大學人文科學研究所藏甲骨文字》 e do 《殷虛書契》, onde a forma "parece duas mãos agarrando um pássaro" (象雙手捕獲鳥之形). O [[Shuowen Jiezi]] explica 隻 como "um pássaro; com a mão (又) segurando um pássaro (隹)" ([[Shangbo III]], p.163-164 do PDF).
 * **Composição:** ⿱隹𠬪
     * 隹: o pássaro de cauda curta.
     * 𠬪 (⿱爫又): duas mãos, uma de cima (爫) e outra de baixo (又).

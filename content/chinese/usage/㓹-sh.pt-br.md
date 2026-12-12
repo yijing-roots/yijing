@@ -14,7 +14,7 @@ No [[Hex52L3]] (艮其限，列其夤), onde o texto recebido tem 列 ("cortar, 
 
   ![Transcrito](/chinese/pict/㓹-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.206 do PDF), remetem à nota da tira 45, onde a mesma forma aparece, com 水 embaixo, no [[Hex48L5]] (ver [[⿱㓹水-sh]]); lá a explicam como uma variante de 㓹, a forma 籀文 de 銳 ("ponta"), também com o som de 列. Citam o 《說文》: "列, separar, desmembrar".
+* Na nota ([[Shangbo III]], p.206 do PDF), remetem à nota da tira 45, onde a mesma forma aparece, com 水 embaixo, no [[Hex48L5]] (ver [[⿱㓹水-sh]]); lá a explicam como uma variante de 㓹, a forma 籀文 de 銳 ("ponta"), também com o som de 列. Citam o [[Shuowen Jiezi]]: "列, separar, desmembrar".
 * A forma impressa tem uma moldura fechada (囗) no lugar do 厂 de 㓹; chamamos a página de 㓹 só pela explicação dos editores.
 * O caractere seguinte, [[⿲彳⿱幺月亍-sh]] (a nossa transcrição tinha 衛 até 2026-12-08), os editores leem como 胤 ("descendência"), por 夤 do texto recebido; e 𥖣[[同-sh]]心 como 厲痛心.
 * **Composição** (da forma impressa): uma moldura (囗, ou 匸, o canto fechado) com dois 火 (o fogo) dentro, e 刂 (刀, a faca) ao lado
@@ -35,7 +35,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.130-131 do livro (p.134-135 do PDF), sobre o [[Hex52L3]] (列其夤):
 
-* Os editores: lido 列 como no texto recebido; o 說文: 列 é "partir, dividir"; Mawangdui tem 戾.
+* Os editores: lido 列 como no texto recebido; o [[Shuowen Jiezi]]: 列 é "partir, dividir"; Mawangdui tem 戾.
 * 李零 (2006-04): escrito como a parte de cima do 洌 da tira 45; 列 é o mesmo que 裂 ("rasgar").
 * 何琳儀 (2007-11): o primeiro caractere da tira 49 é o 籀文 de 銳; as tiras Han têm 厲; 列 e 厲 têm a mesma rima.
 * Os organizadores: remetem à nota da tira 45 (veja [[⿱㓹水-sh]], onde estão as leituras da forma).

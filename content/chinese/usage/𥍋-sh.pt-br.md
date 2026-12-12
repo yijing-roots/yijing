@@ -14,7 +14,7 @@ No [[Hex17L6]] (乃從維之), onde o texto recebido tem 維 ("amarrar, corda"),
 
   ![Transcrito](/chinese/pict/𥍋-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.165 do PDF) dão uma forma variante e o leem como 纗, que o 《說文》 (糸部) explica como "a corda principal da rede" (維綱中繩), ou como 維.
+* Na nota ([[Shangbo III]], p.165 do PDF) dão uma forma variante e o leem como 纗, que o [[Shuowen Jiezi]] (糸部) explica como "a corda principal da rede" (維綱中繩), ou como 維.
 * O Manuscrito de Mawangdui tem outro caractere aqui (veja [[⿱萑冏-mw]]); o texto recebido, 維.
 * **Composição:** ⿰目巂
     * 目: o olho.
@@ -38,11 +38,11 @@ Segundo o [[Shangbo Jishi III]], p.60-62 do livro (p.64-66 do PDF):
 * Os editores: 𥍋 é o mesmo que 眭, lido 纗 ("amarrar") ou 維; Mawangdui tem uma forma de 巂, o texto recebido 維. 王 seria o rei 文王, e 西山 o monte 岐山, onde ele governava.
 * 李學勤 (2004-01): o 維 do texto recebido seria um 纗 que perdeu uma parte.
 * 劉大鈞 (2004-05): a forma de Mawangdui é variante de 巂, que se troca com 纗; 纗 pode ser empréstimo por 維.
-* 廖名春 (2004-04-16): 𥍋 se leria como um caractere que o 說文 explica como "ter dois corações" (deslealdade): o rei 紂 prendeu 文王 e depois o soltou, mas 文王 passou a ter outro coração.
+* 廖名春 (2004-04-16): 𥍋 se leria como um caractere que o [[Shuowen Jiezi]] explica como "ter dois corações" (deslealdade): o rei 紂 prendeu 文王 e depois o soltou, mas 文王 passou a ter outro coração.
 * 鄭玉姍 (2005-04-15) e 陳惠玲 ([[Shangbo Duben III]], 2005-10): 攜, "levar consigo, conduzir": prender quem não se submete, e, quando se submete, levá-lo ao lado.
 * 孟蓬生 (2006-08; 2009-05): 解, "soltar": primeiro amarrar os prisioneiros, depois soltá-los quando se submetem.
 * 鄭萬耕 (2007-05): "paz": a quem obedece, acalmá-lo.
-* 侯乃峰 (2009-03): o 說文 diz que 纗 se lê como 維; os sons são ligados.
+* 侯乃峰 (2009-03): o [[Shuowen Jiezi]] diz que 纗 se lê como 維; os sons são ligados.
 * 季旭昇 (2005-10): 王 não é necessariamente 文王, e 西山 não é necessariamente o 岐山.
 * Os organizadores (按): 纗 é "amarrar", 維 também; podem ser sinônimos que se trocam.
 * [[Li Xueqin 2006]] (p.286, lido na imagem da página): imprime o caractere das tiras como uma forma com 巂 à direita (o lado esquerdo é pequeno demais na impressão para ler com segurança; a nossa leitura da foto está acima); a seda escreveu a metade de cima de 巂 como 萑, e o 維 do texto recebido 「估計是纗字的殘脫」, "deve ser o que restou de 纗".

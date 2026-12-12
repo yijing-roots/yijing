@@ -30,7 +30,7 @@ No julgamento do [[Hex41]] (二簋可用享), onde o texto recebido tem 簋, o v
 * O [[Shuowen Jiezi]]: "巧：技也。从工丂聲" ("巧: a habilidade; de 工, com o som de 丂"); "簋：黍稷方器也" ("簋: o vaso quadrado para o milhete").
 * Na foto (observação nossa): 工 e 丂 estão juntos, com o traço de cima comum, como no 巧 das tiras de Qin (veja abaixo).
 * A seda usa 巧 quatro vezes, sempre por outra palavra de som parecido: por 簋 aqui e no [[Hex29L4]] (樽酒簋貳, seda 𢍜酒巧訹), e por 考 no [[Hex10L6]] (視履考祥, seda 視禮巧⿱羽羊) e no [[Hex18L1]] (有子考, seda 有子巧).
-* As outras fontes: Xangai e Fuyang não têm esta frase; o manuscrito de [[Dunhuang]] P.2532 tem 二簋可用享, como o texto recebido. O 經典釋文 registra 軌 na edição de 蜀才 (lista de variantes do [[Hex41]], segundo [[Wang Huaping 2020]] p.290).
+* As outras fontes: Xangai e Fuyang não têm esta frase; o manuscrito de [[Dunhuang]] P.2532 tem 二簋可用享, como o texto recebido. O [[Jingdian Shiwen]] registra 軌 na edição de 蜀才 (lista de variantes do [[Hex41]], segundo [[Wang Huaping 2020]] p.290).
 
 ### Formas antigas
 Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]; o [[CUHK Lexis]] não foi consultado (fora do ar).
@@ -59,10 +59,10 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]; o [[CUHK Lexis]] não foi consulta
 * [[Zhang Zhenglang]], 《六十四卦》校勘記 (notas sobre o [[Hex41]]; p.72 do livro; escrita à mão): comenta o caractere antes de 之用 e o 芳 de 可用芳 (lido 享), mas não o 巧.
 * [[Liao Mingchun Mawangdui]] escreve 二巧可用芳 \[p.3 do PDF].
 * [[Ding Sixin 2011]], p.239: 巧 se lê 簋; os dois têm sons próximos (rima 幽; consoantes 見 e 溪, vizinhas). Cita 宋翔鳳: 簋 e 軌 têm o mesmo som, e uma forma antiga de 簋, 匭, tem 軌; o 蜀才 que escreveu 軌 entendeu mal a palavra.
-* [[Hou Naifeng 2009]], pp.339-340 (o seu 案): o 巧 da seda (溪紐幽部) tem som próximo de 簋 (見紐幽部), e por isso se trocam. Cita também 李富孫: o [[Shuowen Jiezi]] dá formas antigas de 簋, uma delas (匭) com 軌; segundo 鄭玄, o texto antigo do 儀禮 escreve sempre 軌 por 簋, e o do 周禮, 几 (que 段玉裁 corrige para 九).
+* [[Hou Naifeng 2009]], pp.339-340 (o seu 案): o 巧 da seda (溪紐幽部) tem som próximo de 簋 (見紐幽部), e por isso se trocam. Cita também 李富孫: o [[Shuowen Jiezi]] dá formas antigas de 簋, uma delas (匭) com 軌; segundo 鄭玄, o texto antigo do [[Yili]] escreve sempre 軌 por 簋, e o do [[Zhouli]], 几 (que 段玉裁 corrige para 九).
 * [[Zhao Jianwei 2000]], p.86: não comenta este caractere; lê o 二簋可用享 como o rito de oferenda a que responde a linha seguinte (祀事).
 
 ## Interpretações
 * ([[Jicheng III]], [[Ding Sixin 2011]], [[Hou Naifeng 2009]]) 巧 está por 簋, pelo som: "dois vasos de grãos bastam para a oferenda".
-* (蜀才, segundo o 經典釋文) 軌, outra escrita do mesmo som.
+* (蜀才, segundo o [[Jingdian Shiwen]]) 軌, outra escrita do mesmo som.
 * *(Interpretação nossa, a verificar)* Nos quatro lugares da seda, 巧 é usado só pelo som, como diz o [[Shuowen Jiezi]] de 丂: o copista escrevia com 巧 uma família de palavras de som "kǎo / guǐ" (簋, 考). O desenho de 巧 (o instrumento, a habilidade) não parece fazer parte do sentido aqui.

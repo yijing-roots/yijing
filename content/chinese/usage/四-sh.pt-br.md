@@ -41,16 +41,16 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * Segundo o [[Shangbo Jishi III]], p.31-32 do livro (p.35-36 do PDF):
-    * Os editores: Mawangdui e o texto recebido têm 百 no lugar de 四. 邑 é a aldeia; segundo o 周禮 (地官, 小司徒), "nove famílias fazem um poço (井), quatro poços fazem uma aldeia (邑)", ou, segundo o 國語 (齊語), "trinta famílias fazem uma aldeia". Por essas contas, 百 parece errado: o 四 da tira e o 百 se parecem, e Mawangdui e o texto recebido podem ter errado.
+    * Os editores: Mawangdui e o texto recebido têm 百 no lugar de 四. 邑 é a aldeia; segundo o [[Zhouli]] (地官, 小司徒), "nove famílias fazem um poço (井), quatro poços fazem uma aldeia (邑)", ou, segundo o [[Guoyu]] (齊語), "trinta famílias fazem uma aldeia". Por essas contas, 百 parece errado: o 四 da tira e o 百 se parecem, e Mawangdui e o texto recebido podem ter errado.
     * 李學勤 (2004-01): 四 é um erro por 百.
     * 廖名春 (2004-04-16): 四 é um erro de forma por 百; 邑人 = "a gente do país", e a aldeia tem trezentas famílias.
-    * 季旭昇 (2006-11): uma aldeia pequena pode ter só dez famílias; 三四戶 = 3 × 4 = doze famílias, e isso faz mais sentido para quem foge depois de perder o litígio. Cita o 左傳 (襄公 11), onde "女樂二八" quer dizer dezesseis musicistas.
+    * 季旭昇 (2006-11): uma aldeia pequena pode ter só dez famílias; 三四戶 = 3 × 4 = doze famílias, e isso faz mais sentido para quem foge depois de perder o litígio. Cita o [[Zuozhuan]] (襄公 11), onde "女樂二八" quer dizer dezesseis musicistas.
     * [[Lin Zhipeng 2007]] (2007-10-30): segue 三百戶 (veja abaixo).
     * 侯乃峰 (2009-03, p.65): 三四戶 (doze famílias) e 三百戶 podem coexistir.
     * 丁四新 (2011-04, p.15): 亡眚 ("sem desgraça") se lê junto com o que vem antes, como no 震 (六三, 震行无眚).
     * Os organizadores: na ordem 2-3, 3-4, 4-5, dois números vizinhos querem dizer "uns poucos", não uma multiplicação. Preferem ler 四 como erro por 百, com 林志鵬.
 * [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
-    * Segue o texto recebido e Mawangdui (三百戶, "trezentas famílias") contra a leitura 四 dos editores, citando o 論語 (公冶長: "十室之邑", "uma cidade de dez casas") e o 穀梁傳 (莊公九年).
+    * Segue o texto recebido e Mawangdui (三百戶, "trezentas famílias") contra a leitura 四 dos editores, citando o [[Lunyu]] (公冶長: "十室之邑", "uma cidade de dez casas") e o [[Guliang Zhuan]] (莊公九年).
 * [[Li Xueqin 2006]] (p.287, lido na imagem da página): 三四戶 「好像是疑似之辭」, "parece uma expressão de dúvida (três ou quatro)"; mas, olhando bem, o 四 não é escrito com quatro traços empilhados, e sim como 四: 「實係百字形誤」, "é na verdade um erro de forma por 百".
 
 ## Interpretações

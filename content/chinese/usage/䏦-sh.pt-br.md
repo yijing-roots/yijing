@@ -38,9 +38,9 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.89 do livro (p.93 do PDF):
 
-* Os editores: 䏦 é, no 集韻, "gordo, gordura"; ou se lê 舌 ("a língua"), como no texto recebido.
-* 劉寶俊 (2015-03): 䏦 é, no chinês de Chu, a mesma palavra que o 集韻 explica como "gordo"; ou se lê 舌.
+* Os editores: 䏦 é, no [[Jiyun]], "gordo, gordura"; ou se lê 舌 ("a língua"), como no texto recebido.
+* 劉寶俊 (2015-03): 䏦 é, no chinês de Chu, a mesma palavra que o [[Jiyun]] explica como "gordo"; ou se lê 舌.
 
 ## Interpretações
-* (Editores) 舌, "a língua", como no texto recebido; ou a palavra do 集韻, "gordo, gordura".
+* (Editores) 舌, "a língua", como no texto recebido; ou a palavra do [[Jiyun]], "gordo, gordura".
 * *(Interpretação nossa)* O 肉 acrescentado diz que o 舌 é uma parte do corpo, como em [[⿰肉父-mw]] (o 輔 de Mawangdui, com 肉) na mesma linha: os copistas marcam as partes do rosto com a carne. A linha sobe pelo rosto: o maxilar, a bochecha, a língua.

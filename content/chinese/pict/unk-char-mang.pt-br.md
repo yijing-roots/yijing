@@ -13,17 +13,17 @@ Correção (2026-12-10, com a foto da tira e a nota dos editores): a forma não 
 
 ## significado moderno
 > 㤶，㤶懞 ： 惛也。
-> <cite>《[[集韻]]•江韻》</cite>
+> <cite>《[[Jiyun]]•江韻》</cite>
 
 "㤶，㤶懞" significa confuso
 
 > 㤶，愧戆 ： 愚也。
-> <cite>《[[集韻]]•絳韻》</cite>
+> <cite>《[[Jiyun]]•絳韻》</cite>
 
 "㤶，愧戆" significa tolo
 
 > 「㤶，懞」：惛也，即昏亂憂悶也。
-> <cite> 《[[集韻]]．平聲．江韻》</cite>
+> <cite> 《[[Jiyun]]．平聲．江韻》</cite>
 
 "㤶，懞" significa confuso/esquecido, desorientado ou deprimido.
 

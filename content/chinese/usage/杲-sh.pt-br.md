@@ -33,12 +33,12 @@ Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
     * Tiras de Chu (包山, túmulo de c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/杲-545_6_0-wbg.png) — [[Zi Tools]] 545_6_0.
 * 冥:
     * Ossos oraculares (grupo 賓組, reinado de 武丁, c. 1250-1190 AEC): ![ossos oraculares](/chinese/pict/hist/冥-428_4_1-wbg.png) — [[Zi Tools]] 428_4_1.
-* Segundo o [[CUHK Lexis]], 杲 é "o sol sobre a árvore", "claro, o sol que nasce" (o 說文: 「明也。從日在木上」); é o contrário de 杳, "o sol debaixo da árvore", "escuro". 冥 é "escuro" (o 說文: 「幽也」).
+* Segundo o [[CUHK Lexis]], 杲 é "o sol sobre a árvore", "claro, o sol que nasce" (o [[Shuowen Jiezi]]: 「明也。從日在木上」); é o contrário de 杳, "o sol debaixo da árvore", "escuro". 冥 é "escuro" (o [[Shuowen Jiezi]]: 「幽也」).
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], pp.56-57 do livro (pp.60-61 do PDF):
 
-* Os editores: talvez 杲. Mawangdui e o texto recebido têm 冥, e então o sol deveria estar debaixo da árvore, como em 杳 ("escuro"; o 說文: 「杳，冥也，从日在木下」). Por isso, 冥 talvez se leia 明 ("claro"). Leem a linha assim: no fim da alegria, a festa passa da medida e a sabedoria se escurece, e daí vem o mal; mas, se houver mudança, não há culpa.
+* Os editores: talvez 杲. Mawangdui e o texto recebido têm 冥, e então o sol deveria estar debaixo da árvore, como em 杳 ("escuro"; o [[Shuowen Jiezi]]: 「杳，冥也，从日在木下」). Por isso, 冥 talvez se leia 明 ("claro"). Leem a linha assim: no fim da alegria, a festa passa da medida e a sabedoria se escurece, e daí vem o mal; mas, se houver mudança, não há culpa.
 * 陳偉 (2004-04-19): é outra forma de 某, lido 晦 ("escuro"), de sentido igual a 冥.
 * 徐在國 (2004-04-24): o disco meio preto é o caractere 冥; a forma tem 木 e 冥 dando o som: 榠, lido 冥.
 * 廖名春 (2004-05-08): abreviação deformada de 冥. 成 se lê 誠: livrar-se da arrogância e corrigir-se com sinceridade.

@@ -19,7 +19,7 @@ O nome do trigrama 坎 ([[Hex29]]) no [[Tsinghua Shifa]] (o 《筮法》 das tir
     * 衣: uma veste, com a gola em cima e as abas embaixo.
     * Na foto: os dois 火 em cima, claros, e 衣 embaixo.
 * Em Unicode é 𬡤 (U+2C864); a fonte do site não o tem.
-* O 說明 dos editores ([[Tsinghua IV]], p.87 do PDF): “「坎」皆作「勞」”. A nota da seção 21 (p.119 do PDF): a forma é o caractere 勞, frequente nos ossos oraculares e nos bronzes; o 說卦 (cap. 5) diz que 坎 é “勞卦也” ("o trigrama da fadiga"); os editores dizem que o 歸藏 de 王家臺 (`wj`) tem esta mesma forma e o 輯本 (o 歸藏 de 馬國翰, `ma`) tem 犖. (A nossa `wj`, tirada do [[Unearthing the Changes]], tem 劳: não conferido.)
+* O 說明 dos editores ([[Tsinghua IV]], p.87 do PDF): “「坎」皆作「勞」”. A nota da seção 21 (p.119 do PDF): a forma é o caractere 勞, frequente nos ossos oraculares e nos bronzes; o [[Shuogua]] (cap. 5) diz que 坎 é “勞卦也” ("o trigrama da fadiga"); os editores dizem que o [[Guicang]] de 王家臺 (`wj`) tem esta mesma forma e o 輯本 (o [[Guicang]] de 馬國翰, `ma`) tem 犖. (A nossa `wj`, tirada do [[Unearthing the Changes]], tem 劳: não conferido.)
 * Mawangdui, no comentário 衷, também tem 勞 (veja o [[Hex29]]).
 
 ### Formas antigas
@@ -31,11 +31,11 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Primavera e Outono, fim): ![bronze](/chinese/pict/hist/勞-1910_2_0-wbg.png) — [[Zi Tools]] 1910_2_0.
     * Escrita de Chu (tiras de 郭店, c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/勞-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.尊.24.
     * Escrita de Qin (tiras de 睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/勞-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.為12.
-    * 《說文》：“勞，劇也。从力，熒省。熒火燒冂，用力者勞。” (citado do [[Xiaoxuetang]])
+    * [[Shuowen Jiezi]]: “勞，劇也。从力，熒省。熒火燒冂，用力者勞。” (citado do [[Xiaoxuetang]])
 * O [[CUHK Lexis]] estava fora do ar quando esta página foi feita (2026-12-10).
 
 ### Na literatura
-* [[Tsinghua IV]], 說明 e nota da seção 21: 勞 = 坎, como no 說卦.
+* [[Tsinghua IV]], 說明 e nota da seção 21: 勞 = 坎, como no [[Shuogua]].
 
 ## Interpretações
-* Os fogos sobre a veste: o 說文 explica 勞 como o esforço de quem apaga o fogo de uma casa. No 筮法, 坎 fica no sul e é o fogo (nota da seção 24: “勞（坎）卦屬火在南方，而離卦屬水在北方”, ao contrário do 說卦). O desenho, com o fogo, combina com esse lugar. (interpretação nossa)
+* Os fogos sobre a veste: o [[Shuowen Jiezi]] explica 勞 como o esforço de quem apaga o fogo de uma casa. No 筮法, 坎 fica no sul e é o fogo (nota da seção 24: “勞（坎）卦屬火在南方，而離卦屬水在北方”, ao contrário do [[Shuogua]]). O desenho, com o fogo, combina com esse lugar. (interpretação nossa)

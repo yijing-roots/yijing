@@ -34,13 +34,13 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Primaveras e Outonos, período final, c. 570-476 AEC): ![bronze](/chinese/pict/hist/少-84_1_0-wbg.png) — [[Zi Tools]] 84_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/少-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.3 (92 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/少-21_6_1-wbg.png) — [[Zi Tools]] 21_6_1.
-    * 《說文》：“少，不多也。从小，丿聲。”
+    * [[Shuowen Jiezi]]: “少，不多也。从小，丿聲。”
 * 竹:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/竹-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 乙4508 合22067 午組 (12 formas no total).
     * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/竹-503_2_0-wbg.png) — [[Zi Tools]] 503_2_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/竹-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.150 (4 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/竹-129_2_0-wbg.png) — [[Zi Tools]] 129_2_0.
-    * 《說文》：“竹，冬生艸也。象形。下垂者，箁箬也。”
+    * [[Shuowen Jiezi]]: “竹，冬生艸也。象形。下垂者，箁箬也。”
 
 ### Na literatura
 * [[Tsinghua IV]]: 小管 = 小畜, pelo som. Ainda não lemos outros estudos sobre esta forma.

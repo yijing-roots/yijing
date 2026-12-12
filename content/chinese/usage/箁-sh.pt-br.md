@@ -16,9 +16,9 @@ No julgamento do [[Hex08]] (原筮), onde o texto recebido tem 筮 ("consultar o
 
 * **Composição:** ⿱⺮咅
     * ⺮ (竹): o bambu (duas hastes com folhas), aqui os talos usados na adivinhação.
-    * 咅: 口 (a boca) com uma forma em cima (立 / 否); no 說文, 咅 é "cuspir, recusar". Aqui pode dar o som, ou ser uma deformação da parte de baixo de 簭 (巫 / 筮).
+    * 咅: 口 (a boca) com uma forma em cima (立 / 否); no [[Shuowen Jiezi]], 咅 é "cuspir, recusar". Aqui pode dar o som, ou ser uma deformação da parte de baixo de 簭 (巫 / 筮).
 * Na foto: em cima, o bambu (⺮) está claro; embaixo há traços horizontais empilhados e, na base, um traço curvo (talvez o 口; não se vê bem).
-* Segundo os editores, 箁 é o mesmo que 筮: o 《古文四聲韻》 cita o 《裴光遠集綴》, onde 筮 é escrito 箁; o 周禮 escreve 簭 (簭人, "o encarregado dos talos").
+* Segundo os editores, 箁 é o mesmo que 筮: o [[Guwen Sishengyun]] cita o 《裴光遠集綴》, onde 筮 é escrito 箁; o [[Zhouli]] escreve 簭 (簭人, "o encarregado dos talos").
 * O Manuscrito de Mawangdui e o texto recebido têm 筮.
 
 ### Formas antigas
@@ -43,7 +43,7 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.40 do livro (p.44 do PDF):
 
-* Os editores: 箁 é o mesmo que 筮 (o 《古文四聲韻》, citando o 《裴光遠集綴》, escreve 筮 como 箁; o 周禮 tem 簭).
+* Os editores: 箁 é o mesmo que 筮 (o [[Guwen Sishengyun]], citando o 《裴光遠集綴》, escreve 筮 como 箁; o [[Zhouli]] tem 簭).
 * 廖名春 (2004-04-16): 筮 talvez deva ser lido 折 ("fracassar"); veja [[备-sh]].
 
 ## Interpretações

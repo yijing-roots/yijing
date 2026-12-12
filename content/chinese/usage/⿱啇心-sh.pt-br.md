@@ -14,7 +14,7 @@ No julgamento do [[Hex06]] (有孚窒惕，中吉), onde o texto recebido tem �
 
   ![Transcrito](/chinese/pict/⿱啇心-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.145 do PDF): o caractere não está no 《說文》; tem 心 e 啻 dando o som. Antigamente 商 e 啻 tinham a mesma forma, e o 《說文》 explica os caracteres com 商 como tendo 啻 por som (敵, 滴). Lê-se 惕 porque 啻 e 易 se trocam; o 《集韻》 dá uma forma de 惕 com 帝, e há quem o veja como variante de 惕.
+* Na nota ([[Shangbo III]], p.145 do PDF): o caractere não está no [[Shuowen Jiezi]]; tem 心 e 啻 dando o som. Antigamente 商 e 啻 tinham a mesma forma, e o [[Shuowen Jiezi]] explica os caracteres com 商 como tendo 啻 por som (敵, 滴). Lê-se 惕 porque 啻 e 易 se trocam; o [[Jiyun]] dá uma forma de 惕 com 帝, e há quem o veja como variante de 惕.
 * **Composição:** ⿱啇心
     * 啇 (a forma antiga de 啻): 帝 com 口 embaixo.
         * 帝: nos ossos oraculares, um desenho que uns leem como o cálice de uma flor e outros como um feixe de lenha amarrado para o sacrifício; o deus supremo, e o sacrifício a ele.

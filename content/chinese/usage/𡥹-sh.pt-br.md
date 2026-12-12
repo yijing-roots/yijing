@@ -14,7 +14,7 @@ No [[Hex55L6]] (闃其無人), onde o texto recebido tem 闃 ("silencioso, vazio
 
   ![Transcrito](/chinese/pict/𡥹-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.211 do PDF): "de 享, com 夬 como som"; leem-no como uma palavra que o 《廣雅·釋詁三》 explica como "vazio", de modo que a frase quer dizer "vazio e silencioso, sem ninguém". Citam o 《說文》 (新附): 闃, "quieto"; e o 《玉篇》: "闃, quieto, sem ninguém".
+* Na nota ([[Shangbo III]], p.211 do PDF): "de 享, com 夬 como som"; leem-no como uma palavra que o 《廣雅·釋詁三》 explica como "vazio", de modo que a frase quer dizer "vazio e silencioso, sem ninguém". Citam o [[Shuowen Jiezi]] (新附): 闃, "quieto"; e o [[Yupian]]: "闃, quieto, sem ninguém".
 * **Composição:** ⿰享夬 (na forma impressa; outros veem 郭 / 墉 à esquerda)
     * 享 (à esquerda): o edifício do templo, sobre a base (segundo 張新俊, é 郭 ou o 古文 de 墉, "a muralha"; segundo 季旭昇, 𩫏 / 亭).
     * 夬: a mão que segura um anel de arqueiro (o 玦, a peça para puxar a corda); dá o som (jué / guài).
@@ -40,7 +40,7 @@ Segundo o [[Shangbo Jishi III]], p.137-138 do livro (p.141-142 do PDF), sobre o 
 * 張新俊 (2005-04): à esquerda, 郭 ou o 古文 de 墉; 夬 dá o som; pode ser lido 闃, como no texto recebido.
 * 黃人二: o lado esquerdo talvez seja 庸 mal copiado.
 * 季旭昇 (2005-10, p.151-152): o caractere de Mawangdui talvez seja erro por 闃; este tem 𩫏 à esquerda e 夬 dando o som; lido 闃.
-* 李零 (2006-04): o de Mawangdui talvez seja erro por 狊, que tinha 朋 dando o som; 夬 e 闃 se trocam nos textos antigos (o 鶪 do 詩經 七月 é citado como 鴂 por 趙岐).
+* 李零 (2006-04): o de Mawangdui talvez seja erro por 狊, que tinha 朋 dando o som; 夬 e 闃 se trocam nos textos antigos (o 鶪 do [[Shijing]] 七月 é citado como 鴂 por 趙岐).
 * 侯乃峰 (2009-03): o caractere de Mawangdui é 䁈.
 * Os organizadores: o caractere de Mawangdui que corresponde a 闃 fica por examinar.
 

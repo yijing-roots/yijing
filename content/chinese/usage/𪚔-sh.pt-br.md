@@ -32,7 +32,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), a cabeça grande, a boca aberta e o corpo comprido e torcido: ![ossos oraculares](/chinese/pict/hist/龍-682_5_0-wbg.png) — [[Zi Tools]] 682_5_0.
 * 汲: o [[Zi Tools]] só tem formas dos Reinos Combatentes em diante.
 * Segundo o [[CUHK Lexis]]:
-    * 龍 desenha o dragão, um animal sagrado que faz as nuvens e a chuva. Nos ossos: "其乍龍于凡田，又雨", "fazer um dragão (de barro) no campo de 凡: vai chover" (合集 29990). O 《淮南子》 diz que um dragão de barro traz a chuva (segue 裘錫圭).
+    * 龍 desenha o dragão, um animal sagrado que faz as nuvens e a chuva. Nos ossos: "其乍龍于凡田，又雨", "fazer um dragão (de barro) no campo de 凡: vai chover" (合集 29990). O [[Huainanzi]] diz que um dragão de barro traz a chuva (segue 裘錫圭).
     * Nos bronzes da Primavera e Outono, a boca do dragão virou 肉 e o corpo virou 巳. Mais tarde se acrescentou 兄 para dar o som, e algumas tiras de Chu escrevem só 兄 (上博 《緇衣》).
 
 ### Na literatura

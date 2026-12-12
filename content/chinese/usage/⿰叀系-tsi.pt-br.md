@@ -28,8 +28,8 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 * 系:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/系-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 鐵2.2 合11028 (20 formas no total).
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/系-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.179 (4 formas no total).
-    * Forma transmitida (汗簡, dinastia Song): ![forma transmitida](/chinese/pict/hist/系-1289_6_1-wbg.png) — [[Zi Tools]] 1289_6_1.
-    * 《說文》：“系，繫也。从糸，丿聲。𣫦，系或从𣪠、處。𦃟，籀文系从爪、絲。”
+    * Forma transmitida ([[Hanjian]], dinastia Song): ![forma transmitida](/chinese/pict/hist/系-1289_6_1-wbg.png) — [[Zi Tools]] 1289_6_1.
+    * [[Shuowen Jiezi]]: “系，繫也。从糸，丿聲。𣫦，系或从𣪠、處。𦃟，籀文系从爪、絲。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 4: 繫; está por 姤. Ainda não lemos outros estudos sobre esta forma.

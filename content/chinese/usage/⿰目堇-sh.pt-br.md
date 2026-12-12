@@ -35,7 +35,7 @@ Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
 * 莫 (a forma impressa pelos editores), para comparar:
     * Ossos oraculares (grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), o sol entre as plantas (o pôr do sol): ![ossos oraculares](/chinese/pict/hist/莫-53_1_1-wbg.png) — [[Zi Tools]] 53_1_1.
     * Tiras de Chu (包山, c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/莫-76_4_0-wbg.png) — [[Zi Tools]] 76_4_0.
-* Segundo o [[CUHK Lexis]], 堇 nos ossos é uma pessoa de boca aberta para o alto, posta sobre o fogo: queimar uma vítima para pedir chuva, e daí "seca" (o mesmo que 熯; segue 唐蘭 e 徐中舒; 姚孝遂 lê 艱, "desgraça"). Nos bronzes, o fogo de baixo virou 土, a forma do 說文 ("堇, argila"). Nos bronzes, 堇 se usa por 瑾 ("jade"), 覲 ("visitar o soberano"), 勤 ("esforço") e 謹 ("cuidado").
+* Segundo o [[CUHK Lexis]], 堇 nos ossos é uma pessoa de boca aberta para o alto, posta sobre o fogo: queimar uma vítima para pedir chuva, e daí "seca" (o mesmo que 熯; segue 唐蘭 e 徐中舒; 姚孝遂 lê 艱, "desgraça"). Nos bronzes, o fogo de baixo virou 土, a forma do [[Shuowen Jiezi]] ("堇, argila"). Nos bronzes, 堇 se usa por 瑾 ("jade"), 覲 ("visitar o soberano"), 勤 ("esforço") e 謹 ("cuidado").
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], pp.130-131 do livro (pp.134-135 do PDF):

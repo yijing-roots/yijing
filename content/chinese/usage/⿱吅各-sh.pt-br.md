@@ -10,7 +10,7 @@ No julgamento do [[Hex45]] (王假有廟), onde o texto recebido tem 假 ("chega
 :::
 
 ## Fatos
-* Os editores do [[Shangbo III]] imprimem ⿱吅各 e, na nota, dizem ([[Shangbo III]], p.197 do PDF): "de 吅, com o som de 各; se lê 格, 'chegar, alcançar'"; citam o 《書·堯典》 (格于上下, "chega ao alto e ao baixo") e o 《爾雅》 (格, 至也).
+* Os editores do [[Shangbo III]] imprimem ⿱吅各 e, na nota, dizem ([[Shangbo III]], p.197 do PDF): "de 吅, com o som de 各; se lê 格, 'chegar, alcançar'"; citam o 《書·堯典》 (格于上下, "chega ao alto e ao baixo") e o [[Erya]] (格, 至也).
 
   ![Transcrito](/chinese/pict/⿱吅各-sh-transcr-wbg.png) — [[Shangbo III]]
 

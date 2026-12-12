@@ -14,7 +14,7 @@ No [[Hex62L6]] (是謂災眚), onde o texto recebido tem 災 ("desgraça, calami
 
   ![Transcrito](/chinese/pict/⿱才火-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.216 do PDF): é a forma antiga de 災; o 《說文》 (火部) diz que a forma antiga (古文) de 烖 (= 災) "tem 才".
+* Na nota ([[Shangbo III]], p.216 do PDF): é a forma antiga de 災; o [[Shuowen Jiezi]] (火部) diz que a forma antiga (古文) de 烖 (= 災) "tem 才".
 * 才 dá o som (cái / zāi).
 * [[Unearthing the Changes]] escreve este caractere e o seguinte com caracteres próprios, da área de uso privado do Unicode: U+EA81 ([[]], a mesma forma) e U+EA6F ([[]], veja [[⿱青示-sh]]).
 * **Composição:** ⿱才火

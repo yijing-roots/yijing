@@ -55,7 +55,7 @@ Onde o texto recebido tem 輹 (uma peça do carro: 車 com 复), o Manuscrito de
 * Nas três colunas, o 緮 vem depois de 車說 (duas vezes) e de 泰車之, e antes de 夫妻 (no [[Hex09L3]]), da marca 乚 e de 九三 (no [[Hex26L2]]) e da marca 乚 e de 六五 (no [[Hex34L4]]).
 * As notas do [[Jicheng III]] (citando 張政烺):
     * Sobre o [[Hex09L3]] (p.39 do PDF): "緮，王弼本作輻。《釋文》云：輻，音福，本亦作輹，音服。馬云：車下縛也。鄭云：伏菟。按泰畜九二車說緮，王弼本緮作輹，此處作輻誤" — 王弼 tem 輻; o [[Jingdian Shiwen]] registra que outros textos tinham 輹, que 馬融 explica como "a amarração debaixo do carro" e 鄭玄 como "o 伏菟" (a peça em forma de coelho deitado que prende a caixa do carro ao eixo); como o 王弼 tem 輹 no [[Hex26L2]], o 輻 aqui é um erro.
-    * Sobre o [[Hex26L2]] (p.19 do PDF): o [[Shuowen Jiezi]] diz "輹，車軸縛也" ("輹 é a amarração do eixo do carro"), e o 廣雅 "束也" ("atar"); "緮蓋輹之異體字" — 緮 é provavelmente uma variante de 輹.
+    * Sobre o [[Hex26L2]] (p.19 do PDF): o [[Shuowen Jiezi]] diz "輹，車軸縛也" ("輹 é a amarração do eixo do carro"), e o [[Guangya]] "束也" ("atar"); "緮蓋輹之異體字" — 緮 é provavelmente uma variante de 輹.
 * O [[Shuowen Jiezi]]: "輹：車軸縛也。从車复聲。《易》曰：輿脫輹" — "輹 é a amarração do eixo do carro. Tem 車, e 复 dá o som. O Yi diz: 輿脫輹".
 * Nos outros manuscritos: o Manuscrito de Xangai escreve só 复 no [[Hex26L2]] (車敓复), sem 車 nem 糸; perdeu o [[Hex09L3]] e o [[Hex34L4]]. O manuscrito de Dunhuang tem 輿說輹 no [[Hex26L2]].
 * 緮 existe no Unicode (U+7DEE).
@@ -76,4 +76,4 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 ## Interpretações
 * (張政烺, [[Jicheng III]]) 緮 é uma variante de 輹: a mesma palavra, escrita com o fio no lugar do carro.
 * (馬融) O 輹 é "a amarração debaixo do carro"; (鄭玄) é o 伏菟, a peça que prende a caixa ao eixo.
-* *(Interpretação nossa)* O 輹 do texto recebido diz de que coisa a peça faz parte (o carro, 車); o 緮 da seda diz do que ela é feita ou o que ela faz (a corda, 糸, a amarração). As duas grafias concordam com o 說文: "a amarração do eixo". O 复 que as duas têm é o som, e talvez também o desenho do ir e voltar: o que se ata e se desata (說, "soltar").
+* *(Interpretação nossa)* O 輹 do texto recebido diz de que coisa a peça faz parte (o carro, 車); o 緮 da seda diz do que ela é feita ou o que ela faz (a corda, 糸, a amarração). As duas grafias concordam com o [[Shuowen Jiezi]]: "a amarração do eixo". O 复 que as duas têm é o som, e talvez também o desenho do ir e voltar: o que se ata e se desata (說, "soltar").

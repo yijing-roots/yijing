@@ -44,7 +44,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos, 衛 é 行 (o caminho), dois 止 (pés) e 囗 (a cidade): os pés em volta da cidade, "guardar" (segue 徐中舒). Às vezes 方 no lugar de 囗 (que 郭沫若 e 裘錫圭 leem como 防, "defender"). Os dois pés em volta do 囗 são 韋, que dá o som.
     * **Nos bronzes, o 方 de 衛 às vezes é trocado por 帀.** O [[Shuowen Jiezi]] também analisa 衞 com 韋, 帀 e 行 ("宿衞也", "a guarda noturna").
-    * 帀 é "dar a volta, rodear" ("圍之數帀", "cercaram-no várias voltas", 莊子); nos bronzes e nas tiras, 帀 é usado por 師 ("exército, mestre").
+    * 帀 é "dar a volta, rodear" ("圍之數帀", "cercaram-no várias voltas", [[Zhuangzi]]); nos bronzes e nas tiras, 帀 é usado por 師 ("exército, mestre").
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 衛 (a forma comum) \[p.3 do PDF].

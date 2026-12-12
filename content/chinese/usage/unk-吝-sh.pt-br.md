@@ -29,7 +29,7 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]], para as três leituras.
     * Escrita de Chu (o manuscrito de seda de 子彈庫): ![escrita de Chu](/chinese/pict/hist/吝-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛甲4.23; (上博): ![escrita de Chu](/chinese/pict/hist/吝-118_2_0-wbg.png) — [[Zi Tools]] 118_2_0.
 * 閵 (門 com 隹, o pássaro):
     * Escrita de Qin (睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/閵-105_1_0-wbg.png) — [[Zi Tools]] 105_1_0; ![escrita de Qin](/chinese/pict/hist/閵-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.為23.
-    * 《說文》：“閵，今閵，似鴝鵒而黄。从隹…” — um pássaro amarelo, parecido com o mainá (鴝鵒) (citado do [[Xiaoxuetang]]). Nenhum dos dois sites tem 閵 de Chu.
+    * [[Shuowen Jiezi]]: “閵，今閵，似鴝鵒而黄。从隹…” — um pássaro amarelo, parecido com o mainá (鴝鵒) (citado do [[Xiaoxuetang]]). Nenhum dos dois sites tem 閵 de Chu.
 * 利 (o grão 禾 e a faca 刀), escrita de Chu: ![escrita de Chu](/chinese/pict/hist/利-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 信1.015 (信陽); mais formas em [[利]].
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 

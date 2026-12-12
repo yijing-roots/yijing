@@ -16,7 +16,7 @@ O nome do [[Hex45]] (萃) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 
 * **Composição:** ⿱爫卒: 爫 (a mão de cima) sobre 卒 (a roupa marcada do soldado).
     * Em Unicode é 𰠄 (U+30804); nenhuma das fontes que usamos o desenha.
-* Na nota 25 dos editores ([[Tsinghua IV]], pp.142-146 do PDF): é a forma de 卒 nos caracteres de Chu. 王家臺 e Mawangdui têm 卒; o 歸藏 de 馬國翰 e o texto recebido, 萃. 卒 e 萃 se emprestam.
+* Na nota 25 dos editores ([[Tsinghua IV]], pp.142-146 do PDF): é a forma de 卒 nos caracteres de Chu. 王家臺 e Mawangdui têm 卒; o [[Guicang]] de 馬國翰 e o texto recebido, 萃. 卒 e 萃 se emprestam.
 * Os outros textos: veja o [[Hex45]], onde os nomes estão lado a lado.
 
 ### Formas antigas
@@ -27,7 +27,7 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Primaveras e Outonos, período médio, c. 670-570 AEC): ![bronze](/chinese/pict/hist/卒-1145_3_0-wbg.png) — [[Zi Tools]] 1145_3_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/卒-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 仰25.2 (33 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/卒-255_7_0-wbg.png) — [[Zi Tools]] 255_7_0.
-    * 《說文》：“卒，隸人給事者衣為卒。卒，衣有題識者。”
+    * [[Shuowen Jiezi]]: “卒，隸人給事者衣為卒。卒，衣有題識者。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 25: 卒, por 萃. Ainda não lemos outros estudos sobre esta forma.
