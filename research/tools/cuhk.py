@@ -46,6 +46,14 @@ if __name__ == '__main__':
         t, fs = forms(c); s, l, u = fs[n]
         a = img(c, n, u); a = a.resize((max(1, int(a.width * 96 / a.height)), 96), Image.LANCZOS); a.save(out)
         print(out, s, l); sys.exit()
+    if sys.argv[1] == '--text':
+        # only the html page (one request), no images: what charpage.py needs in C.cuhk
+        for c in sys.argv[2:]:
+            t, fs = forms(c)
+            print('==', c, len(fs))
+            for k, (s, l, u) in enumerate(fs): print('  %2d %-6s %s' % (k, s, l))
+            print(text(t).replace('\n', ' ')[:2500])
+        sys.exit()
     out = subprocess.run(['fc-match', '-f', '%{file}', ':lang=zh-tw'], capture_output=True, text=True).stdout
     F = ImageFont.truetype(out, 12)
     for c in sys.argv[1:]:
