@@ -394,7 +394,8 @@ impl<'a> MarkdownMapper<'a>
               self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
               self.deque.push_back(Event::InlineHtml("</span>".into()));
             } else if should_include_title {
-              self.deque.push_back(Event::Text(title));
+              // through text_with_glyphs: a character of the title that the font lacks is drawn with its image
+              self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(&title, self.chinese_chars).into()));
             }
 
             self.consume_until_tag(TagEnd::Link, false);
@@ -420,7 +421,7 @@ impl<'a> MarkdownMapper<'a>
             self.consume_until_tag(TagEnd::Link, true);
           } else if should_include_title {
             self.deque.push_back(ev);
-            self.deque.push_back(Event::Text(title));
+            self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(&title, self.chinese_chars).into()));
             self.consume_until_tag(TagEnd::Link, true);
           } else {
             self.deque.push_back(ev);
@@ -605,7 +606,7 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
         title: "some title".into(),
         id: "".into()
       })));
-      assert_eq!(mapper.next(), Some(Event::Text("some title".into())));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("some title".into())));
       assert_eq!(mapper.next(), Some(Event::End(TagEnd::Link)));
       assert_eq!(mapper.next(), Some(Event::Text(" b".into())));
       assert_eq!(mapper.next(), Some(Event::End(TagEnd::Paragraph)));
@@ -639,7 +640,7 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     do_with_mapper_nodb!("a [[page]] b", mapper, db, {
       assert_eq!(mapper.next(), Some(Event::Start(Tag::Paragraph)));
       assert_eq!(mapper.next(), Some(Event::Text("a ".into())));
-      assert_eq!(mapper.next(), Some(Event::Text("some title".into())));
+      assert_eq!(mapper.next(), Some(Event::InlineHtml("some title".into())));
       assert_eq!(mapper.next(), Some(Event::Text(" b".into())));
       assert_eq!(mapper.next(), Some(Event::End(TagEnd::Paragraph)));
       assert_eq!(mapper.next(), None);

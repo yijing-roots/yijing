@@ -236,6 +236,13 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
   write(&dist.join("cast/index.html"), cast::CAST_ROOT)?;
   println!("Done!");
   built.chars = std::mem::take(&mut ctx.all_chars);
+  // the characters collected above are only the Chinese ones: the CJK punctuation (。，：「」〈〉…), the
+  // fullwidth forms and the rest would otherwise be drawn by another font (found 2026-12-12), so every
+  // character of the written pages is kept too (the subset keeps only those the font has)
+  for (dest, _) in &built.pages
+  {
+    if let Ok(html) = fs::read_to_string(dest) { built.chars.extend(html.chars().filter(|c| !c.is_ascii())); }
+  }
   Ok(built)
 }
 
