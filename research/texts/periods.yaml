@@ -9,12 +9,13 @@
 # listed fall into the book's `period`), `exclude:` stems to skip.
 # Shijing poems are split by the section in their first line (國風 / 小雅 / 大雅 / 周頌 / 魯頌 / 商頌).
 
+# name_en: the English name (the generator writes the counts of the character pages, @TEXTS@, in both languages)
 periods:
-  a: {name: Zhou do Oeste, dates: c. 1046-771 AEC}
-  b: {name: Primaveras e Outonos, dates: 770-c. 450 AEC}
-  c: {name: Reinos Combatentes, dates: c. 450-221 AEC}
-  d: {name: Han, dates: 206 AEC - 220 EC}
-  x: {name: depois dos Han, dates: séc. III EC em diante}
+  a: {name: Zhou do Oeste, name_en: Western Zhou, dates: c. 1046-771 AEC}
+  b: {name: Primaveras e Outonos, name_en: Spring and Autumn, dates: 770-c. 450 AEC}
+  c: {name: Reinos Combatentes, name_en: Warring States, dates: c. 450-221 AEC}
+  d: {name: Han, name_en: Han, dates: 206 AEC - 220 EC}
+  x: {name: depois dos Han, name_en: after the Han, dates: séc. III EC em diante}
 
 books:
   詩經:

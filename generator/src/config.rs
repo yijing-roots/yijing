@@ -7,10 +7,17 @@ use std::sync::atomic::{AtomicBool, Ordering};
 static CONTENT: OnceLock<PathBuf> = OnceLock::new();
 static DIST: OnceLock<PathBuf> = OnceLock::new();
 static BASE: OnceLock<String> = OnceLock::new();
+static RESEARCH: OnceLock<PathBuf> = OnceLock::new();
 static VERBOSE: AtomicBool = AtomicBool::new(false);
 
 /** the content folder (default `../content`, relative to `generator/`) */
 pub fn content() -> &'static Path { CONTENT.get_or_init(|| PathBuf::from("../content")) }
+/** the research folder, beside the content (default `../research`): research/chardata, research/texts */
+pub fn research() -> &'static Path
+{
+  RESEARCH.get_or_init(|| content().parent().map(|p| p.join("research")).unwrap_or_else(|| PathBuf::from("../research")))
+}
+pub fn set_research(p: PathBuf) { let _ = RESEARCH.set(p); }
 /** the output folder (default `../dist`) */
 pub fn dist() -> &'static Path { DIST.get_or_init(|| PathBuf::from("../dist")) }
 

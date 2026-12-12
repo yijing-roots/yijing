@@ -8,3 +8,4 @@ pub mod utils;
 pub mod config;
 pub mod report;
 pub mod build;
+pub mod charblocks;

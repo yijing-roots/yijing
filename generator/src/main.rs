@@ -15,15 +15,19 @@ const USAGE: &str = "usage: cargo run [-- OPTIONS]
   --verbose      print every file read and written
   --content DIR  read the content from DIR (default ../content)
   --dist DIR     write the site to DIR (default ../dist)
+  --research DIR the research folder (default: research/ beside the content folder): the data of the
+                 character pages' blocks (research/chardata) and the texts they count (research/texts)
+  --expand DIR   write the character pages with their markers (@FORMS@, @ZHOUYI@…) filled into DIR,
+                 as the generator reads them, and exit
   --base PATH    the path the site is served under, put in front of every url from the root
                  (default none: the site is the root of its host; `--base /yijing` for
                  https://yijing-roots.github.io/yijing/). dist/ itself is laid out the same";
 
-struct Options { check: bool, fonts: bool }
+struct Options { check: bool, fonts: bool, expand: Option<PathBuf> }
 
 fn parse_args() -> Options
 {
-  let mut o = Options { check: false, fonts: true };
+  let mut o = Options { check: false, fonts: true, expand: None };
   let mut args = std::env::args().skip(1);
   while let Some(a) = args.next()
   {
@@ -34,6 +38,8 @@ fn parse_args() -> Options
       "--verbose" | "-v" => config::set_verbose(true),
       "--content" => config::set_content(PathBuf::from(args.next().expect("--content needs a folder"))),
       "--dist" => config::set_dist(PathBuf::from(args.next().expect("--dist needs a folder"))),
+      "--research" => config::set_research(PathBuf::from(args.next().expect("--research needs a folder"))),
+      "--expand" => o.expand = Some(PathBuf::from(args.next().expect("--expand needs a folder"))),
       "--base" => config::set_base(&args.next().expect("--base needs a path, e.g. /yijing")),
       "-h" | "--help" => { println!("{}", USAGE); std::process::exit(0); }
       _ => { eprintln!("unknown option {}\n{}", a, USAGE); std::process::exit(2); }
@@ -61,6 +67,14 @@ fn build_once(opts: &Options, fonts: &FontWorker) -> bool
 fn main()
 {
   let opts = parse_args();
+  if let Some(dir) = &opts.expand
+  {
+    match build::expand_pages(dir) {
+      Ok(n) => println!("{} page(s) written to {}", n, dir.display()),
+      Err(e) => report::error(format!("--expand: {:#}", e)),
+    }
+    std::process::exit(if report::print_summary() > 0 { 1 } else { 0 });
+  }
   let fonts = FontWorker::start();
 
   if opts.check

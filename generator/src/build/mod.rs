@@ -14,6 +14,7 @@ use gray_matter::Matter;
 use gray_matter::engine::YAML;
 use maud::PreEscaped;
 
+use crate::charblocks;
 use crate::config;
 use crate::ctx::Ctx;
 use crate::db::DB;
@@ -103,13 +104,13 @@ pub struct Built
 }
 
 /** one page in one language: its html body and its css class, or None when it cannot be built */
-fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAML>, entry: &Path, page: &BasePage, title: &str, lang: Language) -> anyhow::Result<Option<(PreEscaped<String>, &'static str)>>
+fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::HexInfo], matter: &Matter<YAML>, entry: &Path, page: &BasePage, title: &str, lang: Language) -> anyhow::Result<Option<(PreEscaped<String>, &'static str)>>
 {
   // the translation of the page, if there is one
   let mut path = entry.to_path_buf();
   path.set_extension(format!("{}.md", lang.as_str()));
   if !fs::exists(&path)? { path = entry.to_path_buf(); }
-  let raw = fs::read_to_string(&path)?;
+  let raw = read_page(blocks, entry, &path, lang)?;
   let parsed = matter.parse(&raw);
   ctx.file = shown(&path);
   let json = || -> serde_json::Value { parsed.data.clone().map(|d| d.into()).unwrap_or_default() };
@@ -158,6 +159,47 @@ fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAM
   Ok(Some((PreEscaped(body), "wiki")))
 }
 
+/** the name of a character page (content/chinese/C.md, C.pt-br.md…: C), None for any other page */
+fn char_name(entry: &Path) -> Option<String>
+{
+  if entry.parent().and_then(|v| v.file_name()) != Some(OsStr::new("chinese")) { return None; }
+  let name = entry.file_name()?.to_str()?.split('.').next()?.to_owned();
+  Some(name)
+}
+
+/** the text of a page file, with the markers of a character page filled (see `charblocks`) */
+fn read_page(blocks: &charblocks::Data, entry: &Path, path: &Path, lang: Language) -> anyhow::Result<String>
+{
+  let raw = fs::read_to_string(path)?;
+  Ok(match char_name(entry) {
+    Some(c) => blocks.expand(&raw, &c, lang, &shown(path)),
+    None => raw,
+  })
+}
+
+/** writes the character pages with their markers filled into DIR (C.pt-br.md, C.en.md: what the generator
+ * reads), to see or compare what the blocks give; only the pages that have markers */
+pub fn expand_pages(dir: &Path) -> anyhow::Result<usize>
+{
+  let blocks = charblocks::Data::load(config::content(), config::research());
+  fs::create_dir_all(dir)?;
+  let mut n = 0;
+  for entry in fs::read_dir(config::content().join("chinese"))?
+  {
+    let path = entry?.path();
+    let Some(file) = path.file_name().and_then(|f| f.to_str()).map(|s| s.to_owned()) else { continue };
+    let parts: Vec<&str> = file.split('.').collect();
+    if parts.len() != 3 || parts[2] != "md" { continue; }
+    let Some(lang) = Language::from_str(parts[1]) else { continue };
+    let raw = fs::read_to_string(&path)?;
+    if !raw.contains("\n@") { continue; }
+    let stub = path.with_file_name(format!("{}.md", parts[0]));
+    fs::write(dir.join(&file), read_page(&blocks, &stub, &path, lang)?)?;
+    n += 1;
+  }
+  Ok(n)
+}
+
 /** writes a page, with the base path (`--base`) put in front of its root-absolute urls */
 fn write(dest: &Path, contents: &str) -> anyhow::Result<()>
 {
@@ -190,6 +232,8 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
   let mut ctx = Ctx::new(Language::PtBr);
   let mut built = Built { chars: HashSet::new(), ttfs: Vec::new(), pages: Vec::new(), files: HashSet::new() };
   let hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
+  // what the markers of the character pages are filled with
+  let blocks = charblocks::Data::load(config::content(), config::research());
   for (li, &lang) in Language::ALL.iter().enumerate()
   {
     ctx = ctx.with_lang(lang);
@@ -212,7 +256,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
         // the title is shown too (h1, tooltips, lists): keep its characters in the stripped font
         ctx.all_chars.extend(title.chars());
 
-        let Some((body, cls)) = page_body(&mut ctx, db, &hexes, &matter, path, page, title, lang)? else { continue };
+        let Some((body, cls)) = page_body(&mut ctx, db, &blocks, &hexes, &matter, path, page, title, lang)? else { continue };
         let alts: Vec<(Language, String)> = Language::ALL.iter().rev()
           .filter(|l| page.title.get(**l).is_some())
           .map(|l| (*l, crate::utils::absolute_adress_of_page(page, *l)))
