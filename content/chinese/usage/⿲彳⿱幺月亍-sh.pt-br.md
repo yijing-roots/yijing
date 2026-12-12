@@ -20,7 +20,7 @@ No [[Hex52L3]] (艮其限，列其夤, no texto recebido), onde o texto recebido
     * 幺: um fio de seda torcido: o que continua, a linhagem.
     * 月 (肉): a carne, o corpo.
     * 幺 com 月 é o miolo de 胤 (八 + 幺 + 肉): a descendência, "a carne que continua como um fio".
-* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB08 ([[]]).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB08 ([[]]).
 * O Manuscrito de Mawangdui tem 肥 (segundo 李零, ali o caractere tem 肉 e 巳; veja abaixo), e o texto recebido 夤.
 * O nome ⿲彳⿱幺月亍 só descreve a forma; não existe no Unicode.
 

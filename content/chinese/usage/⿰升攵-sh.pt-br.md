@@ -18,7 +18,7 @@ No [[Hex59L1]] (用拯馬壯，吉, no texto recebido), onde o texto recebido te
     * 攵 (攴): a mão (又) que segura um bastão: "agir, fazer".
     * Segundo 謝向榮, há também 止 (o pé) embaixo do 升; segundo os organizadores do [[Shangbo Jishi III]], os dois traços de cima são uma abreviação.
 * A parte esquerda é a mesma que está em cima à direita do 陞 ("subir") das tiras 33 e 48 (o 陞 do [[Hex52L2]]), segundo os organizadores do [[Shangbo Jishi III]].
-* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, parecido com 整 (敕 sobre 正): U+EB12 ([[]]); isso combina com a leitura de 李零 (敕 = 整).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, parecido com 整 (敕 sobre 正): U+EB12 ([[]]); isso combina com a leitura de 李零 (敕 = 整).
 * O Manuscrito de Mawangdui tem 撜; o texto recebido, 拯 (com 用 antes, que Mawangdui e o manuscrito não têm).
 * ⿰升攵 não existe no Unicode.
 

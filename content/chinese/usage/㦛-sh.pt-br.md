@@ -5,7 +5,7 @@ O Manuscrito de Xangai escreve 㦛 (與 sobre 心, coração) em dois lugares:
 
 * No [[Hex55L5]] (有慶譽), onde o texto recebido tem 譽 ("louvor") e o Manuscrito de Mawangdui tem 舉;
 * **Composição:** ⿱與心
-    * 與: quatro mãos (两 em cima, duas embaixo) que juntas levantam algo: "dar, juntar"; dá o som (yǔ, perto de 譽 yù e 舉 jǔ).
+    * 與: quatro mãos (duas em cima, duas embaixo) que juntas levantam algo: "dar, juntar"; dá o som (yǔ, perto de 譽 yù e 舉 jǔ).
     * 心: o coração.
 * No [[Hex56L1]] (斯其所取災), onde o texto recebido tem 災 ("desgraça") e o Manuscrito de Mawangdui tem 火 ("fogo").
 

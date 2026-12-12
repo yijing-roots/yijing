@@ -1,0 +1,12 @@
+---
+title: Hex12 - context
+---
+## The words in their time
+* **君子貞**
+    * 君子貞而不諒 ([[Lunyu]], 衞靈公): 孔子: "the 君子 is 貞, but not stubborn" (孔安國, in the 論語注疏, 卷十五: 貞，正；諒，信也……言不必小信, "諒 is keeping one's word: the 君子 does not need the small faithfulness"). See also [[元亨利貞]].
+* **匪人**: see [[Hex08L3+]].
+* **大往小來**: the opposite of the 小往大來 of [[Hex11+]].
+
+## Old commentaries
+* [[Jingdian Shiwen]]: 否〈備鄙反卦内同閉也塞也乾宫三世卦〉 — 否 is 閉, 塞, "closed, blocked".
+* **虞翻** (via [[Zhouyi Jijie]], 卷4): 陰消乾，又反泰也。謂三。比坤滅乾，以臣弒其君子弒其父，故曰「匪人」。……則是天地不交而萬物不通 — the yin consumes the 乾: it is the subject who kills the ruler, the son who kills the father: hence 匪人; heaven and earth do not unite, and things do not pass through.

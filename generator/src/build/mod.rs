@@ -85,6 +85,7 @@ pub fn build_db() -> anyhow::Result<DB>
   }
 
   db.on_populated_pages();
+  for (path, problem) in db.check_redirects() { error!("content/{}.md: {}", path, problem); }
   Ok(db)
 }
 
@@ -165,6 +166,19 @@ fn write(dest: &Path, contents: &str) -> anyhow::Result<()>
   Ok(())
 }
 
+/** writes the redirect page of an old name (`redirect: NEW`) in this language, when NEW is a page that has it
+ * (a missing NEW was reported by build_db); returns the file written. The html has the base path already. */
+fn write_redirect(db: &DB, page: &BasePage, lang: Language) -> anyhow::Result<Option<PathBuf>>
+{
+  let Some(Ok(target)) = db.redirect_target(page) else { return Ok(None) };
+  let Some(title) = target.title.get(lang) else { return Ok(None) };
+  let dest = config::dist().join(relative_adress_of_page(page, lang));
+  if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
+  info!("redirect {} to {}", dest.display(), target.path.join("/"));
+  fs::write(&dest, crate::view::redirect::html(&crate::utils::absolute_adress_of_page(target, lang), title, lang, config::base()))?;
+  Ok(Some(dest))
+}
+
 /** writes the whole site (without the fonts) */
 pub fn build_site(db: &DB) -> anyhow::Result<Built>
 {
@@ -186,6 +200,12 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
       if is_markdown(path)
       {
         let Some(page) = db.query_path(path, lang) else { continue };
+        if page.redirect.is_some()
+        {
+          // an old name: a page that sends to the new one, in every language the new page has
+          if let Some(dest) = write_redirect(db, page, lang)? { built.pages.push((dest, path.to_path_buf())); }
+          continue;
+        }
         let Some(title) = page.title.get(lang) else { continue };
         info!("building {} ({})", shown(path), lang);
         if li == 0 { if let Some(problem) = plus::check_interpretation(db, page) { crate::warn!("{}: {}", shown(path), problem); } }
