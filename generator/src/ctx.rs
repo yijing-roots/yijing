@@ -74,6 +74,9 @@ pub struct Translations
   pub interpretation_link: &'static str,
   /** the link from any other page X to its extended page X+ */
   pub extended_link: &'static str,
+  /** on a page that has text only in the other language: the note, and the link to the other language */
+  pub untranslated: &'static str,
+  pub untranslated_link: &'static str,
 }
 
 impl Translations
@@ -139,6 +142,8 @@ impl Translations
       context_link: "contexto",
       interpretation_link: "interpretação",
       extended_link: "aprofundar",
+      untranslated: "Esta página ainda não foi traduzida para o português.",
+      untranslated_link: "Ler em inglês",
     }
   }
 
@@ -203,6 +208,8 @@ impl Translations
       context_link: "context",
       interpretation_link: "interpretation",
       extended_link: "in depth",
+      untranslated: "This page is not translated into English yet.",
+      untranslated_link: "Read it in Portuguese",
     }
   }
 }
