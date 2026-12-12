@@ -94,9 +94,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
 ## [[Hex07]]
 
 * [[Hex07]] (nome)
-    * Shaughnessy: [[unk-char-shi]]
+    * Shaughnessy: 帀 (impresso como imagem)
     * Nosso: 帀
-    * Diferenças: [[unk-char-shi]] → 帀
 * [[Hex07]] (texto)
     * Shaughnessy: 帀[[sh-solid-red]]貞丈人吉亡咎
     * Nosso: 帀[[sh-solid-red]]貞丈人吉亡咎
