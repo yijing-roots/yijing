@@ -238,6 +238,42 @@ pub fn line_figure(ctx: &mut Ctx, hexes: &[HexInfo], stem: &str) -> Markup
   }
 }
 
+/**
+ * a name and its trailing parenthetical, "O Mestre (o centro da multidão)" → ("O Mestre", "(o centro da multidão)"),
+ * so the parenthetical can be shown as a quieter line under the name; a name without one is returned whole
+ */
+pub fn split_subtitle(t: &str) -> (&str, Option<&str>)
+{
+  let t = t.trim();
+  if !t.ends_with(')') { return (t, None); }
+  // the "(" that opens the last group
+  let mut depth = 0;
+  for (i, c) in t.char_indices().rev()
+  {
+    match c
+    {
+      ')' => depth += 1,
+      '(' => { depth -= 1; if depth == 0 { let main = t[..i].trim_end(); return if main.is_empty() { (t, None) } else { (main, Some(&t[i..])) }; } }
+      _ => {}
+    }
+  }
+  (t, None)
+}
+
+#[cfg(test)]
+mod tests
+{
+  #[test]
+  fn subtitle()
+  {
+    use super::split_subtitle as s;
+    assert_eq!(s("O Mestre (o centro da multidão)"), ("O Mestre", Some("(o centro da multidão)")));
+    assert_eq!(s("Encobrimento"), ("Encobrimento", None));
+    assert_eq!(s("(só parênteses)"), ("(só parênteses)", None));
+    assert_eq!(s("A (b) c (d (e))"), ("A (b) c", Some("(d (e))")));
+  }
+}
+
 /** the index of the 64 hexagrams */
 pub fn hex_index(ctx: &mut Ctx, hexes: &[HexInfo]) -> Markup
 {
@@ -255,7 +291,11 @@ pub fn hex_index(ctx: &mut Ctx, hexes: &[HexInfo]) -> Markup
           span.hexglyph { (h.utf) }
           span.num { (h.num) }
           span.zh lang="zh-Hant" { (h.name) }
-          @if !meaning.is_empty() { span.meaning { (meaning) } }
+          @if !meaning.is_empty() {
+            @let (main, sub) = split_subtitle(meaning);
+            span.meaning { (main) }
+            @if let Some(sub) = sub { span.meaning-sub { (sub) } }
+          }
         } }
       }
     }

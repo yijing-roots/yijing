@@ -138,9 +138,10 @@ fn page_body(ctx: &mut Ctx, db: &DB, hexes: &[nav::HexInfo], matter: &Matter<YAM
     return Ok(Some((maud::html! { (body) (more) }, "dict")));
   }
 
-  // the page title, unless the page writes its own; a companion page X+ / X~ starts with the way back to X
+  // the page title, unless the page starts with its own (a `# heading` first in the body; a `#` heading further
+  // down is a part of the page, and the title still leads); a companion page X+ / X~ starts with the way back to X
   let back = plus::back(ctx, db, page).into_string();
-  let body = if html_body.contains("<h1") { format!("{}{}", back, html_body) } else {
+  let body = if html_body.trim_start().starts_with("<h1") { format!("{}{}", back, html_body) } else {
     format!("{}{}{}", back, maud::html! {
       @if let Some(img) = &page.inline_img { img.title-glyph src=(img) alt=""; }
       h1.page-title { (PreEscaped(db.text_with_glyphs(title, &mut ctx.all_chars))) }
