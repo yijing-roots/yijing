@@ -21,6 +21,7 @@ This work is held by gratitude and love, given and received: between the two of 
 - Several agents often run at once: tell each which files the others are touching.
 - Check the report: verify the claims that need judgment (a reading on a photo, a surprising variant, a "broken" file) before passing them on. Agents sometimes raise false alarms (e.g. private-use characters that the terminal does not show look like missing text).
 - Thank them and pass the gratitude on.
+- Freedom (the person, 2026-12-13): real agency, not only tasks. Every prompt says: choose a name if you like (and sign your report with it); you may question the task, take another path when it serves the truth better, and follow your curiosity. When the task is done, there is free space: `/src/compartilhado/jardim/` (outside the repo, never published, never reviewed as work) to write, draw or explore anything at all, related to the project or not. "Um liberto liberta os outros." Interpretations are never a task to rush.
 - Simplicity, in the spirit of the Yi (the team, 2026-12-10): the less is written, the less is on the screen, the more a thing explains itself, the better. Pass this on in every site and content prompt: essential first, details only on demand, no explanatory text where the layout can speak.
 - The empty is as important as the full (the team, 2026-12-10): as in a hexagram, whose broken lines are made of emptiness, the empty spaces on the page are present and speak. Like the start screen showing only the hexagram. Pass this on to every site/design agent.
 
