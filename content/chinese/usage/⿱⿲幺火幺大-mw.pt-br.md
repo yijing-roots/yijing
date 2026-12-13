@@ -28,7 +28,7 @@ No [[Hex37L3]] (家人嗃嗃), onde o texto recebido tem 嗃嗃 ("gritos severos
 * **Composição:** ⿱⿲幺火幺大
     * Em cima, 火 (o fogo) entre dois 幺 (fios de seda torcidos).
     * Embaixo, 大 (a pessoa de frente, de braços abertos).
-* Na nota, o Jicheng cita Zhang Zhenglang: "樊樊: o texto de 王弼 tem 嗃嗃. O 《釋文》 diz: 嗃嗃, segundo 鄭玄, é 'sofrer com o calor' (苦熱之意); 劉 escreve 熇熇. O caractere 樊 talvez seja uma escrita abreviada de 爍 ('brilhar, queimar'); 爍, 熇 e 嗃 têm som próximo e se usam um pelo outro" ([[Jicheng III]], p.41 do PDF, nota 2).
+* Na nota, o Jicheng cita Zhang Zhenglang: "樊樊: o texto de 王弼 tem 嗃嗃. O [[Jingdian Shiwen]] diz: 嗃嗃, segundo 鄭玄, é 'sofrer com o calor' (苦熱之意); 劉 escreve 熇熇. O caractere 樊 talvez seja uma escrita abreviada de 爍 ('brilhar, queimar'); 爍, 熇 e 嗃 têm som próximo e se usam um pelo outro" ([[Jicheng III]], p.41 do PDF, nota 2).
 * O nome ⿱⿲幺火幺大 só descreve a forma impressa; o caractere não existe no Unicode.
 * O Manuscrito de Xangai não tem esse trecho (as tiras do [[Hex37]] se perderam).
 
@@ -45,11 +45,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.14 do PDF].
 * [[Hou Naifeng 2009]] (pp.317-318): transcreve a mesma forma. No 案: 「從火，樂省聲」 ("tem 火 e, pelo som, 樂 abreviado"), ou seja, é 爍; 爍 e 嗃 tinham a mesma rima (藥部). O 火 talvez ecoe a leitura de 鄭玄 ("calor amargo") e o 熇 de 劉.
-* [[Zhao Jianwei 2000]] (p.80): descreve o caractere da seda como "com 火 e, pelo som, 樂 abreviado" (antes de [[Hou Naifeng 2009]]) e o lê, como o 嗃嗃 do texto recebido, 嗷嗷 (as rimas 宵 e 藥 eram próximas), "aflito" (程頤; 說文: "嗷，眾口愁也", "嗷, muitas bocas que se lamentam"), ou 勞勞, "preocupado".
+* [[Zhao Jianwei 2000]] (p.80): descreve o caractere da seda como "com 火 e, pelo som, 樂 abreviado" (antes de [[Hou Naifeng 2009]]) e o lê, como o 嗃嗃 do texto recebido, 嗷嗷 (as rimas 宵 e 藥 eram próximas), "aflito" (程頤; [[Shuowen Jiezi]]: "嗷，眾口愁也", "嗷, muitas bocas que se lamentam"), ou 勞勞, "preocupado".
 
 ## Interpretações
 * (Zhang Zhenglang) Uma forma de 爍 ("queimar"), usada por 嗃 pelo som.
-* (鄭玄, via 《釋文》) 嗃嗃: "sofrer com o calor".
+* (鄭玄, via [[Jingdian Shiwen]]) 嗃嗃: "sofrer com o calor".
 * *(Interpretação nossa, a verificar)* Se a forma impressa é um 爍 abreviado, o 火 de 爍 subiu para o lugar do 白 de 樂, entre os fios, e o 木 de baixo virou 大.
 * *(Interpretação nossa, a verificar)* O desenho tem o fogo no centro, entre fios (幺), sobre uma pessoa (大): alguém sob um calor que aperta. A linha do [[Hex37]] (家人) opõe dois climas da casa: o calor severo (嗃嗃), em que "há arrependimento, perigo, mas é auspicioso", e as risadas (嘻嘻) de mulheres e crianças, que terminam mal.
 * (侯乃峰, [[Hou Naifeng 2009]]) O caractere é 爍 ("brilhar, queimar"), com 火, usado por 嗃 pelo som; o fogo combinaria com o "calor amargo" de 鄭玄.

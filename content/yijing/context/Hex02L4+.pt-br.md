@@ -21,5 +21,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷2): 括，結也。……坤為囊，艮為手，巽為繩 — "amarrar": o saco amarrado com corda.
-* [[Jingdian Shiwen]]: 括〈古活反結也方言云閉也廣雅云塞也〉 — 括 é 結; o 方言: 閉, "fechar"; o 廣雅: 塞, "tapar".
+* [[Jingdian Shiwen]]: 括〈古活反結也方言云閉也廣雅云塞也〉 — 括 é 結; o [[Fangyan]]: 閉, "fechar"; o [[Guangya]]: 塞, "tapar".
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 陰氣在四，八月之時，自觀來也。天地將閉，賢人必隱，懷智茍容，以觀時釁 — o 8º mês: céu e terra vão se fechar, o sábio se esconde e espera.

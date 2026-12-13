@@ -28,7 +28,7 @@ onde o texto recebido tem 禦 (repelir, defender-se), em 不利為寇，利禦�
   ![Shaughnessy](/chinese/pict/迎-sh-edward-wbg.png) — [[Unearthing the Changes]] \[p.96 do PDF]
 
 * O Manuscrito de Mawangdui tem aqui uma frase diferente: 利所寇 (ver [[Hex04L6]]).
-* Na mesma linha, 寇 é escrito com 戈 (lança, alabarda) no lugar de 攴 (mão com bastão), e 利 é escrito na forma antiga 𥝢 (registrada como 古文 no 《說文》) — os editores comentam que nos caracteres antigos 戈 e 攴 se alternam com frequência.
+* Na mesma linha, 寇 é escrito com 戈 (lança, alabarda) no lugar de 攴 (mão com bastão), e 利 é escrito na forma antiga 𥝢 (registrada como 古文 no [[Shuowen Jiezi]]) — os editores comentam que nos caracteres antigos 戈 e 攴 se alternam com frequência.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -39,7 +39,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Tiras de bambu de Chu (包山, túmulo de c. 316 AEC), 辵 com uma parte em cima à direita: ![tiras de Chu](/chinese/pict/hist/御-184_6_0-wbg.png) — [[Zi Tools]] 184_6_0. A forma é parecida com a desta tira.
 * Segundo o [[CUHK Lexis]]:
     * 御: nos ossos, 卩 (a pessoa ajoelhada) com 午 (o pilão, a forma original de 杵), que dá o som: alguém que trabalha com o pilão, "cuidar, administrar" (segue 季旭昇); nos bronzes, ganha 辵 (o caminho). A explicação antiga, a pessoa com as rédeas (孫海波, 羅振玉), é para 馭, que nos bronzes é outro caractere. **Nos ossos e nos bronzes, 御 já é "repelir" ("御羌方", "repelir os 羌")**, além de "servir" e "governar".
-    * 迎 é "encontrar-se com, receber"; a forma antiga é 逆 (《方言》: a leste do passo se diz 逆, a oeste 迎).
+    * 迎 é "encontrar-se com, receber"; a forma antiga é 逆 ([[Fangyan]]: a leste do passo se diz 逆, a oeste 迎).
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]]:

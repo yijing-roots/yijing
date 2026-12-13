@@ -7,4 +7,4 @@ title: Hex36 - contexto
 * [[Jingdian Shiwen]]: 以蒙大難〈乃旦反卦内同鄭云蒙猶遭也一云蒙冒也〉文王以之〈王肅云唯文王能用之鄭荀向作似之下亦然〉 — no 彖 (以蒙大難), **鄭玄**: 蒙 é 遭, "sofrer"; e, onde se lê 文王以之, **鄭玄**, **荀爽** e **向秀** têm 似之, "como ele".
 
 ## Leituras
-* [[Wang Huaping 2020]] (pp.257-258), com 聞一多: 夷 = 痍, "ferida de flecha" (公羊傳: 王痍者何？傷乎矢也): nas linhas, um pássaro ferido na caça; depois, o sábio ferido.
+* [[Wang Huaping 2020]] (pp.257-258), com 聞一多: 夷 = 痍, "ferida de flecha" ([[Gongyang Zhuan]]: 王痍者何？傷乎矢也): nas linhas, um pássaro ferido na caça; depois, o sábio ferido.

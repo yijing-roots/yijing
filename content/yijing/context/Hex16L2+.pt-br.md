@@ -13,7 +13,7 @@ title: Hex16L2 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **繫辭** ([[Mawangdui Xici]], col. 43上-43下; [[Jicheng III]] p.83 do PDF): o senhor vê o sinal e age sem esperar o fim do dia. Cita 介于石，不冬日，貞吉 (o nosso mw tem 疥于石): "conhece o sutil e o evidente, o flexível e o firme". É o texto do 繫辭 recebido.
+* **繫辭** ([[Mawangdui Xici]], col. 43上-43下; [[Jicheng III]] p.83 do PDF): o senhor vê o sinal e age sem esperar o fim do dia. Cita 介于石，不冬日，貞吉 (o nosso mw tem 疥于石): "conhece o sutil e o evidente, o flexível e o firme". É o texto do [[Xici]] recebido.
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 介，纖也。與四為艮，艮為石，故「介於石」。 — "fino, pequeno"; as linhas 2-4 formam 艮, a pedra.

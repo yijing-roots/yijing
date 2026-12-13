@@ -27,7 +27,7 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/旅-867_1_1-wbg.png) — [[Zi Tools]] 867_1_1.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/旅-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 曾119 (6 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/旅-201_5_0-wbg.png) — [[Zi Tools]] 201_5_0.
-    * 《說文》：“旅，軍之五百人為旅。从㫃，从从；从，俱也。𣥏，古文旅。古文以為魯、衛之魯。”
+    * [[Shuowen Jiezi]]: “旅，軍之五百人為旅。从㫃，从从；从，俱也。𣥏，古文旅。古文以為魯、衛之魯。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 31: 旅 ("viajar"), com 辶. Ainda não lemos outros estudos sobre esta forma.

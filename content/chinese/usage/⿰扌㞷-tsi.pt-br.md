@@ -32,7 +32,7 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Zhou do Oeste, período médio, c. 950-850 AEC): ![bronze](/chinese/pict/hist/升-1988_1_0-wbg.png) — [[Zi Tools]] 1988_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/升-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 郭.唐.16 (2 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/升-396_7_0-wbg.png) — [[Zi Tools]] 396_7_0.
-    * 《說文》：“升，十龠也。从斗，亦象形。”
+    * [[Shuowen Jiezi]]: “升，十龠也。从斗，亦象形。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 23: 㞷 dá o som; está por 升 ("subir"). Ainda não lemos outros estudos sobre esta forma.

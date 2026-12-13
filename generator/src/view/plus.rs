@@ -40,8 +40,8 @@ fn find<'a>(db: &'a DB, name: &str, folder: &[String]) -> Option<&'a BasePage>
   }
 }
 
-/** whether the page has text (not only a front matter) in this language */
-fn has_text(page: &BasePage, lang: Language) -> bool
+/** whether the page has text (not only a front matter) in this language: `X.<lang>.md`, else the body of `X.md` */
+pub fn has_text(page: &BasePage, lang: Language) -> bool
 {
   let base = config::content().join(page.path.join("/"));
   let file = |ext: &str| { let mut f = base.clone().into_os_string(); f.push(ext); std::path::PathBuf::from(f) };
@@ -136,5 +136,22 @@ mod tests
     assert!(is_companion("Hex07~") && is_companion("元亨利貞+") && !is_companion("Hex07"));
     assert_eq!(base_name("Hex07L1~"), Some("Hex07L1"));
     assert_eq!(base_name("元亨利貞+"), Some("元亨利貞"));
+  }
+}
+
+/**
+ * on a page with no text in the reader's language that has text in another one, a quiet note with a link to it
+ * (the /en/ pages of the pages still only in Portuguese, and the other way round)
+ */
+pub fn untranslated(ctx: &Ctx, page: &BasePage) -> Markup
+{
+  let other = Language::ALL.iter().copied()
+    .find(|&l| l != ctx.t.lang && page.title.get(l).is_some() && has_text(page, l));
+  html!
+  {
+    @if let Some(l) = other.filter(|_| !has_text(page, ctx.t.lang))
+    {
+      p.untranslated { (ctx.t.untranslated) " " a href=(absolute_adress_of_page(page, l).replace(' ', "%20")) hreflang=(l.as_str()) { (ctx.t.untranslated_link) } }
+    }
   }
 }

@@ -103,7 +103,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 父 é a mão (又) que segura algo, talvez um machado de pedra: o homem adulto que trabalha, o pai. O que a mão segura é discutido: um bastão de ensinar (o [[Shuowen Jiezi]]), uma tocha (羅振玉), um machado, sendo 父 a forma original de 斧 (郭沫若).
     * 甫 é 田 (o campo) com 屮 (o broto): a horta (a forma original de 圃, segue 羅振玉). **Nos bronzes mais tardios, 甫 passa a ser escrito com 用 e 父, que dá o som.**
-    * **輔 é 車 (o carro) com 甫 dando o som: as duas varas presas por fora das rodas para aguentar a carga** (segue o 漢語大字典); daí "ajudar, sustentar". 《詩經》: "其車既載，乃棄爾輔" ("o carro já está carregado, e você joga fora os seus 輔").
+    * **輔 é 車 (o carro) com 甫 dando o som: as duas varas presas por fora das rodas para aguentar a carga** (segue o [[Hanyu Da Zidian]]); daí "ajudar, sustentar". [[Shijing]]: "其車既載，乃棄爾輔" ("o carro já está carregado, e você joga fora os seus 輔").
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.2 do PDF].

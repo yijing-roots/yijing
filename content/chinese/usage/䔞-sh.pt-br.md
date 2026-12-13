@@ -19,7 +19,7 @@ No [[Hex47L6]] (困于葛藟), onde o texto recebido tem [[葛]] (a trepadeira k
     * 率: nos ossos e nos bronzes, um fio torcido (糸) com pontos dos dois lados; para o [[CUHK Lexis]], "a corda grossa" (os pontos seriam o brilho da seda ou as fibras soltas do cânhamo); para o [[Shuowen Jiezi]], "a rede de pegar pássaros" (捕鳥畢也), com os cabos em cima e embaixo. Dá o som (lǜ, shuài).
     * Na foto (observação nossa, 2026-12-10): em cima, os dois brotos de 艹; embaixo, um traço vertical comprido que atravessa o fio torcido, com pontos à esquerda e à direita: o 率 de Chu.
 * A tira: o 1º pedaço acaba em …上六困; o 2º começa com 于, e depois vêm 䔞, [[⿳艹𤳳土-sh]], 于, 㓷 e um caractere quebrado.
-* A nota dos editores (p.199 do PDF, p.195 do livro): "「䔞」，《集韻》：「䔞，《博雅》：始也，一曰艸孚甲出也。」或讀爲「葎」，《廣韻》：「葎，蔓草有刺。」" — o 集韻: "䔞: 'começo' (segundo o 博雅); ou 'o broto que rompe a casca'". Ou se lê 葎, "uma erva trepadeira com espinhos" (o 廣韻).
+* A nota dos editores (p.199 do PDF, p.195 do livro): "「䔞」，《集韻》：「䔞，《博雅》：始也，一曰艸孚甲出也。」或讀爲「葎」，《廣韻》：「葎，蔓草有刺。」" — o [[Jiyun]]: "䔞: 'começo' (segundo o 博雅); ou 'o broto que rompe a casca'". Ou se lê 葎, "uma erva trepadeira com espinhos" (o [[Guangyun]]).
 * O [[Shuowen Jiezi]] não tem 䔞; tem "葎，艸也。从艸，律聲" — "葎 é uma erva. Tem 艸, e 律 dá o som".
 * Os três textos: Xangai 困于䔞[[⿳艹𤳳土-sh]], Mawangdui 困于褐纍, o texto recebido 困于葛藟.
 
@@ -44,5 +44,5 @@ Segundo o [[Shangbo Jishi III]], p.116-117 do livro (p.120-121 do PDF):
 ## Interpretações
 * (Editores, 林清源) 䔞 = 葎, a trepadeira com espinhos.
 * (陳劍) 䔞 é um modo de escrever 葛: a planta das cordas.
-* (Os editores, pelo 集韻) 䔞, "o broto que rompe a casca".
+* (Os editores, pelo [[Jiyun]]) 䔞, "o broto que rompe a casca".
 * *(Interpretação nossa)* O kudzu era a fibra de que se faziam cordas e panos (o 褐 de Mawangdui é o pano grosso, e o 葛 o tecido de kudzu): os três textos escrevem a mesma planta por três lados, a planta (葛), o pano (褐) e a corda (䔞). Na linha, quem está preso fica enrolado nessas cordas vivas.

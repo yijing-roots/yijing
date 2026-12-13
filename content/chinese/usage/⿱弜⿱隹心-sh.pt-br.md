@@ -10,7 +10,7 @@ No [[Hex27L2]] e no [[Hex27L5]] (拂經) e no [[Hex27L3]] (拂頤), onde o texto
 :::
 
 ## Fatos
-* Os editores do [[Shangbo III]] imprimem o caractere assim e explicam que ele não está no 《說文》 (《說文》所無); Mawangdui escreve 柫, o texto recebido 拂 e o texto de Fuyang 弗; os editores leem 弗 ("não, contra") ([[Shangbo III]], p.174 do PDF):
+* Os editores do [[Shangbo III]] imprimem o caractere assim e explicam que ele não está no [[Shuowen Jiezi]] (《說文》所無); Mawangdui escreve 柫, o texto recebido 拂 e o texto de Fuyang 弗; os editores leem 弗 ("não, contra") ([[Shangbo III]], p.174 do PDF):
 
   ![Transcrito](/chinese/pict/⿱弜⿱隹心-sh-transcr-wbg.png) — [[Shangbo III]]
 
@@ -31,7 +31,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 弜:
     * Ossos oraculares (dinastia Shang, grupo 歷組; a data desse grupo é discutida, c. 1200-1100 AEC), dois arcos: ![ossos oraculares](/chinese/pict/hist/弜-760_2_2-wbg.png) — [[Zi Tools]] 760_2_2. O [[CUHK Lexis]] não tem 弜.
 * Segundo o [[CUHK Lexis]]:
-    * 弗: nos ossos, duas árvores (ou estacas) e uma flecha amarrada com um fio, cuja outra ponta se prende às árvores: **a flecha de caça com corda (弋射), para recolher a presa e não deixá-la fugir com a flecha** (segue 郭沫若); é o 茀矢 do 《周禮》. Depois a forma se simplificou em duas hastes com um fio. Já nos ossos e nos bronzes, 弗 é a negação "não".
+    * 弗: nos ossos, duas árvores (ou estacas) e uma flecha amarrada com um fio, cuja outra ponta se prende às árvores: **a flecha de caça com corda (弋射), para recolher a presa e não deixá-la fugir com a flecha** (segue 郭沫若); é o 茀矢 do [[Zhouli]]. Depois a forma se simplificou em duas hastes com um fio. Já nos ossos e nos bronzes, 弗 é a negação "não".
     * O [[Shuowen Jiezi]] explica 弗 como "撟" ("endireitar"), que 段玉裁 liga à ferramenta de endireitar flechas.
 
 ### Na literatura
@@ -44,7 +44,7 @@ Segundo o [[Shangbo Jishi III]], p.80-85 do livro (p.84-89 do PDF):
 * 廖名春 (2004-04-16): a parte de cima, 弜, é 彊 ("forte"); 弜經 = "esforçar-se na gestão".
 * 徐在國 (2004-04-24): segundo 王國維, 弜 é a forma original de 柲; 弜 e 隹 dariam o som, e por isso a troca com 柫, 弗, 拂.
 * 陳偉武 (2004-12): lido 拂; segue 李鏡池: 拂經 = "abrir caminhos nos campos".
-* 曹建國 (2005-12-05): lido 拂 ("bater", o 說文: 過擊也): 拂經, "abrir a terra para plantar".
+* 曹建國 (2005-12-05): lido 拂 ("bater", o [[Shuowen Jiezi]]: 過擊也): 拂經, "abrir a terra para plantar".
 * [[Lin Zhipeng 2007]]: 拂 = "contrariar"; 經 = 徑 ("o caminho"): sair do caminho.
 * 蕭聖中 (2008-09): 拂 = "virar": virar o pescoço para trás.
 

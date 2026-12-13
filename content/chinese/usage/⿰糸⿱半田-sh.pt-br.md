@@ -22,7 +22,7 @@ No [[Hex06L6]] (或錫之鞶帶, no texto recebido), onde o texto recebido tem �
     * 田: o campo dividido em lotes (um quadrado com uma cruz dentro).
     * 半 sobre 田 forma 畔 em outro arranjo (畔 tem 田 ao lado de 半): "a borda do campo, o limite entre dois campos".
     * Na foto: 糸 à esquerda; à direita, uns traços curtos em cima e um 田 embaixo.
-* A nota dos editores ([[Shangbo III]], p.148 do PDF): 「"⿰糸⿱半田"字从糸、从田，半聲。"半"即"㪵"之省」: tem 糸 e 田, e 半 dá o som; o 半 é o 㪵 abreviado. Citam o [[Shuowen Jiezi]], parte 斗: 「㪵，量物分半也，从斗、半，半亦聲」, "㪵: medir uma coisa dividindo-a ao meio; tem 斗 (a concha de medir) e 半, e 半 também dá o som". Lêem ⿰糸⿱半田𦄂 como 鞶帶, porque ⿰糸⿱半田 e 鞶 têm som parecido; o 說文 (parte 革) diz: 「鞶，大帶也。《易》曰：或錫之鞶帶」, "鞶: o cinto largo. O Yijing diz: 或錫之鞶帶".
+* A nota dos editores ([[Shangbo III]], p.148 do PDF): 「"⿰糸⿱半田"字从糸、从田，半聲。"半"即"㪵"之省」: tem 糸 e 田, e 半 dá o som; o 半 é o 㪵 abreviado. Citam o [[Shuowen Jiezi]], parte 斗: 「㪵，量物分半也，从斗、半，半亦聲」, "㪵: medir uma coisa dividindo-a ao meio; tem 斗 (a concha de medir) e 半, e 半 também dá o som". Lêem ⿰糸⿱半田𦄂 como 鞶帶, porque ⿰糸⿱半田 e 鞶 têm som parecido; o [[Shuowen Jiezi]] (parte 革) diz: 「鞶，大帶也。《易》曰：或錫之鞶帶」, "鞶: o cinto largo. O Yijing diz: 或錫之鞶帶".
     * O [[Shangbo Jishi III]] reimprime esta nota com 緢 (艹 sobre 田) e 料 no lugar do caractere e de 㪵; na nota original (conferida em 2026-12-08), os editores escrevem 半 sobre 田, e 㪵 (半 ao lado de 斗).
 * Mawangdui tem 般, e o texto recebido 鞶.
 * Nenhum dicionário Unicode tem ⿰糸⿱半田. [[Unearthing the Changes]] escreve com um caractere da área de uso privado (U+EA70), com a mesma forma. A imagem usada no texto é composta por nós a partir da fonte do site.
@@ -52,5 +52,5 @@ Segundo o [[Shangbo Jishi III]], p.33-34 do livro (p.37-38 do PDF):
 * 李零 (2006-04): também 糸 com 畔 dando o som.
 
 ## Interpretações
-* (Editores, 周波, 李零) Lido 鞶, o cinto largo (de couro, segundo o 說文 parte 革), pelo som. 鞶帶 é o cinto que o soberano dá como honra.
+* (Editores, 周波, 李零) Lido 鞶, o cinto largo (de couro, segundo o [[Shuowen Jiezi]] parte 革), pelo som. 鞶帶 é o cinto que o soberano dá como honra.
 * *(Interpretação nossa, a verificar)* Pelo desenho: em vez do couro (革) de 鞶, o manuscrito usa o fio (糸), um cinto tecido; e o 半 (metade) sobre o 田 (campo) desenha a linha que divide os campos, o limite (畔). Um cinto também é uma linha que divide o corpo em duas metades. A linha fala de um cinto recebido e tirado três vezes numa manhã ([[𪊬-sh]]): a honra marca um limite que pode ser desfeito.

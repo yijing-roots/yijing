@@ -10,13 +10,13 @@
   addforms.py merge PAGE C SRC         insert the lines printed by `zt`/`xxt` for C (read from stdin) into the
                                        bullet "* C:" of PAGE's Formas antigas, ordered by script (oracle bones,
                                        bronzes, Chu, Qin, Han, the rest), and name SRC in the section's first line
-  addforms.py charfill C...            character pages (charpage.py): one zi.tools form per script, saved in
-                                       research/charmanual/forms.yaml (C: zt) and the page rebuilt
+  addforms.py charfill C...            character pages (@FORMS@): one zi.tools form per script, saved in
+                                       research/chardata/forms.yaml (C: zt) and research/chardata/forms.json
   addforms.py compfill C X...          the same for the component X shown with @FORMS:X@ (C: comp: {X: {zt}})
 Only the character is sent to the sites (through zt.py / xxt.py)."""
 import sys, os, re, subprocess
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import charpage as cp
+import chardata as cp
 R = cp.R; HIST = cp.HIST; T = os.path.join(R, 'research/tools')
 
 def zt_list(c):
@@ -177,10 +177,9 @@ def char_lab(f, c):
     return d + (f', forma de {ch}' if ch != c else '')
 
 def save_zt(c, x, sel):
-    """keep the chosen zi.tools forms in forms.yaml (entry c: zt, or comp: {x: {zt}}), then rebuild the page with
-    charpage.py if it was in sync with its template (otherwise it is left alone: see research/tools/pagesync.py)"""
+    """keep the chosen zi.tools forms in forms.yaml (entry c: zt, or comp: {x: {zt}}), then rewrite C's entry of
+    research/chardata/forms.json (chardata.py), from which the generator fills the page's @FORMS@ block"""
     page = os.path.join(R, 'content/chinese', c + '.pt-br.md')
-    before = cp.render(c, save=False)
     zt = {}
     for k, f in sel.items():
         q = x or c; fn = os.path.join(HIST, f'{q}-{f[1]}-wbg.png')
@@ -190,20 +189,19 @@ def save_zt(c, x, sel):
     e = dict(cp.load_sel().get(c) or {})
     if x: e.setdefault('comp', {}).setdefault(x, {})['zt'] = zt
     else: e['zt'] = zt
-    if not zt and not x:
+    if not zt and not x and os.path.exists(page):
         e.pop('zt', None)
-        tp = os.path.join(cp.MAN, c + '.md'); t = open(tp).read(); line = f'* O [[Zi Tools]] não tem formas antigas de {c}.'
-        if line not in t:   # a fact about the page, written into the template at the end of Formas antigas
+        t = open(page).read(); line = f'* O [[Zi Tools]] não tem formas antigas de {c}.'
+        if line not in t:   # a fact about the page, written at the end of Formas antigas
             a = t.index('### Formas antigas'); b = t.find('\n#', a + 5); b = len(t) if b < 0 else b
             sec = t[a:b].rstrip('\n'); t = t[:a] + sec + '\n' + line + t[a + len(sec):]
-            open(tp, 'w').write(t)
+            open(page, 'w').write(t)
     cp.set_sel(c, e)
-    if os.path.exists(page) and open(page).read() != before:
-        print(c, ': the page differs from its template; forms.yaml updated, page not rebuilt (pagesync.py --diff', c + ')')
-    else: cp.build(c)
+    data = cp.load(); mk = cp.markers()
+    if c in mk: data[c] = cp.entry(c, mk[c]); cp.write(data)
 
 def charfill(c):
-    """character pages (charpage.py format): one zi.tools form per script, kept in forms.yaml (zt)"""
+    """character pages (@FORMS@): one zi.tools form per script, kept in forms.yaml (zt)"""
     fs = zt_list(c)
     sel = {}
     for k, _, _ in CHEAD:

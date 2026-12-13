@@ -29,7 +29,7 @@ No [[Hex21L4]], onde o texto recebido tem 噬乾胏 (噬, "morder"; 乾, "seco";
     * 王: aqui provavelmente 玉 (o jade; na escrita antiga, 王 e 玉 se parecem).
     * 豊: o vaso de pé (豆) cheio de jade ou de oferendas: o rito (é o 禮 antigo); dá o som (lǐ).
 * O caractere não existe no Unicode e, segundo Zhang Zhenglang, não está em nenhum dicionário ("字書所無").
-* Nota de Zhang citada por [[Jicheng III]]: o 《經典釋文》 traz, de Ma Rong, "胏, carne com osso" (有骨謂之胏).
+* Nota de Zhang citada por [[Jicheng III]]: o [[Jingdian Shiwen]] traz, de Ma Rong, "胏, carne com osso" (有骨謂之胏).
 * No mesmo hexagrama, o [[Hex21L3]] tem 腊肉 e o [[Hex21L5]] tem 乾肉: as três linhas falam de comer carne seca.
 * O Manuscrito de Fuyang tem uma lacuna antes de 金矢.
 
@@ -49,7 +49,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.13 do PDF].
 * [[Zhang Zhenglang]], 《六十四卦》校勘記, nota 146 (sobre o [[Hex21L4]]; p.90 do livro; escrita à mão; nossa leitura): é a fonte da nota do [[Jicheng III]] acima. Ele acrescenta que o caractere "字書所無", **não está em nenhum dicionário**.
-* [[Ding Sixin 2011]], p.457 e nota 2 (sobre o [[Hex21L4]]): "璭從豊聲，豊、胏均屬脂部，來莊鄰紐，故璭可讀作胏" — o caractere tem o som de 豊, e 豊 e 胏 tinham rima igual e iniciais próximas; lê-se 胏 (seguindo 王輝,《古文字通假字典》, p.531). Sobre a leitura 體 de 張政烺: "《〈六十四卦〉校勘記》說誤，不可從" ("a explicação do 校勘記 está errada"). O sentido seria o do 玉篇: 胏 = "carne seca com osso".
+* [[Ding Sixin 2011]], p.457 e nota 2 (sobre o [[Hex21L4]]): "璭從豊聲，豊、胏均屬脂部，來莊鄰紐，故璭可讀作胏" — o caractere tem o som de 豊, e 豊 e 胏 tinham rima igual e iniciais próximas; lê-se 胏 (seguindo 王輝,《古文字通假字典》, p.531). Sobre a leitura 體 de 張政烺: "《〈六十四卦〉校勘記》說誤，不可從" ("a explicação do 校勘記 está errada"). O sentido seria o do [[Yupian]]: 胏 = "carne seca com osso".
 * [[Hou Naifeng 2009]] (pp.176-178): transcreve a mesma forma. No 案: tem 豊 como som, e 胏 tem 𠂔; 豊 e 𠂔 tinham a mesma rima (脂部).
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 

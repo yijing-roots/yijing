@@ -3,7 +3,7 @@ title: 𨔵 por 遯 (Guicang reunido por Ma Guohan)
 ---
 No nome do [[Hex33]], o [[Guicang]] reunido por 馬國翰 (玉函山房輯佚書) escreve 𨔵 (nome 58), como as tiras de Wangjiatai ([[𨔵-wj]]).
 
-**Não é um manuscrito**: são citações do 歸藏 reunidas no séc. XIX; não temos o livro de 馬國翰, só a forma impressa por Shaughnessy.
+**Não é um manuscrito**: são citações do [[Guicang]] reunidas no séc. XIX; não temos o livro de 馬國翰, só a forma impressa por Shaughnessy.
 
 ## Fatos
 * [[Unearthing the Changes]] imprime:

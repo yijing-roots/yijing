@@ -57,11 +57,11 @@ Segundo o [[Shangbo Jishi III]], p.29-30 do livro (p.33-34 do PDF):
 * 楊澤生 (2004-05-08; 2006-01): 懥 se lê 恎, "temer". Como Mawangdui tem 洫, também se pode ler 恤, "cuidado, preocupação". Vê no caractere o elemento 歨 (um pé) e o aproxima de 涉 ("atravessar a vau"); um caractere do vaso do rei de Zhongshan (中山王壺) com o mesmo elemento se lê 恤.
 * 何琳儀 e 程燕 (2004-05-16): o caractere tem 豈 e 心: 愷, lido 窒. (2005-04): transcrevem com outra forma (difícil de ler na digitalização), também lida 窒.
 * 蘇建洲 (2005-10-30): lê 步, e 步 como 怖, "temer".
-* 何琳儀, 程燕 e 房振三 (2006-01): o 古文 de 陟 no 說文 tem 人; 人 e 心 se trocam, ou o 心 veio por contágio do caractere seguinte, que tem 心. Lêem 陟, e 陟 como 窒.
+* 何琳儀, 程燕 e 房振三 (2006-01): o 古文 de 陟 no [[Shuowen Jiezi]] tem 人; 人 e 心 se trocam, ou o 心 veio por contágio do caractere seguinte, que tem 心. Lêem 陟, e 陟 como 窒.
 * 陳斯鵬 (2006-04-01): 疐 é "andar e ser impedido"; o "coração impedido" também se chamava 疐, e por isso se acrescentou 心: 懥. 懥 e 窒 têm som parecido e sentido próximo.
 * 房振三 (2006-05): transcreve os dois caracteres como 步 (ou 止) sobre 心 e ⿱啇心, lidos 陟惕, de som próximo a 窒惕.
 * 蕭漢明 (2007-06): 懥 é "irado"; lê o caractere seguinte com outro de som parecido (a forma é difícil de ler na digitalização): falar, por raiva, de modo muito diferente do habitual.
-* 蔡飛舟 (2013-06): o 玉篇 (parte 心) diz 「懥，恨也」, "ressentimento"; 懥惕 = arrepender-se e ficar alerta.
+* 蔡飛舟 (2013-06): o [[Yupian]] (parte 心) diz 「懥，恨也」, "ressentimento"; 懥惕 = arrepender-se e ficar alerta.
 * Os organizadores do [[Shangbo Jishi III]]: 疐 (com ou sem 心) também aparece no vaso do rei de Zhongshan e em dois outros textos de Xangai (vol. 5, 融師有成氏, tira 5; vol. 6, 慎子曰恭儉, tira 1).
 
 Segundo o [[Shangbo Duben III]] (陳惠玲 e 季旭昇, p.11):
@@ -69,7 +69,7 @@ Segundo o [[Shangbo Duben III]] (陳惠玲 e 季旭昇, p.11):
 * O livro relata as leituras de 何琳儀 e 程燕 (豈 sobre 心: 愷, "raiva", lido 窒) e de 楊澤生 (涉).
 * "O caractere tem 心 e 疐 (escrito como 步 com 田 no meio)". 朱賜麟 apoia a leitura 懥.
 * 季旭昇:
-    * A forma de pé + 田 + pé aparece no 說文 (古文 de 陟 e de 遠), na 三體石經 (遠), no 汗簡 (陟, 涉, 步, 遠), no vaso 中山王方壺 e nas tiras de 包山 (25, 105, 116, 151, 167, 194). Antes ela era lida 步, 陟 ou 袁.
+    * A forma de pé + 田 + pé aparece no [[Shuowen Jiezi]] (古文 de 陟 e de 遠), na 三體石經 (遠), no [[Hanjian]] (陟, 涉, 步, 遠), no vaso 中山王方壺 e nas tiras de 包山 (25, 105, 116, 151, 167, 194). Antes ela era lida 步, 陟 ou 袁.
     * Aqui, as leituras 涉, 步 e 遠 não se ligam nem ao 窒 do texto recebido nem ao 洫 de Mawangdui; a leitura 疐 se liga facilmente.
     * 疐 e 窒 têm o mesmo som (inicial 知, rima 質), e o som é parecido com o de 洫.
     * Pela forma: o 屮 de cima de 疐 virou 止 (como no bronze 楚簋), e a parte do meio virou 田; assim surgiu esta forma.

@@ -14,7 +14,7 @@ No [[Hex48L5]] (井冽寒泉食), onde o texto recebido tem 冽 ("gelado"; os ed
 
   ![Transcrito](/chinese/pict/⿱㓹水-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota, explicam ([[Shangbo III]], p.202 do PDF): "de 水, com o som da parte de cima"; a parte de cima seria uma variante de 㓹, que o 《說文》 dá como a forma 籀文 de 銳 ("ponta"); o 《類篇》 lhe dá também o som de 列. Lido 洌, que o 《說文》 explica como "água límpida".
+* Na nota, explicam ([[Shangbo III]], p.202 do PDF): "de 水, com o som da parte de cima"; a parte de cima seria uma variante de 㓹, que o [[Shuowen Jiezi]] dá como a forma 籀文 de 銳 ("ponta"); o 《類篇》 lhe dá também o som de 列. Lido 洌, que o [[Shuowen Jiezi]] explica como "água límpida".
 * **Composição:** ⿱㓹水
     * 㓹 (em cima): segundo 季旭昇, 匸 / 𠃊 (um canto fechado, um lugar escondido) com dois 火 (o fogo) e, ao lado, 刀 (a faca) ou 戈 (a arma); o fogo que queima no canto: o sentido de 烈 ("ardente"); dá o som (liè).
     * 水 (embaixo): a água.
@@ -30,7 +30,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 列:
     * Bronze (Zhou do Oeste, período final, c. 877-771 AEC): ![bronze](/chinese/pict/hist/列-494_5_0-wbg.png) — [[Zi Tools]] 494_5_0.
 * 洌:
-    * Clássicos em pedra de 熹平 (熹平石經, 175-183 EC): ![clássicos em pedra](/chinese/pict/hist/洌-36_9-wbg.png) — [[Zi Tools]] 36_9. Não sabemos de que clássico é esta forma (as pedras têm também o 《詩經》, onde 洌 aparece). O texto recebido do [[Hex48L5]] tem 冽 (com 冫, o gelo), não 洌.
+    * Clássicos em pedra de 熹平 (熹平石經, 175-183 EC): ![clássicos em pedra](/chinese/pict/hist/洌-36_9-wbg.png) — [[Zi Tools]] 36_9. Não sabemos de que clássico é esta forma (as pedras têm também o [[Shijing]], onde 洌 aparece). O texto recebido do [[Hex48L5]] tem 冽 (com 冫, o gelo), não 洌.
 * Segundo o [[CUHK Lexis]]:
     * 列 é 刀 (a faca) com 歺 (o osso descarnado), que também dá o som: "cortar, separar" (mais tarde escrito 裂); daí "a fila, a fileira".
     * 銳 é 金 com 兌 dando o som: a ponta fina do capim, "afiado".

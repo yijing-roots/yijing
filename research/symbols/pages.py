@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Writes content/symbols/*.md from the data below (summaries of the three symbol dictionaries,
-made by reading srcmat/symbols/digest*.txt / research/tools/symdict.py), and the index page.
+made by reading srcmat/symbols/digest*.txt / research/tools/symdict.py), and the index page:
+X.md (the titles), X.pt-br.md (from S and china.py) and X.en.md (from en.py, the English of the same items).
 Run: python3 research/symbols/pages.py"""
 import os
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'content', 'symbols')
@@ -272,14 +273,41 @@ S = [
  ['即: chegar ao vaso cheio de comida, "ir até, estar junto". Nos ritos, a comida no vaso era também a oferta aos ancestrais.']),
 ]
 
-def write(fn, en, pt, body):
+import sys; sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tools'))
+import srcnames
+
+def write(fn, en, pt, body, body_en=None):
     with open(os.path.join(OUT, fn + '.md'), 'w') as f:
         f.write(f'---\ntitle:\n  en: {en}\n  pt-br: {pt}\n---\n')
     with open(os.path.join(OUT, fn + '.pt-br.md'), 'w') as f:
-        f.write(f'---\ntitle: {pt}\n---\n' + body)  # without front matter the generator skips the file
+        f.write(f'---\ntitle: {pt}\n---\n' + srcnames.convert(body))  # 說文 -> [[Shuowen Jiezi]]…  # without front matter the generator skips the file
+    if body_en is not None:
+        with open(os.path.join(OUT, fn + '.en.md'), 'w') as f:
+            f.write(f'---\ntitle: {en}\n---\n' + srcnames.convert(body_en))
+
+def english(fn, chars, dicts, china, ours, cn):
+    """the English body of a symbol page, from en.py (the same items as the Portuguese, in the same order)"""
+    e = EN[fn]
+    for k, pt_items in (('chars', chars), ('dicts', dicts), ('china', china), ('ours', ours), ('cn', cn)):
+        assert len(e[k]) == len(pt_items), f'en.py {fn}.{k}: {len(e[k])} items, the Portuguese has {len(pt_items)}'
+    b = ['In the drawings: ' + '; '.join(f'{c} ({d})' for (c, _), d in zip(chars, e['chars'])) + '.', '',
+         '## In the symbol dictionaries',
+         "Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.", '']
+    b += [f'* {src} ({loc.replace("verbete", "entry").replace(" e ", " and ")}): {txt}' for (src, loc, _), txt in zip(dicts, e['dicts'])]
+    if e['china']:
+        b += ['', '## On China, in the dictionaries', 'What the dictionaries say about China was not checked in the Chinese sources, unless it is said.', '']
+        b += [f'* {x}' for x in e['china']]
+    if e['cn']:
+        b += ['', '## In ancient China', 'From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).', '']
+        b += [f'* {x}' for x in e['cn']]
+    if e['ours']:
+        b += ['', '## With the drawings', '']
+        b += [f'* {x}' + ('' if 'our interpretation' in x else ' (our interpretation)') for x in e['ours']]
+    return '\n'.join(b) + '\n'
 
 import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from china import CN
+from en import EN
 for fn, pt, chars, dicts, china, ours in S:
     b = ['Nos desenhos: ' + '; '.join(f'{c} ({d})' for c, d in chars) + '.', '',
          '## Nos dicionários de símbolos',
@@ -294,10 +322,13 @@ for fn, pt, chars, dicts, china, ours in S:
     if ours:
         b += ['', '## Com os desenhos', '']
         b += [f'* {x}' + ('' if 'interpretação nossa' in x else ' (interpretação nossa)') for x in ours]
-    write(fn, fn, pt, '\n'.join(b) + '\n')
+    write(fn, EN[fn]['title'], pt, '\n'.join(b) + '\n', english(fn, chars, dicts, china, ours, CN.get(fn) or []))
 
 idx = ['Os desenhos dos caracteres antigos mostram coisas (a árvore, o pé, a lua, a concha…) que também são símbolos em muitas culturas. Estas páginas reúnem o que dizem deles três dicionários de símbolos ([[Cirlot]], [[Chevalier Gheerbrant]] e [[Chetwynd]]), que leem os símbolos pela mitologia comparada e pela psicologia de Jung: os arquétipos do inconsciente coletivo.',
        '', 'Cada página tem também uma seção "Na China antiga", com o que dizem livros sobre a China antiga ([[Granet 1919]], [[Rutt]], [[Chang 1983]], [[Eberhard]], [[Wang Xiaodun]], [[Ye Shuxian]], [[Allan 1991]], [[Allan 1997]], [[Benebell Wen]], [[Wen Yiduo]]) e os poemas do Shijing onde a mesma imagem aparece.', '', 'São interpretações, não fatos sobre a China antiga: ajudam a pensar o que um desenho pode evocar, ao lado das leituras dos estudiosos chineses, que ficam na página de cada caractere.', '', '## Símbolos', '']
 idx += [f'* [[{fn}]]: ' + ' '.join(c for c, _ in chars) for fn, pt, chars, *_ in sorted(S, key=lambda x: x[1])]
-write('index', 'Symbols', 'Símbolos', '\n'.join(idx) + '\n')
+idx_en = ['The drawings of the old characters show things (the tree, the foot, the moon, the shell…) that are also symbols in many cultures. These pages gather what three dictionaries of symbols say about them ([[Cirlot]], [[Chevalier Gheerbrant]] and [[Chetwynd]]), which read symbols through comparative mythology and Jung\'s psychology: the archetypes of the collective unconscious.',
+       '', 'Each page also has a section "In ancient China", with what books on ancient China say ([[Granet 1919]], [[Rutt]], [[Chang 1983]], [[Eberhard]], [[Wang Xiaodun]], [[Ye Shuxian]], [[Allan 1991]], [[Allan 1997]], [[Benebell Wen]], [[Wen Yiduo]]) and the poems of the Shijing where the same image appears.', '', 'They are interpretations, not facts about ancient China: they help to think about what a drawing may evoke, beside the readings of the Chinese scholars, which are on the page of each character.', '', '## Symbols', '']
+idx_en += [f'* [[{fn}]]: ' + ' '.join(c for c, _ in chars) for fn, pt, chars, *_ in sorted(S, key=lambda x: EN[x[0]]['title'])]
+write('index', 'Symbols', 'Símbolos', '\n'.join(idx) + '\n', '\n'.join(idx_en) + '\n')
 print(len(S), 'symbols')

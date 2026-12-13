@@ -14,7 +14,7 @@ No [[Hex53L2]] (鴻漸于磐), onde o texto recebido tem 磐 ("rocha grande"), o
 
   ![Transcrito](/chinese/pict/𡋴-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* A nota dos editores (p.208 do PDF): "𡋴 é também o caractere 阪". Citam o 集韻 ("阪: também se escreve com 土 ou com 山") e o [[Shuowen Jiezi]] (𨸏部: "o que tem declive chama-se 阪; outro sentido: dique de um pântano; outro: a encosta de um monte"). "O ganso selvagem tem no declive um lugar seguro para pousar". E: "𡋴 talvez se leia 磐".
+* A nota dos editores (p.208 do PDF): "𡋴 é também o caractere 阪". Citam o [[Jiyun]] ("阪: também se escreve com 土 ou com 山") e o [[Shuowen Jiezi]] (𨸏部: "o que tem declive chama-se 阪; outro sentido: dique de um pântano; outro: a encosta de um monte"). "O ganso selvagem tem no declive um lugar seguro para pousar". E: "𡋴 talvez se leia 磐".
 * **Composição:** ⿱阪土
     * 阪: 阝 (阜, o monte, a encosta com degraus) com 反 (a mão 又 sob o rochedo 厂, "virar"), que dá o som (bǎn): "o declive".
     * 土: a terra, o monte de terra.
@@ -32,7 +32,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Bronze (início da dinastia Zhou do Oeste, c. 1046-950 AEC), 坂: ![bronze](/chinese/pict/hist/坂-1880_5_0-wbg.png) — [[Zi Tools]] 1880_5_0.
     * Tiras de bambu de Chu (上博, séc. IV AEC), 坂 escrito com 反 sobre 土: ![tiras de Chu](/chinese/pict/hist/坂-1143_2_0-wbg.png) — [[Zi Tools]] 1143_2_0.
     * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC), 阪: ![tiras de Qin](/chinese/pict/hist/阪-402_5_1-wbg.png) — [[Zi Tools]] 402_5_1; o [[CUHK Lexis]] cita 睡虎地秦簡．日書甲種 75 verso.
-* Segundo o [[CUHK Lexis]] (verbete 阪): nos bronzes, 阪 é nome de pessoa (二十年鄭令戈, CHANT 11372, Reinos Combatentes). O 集韻 diz que 阪 também se escreve com 土; as tiras de Chu acrescentam 土 como sinal de sentido. Nas tiras de Chu, 𡋴 tem o sentido próprio, "declive": no 曹沫之陳, "行𡋴濟障" quer dizer passar pelo declive e atravessar o dique (segue 李零).
+* Segundo o [[CUHK Lexis]] (verbete 阪): nos bronzes, 阪 é nome de pessoa (二十年鄭令戈, CHANT 11372, Reinos Combatentes). O [[Jiyun]] diz que 阪 também se escreve com 土; as tiras de Chu acrescentam 土 como sinal de sentido. Nas tiras de Chu, 𡋴 tem o sentido próprio, "declive": no 曹沫之陳, "行𡋴濟障" quer dizer passar pelo declive e atravessar o dique (segue 李零).
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.133-134 do livro (p.137-138 do PDF), sobre o [[Hex53L2]]: os editores: o mesmo que 阪, onde o ganso tem um lugar seguro para pousar; ou, como no texto recebido, lido 磐 ("a pedra grande"); Mawangdui tem 坂. O 酓 (beber) é 酒 em Mawangdui e 飲 no texto recebido. Nenhum estudioso discute a forma.

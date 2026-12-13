@@ -27,7 +27,7 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC, forma de 恒): ![bronze](/chinese/pict/hist/恒-1864_4_0-wbg.png) — [[Zi Tools]] 1864_4_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/恆-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.137反 (69 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC, forma de 恒): ![tiras de Qin](/chinese/pict/hist/恒-376_2_0-wbg.png) — [[Zi Tools]] 376_2_0.
-    * 《說文》：“恆，常也。从心，从舟，在二之閒上下，心以舟施恆也。𠄨，古文恆从月。《詩》曰：‘如月之恆。’”
+    * [[Shuowen Jiezi]]: “恆，常也。从心，从舟，在二之閒上下，心以舟施恆也。𠄨，古文恆从月。《詩》曰：‘如月之恆。’”
 
 ### Na literatura
 * [[Tsinghua IV]]: 恆. Ainda não lemos outros estudos sobre esta forma.

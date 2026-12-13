@@ -122,6 +122,11 @@ pub struct BasePage
 
   #[serde(default)]
   pub is_empty: bool,
+
+  /** `redirect: <page name>`: the page was renamed, and its old name sends the reader to the new one (a wikilink
+   * target, as in [[…]]); usually in the stub `X.md`, for every language (see build::redirect) */
+  #[serde(default)]
+  pub redirect: Option<String>,
 }
 
 impl BasePage
@@ -175,6 +180,8 @@ impl BasePage
       }
     }
 
+    if added.redirect.is_some() && self.redirect.is_none() { self.redirect = added.redirect; }
+
     if let Some(inline_text) = added.inline_text
     {
       assert!(self.inline_text.is_none());
@@ -187,7 +194,7 @@ impl Default for BasePage
 {
   fn default() -> Self
   {
-    Self { path: Default::default(), inline_img: None, inline_text: None, title: MultiLang::Single(String::new()), pinyin: Default::default(), description: Default::default(), short: None, is_empty: false }
+    Self { path: Default::default(), inline_img: None, inline_text: None, title: MultiLang::Single(String::new()), pinyin: Default::default(), description: Default::default(), short: None, is_empty: false, redirect: None }
   }
 }
 

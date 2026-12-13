@@ -1,3 +1,4 @@
+import sys as _s, os as _o; _s.path.insert(0, _o.path.join(_o.path.dirname(_o.path.abspath(__file__)), '..', 'tools')); import srcnames
 import sys, os, json
 sys.path.insert(0,'/home/machina/.claude/jobs/093c431c/tmp/scripts')
 from pages import P, where, PDFPAGE
@@ -53,5 +54,5 @@ inline_img: "/chinese/pict/{x}-tsi-transcr-wbg.png"
     if d.get('ours'): L.append("* "+d['ours']+" (interpretação nossa)")
     else: L.append("* Nenhuma ainda.")
     open(f'{C}/usage/{x}-tsi.md','w').write(stub)
-    open(f'{C}/usage/{x}-tsi.pt-br.md','w').write('\n'.join(L)+'\n')
+    open(f'{C}/usage/{x}-tsi.pt-br.md','w').write(srcnames.convert('\n'.join(L)+'\n'))  # 說文 -> [[Shuowen Jiezi]]…
 print('ok')

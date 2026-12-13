@@ -1,7 +1,7 @@
 ---
 title: Lua
 ---
-Nos desenhos: 恆 (a lua entre duas linhas (亙)); 夙 (a pessoa com as mãos estendidas para a lua); 有 (para o 說文, a lua (o [[CUHK Lexis]] diz que é a carne)).
+Nos desenhos: 恆 (a lua entre duas linhas (亙)); 夙 (a pessoa com as mãos estendidas para a lua); 有 (para o [[Shuowen Jiezi]], a lua (o [[CUHK Lexis]] diz que é a carne)).
 
 ## Nos dicionários de símbolos
 Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do inconsciente coletivo). São interpretações, resumidas por nós.
@@ -19,5 +19,5 @@ Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuoz
 
 ## Com os desenhos
 
-* 恆: o 說文 cita o Shijing, "如月之恆", "como a lua constante". A lua é constante justamente porque muda e volta sempre: o mesmo paradoxo que os dicionários descrevem (a lua como renovação periódica). (interpretação nossa)
+* 恆: o [[Shuowen Jiezi]] cita o Shijing, "如月之恆", "como a lua constante". A lua é constante justamente porque muda e volta sempre: o mesmo paradoxo que os dicionários descrevem (a lua como renovação periódica). (interpretação nossa)
 * 夙: a pessoa diante da lua, ainda de noite; para 趙誠, um sacrifício à lua. (interpretação nossa)

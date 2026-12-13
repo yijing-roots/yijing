@@ -12,12 +12,12 @@ Desenho à mão do editor (à esquerda) e foto da tira (à direita), parte de ba
 :::
 
 ## Fatos
-* O 釋文 do editor imprime a tira 155 como 之上吉非則兇・九三日⿸厂瓜之離, e o caractere assim:
+* A transcrição do editor imprime a tira 155 como 之上吉非則兇・九三日⿸厂瓜之離, e o caractere assim:
 
   ![Han Ziqiang](/chinese/pict/⿸厂瓜-fu-han-wbg.png) — [[Fuyang]] \[p.73 do PDF]
 
 * Na nota que segue (今本與帛書), o editor escreve o mesmo caractere e põe a forma de Mawangdui entre parênteses, como leitura: 日⿸厂瓜(⿰衤畟)之離. Ele não comenta a forma.
-* No estudo (p.130 do livro), o editor escreve a forma de Fuyang com o mesmo caractere impresso e cita o 說文 para ela: "日在西方時側也，从日，仄聲" ("o sol no oeste, quando está inclinado; feito de 日, com 仄 pelo som"), e conclui: 阜易作「⿸厂瓜」，是本字, "Fuyang tem a forma original". Isto é: para ele, é a forma do 說文 para 昃 (日 dentro de 仄, o abrigo 厂 com a pessoa 人), e o que a fonte imprime como 瓜 seria 日 sobre 人 (leitura nossa da nota). Ele cita também 《漢靈臺碑》, 《造橋碑》 e 《郙閣頌》 (pedras Han) para mostrar que a forma de Mawangdui é uma variante de 稷, usada pelo som de 昃 — [[Fuyang]].
+* No estudo (p.130 do livro), o editor escreve a forma de Fuyang com o mesmo caractere impresso e cita o [[Shuowen Jiezi]] para ela: "日在西方時側也，从日，仄聲" ("o sol no oeste, quando está inclinado; feito de 日, com 仄 pelo som"), e conclui: 阜易作「⿸厂瓜」，是本字, "Fuyang tem a forma original". Isto é: para ele, é a forma do [[Shuowen Jiezi]] para 昃 (日 dentro de 仄, o abrigo 厂 com a pessoa 人), e o que a fonte imprime como 瓜 seria 日 sobre 人 (leitura nossa da nota). Ele cita também 《漢靈臺碑》, 《造橋碑》 e 《郙閣頌》 (pedras Han) para mostrar que a forma de Mawangdui é uma variante de 稷, usada pelo som de 昃 — [[Fuyang]].
 * [[Unearthing the Changes]] escreve 昃 (p.239 do PDF).
 * No desenho, o caractere tem um traço por cima e outro à esquerda (厂) e, dentro, uma forma com uma caixa (日?) e traços que descem. A foto e o desenho do livro são pequenos (o caractere tem uns 20 pixels): não dá para conferir se é mesmo 瓜. O livro que temos é um PDF: não está entre os livros impressos que vamos fotografar.
 * **Composição** (da forma impressa): ⿸厂瓜
@@ -36,8 +36,8 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
     * Bronze (Primaveras e Outonos, período final, c. 570-476 AEC): ![bronze](/chinese/pict/hist/昃-xxt-jw1-wbg.png) — [[Xiaoxuetang]], 火侯𣅔戈 春秋晚期 集成11123.
     * Tiras de Chu (包山, c. 316 AEC): ![tiras de Chu](/chinese/pict/hist/昃-645_10_0-wbg.png) — [[Zi Tools]] 645_10_0. Um traço por cima e outro à esquerda (como 厂), e dentro o sol (日) com duas pernas.
     * Escrita de Chu (包山, túmulo de c. 316 AEC): ![escrita de Chu](/chinese/pict/hist/昃-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.181.
-    * 汗簡 (dicionário de formas antigas, séc. X): ![forma do Hanjian](/chinese/pict/hist/昃-644_4_0-wbg.png) — [[Zi Tools]] 644_4_0. Também o sol com pernas, sob um abrigo.
-    * 集篆古文韻海 (dicionário Song, séc. XII): ![forma do Jizhuan guwen yunhai](/chinese/pict/hist/昃-644_4_1-wbg.png) — [[Zi Tools]] 644_4_1. O sol sobre uma pessoa inclinada.
+    * [[Hanjian]] (dicionário de formas antigas, séc. X): ![forma do Hanjian](/chinese/pict/hist/昃-644_4_0-wbg.png) — [[Zi Tools]] 644_4_0. Também o sol com pernas, sob um abrigo.
+    * [[Jizhuan Guwen Yunhai]] (dicionário Song, séc. XII): ![forma do Jizhuan guwen yunhai](/chinese/pict/hist/昃-644_4_1-wbg.png) — [[Zi Tools]] 644_4_1. O sol sobre uma pessoa inclinada.
 * O [[CUHK Lexis]] não foi consultado para esta página (o site estava fora do ar em 2026-12-09).
 
 ## Interpretações

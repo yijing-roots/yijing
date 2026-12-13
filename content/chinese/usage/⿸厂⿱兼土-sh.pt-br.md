@@ -42,7 +42,7 @@ Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.45 do livro (p.49 do PDF):
 
-* Os editores: não está no 說文; lido 謙, o mesmo que 嗛, "respeito". O caractere que se lê 終 no julgamento é transcrito ⿱冬心 (veja [[⿱冬心-sh]]).
+* Os editores: não está no [[Shuowen Jiezi]]; lido 謙, o mesmo que 嗛, "respeito". O caractere que se lê 終 no julgamento é transcrito ⿱冬心 (veja [[⿱冬心-sh]]).
 * 廖名春 (2004-04-16): tem 㢘 e 土, e 㢘 é o mesmo que 廉 ("o canto da casa; reto, honesto").
 * No [[Hex15L1]] (謙謙君子): os editores notam que o texto recebido tem 謙謙 e Mawangdui 嗛嗛; 廖名春 acha que o manuscrito perdeu a marca de repetição (＝).
 

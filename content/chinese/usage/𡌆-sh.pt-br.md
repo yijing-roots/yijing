@@ -14,7 +14,7 @@ No [[Hex38L6]] (見豕負塗), onde o texto recebido tem 塗 ("lama"), o Manuscr
 
   ![Transcrito](/chinese/pict/𡌆-wbg.svg) — forma padrão de 𡌆
 
-* Na nota, dizem que 𡌆 é o mesmo que 塗, e citam o 《集韻》: 塗 é "lama" e também "enfeitar"; e que o par 負塗 também pode ser lido como 伏途, "deitado no caminho" ([[Shangbo III]], p.185-186 do PDF).
+* Na nota, dizem que 𡌆 é o mesmo que 塗, e citam o [[Jiyun]]: 塗 é "lama" e também "enfeitar"; e que o par 負塗 também pode ser lido como 伏途, "deitado no caminho" ([[Shangbo III]], p.185-186 do PDF).
 * **Composição:** ⿱余土
     * 余: uma cabana leve, um teto pontudo sobre um poste; dá o som (tú / yú).
     * 土: um monte de terra sobre o chão.

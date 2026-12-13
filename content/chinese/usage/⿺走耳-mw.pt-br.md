@@ -42,7 +42,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 耳:
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), a orelha: ![ossos oraculares](/chinese/pict/hist/耳-695_6_1-wbg.png) — [[Zi Tools]] 695_6_1.
 * Segundo o [[CUHK Lexis]]:
-    * 走 era "correr" (não "andar"): a pessoa que corre balançando os braços; nos bronzes, ganha 止 (o pé). "Andar devagar é 步, depressa é 趨, correndo é 走" (《釋名》).
+    * 走 era "correr" (não "andar"): a pessoa que corre balançando os braços; nos bronzes, ganha 止 (o pé). "Andar devagar é 步, depressa é 趨, correndo é 走" ([[Shiming]]).
     * 耳 desenha a orelha. Nos ossos, "疾耳" é uma doença do ouvido.
 
 ### Na literatura

@@ -38,7 +38,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 過:
     * Tiras de bambu de Chu (郭店, túmulo de c. 300 AEC), com 辵: ![tiras de Chu](/chinese/pict/hist/過-152_4_0-wbg.png) — [[Zi Tools]] 152_4_0.
 * Segundo o [[CUHK Lexis]]:
-    * 化 são duas pessoas, uma direita e outra virada: a inversão, "mudar". **Nas tiras de Chu, 化 é usado por 禍** ("化莫大乎不知足", "não há desgraça maior que não saber o bastante", 老子 de 郭店, onde o 老子 de Mawangdui tem 禍). 化, 禍 e 過 têm som próximo.
+    * 化 são duas pessoas, uma direita e outra virada: a inversão, "mudar". **Nas tiras de Chu, 化 é usado por 禍** ("化莫大乎不知足", "não há desgraça maior que não saber o bastante", [[Laozi]] de 郭店, onde o [[Laozi]] de Mawangdui tem 禍). 化, 禍 e 過 têm som próximo.
     * 過 é 辵 (andar) com 咼 dando o som; o sentido original é "atravessar". Aparece primeiro nos bronzes.
 
 ### Na literatura

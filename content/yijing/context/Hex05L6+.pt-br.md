@@ -17,7 +17,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **荀爽** (via [[Zhouyi Jijie]], 卷2): 雲上升極，則降而為雨，故《詩》云：朝躋於西，崇朝其雨，則還入地，故曰「入於穴」。……三人，謂下三陽也。須時當升，非有召者，故曰「不速之客」焉。 — a nuvem, no alto, desce como chuva e "volta a entrar na terra", e cita o [[Shijing]] (鄘風 蝃蝀): 朝隮于西，崇朝其雨; os três hóspedes são as três linhas yang de baixo, que sobem sem que ninguém as chame.
-* **馬融** (via [[Jingdian Shiwen]]): 不速〈如字馬云召也釋詁云疾也釋言云徴也召也〉 — 速 é 召, "chamar, convidar" (o 爾雅 dá também 疾 "rápido" e 徵 "convocar").
+* **馬融** (via [[Jingdian Shiwen]]): 不速〈如字馬云召也釋詁云疾也釋言云徴也召也〉 — 速 é 召, "chamar, convidar" (o [[Erya]] dá também 疾 "rápido" e 徵 "convocar").
 * **王弼** ([[Zhouyi Zhengyi]]): 處無位之地，以一陰而為三陽之主，故必敬之而後終吉。 — uma só linha yin, sem posição, recebe três yang: por isso tem de tratá-los com respeito.
 
 ## Leituras

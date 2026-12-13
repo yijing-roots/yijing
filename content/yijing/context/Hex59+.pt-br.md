@@ -15,5 +15,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude, 渙 está no lugar do 巽 do 繫辭下 recebido: 渙 é "a regra da virtude".
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 渙〈呼亂反散也序卦云離也離宫五世卦〉 — 渙 é 散, "dispersar"; o 序卦: 離, "separar-se".
+* [[Jingdian Shiwen]]: 渙〈呼亂反散也序卦云離也離宫五世卦〉 — 渙 é 散, "dispersar"; o [[Xugua]]: 離, "separar-se".
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 乾為王。假，至也。否體觀。艮為宗廟……坎為大川。渙，舟楫象。 — o 艮 é o templo dos antepassados; o 坎 é o grande rio, e o 渙 (madeira, 巽, sobre a água) é "a imagem do barco e do remo".

@@ -14,7 +14,7 @@ No [[Hex55L2]] (往得疑疾), onde o texto recebido tem 疑 ("dúvida, desconfi
     * 子: a criança.
 * Na nota ([[Jicheng III]], p.27 do PDF, nota 1): o pedaço de seda com a metade esquerda deste caractere e o último traço do 得 acima dele estava montado junto com o fragmento de pintura em seda nº 5; colocado aqui, ele "completa mais ou menos" o texto.
 * Na foto de [[Zhang Zhenglang]] (p.19 do PDF, coluna 41下) o alto da coluna está vazio: este caractere e o seguinte (疾, perdido) não aparecem. Por isso não há recorte da seda.
-* O 《說文》 descreve 疑 como "feito de 子, 止 e 匕, com 矢 como som". O 子 deste caractere também está nessa descrição.
+* O [[Shuowen Jiezi]] descreve 疑 como "feito de 子, 止 e 匕, com 矢 como som". O 子 deste caractere também está nessa descrição.
 * Segundo o [[CUHK Lexis]], nas tiras de Qin (雲夢 / 睡虎地) e nas sedas de Mawangdui, 疑 tem 子 e 乙 (por exemplo 戰國縱橫家書 32 e 143, 老子乙本卷前古佚書 139). A forma impressa pelo [[Jicheng III]] aqui tem 𠤕 e 子, mas sem 乙; como só a metade esquerda se conservou (veja a nota acima), não sabemos se o 乙 estava na seda.
 * O nome ⿰𠤕子 só descreve a forma impressa; não existe no Unicode.
 

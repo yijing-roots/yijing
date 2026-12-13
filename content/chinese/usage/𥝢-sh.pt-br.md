@@ -11,7 +11,7 @@ A forma de 利 ("favorável", "o proveito") nas tiras de Xangai: o grão (禾) a
 :::
 
 ## Fatos
-* Os editores do [[Shangbo III]] imprimem 利 na transcrição, mas a nota deles ao [[Hex04L6]] diz: 「利」，簡文作「𥝢」，即《說文》古文「利」, "利: a tira escreve 𥝢, a forma antiga (古文) de 利 registrada no 說文" ([[Shangbo III]], p.141 do PDF).
+* Os editores do [[Shangbo III]] imprimem 利 na transcrição, mas a nota deles ao [[Hex04L6]] diz: 「利」，簡文作「𥝢」，即《說文》古文「利」, "利: a tira escreve 𥝢, a forma antiga (古文) de 利 registrada no [[Shuowen Jiezi]]" ([[Shangbo III]], p.141 do PDF).
 * [[Unearthing the Changes]] (Shaughnessy) escreve 𥝢 em todas as ocorrências.
 * **Na foto** (nossa observação, a olho): vimos cerca de 20 das 49 ocorrências, em 8 tiras (1, 4, 22, 26, 35, 42, 50, 58). Todas têm à direita um gancho com dois ou três traços inclinados dentro (como 勿); nenhuma tem 刂.
 * **Composição:** 禾 + 勿: ⿰禾勿.
@@ -30,7 +30,7 @@ A forma de 利 ("favorável", "o proveito") nas tiras de Xangai: o grão (禾) a
     * ![tiras de Chu](/chinese/pict/hist/𥝢-418_5_0-wbg.png) 包山 (túmulo de c. 316 AEC) — [[Zi Tools]] 418_5_0.
     * ![tiras de Chu](/chinese/pict/hist/𥝢-419_5_0-wbg.png) 上博 — [[Zi Tools]] 419_5_0.
     * ![tiras de Chu](/chinese/pict/hist/利-cuhk-shangbo3-zhouyi1-wbg.png) esta mesma tira 1 do nosso manuscrito — [[CUHK Lexis]]: 上博竹書三 周易 1.
-* A forma antiga (古文) do 說文 (c. 100 EC), com 勿: ![forma antiga](/chinese/pict/hist/利-421_5_0-wbg.png) — [[Zi Tools]] 421_5_0; [[CUHK Lexis]]: 說文古文.
+* A forma antiga (古文) do [[Shuowen Jiezi]] (c. 100 EC), com 勿: ![forma antiga](/chinese/pict/hist/利-421_5_0-wbg.png) — [[Zi Tools]] 421_5_0; [[CUHK Lexis]]: 說文古文.
 * Qin (睡虎地, túmulo de c. 217 AEC), já com 刀: ![tiras de Qin](/chinese/pict/hist/利-121_5_2-wbg.png) — [[Zi Tools]] 121_5_2.
 * O [[CUHK Lexis]] (形義通解): nos ossos oraculares 利 é 禾 + 刀, "cortar o grão com a faca", a colheita; às vezes com 勿; depois às vezes com 刃 (郭店 老子甲 28); "dos textos de Qin em diante, 利 tem sempre 刀".
 

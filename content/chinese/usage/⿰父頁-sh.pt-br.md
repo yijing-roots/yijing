@@ -23,7 +23,7 @@ O mesmo caractere aparece no [[Hex52L5]] (艮其輔, no texto recebido):
   ![Transcrito, tira 49](/chinese/pict/⿰父頁-sh-transcr-2-wbg.png) — [[Shangbo III]] \[p.65 do PDF]
 
   A nossa transcrição tinha ali 頰 ("bochecha"), uma forma parecida (夾 no lugar de 父); corrigido em 2026-12-08. Mawangdui tem ali também [[⿰肉父-mw]]; as tiras Han têm 父; o texto recebido, 輔.
-* Os editores do [[Shangbo III]] imprimem o caractere assim e explicam: "com 父 e com 頁". O 《集韻》 registra a mesma palavra escrita com 車 + 頁, e também com 車 + 父; os editores concluem que é provavelmente 輔. Citam o 《釋名》: o maxilar se chama 輔車, "porque seus ossos são fortes e sustentam a boca" ([[Shangbo III]], p.178 do PDF):
+* Os editores do [[Shangbo III]] imprimem o caractere assim e explicam: "com 父 e com 頁". O [[Jiyun]] registra a mesma palavra escrita com 車 + 頁, e também com 車 + 父; os editores concluem que é provavelmente 輔. Citam o [[Shiming]]: o maxilar se chama 輔車, "porque seus ossos são fortes e sustentam a boca" ([[Shangbo III]], p.178 do PDF):
 
   ![Transcrito](/chinese/pict/⿰父頁-sh-transcr-wbg.png) — [[Shangbo III]]
 
@@ -46,18 +46,18 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * 父 é a mão (又) que segura algo, talvez um machado de pedra: o homem adulto que trabalha, o pai. O que a mão segura é discutido: um bastão de ensinar (o [[Shuowen Jiezi]]), uma tocha (羅振玉), um machado, sendo 父 a forma original de 斧 (郭沫若).
     * 甫 é 田 (o campo) com 屮 (o broto): a horta (a forma original de 圃, segue 羅振玉). **Nos bronzes mais tardios, 甫 passa a ser escrito com 用 e 父, que dá o som.**
-    * **輔 é 車 (o carro) com 甫 dando o som: as duas varas presas por fora das rodas para aguentar a carga** (segue o 漢語大字典); daí "ajudar, sustentar". 《詩經》: "其車既載，乃棄爾輔" ("o carro já está carregado, e você joga fora os seus 輔").
+    * **輔 é 車 (o carro) com 甫 dando o som: as duas varas presas por fora das rodas para aguentar a carga** (segue o [[Hanyu Da Zidian]]); daí "ajudar, sustentar". [[Shijing]]: "其車既載，乃棄爾輔" ("o carro já está carregado, e você joga fora os seus 輔").
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.89 do livro (p.93 do PDF), sobre o [[Hex31L6]]:
 
-* Os editores: talvez 輔 ("a maçã do rosto"); Mawangdui tem ⿰肉父, o texto recebido 輔. 䏦 é, no 集韻, "gordo, gordura"; ou se lê 舌 ("língua"), como no texto recebido.
+* Os editores: talvez 輔 ("a maçã do rosto"); Mawangdui tem ⿰肉父, o texto recebido 輔. 䏦 é, no [[Jiyun]], "gordo, gordura"; ou se lê 舌 ("língua"), como no texto recebido.
 * 廖名春 (2004-04-16): falta um 亓 (其) entre 欽 e o caractere.
-* 徐在國 (2004-04-24): o caractere aparece também na tira 49; é um caractere que o 玉篇 explica como "o osso da bochecha" e o 集韻 diz que também se escreve 輔: é uma variante de 輔. O ⿰肉父 de Mawangdui é 脯, empréstimo por 輔.
-* 劉寶俊 (2015-03): o 輔 com 頁 (a cabeça) ou 面 (o rosto) é "a bochecha"; com 車 ou 木, é a peça do carro. 䏦 é, no chinês de Chu, a mesma palavra que o 集韻 explica como "gordo"; ou se lê 舌.
+* 徐在國 (2004-04-24): o caractere aparece também na tira 49; é um caractere que o [[Yupian]] explica como "o osso da bochecha" e o [[Jiyun]] diz que também se escreve 輔: é uma variante de 輔. O ⿰肉父 de Mawangdui é 脯, empréstimo por 輔.
+* 劉寶俊 (2015-03): o 輔 com 頁 (a cabeça) ou 面 (o rosto) é "a bochecha"; com 車 ou 木, é a peça do carro. 䏦 é, no chinês de Chu, a mesma palavra que o [[Jiyun]] explica como "gordo"; ou se lê 舌.
 * Os organizadores: seguem 徐在國.
 
-* No [[Hex52L5]], p.131-132 do livro (p.135-136 do PDF): os editores: Mawangdui tem a forma com 肉, o texto recebido 輔. 徐在國 (2004-04-24): é o mesmo que 𩒺 (甫 ao lado de 頁, a forma de 輔 registrada no 集韻). 何琳儀 (2007-11): as tiras Han têm 父. Sobre o caractere seguinte (畬 / 序): 黃人二 diz que tem 呂, com 余 dando o som, lido 序; 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.140): de 余, com 呂 dando o som, transcrito 舒; 李守奎, 曲冰 e 孫偉龍 (2007-12): 予 e 余 dão os dois o som.
+* No [[Hex52L5]], p.131-132 do livro (p.135-136 do PDF): os editores: Mawangdui tem a forma com 肉, o texto recebido 輔. 徐在國 (2004-04-24): é o mesmo que 𩒺 (甫 ao lado de 頁, a forma de 輔 registrada no [[Jiyun]]). 何琳儀 (2007-11): as tiras Han têm 父. Sobre o caractere seguinte (畬 / 序): 黃人二 diz que tem 呂, com 余 dando o som, lido 序; 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.140): de 余, com 呂 dando o som, transcrito 舒; 李守奎, 曲冰 e 孫偉龍 (2007-12): 予 e 余 dão os dois o som.
 
 ## Interpretações
 * (Editores) É 輔, "o maxilar".

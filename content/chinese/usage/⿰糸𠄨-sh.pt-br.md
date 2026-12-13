@@ -14,7 +14,7 @@ No [[Hex32L3]] (不恆其德) e no [[Hex32L5]] (恆其德), o Manuscrito de Xang
 
   ![Transcrito](/chinese/pict/⿰糸𠄨-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota, os editores identificam o caractere como 緪 ("从糸，恆聲", "com 糸, e 恆 dando o som"), uma palavra que está no 《說文》, e citam o 《集韻》: 緪 também se escreve 絚, de forma abreviada. Eles dizem que 緪 se usa por 恆, como em 《詩·小雅·天保》 "如月之恆" ("como a constância da lua"): segundo o comentário de 孔穎達, algumas edições antigas escreviam ali 緪 em vez de 恆 ([[Shangbo III]], p.179 do PDF).
+* Na nota, os editores identificam o caractere como 緪 ("从糸，恆聲", "com 糸, e 恆 dando o som"), uma palavra que está no [[Shuowen Jiezi]], e citam o [[Jiyun]]: 緪 também se escreve 絚, de forma abreviada. Eles dizem que 緪 se usa por 恆, como em 《詩·小雅·天保》 "如月之恆" ("como a constância da lua"): segundo o comentário de 孔穎達, algumas edições antigas escreviam ali 緪 em vez de 恆 ([[Shangbo III]], p.179 do PDF).
 * A forma da tira tem o 𠄨 antigo no lugar do 亙 moderno; essa composição exata não existe no Unicode. [[Unearthing the Changes]] transcreve 緪 (糸 + 亙), "corda esticada", que tem a mesma estrutura com a forma moderna de 𠄨.
 * **Composição:** ⿰糸𠄨
     * 糸: um fio de seda torcido, uma meada.

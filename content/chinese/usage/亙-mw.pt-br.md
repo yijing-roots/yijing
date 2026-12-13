@@ -31,7 +31,7 @@ Onde o texto recebido tem 恆 ("constante"), o Manuscrito de Mawangdui escreve �
 * [[Jicheng III]] imprime 恆 em todos esses lugares, sem nota.
 * **Composição:** 亙 (⿱二⿰舟/月, na seda): dois traços horizontais, em cima e embaixo; entre eles um 月 (a lua) com um traço oblíquo, que no selo virou 舟 (barco). Não há 忄 (o coração) à esquerda: o caractere está centrado na coluna, e o espaço ao lado é seda limpa.
 * Nas fotos (observação nossa, 2026-12-11): o mesmo desenho nos oito lugares, no museu e na foto de [[Zhang Zhenglang]] (conferido no [[Hex16L5]]). No [[Hex32L6]] o caractere está gasto, mas a forma é a mesma.
-* O 《說文》 diz de 恆: "常也。从心，从舟，在二之閒上下……𠄨，古文恆从月" ("constante; de 心 e 舟, entre dois traços…; a forma antiga tem 月"). 亙 é o 恆 sem o 心.
+* O [[Shuowen Jiezi]] diz de 恆: "常也。从心，从舟，在二之閒上下……𠄨，古文恆从月" ("constante; de 心 e 舟, entre dois traços…; a forma antiga tem 月"). 亙 é o 恆 sem o 心.
 * O Manuscrito de Xangai escreve [[𠄨-sh]] (a lua entre dois traços, na forma de Chu) e, no [[Hex32L3]] e no [[Hex32L5]], [[⿰糸𠄨-sh]]. Os dois manuscritos não têm o 忄.
 * Até 2026-12-11 nossa transcrição tinha 恆, seguindo os editores; foi corrigida para 亙, seguindo as fotos.
 

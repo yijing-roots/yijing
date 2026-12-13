@@ -53,15 +53,15 @@ Segundo o [[Shangbo Jishi III]], p.93-95 do livro (p.97-99 do PDF):
 * 張新俊 (2005-04): lido 執.
 * 黃人二 (citado por 侯乃峰 2009): 弋 dá o som; os sons de 弋 e de 執 são distantes, mas talvez houvesse diferença de dialeto.
 * 李零 (2006-04): 玉 com 弋 dando o som; no 容成氏 (tira 38), 飾 ("enfeitar") é escrito assim. Parece 攻 e talvez seja um erro por 攻; 攻 se troca com 共, 共 com 巩, e 巩 se parece com 執. No [[Hex49L1]], 鞏用黃牛之革.
-* [[Lin Zhipeng 2007]]: 弋 e 執 têm sons distantes; 執 = 縶, "amarrar"; o 共 de Mawangdui se lê 鞏 ("amarrar com couro", no 說文); 鞏 e 縶 são variantes do mesmo sentido.
-* Os organizadores (按): transcrever como os editores do 容成氏; aqui talvez se leia 試, "usar" (no 禮記·緇衣, 刑不試, e 鄭玄 explica 試 como 用): 試用, "usar", dois sinônimos juntos: o couro do boi amarelo pode ser usado para amarrar.
+* [[Lin Zhipeng 2007]]: 弋 e 執 têm sons distantes; 執 = 縶, "amarrar"; o 共 de Mawangdui se lê 鞏 ("amarrar com couro", no [[Shuowen Jiezi]]); 鞏 e 縶 são variantes do mesmo sentido.
+* Os organizadores (按): transcrever como os editores do 容成氏; aqui talvez se leia 試, "usar" (no [[Liji]]·緇衣, 刑不試, e 鄭玄 explica 試 como 用): 試用, "usar", dois sinônimos juntos: o couro do boi amarelo pode ser usado para amarrar.
 
 Segundo o [[Shangbo Duben III]], pp.80-81:
 
-* 陳惠玲 lista o mesmo caractere em outras tiras: 隨縣 (曾侯乙) 42, 137, 60, 77 (escrito 鉽 na tira 77), 信陽 2.015, e o 容成氏 38. 裘錫圭 e 李家浩 (no estudo das tiras do 曾侯乙) dizem que as duas formas têm 弋 dando o som e se leem 飾. 何琳儀 (《戰典》 pp.70-71): 玉 com 弋 dando o som, talvez variante de 鉽 (segundo o 廣韻, "as alças do caldeirão 鼎, presas do lado de fora").
-* 陳惠玲: no [[Hex33L2]], 飾 não faz sentido; lê 執 pelo som (弋 e 執 têm sons vizinhos, "旁轉"; exemplos de rima no 詩經 e no [[Hex48L3]]). Contra 徐在國, acha que o 執 do texto recebido está certo: 執 (nos ossos e bronzes, prender um prisioneiro pelas mãos) quer dizer "amarrar"; 埶 (plantar) faz menos sentido aqui.
+* 陳惠玲 lista o mesmo caractere em outras tiras: 隨縣 (曾侯乙) 42, 137, 60, 77 (escrito 鉽 na tira 77), 信陽 2.015, e o 容成氏 38. 裘錫圭 e 李家浩 (no estudo das tiras do 曾侯乙) dizem que as duas formas têm 弋 dando o som e se leem 飾. 何琳儀 (《戰典》 pp.70-71): 玉 com 弋 dando o som, talvez variante de 鉽 (segundo o [[Guangyun]], "as alças do caldeirão 鼎, presas do lado de fora").
+* 陳惠玲: no [[Hex33L2]], 飾 não faz sentido; lê 執 pelo som (弋 e 執 têm sons vizinhos, "旁轉"; exemplos de rima no [[Shijing]] e no [[Hex48L3]]). Contra 徐在國, acha que o 執 do texto recebido está certo: 執 (nos ossos e bronzes, prender um prisioneiro pelas mãos) quer dizer "amarrar"; 埶 (plantar) faz menos sentido aqui.
 * 季旭昇 (nota na mesma página): o caractere tem mesmo 弋. Nas tiras de Chu, 弋 e 戈 quase sempre se distinguem: quando parecem iguais, o traço longo de 弋 é escrito da esquerda para a direita, e o de 戈 da direita para a esquerda.
-* 季旭昇 lê o 共 de Mawangdui como 拲 ("as duas mãos presas juntas", 說文), que tem o mesmo sentido de 執.
+* 季旭昇 lê o 共 de Mawangdui como 拲 ("as duas mãos presas juntas", [[Shuowen Jiezi]]), que tem o mesmo sentido de 執.
 * [[Li Xueqin 2006]] (p.287, lido na imagem da página): o texto recebido tem 執之用黃牛之革, a seda 共, e ele imprime o caractere das tiras com 王 à esquerda e, à direita, o que na impressão parece 戈 (não o 弋 que lemos na foto). Supõe que o original fosse 巩 ("amarrar"): a seda o escreveu 共 pelo som, e as tiras teriam um caractere a ler 攻, escrito com um erro de forma (「簡本應為[este caractere]（攻）而有形誤」).
 
 ## Interpretações

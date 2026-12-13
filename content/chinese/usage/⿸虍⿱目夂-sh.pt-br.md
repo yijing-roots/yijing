@@ -14,7 +14,7 @@ No [[Hex40L3]] (負且乘，致寇至) e no [[Hex38L3]] (其人天且劓), onde 
 
   ![Transcrito](/chinese/pict/⿸虍⿱目夂-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota do [[Hex40L3]], os editores dizem que o caractere equivale a 摣 e a 叡; o 《集韻》 cita o 《說文》: 摣 é "pegar com a mão" (又取也). Ou, dizem, pode ser lido como 且 ([[Shangbo III]], p.190 do PDF).
+* Na nota do [[Hex40L3]], os editores dizem que o caractere equivale a 摣 e a 叡; o [[Jiyun]] cita o [[Shuowen Jiezi]]: 摣 é "pegar com a mão" (又取也). Ou, dizem, pode ser lido como 且 ([[Shangbo III]], p.190 do PDF).
 * **Composição:** ⿸虍⿱目夂
     * 虍: a cabeça do tigre, com a boca e as listras.
     * 目: o olho.

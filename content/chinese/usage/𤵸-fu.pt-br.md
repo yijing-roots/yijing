@@ -10,11 +10,11 @@ Em [[Hex13L3]], depois do texto da linha, as tiras de Fuyang trazem uma adivinha
 :::
 
 ## Fatos
-* O 釋文 imprime:
+* A transcrição do editor imprime:
 
   ![Han Ziqiang](/chinese/pict/𤵸-fu-han-wbg.png) — [[Fuyang]] \[p.64 do PDF, tira 58]
 
-* No desenho e na foto: 疒 (a cama do doente) em cima e à esquerda, e dentro um caractere com uma parte de cima e uma cruz embaixo (夅?). Parece a mesma forma que o 釋文 imprime.
+* No desenho e na foto: 疒 (a cama do doente) em cima e à esquerda, e dentro um caractere com uma parte de cima e uma cruz embaixo (夅?). Parece a mesma forma que a transcrição imprime.
 * **Composição:** ⿸疒夅
     * 疒: a cama (爿) de lado, com o doente deitado: "doença".
     * 夅: dois pés (夂 e 㐄) descendo: "descer"; dá o som (jiàng, perto de lóng).
@@ -25,9 +25,9 @@ Em [[Hex13L3]], depois do texto da linha, as tiras de Fuyang trazem uma adivinha
 Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 * 𤵸 (疒 com 夅, sem o 阝 e o 生 de 隆):
     * Escrita de Qin (tiras de 睡虎地, c. 217 AEC), a mesma forma de Fuyang: ![escrita de Qin](/chinese/pict/hist/𤵸-231_4_0-wbg.png) — [[Zi Tools]] 231_4_0; ![escrita de Qin](/chinese/pict/hist/癃-xxt-yb3-wbg.png) — [[Xiaoxuetang]], 睡虎地簡29.32.
-    * A forma "籀文" do 說文 (a escrita de Zhou citada por 許慎): ![forma zhouwen do Shuowen](/chinese/pict/hist/癃-xxt-yb1-wbg.png) — [[Xiaoxuetang]], 說文籀文.
+    * A forma "籀文" do [[Shuowen Jiezi]] (a escrita de Zhou citada por 許慎): ![forma zhouwen do Shuowen](/chinese/pict/hist/癃-xxt-yb1-wbg.png) — [[Xiaoxuetang]], 說文籀文.
 * 癃, tiras de Han (張家山, c. 186 AEC): ![tiras de Han](/chinese/pict/hist/癃-211_3_0-wbg.png) — [[Zi Tools]] 211_3_0.
-* 《說文》：“癃，罷病也。从疒，隆聲。𤵸，籀文癃省。” — o próprio 說文 dá 𤵸 como a forma 籀文, abreviada, de 癃 (citado do [[Xiaoxuetang]]).
+* [[Shuowen Jiezi]]: “癃，罷病也。从疒，隆聲。𤵸，籀文癃省。” — o próprio [[Shuowen Jiezi]] dá 𤵸 como a forma 籀文, abreviada, de 癃 (citado do [[Xiaoxuetang]]).
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura

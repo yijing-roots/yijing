@@ -16,7 +16,7 @@ No nome do [[Hex59]] (渙), o Manuscrito de Xangai escreve um caractere com 爰 
 
 * Na nota ([[Shangbo III]], p.213 do PDF): "com o som de 爰; mais adiante (nas linhas) também se escreve [[⿰睿爰-sh]]; pode-se ler 渙: dispersar, separar. O caractere fica por examinar (字待考)".
 * **Composição:** ⿱⿰睿爰廾
-    * 睿: segundo o 說文, 𣦵 (o osso descarnado, ou "cavar fundo") com 目 (o olho) e 谷 (o vale): "ver fundo, perspicaz"; aqui, para 孟蓬生 e 李零, dá o som.
+    * 睿: segundo o [[Shuowen Jiezi]], 𣦵 (o osso descarnado, ou "cavar fundo") com 目 (o olho) e 谷 (o vale): "ver fundo, perspicaz"; aqui, para 孟蓬生 e 李零, dá o som.
         * Na forma de Chu, a parte de cima de 睿 é como 𣦵 / 歺 (o osso) com um traço, sobre 目.
     * 爰: duas mãos (爪 em cima, 又 embaixo) que puxam juntas um bastão ou uma corda: "puxar, ajudar"; dá o som (yuán, perto de 渙 huàn).
     * 廾 (embaixo): duas mãos que seguram ou levantam algo.
@@ -32,7 +32,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), duas mãos que puxam uma corda: ![ossos oraculares](/chinese/pict/hist/爰-279_0_1-wbg.png) — [[Zi Tools]] 279_0_1.
 * Segundo o [[CUHK Lexis]]:
     * 爰 é a forma original de 援 ("puxar, socorrer"): duas mãos (又) que seguram uma corda (segue 高鴻縉; 羅振玉 via ali um disco de jade, 李孝定 duas pessoas que se puxam). **Pelo som, nos ossos 爰 é usado por 換 ("trocar, mudar"): "爰東室", "mudar para a câmara leste"**; o mesmo no 《書．盤庚》 ("既爰宅于茲", segue 姚孝遂).
-    * 渙 é 水 com 奐 dando o som: "escorrer, dispersar-se" ("渙兮若冰之將釋", "dissolve-se como o gelo que derrete", 老子).
+    * 渙 é 水 com 奐 dando o som: "escorrer, dispersar-se" ("渙兮若冰之將釋", "dissolve-se como o gelo que derrete", [[Laozi]]).
     * **奐, nos bronzes, é 人 (a pessoa), 穴 (a casa) e 廾 (duas mãos) embaixo**: tirar algo da casa de outro (segue 徐在國); nos livros, "abundante, esplêndido".
 
 ### Na literatura

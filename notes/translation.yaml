@@ -1,0 +1,43 @@
+# Translation markers (research/tools/transsync.py; CLAUDE.md "Translation").
+# en: the pt-br text up to this commit is reflected in English; pt-br: the English text up to this
+# commit is reflected in Portuguese. `transsync.py LANG --mark` sets it to HEAD after a pass.
+# person_pages: pages whose text has lines written by the person (git blame; `transsync.py --person`):
+# they are translated only through a PR the person reviews. hold: pages of an open PR (not touched).
+
+pt-br: 1d13873016b98a931076473ac01380013bf63535
+en: ae5267b3c3bb46a518ef859835244782840d1586
+hold:
+  - "content/studies/元亨利貞.md"
+  - "content/studies/元亨利貞.pt-br.md"
+  - "content/studies/元亨利貞+.md"
+  - "content/studies/元亨利貞+.pt-br.md"
+  - "content/chinese/元.md"
+  - "content/chinese/元.pt-br.md"
+  - "content/chinese/亨.md"
+  - "content/chinese/亨.pt-br.md"
+  - "content/chinese/利.md"
+  - "content/chinese/利.pt-br.md"
+  - "content/chinese/貞.md"
+  - "content/chinese/貞.pt-br.md"
+  - "content/chinese/卿.md"
+  - "content/chinese/卿.pt-br.md"
+  - "content/chinese/usage/𥝢-sh.md"
+  - "content/chinese/usage/𥝢-sh.pt-br.md"
+person_pages:
+  - "content/chinese/pict/unk-char-huan.md"
+  - "content/chinese/pict/unk-char-lü-2.md"
+  - "content/chinese/pict/unk-char-mang.pt-br.md"
+  - "content/chinese/pict/unk-char-sui-2.md"
+  - "content/chinese/pict/unk-char-sui.md"
+  - "content/chinese/usage/⿰肉父-mw.pt-br.md"
+  - "content/chinese/usage/⿱宀躳-mw.pt-br.md"
+  - "content/chinese/无.pt-br.md"
+  - "content/chinese/無.pt-br.md"
+  - "content/chinese/豚.md"
+  - "content/chinese/鯩.md"
+  - "content/chinese/𣞣.md"
+  - "content/chinese/𣞤.md"
+  - "content/sources/Edward - Classic of Changes.md"
+  - "content/sources/Jicheng III.md"
+  - "content/yijing/hex/Hex04.md"
+  - "content/yijing/hex/Hex05.md"

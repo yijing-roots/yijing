@@ -10,7 +10,7 @@ title: Hex38 - contexto
 
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷8): 睽，乖也。火欲上，澤欲下，猶人同居而志異也，故謂之「睽」。二五相應，君陰臣陽，君而應臣，故「小事吉。」。 — "divergir": o fogo quer subir, o pântano descer: "como pessoas que moram juntas e querem coisas diferentes". O soberano (linha 5) é yin e responde ao ministro yang: só as coisas pequenas dão certo.
-* [[Jingdian Shiwen]]: 睽〈苦圭反馬鄭王肅徐吕忱並音圭序卦云乖也雜卦云外也文云目不相視也艮宫四世卦〉 — o 序卦: 乖; o 雜卦: 外, "de fora"; o 說文: "olhos que não se olham".
+* [[Jingdian Shiwen]]: 睽〈苦圭反馬鄭王肅徐吕忱並音圭序卦云乖也雜卦云外也文云目不相視也艮宫四世卦〉 — o [[Xugua]]: 乖; o [[Zagua]]: 外, "de fora"; o [[Shuowen Jiezi]]: "olhos que não se olham".
 
 ## Leituras
-* [[Wang Huaping 2020]] (pp.269-270): as linhas falam de encontros estranhos e assustadores (惡人, o carro e o boi, o homem marcado e sem nariz, o porco na lama, a carroça de espíritos); o nome 瞿 do 歸藏, "olhar assustado", combina com elas.
+* [[Wang Huaping 2020]] (pp.269-270): as linhas falam de encontros estranhos e assustadores (惡人, o carro e o boi, o homem marcado e sem nariz, o porco na lama, a carroça de espíritos); o nome 瞿 do [[Guicang]], "olhar assustado", combina com elas.

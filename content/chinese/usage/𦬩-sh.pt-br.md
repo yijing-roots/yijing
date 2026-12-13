@@ -14,10 +14,10 @@ No [[Hex43L5]] (莧陸夬夬), onde o texto recebido tem 陸, o Manuscrito de Xa
 
   ![Transcrito](/chinese/pict/𦬩-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota, explicam ([[Shangbo III]], p.193 do PDF): 𦬩 é o mesmo que 𡴆 (屮 sobre 六). O 《說文》 (屮部) diz: "𡴆 é o cogumelo 菌𡴆, um fungo da terra que nasce em touceiras nos campos; de 屮 (broto), com o som de 六". 徐鍇 comenta: "o 屮 desenha três cogumelos que nascem juntos. O 《易》, no hexagrama 夬, diz 莧陸夬夬: 陸 é esse 𡴆; ele e o 莧 são coisas tenras e frágeis".
+* Na nota, explicam ([[Shangbo III]], p.193 do PDF): 𦬩 é o mesmo que 𡴆 (屮 sobre 六). O [[Shuowen Jiezi]] (屮部) diz: "𡴆 é o cogumelo 菌𡴆, um fungo da terra que nasce em touceiras nos campos; de 屮 (broto), com o som de 六". 徐鍇 comenta: "o 屮 desenha três cogumelos que nascem juntos. O 《易》, no hexagrama 夬, diz 莧陸夬夬: 陸 é esse 𡴆; ele e o 莧 são coisas tenras e frágeis".
 * **Composição:** ⿱艹六
     * 艹: as plantas.
-    * 六: segundo muitos, o desenho de uma cabana ou de um cogumelo (o 𡴆 do 說文); dá o som (lù).
+    * 六: segundo muitos, o desenho de uma cabana ou de um cogumelo (o 𡴆 do [[Shuowen Jiezi]]); dá o som (lù).
 * [[Unearthing the Changes]] também transcreve 𦬩. O Manuscrito de Mawangdui escreve [[⿱勒灬-mw]].
 * 𦬩 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 

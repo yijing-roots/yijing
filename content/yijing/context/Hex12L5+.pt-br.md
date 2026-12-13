@@ -13,7 +13,7 @@ title: Hex12L5 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **要** ([[Yao]], col. 8下-9下; [[Jicheng III]] p.117 do PDF): o senhor em paz não esquece o perigo, e o que vive não esquece a ruína; por isso o país se mantém. Cita 亓亡亓亡，毄于枹桑 (o nosso mw tem 擊于枹𦶿). O mesmo trecho está no 繫辭下 recebido, mas não no 繫辭 da seda.
+* **要** ([[Yao]], col. 8下-9下; [[Jicheng III]] p.117 do PDF): o senhor em paz não esquece o perigo, e o que vive não esquece a ruína; por isso o país se mantém. Cita 亓亡亓亡，毄于枹桑 (o nosso mw tem 擊于枹𦶿). O mesmo trecho está no 繫辭下 recebido, mas não no [[Xici]] da seda.
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 休否〈虚虬反美也又許求反息也注同〉 — 休 é 美, "belo", ou 息, "parar, descansar".

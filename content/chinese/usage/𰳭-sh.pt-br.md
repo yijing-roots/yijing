@@ -14,7 +14,7 @@ No [[Hex07L5]] (長子帥師), onde o texto recebido tem 帥 ("comandar, conduzi
 
   ![Transcrito](/chinese/pict/𰳭-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* A nota dos editores (p.151 do PDF): o caractere "é o caractere 䢦" (辶 com 率). Citam o 玉篇 ("䢦: guiar à frente; separar; hoje se escreve 帥", e também "forma antiga de 帥") e o 古文四聲韻, que, sob 率, traz uma forma do 義雲章 "igual à da tira". E concluem: "䢦, 帥 e 率 se usavam um pelo outro na antiguidade".
+* A nota dos editores (p.151 do PDF): o caractere "é o caractere 䢦" (辶 com 率). Citam o [[Yupian]] ("䢦: guiar à frente; separar; hoje se escreve 帥", e também "forma antiga de 帥") e o [[Guwen Sishengyun]], que, sob 率, traz uma forma do 義雲章 "igual à da tira". E concluem: "䢦, 帥 e 率 se usavam um pelo outro na antiguidade".
 * **Composição:** ⿴行⿱幺止
     * 行: o cruzamento de duas ruas; aqui aberto em duas metades (彳 à esquerda, 亍 à direita), com o resto dentro.
     * 幺: um fio de seda pequeno e torcido (a parte de cima de 糸). Aqui toma o lugar de 率, a corda (com gotas de água em volta) usada para puxar ou pescar.

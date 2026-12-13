@@ -11,7 +11,8 @@ are clustered by the words around the character (the bigram prev+C or C+next tha
 frequent among all its occurrences), and the clusters are listed with their count and the
 shortest example from the oldest text, so the different senses show up side by side.
 Choose the examples by reading them in context (--ctx): the clustering only proposes.
-In Python: load(), occurrences(c), by_period(c), counts(c).
+In Python: load(), occurrences(c), by_period(c), counts(c). The generator counts the character pages' @TEXTS@
+with a port of load() and clean_lines() (generator/src/charblocks/texts.rs): change both together.
 """
 import os, re, sys, glob, collections, yaml
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))

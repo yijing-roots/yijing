@@ -12,7 +12,7 @@ Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do incon
 O que os dicionários dizem da China não foi conferido nas fontes chinesas, salvo quando está dito.
 
 * Chevalier & Gheerbrant: os chineses antigos rezavam a 后稷 (Hou Ji), o Príncipe das Colheitas, pelo trigo e pela cevada.
-* O próprio 說文 diz que o 來 é o trigo "que veio do céu", dado aos Zhou como bom augúrio (veja 來).
+* O próprio [[Shuowen Jiezi]] diz que o 來 é o trigo "que veio do céu", dado aos Zhou como bom augúrio (veja 來).
 
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).

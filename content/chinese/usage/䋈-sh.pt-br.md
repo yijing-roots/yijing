@@ -14,8 +14,8 @@ No [[Hex63L4]] (繻有衣袽), onde o texto recebido tem 袽 ("trapo, estopa"), 
 
   ![Transcrito](/chinese/pict/䋈-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.217 do PDF), citam o 《說文》 (糸部): "䋈: fio de seda grossa (絜縕); ou: trapo velho (敝絮). Tem 糸, com 奴 dando o som. O 《易》 diz: 需有衣䋈". Ou seja, o 《說文》 cita esta mesma linha com o mesmo caractere do manuscrito.
-* Citam também o 《玉篇》: "䋈 é 縕 (enchimento de seda); serve para tapar, ou se escreve 袽"; e dizem que pode servir para tapar os furos de um barco.
+* Na nota ([[Shangbo III]], p.217 do PDF), citam o [[Shuowen Jiezi]] (糸部): "䋈: fio de seda grossa (絜縕); ou: trapo velho (敝絮). Tem 糸, com 奴 dando o som. O 《易》 diz: 需有衣䋈". Ou seja, o [[Shuowen Jiezi]] cita esta mesma linha com o mesmo caractere do manuscrito.
+* Citam também o [[Yupian]]: "䋈 é 縕 (enchimento de seda); serve para tapar, ou se escreve 袽"; e dizem que pode servir para tapar os furos de um barco.
 * **Composição:** ⿱奴糸
     * 奴: 女 (a mulher ajoelhada) com 又 (a mão que a segura): "a serva, a escrava"; dá o som (nú, perto de 袽 rú e 茹 rú).
     * 糸: o fio de seda torcido.
@@ -33,11 +33,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/奴-1659_4_0-wbg.png) — [[Zi Tools]] 1659_4_0.
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos, 奴 é uma pessoa com as mãos cruzadas nas costas, o escravo; depois se acrescentou 又, a mão que o comanda. Nos bronzes, a pessoa virou 女 (que também dá o som), porque muitos servos eram mulheres (segue 沈培). Diferença nos ossos: 女 tem as mãos cruzadas no peito, 奴 nas costas (segue 于省吾).
-    * **Nas tiras de Chu, 奴 é usado por 如** ("奴冬涉川", "como quem atravessa o rio no inverno", 老子 de 郭店, segundo 劉釗): o mesmo som que liga 䋈, 茹 e 袽.
+    * **Nas tiras de Chu, 奴 é usado por 如** ("奴冬涉川", "como quem atravessa o rio no inverno", [[Laozi]] de 郭店, segundo 劉釗): o mesmo som que liga 䋈, 茹 e 袽.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com outra forma (糸 ao lado de um componente como 交): U+EB15 ([[]]).
 
 ### Na literatura
-Segundo o [[Shangbo Jishi III]], p.145-146 do livro (p.149-150 do PDF), sobre o [[Hex63L4]] (繻有衣袽，終日戒): os editores: 需 é "precisar", ou lido 濡 ("molhado") ou, como no texto recebido, 繻 ("a seda fina", daí "as roupas rasgadas"); Mawangdui tem 襦. 䋈: o 說文 e o 玉篇 (veja acima); Mawangdui 茹, o texto recebido 袽. Nenhum estudioso discute a forma.
+Segundo o [[Shangbo Jishi III]], p.145-146 do livro (p.149-150 do PDF), sobre o [[Hex63L4]] (繻有衣袽，終日戒): os editores: 需 é "precisar", ou lido 濡 ("molhado") ou, como no texto recebido, 繻 ("a seda fina", daí "as roupas rasgadas"); Mawangdui tem 襦. 䋈: o [[Shuowen Jiezi]] e o [[Yupian]] (veja acima); Mawangdui 茹, o texto recebido 袽. Nenhum estudioso discute a forma.
 
 Segundo o [[Shangbo Duben III]], p.168:
 

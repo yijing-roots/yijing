@@ -33,7 +33,9 @@ pub fn missing_images(built: &Built)
       let Some(end) = part.find('"') else { continue };
       let url = &part[..end];
       if !url.starts_with('/') || url.starts_with("//") { continue; }
-      let path: PathBuf = config::dist().join(decode(url.split(['?', '#']).next().unwrap_or("")).trim_start_matches('/'));
+      // the site is served under the base path (`--base`), and written into dist/ without it
+      let in_site = url.strip_prefix(config::base()).filter(|u| u.starts_with('/')).unwrap_or(url);
+      let path: PathBuf = config::dist().join(decode(in_site.split(['?', '#']).next().unwrap_or("")).trim_start_matches('/'));
       if !path.exists() && reported.insert((source.clone(), url.to_owned()))
       {
         let from = if source.starts_with(config::content()) { shown(source) } else { source.display().to_string() };

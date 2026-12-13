@@ -33,7 +33,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 舍:
     * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), 余 (a cabana) sobre 口: ![bronze](/chinese/pict/hist/舍-658_0_0-wbg.png) — [[Zi Tools]] 658_0_0.
 * Segundo o [[CUHK Lexis]]:
-    * 象 desenha o elefante de lado, destacando a tromba. Nos ossos: "隻象", "caçou um elefante" (合集 10222): havia elefantes no norte da China no tempo de Shang. O 韓非子 conta que, como o elefante vivo era raro, as pessoas imaginavam a sua forma a partir dos ossos, e daí 象 passou a querer dizer "imagem, imaginar".
+    * 象 desenha o elefante de lado, destacando a tromba. Nos ossos: "隻象", "caçou um elefante" (合集 10222): havia elefantes no norte da China no tempo de Shang. O [[Hanfeizi]] conta que, como o elefante vivo era raro, as pessoas imaginavam a sua forma a partir dos ossos, e daí 象 passou a querer dizer "imagem, imaginar".
     * Nas tiras dos Reinos Combatentes, 象 e 兔 (a lebre) se confundem: a lebre tem o rabo curto e levantado, o elefante o rabo partido e caído (segue 商承祚).
     * 舍 é 余 (uma cabana simples: o telhado, a viga e o poste) com 口, que seria a base da casa; o sentido original é "casa, pousada". Nos bronzes, 舍 é usado por 予 ("dar": "余其舍女臣十家", "eu te darei dez famílias de servos", 令鼎) e por "emitir (uma ordem)".
 

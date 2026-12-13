@@ -40,17 +40,17 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 出組, c. 1190-1150 AEC), 文 sobre 口: ![ossos oraculares](/chinese/pict/hist/吝-79_3_1-wbg.png) — [[Zi Tools]] 79_3_1.
     * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/吝-118_2_0-wbg.png) — [[Zi Tools]] 118_2_0. As formas de 吝 de Chu do [[Zi Tools]] não têm o 𥫗 em cima.
 * Segundo o [[CUHK Lexis]]:
-    * 吝 é 口 com 文 dando o som; o sentido original é "arrepender-se, lamentar", e depois "avarento". O [[Shuowen Jiezi]] cita o Yijing: "《易》曰：『以往吝』". O 繫辭 diz que 吝 é mais leve que 凶: "悔吝者，言乎其小疵也" ("悔 e 吝 falam de pequenas falhas").
+    * 吝 é 口 com 文 dando o som; o sentido original é "arrepender-se, lamentar", e depois "avarento". O [[Shuowen Jiezi]] cita o Yijing: "《易》曰：『以往吝』". O [[Xici]] diz que 吝 é mais leve que 凶: "悔吝者，言乎其小疵也" ("悔 e 吝 falam de pequenas falhas").
     * 吝, 愍 e 閔 (todos com 文 no som, "preocupar-se") talvez venham da mesma palavra (segue 陳劍).
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.46 do livro (p.50 do PDF):
 
-* Os editores: o segundo caractere da tira 13 é transcrito ⿱𥫗吝 e lido 鄰 ("vizinho"). O 玉篇 diz "厸，古鄰字", e o 古文四聲韻 cita uma forma de 鄰 do 古尚書 igual a esta.
+* Os editores: o segundo caractere da tira 13 é transcrito ⿱𥫗吝 e lido 鄰 ("vizinho"). O [[Yupian]] diz "厸，古鄰字", e o [[Guwen Sishengyun]] cita uma forma de 鄰 do 古尚書 igual a esta.
 * 何琳儀 (2007-11): lê o caractere como 𠳵 (吅 sobre 文): 吅, duas bocas, é o desenho de 鄰 ("vizinhos"), e 文 foi acrescentado para dar o som.
-* No resto da linha: 廖名春 (2004-04-16) diz que um texto de Mawangdui (繆和) cita 征國, e que 國 veio do tabu do nome do primeiro imperador Han (劉邦); o manuscrito, com 征邦, tem a forma antiga. 何琳儀: o 可 do manuscrito e o 利 do texto recebido têm som parecido.
+* No resto da linha: 廖名春 (2004-04-16) diz que um texto de Mawangdui ([[Miao He]]) cita 征國, e que 國 veio do tabu do nome do primeiro imperador Han (劉邦); o manuscrito, com 征邦, tem a forma antiga. 何琳儀: o 可 do manuscrito e o 利 do texto recebido têm som parecido.
 
-* No [[Hex63L5]] (東鄰殺牛，不如西鄰之禴祭), p.146 do livro (p.150 do PDF): os editores leem 鄰 ("o vizinho"), como Mawangdui e o texto recebido. O 酌 do manuscrito: o 說文, "servir o vinho"; o 廣雅, "o sacrifício 酌"; Mawangdui tem 濯, o texto recebido 禴 (o sacrifício simples da primavera). 李零 (2006-04): 禴 também se escreve 礿; 酌 e 濯 são empréstimos de 禴 / 礿. 丁四新 (2011-04): Mawangdui acrescenta 以祭 depois de 殺牛; o manuscrito perdeu o 其 depois de 受.
+* No [[Hex63L5]] (東鄰殺牛，不如西鄰之禴祭), p.146 do livro (p.150 do PDF): os editores leem 鄰 ("o vizinho"), como Mawangdui e o texto recebido. O 酌 do manuscrito: o [[Shuowen Jiezi]], "servir o vinho"; o [[Guangya]], "o sacrifício 酌"; Mawangdui tem 濯, o texto recebido 禴 (o sacrifício simples da primavera). 李零 (2006-04): 禴 também se escreve 礿; 酌 e 濯 são empréstimos de 禴 / 礿. 丁四新 (2011-04): Mawangdui acrescenta 以祭 depois de 殺牛; o manuscrito perdeu o 其 depois de 受.
 
 Segundo o [[Shangbo Duben III]], p.168:
 

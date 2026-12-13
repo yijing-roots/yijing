@@ -14,7 +14,7 @@ No [[Hex15L5]] (不富以其鄰), onde o texto recebido tem 富 ("rico, riqueza"
 
   ![Transcrito](/chinese/pict/⿱畐貝-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* A nota dos editores (p.158 do PDF): o caractere é provavelmente uma variante de 富; "o texto das tiras tem 貝 e 畐"; citam o 說文繫傳: "畐，滿也" ("畐 é cheio"), e dizem que é um caractere de sentido composto (會意): bens (貝) que enchem. Citam o 廣韻: "富，豐於財也" ("富 é ter bens em abundância").
+* A nota dos editores (p.158 do PDF): o caractere é provavelmente uma variante de 富; "o texto das tiras tem 貝 e 畐"; citam o 說文繫傳: "畐，滿也" ("畐 é cheio"), e dizem que é um caractere de sentido composto (會意): bens (貝) que enchem. Citam o [[Guangyun]]: "富，豐於財也" ("富 é ter bens em abundância").
 * Na foto, o pedaço está gasto: parece haver uma parte em cima (com traços horizontais, como 畐) e duas pernas embaixo (como as de 貝), um sobre o outro e não lado a lado. Ampliada (2026-12-08), a foto mostra uma só coluna: os traços horizontais de 畐 em cima e as duas pernas do 貝 de Chu embaixo, sem nada ao lado. A cópia à mão do [[Shangbo Duben III]] também empilha os dois (veja abaixo). Por isso, esta página se chama ⿱畐貝 desde 2026-12-08 (antes, ⿰貝畐, o impresso dos editores).
 * **Composição:** ⿱畐貝 (na foto); ⿰貝畐 no impresso dos editores.
     * 貝: a concha, que servia de dinheiro.

@@ -50,7 +50,7 @@ Segundo o [[Shangbo Jishi III]], pp.27-28 do livro (pp.31-32 do PDF):
 * 黃人二 (2005-08): tem 土 e 匿. Também diz que a parte direita é uma variante de 匿.
 * 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.8): a parte direita é um 耳 deformado; pode ser lido 泥.
 * 蘇建洲 (2006-09, p.291): é 匸, usado por 尼.
-* 林志鵬 (2007-10-30): a parte direita é a forma original de 匿, "estar escondido, sumir" no 說文 (veja também [[Lin Zhipeng 2007]]).
+* 林志鵬 (2007-10-30): a parte direita é a forma original de 匿, "estar escondido, sumir" no [[Shuowen Jiezi]] (veja também [[Lin Zhipeng 2007]]).
 * Os organizadores: remetem à nota 8 da tira 8 de 民之父母 (vol. 2).
 
 Segundo o [[Shangbo Duben III]] (陳惠玲, pp.8-9):

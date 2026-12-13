@@ -39,6 +39,9 @@ pub fn folder_index(ctx: &mut Ctx, db: &DB, title: &str, folder: &str) -> Markup
   }
 }
 
+/** where the project lives (text and code), for the "Contribute" entry */
+const REPOSITORY: &str = "https://github.com/yijing-roots/yijing";
+
 pub fn home(ctx: &mut Ctx, db: &DB, n_hex: usize) -> Markup
 {
   let lang = ctx.t.lang.as_str();
@@ -61,6 +64,7 @@ pub fn home(ctx: &mut Ctx, db: &DB, n_hex: usize) -> Markup
       {
         li { a href=(format!("/{}/{}/index.html", lang, f)) { span.entry-title { (t) } span.entry-desc { (d) } } span.count { (n) } }
       }
+      li { a href=(REPOSITORY) rel="external" { span.entry-title { (ctx.t.contribute_title) " ↗" } span.entry-desc { (ctx.t.contribute_desc) } } }
     }
   }
 }
