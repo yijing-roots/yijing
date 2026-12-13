@@ -5,7 +5,7 @@ title: Hex36L6 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 不明晦 mostra "a clareza (明) que não alcança" (o nosso mw tem 不眀海).
+* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do [[Miao He]]: 不明晦 mostra "a clareza (明) que não alcança" (o nosso mw tem 不眀海).
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 離滅坤下，故「不明晦。」晉時在上麗乾，故「登於天照四國。」 — o 離 se apaga debaixo do 坤: daí o 不明晦; antes (em 晉, [[Hex35]]) estava no alto e iluminava os quatro países.

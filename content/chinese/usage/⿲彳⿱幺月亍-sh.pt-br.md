@@ -20,7 +20,7 @@ No [[Hex52L3]] (艮其限，列其夤, no texto recebido), onde o texto recebido
     * 幺: um fio de seda torcido: o que continua, a linhagem.
     * 月 (肉): a carne, o corpo.
     * 幺 com 月 é o miolo de 胤 (八 + 幺 + 肉): a descendência, "a carne que continua como um fio".
-* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB08 ([[]]).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB08 ([[]]).
 * O Manuscrito de Mawangdui tem 肥 (segundo 李零, ali o caractere tem 肉 e 巳; veja abaixo), e o texto recebido 夤.
 * O nome ⿲彳⿱幺月亍 só descreve a forma; não existe no Unicode.
 
@@ -33,7 +33,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 行:
     * Ossos oraculares (grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), o cruzamento de dois caminhos: ![ossos oraculares](/chinese/pict/hist/行-135_4_2-wbg.png) — [[Zi Tools]] 135_4_2.
 * Segundo o [[CUHK Lexis]]:
-    * 胤 tem nos bronzes 八, 幺 e 肉; o sentido original do desenho não é claro; 陳秉新 acha que é "o sangue e a carne que se dividem e continuam como um fio". Nos bronzes, 胤士 ("os oficiais", lido 尹士, segundo 孫詒讓) e 胤嗣 ("os descendentes", no vaso 中山王). O 說文: "胤, os filhos e netos que se sucedem; de 肉; de 八, que desenha o comprimento; de 幺, que desenha o acúmulo".
+    * 胤 tem nos bronzes 八, 幺 e 肉; o sentido original do desenho não é claro; 陳秉新 acha que é "o sangue e a carne que se dividem e continuam como um fio". Nos bronzes, 胤士 ("os oficiais", lido 尹士, segundo 孫詒讓) e 胤嗣 ("os descendentes", no vaso 中山王). O [[Shuowen Jiezi]]: "胤, os filhos e netos que se sucedem; de 肉; de 八, que desenha o comprimento; de 幺, que desenha o acúmulo".
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.130-131 do livro (p.134-135 do PDF):

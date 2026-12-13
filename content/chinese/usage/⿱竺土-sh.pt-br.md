@@ -14,7 +14,7 @@ No nome do [[Hex26]] (texto recebido: 大畜), o Manuscrito de Xangai escreve �
 
   ![Transcrito](/chinese/pict/⿱竺土-sh-transcr-wbg.png) — [[Shangbo III]] \[p.170 do PDF]
 
-* Nota dos editores \[p.171 do PDF]: "從土，竺聲，《說文》所無。竺聲之字與「畜」同韻，也可讀為「畜」": o caractere é composto de 土 com o som de 竺, não está no 《說文》, e os caracteres com o som de 竺 rimam com 畜, podendo ser lidos como 畜.
+* Nota dos editores \[p.171 do PDF]: "從土，竺聲，《說文》所無。竺聲之字與「畜」同韻，也可讀為「畜」": o caractere é composto de 土 com o som de 竺, não está no [[Shuowen Jiezi]], e os caracteres com o som de 竺 rimam com 畜, podendo ser lidos como 畜.
 * Na foto, o 土 está embaixo, e não à esquerda: 竹 em cima, 二 no meio, 土 embaixo, como no caractere que [[Unearthing the Changes]] usa (U+EA45, ⿱竺土). A foto é clara (竹 em cima, 二 no meio, 土 embaixo, numa só coluna), e a cópia à mão do [[Shangbo Duben III]] também empilha os três; por isso esta página se chama ⿱竺土 desde 2026-12-08 (antes, ⿰土竺, o impresso dos editores). A imagem usada no texto é a de Shaughnessy, que tem a mesma forma.
 * **Composição:** ⿱竺土 (na foto); ⿰土竺 no impresso dos editores.
     * 土: um monte de terra sobre o chão.
@@ -42,7 +42,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 Segundo o [[Shangbo Jishi III]], p.70 do livro (p.74 do PDF):
 
 * Os editores: 土 com o som de 竺, lido 畜 ("criar, juntar"). 不家而飤: os sábios do reino são empregados na corte e recebem dela o sustento, em vez de comer em casa.
-* 廖名春 (2004-04-16): transcreve ⿱竺土; é uma variante de 篤 / 筑 (o 古文 do 說文 para 築, "socar a terra"); 竺 seria 管 abreviado, e 管 e 篤 se trocam: 大篤, "grande generosidade (do céu)". 畜 ("acumular") e 篤 ("generoso") têm sentido e som próximos.
+* 廖名春 (2004-04-16): transcreve ⿱竺土; é uma variante de 篤 / 筑 (o 古文 do [[Shuowen Jiezi]] para 築, "socar a terra"); 竺 seria 管 abreviado, e 管 e 篤 se trocam: 大篤, "grande generosidade (do céu)". 畜 ("acumular") e 篤 ("generoso") têm sentido e som próximos.
 * 吳新楚 e 吳辛丑 (2004-06; 2004-07-18; 2006-11): 家 se lê 稼 ("plantar"): 不稼而食, "comer sem plantar", como o 不耕而穫 do [[Hex25L2]].
 
 ## Interpretações

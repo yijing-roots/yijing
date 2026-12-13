@@ -14,7 +14,7 @@ Onde o texto recebido tem 負 ("carregar nas costas"), no [[Hex38L6]] (見豕負
 
   ![Transcrito](/chinese/pict/⿰亻⿱不貝-sh-transcr-wbg.png) — [[Shangbo III]] \[p.185 do PDF]
 
-* Na nota do [[Hex38L6]], explicam: "com uma pessoa guardando uma concha (从人守貝), e 不 dando o som; provavelmente é 負". O 《說文》 explica 負 como "apoiar-se em algo; de uma pessoa (人) que guarda uma concha (貝), tendo em que se apoiar"; também "receber um empréstimo e não pagar". A tira acrescenta o componente fonético 不 ("簡文增聲符「不」") ([[Shangbo III]], p.185 do PDF).
+* Na nota do [[Hex38L6]], explicam: "com uma pessoa guardando uma concha (从人守貝), e 不 dando o som; provavelmente é 負". O [[Shuowen Jiezi]] explica 負 como "apoiar-se em algo; de uma pessoa (人) que guarda uma concha (貝), tendo em que se apoiar"; também "receber um empréstimo e não pagar". A tira acrescenta o componente fonético 不 ("簡文增聲符「不」") ([[Shangbo III]], p.185 do PDF).
 * **Composição:** ⿰亻⿱不貝
     * 亻 (人): a pessoa.
     * 不: o cálice da flor, a base (aqui, dá o som).
@@ -31,7 +31,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 貝:
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), uma concha (búzio): ![ossos oraculares](/chinese/pict/hist/貝-409_3_3-wbg.png) — [[Zi Tools]] 409_3_3.
 * Segundo o [[CUHK Lexis]]:
-    * 負 é 人 com 貝: carregar nas costas ("或負其餱", "uns levam nas costas os seus mantimentos", 《詩經》).
+    * 負 é 人 com 貝: carregar nas costas ("或負其餱", "uns levam nas costas os seus mantimentos", [[Shijing]]).
     * 貝 desenha um búzio do mar; as conchas eram dinheiro, e os caracteres com 貝 falam de bens e de comércio. Nos ossos, conchas eram dadas de presente ("易貝二朋", "deu dois fios de conchas", 合集 40073). O [[Shuowen Jiezi]]: "古者貨貝而寶龜，周而有泉，至秦廢貝行錢" ("antigamente a concha era dinheiro e a tartaruga, tesouro; em Zhou veio a moeda, e Qin acabou com as conchas").
 
 ### Na literatura
@@ -44,5 +44,5 @@ Segundo o [[Shangbo Jishi III]], p.101-102 do livro (p.105-106 do PDF), sobre o 
 
 ## Interpretações
 * (陳偉武) 僕 ou 踣, "cair de bruços".
-* (Editores, 《說文》) É 負: a pessoa que guarda, que tem consigo, uma concha (riqueza) e por isso tem onde se apoiar.
+* (Editores, [[Shuowen Jiezi]]) É 負: a pessoa que guarda, que tem consigo, uma concha (riqueza) e por isso tem onde se apoiar.
 * *(Interpretação nossa, a verificar)* A forma moderna 負 é 𠂊 (uma pessoa curvada) sobre 貝: alguém que carrega a riqueza nas costas. No [[Hex40L3]], quem carrega bens nas costas e ainda monta num carro atrai os ladrões (致寇至): a riqueza à mostra é o que chama o roubo.

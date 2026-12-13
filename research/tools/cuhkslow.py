@@ -5,7 +5,7 @@ usage: cuhkslow.py LIST_FILE [--gap SECONDS] [--max N]
 
 LIST_FILE holds characters (any whitespace or none between them), in the order to fetch.
 For each character without srcmat/.tmp/chars/C.cuhk, it runs `cuhk.py --text C` and saves
-the output there (what charpage.py reads). A character whose html page is already cached
+the output there (what chardata.py reads). A character whose html page is already cached
 costs no request. Between two network requests it waits --gap seconds (default 30).
 On a failed request it waits one hour and tries once more; if that fails too, it stops.
 

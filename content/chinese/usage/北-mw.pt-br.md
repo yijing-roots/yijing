@@ -64,7 +64,7 @@ Sobre o [[Hex27L2]] (o 北 de Xangai e de Mawangdui), segundo o [[Shangbo Jishi 
 
 * Os editores do [[Shangbo III]] (p.174 do PDF): só registram que Mawangdui tem 北 e o texto recebido 丘; leem o 洍 seguinte como 頤.
 * 廖名春 (2004-04-16): 北 deve ser lido 背, e 北洍 é 背頤, "ir contra (違背) o caminho de nutrir (頤養之道)".
-* 劉大鈞 (2004-05): segundo o 玉篇, 丘 também se escreve 丠 (北 sobre 一); o 北 de Xangai e de Mawangdui seria 丠 abreviado.
+* 劉大鈞 (2004-05): segundo o [[Yupian]], 丘 também se escreve 丠 (北 sobre 一); o 北 de Xangai e de Mawangdui seria 丠 abreviado.
 * 陳偉武 (2004-12): o 丘 recebido é um erro por 北; 洍 seria 涘, "a margem"; "abrir caminho na margem do lado de trás (do norte)".
 * 黃人二 (2005, citado pelo [[Hou Naifeng 2009]]): o 北 de Xangai e de Mawangdui é um erro por 丘; o 洍 de Xangai é o caractere certo (汜, "a margem").
 * 曹建國 (2005-12-05): 北洍 é "a margem do lado norte" (洍 = 汜): abrir campos na margem de um rio ou lago ao norte.

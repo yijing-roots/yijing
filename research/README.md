@@ -43,7 +43,7 @@ the site content: the pages cite the source pages in `content/sources`.
   Checks: `tools/textcheck.py` (short files, leftover markup); `tools/quotecheck.py` (the Chinese quotations of the
   content pages against these texts, output `quotes/quotecheck.tsv`).
 - `excavated/`: transcriptions of excavated manuscripts from zh.wikisource (郭店, 清華, 戰國縱橫家書…), to search for Zhouyi quotations; see its README.
-- `oldcomm/`: our drafts of the "Comentários antigos" sections of the context pages (one file per hexagram, blocks `@HexNNLk`) and `apply.py`, which writes them into `content/yijing/context`; `tools/oldcomm.py NN` prints the 集解, 王弼/孔穎達 and 釋文 for each line, to write them.
+- `oldcomm/`: `zh.py`, which checks and inserts the commentators' own words in the "Comentários antigos" sections of the context pages (`content/yijing/context`, the source since 2026-12-12; the old drafts and their `apply.py` are in `tools/old/oldcomm`); `tools/oldcomm.py NN` prints the 集解, 王弼/孔穎達 and 釋文 for each line, to write them.
 - `variants/`: our reading of the variant lists of 王化平《周易卦爻辭校釋》 (`variants.tsv`, `dates.tsv`,
   `glossary.tsv`, `pages.tsv`, `doubts.txt`) and `insert.py`, which writes them into the hexagram files.
   The page crops of the book (`crops/`, `mont/`, `tags/`) stay in `srcmat/variants/`.
@@ -51,7 +51,7 @@ the site content: the pages cite the source pages in `content/sources`.
 - `fuyang/`: our reading of 韓自強's 釋文 (`hzq.txt`), notes, and the build/apply scripts for `fu`.
 - `xiping/`: our transcriptions of the Xiping stones (from 馬衡's 集存, Luo, the Shanghai Museum photo) and `align.py`.
 - `quotes/`: the search for quotations of the Yi in `texts/` (scripts and their tsv output).
-- `charmanual/`: the hand-written templates of the character pages (`tools/charpage.py`), `forms.yaml`, `titles.tsv`.
+- `chardata/`: what the old-form blocks (@FORMS@) of the character pages show, for the generator: `forms.json` (written by `tools/chardata.py` from our caches of the sites) and `forms.yaml` (which forms each page shows). The templates of research/charmanual became the content pages on 2026-12-12 (charpage.py and the rest in `tools/old`).
 - `symbols/`: `pages.py` (our summaries; writes `content/symbols`), `china.py`, `list.tsv`, and two search
   helpers (`kw.py`, `allan.py`) that read the plain texts of the books in `srcmat/symbols/`.
 - `mawangdui/commentaries.tsv`: every passage of the Mawangdui silk commentaries (二三子問, 繫辭, 衷, 要, 繆和,

@@ -21,7 +21,7 @@ O Manuscrito de Xangai escreve 往 ("ir") com 辶 (andar) em vez de 彳, em volt
         * 彳: um pedaço de rua.
         * 止: o pé.
     * 㞷 (⿱屮王, ou 止 sobre 王 nas formas antigas): o pé que sai de um lugar; dá o som de 往.
-* O 《說文》 explica 往 como "ir a" (之也), com 㞷 dando o som (从彳㞷聲). O manuscrito mantém o mesmo 㞷 e troca apenas 彳 (passo) por 辶 (andar).
+* O [[Shuowen Jiezi]] explica 往 como "ir a" (之也), com 㞷 dando o som (从彳㞷聲). O manuscrito mantém o mesmo 㞷 e troca apenas 彳 (passo) por 辶 (andar).
 * Aparece em: [[Hex25]], [[Hex26L3]], [[Hex33L1]], [[Hex38L6]], [[Hex39L1]], [[Hex39L3]], [[Hex39L4]], [[Hex39L6]], [[Hex40]], [[Hex44L1]], [[Hex45]], [[Hex45L1]], [[Hex48]]. No [[Hex38L5]] o mesmo 往 é escrito de outro jeito, [[𢽃-sh]] (㞷 + 攴).
 
 ### Formas antigas
@@ -40,5 +40,5 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 Segundo o [[Shangbo Jishi III]], p.65 do livro (p.69 do PDF), sobre o [[Hex25]]: os editores transcrevem a forma com 辶 e dizem que é a forma antiga (古文) de 往 no [[Shuowen Jiezi]]. Nenhum outro estudioso discute o caractere.
 
 ## Interpretações
-* (Editores, 《說文》) É a forma antiga de 往: 㞷 dá o som e 辶 o sentido de movimento.
+* (Editores, [[Shuowen Jiezi]]) É a forma antiga de 往: 㞷 dá o som e 辶 o sentido de movimento.
 * *(Interpretação nossa, a verificar)* 㞷 mostra um pé (止) sobre 王, e 辶 é o caminho percorrido: o desenho inteiro é "o pé que sai pelo caminho". Nas linhas do [[Hex39]] (往蹇來譽, 往蹇來反…), 往 ("ir") se opõe a 來 ("vir"), que no manuscrito também ganha um elemento embaixo (ver [[⿱來土-sh]]).

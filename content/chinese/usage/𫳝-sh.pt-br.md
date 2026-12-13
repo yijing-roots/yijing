@@ -14,7 +14,7 @@ No julgamento do [[Hex45]] (王假有廟), onde o texto recebido tem 廟 ("templ
 
   ![Transcrito](/chinese/pict/𫳝-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota, explicam ([[Shangbo III]], p.197 do PDF): "de 宀, com o som de 苗; o mesmo que 庿 e 廟". O 《說文》 tem 廟 ("aparência dos ancestrais honrados", de 广 com o som de 朝), e sua forma antiga (古文) é 庿; ter 宀 ou 广 por cima tem o mesmo sentido, e em inscrições de bronze 廟 também é escrito com 宀.
+* Na nota, explicam ([[Shangbo III]], p.197 do PDF): "de 宀, com o som de 苗; o mesmo que 庿 e 廟". O [[Shuowen Jiezi]] tem 廟 ("aparência dos ancestrais honrados", de 广 com o som de 朝), e sua forma antiga (古文) é 庿; ter 宀 ou 广 por cima tem o mesmo sentido, e em inscrições de bronze 廟 também é escrito com 宀.
 * **Composição:** ⿱宀苗
     * 宀: o teto da casa.
     * 苗: o broto (艹) no campo (田); dá o som (miáo / miào).
@@ -30,7 +30,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 廟:
     * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), 广 com 朝: ![bronze](/chinese/pict/hist/廟-1349_3_0-wbg.png) — [[Zi Tools]] 1349_3_0.
 * Segundo o [[CUHK Lexis]]:
-    * 廟 é a casa onde se guardam as tabuletas dos ancestrais e se fazem os sacrifícios. O 《釋名》: "廟，貌也。先祖形貌所在也" ("廟 é 'aparência': onde está a aparência dos ancestrais").
+    * 廟 é a casa onde se guardam as tabuletas dos ancestrais e se fazem os sacrifícios. O [[Shiming]]: "廟，貌也。先祖形貌所在也" ("廟 é 'aparência': onde está a aparência dos ancestrais").
     * Nos bronzes de Zhou do Oeste, 廟 é 广 (ou 宀) com 朝; nos bronzes dos Reinos Combatentes, 广 com 苗 dando o som, como a forma antiga do [[Shuowen Jiezi]] (庿). **Nas tiras de 上博, 廟 é 宀 com 苗**, uma variante de 庿: é a forma desta tira.
     * 朝 ("corte; manhã") e 廟 têm sentidos ligados: "antigamente os ritos e as decisões se faziam no templo" (《說文通訓定聲》), e 廟堂 é também "a corte".
 

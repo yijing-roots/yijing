@@ -14,7 +14,7 @@ No [[Hex08]] (不寧方來), onde o texto recebido tem 寧 ("paz, sossego"), o M
 
   ![Transcrito](/chinese/pict/⿱穴𬐘-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* A nota dos editores (p.153 do PDF): a forma é o mesmo caractere que 寍, a forma antiga (古文) de 寧; 穴 e 宀 (o telhado) se trocam nos caracteres, como no dicionário 集韻 (séc. XI), onde 宇 tem a variante 穻. Citam o [[Shuowen Jiezi]]: "寍，安也。从宀、心在皿上，人之飲食器，所以安人" ("寍 é paz. Vem de 宀, com o coração sobre o vaso: o vaso de comer e beber das pessoas, aquilo com que se dá paz às pessoas").
+* A nota dos editores (p.153 do PDF): a forma é o mesmo caractere que 寍, a forma antiga (古文) de 寧; 穴 e 宀 (o telhado) se trocam nos caracteres, como no dicionário [[Jiyun]] (séc. XI), onde 宇 tem a variante 穻. Citam o [[Shuowen Jiezi]]: "寍，安也。从宀、心在皿上，人之飲食器，所以安人" ("寍 é paz. Vem de 宀, com o coração sobre o vaso: o vaso de comer e beber das pessoas, aquilo com que se dá paz às pessoas").
 * Na foto, o telhado de cima e o 心 e o 皿 são claros; se o telhado tem os dois traços de 穴 (宀 com 八 embaixo) não dá para afirmar nesta resolução. Mantemos a forma dos editores.
 * **Composição:** ⿱穴𬐘
     * 穴: a cova, a casa cavada na terra (宀, o teto, com 八, a entrada aberta embaixo); aqui no lugar de 宀.

@@ -14,7 +14,7 @@ No [[Hex16L4]] (勿疑，朋盍簪), onde o texto recebido tem 簪 (zān, "gramp
 
   ![Transcrito](/chinese/pict/⿱啇土-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* A nota dos editores (p.161 do PDF): o caractere "é o mesmo que 適". Citam o 玉篇: "適，得也，往也；又音滴，從也" ("適 é obter, ir; lido dí, é seguir"), e o 羣經音辨: "適，正也" ("適 é correto"). Leem a frase 𰉼欲⿱啇土 como 朋盍適: "os companheiros se juntam e seguem".
+* A nota dos editores (p.161 do PDF): o caractere "é o mesmo que 適". Citam o [[Yupian]]: "適，得也，往也；又音滴，從也" ("適 é obter, ir; lido dí, é seguir"), e o 羣經音辨: "適，正也" ("適 é correto"). Leem a frase 𰉼欲⿱啇土 como 朋盍適: "os companheiros se juntam e seguem".
 * **Composição** (da forma impressa): ⿱啇土
     * 啇: 帝 abreviado sobre 口.
         * 帝: o "senhor do alto"; para muitos, o desenho de um feixe ou altar de madeira amarrado.
@@ -57,7 +57,7 @@ Segundo o [[Shangbo Duben III]] (陳惠玲, pp.42-43):
 * Formas parecidas aparecem nos 緇衣 de 郭店 (tira 16) e de Xangai (vol. 1, tira 9), onde o texto recebido tem 從. Para elas, as leituras foram:
     * 李零: 甬 dá o som;
     * 周鳳五: forma longa do 倉 antigo, usada por 從;
-    * 劉桓 e 張桂光: parecida com o 古文 de 夏 do 說文;
+    * 劉桓 e 張桂光: parecida com o 古文 de 夏 do [[Shuowen Jiezi]];
     * 李家浩: tem 辶, lida 從.
 * 劉樂賢 (〈讀楚簡劄記二則〉) lê todas essas formas como 疌 (som de 捷, "rápido"). Ele junta a elas as das tiras de 葛陵 (零 189, 300), onde o sentido é "depressa", e a do 郭店 尊德義 (24).
     * 從, 讒, 簪 e 疌 têm sons próximos.

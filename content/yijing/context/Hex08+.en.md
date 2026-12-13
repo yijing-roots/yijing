@@ -1,0 +1,17 @@
+---
+title: Hex08 - context
+---
+## The words in their time
+* **方來** (方 = the outer lands)
+    * 四方既平，徐方來庭 ([[Shijing]], 大雅 常武): "the four quarters are at peace, the land of 徐 comes to court".
+    * 榦不庭方，以佐戎辟 ([[Shijing]], 大雅 韓奕): the king to the lord of 韓: "set right the lands that do not come to court (不庭方)". Compare the 不寧方來 of the judgement.
+* **不寧**
+    * 爗爗震電，不寧不令 ([[Shijing]], 小雅 十月之交): "lightning and thunder: nothing is at peace, nothing is well".
+* **後夫** (the one who arrives last)
+    * 昔禹致群神於會稽之山，防風氏後至，禹殺而戮之 ([[Guoyu]], 魯語下): 孔子 tells: "禹 gathered the spirits on mount 會稽; 防風 arrived late, and 禹 killed him". Also in the [[Hanfeizi]] (飾邪): 防風之君後至而禹斬之.
+* **筮**: see [[Hex04+]].
+
+## Old commentaries
+* **子夏傳** (via [[Zhouyi Jijie]], 卷3, and [[Jingdian Shiwen]]): 地得水而柔，水得土而流，比之象也。 — "the earth receives the water and becomes soft, the water receives the earth and flows: it is the image of 比" (joining, standing side by side).
+* **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫凶」也。 — "原 is consulting the shell": the [[Zhouli]] has three modes of consultation, and the first is called 原兆. He recalls the Zhou consultation for founding 洛 (卜惟洛食, from the [[Shangshu]]) and the tripod set at 郟鄏, with "thirty generations and seven hundred years" of reign foreseen; 後夫 is the one who submits last.
+* [[Jingdian Shiwen]]: 比〈毗志反卦内並同云輔也……〉 — 比 is 輔, "to support, to help".

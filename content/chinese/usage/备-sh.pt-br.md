@@ -18,7 +18,7 @@ No julgamento do [[Hex08]] (原筮; o sentido de 原 aqui é discutido), onde o 
     * 夂: um pé virado para baixo (o pé que chega, que anda).
     * 田: o campo cultivado, dividido em lotes.
 * Atenção: hoje 备 é também a forma simplificada de 備 ("preparar"). Esse uso é moderno e não tem relação com o 备 deste manuscrito.
-* Segundo os editores, 备 não está no 說文 e é uma forma reduzida de 邍, o antigo 原 ("planície, campo aberto").
+* Segundo os editores, 备 não está no [[Shuowen Jiezi]] e é uma forma reduzida de 邍, o antigo 原 ("planície, campo aberto").
 * Na foto, o pé (夂) em cima e o campo (田) embaixo estão claros.
 * O Manuscrito de Mawangdui e o texto recebido têm 原. O caractere seguinte é [[箁-sh]] (筮).
 
@@ -28,13 +28,13 @@ Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
 * 邍 (o "原" de "planície"):
     * Bronze (Zhou do Oeste, período médio, c. 976-878 AEC): o pé (夂) sobre o campo (田), com o porco (豕) embaixo: ![bronze](/chinese/pict/hist/邍-192_5_1-wbg.png) — [[Zi Tools]] 192_5_1.
     * Bronze (Zhou do Oeste, período final, c. 877-771 AEC), com 辵 ("andar") ao lado: ![bronze](/chinese/pict/hist/邍-193_0_0-wbg.png) — [[Zi Tools]] 193_0_0.
-* Segundo o [[CUHK Lexis]] (entrada 𨙅, seguindo 劉釗 e 季旭昇), nos ossos oraculares a forma tem o pé (夊) e o porco (豕): "caçar o javali na planície", e daí "a planície onde se caça". Nos bronzes vêm 彳 ou 辵 ("andar"), 夊, 田 e 豕; o 田 dá o som. Nos bronzes, quer dizer "planície" (晉侯對盨: "caçar e divertir-se nas planícies e nos baixios"). O 說文: "邍, a planície alta e plana, onde as pessoas sobem".
+* Segundo o [[CUHK Lexis]] (entrada 𨙅, seguindo 劉釗 e 季旭昇), nos ossos oraculares a forma tem o pé (夊) e o porco (豕): "caçar o javali na planície", e daí "a planície onde se caça". Nos bronzes vêm 彳 ou 辵 ("andar"), 夊, 田 e 豕; o 田 dá o som. Nos bronzes, quer dizer "planície" (晉侯對盨: "caçar e divertir-se nas planícies e nos baixios"). O [[Shuowen Jiezi]]: "邍, a planície alta e plana, onde as pessoas sobem".
 * O 原 do texto recebido, segundo o [[CUHK Lexis]], é outra palavra na origem: a água que sai do penhasco (厂 com 泉), "a nascente", depois "origem" (hoje 源).
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], pp.39-40 do livro (pp.43-44 do PDF):
 
-* Os editores: 备 é 原 no texto recebido; não está no 說文 e é a forma reduzida de 邍, o 古文 de 原.
+* Os editores: 备 é 原 no texto recebido; não está no [[Shuowen Jiezi]] e é a forma reduzida de 邍, o 古文 de 原.
 * 廖名春 (2004-04-16): os comentários antigos leram 原筮 de muitas formas ("卜筮", "再筮", "原窮其情而筮決之", "野筮"). Ele suspeita que 原 seja 諒 ("confiar") e que 筮 deva ser lido 折 ("fracassar").
 * 張崇禮 (2008-02; 2008-05, p.42): 备 tem 田 e 夗 (que dá o som) no traçado original; é a forma primeira de 邍. Das leituras antigas de 原筮 (孔穎達: "examinar a fundo a situação e decidir pela consulta dos talos"; 朱熹: "consultar de novo"; 尚秉和: "consultar no campo"), ele fica com a primeira.
 

@@ -45,7 +45,7 @@ Na versão recebida, ele toma o lugar de 躍 (yuè, saltar).
 > ^[[Jicheng III]] \[p. 16, nota 4]
 
 Ou seja:
-> "⿰魚龠: o [[Shuowen Jiezi]] diz: '䟑 é 趠䟑 (saltar); vem de 走 (andar/correr), com 龠 como fonético'. O *Fangyan* (方言), livro 1, diz: '䟑 é subir'. Também se escreve ⿰足龠 (com 足, pé). O *Fangyan*, livro 13: '⿰足龠 é andar; é arrancar/erguer-se'. Os textos copiados após o Zhouyi na mesma seda escrevem ⿰光龠 (nota do editor: no texto *Zhong* 衷, colunas 33上 e 33下); o texto de Wang Bi [= recebido] escreve 躍."
+> "⿰魚龠: o [[Shuowen Jiezi]] diz: '䟑 é 趠䟑 (saltar); vem de 走 (andar/correr), com 龠 como fonético'. O *Fangyan* ([[Fangyan]]), livro 1, diz: '䟑 é subir'. Também se escreve ⿰足龠 (com 足, pé). O *Fangyan*, livro 13: '⿰足龠 é andar; é arrancar/erguer-se'. Os textos copiados após o Zhouyi na mesma seda escrevem ⿰光龠 (nota do editor: no texto *Zhong* 衷, colunas 33上 e 33下); o texto de Wang Bi [= recebido] escreve 躍."
 
 Assim, a mesma palavra (yuè, "saltar") aparece com vários "classificadores" diferentes ao lado do mesmo fonético 龠: 走 (andar), 足 (pé), 光 (luz), 魚 (peixe) — e, no texto recebido, 躍 (足 + 翟).
 
@@ -67,7 +67,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.1 do PDF].
-* [[Hou Naifeng 2009]] (p.10): transcreve a mesma forma. No 案: o 易之義 da seda escreve ⿰魚翟; 躍 e ⿰魚龠 tinham o mesmo som antigo (喻紐藥部), por isso as três formas se trocam.
+* [[Hou Naifeng 2009]] (p.10): transcreve a mesma forma. No 案: o [[Yi zhi yi]] da seda escreve ⿰魚翟; 躍 e ⿰魚龠 tinham o mesmo som antigo (喻紐藥部), por isso as três formas se trocam.
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações

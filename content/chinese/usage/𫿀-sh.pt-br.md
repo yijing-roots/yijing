@@ -31,7 +31,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; explicação do [[CUHK Lexis]].
 * 就:
     * Tiras de Chu (郭店, 五行, tira 21; túmulo de c. 300 AEC), muito parecida com a parte esquerda da tira: ![tiras de Chu](/chinese/pict/hist/就-cuhk-guodian-wuxing21.png) — [[CUHK Lexis]] (郭店簡．五行．21); o [[Zi Tools]] não tem formas de Chu de 就.
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC), já com 尤 à direita, como o 就 de hoje: ![tiras de Qin](/chinese/pict/hist/就-154_7_0-wbg.png) — [[Zi Tools]] 154_7_0; o [[CUHK Lexis]] tem formas iguais (睡虎地秦簡, 秦律十八種 48).
-* Segundo o [[CUHK Lexis]], o 就 antigo tem 亯 (o templo) posto sobre 京 (o terraço alto): "oferecer no alto" (segue 王蘊智 e 郝士宏); em Chu, a parte de baixo de 亯 e a de cima de 京 dividem traços; a forma com 尤 aparece nas tiras de Qin, e é a do 說文. Nos bronzes, 就 é "acrescentar, completar" (申就乃命, "renovar e aumentar a ordem") e "ir até" (就郢, "ir a 郢", no 鄂君啟節).
+* Segundo o [[CUHK Lexis]], o 就 antigo tem 亯 (o templo) posto sobre 京 (o terraço alto): "oferecer no alto" (segue 王蘊智 e 郝士宏); em Chu, a parte de baixo de 亯 e a de cima de 京 dividem traços; a forma com 尤 aparece nas tiras de Qin, e é a do [[Shuowen Jiezi]]. Nos bronzes, 就 é "acrescentar, completar" (申就乃命, "renovar e aumentar a ordem") e "ir até" (就郢, "ir a 郢", no 鄂君啟節).
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.127-128 do livro (p.131-132 do PDF), sobre o [[Hex49L3]]:

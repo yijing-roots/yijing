@@ -30,7 +30,7 @@ No [[Hex23]], onde o texto recebido tem 剝 ("descascar, arrancar a casca"), o M
     * 刂 (刀): a faca.
 * No manuscrito, a parte esquerda tem 彑 (cabeça de porco) sobre 豕 (porco): é 彖, e não 彔.
 * 彖 e 彔 são quase iguais na escrita da época, e se confundem com frequência.
-* 彖 é também o nome do comentário 彖傳 (*tuàn zhuàn*), que explica os julgamentos dos hexagramas.
+* 彖 é também o nome do comentário [[Tuanzhuan]] (*tuàn zhuàn*), que explica os julgamentos dos hexagramas.
 * Nas outras fontes: o Manuscrito de Fuyang tem 僕 no [[Hex23L1]], [[Hex23L2]] e [[Hex23L4]] (僕牀以辨…).
 * Fora do [[Hex23]], o mesmo 剶 aparece no [[Hex56L2]] (得童剶), onde o texto recebido tem 童僕 ("jovem servo"). [[Jicheng III]] o imprime 剶(剝—僕): lido como 剝, que ali vale 僕. É o caminho inverso do Manuscrito de Fuyang no [[Hex23]], que escreve 僕 onde o texto recebido tem 剝.
 
@@ -53,7 +53,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   Ele também pula o [[Hex23L2]] inteiro (veja [[蔕-mw]]).
 * [[Hou Naifeng 2009]] (p.185): imprime 剝, a forma comum; não comenta a forma (no 案 do nome lembra que no [[Hex56]] a seda escreve 童剝 por 童僕).
-* [[Zhao Jianwei 2000]] (p.52): diz que o nome do hexagrama na seda é "o mesmo" (帛本同), ou seja, não distingue 剶 de 剝. Lê 剝 como "corroer" e também, como o 仆 de Fuyang, "tombar" (說文: "仆，頓也"); nota que a seda escreve 臧 em todos os 床 ("a cama") do hexagrama.
+* [[Zhao Jianwei 2000]] (p.52): diz que o nome do hexagrama na seda é "o mesmo" (帛本同), ou seja, não distingue 剶 de 剝. Lê 剝 como "corroer" e também, como o 仆 de Fuyang, "tombar" ([[Shuowen Jiezi]]: "仆，頓也"); nota que a seda escreve 臧 em todos os 床 ("a cama") do hexagrama.
 
 ## Interpretações
 * (Jicheng) 剶 é só uma outra forma de escrever 剝, por causa da semelhança e do som próximo.

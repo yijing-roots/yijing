@@ -8,7 +8,7 @@ title: Hex48L2 - contexto
 ## Comentários antigos
 * **子夏傳** (via [[Zhouyi Zhengyi]] e [[Jingdian Shiwen]]): 子夏《傳》云：「井中蝦䗫，呼為鮒魚也。……鮒〈音附魚名也子夏傳謂蝦蟇〉 — "as rãs (sapos) do poço se chamam 鮒".
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): 巽為谷，為鮒。小鮮也。離為甕。 — 鮒 é "peixinho"; o 巽 é o vale (谷) e o 鮒, o 離 a jarra.
-* [[Jingdian Shiwen]]: 射〈食亦反注同徐食夜反鄭玉肅皆音亦云厭也荀作𫆀〉鮒〈音附魚名也子夏傳謂蝦蟇〉甕〈屋送反李於鍾反鄭作甕云停水器也文作罋汲缾也〉 — **鄭玄** e **王肅** leem 射 como 厭 (亦), "farto"; **鄭玄** escreve 甕: "vaso de guardar água"; o 說文 罋: "o jarro de tirar água".
+* [[Jingdian Shiwen]]: 射〈食亦反注同徐食夜反鄭玉肅皆音亦云厭也荀作𫆀〉鮒〈音附魚名也子夏傳謂蝦蟇〉甕〈屋送反李於鍾反鄭作甕云停水器也文作罋汲缾也〉 — **鄭玄** e **王肅** leem 射 como 厭 (亦), "farto"; **鄭玄** escreve 甕: "vaso de guardar água"; o [[Shuowen Jiezi]] 罋: "o jarro de tirar água".
 * **王弼** ([[Zhouyi Zhengyi]]): 井之為道，以下給上者也。而無應於上，反下與初，故曰「井穀射鮒」。鮒，謂初也。失井之道，水不上出，而反下注，故曰「甕敝漏」也。 — o poço serve "dando aos de cima o que está embaixo"; aqui a água desce em vez de subir: o 鮒 é a linha 1; daí o 甕敝漏.
 
 ## Leituras

@@ -29,19 +29,19 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Primaveras e Outonos, período final, c. 570-476 AEC): ![bronze](/chinese/pict/hist/少-84_1_0-wbg.png) — [[Zi Tools]] 84_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/少-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.3 (92 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/少-21_6_1-wbg.png) — [[Zi Tools]] 21_6_1.
-    * 《說文》：“少，不多也。从小，丿聲。”
+    * [[Shuowen Jiezi]]: “少，不多也。从小，丿聲。”
 * 又:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/又-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲478 合37470 黃組 (61 formas no total).
     * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/又-320_3_0-wbg.png) — [[Zi Tools]] 320_3_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/又-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 牌406.3 (100 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/又-79_3_0-wbg.png) — [[Zi Tools]] 79_3_0.
-    * 《說文》：“又，手也，象形。三指者，手之列多略不過三也。”
+    * [[Shuowen Jiezi]]: “又，手也，象形。三指者，手之列多略不過三也。”
 * 有:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/有-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 粹13 合30391 無名組 (36 formas no total).
     * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/有-894_4_0-wbg.png) — [[Zi Tools]] 894_4_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/有-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.123 (14 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/有-204_0_2-wbg.png) — [[Zi Tools]] 204_0_2.
-    * 《說文》：“有，不宜有也。《春秋傳》曰：‘日月有食之。’从月，又聲。”
+    * [[Shuowen Jiezi]]: “有，不宜有也。《春秋傳》曰：‘日月有食之。’从月，又聲。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 29: 小有, o oposto de 大有. Ainda não lemos outros estudos sobre esta forma.

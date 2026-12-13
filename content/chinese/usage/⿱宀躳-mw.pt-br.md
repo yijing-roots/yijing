@@ -129,7 +129,7 @@ O [[Jicheng III]] (p.19 do PDF, nota 8) imprime o caractere com 穴 sobre 身 e 
 
 Ou seja: para 張政烺, a forma é 身 com 宮 (que dá o som), e 躳 seria esse mesmo caractere com 宮 abreviado em 呂. Para os editores do [[Jicheng III]], é 竆 (= 窮) mal escrito, usado por 躬. Para os dois, a palavra da linha é a mesma do texto recebido (躬, "o corpo, a si mesmo"); o que muda é o desenho que o escriba teria escolhido: o corpo com o palácio, ou o corpo na caverna.
 
-A seda pende para uma terceira descrição: nem 身 ao lado de 宮, nem 穴 sobre 躳, mas 宀 sobre 躳. Pela análise do [[Shuowen Jiezi]] (宮 = 宀 com o som de 躳 abreviado), isso é 宮 com o 躳 inteiro, o que dá razão ao 宮 de 張政烺 no desenho; e, segundo o [[CUHK Lexis]], as tiras de Chu também escrevem 窮 com 宀 em vez de 穴 (宀 sobre 身, no 郭店 《老子》), o que dá razão aos editores. A forma da seda é compatível com as duas leituras.
+A seda pende para uma terceira descrição: nem 身 ao lado de 宮, nem 穴 sobre 躳, mas 宀 sobre 躳. Pela análise do [[Shuowen Jiezi]] (宮 = 宀 com o som de 躳 abreviado), isso é 宮 com o 躳 inteiro, o que dá razão ao 宮 de 張政烺 no desenho; e, segundo o [[CUHK Lexis]], as tiras de Chu também escrevem 窮 com 宀 em vez de 穴 (宀 sobre 身, no 郭店 [[Laozi]]), o que dá razão aos editores. A forma da seda é compatível com as duas leituras.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -143,7 +143,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um telhado sobre dois quadrados: ![ossos oraculares](/chinese/pict/hist/宮-474_2_0-wbg.png) — [[Zi Tools]] 474_2_0.
 * Segundo o [[CUHK Lexis]]:
     * 躬 era escrito 躳: 身 (o corpo) com 呂 (as vértebras). 躬, com 弓 (o arco, que desenha o corpo curvado e dá o som), é uma variante. Nas escritas de Chu, sempre 呂.
-    * 窮 era 竆: 穴 com 躳 dando o som; "o limite, o fim". **Nas tiras também aparece 穴 (ou 宀) só com 身, lido 窮**, uma forma abreviada (segue 何琳儀): "其用不⿱宀身" ("o seu uso não se esgota", 郭店 《老子》 乙).
+    * 窮 era 竆: 穴 com 躳 dando o som; "o limite, o fim". **Nas tiras também aparece 穴 (ou 宀) só com 身, lido 窮**, uma forma abreviada (segue 何琳儀): "其用不⿱宀身" ("o seu uso não se esgota", 郭店 [[Laozi]] 乙).
     * **身, nos ossos e nos bronzes, é uma pessoa com a barriga destacada (às vezes com o umbigo): o sentido original é "a barriga". O [[CUHK Lexis]] cita como exemplo o próprio 艮: "艮其身", com o comentário de 虞翻: "身，腹也" ("身 é a barriga")** — é a linha do [[Hex52L4]]. Daí "estar grávida" (有身), "o corpo" e "si mesmo". Nos ossos: "王疾身", "o rei tem uma doença da barriga".
     * 宮: um telhado (宀) sobre dois quadrados, dois cômodos ligados (segue 李孝定); só depois se confundiu com 呂. O [[Shuowen Jiezi]] analisa 宮 com 躳 abreviado dando o som.
 
@@ -152,7 +152,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   ![Liao Mingchun](/chinese/pict/⿱宀躳-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.2 do PDF]
 * [[Hou Naifeng 2009]] (pp.34-35, 466): imprime 竆 (穴 sobre 躳) no [[Hex04L3]] e no [[Hex59L3]]. Cita 廖名春 (2004, 〈楚簡《周易》校釋記（一）〉): a forma de Mawangdui no [[Hex04L3]] está danificada embaixo à direita, talvez 竆 ou ⿱穴⿰身邑; e no [[Hex59L3]] a seda escreve ⿱穴⿰身邑 (citando 傅舉有、陳松長《馬王堆漢墓文物》, 1992, p.11).
-* [[Zhao Jianwei 2000]] (p.107): sobre o [[Hex52L4]], diz que a seda escreve 躬 (normalizando a forma) no lugar de 身, por engano, sob a influência do 象傳 (艮其身，止諸躬也), e que lhe falta 无咎. Não comenta as outras três linhas.
+* [[Zhao Jianwei 2000]] (p.107): sobre o [[Hex52L4]], diz que a seda escreve 躬 (normalizando a forma) no lugar de 身, por engano, sob a influência do [[Xiangzhuan]] (艮其身，止諸躬也), e que lhe falta 无咎. Não comenta as outras três linhas.
 
 ## Interpretações
 * (Jicheng) Variante de 竆 / 窮, lido como 躬.

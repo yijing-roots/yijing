@@ -22,38 +22,38 @@ onde o texto recebido tem 需 e o Manuscrito de Mawangdui tem 襦.
   ![Transcrito](/chinese/pict/⿹勹子-sh-transcr-wbg.png) — [[Shangbo III]] \[p.142 do PDF]
 
   isto é, ⿰子而 (子 criança + 而), e comentam: 「疑从子、从而省，即『孺』字，讀爲『需』」 — "parece ser 子 com 而 abreviado, ou seja, o caractere 孺 (criança pequena), lido como 需". Comparam com outros pares em que 而 alterna com 需/耎: 輀/輭/轜, 陑/陾/隭, 胹/腝/臑.
-* Os mesmos editores registram uma segunda leitura: 包, com 子 + 包 abreviado, como o 「包」 do 《汗簡》, que é escrito com 子.
+* Os mesmos editores registram uma segunda leitura: 包, com 子 + 包 abreviado, como o 「包」 do [[Hanjian]], que é escrito com 子.
 * Nem ⿰子而 nem ⿹勹子 existem no Unicode. A imagem usada no texto é composta por nós a partir da fonte do site (勹 em volta de 子). [[Unearthing the Changes]] usa 孠; biroco usa uma imagem:
 
   ![biroco](/chinese/pict/⿹勹子-sh-biroco-wbg.png) — biroco \[p.5 do PDF]
 
 * [[Unearthing the Changes]] (nota 1 à tira 2)(p.98 do PDF, nota 1 à tira 2) diz que a transcrição mais literal seria 孠, entendido como forma arcaica de 乳 (rǔ, amamentar), seguindo 何琳仪 (《滬簡周易選釋》, 2004); cita 陳劍 (《竹書周易需卦卦名之字解》) para mostrar que, nos manuscritos dos Reinos Combatentes, uma variante de 乳 era escrita de forma praticamente idêntica. Como 乳 era cognato de 孺 (criança de peito) e quase homófono de 需, Shaughnessy lê o nome do hexagrama como 乳, "Amamentar".
-* Outras versões: Mawangdui 襦 (衤 roupa + 需), 《易之義》 (texto de Mawangdui) 嬬 (女 mulher + 需), 歸藏 de 馬國翰 溽 (氵 água + 辱).
+* Outras versões: Mawangdui 襦 (衤 roupa + 需), [[Yi zhi yi]] (texto de Mawangdui) 嬬 (女 mulher + 需), [[Guicang]] de 馬國翰 溽 (氵 água + 辱).
 * Logo após o nome há um símbolo ■ (ver [[sh-solid-red]]).
 
 ### Na literatura
 O [[Shangbo Jishi III]], p.23-26 do livro (p.27-30 do PDF), reúne as leituras publicadas, nesta ordem:
 
-* Os editores: ⿰子而, "子 com 而 abreviado", isto é, 孺, lido 需; ou 包, como no 《汗簡》.
+* Os editores: ⿰子而, "子 com 而 abreviado", isto é, 孺, lido 需; ou 包, como no [[Hanjian]].
 * 廖名春 (2004-04-16): transcreve 勹 sobre 子; 子 dá o som; lê 俟, "esperar". O manuscrito teria usado 俟, de som e sentido parecidos com 需.
 * 李銳 (2004-04-18): os textos de Qin (雲夢秦簡) escrevem 濡; 李家浩 acha que 濡 é um erro por 渜. Se 需 e 耎 já se confundiam na época, o nome original seria 耎, e 需 viria de um erro de cópia.
 * 徐在國 (2004-04-24): 子 com 夗 dando o som; lido 耎, e 耎 lido 需.
 * 陳爻 (2004-04-29): uma variante de 乳. Nos ossos oraculares, 乳 é uma pessoa sentada, de joelhos, que estende os braços e traz a criança ao peito. Sem os braços, e deixando só a pessoa por cima do 子, fica este caractere.
 * 黃錫全 (2004-04-29; 2006-01): o gancho é o mesmo que aparece em 朋, 繁 e 匍 nos bronzes, o desenho de 俯 ("curvar-se"). O caractere seria 俛 ("curvar-se, abaixar-se"). Para ele, 需于郊, 需于沙, 需于血 seriam "agachar-se escondido no campo, na areia, no sangue".
-* 楊澤生 (2004-04-29): o 說文 define 字 como "乳也" (amamentar); a forma se parece com 字 no estilo 小篆. O 說文 diz também "孺，乳子也". O caractere seria o desenho original de 孺, "criança de peito".
+* 楊澤生 (2004-04-29): o [[Shuowen Jiezi]] define 字 como "乳也" (amamentar); a forma se parece com 字 no estilo 小篆. O [[Shuowen Jiezi]] diz também "孺，乳子也". O caractere seria o desenho original de 孺, "criança de peito".
 * 季旭昇 (2004-05-03): 子 com ⺆ (de mesmo som que 司) dando o som; seria 嗣 ("herdeiro"), lido 需.
 * 禤健聰 (2004-05-12; 2006-01): 子 com o gancho dando o som; o gancho é 勹.
 * 何琳儀 e 程燕 (2004-05-16; 2005-04; com 房振三, 2006-01; 何琳儀 2007-11): transcrevem 孠 (司 sobre 子), a forma antiga de 嗣 na pedra das três escritas (三體石經); lido 需.
-* 陳斯鵬 (2005-04-25): 司 em cima e 子 embaixo, como já no sino do Marquês Yi de Zeng (曾侯乙鐘). 裘錫圭 e 李家浩 o identificam com a forma antiga de 嗣 no 說文. Lê 伺, "esperar, vigiar": "esperar no campo, na areia, na lama".
+* 陳斯鵬 (2005-04-25): 司 em cima e 子 embaixo, como já no sino do Marquês Yi de Zeng (曾侯乙鐘). 裘錫圭 e 李家浩 o identificam com a forma antiga de 嗣 no [[Shuowen Jiezi]]. Lê 伺, "esperar, vigiar": "esperar no campo, na areia, na lama".
 * 陳惠玲 ([[Shangbo Duben III]], 2005-10): segundo a análise de 季旭昇, os nomes dos hexagramas no manuscrito não usam palavras de mesmo sentido e outro som; por isso 孠 = 嗣, lido 需, é o mais razoável.
 * 胡志勇 (2006-01): é 孕 ("gravidez"). O 需 recebido estaria no lugar dele; o sentido seria "acolher e nutrir com brandura".
-* 李零 (2006-04): 勹 e 子, provavelmente o antigo 乳 (o 《古文四聲韻》 cita uma forma de 乳 do 《義雲章》 com 宀 e 呆; o 宀 seria um erro por 勹). 乳 e 需 têm som parecido.
+* 李零 (2006-04): 勹 e 子, provavelmente o antigo 乳 (o [[Guwen Sishengyun]] cita uma forma de 乳 do 《義雲章》 com 宀 e 呆; o 宀 seria um erro por 勹). 乳 e 需 têm som parecido.
 * 侯乃峰 (2009-03): talvez o gancho e o alto de 夅 sejam ambos 夗.
 * 趙平安 (2011-10): as tiras de Tsinghua (《楚居》, tira 11) têm uma forma composta, "乳子", com o mesmo elemento. A forma de Xangai seria uma abreviação dela, e as duas viriam do 乳 dos ossos oraculares (合集 22246), já a caminho da forma de Qin e Han: a mão e o corpo de lado ainda não se separaram, e há um traço a mais por cima. Lido 乳, e 乳 lido 需.
 * 劉波 (2012-06-19): o mesmo caractere aparece três vezes nas tiras de Tsinghua. É 子 com 勹 (夗) dando o som, lido 耎 / 偄 ("fraco, mole"). 孺子 ("criança pequena") e 耎子 (偄子) teriam o mesmo sentido, e seriam trocados um pelo outro.
 * 知北遊 (comentário ao texto de 劉波, 2012-06-19): é o caractere original de 孺. Tem 勹 e 子, a criança abraçada no colo; daí o sentido de "pequeno, fraco". 孺 é a forma com som acrescentado, feita depois.
 * 井蛙 (no mesmo lugar): fora de Chu, também em selos, cerâmica e bronzes, há muitos "乳(孺)子" que antes eram lidos errado. Remete a 郭永秉, 〈從戰國楚系"乳"字的辨釋談到戰國銘刻中的"乳(孺)子"〉 (Hong Kong Baptist University, 2011).
-* Os organizadores do [[Shangbo Jishi III]]: pela forma, 孠 (嗣), 孚 e 乳 são todos possíveis. Pelas tiras de Tsinghua e pelo sentido, deve-se pensar em 乳. Como o 說文 define 孺 como "乳子也", o caractere pode ser também o desenho original de 孺; 孺, com 需 dando o som, seria mais tardio. **Acrescentam que o caractere também pode ser transcrito como 勹 sobre 子**, que é a forma que adotamos.
+* Os organizadores do [[Shangbo Jishi III]]: pela forma, 孠 (嗣), 孚 e 乳 são todos possíveis. Pelas tiras de Tsinghua e pelo sentido, deve-se pensar em 乳. Como o [[Shuowen Jiezi]] define 孺 como "乳子也", o caractere pode ser também o desenho original de 孺; 孺, com 需 dando o som, seria mais tardio. **Acrescentam que o caractere também pode ser transcrito como 勹 sobre 子**, que é a forma que adotamos.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

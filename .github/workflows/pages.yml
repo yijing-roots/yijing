@@ -1,0 +1,58 @@
+# Builds the site from main and publishes it on GitHub Pages (Settings → Pages → Source: GitHub Actions).
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  # The path the site is served under. "" = the root of its host: the custom domain https://yiji.ng/.
+  # Without the domain, the site would be at https://yijing-roots.github.io/yijing/: then SITE_BASE: /yijing
+  # and SITE_DOMAIN: "".
+  SITE_BASE: ""
+  # written to dist/CNAME (the domain itself is set in Settings → Pages); "" = no CNAME file
+  SITE_DOMAIN: yiji.ng
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# one deploy at a time; a newer push waits, the one running is not cancelled midway
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: generator
+      - name: Build the site (fails on content errors, so nothing is deployed then)
+        working-directory: generator
+        run: |
+          rm -rf ../dist
+          cargo run --release -- --check --base "$SITE_BASE" --dist ../dist
+      - name: Pages files
+        run: |
+          touch dist/.nojekyll
+          if [ -n "$SITE_DOMAIN" ]; then echo "$SITE_DOMAIN" > dist/CNAME; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

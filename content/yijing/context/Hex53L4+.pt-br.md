@@ -9,7 +9,7 @@ title: Hex53L4 - contexto
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): 桷，椽也。方者謂之桷。巽為交，為長木，艮為小木……小木麗長木，巽繩束之 — "a vara do telhado; a quadrada se chama 桷": madeira pequena (艮) presa à comprida (巽), amarrada com corda.
-* [[Jingdian Shiwen]]: 桷〈音角翟云方曰桷桷椽也馬陸云桷榱也文云秦曰榱周謂之椽齊魯〉……〈謂之桷〉 — **翟玄**: 方曰桷; **馬融** e **陸績**: 榱; o 說文: "em 秦 se diz 榱, nos Zhou 椽, em 齊 e 魯 桷".
+* [[Jingdian Shiwen]]: 桷〈音角翟云方曰桷桷椽也馬陸云桷榱也文云秦曰榱周謂之椽齊魯〉……〈謂之桷〉 — **翟玄**: 方曰桷; **馬融** e **陸績**: 榱; o [[Shuowen Jiezi]]: "em 秦 se diz 榱, nos Zhou 椽, em 齊 e 魯 桷".
 * **王弼** ([[Zhouyi Zhengyi]]): 鳥而之木，得其宜也。「或得其桷」，遇安棲也。 — "a ave que vai à árvore está no lugar certo"; achar a vara é "achar um poleiro seguro".
 
 ## Leituras

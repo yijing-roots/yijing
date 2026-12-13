@@ -46,7 +46,7 @@ Para comparar: 擊 do [[Hex12L5]], com 殳 à direita — [[Hunan Museum]], foto
 * **Composição** (como os editores leem): ⿰月殳
     * 月 (肉): a carne, o corpo.
     * 殳: a mão (又) com uma arma de pau (几 em cima); dá o som em 股 (gǔ).
-* Na nota (nota 4), o [[Jicheng III]] cita 張政烺: "股，王弼本作脢，《象傳》及《釋文》同，《說文》脢字下引《易》亦同，帛書誤" — o texto de 王弼, o 象傳, o 經典釋文 e o 說文 têm todos 脢; **a seda errou**.
+* Na nota (nota 4), o [[Jicheng III]] cita 張政烺: "股，王弼本作脢，《象傳》及《釋文》同，《說文》脢字下引《易》亦同，帛書誤" — o texto de 王弼, o [[Xiangzhuan]], o [[Jingdian Shiwen]] e o [[Shuowen Jiezi]] têm todos 脢; **a seda errou**.
 * Na mesma hexagrama, a seda troca as partes do corpo: no [[Hex31L3]] o texto recebido tem 股 ("coxa") e a seda escreve [[⿱肥足-mw]] (腓, "a barriga da perna"; 張政烺: "帛書涉六二爻辭而誤", "erro por causa da linha 2", que fala de 腓); e aqui, onde o texto recebido tem 脢 ("costas"), a seda tem a forma lida 股.
 * Xangai escreve 拇 aqui ("o dedão"), segundo [[Ding Sixin 2011]] (p.406).
 * **Comparação com a foto** (nossa, 2026-12-08): na seda, a parte da direita tem em cima um traço fechado com gancho (como 卩), e embaixo 又. É a forma da direita de 服 (𠬝: 卩 sobre 又), e não a de 殳 (几, duas pernas, sobre 又). O 服 certo do [[Hex13L3]] (服容, onde o texto recebido tem 伏戎), na mesma seda, é quase igual:
@@ -66,10 +66,10 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Tiras de bambu de Han (張家山, túmulo de c. 186 AEC), 月 (de 舟) com 卩 sobre 又: ![tiras de Han](/chinese/pict/hist/服-241_1_0-wbg.png) — [[Zi Tools]] 241_1_0.
 * 股:
     * Tiras de bambu de Han (張家山, túmulo de c. 186 AEC), 月 com 殳 (几 sobre 又): ![tiras de Han](/chinese/pict/hist/股-112_4_0-wbg.png) — [[Zi Tools]] 112_4_0.
-* Segundo o [[CUHK Lexis]], 服 é a forma tardia de 𠬝 ("submeter, subjugar": a mão sobre uma pessoa ajoelhada), com 凡 acrescentado; nos bronzes o 凡 virou 舟, e nas tiras e na seda de Qin e Han 服 ainda é escrito com 舟, que depois virou 月. 說文: "服，用也 … 从舟𠬝聲".
+* Segundo o [[CUHK Lexis]], 服 é a forma tardia de 𠬝 ("submeter, subjugar": a mão sobre uma pessoa ajoelhada), com 凡 acrescentado; nos bronzes o 凡 virou 舟, e nas tiras e na seda de Qin e Han 服 ainda é escrito com 舟, que depois virou 月. [[Shuowen Jiezi]]: "服，用也 … 从舟𠬝聲".
 * Em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]; os números são as linhas das fotos desses textos:
     * 服, 戰國縱橫家書, linhas 233 e 219: ![seda de Mawangdui](/chinese/pict/hist/服-wgy-p223a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/服-wgy-p223b-wbg.png) — [[Wang Guiyuan 1999]] p.223. 月 e, à direita, 卩 (um gancho, com o traço da esquerda descendo longo) sobre 又.
-    * 殳, em 役 (老子 A, linha 317) e 殺 (春秋事語, linha 82): ![seda de Mawangdui](/chinese/pict/hist/役-wgy-p148-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/殺-wgy-p148-wbg.png) — [[Wang Guiyuan 1999]] p.148. O 几 de cima é um gancho pequeno, às vezes fechado, apoiado sobre o 又.
+    * 殳, em 役 ([[Laozi]] A, linha 317) e 殺 (春秋事語, linha 82): ![seda de Mawangdui](/chinese/pict/hist/役-wgy-p148-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/殺-wgy-p148-wbg.png) — [[Wang Guiyuan 1999]] p.148. O 几 de cima é um gancho pequeno, às vezes fechado, apoiado sobre o 又.
     * 股, 戰國縱橫家書, linha 275 (a única forma de 股 na tabela): ![seda de Mawangdui](/chinese/pict/hist/股-wgy-p161-wbg.png) — [[Wang Guiyuan 1999]] p.161.
 
 ### Na literatura
@@ -84,4 +84,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * (何琳儀; [[Ding Sixin 2011]]) A forma é 服, deformado em 股; 服 se lê 脢 pelo som (como o 拇 de Xangai).
 * *(Interpretação nossa, a verificar)* A foto apoia 何琳儀, e vai além dele: o caractere da seda não parece um 股 deformado, mas um 服 bem escrito, igual ao do [[Hex13L3]]. Se for assim, o escriba escreveu 服 pelo som de 脢, e o 股 vem só da leitura dos editores.
 * (張立文, 趙平安, preferidos por [[Hou Naifeng 2009]]) 股 é uma corrupção de 脢 ("as costas"), pela forma.
-* *(Comparação com a foto, interpretação nossa, a verificar)* Lado a lado com as formas de [[Wang Guiyuan 1999]]: a parte direita do caractere do [[Hex31L5]] (o gancho com o traço da esquerda longo, e 又 embaixo) é igual à do 服 do 戰國縱橫家書, e à do 服 do [[Hex13L3]]. No 殳 desses textos, o 几 é menor e fica apoiado sobre o 又. Isso reforça a leitura 服. Mas o 殳 dessas sedas às vezes também tem o alto fechado (役, 老子 A 317), e a diferença é pequena.
+* *(Comparação com a foto, interpretação nossa, a verificar)* Lado a lado com as formas de [[Wang Guiyuan 1999]]: a parte direita do caractere do [[Hex31L5]] (o gancho com o traço da esquerda longo, e 又 embaixo) é igual à do 服 do 戰國縱橫家書, e à do 服 do [[Hex13L3]]. No 殳 desses textos, o 几 é menor e fica apoiado sobre o 又. Isso reforça a leitura 服. Mas o 殳 dessas sedas às vezes também tem o alto fechado (役, [[Laozi]] A 317), e a diferença é pequena.

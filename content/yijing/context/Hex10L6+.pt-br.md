@@ -13,4 +13,4 @@ title: Hex10L6 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): 禍福之祥，生乎無所履，處履之極，履道成矣，故可「視履」而「考祥」也。居極應說，高而不危，是其旋也。 — tem 考祥, "examinar os presságios": a sorte e a desgraça nascem de onde se pisa; no fim do caminho, pode-se olhar o percurso e ver os sinais. 其旋 é "voltar-se": alto, mas sem perigo.
 
 ## Leituras
-* [[Wang Huaping 2020]] (pp.85-86) corta 視履，考祥其旋，元吉; 考祥 é o 巧翔 da seda (que escreve 巧[[⿱羽羊-mw]]): "girar com graça, os braços abertos como asas" (論語: 趨進，翼如也), a postura no rito; para 鄭張尚芳, uma dança para os espíritos.
+* [[Wang Huaping 2020]] (pp.85-86) corta 視履，考祥其旋，元吉; 考祥 é o 巧翔 da seda (que escreve 巧[[⿱羽羊-mw]]): "girar com graça, os braços abertos como asas" ([[Lunyu]]: 趨進，翼如也), a postura no rito; para 鄭張尚芳, uma dança para os espíritos.

@@ -20,8 +20,8 @@ O nome do trigrama e do hexagrama 乾 ([[Hex01]]) no [[Tsinghua Shifa]] (o 《�
     * Na foto: 屮, 日 e 十 estão claros; o braço direito do alto se prolonga e desce ao lado do 日. Não há o 人 de baixo de 倝, nem o 乞 de 乾.
 * Não existe no Unicode: o nome ⿰𠦝𠂉 é só uma descrição da forma impressa. A forma mais próxima é 倝 (⿰𠦝人).
 * Até 2026-12-10 escrevíamos 倝, como o [[Wang Huaping 2020]] (p.2); a foto e os editores mostram a forma sem o 人.
-* O 說明 dos editores ([[Tsinghua IV]], p.87 do PDF): os nomes dos oito trigramas do 筮法 são parecidos com os do 歸藏 (veja [[⿱𦥑大-tsi]], [[⿱來土-tsi]], [[𬡤-tsi]]).
-* O [[Wang Huaping 2020]] (p.2) lê a forma como 倝 e, com 徐中舒, diz que o sentido original é "o mastro da bandeira"; nas tiras de Chu, 倝 é usado por 乾 "seco" (九店 621, tira 14). O 《說文》: “倝，日始出，光倝倝也。从旦，㫃聲。” (citado do [[Xiaoxuetang]]).
+* O 說明 dos editores ([[Tsinghua IV]], p.87 do PDF): os nomes dos oito trigramas do 筮法 são parecidos com os do [[Guicang]] (veja [[⿱𦥑大-tsi]], [[⿱來土-tsi]], [[𬡤-tsi]]).
+* O [[Wang Huaping 2020]] (p.2) lê a forma como 倝 e, com 徐中舒, diz que o sentido original é "o mastro da bandeira"; nas tiras de Chu, 倝 é usado por 乾 "seco" (九店 621, tira 14). O [[Shuowen Jiezi]]: “倝，日始出，光倝倝也。从旦，㫃聲。” (citado do [[Xiaoxuetang]]).
 * Os outros textos: veja o [[Hex01]], onde os nomes estão lado a lado.
 
 ### Formas antigas
@@ -33,7 +33,7 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Escrita de Chu (包山 e 上博), como no 筮法: 𠦝 com o traço da bandeira, sem 人: ![escrita de Chu](/chinese/pict/hist/倝-649_9_0-wbg.png) — [[Zi Tools]] 649_9_0; ![escrita de Chu](/chinese/pict/hist/倝-649_9_2-wbg.png) — [[Zi Tools]] 649_9_2.
 * 乾:
     * Escrita de Qin (tiras de 睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/乾-xxt-qi1-wbg.png) — [[Xiaoxuetang]], 睡.日甲39背.
-    * 《說文》：“乾，上出也。从乙。乙，物之達也。倝聲。” (citado do [[Xiaoxuetang]])
+    * [[Shuowen Jiezi]]: “乾，上出也。从乙。乙，物之達也。倝聲。” (citado do [[Xiaoxuetang]])
 * O [[CUHK Lexis]] estava fora do ar quando esta página foi feita (2026-12-10).
 
 ### Na literatura
@@ -42,4 +42,4 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
 
 ## Interpretações
 * Comparação com as formas antigas (nossa): o 倝 de 包山 (2.75) tem o mesmo desenho da tira: o mastro com o sol e a bandeira, sem o 人 embaixo.
-* O desenho junta o sol nascendo atrás de um mastro (ou de uma planta) e uma bandeira ao vento: a luz da manhã que sobe, o "光倝倝" do 說文. Para 乾, o céu e o que sobe. (interpretação nossa)
+* O desenho junta o sol nascendo atrás de um mastro (ou de uma planta) e uma bandeira ao vento: a luz da manhã que sobe, o "光倝倝" do [[Shuowen Jiezi]]. Para 乾, o céu e o que sobe. (interpretação nossa)

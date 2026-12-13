@@ -10,4 +10,4 @@ title: Hex56L6 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): 居高危而以為宅，巢之謂也。客旅得上位，故先笑也。以旅而處於上極，眾之所嫉也。……牛者，稼穡之資。以旅處上，無所同嫉，故「喪牛于易」，不在於難。物莫之與，危而不扶，喪牛于易，終莫之聞。 — "morar no alto e perigoso é o ninho"; o viajante no alto é invejado; 牛者，稼穡之資, "o boi é o recurso de plantar e colher": perde-o sem perigo, e ninguém fica sabendo.
 
 ## História e costumes
-* 喪牛于易: 顧頡剛 leu 易 como 有易, o povo que matou 王亥, ancestral dos Shang, e tomou os seus bois: 王亥托于有易、河伯僕牛。有易殺王亥，取僕牛 (山海經, 大荒東經). Leitura discutida (ver [[Hex34L5+]]). Ver [[History and customs]].
+* 喪牛于易: 顧頡剛 leu 易 como 有易, o povo que matou 王亥, ancestral dos Shang, e tomou os seus bois: 王亥托于有易、河伯僕牛。有易殺王亥，取僕牛 ([[Shanhaijing]], 大荒東經). Leitura discutida (ver [[Hex34L5+]]). Ver [[History and customs]].

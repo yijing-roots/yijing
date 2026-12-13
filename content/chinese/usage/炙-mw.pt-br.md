@@ -26,11 +26,11 @@ No [[Hex35L4]] (晉如鼫鼠), onde o texto recebido tem [[鼫]] (um rato, ou um
     * ⺼ (肉): um pedaço de carne.
     * 火: o fogo.
     * O [[Shuowen Jiezi]]: "炙，炮肉也。从肉在火上" — "炙 é assar a carne; é a carne sobre o fogo".
-* A nota 2 do [[Jicheng III]] \[p.36 do PDF] cita 張政烺: o texto de 王弼 tem 鼫; o [[Jingdian Shiwen]] diz que 鼫 se lê 石, e que segundo o 本草 o 螻蛄 (o grilo-toupeira) também se chama 鼫鼠; e o 廣雅 (釋蟲) diz: "炙鼠，螻姑也" — "炙鼠 é o grilo-toupeira". Ou seja, 炙鼠 também existe como nome de bicho.
-* O [[Hou Naifeng 2009]] (p.308): 炙 (章紐鐸部) e 鼫 (禪紐鐸部) tinham som próximo e podiam se emprestar. O 周易集解 e o 子夏傳 têm 碩 no lugar de 鼫.
+* A nota 2 do [[Jicheng III]] \[p.36 do PDF] cita 張政烺: o texto de 王弼 tem 鼫; o [[Jingdian Shiwen]] diz que 鼫 se lê 石, e que segundo o 本草 o 螻蛄 (o grilo-toupeira) também se chama 鼫鼠; e o [[Guangya]] (釋蟲) diz: "炙鼠，螻姑也" — "炙鼠 é o grilo-toupeira". Ou seja, 炙鼠 também existe como nome de bicho.
+* O [[Hou Naifeng 2009]] (p.308): 炙 (章紐鐸部) e 鼫 (禪紐鐸部) tinham som próximo e podiam se emprestar. O [[Zhouyi Jijie]] e o [[Zixia Zhuan]] têm 碩 no lugar de 鼫.
 * Xangai não tem esta tira.
 
 ## Interpretações
 * (張政烺, [[Hou Naifeng 2009]]) 炙 está por 鼫 pelo som.
-* (廣雅) 炙鼠 é um nome do grilo-toupeira (螻蛄), que o 本草 também chama 鼫鼠: o mesmo bicho, com dois nomes.
+* ([[Guangya]]) 炙鼠 é um nome do grilo-toupeira (螻蛄), que o 本草 também chama 鼫鼠: o mesmo bicho, com dois nomes.
 * *(Interpretação nossa)* Se o desenho conta, 炙 é a carne no fogo: um rato assado. Veja também as leituras de 鼫 na página [[鼫]].

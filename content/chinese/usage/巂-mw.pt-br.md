@@ -27,15 +27,15 @@ No julgamento do [[Hex29]] (有孚，維心亨), onde o texto recebido tem 維 (
 * **Composição:** 巂
     * 屮 (em cima): o topete, a crista do pássaro.
     * 隹: o pássaro.
-    * Embaixo, uma forma como 冏 (segundo o 說文, a parte que dá o som).
+    * Embaixo, uma forma como 冏 (segundo o [[Shuowen Jiezi]], a parte que dá o som).
 * [[Edward - Classic of Changes]] transcreve:
 
   ![Shaughnessy](/chinese/pict/巂-mw-edward-wbg.png) — [[Edward - Classic of Changes]]
 
 * Na nota, o Jicheng cita Zhang Zhenglang ([[Jicheng III]], p.22 do PDF, nota 2):
     * o texto de 王弼 tem 維;
-    * na seda, o caractere é escrito com o 鳥 (pássaro) abreviado, só com a cabeça, e 冏; a cabeça de pássaro tem o mesmo papel do 隹 (pássaro) do 巂 no 《說文》;
-    * o 《說文》 diz: "繘 é a corda do meio da rede (維綱中繩), de 糸, com o som de 巂; às vezes se lê como 維"; então 巂 tem som próximo de 維 e pode ser usado por ele.
+    * na seda, o caractere é escrito com o 鳥 (pássaro) abreviado, só com a cabeça, e 冏; a cabeça de pássaro tem o mesmo papel do 隹 (pássaro) do 巂 no [[Shuowen Jiezi]];
+    * o [[Shuowen Jiezi]] diz: "繘 é a corda do meio da rede (維綱中繩), de 糸, com o som de 巂; às vezes se lê como 維"; então 巂 tem som próximo de 維 e pode ser usado por ele.
 * O Jicheng acrescenta: a equipe de edição escreveu direto 巂; o texto de Fuyang também tem 巂; e a ideia de que 冏 dá o som de 巂 "não parece confiável". Para a origem de 巂, indica 程少軒, 《試說「巂」字及相關問題》, em 《出土文獻與古文字研究》 vol. 2, 復旦大學出版社, 2008.
 * O mesmo 巂 aparece no [[Hex17L6]] (乃從巂之, no recebido 乃從維之), impresso como [[⿱萑冏-mw]], e ali o Jicheng remete a esta nota.
 * O Manuscrito de Xangai não tem o [[Hex29]].
@@ -47,7 +47,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Ossos oraculares (dinastia Shang, grupo 賓組, reinado de 武丁, c. 1250-1190 AEC), um pássaro com crista: ![ossos oraculares](/chinese/pict/hist/巂-255_3_0-wbg.png) — [[Zi Tools]] 255_3_0. Veja mais formas e a explicação em [[𥍋-sh]], onde o Manuscrito de Xangai escreve o mesmo 巂 com 目 ao lado.
 * 維: o [[Zi Tools]] só tem formas dos Reinos Combatentes em diante.
 * Segundo o [[CUHK Lexis]]:
-    * **維 é 糸 (o fio) com 隹 (o pássaro), que dá o som: a corda que amarra um passarinho (segue 馬敍倫)**; o sentido original é "amarrar" ("縶之維之", "prendê-lo e amarrá-lo", 《詩經》). Daí "a corda grossa", e "manter" (as "quatro cordas" do reino, no 管子).
+    * **維 é 糸 (o fio) com 隹 (o pássaro), que dá o som: a corda que amarra um passarinho (segue 馬敍倫)**; o sentido original é "amarrar" ("縶之維之", "prendê-lo e amarrá-lo", [[Shijing]]). Daí "a corda grossa", e "manter" (as "quatro cordas" do reino, no [[Guanzi]]).
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.4 do PDF].
@@ -57,7 +57,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ## Interpretações
 * (Zhang Zhenglang, Jicheng) 巂 usado por 維, pelo som.
-* O 《說文》 define 巂 como um pássaro (周燕), e o liga ao 子巂, o cuco.
+* O [[Shuowen Jiezi]] define 巂 como um pássaro (周燕), e o liga ao 子巂, o cuco.
 * ([[CUHK Lexis]], segundo 馬敍倫) O próprio 維 já seria a corda que amarra um pássaro (隹): o pássaro de 巂 tem paralelo no de 維.
 * *(Interpretação nossa, a verificar)* 維 é a corda que amarra, e também "só, somente". O Manuscrito de Mawangdui escreve a palavra com um pássaro nos dois lugares: no [[Hex17L6]], depois de 拘係之 (係, "amarrar"), em 從巂之; aqui, junto de 心 ("coração"), no hexagrama do abismo (坎). A imagem do pássaro preso, que não voa, combina com as duas linhas.
 * (趙建偉, [[Zhao Jianwei 2000]]) 巂 = 唯, "seguir": 有孚唯心 = "o sinal obtido segue o desejo do coração".

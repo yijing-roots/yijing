@@ -1,0 +1,14 @@
+---
+title: Hex37 - context
+---
+## The words in their time
+* **家人**
+    * 亦惟君惟長，不能厥家人越厥小臣、外正，惟威惟虐 ([[Shangshu]], 康誥): "and also the lords and chiefs who cannot (govern) their household people (家人), nor their minor officers and those outside, and use only fear and cruelty".
+
+## Old commentaries
+* **馬融** (via [[Zhouyi Jijie]], 卷8): 家人以女為奧主。長女中女，各得其正，故特曰「利女貞」矣。 — "in the house, the woman is the mistress of the inner corner (奧)": the two daughters (巽 and 離) are each in their right place.
+* [[Jingdian Shiwen]]: 家人〈文家居也案人所居稱家爾雅室内謂之家是也巽宫二世卦〉 — the [[Shuowen Jiezi]]: 家 is "to dwell"; "the place where people dwell is called 家" (the [[Erya]]: "inside the house is the 家").
+* **王弼** ([[Zhouyi Zhengyi]]): 家人之義，各自脩一家之道，不能知家外他人之事也。統而論之，非元亨利君子之貞，故「利女貞」。其正在家內而已。 — each one looks after the way of his own house, without knowing about affairs outside; the uprightness here is only that of the house: hence the 利女貞.
+
+## Readings
+* [[Wang Huaping 2020]] (pp.263-264): the [[Guicang]] calls it 散家人, the Qin one just 散; for 李學勤, 散 is 家人, and the 別卦 of Tsinghua confirms it. Fire under wood, like the lit stove: the women around the fire ([[Liji]] 禮器: the sacrifice to the stove belonged to the old women, 老婦之祭).

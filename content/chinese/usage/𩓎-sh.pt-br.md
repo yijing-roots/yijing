@@ -14,9 +14,9 @@ No [[Hex16L4]] (勿疑), onde o texto recebido tem 疑 ("dúvida"), o Manuscrito
 
   ![Transcrito](/chinese/pict/𩓎-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.161 do PDF): "tem 頁, com 矣 dando o som; não está no 《說文》; lê-se 疑". Leem também o 毋 anterior como 勿 ("não").
+* Na nota ([[Shangbo III]], p.161 do PDF): "tem 頁, com 矣 dando o som; não está no [[Shuowen Jiezi]]; lê-se 疑". Leem também o 毋 anterior como 勿 ("não").
 * **Composição:** ⿰矣頁
-    * 矣: 厶 sobre 矢 (a flecha); no 說文, uma partícula final.
+    * 矣: 厶 sobre 矢 (a flecha); no [[Shuowen Jiezi]], uma partícula final.
     * 頁: a cabeça grande de uma pessoa ajoelhada.
 * O Manuscrito de Mawangdui tem outro caractere aqui (勿[[⿰𠤕子-mw]]); o texto recebido, 疑.
 * 𩓎 está no Unicode, mas nenhuma das fontes que usamos o desenha.

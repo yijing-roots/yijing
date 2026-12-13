@@ -10,7 +10,7 @@ title: Hex02 - contexto
 * **得主**
     * 得主而為之死，猶不死也 ([[Zuozhuan]], 襄公 23, 550 AEC): os homens de 曲沃 sobre 欒盈: "achar um senhor e morrer por ele é como não morrer".
 * **朋**
-    * 既見君子，錫我百朋 ([[Shijing]], 小雅 菁菁者莪): "vi o senhor: ele me deu cem 朋" (conchas: o 鄭箋 diz 古者貨貝，五貝為朋, "antigamente as conchas eram o dinheiro, e cinco conchas faziam um 朋"; 毛詩正義, 卷十).
+    * 既見君子，錫我百朋 ([[Shijing]], 小雅 菁菁者莪): "vi o senhor: ele me deu cem 朋" (conchas: o 鄭箋 diz 古者貨貝，五貝為朋, "antigamente as conchas eram o dinheiro, e cinco conchas faziam um 朋"; [[Maoshi Zhengyi]], 卷十).
     * 每有良朋，況也永歎 ([[Shijing]], 小雅 常棣): "há bons amigos, mas (na desgraça) só suspiram": 朋 é também o companheiro.
 * **西南**
     * 西南其戶 ([[Shijing]], 小雅 斯干): a casa nova, "com as portas a oeste e ao sul".
@@ -35,8 +35,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * [[Jingdian Shiwen]]: 坤〈本又作巛巛今字也同困魂反卦云順也八純卦象地〉……喪朋〈息浪反馬云失也下及注並同〉 — 坤 também se escreve 巛; 馬融: 喪 é 失, "perder".
 
 ## Leituras
-* **O nome.** O texto recebido escreve 坤; Mawangdui (a seda e os seus comentários) escreve 川, "o rio, a água que corre"; Xiping e o [[Jingdian Shiwen]] escrevem 巛, que o 釋文 diz ser a forma antiga de 坤; o 歸藏 de Wangjiatai, 寡. A maioria dos estudiosos lê 川 e 巛 como outra grafia do mesmo nome (pelo som ou pela forma), não como outro sentido.
+* **O nome.** O texto recebido escreve 坤; Mawangdui (a seda e os seus comentários) escreve 川, "o rio, a água que corre"; Xiping e o [[Jingdian Shiwen]] escrevem 巛, que o [[Jingdian Shiwen]] diz ser a forma antiga de 坤; o [[Guicang]] de Wangjiatai, 寡. A maioria dos estudiosos lê 川 e 巛 como outra grafia do mesmo nome (pelo som ou pela forma), não como outro sentido.
 * **A égua na natureza.** Diz-se muito que uma "égua líder" guia a manada até a água e o pasto, enquanto o garanhão vai atrás. Um estudo de três manadas de cavalos selvagens ([[Krueger 2014]]) achou outra coisa: qualquer animal do grupo pode partir primeiro e ser seguido (os de posição mais alta são seguidos mais vezes, e entre as éguas quem lidera muda conforme a situação); não há uma égua líder fixa. Só o garanhão dominante "pastoreia", empurrando o grupo por trás. A égua, então, não comanda: ela parte, e os outros vêm.
 * **Uma leitura** *(interpretação nossa)*: o 坤 não descreve submissão, mas um saber conduzir sem comandar: 先迷後得主, "primeiro se perde, depois encontra o senhor (o anfitrião)", e a égua que, partindo, leva o grupo consigo.
-* **O cavalo e o dragão.** Para os antigos, no céu o dragão e o cavalo eram um só: 孫炎 diz 龍為天馬, "o dragão é o cavalo do céu", e 鄭玄 chama a constelação 房 de 龍馬, "o cavalo-dragão" (no [[Shijing]], 小雅 吉日, segundo o 毛詩正義, 卷十). Ver o [[Hex01+]].
+* **O cavalo e o dragão.** Para os antigos, no céu o dragão e o cavalo eram um só: 孫炎 diz 龍為天馬, "o dragão é o cavalo do céu", e 鄭玄 chama a constelação 房 de 龍馬, "o cavalo-dragão" (no [[Shijing]], 小雅 吉日, segundo o [[Maoshi Zhengyi]], 卷十). Ver o [[Hex01+]].
 

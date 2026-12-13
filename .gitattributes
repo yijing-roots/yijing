@@ -1,6 +1,4 @@
 # Shared files that every agent appends to: merged section by section (research/tools/merge_shared.py).
 # Enable once per clone: see research/tools/README.md (git config merge.sections.driver ...).
-research/uses/curated.md merge=sections
-research/charmanual/forms.yaml merge=sections
-research/charmanual/titles.tsv merge=sections
+research/chardata/forms.yaml merge=sections
 notes/review.md merge=sections

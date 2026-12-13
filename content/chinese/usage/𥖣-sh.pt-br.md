@@ -31,7 +31,7 @@ Onde o texto recebido tem 厲 ("perigo, aspereza"), o Manuscrito de Xangai escre
     * 石: uma pedra (口) sob a encosta (厂).
     * 萬: o escorpião, com as pinças em cima e a cauda embaixo (depois, emprestado para "dez mil").
     * 萬 dá o som (lì / wàn, próximos no chinês antigo); 石 dá o sentido: a pedra de amolar.
-* O 《說文》 explica 厲 como "pedra áspera" (旱石也), isto é, a pedra de amolar; o sentido "perigoso, severo" viria depois.
+* O [[Shuowen Jiezi]] explica 厲 como "pedra áspera" (旱石也), isto é, a pedra de amolar; o sentido "perigoso, severo" viria depois.
 * O Manuscrito de Mawangdui escreve nesses lugares [[𭙿-mw]] (广 + 萬).
 * No [[Hex06L3]] e no [[Hex63L6]] transcrevíamos 礪, como [[Unearthing the Changes]]; as fotos mostram ali o mesmo caractere (石 + 萬, sem outro 厂), e o traçado à mão do [[Shangbo Duben III]] desenha as três formas do mesmo modo. No [[Hex06L3]] a tira está gasta e o 石 parece mais estreito, ao lado do 萬, em vez de abraçá-lo (observação nossa).
 

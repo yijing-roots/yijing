@@ -30,7 +30,7 @@ Onde o texto recebido tem 號 ("gritar, clamar"), o Manuscrito de Xangai escreve
 
   ![Transcrito](/chinese/pict/𫊝-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota, explicam ([[Shangbo III]], p.192 do PDF): é o caractere 唬. O 《說文》 (口部) diz: "唬 é o rugido do tigre; de 口 e 虎". 段玉裁 comenta: "唬 se lê como 呼, ..., de 虎 e 口, e 虎 também dá o som". O 《說文通訓定聲》 diz: "usado por empréstimo por 號". Outros o analisam como 口 com 號 abreviado, e não 口 com 虎; e ele se usa por 呼, 乎 e 號. 啻𫊝 seria "susto e grito".
+* Na nota, explicam ([[Shangbo III]], p.192 do PDF): é o caractere 唬. O [[Shuowen Jiezi]] (口部) diz: "唬 é o rugido do tigre; de 口 e 虎". 段玉裁 comenta: "唬 se lê como 呼, ..., de 虎 e 口, e 虎 também dá o som". O 《說文通訓定聲》 diz: "usado por empréstimo por 號". Outros o analisam como 口 com 號 abreviado, e não 口 com 虎; e ele se usa por 呼, 乎 e 號. 啻𫊝 seria "susto e grito".
 * **Composição:** ⿸虍口
     * 虍: a cabeça do tigre, com a boca aberta e as listras.
     * 口: a boca: o rugido.

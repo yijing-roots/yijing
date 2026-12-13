@@ -63,7 +63,7 @@ O Manuscrito de Mawangdui escreve o mesmo caractere, com 夂 sobre 禸, em dois 
 
 * Nota do [[Hex41]] ([[Jicheng III]], p.20 do PDF, nota 2), citando Zhang Zhenglang:
     * o texto de 王弼 tem 曷;
-    * o 《說文》 diz: "䡇 é o pino da ponta do eixo do carro, com dois furos que se opõem; de 舛 (dois pés virados), com o som de um componente abreviado, que é uma forma antiga";
+    * o [[Shuowen Jiezi]] diz: "䡇 é o pino da ponta do eixo do carro, com dois furos que se opõem; de 舛 (dois pés virados), com o som de um componente abreviado, que é uma forma antiga";
     * o caractere da seda é uma escrita abreviada de 䡇: o componente do meio foi simplificado, e a parte de baixo foi omitida;
     * 䡇 é uma variante de 轄 (o pino do eixo), e tem som próximo a 曷, por isso pode substituí-lo.
     * O Jicheng acrescenta: sobre este caractere, ver 裘錫圭, 《釋「蚩」》, em 《裘錫圭學術文集·甲骨文卷》, pp. 206-211, 復旦大學出版社, 2012.
@@ -89,7 +89,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
     * Tiras de bambu de Chu (上博竹書五．鬼神之明 7, c. 300 AEC), 之 sobre 虫: ![tiras de Chu](/chinese/pict/hist/蚩-cuhk-shangbo5-wbg.png) — [[CUHK Lexis]]; ali, 蚩蚘 é 蚩尤, o guerreiro mítico.
     * Seda de Mawangdui (天文氣象雜占 40, túmulo fechado em 168 AEC): ![seda de Mawangdui](/chinese/pict/hist/蚩-cuhk-mwd-wbg.png) — [[CUHK Lexis]].
     * Segundo o [[CUHK Lexis]], 蚩 é, nos bronzes, 䖵 com o som de 寺, e em Chu e no selo, 虫 com o som de 之. É o nome de um bicho, e daí "tolo, ignorante".
-* 害 em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]: 老子 A (linha 193), 春秋事語 (69), 戰國縱橫家書 (205) e 老子 B (127下): ![seda de Mawangdui](/chinese/pict/hist/害-wgy-p205a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/害-wgy-p205b-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/害-wgy-p205c-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/害-wgy-p205d-wbg.png) — [[Wang Guiyuan 1999]] p.205. Sempre a forma comum: 宀 em cima, um 丰 cortado e 口 embaixo.
+* 害 em outros textos de seda de Mawangdui (o livro não inclui o Zhouyi), segundo a tabela de formas de [[Wang Guiyuan 1999]]: [[Laozi]] A (linha 193), 春秋事語 (69), 戰國縱橫家書 (205) e [[Laozi]] B (127下): ![seda de Mawangdui](/chinese/pict/hist/害-wgy-p205a-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/害-wgy-p205b-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/害-wgy-p205c-wbg.png) ![seda de Mawangdui](/chinese/pict/hist/害-wgy-p205d-wbg.png) — [[Wang Guiyuan 1999]] p.205. Sempre a forma comum: 宀 em cima, um 丰 cortado e 口 embaixo.
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.11 do PDF].
@@ -97,7 +97,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CU
 
   ![Ding Sixin](/chinese/pict/⿱夂禸-mw-ding-wbg.png) — [[Ding Sixin 2011]] \[p.254 do PDF]
 
-  porque nas tiras de 郭店 (尊德義, tira 38: "轉而大有害者有之") 害 é escrito com essa forma sobre 心, e 劉釗 diz que essa forma "é o caractere original de 害". O [[Hex14L1]] (无交害 no texto recebido) seria a prova; 害 e 曷 tinham o mesmo som (匣紐月部) e se trocam também em outros textos (孟子: 時日害喪; 尚書: 曷).
+  porque nas tiras de 郭店 (尊德義, tira 38: "轉而大有害者有之") 害 é escrito com essa forma sobre 心, e 劉釗 diz que essa forma "é o caractere original de 害". O [[Hex14L1]] (无交害 no texto recebido) seria a prova; 害 e 曷 tinham o mesmo som (匣紐月部) e se trocam também em outros textos ([[Mengzi]]: 時日害喪; [[Shangshu]]: 曷).
 * [[Hou Naifeng 2009]] (pp.120-121, 340): imprime 害 no [[Hex14L1]], e diz no 案: 「帛本害原作⿱夂禸形，即傷害之害的本字」 ("na seda, 害 é escrito ⿱夂禸, a forma original do 害 de 'ferir'"), citando 裘錫圭〈釋「蚩」〉 (《古文字論集》, 1992, pp.11-16). No [[Hex41]] repete que é o 害 original, e que ali é lido 曷 pelo som.
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 * [[Wang Guiyuan 1999]] (p.205): nos quatro textos de seda da sua tabela (não o Zhouyi), 害 é sempre escrito da forma comum (acima). A forma do Zhouyi, sem 宀 e sem 口, não aparece nem sob 害 nem entre as formas não identificadas (p.298).

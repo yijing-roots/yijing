@@ -20,7 +20,7 @@ No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸), onde o texto recebido tem 輿 ("
 
   ![Transcrito](/chinese/pict/𪴿-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.146 do PDF): o caractere aparece muito nos textos em bambu, não está no 《說文》; tem 止 e 與 dando o som; às vezes é transcrito 𨔵 ou 趣. Lê-se 輿; o 《說文》 explica 輿 como "caixa do carro", e o 《集韻》 também como "começar" e "multidão".
+* Na nota ([[Shangbo III]], p.146 do PDF): o caractere aparece muito nos textos em bambu, não está no [[Shuowen Jiezi]]; tem 止 e 與 dando o som; às vezes é transcrito 𨔵 ou 趣. Lê-se 輿; o [[Shuowen Jiezi]] explica 輿 como "caixa do carro", e o [[Jiyun]] também como "começar" e "multidão".
 * **Composição:** ⿱與止
     * 與: "dar, juntar-se".
         * 臼 (em cima, dos dois lados): duas mãos que vêm de cima.

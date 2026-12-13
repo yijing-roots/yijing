@@ -20,14 +20,14 @@ Onde o texto recebido tem 敦 ("espesso, generoso, firme"), o Manuscrito de Xang
 
   ![Transcrito](/chinese/pict/𦎫-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.207 do PDF): o 《說文》 (亯部): "𦎫 é 'cozido'; tem 亯 e 羊; lê-se como 純; também quer dizer 'cozinhar'". O mesmo caractere aparece nos ossos oraculares e nos bronzes, e se lê 敦. Citam 孔穎達 ("敦 é espesso, generoso") e o 《爾雅》 ("敦 é esforçar-se").
+* Na nota ([[Shangbo III]], p.207 do PDF): o [[Shuowen Jiezi]] (亯部): "𦎫 é 'cozido'; tem 亯 e 羊; lê-se como 純; também quer dizer 'cozinhar'". O mesmo caractere aparece nos ossos oraculares e nos bronzes, e se lê 敦. Citam 孔穎達 ("敦 é espesso, generoso") e o [[Erya]] ("敦 é esforçar-se").
 * Na nota do [[Hex24L5]] ([[Shangbo III]], p.167 do PDF): 𦎫復 é 敦復, "voltar com firmeza ao bem".
 * **Composição:** ⿱亯羊
     * 亯: um templo ou salão de oferendas sobre uma base (a forma antiga de 享, "oferecer").
     * 羊: a cabeça do carneiro, com os chifres.
     * O carneiro oferecido no templo: no [[Shuowen Jiezi]], "cozido".
 * Aparece em: [[Hex24L5]], [[Hex52L6]] e, como parte de [[⿰𦎫⿱虫虫-sh]], no [[Hex27L4]].
-* O Manuscrito de Mawangdui e o texto recebido têm 敦. No 《說文》, 敦 é 攴 com 𦎫 dando o som.
+* O Manuscrito de Mawangdui e o texto recebido têm 敦. No [[Shuowen Jiezi]], 敦 é 攴 com 𦎫 dando o som.
 * 𦎫 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
 * O [[Shangbo Duben III]] transcreve 𦎫, e a cópia à mão (摹字, de 季旭昇) desta ocorrência (no alto danificado da tira 19) é:

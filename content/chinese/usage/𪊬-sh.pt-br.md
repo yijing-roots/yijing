@@ -14,7 +14,7 @@ No [[Hex06L6]] (終朝三褫之), onde o texto recebido tem 褫 ("despir, tirar"
 
   ![Transcrito](/chinese/pict/𪊬-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.148 do PDF) dizem que é a forma antiga (古文) de 表 ("mostrar, o lado de fora"), citando o 《集韻》 e o 《說文》 (衣部: "forma antiga de 表, com 麃"); "三表" seria "deixar claro três vezes". E acrescentam que o texto recebido tem 褫, "tirar", também lido como "vergonha" (恥).
+* Na nota ([[Shangbo III]], p.148 do PDF) dizem que é a forma antiga (古文) de 表 ("mostrar, o lado de fora"), citando o [[Jiyun]] e o [[Shuowen Jiezi]] (衣部: "forma antiga de 表, com 麃"); "三表" seria "deixar claro três vezes". E acrescentam que o texto recebido tem 褫, "tirar", também lido como "vergonha" (恥).
 * **Composição** (da forma impressa): 鹿 em cima, 衣 embaixo, e um elemento em forma de 刀 no meio.
     * 鹿: o veado, com a galhada, a cabeça, o corpo e as patas.
     * 衣: a roupa, a gola cruzada e as abas de uma túnica.
@@ -42,12 +42,12 @@ Segundo o [[Shangbo Jishi III]], p.33-35 do livro (p.37-39 do PDF):
 * 何琳儀 e 程燕 (2004-05-16): em cima 鹿, com um traço de enfeite embaixo, e 衣 embaixo. O 包山 (tira 246) escreve 熊鹿 para 熊麗; o caractere pode ser lido 灑 ("veste de penas") e daí 褫, que tem som próximo. Mawangdui tem 搋.
 * 楊澤生 (2004-05-29): tem 衣 e 刀, e 鹿 dando o som: talvez uma variante de 剝 ("descascar, despir"). 剝, 褫 e 拕 teriam o mesmo sentido, "arrancar".
 * 李零 (2006-04): 衣 com 鹿 dando o som. Talvez o caractere de início tivesse só 鹿, ou fosse um erro por 盧; depois virou a forma de Mawangdui, e por fim 褫.
-* 于茀 (2007-01): é 褫 com outro elemento de som, e 褫 é variante de 褫 (o 說文: "arrancar a roupa").
+* 于茀 (2007-01): é 褫 com outro elemento de som, e 褫 é variante de 褫 (o [[Shuowen Jiezi]]: "arrancar a roupa").
 * 蕭漢明 (2007-06): 鹿 se parece com a forma 籀文 (grande selo) de 虎; por isso pode ser lido 褫.
 * 何琳儀 (2007-11): talvez seja variante de 灑, com o mesmo som de Mawangdui.
 * 金俊秀 (2008-09, p.71-87): tem 衣 e 鹿 dando o som, talvez uma variante de 褫.
 * 單育辰 (2014-01-07; 2016-10): tem 衣 e 鹿 dando o som; 鹿 e 褫 tinham sons muito próximos. Compara com um caractere das tiras de Tsinghua (別卦, tira 4) lido 解, e com um do vol. 4 de Xangai (柬大王泊旱) lido 孚.
-* Os organizadores do [[Shangbo Jishi III]]: o caractere que 季旭昇 lê com 豕 tem na verdade 卒, que é comum em Chu. A parte de cima é 鹿. O elemento em forma de 刀 no meio pode ser só um enfeite, como o 刀 que as tiras de Chu muitas vezes põem em 胃. O caractere teria 衣 e 鹿 (a pele, 皮), uma variante de 表: o 鹿 indicaria a pele de veado, como no 慶 do 說文. Discutem os sons (表 e 剝) sem achar uma prova direta; sugerem também ler 摽, "jogar fora" (como em 曹子摽劍而去之, "o senhor Cao jogou fora a espada e se foi", 《公羊傳》, 莊公 13), próximo do sentido de 褫, ou 剽, "despojar". As leituras de 何琳儀, 楊澤生 e 金俊秀 também são possíveis.
+* Os organizadores do [[Shangbo Jishi III]]: o caractere que 季旭昇 lê com 豕 tem na verdade 卒, que é comum em Chu. A parte de cima é 鹿. O elemento em forma de 刀 no meio pode ser só um enfeite, como o 刀 que as tiras de Chu muitas vezes põem em 胃. O caractere teria 衣 e 鹿 (a pele, 皮), uma variante de 表: o 鹿 indicaria a pele de veado, como no 慶 do [[Shuowen Jiezi]]. Discutem os sons (表 e 剝) sem achar uma prova direta; sugerem também ler 摽, "jogar fora" (como em 曹子摽劍而去之, "o senhor Cao jogou fora a espada e se foi", [[Gongyang Zhuan]], 莊公 13), próximo do sentido de 褫, ou 剽, "despojar". As leituras de 何琳儀, 楊澤生 e 金俊秀 também são possíveis.
 
 ## Interpretações
 * (廖名春, 于茀, 金俊秀, 單育辰, 李零) 褫, "arrancar a roupa (de honra)", como no texto recebido; 鹿 está ali pelo som, ou por confusão com 虍.

@@ -5,9 +5,7 @@ CHISE-based one-off of ws/comp2.)
 
   compuse.py X...            print, for each X, the pages that contain it (ours | today's shape only)
   compuse.py --md X...       print the lines as they go on X's page
-  compuse.py --write X...    rewrite those lines in research/charmanual/X.md (when it exists) and
-                             content/chinese/X.pt-br.md (they are outside the @…@ blocks, so the page
-                             stays in sync with its template)
+  compuse.py --write X...    rewrite those lines in content/chinese/X.pt-br.md (outside the @…@ markers)
   compuse.py --write --all   the same for every component page (a page that has the line)
   compuse.py --missing       the characters used in the IDS strings of our pages that have no page
 
@@ -25,7 +23,7 @@ links them), usage pages as [[links]]. Long lists are cut (… N ao todo).
 Both lists are only as good as their data: read them."""
 import os, re, sys, glob
 R = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-CH = os.path.join(R, 'content/chinese'); MAN = os.path.join(R, 'research/charmanual')
+CH = os.path.join(R, 'content/chinese')
 IDSF = os.path.join(R, 'srcmat', 'ids.txt')
 IDC = re.compile('[⿰-⿻]')
 HAN = re.compile('[⺀-⿟㐀-鿿豈-﫿\U00020000-\U0003ffff]')
@@ -159,7 +157,7 @@ def lines(x):
 
 def write(x):
     new, done = lines(x), False
-    for p in (os.path.join(MAN, x + '.md'), os.path.join(CH, x + '.pt-br.md')):
+    for p in (os.path.join(CH, x + '.pt-br.md'),):
         if not os.path.exists(p): continue
         t = open(p, encoding='utf-8').read().split('\n')
         at = [k for k, l in enumerate(t) if LINE.match(l)]

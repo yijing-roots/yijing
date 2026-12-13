@@ -5,7 +5,7 @@ title: Hex42L6 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **要** ([[Yao]], col. 11上-12上; [[Jicheng III]] p.118 do PDF): o senhor primeiro se acalma e depois age, muda o coração e depois chama, firma o lugar e depois pede; quem age em perigo ou pede sem ter posição não recebe nada, e então vem quem o fere. Cita 莫益之，或擊之，立心勿恆，凶, como o nosso mw. O mesmo trecho está no 繫辭下 recebido, mas não no 繫辭 da seda.
+* **要** ([[Yao]], col. 11上-12上; [[Jicheng III]] p.118 do PDF): o senhor primeiro se acalma e depois age, muda o coração e depois chama, firma o lugar e depois pede; quem age em perigo ou pede sem ter posição não recebe nada, e então vem quem o fere. Cita 莫益之，或擊之，立心勿恆，凶, como o nosso mw. O mesmo trecho está no 繫辭下 recebido, mas não no [[Xici]] da seda.
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 莫，無也。……艮為手，故「或擊之」。……上體巽，為進退，故「勿恒」。 — 艮 é a mão (bater); 巽 é avançar e recuar: daí o 勿恆.

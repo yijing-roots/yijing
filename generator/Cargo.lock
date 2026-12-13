@@ -1070,10 +1070,12 @@ dependencies = [
  "maud",
  "notify",
  "pulldown-cmark",
+ "regex",
  "serde",
  "serde_json",
  "serde_path_to_error",
  "walkdir",
+ "yaml-rust2",
 ]
 
 [[package]]

@@ -1,7 +1,7 @@
 ---
 title: 倗 por 朋 (manuscrito de Fuyang)
 ---
-No julgamento de [[Hex02]] (…西南得朋，東北喪朋), o texto recebido escreve 朋 ("os cordões de conchas", depois "companheiros"). Na tira 2 de Fuyang, o 釋文 do editor imprime 倗, ou seja, 朋 com uma pessoa (亻) ao lado. Até 2026-12-09, o nosso `fu` tinha 朋, copiado de Shaughnessy.
+No julgamento de [[Hex02]] (…西南得朋，東北喪朋), o texto recebido escreve 朋 ("os cordões de conchas", depois "companheiros"). Na tira 2 de Fuyang, a transcrição do editor imprime 倗, ou seja, 朋 com uma pessoa (亻) ao lado. Até 2026-12-09, o nosso `fu` tinha 朋, copiado de Shaughnessy.
 
 Desenho à mão do editor (à esquerda) e foto (à direita) da tira 2 (□倗東); 倗 é o caractere do meio:
 
@@ -12,7 +12,7 @@ Desenho à mão do editor (à esquerda) e foto (à direita) da tira 2 (□倗東
 :::
 
 ## Fatos
-* O 釋文 imprime:
+* A transcrição do editor imprime:
 
   ![Han Ziqiang](/chinese/pict/倗-fu-han-wbg.png) — [[Fuyang]] \[p.58 do PDF, tira 2]
 
@@ -44,4 +44,4 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. O [[CUHK Lexis]] não foi consulta
 ## Interpretações
 * 倗 pode ser só outra maneira de escrever 朋, com a pessoa acrescentada para dizer que se trata de gente ("os companheiros") e não de conchas (interpretação nossa).
 * O desenho mais antigo de 倗 é uma pessoa que carrega os cordões de conchas: quem tem a riqueza, ou quem a leva como presente. Lido assim, 得朋 / 喪朋 pode ser "achar / perder quem leva as conchas", uma imagem de comércio ou de dote, além de "amigos" (interpretação nossa, a conferir ao traduzir).
-* O 說文 dá a 倗 o sentido de "ajudar", que combina com a leitura comum de 朋 no [[Hex02]] como "aliados".
+* O [[Shuowen Jiezi]] dá a 倗 o sentido de "ajudar", que combina com a leitura comum de 朋 no [[Hex02]] como "aliados".

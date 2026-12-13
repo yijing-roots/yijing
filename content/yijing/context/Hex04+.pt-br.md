@@ -25,7 +25,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **繆和** ([[Miao He]], col. 24下-29下; [[Jicheng III]] p.132 do PDF): o discípulo 呂昌 cita o julgamento como 蒙，亯，非我求童蒙，童蒙求我。初筮吉，再參讀，讀則不吉。利貞: como o nosso mw, 吉 onde o texto recebido tem 告, e 讀 onde tem 瀆. A resposta está em boa parte perdida: fala dos cavalos e dos cervos de antes e de agora; 蒙 é "ser ignorante, jovem, ainda sem saber", e 初筮吉 é conhecer o fim pelo começo (resumo nosso de um trecho lacunar).
 
 ## Comentários antigos
-* [[Jingdian Shiwen]]: 蒙〈莫公反蒙蒙也稚也稽覽圖云無以敎天下曰蒙方言云蒙萌也離宫四世卦〉 — 蒙 é 稚, "criança pequena, broto" (o 方言: 蒙，萌也, "broto").
+* [[Jingdian Shiwen]]: 蒙〈莫公反蒙蒙也稚也稽覽圖云無以敎天下曰蒙方言云蒙萌也離宫四世卦〉 — 蒙 é 稚, "criança pequena, broto" (o [[Fangyan]]: 蒙，萌也, "broto").
 * **鄭玄** (via [[Jingdian Shiwen]]): 童〈如字字書作僮鄭云未冠〉……筮〈市制反決也鄭云問〉……〈鄭云䙝也〉 — 童 é "quem ainda não recebeu o chapéu" (未冠, o rito da maioridade dos rapazes); 筮 é 問, "perguntar"; 瀆 é 褻, "desrespeitar".
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 故屯為物之始生，蒙為物之稚也。施之於人，則童蒙也。……此蓋以寄成王之遭周公也。 — 屯 é a coisa que nasce, 蒙 a coisa ainda pequena; aplicado ao homem, é a criança. Vê o rei 成 menino diante de 周公.
 * **虞翻** (via [[Zhouyi Jijie]], 卷2): 謂禮有來學，無往教。 — "pelos ritos, o aluno vem aprender; o mestre não vai ensinar".

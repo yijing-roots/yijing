@@ -19,9 +19,9 @@ Uma das duas formas do nome do trigrama 震 ([[Hex51]]) no [[Tsinghua Shifa]] (o
     * 土: um monte de terra sobre o chão.
     * Na foto: o tronco vertical com os braços e as folhas de 來, e embaixo dois traços horizontais (土), que dividem o mesmo tronco.
 * A mesma forma é usada por 來 no Zhouyi de Xangai: veja [[⿱來土-sh]].
-* A nota dos editores ([[Tsinghua IV]], p.119 do PDF): 來 é o trigrama 震; o 歸藏 escreve 震 como 釐 (no 輯本 de 馬國翰: “初釐”; também 干寶, no comentário ao 周禮); 李過: “為震為釐，釐者理也，以帝出乎震，萬物所始條理也”; 來 e 釐 têm o mesmo som antigo (來母, rima 之部). No 說明 (p.87 do PDF): “「震」或作「來（釐）」”.
+* A nota dos editores ([[Tsinghua IV]], p.119 do PDF): 來 é o trigrama 震; o [[Guicang]] escreve 震 como 釐 (no 輯本 de 馬國翰: “初釐”; também 干寶, no comentário ao [[Zhouli]]); 李過: “為震為釐，釐者理也，以帝出乎震，萬物所始條理也”; 來 e 釐 têm o mesmo som antigo (來母, rima 之部). No 說明 (p.87 do PDF): “「震」或作「來（釐）」”.
 * O [[Wang Huaping 2020]] (p.357) registra as duas formas: “《筮法》作「來」「⿱䢅日」，整理者均讀為「震」”. Até 2026-12-10 escrevíamos só 來.
-* Os outros textos: veja o [[Hex51]] (o 歸藏 de 馬國翰, `ma`, tem 釐).
+* Os outros textos: veja o [[Hex51]] (o [[Guicang]] de 馬國翰, `ma`, tem 釐).
 
 ### Formas antigas
 Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]; mais formas em [[⿱來土-sh]].
@@ -33,7 +33,7 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]; mais formas em [[⿱來土-sh]].
 * O [[CUHK Lexis]] estava fora do ar quando esta página foi feita (2026-12-10).
 
 ### Na literatura
-* [[Tsinghua IV]], nota da seção 21: 來 = 震, como 釐 no 歸藏.
+* [[Tsinghua IV]], nota da seção 21: 來 = 震, como 釐 no [[Guicang]].
 * [[Wang Huaping 2020]] p.357.
 
 ## Interpretações

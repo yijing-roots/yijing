@@ -1,4 +1,5 @@
-"""xangai_page.py > 'content/sources/Unearthing the Changes - Xangai.pt-br.md': Shaughnessy's Shanghai text vs ours, with differences. Run from the repo root."""
+"""xangai_page.py > 'content/sources/Unearthing the Changes - Xangai.pt-br.md': Shaughnessy's Shanghai text vs ours, with differences. Run from the repo root.
+xangai_page.py --en > 'content/sources/Unearthing the Changes - Xangai.en.md': the same page in English."""
 import json, re, os, sys, difflib, glob
 import yaml
 # Shaughnessy's values (field 'sh') from srcmat/sh_shaughnessy.json; ours (field 'sh2' here) re-read from the hexagram pages.
@@ -47,11 +48,18 @@ for e in E:
         d.append(f'{x} → {y}')
     rows.append((e, d)); ndiff += bool(d)
 print(len(rows), 'with sh;', ndiff, 'differ', file=sys.stderr)
-FN = {'name': 'nome', 'zhouyi': 'texto'}
+EN = '--en' in sys.argv
+FN = {'name': 'name', 'zhouyi': 'text'} if EN else {'name': 'nome', 'zhouyi': 'texto'}
 out = ['---', 'title: A transcrição de Shaughnessy do manuscrito de Xangai', '---',
  'Até 2026-12-08, as páginas dos hexagramas mostravam duas transcrições do Manuscrito de Xangai: a de [[Unearthing the Changes]], de Edward L. Shaughnessy (2014), e a nossa, feita a partir da foto e da impressão dos editores do [[Shangbo III]]. Agora mostram só a nossa, como fazemos com o Manuscrito de Mawangdui. As leituras de Shaughnessy ficam aqui, linha por linha, e nas páginas de uso dos caracteres.',
  '',
  'Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy → nosso). Não contamos como diferença um caractere de uso privado de Shaughnessy que tem a mesma forma que o caractere da nossa página de uso. Muitas diferenças são só de grafia: Shaughnessy escreve 其 onde os editores imprimem (e nós escrevemos) 丌, e escreve 𥝢 onde os editores imprimem 利 (desde 2026-12-10 nós também escrevemos 𥝢, a forma da tira; veja [[𥝢-sh]]), e às vezes escreve texto onde nós marcamos uma perda (…), ou não marca a perda. Os espaços do texto dele foram ignorados; o sinal / que ele às vezes escreve entre os caracteres aparece aqui como diferença (não conferimos o que ele marca; talvez o fim de uma tira).', '']
+if EN:
+    out = ['---', "title: Shaughnessy's transcription of the Shanghai manuscript", '---',
+ "Until 2026-12-08, the hexagram pages showed two transcriptions of the Shanghai manuscript: that of [[Unearthing the Changes]], by Edward L. Shaughnessy (2014), and ours, made from the photo and from the print of the editors of [[Shangbo III]]. Now they show only ours, as we do with the Mawangdui manuscript. Shaughnessy's readings stay here, line by line, and on the usage pages of the characters.",
+ '',
+ "For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ours). We do not count as a difference a private-use character of Shaughnessy's that has the same form as the character of our usage page. Many differences are only of spelling: Shaughnessy writes 其 where the editors print (and we write) 丌, and writes 𥝢 where the editors print 利 (since 2026-12-10 we also write 𥝢, the form of the slip; see [[𥝢-sh]]), and sometimes writes text where we mark a loss (…), or does not mark the loss. The spaces in his text were ignored; the sign / that he sometimes writes between the characters appears here as a difference (we did not check what he marks; perhaps the end of a slip).", '']
+OURS, DIFF, NODIFF = ('Ours', 'Differences', 'No differences.') if EN else ('Nosso', 'Diferenças', 'Sem diferenças.')
 cur = None
 for e, d in rows:
     hx = e['page'][:5]
@@ -59,6 +67,6 @@ for e, d in rows:
     p = e['page']; lab = f'[[{p}]]' + (f' ({FN.get(e["field"], e["field"])})' if e['field'] != 'zhouyi' or p == hx else '')
     out.append(f'* {lab}')
     out.append(f'    * Shaughnessy: {"".join(tok(e["sh"]))}')
-    out.append(f'    * Nosso: {"".join(tok(e["sh2"]))}')
-    out.append('    * ' + ('Diferenças: ' + '; '.join(d) if d else 'Sem diferenças.'))
+    out.append(f'    * {OURS}: {"".join(tok(e["sh2"]))}')
+    out.append('    * ' + (f'{DIFF}: ' + '; '.join(d) if d else NODIFF))
 print('\n'.join(out))

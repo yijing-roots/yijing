@@ -12,7 +12,7 @@ Desenho à mão do editor (à esquerda) e foto da tira (à direita), tira 201 (�
 :::
 
 ## Fatos
-* O 釋文 do editor imprime a tira 201 como 面⿹戈正兇, e o caractere assim:
+* A transcrição do editor imprime a tira 201 como 面⿹戈正兇, e o caractere assim:
 
   ![Han Ziqiang](/chinese/pict/⿹戈正-fu-han-wbg.png) — [[Fuyang]] \[p.79 do PDF]
 

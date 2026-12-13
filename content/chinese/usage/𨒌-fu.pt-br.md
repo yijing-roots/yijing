@@ -10,7 +10,7 @@ No julgamento do [[Hex25]] (其匪正有眚), o texto recebido escreve 正 ("cor
 :::
 
 ## Fatos
-* O 釋文 imprime:
+* A transcrição do editor imprime:
 
   ![Han Ziqiang](/chinese/pict/𨒌-fu-han-wbg.png) — [[Fuyang]] \[p.70 do PDF, tira 125]
 
@@ -30,7 +30,7 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura
-* [[Unearthing the Changes]] escreve 𨒌, como o 釋文.
+* [[Unearthing the Changes]] escreve 𨒌, como a transcrição.
 
 ## Interpretações
 * (leitura comum) Por 正 ("correto"), como no texto recebido.

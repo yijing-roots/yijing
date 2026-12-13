@@ -175,18 +175,63 @@ impl DB
     None
   }
 
-  /** every page whose path starts with `folder` (e.g. ["studies"]), once each */
+  /** every page whose path starts with `folder` (e.g. ["studies"]), once each; not the redirects (old names) */
   pub fn pages_in(&self, folder: &[&str]) -> Vec<&BasePage>
   {
     let mut out: Vec<&BasePage> = self.pages.values()
       .filter_map(|v| match v {
-        PageOrRef::Page(p) if p.path.len() > folder.len() && p.path.iter().zip(folder.iter()).all(|(a, b)| a == b) => Some(p),
+        PageOrRef::Page(p) if p.redirect.is_none() && p.path.len() > folder.len() && p.path.iter().zip(folder.iter()).all(|(a, b)| a == b) => Some(p),
         _ => None,
       })
       .collect();
     // a page can be stored under several keys (its name, and longer paths when names collide)
     out.sort_by(|a, b| a.path.cmp(&b.path));
     out.dedup_by(|a, b| a.path == b.path);
+    out
+  }
+
+  /** the page a redirect (`redirect: NAME`, an old name) sends to: Err with the problem when NAME is not one page
+   * (missing, ambiguous) or is itself a redirect (a chain or a loop); None when the page is not a redirect */
+  pub fn redirect_target(&self, page: &BasePage) -> Option<Result<&BasePage, String>>
+  {
+    let first = page.redirect.as_deref()?;
+    let mut seen = vec![page.path.join("/")];
+    let mut chain = vec![first.to_owned()];
+    let mut name = first;
+    loop
+    {
+      let target = match self.pages.get(name) {
+        None => return Some(Err(format!("redirect to [[{}]]: there is no such page", name))),
+        Some(PageOrRef::Index(idx)) => return Some(Err(format!("redirect to [[{}]]: ambiguous, it can be any of these pages: {}", name, idx.join(", ")))),
+        Some(PageOrRef::Page(p)) => p,
+      };
+      let Some(next) = target.redirect.as_deref() else {
+        if chain.len() == 1 { return Some(Ok(target)); }
+        return Some(Err(format!("redirect to [[{}]], which is itself a redirect ({}): point it to [[{}]]", first, chain.join(" → "), name)));
+      };
+      let key = target.path.join("/");
+      if seen.contains(&key) { return Some(Err(format!("redirect loop: {} → {}", page.path.last().map_or("", |s| s.as_str()), chain.join(" → ")))); }
+      seen.push(key);
+      chain.push(next.to_owned());
+      name = next;
+    }
+  }
+
+  /** the page itself, or the one it redirects to (when that is a page) */
+  pub fn follow<'a>(&'a self, page: &'a BasePage) -> &'a BasePage
+  {
+    match self.redirect_target(page) { Some(Ok(t)) => t, _ => page }
+  }
+
+  /** the problems of the redirects: (the page's path, the problem), once per page */
+  pub fn check_redirects(&self) -> Vec<(String, String)>
+  {
+    let mut out: Vec<(String, String)> = self.pages.values()
+      .filter_map(|v| match v { PageOrRef::Page(p) => Some(p), _ => None })
+      .filter_map(|p| match self.redirect_target(p)? { Err(e) => Some((p.path.join("/"), e)), Ok(_) => None })
+      .collect();
+    out.sort();
+    out.dedup();
     out
   }
 
@@ -262,5 +307,48 @@ impl DB
     }
     page.path = path.iter().map(|v| v.to_str().unwrap().to_owned()).collect();
     self.add_to_pages(page, lang, is_empty);
+  }
+}
+
+#[cfg(test)]
+mod tests
+{
+  use super::*;
+
+  /** a DB with the pages (path, redirect) */
+  pub fn db_with(pages: &[(&str, Option<&str>)]) -> DB
+  {
+    let mut db = DB::new();
+    for (path, redirect) in pages
+    {
+      let mut page = BasePage::default();
+      page.title = MultiLang::Single(format!("title of {}", path));
+      page.redirect = redirect.map(|r| r.to_owned());
+      db.add_page(&mut PathBuf::from(path), page, redirect.is_some());
+    }
+    db.on_populated_pages();
+    db
+  }
+
+  #[test]
+  fn redirects()
+  {
+    let db = db_with(&[("sources/Jiyun", None), ("sources/集韻", Some("Jiyun")), ("sources/Other", None),
+      ("a/Gone", Some("Nowhere")), ("a/One", Some("Two")), ("a/Two", Some("Jiyun")), ("a/X", Some("Y")), ("a/Y", Some("X")),
+      ("a/Self", Some("Self"))]);
+    let Some(PageOrRef::Page(old)) = db.query_page("集韻") else { panic!() };
+    assert_eq!(db.follow(old).path, vec!["sources", "Jiyun"]);
+    // the old names are left out of the folder lists
+    let listed: Vec<String> = db.pages_in(&["sources"]).iter().map(|p| p.path.join("/")).collect();
+    assert_eq!(listed, vec!["sources/Jiyun", "sources/Other"]);
+    let problems = db.check_redirects();
+    let msg = |p: &str| problems.iter().find(|(k, _)| k == p).map(|(_, m)| m.clone()).unwrap_or_default();
+    assert!(msg("a/Gone").contains("there is no such page"), "{:?}", problems);
+    assert!(msg("a/One").contains("itself a redirect (Two → Jiyun): point it to [[Jiyun]]"), "{:?}", problems);
+    assert!(msg("a/X").contains("loop"), "{:?}", problems);
+    assert!(msg("a/Self").contains("loop"), "{:?}", problems);
+    assert_eq!(msg("sources/集韻"), "");
+    assert_eq!(msg("a/Two"), "");
+    assert_eq!(problems.len(), 5, "{:?}", problems);
   }
 }
