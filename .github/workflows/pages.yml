@@ -1,4 +1,9 @@
-# Builds the site from main and publishes it on GitHub Pages (Settings → Pages → Source: GitHub Actions).
+# Builds the site and publishes it on GitHub Pages (Settings → Pages → Source: GitHub Actions).
+# The site is main + every open PR labelled `live`, merged here at publish time (no branch is stored):
+# each PR is merged in number order; one that conflicts is left out (job summary + one comment on the PR);
+# PRs from forks are never merged. The pages those PRs change say "In progress: PR #N" (generator --wip).
+# Runs on a push to main, by hand, and when live-trigger.yml dispatches it (a `live` PR changed). It always
+# builds main: the `github-pages` environment deploys only from main.
 name: Pages
 
 on:
@@ -13,22 +18,92 @@ env:
   SITE_BASE: ""
   # written to dist/CNAME (the domain itself is set in Settings → Pages); "" = no CNAME file
   SITE_DOMAIN: yiji.ng
+  # the label that puts an open PR on the published site
+  LIVE_LABEL: live
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
-# one deploy at a time; a newer push waits, the one running is not cancelled midway
+# one publish at a time, and the latest state wins: a newer run cancels the one running
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write   # list the PRs, comment on one that conflicts
+      issues: write          # (PR comments go through the issues API)
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false   # the repository is public: fetching needs no token
+      - name: Merge the open PRs labelled live
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          main=$(git rev-parse HEAD)
+          gh pr list --label "$LIVE_LABEL" --state open --limit 200 \
+            --json number,title,url,headRefName,headRefOid,headRepositoryOwner,isCrossRepository > "$RUNNER_TEMP/prs.json"
+          : > "$RUNNER_TEMP/merged.tsv"
+          {
+            echo "## The site: main ($(git rev-parse --short "$main")) + the PRs labelled \`$LIVE_LABEL\`"
+            echo
+          } >> "$GITHUB_STEP_SUMMARY"
+          # number, head sha, from a fork, url, title (tab-separated, in number order)
+          jq -r 'sort_by(.number)[] | [.number, .headRefOid, .isCrossRepository, .url, (.title | gsub("[\t\n]"; " "))] | @tsv' \
+            "$RUNNER_TEMP/prs.json" > "$RUNNER_TEMP/prs.tsv"
+          while IFS=$'\t' read -r n sha fork url title; do
+            if [ "$fork" = true ]; then
+              echo "- #$n $title: **left out** (a PR from a fork is never published)" >> "$GITHUB_STEP_SUMMARY"
+              continue
+            fi
+            reason=""
+            if ! git fetch --quiet origin "+refs/pull/$n/head:refs/live/$n"; then
+              reason="its branch could not be fetched"
+            elif ! git merge --no-edit -m "live: merge PR #$n" "refs/live/$n" > "$RUNNER_TEMP/merge.log" 2>&1; then
+              files=$(git diff --name-only --diff-filter=U | sed 's/^/`/; s/$/`/' | paste -sd ' ' -)
+              git merge --abort || git reset --hard -q HEAD
+              reason="it conflicts with main or with an earlier live PR${files:+: $files}"
+            fi
+            sha=$(git rev-parse -q --verify "refs/live/$n" || echo "$sha")
+            if [ -z "$reason" ]; then
+              echo "- #$n $title: merged ($(git rev-parse --short "$sha"))" >> "$GITHUB_STEP_SUMMARY"
+              printf '%s\t%s\t%s\t%s\n' "$n" "$sha" "$url" "$title" >> "$RUNNER_TEMP/merged.tsv"
+              continue
+            fi
+            echo "- #$n $title: **left out**, $reason" >> "$GITHUB_STEP_SUMMARY"
+            # one comment per head commit, found again by its mark
+            mark="<!-- live-skip:$sha -->"
+            comments=$(gh api "repos/$GH_REPO/issues/$n/comments" --paginate --jq '.[].body' || echo "")
+            if grep -qF -- "$mark" <<< "$comments"; then continue; fi
+            body="$mark
+          This PR is labelled \`$LIVE_LABEL\` but was left out of the published site: $reason (head ${sha:0:8}). Once that is fixed (for a conflict: merge main into the branch, solve it, and push), the site is published again with it."
+            gh pr comment "$n" --body "$body" || echo "::warning::could not comment on PR #$n"
+          done < "$RUNNER_TEMP/prs.tsv"
+          # the content files each merged PR changes (from where it left main), for the "in progress" marks
+          python3 - "$main" "$RUNNER_TEMP/merged.tsv" "$RUNNER_TEMP/wip.json" <<'EOF'
+          import json, subprocess, sys
+          main, merged, out = sys.argv[1:]
+          wip = {}
+          def git(*args):
+              return subprocess.run(["git", "-c", "core.quotepath=off", *args], capture_output=True, text=True, check=True).stdout
+          for line in open(merged, encoding="utf-8"):
+              n, sha, url, title = line.rstrip("\n").split("\t", 3)
+              base = git("merge-base", main, sha).strip()
+              for f in git("diff", "--name-only", base, sha, "--", "content/").splitlines():
+                  wip.setdefault(f.removeprefix("content/"), []).append({"number": int(n), "title": title, "url": url})
+          json.dump(wip, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          print(f"{len(wip)} content file(s) in progress")
+          EOF
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
         with:
@@ -37,7 +112,7 @@ jobs:
         working-directory: generator
         run: |
           rm -rf ../dist
-          cargo run --release -- --check --base "$SITE_BASE" --dist ../dist
+          cargo run --release -- --check --base "$SITE_BASE" --dist ../dist --wip "$RUNNER_TEMP/wip.json"
       - name: Pages files
         run: |
           touch dist/.nojekyll
@@ -50,6 +125,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

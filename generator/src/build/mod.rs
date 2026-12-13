@@ -234,6 +234,11 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
   let hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
   // what the markers of the character pages are filled with
   let blocks = charblocks::Data::load(config::content(), config::research());
+  // the pages changed by the open `live` PRs (--wip): an unreadable file is an error, and no page is marked
+  let wip = match config::wip() {
+    Some(f) => crate::view::wip::Wip::load(f).unwrap_or_else(|e| { crate::report::error(format!("{:#}", e)); Default::default() }),
+    None => Default::default(),
+  };
   for (li, &lang) in Language::ALL.iter().enumerate()
   {
     ctx = ctx.with_lang(lang);
@@ -257,6 +262,8 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
         ctx.all_chars.extend(title.chars());
 
         let Some((body, cls)) = page_body(&mut ctx, db, &blocks, &hexes, &matter, path, page, title, lang)? else { continue };
+        // a page that an open `live` PR changes says so first
+        let body = maud::html! { (wip.note(&ctx, page)) (body) };
         let alts: Vec<(Language, String)> = Language::ALL.iter().rev()
           .filter(|l| page.title.get(**l).is_some())
           .map(|l| (*l, crate::utils::absolute_adress_of_page(page, *l)))

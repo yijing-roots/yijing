@@ -5,6 +5,20 @@ Helper scripts for transcribing the manuscripts. Run from the repository root wi
 coordinates are page fractions (0..1). Python deps: pymupdf, Pillow, numpy, scipy,
 opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
 
+## The site
+- `live.py [--once] [--no-prs | --only N...] [--port 8017] [--dist DIR] [--no-serve] [--no-fonts] [--no-fetch]`:
+  the published site plus your own unpublished work, while you write. In a temporary worktree outside the
+  repository it merges origin/main + the open PRs labelled `live` (from `gh`, in number order, no forks;
+  `--only N...`: these PRs instead, labelled or not; `--no-prs`: none) + a snapshot of your working tree
+  (made with a temporary index: untracked files in, ignored ones out; your tree and index are never touched).
+  A PR that conflicts is left out; when your tree conflicts, the files are listed and the last good state
+  stays. It writes the WIP file (the pages the PRs change say "Em andamento: PR #N"), runs the generator watch
+  mode on the worktree and serves the site at http://localhost:8017/pt-br/index.html (`--no-serve`: it says how
+  to serve it). Every ~2 s it looks at your tree and, when it changed, merges again (the generator rebuilds).
+  `--once`: build once with `--check` and exit. Ctrl-C stops everything and removes the worktree; the site
+  stays in DIST (default a temporary folder). Uses `CARGO_TARGET_DIR` if set, else generator/target. The PR
+  heads are fetched into `refs/live/N`. A change to the generator itself needs a restart. Network: git and gh only.
+
 ## Translation
 - `transsync.py LANG [--diff] [--all] [FOLDER...]` (LANG = `en` or `pt-br`, the target): the pages to translate since the marker `LANG: <commit>` in `notes/translation.yaml`, grouped by folder: "changed" (the source-language file changed since the marker; `--diff` prints `git diff MARKER -- FILE`) and "new" (no `X.LANG.md` yet). It walks `content/` (not `content/assets`, not the hexagram files `content/yijing/hex`, whose translations live in their front matter) by stub (the character pages too: they are their own source since 2026-12-12; for a marker older than that, a character page is compared with the template it had in research/charmanual, its sources named as srcnames.py does). Pages in `person_pages` (the person's own text) and `hold` (in an open PR) are skipped unless `--all`. `transsync.py LANG --mark` sets the marker to HEAD (after a batch is translated and committed). `transsync.py --person` recomputes `person_pages` from `git blame -w -M -C` (authors Caue Joffe / Cauê Waneck; title-only stubs, images and `content/assets/translate` are ignored) and prints the list with the count of the person's lines; it takes a few minutes.
 

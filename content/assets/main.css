@@ -323,7 +323,7 @@ article.wiki h1:not(.page-title) {
   font-size: var(--text-large);
   margin-bottom: 3rem;
 }
-article.wiki > h1:not(.page-title):first-child, article.wiki > .plus-back + h1 {
+article.wiki > h1:not(.page-title):first-child, article.wiki > .plus-back + h1, article.wiki > .wip:first-child + h1 {
   margin-top: 2rem;
 }
 /* an h1 that is only an image (the character pages that draw their character as the title) keeps its size */
@@ -1676,3 +1676,14 @@ a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decorati
 }
 .untranslated a { color: var(--muted); }
 .untranslated a:hover, .untranslated a:focus-visible { color: var(--color); }
+
+/* a page that an open PR shown on the site changes (the published site is main + the PRs labelled `live`):
+ * a quiet line at the top, with the link to the PR (generator --wip, view/wip.rs) */
+.wip {
+  color: var(--muted);
+  font-size: var(--text-small);
+  font-style: italic;
+  margin: 0 0 1rem;
+}
+.wip a { color: var(--muted); text-decoration: none; }
+.wip a:hover, .wip a:focus-visible { color: var(--color); text-decoration: underline; }

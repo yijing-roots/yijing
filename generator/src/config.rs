@@ -8,6 +8,7 @@ static CONTENT: OnceLock<PathBuf> = OnceLock::new();
 static DIST: OnceLock<PathBuf> = OnceLock::new();
 static BASE: OnceLock<String> = OnceLock::new();
 static RESEARCH: OnceLock<PathBuf> = OnceLock::new();
+static WIP: OnceLock<PathBuf> = OnceLock::new();
 static VERBOSE: AtomicBool = AtomicBool::new(false);
 
 /** the content folder (default `../content`, relative to `generator/`) */
@@ -18,6 +19,9 @@ pub fn research() -> &'static Path
   RESEARCH.get_or_init(|| content().parent().map(|p| p.join("research")).unwrap_or_else(|| PathBuf::from("../research")))
 }
 pub fn set_research(p: PathBuf) { let _ = RESEARCH.set(p); }
+/** the JSON file of the pages changed by the open `live` PRs (`--wip FILE`, see view::wip); none by default */
+pub fn wip() -> Option<&'static Path> { WIP.get().map(|p| p.as_path()) }
+pub fn set_wip(p: PathBuf) { let _ = WIP.set(p); }
 /** the output folder (default `../dist`) */
 pub fn dist() -> &'static Path { DIST.get_or_init(|| PathBuf::from("../dist")) }
 
