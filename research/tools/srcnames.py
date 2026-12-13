@@ -7,7 +7,7 @@ The person asked (2026-12-12): a Chinese title alone is confusing for a reader w
     srcnames.py --list FILE...                  only list what would change
 
 In Python: `convert(text)` (a whole page, front matter skipped), `convert_line(line)`.
-The generators that write pt-br prose (compuse.py, the generator's blocks: generator/src/charblocks/srcnames.rs has a copy of the table,
+The generators that write pt-br prose (the generator's blocks: generator/src/charblocks/srcnames.rs has a copy of the table,
 research/symbols/pages.py, research/tsinghua/*.py) pass their output through it,
 so a rebuild keeps the links.
 
