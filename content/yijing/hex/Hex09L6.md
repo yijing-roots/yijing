@@ -23,6 +23,7 @@ variants:
     r: "德"
     v: "得"
     p: "[[Wang Huaping 2020]] p.78 (sem dizer a fonte; não está no [[Jingdian Shiwen]] desta linha) · [[月幾望]]"
+    p_en: "[[Wang Huaping 2020]] p.78 (without naming the source; not in the [[Jingdian Shiwen]] for this line) · [[月幾望]]"
   - s: jd
     e: "子夏傳"
     et: "Zixia zhuan (子夏傳)"

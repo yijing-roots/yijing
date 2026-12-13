@@ -21,6 +21,7 @@ variants:
     r: "輿"
     v: "車"
     p: "[[Wang Huaping 2020]] p.75 (sem dizer a fonte; não está no [[Jingdian Shiwen]])"
+    p_en: "[[Wang Huaping 2020]] p.75 (without naming the source; not in the [[Jingdian Shiwen]])"
   - s: sw
     e: "車部"
     et: "seção 車部"

@@ -22,6 +22,7 @@ variants:
     r: "次且"
     v: "趦趄"
     p: "[[Wang Huaping 2020]] p.306 (a edição do 新序 no Wikisource traz 趑趄)"
+    p_en: "[[Wang Huaping 2020]] p.306 (the Wikisource edition of the 新序 has 趑趄)"
   - s: jd
     e: "本"
     et: "outra edição (本)"

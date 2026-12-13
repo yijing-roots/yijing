@@ -240,7 +240,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
             }
             dd {
               span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, &format!("{} → {}", r, v), &format!("variants.{}.v", gi))) }
-              @let refs: Vec<&String> = { let mut rs: Vec<&String> = Vec::new(); for (_, x) in items.iter() { if let Some(p) = &x.p { if !rs.contains(&p) { rs.push(p); } } } rs };
+              @let refs: Vec<&String> = { let mut rs: Vec<&String> = Vec::new(); for (_, x) in items.iter() { if let Some(p) = x.note(ctx.t.lang) { if !rs.contains(&p) { rs.push(p); } } } rs };
               @if !refs.is_empty()
               {
                 // the references are shown on hover / tap only, to keep the list minimal

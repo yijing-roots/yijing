@@ -20,6 +20,7 @@ variants:
     r: "賁"
     v: "世"
     p: "[[Wang Huaping 2020]] p.165 (não está no [[Jingdian Shiwen]] da edição 通志堂, no Wikisource)"
+    p_en: "[[Wang Huaping 2020]] p.165 (not in the [[Jingdian Shiwen]] of the 通志堂 edition, on Wikisource)"
   - s: jd
     e: "子夏傳"
     et: "Zixia zhuan (子夏傳)"

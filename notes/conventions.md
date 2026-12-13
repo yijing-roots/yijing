@@ -112,6 +112,19 @@ zhouyi:
 
 When the source has a page (`HexSource::page()`) and a heading of that page contains the note, the note links to that section (e.g. [[Dunhuang]] "Pelliot chinois 2530 (P.2530)"). Every `dh` value has one (which Dunhuang manuscript), written by `research/dunhuang/notes.py` from the `p*.tsv` lists (it only inserts the two lines; lines from Hex61L3 on are marked P.3872 B, as the 校釋 cites them). The same field can carry fragment numbers for `xp` or strip numbers for `sh`.
 
+Variants (`variants:`, a list; written by `research/variants/insert.py` from `research/variants/variants.tsv`): each item has `s` (the source key), optional `e` (the edition or text inside the source, as the 校釋 writes it), `et` (what `e` means, the tooltip of `e`), `d` (the date, for `yin`), then `r` (the received text), `v` (what the source has), `p` (where it was found: "[[Wang Huaping 2020]] p.N", markdown, behind the ※ of the hexagram page and in the @ZHOUYI@ blocks of the character pages) and `p_en` (2026-12-12, optional): `p` in English, for the items whose `p` has Portuguese words (a note in parentheses); the English pages use `p_en` and fall back to `p`. Write it with the same source links and page numbers, and keep the Chinese as it is. In `variants.tsv` it is the optional 7th column (without the " · [[page]]" that insert.py adds from `pages.tsv`), so a rerun of insert.py keeps it. `et` and `d` are still Portuguese only (they show in Portuguese on the English pages).
+
+```yaml
+variants:
+  - s: jd
+    e: "姚"
+    et: "edição de Yao Xin (姚)"
+    r: "隍"
+    v: "湟"
+    p: "[[Wang Huaping 2020]] p.93 (o [[Jingdian Shiwen]] da edição 通志堂, no Wikisource, traz 姚作皇)"
+    p_en: "[[Wang Huaping 2020]] p.93 (the [[Jingdian Shiwen]] of the 通志堂 edition, on Wikisource, has 姚作皇)"
+```
+
 Translations (`translations:` under `name`, `zhouyi`, … ; one list per language, each item one translation). An item is either the old plain list of phrases (`- - o: … t: …`, still read) or, preferably, a map with `phrases:` and optional `by`, `date`, `note` (about the whole translation). Each phrase has `o` (the Chinese) and `t` (the translation, markdown; words the translator adds go in backticks with brackets: `` `[é o que]` ``; the words that render 元亨利貞 can be written `[[元|primordial]]`, `[[貞|consultar]]`…, to give them the emphasis of the four words), and optionally `g` (glosses of single characters: shown as the tooltip of that character; a multi-character key is shown only in the details), `alt` (other readings, one or a list), `note`. The page shows only the Chinese and the translation, phrase by phrase; glossed characters are dotted-underlined, and `g`/`alt`/`note` are behind a ※ (hover / tap). Two items in the same language are shown one after the other, separated by "ou". Example:
 
 ```yaml
