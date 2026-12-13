@@ -1,6 +1,9 @@
 ---
-title: ⿱⿺辶⿰𠂤帚妹 por 歸妹 (manuscrito de Tsinghua)
+title: O caminho da mulher elevada?
 ---
+O nome do [[Hex54]] (歸妹) no [[Tsinghua Biegua]] conta uma história mais clara sobre a intenção do Hexagrama. Palavra formada por 辶, 𠂤, 帚, e 妹. A mulher elevada. Ainda na verdade, se formos um lugar mais profundo, será que 女 é realmente mulher? Olhando de um ponto de vista psicológico, todos esses arquétipos. Acaba confundindo mais que ajudando. Uma pessoa ajoelhada, sentada sobre os calcanhares. 女 é uma palavra que significava muitas coisas - mulher, mãe, não, arrependimento, agora eu ordeno a vocês dois, como...
+
+
 O nome do [[Hex54]] (歸妹) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Tsinghua, c. 300 AEC): tira 4, 4º nome da tira.
 
 ![Manuscrito](/chinese/pict/⿱⿺辶⿰𠂤帚妹-tsi-original.png)
