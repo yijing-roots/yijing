@@ -61,6 +61,7 @@ The generator is a Rust project that crawls through the content folder, reads th
     * `@FORMS@` / `@FORMS:X@`: the old forms of C (or of its component X), from `research/chardata/forms.json`, which `research/tools/chardata.py` writes from the 小學堂 / zi.tools / CUHK caches (local only: run it after fetching; `addforms.py` and `research/chardata/forms.yaml` choose the forms)
     * `@ZHOUYI@`: C in the received Zhouyi and in the variants of the hexagram pages, counted live
     * `@TEXTS@`: how many times C is in `research/texts`, per period (`research/texts/periods.yaml`)
+    * `@COMPONENTS@` (component pages): where the component is, in our pages and manuscripts, and by today's form from `research/ids/ids.txt` (CJKVI/CHISE IDS; that folder alone is GPL v2 or later, see its README); replaced compuse.py
     * the fixed phrases of the blocks, in both languages, are in `src/charblocks/phrases.rs`; `cargo run -- --expand DIR` writes the pages with the markers filled, to see what the generator reads
 * Special output for Chinese words:
     * Each chinese word being outputted contains a special markup so that all words of the same character are highlighted when a mouse over happens
