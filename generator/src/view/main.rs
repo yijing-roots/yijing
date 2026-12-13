@@ -19,7 +19,7 @@ pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language
                     a.site-title href=(format!("/{}/index.html", lang)) { "Yi Jing" span.site-sub { " · Studies Project" } }
                     nav {
                         a href=(format!("/{}/yijing/hex/index.html", lang)) { (ctx.t.nav_hexagrams) }
-                        a href=(format!("/{}/symbols/index.html", lang)) { (ctx.t.nav_symbols) }
+                        // Símbolos left the header (Cauê, 2026-12-13): the symbol pages are not yet ours; reached from the home page
                         a href=(format!("/{}/cast/", lang)) { (crate::view::cast::title(ctx.t.lang)) }
                         a.guide-link href=(format!("/{}/guide.html", lang)) title=(crate::view::guide::title(ctx.t.lang)) aria-label=(crate::view::guide::title(ctx.t.lang)) { "?" }
                         @if alts.len() > 1

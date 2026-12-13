@@ -1127,6 +1127,9 @@ a[href*=":"]::after {
 
 /* phones: a compact header */
 @media (max-width: 699px) {
+  header.site {
+    gap: 0.5rem 0.9rem;   /* the title and the nav on one line on a phone */
+  }
   header.site .site-sub {
     display: none;
   }
@@ -1687,3 +1690,10 @@ a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decorati
 }
 .wip a { color: var(--muted); text-decoration: none; }
 .wip a:hover, .wip a:focus-visible { color: var(--color); text-decoration: underline; }
+
+/* the smallest phones: a little less space, so the header stays on one line */
+@media (max-width: 379px) {
+  header.site { gap: 0.5rem 0.6rem; font-size: calc(var(--text-small) * 0.9); padding-left: 1rem; padding-right: 1rem; }
+  header.site nav { gap: 0.25rem 0.5rem; }
+  header.site .langs { gap: 0.4rem; padding-left: 0.5rem; }
+}
