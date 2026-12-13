@@ -30,7 +30,7 @@ No [[Hex29L6]] (寘于叢棘), onde o texto recebido tem 寘 ("colocar, pôr"), 
 * Na nota, o Jicheng explica ([[Jicheng III]], p.22 do PDF, nota 8):
     * o caractere foi lido antes como 親, mas a metade da esquerda não combina com 親;
     * deve ser analisado como 土 com o som de 視 (o 土 fica no canto de baixo à esquerda, como no 塗 da seda), e 視 tem o som de 示; os dois são muito próximos de 寘 no som antigo;
-    * nos livros antigos, 示 e 寘 se usam um pelo outro: o 《釋文》 diz que 劉 escrevia este 寘 como 示, e comentários de 鄭司農 (no 《周禮·秋官·朝士》) e de 范寧 (no 《穀梁傳》) também citam 示;
+    * nos livros antigos, 示 e 寘 se usam um pelo outro: o [[Jingdian Shiwen]] diz que 劉 escrevia este 寘 como 示, e comentários de 鄭司農 (no 《周禮·秋官·朝士》) e de 范寧 (no [[Guliang Zhuan]]) também citam 示;
     * 視 por 寘 aparece no manuscrito Chu 《容成氏》 (Xangai, vol. 2), tira 44: 「視(寘)盂炭其下」.
 * O caractere não existe no Unicode. O Manuscrito de Xangai não tem esse trecho.
 

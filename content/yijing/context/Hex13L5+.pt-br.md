@@ -14,7 +14,7 @@ title: Hex13L5 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **繫辭** ([[Mawangdui Xici]], col. 13下-14上; [[Jicheng III]] p.69 do PDF): cita 同人，先號逃而後哭 (o [[Jicheng III]] lê 哭 como erro por 笑; o nosso mw tem 號桃後芺). Confúcio: o caminho do senhor é sair ou ficar, calar ou falar; duas pessoas com um só coração cortam o metal, e as suas palavras cheiram como a orquídea. É o texto do 繫辭 recebido.
+* **繫辭** ([[Mawangdui Xici]], col. 13下-14上; [[Jicheng III]] p.69 do PDF): cita 同人，先號逃而後哭 (o [[Jicheng III]] lê 哭 como erro por 笑; o nosso mw tem 號桃後芺). Confúcio: o caminho do senhor é sair ou ficar, calar ou falar; duas pessoas com um só coração cortam o metal, e as suas palavras cheiram como a orquídea. É o texto do [[Xici]] recebido.
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 號〈户羔反〉咷〈道刀反號咷啼呼也〉 — 號咷 é "chorar e gritar".

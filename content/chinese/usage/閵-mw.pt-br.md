@@ -51,7 +51,7 @@ e no [[Hex57L3]], depois de 九三編筭:
 
   Da esquerda para a direita: [[Hex18L4]] (coluna 20下), [[Hex20L1]] (85上), [[Hex21L3]] (79上), [[Hex22L5]] (17下), [[Hex28L4]] (68下), [[Hex31L3]] (61上), [[Hex32L3]] (43下), [[Hex35L6]] (72上), [[Hex40L3]] (39下), [[Hex44L6]] (9下) e [[Hex64L1]] (77上) — [[Hunan Museum]], fotos de 2009.
 * Nos outros cinco só resta uma parte do caractere: no [[Hex04L1]] (15上) o alto do 門, só na foto de [[Zhang Zhenglang]]; no [[Hex04L4]] (15下), no [[Hex11L6]] (47上) e no [[Hex47L4]] (63上) a folha esquerda do 門; no [[Hex37L3]] (91下) dois traços de baixo. Nada ali contradiz 閵, mas não se pode ler: seguimos o [[Jicheng III]].
-* O [[Shuowen Jiezi]]: 「閵，今閵，似鴝鵒而黄。从隹，𨳏省聲。𨶄，籀文不省」: "閵 é o pássaro 今閵, parecido com o mainá (鴝鵒), mas amarelo; tem 隹, e o som vem de 𨳏, abreviado". Ou seja, para o 說文 o 門 é o resto de um sinal de som.
+* O [[Shuowen Jiezi]]: 「閵，今閵，似鴝鵒而黄。从隹，𨳏省聲。𨶄，籀文不省」: "閵 é o pássaro 今閵, parecido com o mainá (鴝鵒), mas amarelo; tem 隹, e o som vem de 𨳏, abreviado". Ou seja, para o [[Shuowen Jiezi]] o 門 é o resto de um sinal de som.
 
 ### Formas antigas
 Imagens e referências do [[CUHK Lexis]] e do [[Zi Tools]].
@@ -59,7 +59,7 @@ Imagens e referências do [[CUHK Lexis]] e do [[Zi Tools]].
 * 閵:
     * Bronze (閵簋, Zhou do Oeste, período médio), 門 em cima e 隹 embaixo; ali é um nome de pessoa ("閵 fez este vaso precioso"): ![bronze](/chinese/pict/hist/閵-cuhk-chant3476.png) — [[CUHK Lexis]], CHANT 3476.
     * Tiras de bambu de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/閵-105_1_0-wbg.png) — [[Zi Tools]] 105_1_0; ![tiras de Qin](/chinese/pict/hist/閵-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.為23.
-    * Seda de Mawangdui, no texto antes do 老子 B (老子乙本卷前古佚書, 25), onde está por 鄰, "vizinho" (將與禍閵, "será vizinho da desgraça"): ![seda de Mawangdui](/chinese/pict/hist/閵-cuhk-mwlz25.png) — [[CUHK Lexis]].
+    * Seda de Mawangdui, no texto antes do [[Laozi]] B (老子乙本卷前古佚書, 25), onde está por 鄰, "vizinho" (將與禍閵, "será vizinho da desgraça"): ![seda de Mawangdui](/chinese/pict/hist/閵-cuhk-mwlz25.png) — [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]: no bronze, 閵 tem 門 e 隹; 門 talvez dê o som (segue 陳秉新), 隹 dá o sentido: o nome de um pássaro. Na seda de Han, 閵 é usado por 鄰.
 * Nem o [[Zi Tools]] nem o [[Xiaoxuetang]] têm 閵 nos ossos oraculares ou na escrita de Chu.
 
@@ -71,4 +71,4 @@ Imagens e referências do [[CUHK Lexis]] e do [[Zi Tools]].
 * ([[Jicheng III]]; [[Ding Sixin 2011]]; 陳劍) 閵 é um empréstimo de som: 閵 e 吝 soavam quase iguais (lìn), e o escriba de Mawangdui escreve sempre assim.
 * ([[CUHK Lexis]], segundo 陳劍) 吝, 愍 e 閔 (門 com 文) seriam a mesma palavra; o 門 do 閵 aproximaria a escrita de 閔. Veja [[𡜓-mw]].
 * ([[CUHK Lexis]]) Na mesma seda, 閵 escreve também 鄰, "vizinho", como o 𡜓 do [[Hex03L3]]: os dois caracteres que Mawangdui usa por 吝 são os que usa por 鄰.
-* *(Interpretação nossa, a verificar)* O desenho é um pássaro na porta de casa. O 說文 diz que o 閵 parece o mainá (鴝鵒); e o 春秋 registra no ano 25 do duque 昭 de Lu (517 AEC) 「有鴝鵒來巢」, "vieram mainás fazer ninho" ([[Zuozhuan]], 昭公二十五年: 「書所無也」, "registrado porque nunca acontecera"); 師己 lembrou uma canção de crianças que anunciava a fuga do duque, e o duque de fato teve de fugir naquele ano. Um pássaro estranho que chega à porta era um presságio de vergonha e de desgraça, perto do sentido de 吝. Se o escriba escolheu 閵 só pelo som, o desenho não diz nada; mas o desenho combina com a palavra.
+* *(Interpretação nossa, a verificar)* O desenho é um pássaro na porta de casa. O [[Shuowen Jiezi]] diz que o 閵 parece o mainá (鴝鵒); e o 春秋 registra no ano 25 do duque 昭 de Lu (517 AEC) 「有鴝鵒來巢」, "vieram mainás fazer ninho" ([[Zuozhuan]], 昭公二十五年: 「書所無也」, "registrado porque nunca acontecera"); 師己 lembrou uma canção de crianças que anunciava a fuga do duque, e o duque de fato teve de fugir naquele ano. Um pássaro estranho que chega à porta era um presságio de vergonha e de desgraça, perto do sentido de 吝. Se o escriba escolheu 閵 só pelo som, o desenho não diz nada; mas o desenho combina com a palavra.

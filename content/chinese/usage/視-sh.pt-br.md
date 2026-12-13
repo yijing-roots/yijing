@@ -43,7 +43,7 @@ Imagens do [[Zi Tools]]; explicação do [[CUHK Lexis]].
     * Tiras de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/見-789_10_0-wbg.png) — [[Zi Tools]] 789_10_0.
 * 視:
     * Tiras de Chu (上博, c. 300 AEC), o olho sobre a pessoa em pé: ![tiras de Chu](/chinese/pict/hist/視-791_5_0-wbg.png) — [[Zi Tools]] 791_5_0.
-* Segundo o [[CUHK Lexis]], nos ossos e nos bronzes 視 e 見 são diferentes: 視 é 目 com 人 (a pessoa em pé), e 見 tem a pessoa ajoelhada. Nos ossos, 視 é "observar" (por exemplo, o inimigo, antes da batalha; segue 裘錫圭). Nos bronzes, 視 também aparece como 見 com 氏 dando o som, ou 目 com 氏 (como o 古文 do 說文), formas posteriores.
+* Segundo o [[CUHK Lexis]], nos ossos e nos bronzes 視 e 見 são diferentes: 視 é 目 com 人 (a pessoa em pé), e 見 tem a pessoa ajoelhada. Nos ossos, 視 é "observar" (por exemplo, o inimigo, antes da batalha; segue 裘錫圭). Nos bronzes, 視 também aparece como 見 com 氏 dando o som, ou 目 com 氏 (como o 古文 do [[Shuowen Jiezi]]), formas posteriores.
 
 ### Na literatura
 Segundo o [[Shangbo Duben III]] (陳惠玲, p.69):

@@ -19,7 +19,7 @@ No julgamento do [[Hex52]] (艮其背), onde o texto recebido tem 背 ("as costa
     * 不: nos ossos, um traço com raízes ou um cálice de flor visto de baixo (lido "não" por empréstimo); dá o som (bù, pī).
     * Na foto, as duas partes são claras: à esquerda, o traço da pessoa; à direita, 不 (o traço de cima e três traços que descem). O 不 seguinte (不[[⿱隹𠬪-sh]]) tem a mesma forma, sem a pessoa (observação nossa, 2026-12-10).
 * A tira: 艮[[sh-outer-black]]丌伓不[[⿱隹𠬪-sh]]丌身行丌廷不…: o 伓 vem depois do nome do hexagrama, da marca preta e de 丌 (其).
-* A nota dos editores (p.205 do PDF, p.201 do livro): "「伓」，與「伾」同。《集韻》：「伾，衆也，一曰大力。或作伓。」或讀爲「背」" — 伓 é o mesmo que 伾; o 集韻: "伾 é 'muitos'; ou 'muita força'; também se escreve 伓". Ou se lê 背. Citam em seguida o [[Ersanzi wen]] de Mawangdui, que tem 艮亓北.
+* A nota dos editores (p.205 do PDF, p.201 do livro): "「伓」，與「伾」同。《集韻》：「伾，衆也，一曰大力。或作伓。」或讀爲「背」" — 伓 é o mesmo que 伾; o [[Jiyun]]: "伾 é 'muitos'; ou 'muita força'; também se escreve 伓". Ou se lê 背. Citam em seguida o [[Ersanzi wen]] de Mawangdui, que tem 艮亓北.
 * O [[Shuowen Jiezi]] (segundo o [[Xiaoxuetang]]): "伾，有力也。从人，丕聲" — "伾 é 'ter força'. Tem 人, e 丕 dá o som".
 * 不, 丕 e 背 / 北 eram sons próximos (as consoantes labiais p- / b-).
 * O [[Zi Tools]] tem um 伓 (a pessoa com 不) já nos ossos oraculares (abaixo).
@@ -43,5 +43,5 @@ Segundo o [[Shangbo Jishi III]], p.129 do livro (p.133 do PDF):
 
 ## Interpretações
 * (Editores, 陳惠玲) 伓 se lê 背, "as costas", pelo som.
-* (Editores, pelo 集韻) 伓 = 伾, "muitos" ou "muita força".
+* (Editores, pelo [[Jiyun]]) 伓 = 伾, "muitos" ou "muita força".
 * *(Interpretação nossa)* Os três textos escrevem a palavra de três jeitos: Mawangdui com o desenho da cena (北, duas pessoas de costas), o texto recebido com o corpo (背, 北 com a carne), e Xangai com a pessoa (亻) e um som (不). Se o 不 fala além do som, 伓 seria "a pessoa que não…": não se vê, não se volta.

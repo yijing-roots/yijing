@@ -39,7 +39,7 @@ No [[Hex30L3]], onde o texto recebido tem 缶 (um jarro de barro de boca estreit
 * Nos outros dois lugares em que o texto tem 缶, a seda escreve 缶 sem o 土: [[Hex08L1]] (盈缶) e [[Hex29L4]] (用缶). Só no [[Hex30L3]], onde o 缶 é tocado (鼓, "bater, tocar"), aparece 𭎘.
 * O Manuscrito de Xangai não tem o [[Hex30L3]] (essa parte das tiras se perdeu); no [[Hex08L1]] ele escreve 缶 (tira 9). No manuscrito de Fuyang, o caractere se perdeu (…歌則大…).
 * O [[Zi Tools]] registra 𭎘 como "o mesmo que 缶" (同「缶」), e mostra uma forma de 𭎘 nas tiras de bambu de Chu de 郭店 (veja Formas antigas): o 土 ao lado de 缶 já existia antes da dinastia Han.
-* O [[Shuowen Jiezi]] diz: "缶 é um vaso de barro (瓦器) para guardar vinho e caldo. O povo de Qin o batia para marcar o ritmo das canções (秦人鼓之以節謌). É um desenho (象形)." O [[Zi Tools]], citando o 漢語大字典, dá também o sentido de "antigo instrumento de percussão de barro".
+* O [[Shuowen Jiezi]] diz: "缶 é um vaso de barro (瓦器) para guardar vinho e caldo. O povo de Qin o batia para marcar o ritmo das canções (秦人鼓之以節謌). É um desenho (象形)." O [[Zi Tools]], citando o [[Hanyu Da Zidian]], dá também o sentido de "antigo instrumento de percussão de barro".
 
 ### Formas antigas
 Imagens do [[Zi Tools]] e do [[CUHK Lexis]]; referências e explicação do [[CUHK Lexis]].

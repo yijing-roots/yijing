@@ -32,7 +32,7 @@ No [[Hex06L2]], no [[Hex25]] (其匪正有眚) e no [[Hex25L6]] (行有眚), ond
     * 生 dá o som (眚 shěng, 生 shēng).
 * O primeiro uso é no [[Hex06L2]] (人三百戶无眚), no alto da tira 5, onde os editores escrevem a nota a que remetem depois. [[Unearthing the Changes]] usa aqui, e nos outros lugares, um caractere próprio, da área de uso privado do Unicode, com 示 à direita: U+EA6F ([[]]); a nossa transcrição tinha [[𧚫]] (com 衤). A foto mostra a mesma forma empilhada (veja a segunda imagem acima).
 * Também no [[Hex62L6]] (是謂災眚), escrito 亦[[⿱才火-sh]][[⿱青示-sh]]; os editores remetem de novo à nota da tira 4 ([[Shangbo III]], p.216 do PDF).
-* O caractere não existe no Unicode. O 《廣韻》, citado pelos editores, explica 眚 como "erro; desastre" (過也，災也).
+* O caractere não existe no Unicode. O [[Guangyun]], citado pelos editores, explica 眚 como "erro; desastre" (過也，災也).
 * Mawangdui tem 省 ("examinar", 少 + 目) e o texto recebido 眚 (生 + 目): os dois com um olho embaixo.
 
 ### Formas antigas

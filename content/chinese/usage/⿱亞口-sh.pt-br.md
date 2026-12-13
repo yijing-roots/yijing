@@ -32,7 +32,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Tiras de bambu de Chu (上博, c. 300 AEC), 亞 sobre 心: ![tiras de Chu](/chinese/pict/hist/惡-919_10_0-wbg.png) — [[Zi Tools]] 919_10_0.
 * Segundo o [[CUHK Lexis]]:
     * 亞 seria a planta da câmara de madeira onde se punha o caixão: os grandes túmulos de Shang têm a câmara em forma de 亞, e em 2013 se achou em 隨州 um túmulo de Zhou do Leste com a mesma forma (segue 李孝定 e 何琳儀). Outras opiniões: a planta de uma casa com pátio (何金松), ou de um templo (周法高). Nos bronzes, 亞 serve de moldura para o emblema dos clãs.
-    * Nos ossos, 亞 é um cargo e "o segundo"; **nos textos em bambu e em seda, 亞 é muito usado por 惡** ("好亞(惡)", "gostar e detestar", 郭店; 老子 de Mawangdui). O mesmo uso aparece no Mawangdui desta linha.
+    * Nos ossos, 亞 é um cargo e "o segundo"; **nos textos em bambu e em seda, 亞 é muito usado por 惡** ("好亞(惡)", "gostar e detestar", 郭店; [[Laozi]] de Mawangdui). O mesmo uso aparece no Mawangdui desta linha.
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.97 do livro (p.101 do PDF): só a leitura dos editores (= 亞 ou 啞, lido 惡, "mau").

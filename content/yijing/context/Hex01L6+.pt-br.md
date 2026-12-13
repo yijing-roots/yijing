@@ -18,13 +18,13 @@ title: Hex01L6 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **二三子問** ([[Ersanzi wen]], col. 5上-5下; [[Jicheng III]] p.45 do PDF): cita 抗龍有悔 (com a forma ⿱毋心 de 悔, como o nosso mw). Confúcio: fala de quem está no alto e despreza os de baixo: nunca houve quem fizesse isso sem cair. O sábio governa como quem segue a árvore: quanto mais alto, mais teme os de baixo.
-* **繫辭** ([[Mawangdui Xici]], col. 15下; [[Jicheng III]] p.70 do PDF): cita 抗蠪有悔 (蠪 por 龍). Confúcio: honrado mas sem posição, alto mas sem povo; os capazes estão abaixo dele e ele, fora do lugar, sem apoio: por isso, "quando age, tem do que se arrepender". É o texto do 文言 e do 繫辭 recebidos.
+* **繫辭** ([[Mawangdui Xici]], col. 15下; [[Jicheng III]] p.70 do PDF): cita 抗蠪有悔 (蠪 por 龍). Confúcio: honrado mas sem posição, alto mas sem povo; os capazes estão abaixo dele e ele, fora do lugar, sem apoio: por isso, "quando age, tem do que se arrepender". É o texto do [[Wenyan]] e do [[Xici]] recebidos.
 * **衷** ([[Yi zhi yi]], col. 22上; [[Jicheng III]] p.101 do PDF): o 炕龍 de 鍵 é o primeiro dos "cinco textos" que mostram a falha do firme: mover-se sem saber ficar quieto.
 * **衷** ([[Yi zhi yi]], col. 26上; [[Jicheng III]] p.102 do PDF): 炕龍有悔 é "alto e briguento" (高而爭).
 * **衷** ([[Yi zhi yi]], col. 31上-31下; [[Jicheng III]] p.104 do PDF): quem sobe e corta os laços com os de baixo não fica muito tempo no lugar e acumula culpas.
 
 ## Comentários antigos
-* **子夏傳** (via [[Jingdian Shiwen]]): 亢〈苦浪反子夏傳云極也廣雅云髙也〉 — 亢 é 極, "o extremo"; o 廣雅: 高, "alto".
+* **子夏傳** (via [[Jingdian Shiwen]]): 亢〈苦浪反子夏傳云極也廣雅云髙也〉 — 亢 é 極, "o extremo"; o [[Guangya]]: 高, "alto".
 * **王肅** (via [[Zhouyi Jijie]], 卷1): 窮高曰亢。知進忘退，故「悔」也。 — "subir até o fim é 亢": sabe avançar e esquece de recuar, por isso o arrependimento.
 * **干寶** (via [[Zhouyi Jijie]], 卷1): 亢，過也。……武功既成，義在止戈。盈而不反，必陷於「悔」。 — 亢 é 過, "passar da medida": a vitória militar já feita, o sentido das armas é parar.
 * **孔穎達** ([[Zhouyi Zhengyi]]): 純陽雖極，未至大凶，但有悔吝而已。……故鄭引堯之末年，四凶在朝，是以有悔未大凶也。 — conta que 鄭玄 dava como exemplo os últimos anos de 堯, com os "quatro malvados" (四凶) na corte: arrependimento, mas sem grande desgraça.

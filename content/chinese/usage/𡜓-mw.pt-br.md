@@ -35,11 +35,11 @@ Na versão recebida, ele ocupa o lugar de 吝 (lìn, aflição, mesquinhez, arre
 * Na foto do [[Hunan Museum]] (observação nossa): em cima, duas pequenas alças lado a lado (厶厶, 厸); embaixo, um traço horizontal e duas pernas cruzadas, como o 文 que o [[Jicheng III]] imprime; 女 não se exclui.
 * O [[Jicheng III]] não traz nenhuma nota sobre este caractere, e também não indica uma leitura entre parênteses. A sua impressão tem em cima dois 厶 lado a lado (厸) e embaixo traços cruzados.
 * **Composição:** ⿱厸文 (segundo 王輝 e 何琳儀, veja abaixo; a forma Unicode usada pelas transcrições é 𡜓, ⿱吅女)
-    * 厸 (ou 吅): dois pequenos sinais lado a lado. Segundo o 漢書 (敘傳) e o comentário de 顏師古, 厸 é "a forma antiga de 鄰" ("o vizinho"); 吅 seria uma variação dela. Dá o som (lín).
+    * 厸 (ou 吅): dois pequenos sinais lado a lado. Segundo o [[Hanshu]] (敘傳) e o comentário de 顏師古, 厸 é "a forma antiga de 鄰" ("o vizinho"); 吅 seria uma variação dela. Dá o som (lín).
     * 文: a pessoa com o peito tatuado ("o desenho, o padrão"). Dá também o som (wén; 吝 é lìn, com 文 dando o som). Na escrita da seda, 文 e 女 têm traçados parecidos (traços que se cruzam), por isso as transcrições escrevem 女.
 * Na seda, vêem-se duas pequenas marcas lado a lado em cima (como 厸) e, embaixo, traços que se cruzam (文 ou 女).
 * Nas outras 19 linhas em que o texto recebido tem 吝, o manuscrito de Mawangdui escreve 閵 (veja por exemplo [[Hex04L1]] e [[Hex04L4]]). Esta é a única exceção ([[Ding Sixin 2011]] diz o mesmo: "僅此一見，餘均作閵"). [[Unearthing the Changes]] (nota ao [[Hex64]]) observa que o manuscrito de Xangai escreve normalmente 吝, e uma vez 閵. O manuscrito de Fuyang tem 吝 aqui.
-* Segundo o [[CUHK Lexis]], na seda de Mawangdui 閵 é usado por 鄰 ("vizinho"). Segundo 何琳儀 (veja abaixo), o 老子 B de Mawangdui escreve 鄰 com esta mesma forma 𡜓. Ou seja, os dois caracteres que Mawangdui usa por 吝 (閵 e 𡜓) são também os que usa por 鄰 (não conferimos o 老子 B).
+* Segundo o [[CUHK Lexis]], na seda de Mawangdui 閵 é usado por 鄰 ("vizinho"). Segundo 何琳儀 (veja abaixo), o [[Laozi]] B de Mawangdui escreve 鄰 com esta mesma forma 𡜓. Ou seja, os dois caracteres que Mawangdui usa por 吝 (閵 e 𡜓) são também os que usa por 鄰 (não conferimos o [[Laozi]] B).
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -59,8 +59,8 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
   ![Ding Sixin](/chinese/pict/𡜓-mw-ding-wbg.png) — [[Ding Sixin 2011]] \[p.310 do PDF]
 
-* 王輝, 〈馬王堆帛書〈六十四卦〉校讀札記〉, 《古文字研究》 14 (1986), p.281, citado por [[Ding Sixin 2011]] (p.295, nota 2): "鄰字《漢書·敘傳》作厸，師古曰：『厸，古鄰字也。』厸當即吅之譌變。𡜓是在吅下又加注文聲的形聲字，鄰文古韻真文旁轉，古音極近" — "鄰 é escrito 厸 no 漢書 (敘傳), e 顏師古 diz: '厸 é a forma antiga de 鄰'. 厸 deve ser uma deformação de 吅. 𡜓 é 吅 com 文 acrescentado embaixo para dar o som; 鄰 e 文 tinham sons muito próximos" (não lemos o artigo de 王輝 diretamente).
-* 何琳儀, 《戰國古文字典》, vol. 2, p.1149, citado por [[Ding Sixin 2011]] (p.295, nota 2): "𡜓，从厸，文為疊加音符。……漢帛書《老子》鄰作𡜓（乙二〇五上）。鄰之異文，厸之繁文" — "𡜓 tem 厸, e 文 é um sinal de som acrescentado. … No 老子 da seda de Han, 鄰 é escrito 𡜓 (texto B, coluna 205上). É uma variante de 鄰, uma forma enfeitada de 厸".
+* 王輝, 〈馬王堆帛書〈六十四卦〉校讀札記〉, 《古文字研究》 14 (1986), p.281, citado por [[Ding Sixin 2011]] (p.295, nota 2): "鄰字《漢書·敘傳》作厸，師古曰：『厸，古鄰字也。』厸當即吅之譌變。𡜓是在吅下又加注文聲的形聲字，鄰文古韻真文旁轉，古音極近" — "鄰 é escrito 厸 no [[Hanshu]] (敘傳), e 顏師古 diz: '厸 é a forma antiga de 鄰'. 厸 deve ser uma deformação de 吅. 𡜓 é 吅 com 文 acrescentado embaixo para dar o som; 鄰 e 文 tinham sons muito próximos" (não lemos o artigo de 王輝 diretamente).
+* 何琳儀, 《戰國古文字典》, vol. 2, p.1149, citado por [[Ding Sixin 2011]] (p.295, nota 2): "𡜓，从厸，文為疊加音符。……漢帛書《老子》鄰作𡜓（乙二〇五上）。鄰之異文，厸之繁文" — "𡜓 tem 厸, e 文 é um sinal de som acrescentado. … No [[Laozi]] da seda de Han, 鄰 é escrito 𡜓 (texto B, coluna 205上). É uma variante de 鄰, uma forma enfeitada de 厸".
 * [[Liao Mingchun Mawangdui]] transcreve com 吅 (duas bocas) sobre 女, como biroco (𡜓), e sem colchetes (ou seja, como caractere legível):
 
   ![Liao Mingchun](/chinese/pict/𡜓-mw-liao-wbg.png) — [[Liao Mingchun Mawangdui]] \[p.5 do PDF]

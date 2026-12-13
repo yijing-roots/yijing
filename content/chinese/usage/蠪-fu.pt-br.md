@@ -18,7 +18,7 @@ Foto da tira e desenho à mão do editor (o caractere é o quarto de cima para b
 :::
 
 ## Fatos
-* O 釋文 do editor imprime a tira 5 como 事・上六蠪戰于野其 (e a tira 6, 玄黃):
+* A transcrição do editor imprime a tira 5 como 事・上六蠪戰于野其 (e a tira 6, 玄黃):
 
   ![Han Ziqiang](/chinese/pict/蠪-fu-han-wbg.png) — [[Fuyang]] \[p.58 do PDF]
 

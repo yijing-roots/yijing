@@ -11,7 +11,7 @@ title: Hex50L3 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 亓行塞 mostra "o caminho (道) que não alcança".
+* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do [[Miao He]]: 亓行塞 mostra "o caminho (道) que não alcança".
 
 ## Comentários antigos
 * **鄭玄** (via [[Jingdian Shiwen]]): 雉膏〈如字鄭云雉膏食之美者〉 — "a gordura de faisão é a comida mais saborosa".

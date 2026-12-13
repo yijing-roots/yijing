@@ -19,7 +19,7 @@ No [[Hex48L2]] (井谷射鮒), onde o texto recebido tem 鮒 ("peixinho, carpa p
     * 丰: uma planta com os galhos (ou um monte de terra com uma árvore plantada); dá o som (fēng, perto de 鮒 fù e de 付 fù na consoante).
     * Na forma impressa, o traço de cima do lado esquerdo é reto (一), como em 豕; 豸 (a fera) tem dois traços inclinados ali. Esta página se chamava ⿰豸丰 até 2026-12-08, e o lado esquerdo era descrito como 豸; os estudiosos citados no [[Shangbo Jishi III]] leem 豕. Na foto, o lado esquerdo está borrado.
 * Na nota, dizem que o caractere "fica por examinar" (字待考); o texto recebido tem 鮒, que uns explicam como "sapo" e outros como "peixinho do fundo do poço" ([[Shangbo III]], p.201 do PDF).
-* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA61 ([[]]).
+* [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA61 ([[]]).
 * O Manuscrito de Mawangdui tem 付 (lido 鮒).
 * O nome ⿰豕丰 só descreve a forma impressa; não existe no Unicode.
 

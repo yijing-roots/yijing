@@ -14,7 +14,7 @@ No [[Hex27L1]] (觀我朵頤), onde o texto recebido tem 朵 ("pender, mexer"), 
 
   ![Transcrito](/chinese/pict/𢼸-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.173 do PDF): o 《說文》 explica 𢼸 como "pequeno" (眇也); 段玉裁 comenta que o antigo 𢼸眇 é o atual 微妙 ("sutil"), e que 微 era "andar escondido": com o uso de 微, 𢼸 caiu em desuso. O 《集韻》: "escreve-se também 微". Os bambus de Fuyang têm 端 aqui.
+* Na nota ([[Shangbo III]], p.173 do PDF): o [[Shuowen Jiezi]] explica 𢼸 como "pequeno" (眇也); 段玉裁 comenta que o antigo 𢼸眇 é o atual 微妙 ("sutil"), e que 微 era "andar escondido": com o uso de 微, 𢼸 caiu em desuso. O [[Jiyun]]: "escreve-se também 微". Os bambus de Fuyang têm 端 aqui.
 * **Composição:** ⿰𡵂攵
     * 𡵂 (a parte esquerda de 微 e de 媺): para muitos, uma pessoa de cabelo comprido (長, o velho); para 李學勤 e 季旭昇, aqui 耑, a planta que brota com as raízes (o som de 端 e 揣).
     * 攵 (攴): a mão que segura um bastão: "bater, agir".
@@ -44,7 +44,7 @@ Segundo o [[Shangbo Jishi III]], p.78-79 do livro (p.82-83 do PDF), sobre o [[He
 
 * Os editores: 𢼸 (lido 微, "pequeno"); Mawangdui tem um caractere com 扌 (a mão), o texto de Han 端, o recebido 朵.
 * 李學勤 (2004-01): é um erro; o caractere tem 耑 dando o som, como 短 ("curto").
-* 廖名春 (2004-04-16): tem 端 abreviado; transcreve 歂, lido 揣 ("mexer"); 揣, 朵 e 揣 têm som parecido. 黃人二, 季旭昇 (2005-10, p.67): o mesmo, 耑 abreviado; a forma é igual à de 散 no 老子 甲 de Guodian (tira 15).
+* 廖名春 (2004-04-16): tem 端 abreviado; transcreve 歂, lido 揣 ("mexer"); 揣, 朵 e 揣 têm som parecido. 黃人二, 季旭昇 (2005-10, p.67): o mesmo, 耑 abreviado; a forma é igual à de 散 no [[Laozi]] 甲 de Guodian (tira 15).
 * 陳偉 (2004-04-19; 2010-03): erro por 歂, que se troca com 端 e com a forma de Mawangdui. 孟蓬生 (2006-08; 2009-05) concorda.
 * 曹建國 (2005-12-05): igual a 微, "pequeno": 微頤, uma ferramenta pequena, coisa de pouco valor, oposta à tartaruga sagrada.
 * 李零 (2006-04): 攴 com 耑 dando o som, deformado.

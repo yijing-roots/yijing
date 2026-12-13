@@ -1,0 +1,44 @@
+---
+title: Han Ziqiang 2004 (Fuyang)
+---
+韓自強《阜陽漢簡〈周易〉研究》, 上海古籍出版社, 2004.
+
+The book of the editor of the Fuyang bamboo slips (阜陽, tomb of the marquis of 汝陰, c. 165 BCE), with photos and hand drawings (摹本) of all the slips (pp.3-44 of the book; p.14 of the PDF onwards), the transcription (釋文, pp.45-86; p.57 of the PDF onwards, numbered by slip) and a study (pp.87 onwards). We use an image-only PDF, of low resolution (about 25 pixels per character in the transcription).
+
+## Our `fu`
+Until 2026-12-09, our `fu` was copied from [[Unearthing the Changes]] (Shaughnessy, 2014). On 2026-12-09 it was redone from the transcription of this book, slip by slip (slips 1-221, those the editor places under a line). The value of each line was put together like this:
+
+* Each slip is a piece: between two slips, and before or after a broken slip, we write … (lost text). The editor's □ (one lost character) becomes □.
+* We follow the editor's attribution (the note 今本與帛書 after each slip). When he says (按) that the slip could go in another line, our note records it: slips 3, 12, 45, 46, 159, 166, 188, 194, 195, 196, 218.
+* The round ink dot before each line title (爻題前均有圓墨點間隔, p.46 of the book) is written ・. The figure of the hexagram at the top of the slip that begins a hexagram is written with the hexagram character (䷍, ䷒, ䷕, ䷛, ䷝).
+* The editor's 〔X〕 (a character that was on the slip and was lost in the cleaning, like the 十 of slip 134) is written X.
+* The divination texts (卜…) that follow the lines are part of the slips and were kept.
+* Slips 222 onwards, which the editor could not place in any line (pp.70-76 of the book), were not used.
+
+What changed with respect to Shaughnessy (examples): he completed passages with the received text (the whole of Hex03L4, 于叢棘 in Hex29L6, 遯尾厲勿用有攸往 in Hex33L1, 勝說 in Hex33L2, 革 and 征 in Hex49L6), normalised forms (悔 where the slips have 𠧩, 攸 where they have 卣, 凶 where they have 兇, 終 where they have 冬, 匪 where they have 非, 師 where they have 帀, 幹 where they have 榦, 隨 where they have 隋) and sometimes put the slip in another line (其父 in Hex31L5; the editor: Hex31L6). New forms with a page: [[蠪-fu]], [[⿸厂瓜-fu]], [[⿹戈正-fu]].
+
+What was not checked: the transcription was read in the images of the PDF (some 25 pixels per character), comparing similar forms with zoom; the photos and drawings of the slips are too small to check each character, and were only looked at for 蠪, ⿸厂瓜, ⿹戈正 and 卣. The names of the hexagrams (`name`) were checked against the slips: only Hex07 (帀, as in the lines) and Hex39 (the form of the slips, the same as Shaughnessy's in the line) changed.
+
+The notes of the transcription (注釋, pp.84-86 of the book, pp.95-97 of the PDF) explain words of the divination texts: 斲 for 鬭 ("to fight") and 適 for 敵 ("enemy"), 𤵸 as a form of 癃 (an illness), 毄 for 繫 ("to arrest"), 法 for 廢 ("to remove from office"), 𠨧 for 遷 ("to change post, to be banished"), 立 for 蒞 ("to take over the government"), 半 for 判 ("to divide") and 彼 for 破; and, in note ⑰, that the slips write 躳 with 宮 (從身從宮), like Mawangdui. (Our summary.)
+
+## The editor's study
+The study (研究, pp.87-148 of the book; book pages = PDF index − 10) has three parts and tables, followed by two appendices on other tablets from the same tomb. Read in the images of the pages (2026-12-09). What follows is what the editor says; the conclusions are his.
+
+* **Numbers** (p.87): what remains of the Fuyang Zhouyi has 3119 characters: 1110 of the text of the Zhouyi and 2009 of the divination texts (卜辭), which the received text does not have. On p.95 he gives another number for the divination texts (2169) and, on p.100, 1108 for the text of the Zhouyi: the book is not consistent here.
+* **1. The figures of the hexagrams (卦畫, pp.87-95).** Five figures remain, at the top of the slips that begin a hexagram: 大有, 林 (臨), 賁, 大過, 離. The yin line is written like the number 八 ("eight"), the yang line as 一, written like the number 八 of the chronological table (年表) of the same tomb, and as in the figures of the Chu slips of 包山 and of the Mawangdui silk (p.87). He sums up 李零's statistics on the numbers used in the number-hexagrams, from the Shang to Chu (pp.88-90), and argues that the numbers were reduced until only 一 and 八 remained at the beginning of the Han (p.90). He links the counting of the stalks (大衍之數, [[Xici]]) and the divination board 太乙九宮占盤 of the same tomb, with the numbers 1 to 9 arranged in a magic square (pp.91-93). His conclusion (pp.93-95): 七 and 八 ("young" yang and yin) are the body of the hexagram and do not change; 九 and 六 ("old" yang and yin) are the names of the line that changes, and that is why they went into the line titles (初九, 六二…). Following 高亨, he says that the line titles were added at the end of the Zhou; he quotes the 易緯 乾鑿度 and 孔穎達.
+* **2. The divination texts (卜辭, pp.95-100).** They come right after the judgement or the line, without a clear separation; sometimes with 以 before 卜 (否 六二: …大人否亨**以卜**大人不吉). He gives the list of subjects: rain and weather (卜雨, 卜星 = 晴, clear sky), hunting and fishing (田魚), requests (求得, 求官, 求美人…), the lord, the high officials, whoever holds an office, war, the army and travel, those who fled, the sick (卜病者), marriage and separation, children, slaves and horses, prisoners, lawsuits (pp.95-96). Those who consult are mostly 人主, 人君, 有土之君, 大臣: people at the top of society (p.96). He quotes 張政烺: "it was the copy in practical use at the time; it keeps, in essence, the original aspect of the Zhouyi as a divination book" (p.96). The only parallel he sees is the chapter 龜策列傳 of the [[Shiji]] (added by 褚少孫), which keeps the formulas of turtle divination; the Fuyang texts would fill the gap, for divination with the stalks (p.96). There are 69 texts that he manages to link to a line, listed on pp.97-100.
+* **3. The variants (異文, pp.100-148).** The names of 32 hexagrams remain. Eight differ from the received text (the editor's list; they are our `name.fu`): 屯 → 肫, 隨 → 隋, 臨 → 林, 噬嗑 → 筮閘, 剝 → 僕, 无妄 → 无亡, 遯 → 椽, 升 → 登; five of these are as in Mawangdui, and 僕 is as in the [[Guicang]] (p.100). He counts 140 variant characters: 63 different from the received text and from Mawangdui, 51 the same as the received text and different from Mawangdui, 26 the same as Mawangdui and different from the received text; and, besides that, 18 places with words more or fewer (p.100). Then, slip by slip, in the order of the received text, he gives the Fuyang text, the received text, that of Mawangdui and a note (韓按) with the readings of the old dictionaries. At the end, tables: names of the hexagrams in Fuyang, Mawangdui, the silk [[Xici]], the Han stones and the received text (pp.142-144), and the variants grouped (pp.144-148).
+* Notes of the study that touch our `fu` (our summary; the list of doubts is in [[𠧩-fu]], [[⿸厂瓜-fu]] and [[卣-fu]]):
+    * 𠧩 (p.112): he quotes the [[Shuowen Jiezi]]: 𠧩，易卦之上體也。商書曰：曰貞，曰𠧩。从卜每聲 ("𠧩 is the upper trigram. The 商書 says: it is called 貞, it is called 𠧩") and the [[Yupian]]: 外卦曰𠧩，內卦曰貞，今作悔 ("the outer trigram is called 𠧩, the inner one 貞; today it is written 悔").
+    * 卣 (p.108): "Fuyang writes 攸 as 卣", with the [[Shuowen Jiezi]] (卣 … 讀若攸, "read like 攸").
+    * 鄗 (slip 34, p.106): he reads 鄗, used for 郊 ("the outskirts of the city"), as in the [[Shiji]].
+    * 迺 (slip 9, p.102): clearly printed with 辶 (迺).
+    * The repetition sign of slip 136 (p.125) is printed with two strokes (＝).
+    * 昃 (slip 155, p.130): see [[⿸厂瓜-fu]].
+    * 望 (slip 40, p.107): see the doubt below.
+* **Appendices** (pp.149-205): the wooden tablets no. 1 (儒家者言, chapter titles of sayings of Confucius and his disciples) and no. 2 (春秋事語, titles of stories of the Spring and Autumn period), from the same tomb, with transcription and notes. They do not deal with the Zhouyi; they were not read in detail.
+* **Afterword** (pp.206-207, dated 2003-11-15): the work was done from 1980 to 1998; the whole study came out before in 《道家文化研究》 no. 18 (2000), and the part on the figures of the hexagrams in 《周易卦畫演變考》 (傳統文化與現代化, 1997 no. 1), with the support of 張政烺.
+
+### Doubts the study raises (not checked on the slips)
+* **Slip 41 ([[Hex10L2]], 幽人):** the transcription (p.51 of the book) and the study (p.107) print, in place of 幽, a rare character: 卣 and 欠 inside 辶 (or 廴). Our `fu` had 幽, a mistake in our reading of the transcription; corrected on 2026-12-09 to [[⿺辶⿰卣欠-fu]] (see the page, with the editor's note, p.108).
+* **Slip 40 ([[Hex09L6]]) and slip 211 ([[Hex61L4]]), 月幾望:** the printed character looks like 堅. In the note (p.107), the editor gives the received 望 and the 朢 of Mawangdui, and recalls that on the oracle bones 望 is written with 臣 (the eye) over 𡈼 (a person standing on the earth), and that 朢 is this drawing with the moon (月) added. That is, he reads the Fuyang character as a form of 望, not as 堅 ("hard"). Our `fu` writes 堅, as printed.

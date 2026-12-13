@@ -15,4 +15,4 @@ title: Hex07L3 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): 以陰處陽，以柔乘剛，進則無應，退無所守，以此用師，宜獲「輿尸」之凶。 — avançando não tem par, recuando não tem o que guardar: quem comanda assim colhe a desgraça dos corpos no carro.
 
 ## Leituras
-* [[Wang Huaping 2020]] (pp.60-61): 輿尸 = "carregar os mortos" para casa: voltar com corpos é sinal de derrota (左傳, 文公 3 e 宣公 12). Outras leituras: muitos chefes (程頤); "recebe um supervisor" (俞樾).
+* [[Wang Huaping 2020]] (pp.60-61): 輿尸 = "carregar os mortos" para casa: voltar com corpos é sinal de derrota ([[Zuozhuan]], 文公 3 e 宣公 12). Outras leituras: muitos chefes (程頤); "recebe um supervisor" (俞樾).

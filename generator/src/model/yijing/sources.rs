@@ -168,10 +168,11 @@ impl HexSource
       Self::Dunhuang => "Dunhuang",
       Self::MaGuohan => "Ma Guohan",
       Self::Suggested => ctx.t.suggested,
-      Self::TsinghuaShifa => "Tsinghua 筮法", Self::MwErsanzi => "Mawangdui 二三子問", Self::MwXici => "Mawangdui 繫辭",
-      Self::MwZhong => "Mawangdui 衷", Self::MwYao => "Mawangdui 要", Self::MwMiuhe => "Mawangdui 繆和",
-      Self::MwZhaoli => "Mawangdui 昭力", Self::Shuowen => "說文解字", Self::Shiwen => "經典釋文", Self::Jijie => "周易集解",
-      Self::TangStone => "唐石經", Self::SongPrint => "南宋初刻本", Self::Jiaokanji => "校勘記", Self::Quote => "引",
+      // the names in Latin letters (a reader who does not read Chinese must know what is cited; the person, 2026-12-12)
+      Self::TsinghuaShifa => "Tsinghua Shifa", Self::MwErsanzi => "Mawangdui Ersanzi wen", Self::MwXici => "Mawangdui Xici",
+      Self::MwZhong => "Mawangdui Zhong", Self::MwYao => "Mawangdui Yao", Self::MwMiuhe => "Mawangdui Miu He",
+      Self::MwZhaoli => "Mawangdui Zhao Li", Self::Shuowen => "Shuowen Jiezi", Self::Shiwen => "Jingdian Shiwen", Self::Jijie => "Zhouyi Jijie",
+      Self::TangStone => "Tang Stone Classics", Self::SongPrint => "Song print", Self::Jiaokanji => "Jiaokanji", Self::Quote => "引",
     }
   }
 

@@ -10,7 +10,7 @@ Em [[Hex28L2]] (枯楊生稊), o texto recebido escreve 稊 ("broto"). A tira 14
 :::
 
 ## Fatos
-* O 釋文 imprime:
+* A transcrição do editor imprime:
 
   ![Han Ziqiang](/chinese/pict/𦯔-fu-han-wbg.png) — [[Fuyang]] \[p.72 do PDF, tira 141]
 
@@ -30,7 +30,7 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]] (nenhum dos dois tem formas antigas
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
 ### Na literatura
-* [[Unearthing the Changes]] escreve 𦯔, como o 釋文.
+* [[Unearthing the Changes]] escreve 𦯔, como a transcrição.
 
 ## Interpretações
 * (leitura comum) Por 稊, pelo som: o broto novo.

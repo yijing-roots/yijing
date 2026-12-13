@@ -26,7 +26,7 @@ No [[Hex18L1]] (幹父之蠱), no [[Hex18L2]] e no [[Hex18L3]], onde o texto rec
 
   ![Transcrito](/chinese/pict/⿰木𠦝-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* A nota dos editores (p.166 do PDF): "讀爲幹" ("lido como 幹"). Citam o 類篇: "幹，能事也" ("幹 é ser capaz de cuidar dos assuntos") e o 玉篇: "幹，體也" ("幹 é o corpo, o tronco").
+* A nota dos editores (p.166 do PDF): "讀爲幹" ("lido como 幹"). Citam o 類篇: "幹，能事也" ("幹 é ser capaz de cuidar dos assuntos") e o [[Yupian]]: "幹，體也" ("幹 é o corpo, o tronco").
 * As três formas, nas três linhas, são iguais: 木 à esquerda, e à direita 𠦝 (a parte esquerda de 朝 e 乾, que se costuma explicar como o sol entre plantas).
 * **Composição:** ⿰木𠦝
     * 木: a árvore, com galhos em cima e raízes embaixo.

@@ -10,14 +10,14 @@ No [[Hex55L6]] (闚其戶), onde o texto recebido e o Manuscrito de Mawangdui t�
 :::
 
 ## Fatos
-* Os editores do [[Shangbo III]] imprimem a forma abaixo, igual a 床 ("cama"), e explicam ([[Shangbo III]], p.211 do PDF): "é a forma antiga (古文) [de 戶]". Citam o 《玉篇》: "戶, por onde se entra e sai; de uma folha se chama 戶, de duas, 門".
+* Os editores do [[Shangbo III]] imprimem a forma abaixo, igual a 床 ("cama"), e explicam ([[Shangbo III]], p.211 do PDF): "é a forma antiga (古文) [de 戶]". Citam o [[Yupian]]: "戶, por onde se entra e sai; de uma folha se chama 戶, de duas, 門".
 
   ![Transcrito](/chinese/pict/床-sh-transcr-wbg.png) — [[Shangbo III]]
 
 * **Composição:** ⿸戶木 (na foto, 戶 com 木 dentro ou embaixo)
     * 戶: uma porta de uma folha só.
     * 木: a árvore, a madeira.
-* [[Unearthing the Changes]] transcreve 㦿 (戶 com 木), a forma antiga de 戶 dada pelo 《說文》. Na foto da tira se vê 戶 com 木 dentro, como em 㦿.
+* [[Unearthing the Changes]] transcreve 㦿 (戶 com 木), a forma antiga de 戶 dada pelo [[Shuowen Jiezi]]. Na foto da tira se vê 戶 com 木 dentro, como em 㦿.
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
@@ -27,7 +27,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 戶:
     * Ossos oraculares (dinastia Shang, grupo 歷組; a data desse grupo é discutida, c. 1200-1100 AEC), uma porta de uma folha: ![ossos oraculares](/chinese/pict/hist/戶-693_2_0-wbg.png) — [[Zi Tools]] 693_2_0.
 * Segundo o [[CUHK Lexis]]:
-    * 戶 desenha uma porta de uma folha (duas folhas são 門). Nos ossos: "其啓庭西戶", "abrir a porta oeste do pátio". No 老子 de Mawangdui: "不出於戶，以知天下" ("sem sair pela porta, conhecer o mundo").
+    * 戶 desenha uma porta de uma folha (duas folhas são 門). Nos ossos: "其啓庭西戶", "abrir a porta oeste do pátio". No [[Laozi]] de Mawangdui: "不出於戶，以知天下" ("sem sair pela porta, conhecer o mundo").
     * O [[Shuowen Jiezi]]: "㦿，古文戶从木" ("㦿, a forma antiga de 戶, tem 木").
 
 ### Na literatura

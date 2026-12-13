@@ -14,7 +14,7 @@ No [[Hex38L4]] e no [[Hex38L6]] (睽孤), onde o texto recebido tem 孤 ("órfã
 
   ![Transcrito](/chinese/pict/𠇗-wbg.svg) — forma padrão de 𠇗
 
-* Na nota, os editores dizem que 𠇗 também se usa por 乖 ("contrário, discordante"), e citam o 《集韻》, que o explica como 乖, "não reto" e "aparência de quem se afasta e rompe" (𠇗邪離絕貌); ou se lê 孤 ([[Shangbo III]], p.185 do PDF).
+* Na nota, os editores dizem que 𠇗 também se usa por 乖 ("contrário, discordante"), e citam o [[Jiyun]], que o explica como 乖, "não reto" e "aparência de quem se afasta e rompe" (𠇗邪離絕貌); ou se lê 孤 ([[Shangbo III]], p.185 do PDF).
 * **Composição:** ⿰亻瓜
     * 亻 (人): a pessoa.
     * 瓜: a cabaça ou melão pendurado na rama; dá o som (guā, perto de 孤 gū).

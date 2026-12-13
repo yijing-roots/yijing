@@ -3,7 +3,8 @@ use maud::{Markup, PreEscaped, html};
 use crate::{ctx::Ctx, db::DB, model::ChinesePage};
 
 
-pub fn body(ctx: &mut Ctx, db: &DB, page: &ChinesePage, name: &str, html_body: String) -> Markup
+/** `note`: shown under the heading (e.g. that the page is not translated yet) */
+pub fn body(ctx: &mut Ctx, db: &DB, page: &ChinesePage, name: &str, html_body: String, note: Markup) -> Markup
 {
   html!
   {
@@ -19,6 +20,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &ChinesePage, name: &str, html_body: S
         span.dict-title { (PreEscaped(db.text_with_glyphs(page.base.title.get(ctx.t.lang).unwrap(), &mut ctx.all_chars))) }
       }
     }
+    (note)
     (PreEscaped(html_body))
   }
 }

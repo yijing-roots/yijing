@@ -28,13 +28,13 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/同-1047_1_0-wbg.png) — [[Zi Tools]] 1047_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/同-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛乙7.18 (30 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/同-232_3_0-wbg.png) — [[Zi Tools]] 232_3_0.
-    * 《說文》：“同，合會也。从𠔼，从口。”
+    * [[Shuowen Jiezi]]: “同，合會也。从𠔼，从口。”
 * 人:
     * Ossos oraculares (dinastia Shang): ![ossos oraculares](/chinese/pict/hist/人-xxt-jg0-wbg.png) — [[Xiaoxuetang]], 甲792 合27018 (19 formas no total).
     * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/人-1071_2_0-wbg.png) — [[Zi Tools]] 1071_2_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/人-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛乙5.29 (100 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/人-239_2_2-wbg.png) — [[Zi Tools]] 239_2_2.
-    * 《說文》：“人，天地之性最貴者也。此籀文，象臂脛之形。”
+    * [[Shuowen Jiezi]]: “人，天地之性最貴者也。此籀文，象臂脛之形。”
 
 ### Na literatura
 * [[Tsinghua IV]]: 同人. Ainda não lemos outros estudos sobre esta forma.

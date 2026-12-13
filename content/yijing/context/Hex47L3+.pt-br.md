@@ -15,7 +15,7 @@ title: Hex47L3 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
 * **繫辭** ([[Mawangdui Xici]], col. 40上-40下; [[Jicheng III]] p.81 do PDF): cita 困于石，據于疾利；入于亓宮，不見亓妻，凶 (疾利 por 蒺藜; o nosso mw tem 號于疾莉). Confúcio: quem fica preso onde não devia perde o nome; quem se apoia onde não devia põe a vida em perigo; com a morte perto, como veria a mulher? É o texto do 繫辭下 recebido.
-* **繆和** ([[Miao He]], col. 7上-11上; [[Jicheng III]] p.127 do PDF): 繆和, ainda jovem e sem força, pergunta pela linha. A resposta é muito lacunar; lê 疾 como "doença" e 莉 como "proveito" (莉, como o nosso mw).
+* **繆和** ([[Miao He]], col. 7上-11上; [[Jicheng III]] p.127 do PDF): [[Miao He]], ainda jovem e sem força, pergunta pela linha. A resposta é muito lacunar; lê 疾 como "doença" e 莉 como "proveito" (莉, como o nosso mw).
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷9): 二變正時，三在艮山下，故「困於石」。蒺藜，木名。坎為蒺藜。……二動艮為宮，兌為妻 — o 艮 é a montanha (pedra); 蒺藜，木名, "o 蒺藜 é uma planta (espinhosa)", o 坎; o 艮 é a casa, o 兌 a esposa.

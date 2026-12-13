@@ -29,4 +29,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * [[Wang Huaping 2020]] (pp.71-72) resume as leituras de 三驅: os três usos da caça (馬融), "tocar a caça três vezes" (鄭玄), o cerco de três lados com a frente aberta (程頤).
 
 ## História e costumes
-* 天子不合圍，諸侯不掩羣 ([[Liji]], 王制): o Filho do Céu não fecha o cerco por todos os lados. A rede de 湯, aberta de três lados: 不用命，乃入吾網 ([[Shiji]], 殷本紀; [[Lushi Chunqiu]], 異用); o 繆和 já explica a linha com ela (ver acima). Ver [[History and customs]].
+* 天子不合圍，諸侯不掩羣 ([[Liji]], 王制): o Filho do Céu não fecha o cerco por todos os lados. A rede de 湯, aberta de três lados: 不用命，乃入吾網 ([[Shiji]], 殷本紀; [[Lushi Chunqiu]], 異用); o [[Miao He]] já explica a linha com ela (ver acima). Ver [[History and customs]].

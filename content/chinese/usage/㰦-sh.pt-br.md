@@ -52,7 +52,7 @@ Segundo o [[Shangbo Jishi III]], p.50-56 do livro (p.54-60 do PDF):
 
 * Os editores: 欲, com som próximo de 盍 ("juntar"); 朋盍適, "os amigos se juntam e seguem".
 * 陳偉 (2004-04-19): transcreve 㰦 e lê 去.
-* 廖名春 (2004-05-08): mantém 欲, que se leria 谸 (o 古文 de 訟 no 說文, "acusar").
+* 廖名春 (2004-05-08): mantém 欲, que se leria 谸 (o 古文 de 訟 no [[Shuowen Jiezi]], "acusar").
 * 曾憲通 (2005-01): 欠 com 盍 abreviado dando o som; o 去 da esquerda é a forma original de 盍.
 * 陳斯鵬 (2005-04-25): 㰦 é uma variante de 嗑 ("falar muito").
 * 陳仁仁 (2005-07-04): 欲, "acolher" (容); "a dúvida sobre 欲 ainda precisa de estudo".

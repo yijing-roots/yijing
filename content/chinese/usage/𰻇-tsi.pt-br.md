@@ -33,7 +33,7 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Zhou do Oeste, período inicial, c. 1046-950 AEC): ![bronze](/chinese/pict/hist/復-204_5_0-wbg.png) — [[Zi Tools]] 204_5_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/復-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛甲5.17 (29 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/復-46_6_2-wbg.png) — [[Zi Tools]] 46_6_2.
-    * 《說文》：“復，往來也。从彳，复聲。”
+    * [[Shuowen Jiezi]]: “復，往來也。从彳，复聲。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 22: Variante de 復 ("voltar"). Ainda não lemos outros estudos sobre esta forma.

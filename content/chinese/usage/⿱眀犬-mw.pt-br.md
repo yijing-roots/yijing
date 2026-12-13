@@ -28,7 +28,7 @@ No [[Hex55L6]] (闃其無人), onde o texto recebido tem 闃 ("silencioso, vazio
 * **Composição:** ⿱眀犬
     * 眀: 目 (o olho) com 月 (a lua): "claro" (variante de 明).
     * 犬: o cão. (Segundo 張政烺, o caractere contém 狊, 犬 com 目: "o olhar do cão".)
-* Na nota ([[Jicheng III]], p.27 do PDF, nota 4), 張政烺: o texto de 王弼 tem 闃 (a estela de pedra dos 唐 tem 闃; as edições 宋 de 撫州 e 建陽 têm 閴, uma variante de 闃). O 《說文》 diz: "狊 (U+72CA), o olhar do cão; de 犬 e 目". Este caractere, de 犬 e 明, deve ser uma variante de 狊, lida aqui como 闃.
+* Na nota ([[Jicheng III]], p.27 do PDF, nota 4), 張政烺: o texto de 王弼 tem 闃 (a estela de pedra dos 唐 tem 闃; as edições 宋 de 撫州 e 建陽 têm 閴, uma variante de 闃). O [[Shuowen Jiezi]] diz: "狊 (U+72CA), o olhar do cão; de 犬 e 目". Este caractere, de 犬 e 明, deve ser uma variante de 狊, lida aqui como 闃.
 * O Jicheng acrescenta que 黃人二 (2005) e 侯乃峰 (2007, p.449) também explicam o caractere como contendo 狊; vale considerar.
 * O Manuscrito de Xangai tem aqui [[𡥹-sh]].
 * O nome ⿱眀犬 só descreve a forma impressa; não existe no Unicode.

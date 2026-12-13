@@ -30,7 +30,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC): ![bronze](/chinese/pict/hist/乘-715_4_0-wbg.png) — [[Zi Tools]] 715_4_0.
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e nos bronzes, 乘 é 大 (uma pessoa de frente, com braços e pernas abertos) sobre 木: a pessoa que sobe na árvore, com um pé de cada lado (segue 王國維). 徐中舒 vê na parte de baixo a forquilha da árvore, onde se senta. O sentido original é "subir, montar".
-    * Nas tiras de Chu, o 木 às vezes é trocado por 几 (o banquinho) ou por 車 (o carro): subir no carro, usando o banquinho como degrau ("乘必以几", 《禮記》, segundo 陳邦懷). Daí 乘 também é a unidade para contar carros (de quatro cavalos).
+    * Nas tiras de Chu, o 木 às vezes é trocado por 几 (o banquinho) ou por 車 (o carro): subir no carro, usando o banquinho como degrau ("乘必以几", [[Liji]], segundo 陳邦懷). Daí 乘 também é a unidade para contar carros (de quatro cavalos).
     * Nos ossos, 望乘 é o nome de um general de 武丁 (合集 171).
 
 ### Na literatura

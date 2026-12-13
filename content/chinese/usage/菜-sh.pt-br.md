@@ -46,9 +46,9 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.68-69 do livro (p.72-73 do PDF):
 
-* Os editores: o 說文 diz que 菜 é "a erva que se pode comer"; o sentido seria: uma doença nem sempre se trata com remédio; sem remédio, com verduras, também se pode sarar.
+* Os editores: o [[Shuowen Jiezi]] diz que 菜 é "a erva que se pode comer"; o sentido seria: uma doença nem sempre se trata com remédio; sem remédio, com verduras, também se pode sarar.
 * 高亨 (no seu 周易古經今注, citado por 王晶 e 胡海瓊): 喜 = "sarar da doença".
-* 廖名春 (2004-04-16): 喜 deve ser lido 譆, "grito de dor"; 菜 seria 悇, "ódio, pesar" (o 玉篇): a dor e o pesar de não ter remédio. Acha também que o 又 (有) antes de 疾 é um erro, vindo do 又菜 seguinte.
+* 廖名春 (2004-04-16): 喜 deve ser lido 譆, "grito de dor"; 菜 seria 悇, "ódio, pesar" (o [[Yupian]]): a dor e o pesar de não ter remédio. Acha também que o 又 (有) antes de 疾 é um erro, vindo do 又菜 seguinte.
 * 徐在國 (2004-04-24): o 喜 recebido deve seguir o 菜 do manuscrito.
 * 張新俊 (2004-04-29): 菜 pode ser lido 喜.
 * 黃錫全 (2004-04-29; 2006-01): 喜 e 菜 são ambos empréstimos por 治, "curar": quem não age sem razão, mesmo doente, sara sem remédio.

@@ -9,4 +9,4 @@ title: Hex34 - contexto
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 陽息，泰也。壯，傷也。 — também 壯，傷也.
 
 ## Leituras
-* [[Wang Huaping 2020]] (pp.244-245): 壯 = 戕, "ferir" (方言; 高誘: 壯，傷也), como lê o 象; com "forte", 壯于趾 e 壯于大輿之輹 não fazem sentido.
+* [[Wang Huaping 2020]] (pp.244-245): 壯 = 戕, "ferir" ([[Fangyan]]; 高誘: 壯，傷也), como lê o 象; com "forte", 壯于趾 e 壯于大輿之輹 não fazem sentido.

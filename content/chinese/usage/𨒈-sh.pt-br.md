@@ -14,7 +14,7 @@ No [[Hex16L3]] (遲有悔), onde o texto recebido tem 遲 ("lento, demorar"), o 
 
   ![Transcrito](/chinese/pict/𨒈-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.161 do PDF): é uma forma variante (或體) de 遲. O 《說文》 (辵部): "遲 é andar devagar; tem 辵, com 犀 dando o som. O 《詩》 diz: 行道遲遲 ('pelo caminho, devagar, devagar'). 遲 também se escreve com 𡰥."
+* Na nota ([[Shangbo III]], p.161 do PDF): é uma forma variante (或體) de 遲. O [[Shuowen Jiezi]] (辵部): "遲 é andar devagar; tem 辵, com 犀 dando o som. O 《詩》 diz: 行道遲遲 ('pelo caminho, devagar, devagar'). 遲 também se escreve com 𡰥."
 * **Composição:** ⿺辶𡰥
     * 辶 (辵): "andar".
         * 彳: um pedaço de rua.
@@ -39,6 +39,6 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 Segundo o [[Shangbo Jishi III]], p.48-49 do livro (p.52-53 do PDF): os editores leem 遲 ("demorar"); 廖名春 (2000-03): 𨒈 é variante de 遲. Fuyang tem 夷.
 
 ## Interpretações
-* (Editores, 《說文》) 遲, "andar devagar".
+* (Editores, [[Shuowen Jiezi]]) 遲, "andar devagar".
 * ([[CUHK Lexis]]) 遲 é "andar" (彳, 辵) com o som de 屖; o 尸 de 𨒈 vem de 屖 (veja as formas antigas acima).
 * *(Interpretação nossa, a verificar)* 尸 é um corpo sentado ou deitado; com 辶, o andar de quem se arrasta, quase parado.

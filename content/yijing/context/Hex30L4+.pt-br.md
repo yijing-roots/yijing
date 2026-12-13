@@ -12,4 +12,4 @@ title: Hex30L4 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): 處於明道始變之際，昏而始曉，沒而始出，故曰「突如其來如」。其明始進，其炎始盛，故曰「焚如」。……違離之義，無應無承，眾所不容，故曰「棄如」也。 — é a passagem da luz: "o escuro começa a clarear"; a chama cresce e quer queimar o de cima: não dura; sem par e sem apoio, "ninguém o aceita".
 
 ## Leituras
-* [[Wang Huaping 2020]] (pp.219-220) segue 曾憲通: 出 é "dar à luz" (Fuyang tem 其出如，其來如); 焚 = 僨, "cair"; 死如, 棄如: um parto súbito, o bebê morto e abandonado. O 說文 explica 突 (o 子 de cabeça para baixo) citando 突如其來如.
+* [[Wang Huaping 2020]] (pp.219-220) segue 曾憲通: 出 é "dar à luz" (Fuyang tem 其出如，其來如); 焚 = 僨, "cair"; 死如, 棄如: um parto súbito, o bebê morto e abandonado. O [[Shuowen Jiezi]] explica 突 (o 子 de cabeça para baixo) citando 突如其來如.

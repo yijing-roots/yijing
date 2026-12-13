@@ -27,7 +27,7 @@ No nome do [[Hex09]], onde o texto recebido tem 小畜, o Manuscrito de Mawangdu
 * **Composição:** ⿱艹埶
     * 艹: as plantas.
     * 埶: a pessoa ajoelhada (丮) que planta uma muda (屮 / 木) na terra (土): "plantar, cultivar".
-* A nota 〔一〕 de [[Jicheng III]] cita 張政烺: o 《繫辭》 do próprio manuscrito de seda escreve 小蓄; o texto de 王弼 tem 小畜; o 《經典釋文》 diz que outra edição tem 蓄 (acumular, guardar).
+* A nota 〔一〕 de [[Jicheng III]] cita 張政烺: o [[Xici]] do próprio manuscrito de seda escreve 小蓄; o texto de 王弼 tem 小畜; o [[Jingdian Shiwen]] diz que outra edição tem 蓄 (acumular, guardar).
 * Já no [[Hex26]] (大畜 no texto recebido), o mesmo manuscrito não usa 蓺 (biroco transcreve 泰蓄).
 * 蓺 é a forma antiga de 藝 (arte, técnica — originalmente "plantar"); 埶 sozinho já é, nas inscrições em bronze, o desenho de uma pessoa ajoelhada segurando uma planta.
 * 畜, 蓄 e 蓺 eram próximos no som na época Han, o que explica a troca.
@@ -44,8 +44,8 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 蓺 ou 蓻 (não se distingue nesta impressão) \[p.13 do PDF].
-* [[Hou Naifeng 2009]] (p.93): transcreve a mesma forma (少蓺); o 案 só trata dos nomes do 歸藏; não comenta 蓺.
-* [[Zhao Jianwei 2000]] (pp.5-6): chama o hexagrama da seda de 少孰 (孰, não 蓺); diz que 孰 e 畜 soavam igual, e 毒 e 孰 também (no 老子, em 亭之毒之, os textos de 河上公 e de 嚴遵 têm 孰), e que o nome do 歸藏, 小毒畜, junta o 少孰 da seda e o 小畜 recebido. **Difere da nossa transcrição** (蓺, como o [[Jicheng III]]); talvez siga uma transcrição mais antiga (não conferido).
+* [[Hou Naifeng 2009]] (p.93): transcreve a mesma forma (少蓺); o 案 só trata dos nomes do [[Guicang]]; não comenta 蓺.
+* [[Zhao Jianwei 2000]] (pp.5-6): chama o hexagrama da seda de 少孰 (孰, não 蓺); diz que 孰 e 畜 soavam igual, e 毒 e 孰 também (no [[Laozi]], em 亭之毒之, os textos de 河上公 e de 嚴遵 têm 孰), e que o nome do [[Guicang]], 小毒畜, junta o 少孰 da seda e o 小畜 recebido. **Difere da nossa transcrição** (蓺, como o [[Jicheng III]]); talvez siga uma transcrição mais antiga (não conferido).
 
 ## Interpretações
 * (Tradicional) Lido como 畜: "o pequeno acúmulo / a pequena domesticação" — reter, conter, criar.

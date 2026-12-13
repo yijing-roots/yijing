@@ -27,7 +27,7 @@ e no [[Hex55L6]], depois de 尚六豐亓屋:
 
 ## Fatos
 * Conferimos as três linhas na foto (2026-12-10), contando a partir de 六二, 九四 e 尚六. É a mesma forma nas três: à esquerda, um traço curto em cima, um traço longo, um mais curto e 口 embaixo; à direita, a faca (刂).
-* O [[Jicheng III]] \[p.27 do PDF] imprime 剖(蔀) nas três; não há nota sobre a forma. No [[Hex55L2]], o [[Jicheng III]] imprime 豐其剖, mas a seda tem 亓, como nas outras duas linhas (conferido na foto; até 2026-12-10 a nossa transcrição tinha 其). O [[Mawangdui Yizhuan]] (繆和) também tem 剖.
+* O [[Jicheng III]] \[p.27 do PDF] imprime 剖(蔀) nas três; não há nota sobre a forma. No [[Hex55L2]], o [[Jicheng III]] imprime 豐其剖, mas a seda tem 亓, como nas outras duas linhas (conferido na foto; até 2026-12-10 a nossa transcrição tinha 其). O [[Miao He]] também tem 剖.
 * **Composição:** ⿰咅刂
     * 咅: segundo o [[Shuowen Jiezi]], "a recusa, cuspir e não aceitar" (相與語，唾而不受也); dá o som (pǒu).
     * 刂 (刀): a faca.

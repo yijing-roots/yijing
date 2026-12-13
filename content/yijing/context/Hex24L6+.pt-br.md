@@ -15,7 +15,7 @@ title: Hex24L6 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和: 不克征 mostra "a justiça (義) que não alcança". O nosso mw tem 弗[[哀-mw]]正 nessa parte da linha.
+* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do [[Miao He]]: 不克征 mostra "a justiça (義) que não alcança". O nosso mw tem 弗[[哀-mw]]正 nessa parte da linha.
 
 ## Comentários antigos
 * **子夏傳** (via [[Jingdian Shiwen]]): 眚〈生領反下卦同子夏傳云傷害曰災〉〈妖祥曰眚……〉 — "o dano é 災; os presságios ruins são 眚".

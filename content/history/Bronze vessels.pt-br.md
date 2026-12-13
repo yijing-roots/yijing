@@ -23,8 +23,8 @@ As definições entre aspas são do [[Shuowen Jiezi]].
 
 ### Conjuntos de 鼎 e a hierarquia
 * No [[Yili]], um grande oficial (大夫) usa cinco 鼎 no sacrifício aos ancestrais: três para o carneiro, dois para o porco (陈鼎五，三鼎在羊镬之西，二鼎在豕镬之西, 少牢饋食禮); um oficial menor (士) usa três (陳三鼎, 士昬禮, 士虞禮).
-* 孟子 foi criticado por um funeral mais rico que o anterior; a pergunta é: 前以三鼎，而後以五鼎與? ("antes três 鼎, e depois cinco?") ([[Mengzi]], 梁惠王下).
-* A regra completa — o rei 9 鼎, os senhores 7, os grandes oficiais 5, os oficiais 3, com 簋 em número par — vem do comentário de 何休 (Han) ao 公羊傳 (não conferido em fonte primária). 俞偉超 e 高明 (1978-79) estudaram os conjuntos encontrados e mostram que o número de 鼎 acompanha a posição social ao longo dos Zhou ([[Chang 1983]], p.100).
+* [[Mengzi]] foi criticado por um funeral mais rico que o anterior; a pergunta é: 前以三鼎，而後以五鼎與? ("antes três 鼎, e depois cinco?") ([[Mengzi]], 梁惠王下).
+* A regra completa — o rei 9 鼎, os senhores 7, os grandes oficiais 5, os oficiais 3, com 簋 em número par — vem do comentário de 何休 (Han) ao [[Gongyang Zhuan]] (não conferido em fonte primária). 俞偉超 e 高明 (1978-79) estudaram os conjuntos encontrados e mostram que o número de 鼎 acompanha a posição social ao longo dos Zhou ([[Chang 1983]], p.100).
 
 ### O 鼎, símbolo do Estado
 * **問鼎.** Em 606 AEC, o rei de Chu, com o exército na fronteira dos Zhou, "pergunta o tamanho e o peso dos 鼎" (楚子問鼎之大小輕重焉). A resposta: 在德不在鼎, "está na virtude, não no 鼎". Os Xia teriam fundido os 鼎 com as imagens das coisas de todas as regiões (鑄鼎象物); os 鼎 passaram aos Shang e depois aos Zhou ([[Zuozhuan]], 宣公 3; [[Chang 1983]], pp.95-96). O [[Mozi]] conta outra versão da mesma história (Chang, p.96).

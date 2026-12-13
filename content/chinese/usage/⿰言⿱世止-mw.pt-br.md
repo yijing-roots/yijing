@@ -27,7 +27,7 @@ No [[Hex38L3]] (見輿曳，其牛掣), onde o texto recebido tem 掣 ("puxar, d
 * **Composição:** ⿰言⿱世止
     * 言: a fala (a boca com o som que sai).
     * 世 sobre 止: 世 (a geração, ou os brotos de um galho), que dá o som, sobre 止 (o pé).
-* Na nota, o Jicheng cita Zhang Zhenglang: o caractere é "com 言, e 世 dando o som", e pode ser lido como 曳 ("arrastar"); o 恝 anterior pode ser lido como 挈 (= 掣, "deter, puxar para trás"). O texto de 王弼 tem 見輿曳，其牛掣: os dois manuscritos usam palavras equivalentes, mas em posições trocadas, "provavelmente por um erro ao copiar". O 《釋文》 registra muitas variantes de 掣: 挈 (鄭玄: "os chifres do boi, os dois levantados"), 觢 (《說文》: "um chifre para cima, outro para baixo") e 契 (子夏) ([[Jicheng III]], p.37 do PDF, nota 3).
+* Na nota, o Jicheng cita Zhang Zhenglang: o caractere é "com 言, e 世 dando o som", e pode ser lido como 曳 ("arrastar"); o 恝 anterior pode ser lido como 挈 (= 掣, "deter, puxar para trás"). O texto de 王弼 tem 見輿曳，其牛掣: os dois manuscritos usam palavras equivalentes, mas em posições trocadas, "provavelmente por um erro ao copiar". O [[Jingdian Shiwen]] registra muitas variantes de 掣: 挈 (鄭玄: "os chifres do boi, os dois levantados"), 觢 ([[Shuowen Jiezi]]: "um chifre para cima, outro para baixo") e 契 (子夏) ([[Jicheng III]], p.37 do PDF, nota 3).
 * O Manuscrito de Xangai tem 遏 no lugar de 曳 e um trecho perdido depois de 牛.
 * O caractere não existe no Unicode; ⿰言⿱世止 descreve a forma impressa, e a foto confirma o 言 à esquerda.
 
@@ -46,7 +46,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve o que parece a mesma forma (a impressão é pequena) \[p.12 do PDF].
-* [[Hou Naifeng 2009]] (pp.322, 326): transcreve a mesma forma (亓牛⿰言⿱世止). Cita 饒宗頤 (1997, 〈在開拓中的訓詁學〉): ⿰言⿱世止 e 恝 estariam trocados de lugar na seda: ⿰言⿱世止 = 抴, que se troca com 曳 ("arrastar"); 恝 seria o 㓞 do 說文. Hou: 「校以阜本，此說是也」 ("comparando com Fuyang, isto está certo"), e 韓自強 diz o mesmo.
+* [[Hou Naifeng 2009]] (pp.322, 326): transcreve a mesma forma (亓牛⿰言⿱世止). Cita 饒宗頤 (1997, 〈在開拓中的訓詁學〉): ⿰言⿱世止 e 恝 estariam trocados de lugar na seda: ⿰言⿱世止 = 抴, que se troca com 曳 ("arrastar"); 恝 seria o 㓞 do [[Shuowen Jiezi]]. Hou: 「校以阜本，此說是也」 ("comparando com Fuyang, isto está certo"), e 韓自強 diz o mesmo.
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações

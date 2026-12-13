@@ -15,11 +15,11 @@ title: Hex25L2 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam esta linha:
 
-* **昭力** ([[Zhao Li]], col. 12下-14上; [[Jicheng III]] p.155 do PDF): 昭力 pergunta se o Yi também fala das pessoas comuns. Resposta: os 62 hexagramas "cobrem tudo entre os seis lados"; o 不耕而穫 de 无孟 (o nome do hexagrama) é "o sentido do lavrador". O 昭力 tem 而, que não está no nosso mw (不耕穫).
+* **昭力** ([[Zhao Li]], col. 12下-14上; [[Jicheng III]] p.155 do PDF): [[Zhao Li]] pergunta se o Yi também fala das pessoas comuns. Resposta: os 62 hexagramas "cobrem tudo entre os seis lados"; o 不耕而穫 de 无孟 (o nome do hexagrama) é "o sentido do lavrador". O [[Zhao Li]] tem 而, que não está no nosso mw (不耕穫).
 
 ## Comentários antigos
 * **馬融** (via [[Jingdian Shiwen]]): 不葘〈側其〉〈反馬云田一歳也董云反草也〉畬〈音餘馬曰田三歳也……〉 — 菑 é "o campo de um ano", 畬 "o campo de três anos".
-* **董遇** (via [[Jingdian Shiwen]]): 不葘〈……董云反草也〉畬〈……董云悉耨曰畬文云二歳治田也……〉 — 菑 é "virar o mato", 畬 é "o campo todo capinado"; o 說文: 畬 é "o campo trabalhado há dois anos".
+* **董遇** (via [[Jingdian Shiwen]]): 不葘〈……董云反草也〉畬〈……董云悉耨曰畬文云二歳治田也……〉 — 菑 é "virar o mato", 畬 é "o campo todo capinado"; o [[Shuowen Jiezi]]: 畬 é "o campo trabalhado há dois anos".
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 震為禾稼，艮為手，禾在手中，故稱「獲」。田在初，一歲曰「菑」。在二、二歲曰「畬」。 — "o de um ano é 菑, o de dois é 畬"; 震 é o grão, 艮 a mão: "o grão na mão" é a colheita.
 * **王弼** ([[Zhouyi Zhengyi]]): 不耕而獲，不菑而畬，代終已成而不造也。不擅其美，乃盡臣道 — lê 不耕穫，不菑畬 como completar o que outro começou, sem criar; não toma para si o mérito, e assim cumpre o caminho do ministro.
 * [[Jingdian Shiwen]]: 不耕穫〈黃郭反或依注作不耕而穫非下句亦然〉 — ler 不耕而穫 (acrescentando 而) "seguindo a nota" é erro.

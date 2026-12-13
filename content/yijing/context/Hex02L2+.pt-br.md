@@ -16,7 +16,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 26下-27上; [[Jicheng III]] p.102 do PDF): 直方大，不習 é "falar…" (o resto perdido).
 * **衷** ([[Yi zhi yi]], col. 38上-38下; [[Jicheng III]] p.107 do PDF): cita 直方大，不習，吉. Confúcio: "é nascer com o civil e o militar (生文武): mesmo estudando muito, não se chega lá".
 * **繆和** ([[Miao He]], col. 55下-56下; [[Jicheng III]] p.143 do PDF): cita 直方大，不習，无不利, como o nosso mw. 直方 é "a sabedoria"; 不習 é (lacuna) "…quem não está em paz"; 无不利 é "não ter faltas". Quem trata os outros com virtude fraca perde a harmonia com eles.
-* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do 繆和, numa lista de oito citações: 直方大，不習 mostra "a justiça (義) que alcança".
+* **繆和** ([[Miao He]], col. 71下-72下; [[Jicheng III]] p.149 do PDF): no fim do [[Miao He]], numa lista de oito citações: 直方大，不習 mostra "a justiça (義) que alcança".
 
 ## Comentários antigos
 * **荀爽** (via [[Zhouyi Jijie]], 卷2): 大者，陽也。……物唱乃和，不敢先有所習。 — 大 é o yang; 不習: só responde quando o outro canta, "não ousa ensaiar antes".
@@ -24,4 +24,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **王弼** ([[Zhouyi Zhengyi]]): 居中得正，極於地質，任其自然而物自生，不假修營而功自成，故「不習」焉而「無不利」。 — segue a sua natureza e as coisas nascem sozinhas, sem cultivo: é assim que lê 不習.
 
 ## Leituras
-* [[Wang Huaping 2020]] (p.18) suspeita que 直方大 descreva as rachaduras do casco na adivinhação pelo fogo: "reta, paralela, grossa"; e lê 不習 como 不襲, "não repetir a consulta" (朱駿聲; o 左傳 diz 卜不襲吉).
+* [[Wang Huaping 2020]] (p.18) suspeita que 直方大 descreva as rachaduras do casco na adivinhação pelo fogo: "reta, paralela, grossa"; e lê 不習 como 不襲, "não repetir a consulta" (朱駿聲; o [[Zuozhuan]] diz 卜不襲吉).

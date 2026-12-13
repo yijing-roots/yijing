@@ -14,7 +14,7 @@ No [[Hex14L5]] (厥孚交如威如), onde o texto recebido tem 威 ("majestade, 
 
   ![Transcrito](/chinese/pict/𭞈-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota ([[Shangbo III]], p.156 do PDF): é 愇, que aproximam de 韙 ("certo"; o 《說文》: "韙 é 'é isso'; tem 是, com 韋 dando o som"): "mostrar o que é certo e advertir contra o errado". Ou se lê 威.
+* Na nota ([[Shangbo III]], p.156 do PDF): é 愇, que aproximam de 韙 ("certo"; o [[Shuowen Jiezi]]: "韙 é 'é isso'; tem 是, com 韋 dando o som"): "mostrar o que é certo e advertir contra o errado". Ou se lê 威.
 * **Composição:** ⿱韋心
     * 韋: dois pés (止) que andam em volta de um lugar (口), em sentidos opostos: "cercar, guardar" (origem de 圍 e de 衛); depois, "couro curtido".
         * 口: o lugar, a cidade cercada.
@@ -39,7 +39,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 Segundo o [[Shangbo Jishi III]], p.44 do livro (p.48 do PDF):
 
 * Os editores: 𭞈 é 愇, que se usa por 韙 ("certo"), ou se lê 威 ("majestade") ou 委 ("dócil"); Mawangdui tem 委, e o texto recebido 威. Leem 交 (do texto recebido; o manuscrito tem 洨) como 皎, "claro, que ilumina".
-* 廖名春 (2004-04-16): o 洨 do manuscrito, o 交 de 王弼 e o 絞 de outro texto de Mawangdui (二三子) se leem todos 皎. 𭞈 e 委 se leem 威, no sentido de "velho, venerável": o 說文 diz "威，姑也", "威 é a sogra", e o 廣雅 "姑謂之威". A linha diria: a sinceridade clara como o sol e a dignidade de um pai idoso fazem os outros confiar, e isso dá bom resultado.
+* 廖名春 (2004-04-16): o 洨 do manuscrito, o 交 de 王弼 e o 絞 de outro texto de Mawangdui (二三子) se leem todos 皎. 𭞈 e 委 se leem 威, no sentido de "velho, venerável": o [[Shuowen Jiezi]] diz "威，姑也", "威 é a sogra", e o [[Guangya]] "姑謂之威". A linha diria: a sinceridade clara como o sol e a dignidade de um pai idoso fazem os outros confiar, e isso dá bom resultado.
 * 李零 (2006-04): sobre o começo do hexagrama (um pedaço de tira, 殘 14-4, que os editores não incluíram).
 
 ## Interpretações

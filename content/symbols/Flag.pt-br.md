@@ -19,7 +19,7 @@ Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuoz
 
 * [[Wang Xiaodun]] (上册) (p. 295): 族, "clã", desenha uma flecha sob a bandeira: a flecha para matar o inimigo e se defender, a bandeira para reunir a gente; o clã nasceria da vida militar (compare o 旅, a gente sob a bandeira).
 * Shijing (無羊): o pastor sonha com estandartes, e o adivinho interpreta: a casa vai prosperar ("旐維旟矣，室家溱溱").
-* [[Chang 1983]] (p. 100) e o 尚書 (牧誓): antes da batalha contra os Shang, o rei Wu "segura na mão esquerda o machado amarelo e na direita agita o estandarte branco de cauda de boi" ("王左杖黃鉞，右秉白旄以麾"): o machado é a sanção, a bandeira é a gente reunida.
+* [[Chang 1983]] (p. 100) e o [[Shangshu]] (牧誓): antes da batalha contra os Shang, o rei Wu "segura na mão esquerda o machado amarelo e na direita agita o estandarte branco de cauda de boi" ("王左杖黃鉞，右秉白旄以麾"): o machado é a sanção, a bandeira é a gente reunida.
 * [[Granet 1919]]: nas festas de fim de ano havia a dança dos estandartes.
 
 ## Com os desenhos

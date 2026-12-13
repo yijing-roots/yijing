@@ -9,4 +9,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 震為問。……坎為心。……坤為我，乾為德 — 震 é perguntar; 坎 é o coração; 坤 é "eu", 乾 a virtude.
-* **王弼** ([[Zhouyi Zhengyi]]): 為益之大，莫大於信。為惠之大，莫大於心。因民所利而利之焉，惠而不費，惠心者也。 — "para aumentar, nada maior que a confiança; para dar, nada maior que o coração": "dar o proveito que o povo quer, dar sem gastar" (論語): não precisa perguntar.
+* **王弼** ([[Zhouyi Zhengyi]]): 為益之大，莫大於信。為惠之大，莫大於心。因民所利而利之焉，惠而不費，惠心者也。 — "para aumentar, nada maior que a confiança; para dar, nada maior que o coração": "dar o proveito que o povo quer, dar sem gastar" ([[Lunyu]]): não precisa perguntar.

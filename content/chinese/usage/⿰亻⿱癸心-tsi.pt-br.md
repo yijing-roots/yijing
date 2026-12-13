@@ -27,7 +27,7 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/癸-2137_1_0-wbg.png) — [[Zi Tools]] 2137_1_0.
     * Escrita de Chu (Reinos Combatentes): ![escrita de Chu](/chinese/pict/hist/癸-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 包2.23 (51 formas no total).
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/癸-414_5_1-wbg.png) — [[Zi Tools]] 414_5_1.
-    * 《說文》：“癸，冬時水土平，可揆度也。象水從四方流入地中之形。癸承壬，象人足。𤼩，籀文从癶，从矢。”
+    * [[Shuowen Jiezi]]: “癸，冬時水土平，可揆度也。象水從四方流入地中之形。癸承壬，象人足。𤼩，籀文从癶，从矢。”
 
 ### Na literatura
 * [[Tsinghua IV]], nota 32: 癸 dá o som; está por 睽. Ainda não lemos outros estudos sobre esta forma.

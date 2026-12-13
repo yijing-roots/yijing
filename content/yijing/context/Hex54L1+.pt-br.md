@@ -12,4 +12,4 @@ title: Hex54L1 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): 少女而與長男為耦，非敵之謂，是娣從之義也。妹，少女之稱也。少女之行，善莫若娣。……少女以娣，雖「跛能履」，斯乃恒久之義，吉而相承之道也。 — a moça casada com o homem mais velho "não é par igual": é como a 娣 que acompanha a esposa; "para a moça, nada melhor do que ir como 娣": daí o 跛能履; é o caminho de durar e servir.
 
 ## História e costumes
-* A regra das moças que acompanham a noiva: 諸侯娶一國，則二國往媵之，以姪娣從之 (o 公羊傳 citado pelo [[Baihutong]], 卷9). Ver [[History and customs]].
+* A regra das moças que acompanham a noiva: 諸侯娶一國，則二國往媵之，以姪娣從之 (o [[Gongyang Zhuan]] citado pelo [[Baihutong]], 卷9). Ver [[History and customs]].

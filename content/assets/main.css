@@ -313,6 +313,24 @@ h1.page-title {
   margin-bottom: 3rem;
 }
 
+/* a `# heading` written in a page body (article.wiki): the same as the page title, not the default h1
+ * (uppercase, twice the text: it was louder than every title of the site, 2026-12-12). First in the body
+ * it stands for the title (the generator then leaves the front-matter title out); further down it opens a
+ * part of the page, centred, with the wide gap of a new part. The sections under it (h2: left, with a
+ * hairline; h3: a small label) keep their places, so the order title > section > label stays. */
+article.wiki h1:not(.page-title) {
+  text-transform: none;
+  font-size: var(--text-large);
+  margin-bottom: 3rem;
+}
+article.wiki > h1:not(.page-title):first-child, article.wiki > .plus-back + h1 {
+  margin-top: 2rem;
+}
+/* an h1 that is only an image (the character pages that draw their character as the title) keeps its size */
+article.wiki h1:not(.page-title):has(> img:only-child) {
+  margin-bottom: 1.5rem;
+}
+
 img.title-glyph {
   height: 7rem;
   width: auto;
@@ -1190,7 +1208,7 @@ ol.hexgrid {
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(4.8rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(5.6rem, 1fr));
   gap: 0.75rem 0.5rem;
 }
 
@@ -1230,13 +1248,28 @@ ol.hexgrid .zh {
   font-size: var(--text-size);
 }
 
-ol.hexgrid .meaning {
+/* the meaning under the name (the title after " - "), never cut (2026-12-12): words are not hyphenated
+ * or broken (the cells were splitting "Encobrimen-to"), lines wrap only between words and are balanced;
+ * a trailing parenthetical, "O Mestre (o centro da multidão)", is a quieter line of its own
+ * (span.meaning-sub, see nav::split_subtitle). On phones the cells are wide enough for about twelve
+ * letters, so the grid has three columns there instead of four (see below) */
+ol.hexgrid .meaning, ol.hexgrid .meaning-sub {
+  display: block;
+  max-width: 100%;
   font-size: var(--text-vsmall);
   color: var(--muted);
-  hyphens: auto;
-  overflow-wrap: break-word;
-  max-width: 100%;
+  hyphens: manual;
+  overflow-wrap: normal;
+  word-break: normal;
+  text-wrap: balance;
 }
+ol.hexgrid .meaning-sub {
+  font-size: calc(var(--text-vsmall) * 0.9);
+  color: #61666f;
+  line-height: 1.25;
+  margin-top: 0.15rem;
+}
+ol.hexgrid a:hover .meaning-sub { color: var(--muted); }
 
 @media (min-width: 700px) {
   ol.hexgrid {
@@ -1552,47 +1585,55 @@ article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, artic
 .cast-actions .cast-ext { color: var(--half-color); }
 
 
-/* the structuring words of the Zhouyi (元亨利貞, 吉 凶 悔 吝 厲 无咎; see view/yijing/formula.rs): the Chinese
-   emphasis dot (著重號) under each character, faint; the character itself unchanged */
-:root { --four-color: #c9a24e; } /* 元亨利貞: a warm gold, legible on the dark background */
-article.hex .fw {
-  -webkit-text-emphasis: filled dot;
-  text-emphasis: filled dot;
-  -webkit-text-emphasis-position: under right;
-  text-emphasis-position: under right;
-  -webkit-text-emphasis-color: #857a5e;
-  text-emphasis-color: #857a5e;
+/* the structuring words of the Zhouyi (元亨利貞, 吉 凶 悔 吝 厲 无咎; see view/yijing/formula.rs): a small mark
+   under each character, in the spirit of the old punctuation (圈點): a faint dot (著重號) for the verdicts, an
+   open gold circle for 元亨利貞. The marks are drawn (::after), not set with text-emphasis (2026-12-12, the
+   person found the circle unbalanced): text-emphasis draws the font's ○ at half the size of the text, with
+   a stroke much heavier than LXGW WenKai's at that size, and puts it under the right half of the box (beside
+   the pinyin of the ruby), so it sat off-centre and loud. Drawn, every measure is in em of the character:
+   - the same place for both marks: centred under the glyph, a small gap below its lowest stroke
+     (.zh-elt has position: relative, its box ends at the descent of JetBrains Mono, ~0.3em below the
+     baseline, while the CJK glyph ends ~0.12em below it);
+   - the ring is only a little larger than the dot (0.16em against 0.12em; it was 0.26em until the person found it too big), both on the same centre line, its line about the weight of the
+     font's thinner strokes at text size (0.04em, never under 1px), so it reads as the same hand as the text;
+   - the gold of the ring is a little softened, and the dot stays a quiet grey-gold: the dot marks, the
+     ring names. The same rule serves the sources, the translation column and characters drawn as images
+     (𥝢 of Shanghai), which text-emphasis could not mark. */
+:root {
+  --four-color: #c9a24e;            /* 元亨利貞: a warm gold, legible on the dark background */
+  --four-mark: rgb(201 162 78 / 0.8); /* the ring: the same gold, a little softer than the text it marks */
+  --fw-mark: #857a5e;               /* the verdicts' dot */
 }
-/* the four words 元亨利貞 (also 享 / 卿 for 亨 and 𥝢 for 利 in the manuscripts; classes fw-four and
-   fw-yuan / fw-heng / fw-li / fw-zhen): an emphasis of their own, the open circle of the old
-   punctuation (圈點) in gold, while the verdicts keep the faint dot */
-article.hex .fw.fw-four {
-  -webkit-text-emphasis: open circle;
-  text-emphasis: open circle;
-  -webkit-text-emphasis-color: var(--four-color);
-  text-emphasis-color: var(--four-color);
-}
-/* a character drawn as an image (𥝢 of Shanghai) has no text for the circle: it is drawn below it */
-article.hex .fw.fw-four:has(img.inline-img)::after {
-  content: "◦";
+article.hex .fw { position: relative; }
+article.hex .fw::after {
+  content: "";
   position: absolute;
-  left: 0; right: 0;
-  bottom: -0.95em;
-  text-align: center;
-  font-size: 0.6em;
-  line-height: 1;
-  color: var(--four-color);
+  left: 50%;
+  top: calc(100% + 0.05em);
+  width: max(3px, 0.12em);
+  height: max(3px, 0.12em);
+  translate: -50% 0;
+  border-radius: 50%;
+  background: var(--fw-mark);
   pointer-events: none;
 }
-/* the four words in a translation, [[元|primordial]] (class fw-tr, see input/markdown/mapper.rs): circles
-   do not suit Latin letters, so the same gold with a thin dotted underline */
+article.hex .fw.fw-four::after {
+  top: calc(100% + 0.03em);  /* the same centre line as the dot (0.11em below the box) */
+  width: max(5px, 0.16em);   /* only a little larger than the dot (2026-12-12, the person: 0.26em was too big) */
+  height: max(5px, 0.16em);
+  background: none;
+  border: max(1px, 0.03em) solid var(--four-mark);
+}
+/* the four words in a translation, [[元|primordial]] (class fw-tr, see input/markdown/mapper.rs): a ring does
+   not suit Latin letters, so the same gold on the word and a thin solid underline in a faint gold, set low
+   (the dotted underline is already the sign of a glossed character); the underline grows on hover */
 .fw-tr, a.fw-tr {
   color: var(--four-color);
-  text-decoration: underline dotted var(--four-color);
+  text-decoration: underline solid rgb(201 162 78 / 0.35);
   text-decoration-thickness: 1px;
-  text-underline-offset: 0.25em;
+  text-underline-offset: 0.3em;
 }
-a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decoration-style: solid; }
+a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decoration-color: currentColor; }
 
 /* the link from a page X to its extended page X+ ("contexto" on the hexagram and line pages, with "interpretação" for X~ beside it; "aprofundar" elsewhere): quiet words after the text */
 .context-link {
@@ -1610,3 +1651,13 @@ a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decorati
 }
 .plus-back a { color: var(--muted); text-decoration: none; }
 .plus-back a:hover, .plus-back a:focus-visible { color: var(--color); text-decoration: underline; }
+
+/* a page with no text in the reader's language: a quiet note, with the link to the language it has (plus::untranslated) */
+.untranslated {
+  color: var(--muted);
+  font-size: var(--text-small);
+  text-align: center;
+  margin: 1rem 0 2rem;
+}
+.untranslated a { color: var(--muted); }
+.untranslated a:hover, .untranslated a:focus-visible { color: var(--color); }

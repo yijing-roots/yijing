@@ -46,7 +46,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve 錫 \[p.12 do PDF].
-* [[Hou Naifeng 2009]] (p.303): transcreve a mesma forma; o 案 só trata dos nomes do 歸藏 e do 蕃 do 二三子問.
+* [[Hou Naifeng 2009]] (p.303): transcreve a mesma forma; o 案 só trata dos nomes do [[Guicang]] e do 蕃 do [[Ersanzi wen]].
 * [[Zhao Jianwei 2000]]: não comenta este caractere da seda (o livro imprime o texto recebido e anota só algumas variantes).
 
 ## Interpretações

@@ -10,5 +10,5 @@ This work belongs to no one in particular: it is offered to everyone, for study 
 - `research/images/xiping-commons/`: files from Wikimedia Commons, each under the licence given in its `SOURCES.txt` (public domain or CC BY-SA).
 - `research/images/luo-xiping/`: scans of 羅振玉《漢熹平石經殘字集錄》 (public domain) from ctext.org; see its `SOURCES.txt`.
 - `research/texts/`: classical Chinese texts (public domain) as transcribed on zh.wikisource.org; Wikisource's own contributions are under CC BY-SA 4.0.
-- Fonts in `content/assets/`: LXGW WenKai (SIL Open Font License 1.1), JetBrains Mono (SIL OFL 1.1), Crimson Pro (SIL OFL 1.1), DejaVu (Bitstream Vera / public domain licence).
+- Fonts in `content/assets/`: LXGW WenKai (SIL Open Font License 1.1), Iansui (SIL OFL 1.1, a 62-character subset; `IansuiVariants-OFL.txt`), JetBrains Mono (SIL OFL 1.1), Crimson Pro (SIL OFL 1.1), DejaVu (Bitstream Vera / public domain licence).
 - Images of historical character forms in `content/chinese/pict/hist/` are cropped from the references cited on each page (zi.tools, 小學堂, CUHK 漢語多功能字庫, and the books named there), for study.

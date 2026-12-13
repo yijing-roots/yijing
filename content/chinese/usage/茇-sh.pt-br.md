@@ -27,7 +27,7 @@ O 芾 do começo da mesma linha (豐丌芾), para comparar:
     * 艹: as plantas.
     * 犮: o cão (犬) com um traço que lhe prende ou cruza a perna: "o cão que corre"; dá o som (bá, perto de 沫 mò e de 昧 mèi).
 * Para comparar: 芾 é ⿱艹巿; 巿 é o avental de cerimônia, a peça que cobre os joelhos.
-* O Manuscrito de Mawangdui tem [[苿-mw]]; o texto recebido, 沬 (mèi, com 未: é a forma do [[Jingdian Shiwen]] e do 周易正義; muitas edições e estudos imprimem 沫, mò, com 末, "espuma": as duas formas se confundem, e os estudiosos citados abaixo discutem qual é a certa).
+* O Manuscrito de Mawangdui tem [[苿-mw]]; o texto recebido, 沬 (mèi, com 未: é a forma do [[Jingdian Shiwen]] e do [[Zhouyi Zhengyi]]; muitas edições e estudos imprimem 沫, mò, com 末, "espuma": as duas formas se confundem, e os estudiosos citados abaixo discutem qual é a certa).
 
 ### Formas antigas
 Imagens do [[Zi Tools]] e do [[CUHK Lexis]].
@@ -37,7 +37,7 @@ Imagens do [[Zi Tools]] e do [[CUHK Lexis]].
     * Tiras de Chu (包山, tira 6; túmulo de c. 316 AEC), muito parecido com a parte de baixo do caractere da tira: ![tiras de Chu](/chinese/pict/hist/犬-cuhk-baoshan6.png) — [[CUHK Lexis]] (包山楚簡．6).
 * 巿 (a parte de baixo de 芾):
     * Bronze (Zhou do Oeste, período inicial, c. 1046-977 AEC), o avental preso ao cinto: ![bronze](/chinese/pict/hist/巿-1059_3_0-wbg.png) — [[Zi Tools]] 1059_3_0.
-* Segundo o [[CUHK Lexis]], 巿 (também 韍, 芾) é o avental de cerimônia usado sobre as roupas nas audiências e nos sacrifícios; o 說文 diz que nos tempos antigos as roupas só cobriam a frente, e o 巿 guarda essa lembrança.
+* Segundo o [[CUHK Lexis]], 巿 (também 韍, 芾) é o avental de cerimônia usado sobre as roupas nas audiências e nos sacrifícios; o [[Shuowen Jiezi]] diz que nos tempos antigos as roupas só cobriam a frente, e o 巿 guarda essa lembrança.
 
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.135-136 do livro (p.139-140 do PDF), sobre o [[Hex55L3]]:

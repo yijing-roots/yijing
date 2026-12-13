@@ -19,4 +19,4 @@ Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuoz
 
 ## Com os desenhos
 
-* 凶: o desenho mostra o lado de baixo do abismo, a cova onde se cai; o 說文 explica 凶 como "o mau" por essa queda. (interpretação nossa)
+* 凶: o desenho mostra o lado de baixo do abismo, a cova onde se cai; o [[Shuowen Jiezi]] explica 凶 como "o mau" por essa queda. (interpretação nossa)

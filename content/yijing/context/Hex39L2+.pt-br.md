@@ -19,4 +19,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **王弼** ([[Zhouyi Zhengyi]]): 不以五在難中，私身遠害，執心不回，志匡王室者也。 — o rei (linha 5) está no meio da dificuldade; o súdito não se afasta para salvar a si mesmo: "a sua vontade é endireitar a casa do rei".
 
 ## Leituras
-* A tira tem 非今之古, como o 二三子問 da seda (非今之故, que ele explica acima). 鄭萬耕 (via [[Shangbo Jishi III]] p.103): aconteceu muitas vezes antes. [[Wang Huaping 2020]] (pp.281-282) fica com o 躬 do texto recebido.
+* A tira tem 非今之古, como o [[Ersanzi wen]] da seda (非今之故, que ele explica acima). 鄭萬耕 (via [[Shangbo Jishi III]] p.103): aconteceu muitas vezes antes. [[Wang Huaping 2020]] (pp.281-282) fica com o 躬 do texto recebido.

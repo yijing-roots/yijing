@@ -51,7 +51,7 @@ Segundo o [[Shangbo Jishi III]], p.72-75 do livro (p.76-79 do PDF):
 * 陳斯鵬 (2005-03-06; 2006-11; 2007-12): 戈 com 爻 dando o som: o caractere próprio para 衛 no sentido de "proteger". 侯乃峰 (2009-03): 戈 e 爻 juntos, o 衛 de "proteger".
 * 李零 (2006-04): talvez lido 害 ("dano"), que tem som próximo de 衛.
 * 金俊秀 (2008-09): segue 季旭昇: um caractere novo feito de 歲 com 乂 ("matar, ferir").
-* 徐在國 (2010-08): 戈 com 爻; o 爻 é o de 樊 (galhos cruzados, uma cerca; o 說文: 藩 = "cerca"): "cerca e arma, proteger", variante de 衛.
+* 徐在國 (2010-08): 戈 com 爻; o 爻 é o de 樊 (galhos cruzados, uma cerca; o [[Shuowen Jiezi]]: 藩 = "cerca"): "cerca e arma, proteger", variante de 衛.
 * 禤健聰 (2013-08): 戈 com 衛 abreviado dando o som; o caractere próprio para 衛.
 * Os organizadores (按): que o caractere tem a ver com o som de 衛 é certo, mas a análise da forma não está decidida. O 戈 pode ser um 戌 deformado, e os dois 乂 (爻) podem ser dois 止 deformados (止, 又 e 乂 se confundem nos textos antigos); então seria 歲 deformado, que nas tiras de Chu se separou em dois caracteres, e aqui se lê 衛.
 

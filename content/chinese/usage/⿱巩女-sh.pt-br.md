@@ -14,7 +14,7 @@ No [[Hex49L1]] (鞏用黃牛之革), onde o texto recebido tem 鞏 ("amarrar fir
 
   ![Transcrito](/chinese/pict/⿱巩女-sh-transcr-wbg.png) — [[Shangbo III]]
 
-* Na nota, explicam ([[Shangbo III]], p.204 do PDF): "de 女, com o som de 巩; se lê 鞏". Citam o 《說文》 (鞏 se escreve com 革, couro, e o som de 巩) e o 《集韻》 (鞏, 固也, "firme"): amarrar com tiras de couro de boi.
+* Na nota, explicam ([[Shangbo III]], p.204 do PDF): "de 女, com o som de 巩; se lê 鞏". Citam o [[Shuowen Jiezi]] (鞏 se escreve com 革, couro, e o som de 巩) e o [[Jiyun]] (鞏, 固也, "firme"): amarrar com tiras de couro de boi.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB05 ([[]]).
 * **Composição:** ⿱巩女
     * 巩: 工 (uma ferramenta, ou o pilão de socar terra) com 丮 abreviado (凡: uma pessoa ajoelhada que segura algo com as mãos): "segurar firme"; dá o som (gǒng).
@@ -36,7 +36,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 鞏 é 革 com o som de 巩; o sentido original é "amarrar com couro curtido". O [[CUHK Lexis]] cita 高亨 sobre esta linha: "鞏 é amarrar".
 
 ### Na literatura
-Segundo o [[Shangbo Jishi III]], p.127 do livro (p.131 do PDF), sobre o [[Hex49L1]]: só a leitura dos editores: de 女, com o som de 巩, lido 鞏 ("amarrar com couro", segundo o 說文; "firme", segundo o 集韻): amarrar com o couro do boi. Mawangdui tem 共; o 革 ("couro") da linha é 勒 em Mawangdui. Nenhum estudioso discute a forma.
+Segundo o [[Shangbo Jishi III]], p.127 do livro (p.131 do PDF), sobre o [[Hex49L1]]: só a leitura dos editores: de 女, com o som de 巩, lido 鞏 ("amarrar com couro", segundo o [[Shuowen Jiezi]]; "firme", segundo o [[Jiyun]]): amarrar com o couro do boi. Mawangdui tem 共; o 革 ("couro") da linha é 勒 em Mawangdui. Nenhum estudioso discute a forma.
 
 ## Interpretações
 * (Editores) Lido 鞏, pelo som de 巩.

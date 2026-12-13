@@ -10,7 +10,7 @@ No [[Hex27L2]] e no [[Hex27L4]] (顛頤), onde o texto recebido tem 顛, o Manus
 :::
 
 ## Fatos
-* Os editores do [[Shangbo III]] imprimem o caractere assim e explicam: "com 辵 (andar), e 真 dando o som"; leem 填 ("encher"), citando o 《說文》 (填，塞也), e entendem 填頤 como "encher a boca, comer" (餬口) ([[Shangbo III]], p.174 do PDF). Na transcrição, a leitura indicada é 顛.
+* Os editores do [[Shangbo III]] imprimem o caractere assim e explicam: "com 辵 (andar), e 真 dando o som"; leem 填 ("encher"), citando o [[Shuowen Jiezi]] (填，塞也), e entendem 填頤 como "encher a boca, comer" (餬口) ([[Shangbo III]], p.174 do PDF). Na transcrição, a leitura indicada é 顛.
 
   ![Transcrito](/chinese/pict/⿺辶真-sh-transcr-wbg.png) — [[Shangbo III]]
 
@@ -38,11 +38,11 @@ Segundo o [[Shangbo Jishi III]], p.80-82 e 86-87 do livro (p.84-86 e 90-91 do PD
 
 * Os editores: transcrevem com 辶 e 真 e o aproximam de outra forma com 辶; lido 填 ("encher"): 填頤, "encher a boca"; o texto recebido tem 顛.
 * 廖名春 (2004-04-16): 遉 = 趚 / 蹎; 顛 e 遉 seriam 慎: 慎頤, "cuidar do sustento".
-* 陳劍 (2005-12): a parte de dentro é o 古文 de 祇 (no 三體石經, 尚書·君奭), que dá o som; lido 顛.
+* 陳劍 (2005-12): a parte de dentro é o 古文 de 祇 (no 三體石經, [[Shangshu]]·君奭), que dá o som; lido 顛.
 * 曹建國 (2005-12-05): lido 置, "pôr, preparar": preparar as ferramentas.
 * 陳斯鵬 (2007-12): talvez variante de 趚, que se troca com 顛.
 * 劉彬徽 (2008-09): tem 出 com 鼎 dando o som.
-* 白於藍 (2009-01): a parte de cima direita, segundo 陳劍, é a mesma do 祇 do 老子 乙 de Guodian (dois 甾 encostados); o caractere tem 祇 dando o som e se lê 顛.
+* 白於藍 (2009-01): a parte de cima direita, segundo 陳劍, é a mesma do 祇 do [[Laozi]] 乙 de Guodian (dois 甾 encostados); o caractere tem 祇 dando o som e se lê 顛.
 * Os organizadores: a análise de 陳劍 pode ser considerada.
 
 ## Interpretações
