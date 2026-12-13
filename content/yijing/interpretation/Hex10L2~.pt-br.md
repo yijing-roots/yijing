@@ -2,7 +2,7 @@
 title: Hex10L2 - interpretação
 ---
 ## As nossas vozes
-### 元
+### [[Yuan|元]]
 Nesta linha, o pé e o rito são uma coisa só. Onde o texto recebido diz 履, "pisar", Mawangdui escreve 禮, "o rito", e o [[Erya]] e o [[Shiming]] dizem 履，禮也. Andar já é uma forma de reverência: o modo como pisamos é o modo como nos conduzimos. Sebastian ([[Mysterious Center]]) traduz assim, a partir de Mawangdui: "Etiquette with the Way".
 
 O caminho é 坦坦, plano e largo. Mawangdui escreve 亶＝, e o [[Erya]] explica 亶 como 信 ("confiança"), 誠 ("sinceridade") e 厚 ("espesso, generoso"). O caminho plano é também o caminho sincero: nada a esconder nele, nenhum desvio a calcular. Sebastian também ouve isso: "is upright and steadfast".

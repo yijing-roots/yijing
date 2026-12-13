@@ -18,6 +18,7 @@ variants:
     r: "亨"
     v: "享"
     p: "[[Wang Huaping 2020]] p.110 (o [[Jingdian Shiwen]] diz só 京云獻也: para 京, é oferecer)"
+    p_en: "[[Wang Huaping 2020]] p.110 (the [[Jingdian Shiwen]] only says 京云獻也: for 京, it means to offer)"
   - s: yin
     e: "左傳（僖公二十五年）"
     et: "Zuozhuan (春秋左氏傳), duque 僖, ano 25 (635 AEC)"

@@ -191,6 +191,17 @@ mod tests
     assert!(super::mark(&html).contains("class=\"fw fw-four fw-li zh-elt utf153442\""));
   }
 
+  /** a word with a page (幽人, an `a.zh-word` around its characters) does not hide the formula after it */
+  #[test]
+  fn word_link()
+  {
+    let word = format!("<a class=\"zh-word zhw-24189-20154\" href=\"/x\" data-tooltip=\"x\"><ruby lang=\"zh-Hant\">{}{}<rp>yōu rén</rp></ruby></a>", el('幽'), el('人'));
+    let out = super::mark(&format!("{}{}{}", word, el('貞'), el('吉')));
+    assert!(out.contains("class=\"zh-word zhw-24189-20154\""));
+    assert_eq!(out.matches("class=\"fw ").count(), 2);
+    assert!(out.contains("class=\"fw fw-four fw-zhen zh-elt utf35998\""));
+  }
+
   #[test]
   fn classes()
   {

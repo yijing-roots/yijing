@@ -1,4 +1,4 @@
-# line	s	e	r	v	page (printed page of 王化平《周易卦爻辭校釋》)
+# line	s	e	r	v	page (printed page of 王化平《周易卦爻辭校釋》)	p_en (the page column in English, when it has Portuguese words; optional)
 Hex01	mw-ezw		乾	鍵	2
 Hex01	mw-zh		乾	鍵	2
 Hex01	tsi-sf		乾	[[⿰𠦝𠂉-tsi]]	2
@@ -115,13 +115,13 @@ Hex08L5	mw-mh		誡	戒	71
 Hex08L5	ts	初刻	誡	戒	71
 Hex09	mw-zh		畜	蓄	73
 Hex09	jd	本	畜	蓄	73
-Hex09L3	yin	馬融	輿	車	[[Wang Huaping 2020]] p.75 (sem dizer a fonte; não está no [[Jingdian Shiwen]])
+Hex09L3	yin	馬融	輿	車	[[Wang Huaping 2020]] p.75 (sem dizer a fonte; não está no [[Jingdian Shiwen]])	[[Wang Huaping 2020]] p.75 (without naming the source; not in the [[Jingdian Shiwen]])
 Hex09L3	sw	車部	輿說輻	輿脫輹	75
 Hex09L3	jj		輻	輹	75
 Hex09L3	jd	本	輻	輹	75
 Hex09L4	jd	馬	血	恤	77
 Hex09L5	jd	子夏傳	攣	戀	77
-Hex09L6	yin	子夏傳、京房、虞翻	德	得	[[Wang Huaping 2020]] p.78 (sem dizer a fonte; não está no [[Jingdian Shiwen]] desta linha)
+Hex09L6	yin	子夏傳、京房、虞翻	德	得	[[Wang Huaping 2020]] p.78 (sem dizer a fonte; não está no [[Jingdian Shiwen]] desta linha)	[[Wang Huaping 2020]] p.78 (without naming the source; not in the [[Jingdian Shiwen]] for this line)
 Hex09L6	jd	子夏傳	幾	近	78
 Hex10	yin	文選〈西征賦〉注引鄭玄	咥	噬	80
 Hex10	jj	荀	亨	亨利貞	80
@@ -147,7 +147,7 @@ Hex11L3	sw	目部	恤	卹	91
 Hex11L4	jd		翩翩	篇篇	92
 Hex11L4	jd	古文	翩翩	偏偏	92
 Hex11L6	jd	子夏	隍	堭	93
-Hex11L6	jd	姚	隍	湟	[[Wang Huaping 2020]] p.93 (o [[Jingdian Shiwen]] da edição 通志堂, no Wikisource, traz 姚作皇)
+Hex11L6	jd	姚	隍	湟	[[Wang Huaping 2020]] p.93 (o [[Jingdian Shiwen]] da edição 通志堂, no Wikisource, traz 姚作皇)	[[Wang Huaping 2020]] p.93 (the [[Jingdian Shiwen]] of the 通志堂 edition, on Wikisource, has 姚作皇)
 Hex11L6	yin	呂祖謙《古易音訓》引《晁氏易》古文	隍	皇	94
 Hex12	mw-zh		否	婦	95
 Hex12L1	yin	一切經音義	拔茅茹	拔茅連茹	96
@@ -164,7 +164,7 @@ Hex13L5	mw-xc		笑	哭	106
 Hex14L2	jj		車	轝	109
 Hex14L2	jd	蜀才	車	輿	109
 Hex14L2	yin	呂祖謙《古易音訓》引《晁氏易》（子夏傳）	車	輿	110
-Hex14L3	yin	京房	亨	享	[[Wang Huaping 2020]] p.110 (o [[Jingdian Shiwen]] diz só 京云獻也: para 京, é oferecer)
+Hex14L3	yin	京房	亨	享	[[Wang Huaping 2020]] p.110 (o [[Jingdian Shiwen]] diz só 京云獻也: para 京, é oferecer)	[[Wang Huaping 2020]] p.110 (the [[Jingdian Shiwen]] only says 京云獻也: for 京, it means to offer)
 Hex14L4	jj		彭	尫	111
 Hex14L4	jd	子夏	彭	旁	111
 Hex14L4	jd	虞	彭	尫	111
@@ -212,7 +212,7 @@ Hex16L4	jd	馬	簪	臧	125
 Hex16L4	jd	荀	簪	宗	125
 Hex16L4	jd	虞	簪	戠	125
 Hex17L1	jd	蜀才	官	館	130
-Hex17L6	yin	京房	亨	享	[[Wang Huaping 2020]] p.134 (sem dizer a fonte; não está no [[Jingdian Shiwen]] desta linha)
+Hex17L6	yin	京房	亨	享	[[Wang Huaping 2020]] p.134 (sem dizer a fonte; não está no [[Jingdian Shiwen]] desta linha)	[[Wang Huaping 2020]] p.134 (without naming the source; not in the [[Jingdian Shiwen]] for this line)
 Hex18L6	mw-zh		尚	上	141
 Hex18L6	mw-zh		事	德	141
 Hex19	mw-zh		臨	林	142
@@ -236,7 +236,7 @@ Hex22L1	yin	一切經音義	舍車而徒	捨車而塗	162
 Hex22L2	yin	呂祖謙引《晁氏易》（今文）	須	嬬	163
 Hex22L4	jd	鄭、陸	皤	燔	164
 Hex22L4	jd	荀	皤	波	164
-Hex22L5	jd	黃本	賁	世	[[Wang Huaping 2020]] p.165 (não está no [[Jingdian Shiwen]] da edição 通志堂, no Wikisource)
+Hex22L5	jd	黃本	賁	世	[[Wang Huaping 2020]] p.165 (não está no [[Jingdian Shiwen]] da edição 通志堂, no Wikisource)	[[Wang Huaping 2020]] p.165 (not in the [[Jingdian Shiwen]] of the 通志堂 edition, on Wikisource)
 Hex22L5	jd	子夏傳	戔戔	殘殘	165
 Hex23L1	jd	荀	蔑	滅	168
 # now in dh (P.2530, 2026-12-10): Hex23L2	yin	敦煌 伯2530	辨	辯	169
@@ -387,7 +387,7 @@ Hex35L5	jj	荀爽	失	矢	255
 Hex35L6	jj		維	惟	255
 Hex36	mw-mh		明	眀	257
 Hex36L2	jd	子夏、鄭、陸	夷	睇	259
-Hex36L2	jd	京	夷	眱	[[Wang Huaping 2020]] p.259 (o [[Jingdian Shiwen]] da edição 通志堂, no Wikisource, traz 亦作眱: também se escreve 眱, sem nomear 京)
+Hex36L2	jd	京	夷	眱	[[Wang Huaping 2020]] p.259 (o [[Jingdian Shiwen]] da edição 通志堂, no Wikisource, traz 亦作眱: também se escreve 眱, sem nomear 京)	[[Wang Huaping 2020]] p.259 (the [[Jingdian Shiwen]] of the 通志堂 edition, on Wikisource, has 亦作眱: it is also written 眱, without naming 京)
 Hex36L2	jd	馬、王肅	股	般	259
 Hex36L2	jd	姚	左股	右槃	259
 Hex36L2	sw	手部、車部	拯	抍	259
@@ -444,7 +444,7 @@ Hex43L2	jd	荀、翟	惕	錫	304
 Hex43L2	sw	目部	恤	卹	304
 Hex43L3	jd	鄭	頄	頯	305
 Hex43L3	jd	蜀才	頄	仇	305
-Hex43L4	yin	新序〈雜事五〉	次且	趦趄	[[Wang Huaping 2020]] p.306 (a edição do 新序 no Wikisource traz 趑趄)
+Hex43L4	yin	新序〈雜事五〉	次且	趦趄	[[Wang Huaping 2020]] p.306 (a edição do 新序 no Wikisource traz 趑趄)	[[Wang Huaping 2020]] p.306 (the Wikisource edition of the 新序 has 趑趄)
 # now in dh (P.3640, 2026-12-10): Hex43L4	yin	敦煌 伯3640	次且	趑趄	306
 Hex43L4	jd	本	次	趑	306
 Hex43L4	jd	或	次	⿰足次	306
@@ -546,7 +546,7 @@ Hex52L3	yin	呂祖謙引《晁氏易》（孟、一行）	列	裂	365
 Hex52L3	yin	韓詩外傳	夤	𦟘	366
 Hex52L3	jd	鄭本	夤	𦟘	366
 Hex52L3	jd	荀	夤	腎	366
-Hex52L3	yin	韓詩外傳	厲	危	[[Wang Huaping 2020]] p.366 (a edição do 韓詩外傳 no Wikisource, 卷2, traz 厲薰心, como o texto recebido)
+Hex52L3	yin	韓詩外傳	厲	危	[[Wang Huaping 2020]] p.366 (a edição do 韓詩外傳 no Wikisource, 卷2, traz 厲薰心, como o texto recebido)	[[Wang Huaping 2020]] p.366 (the Wikisource edition of the 韓詩外傳, 卷2, has 厲薰心, like the received text)
 Hex52L3	jd	荀	薰	動	366
 Hex52L3	jj		薰	閽	366
 Hex52L5	mw-ezw		輔	㕮	367

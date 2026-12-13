@@ -4,8 +4,11 @@
 //!   @FORMS:X@   the old forms of the component X, chosen for C's page (the same file)
 //!   @ZHOUYI@    C in the received Zhouyi and in the variants of the hexagram pages (computed from them)
 //!   @TEXTS@     how many times C is in research/texts, per period (computed from them)
+//!   @COMPONENTS@ in which of our characters the component C appears (our pages' Composição bullets, and today's
+//!               shape by research/ids/ids.txt); see `components`
 //! Until 2026-12-12 research/tools/charpage.py wrote these blocks into the pages; the phrases are in `phrases`.
 
+pub mod components;
 pub mod forms;
 pub mod phrases;
 pub mod srcnames;
@@ -21,6 +24,7 @@ pub struct Data
 {
   pub forms: forms::Forms,
   pub zhouyi: zhouyi::Zhouyi,
+  pub components: components::Components,
   texts_dir: std::path::PathBuf,
 }
 
@@ -38,16 +42,24 @@ impl Data
     let zhouyi = zhouyi::Zhouyi::load(&content.join("yijing/hex")).unwrap_or_else(|e| {
       crate::report::error(format!("content/yijing/hex: {}", e)); Default::default()
     });
-    Data { forms, zhouyi, texts_dir: research.join("texts") }
+    let components = components::Components::load(content, research).unwrap_or_else(|e| {
+      crate::report::error(format!("@COMPONENTS@: {}", e)); Default::default()
+    });
+    Data { forms, zhouyi, components, texts_dir: research.join("texts") }
   }
 
   /** an empty set (for tests) */
-  pub fn empty() -> Data { Data { forms: Default::default(), zhouyi: Default::default(), texts_dir: Default::default() } }
+  pub fn empty() -> Data { Data { forms: Default::default(), zhouyi: Default::default(), components: Default::default(), texts_dir: Default::default() } }
 
   /** the lines of a marker (None: not a marker) */
   fn block(&self, line: &str, c: &str, lang: Language, file: &str) -> Option<Vec<String>>
   {
     let name = line.strip_prefix('@')?.strip_suffix('@')?;
+    if line == components::MARKER
+    {
+      let text = components::block(&self.components, &self.zhouyi, c, lang);
+      return Some(if text.is_empty() { Vec::new() } else { text.split('\n').map(|s| s.to_owned()).collect() });
+    }
     let text = match name {
       "ZHOUYI" => zhouyi::block(&self.zhouyi, c, lang),
       "TEXTS" => texts::get(&self.texts_dir).and_then(|t| t.line(c, lang)).unwrap_or_default(),

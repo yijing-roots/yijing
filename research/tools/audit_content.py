@@ -9,7 +9,7 @@ Categories:
    fonts) in a `sources:` value of content/yijing/hex/*.md, not inside a [[link]],
    that have no page of their own. LINKPAGE: a usage page X-<src> exists, link it.
    VARIANT: the same in the `v:` of the variants lists (readings quoted from books; no photo).
-   An IDS that is the decomposition of an encoded character (srcmat/ids.txt) shows "= U+XXXX c".
+   An IDS that is the decomposition of an encoded character (research/ids/ids.txt) shows "= U+XXXX c".
  2 BROKENLINK: a [[link]] in a hexagram file to a page that does not exist.
    ORPHAN: a usage page (X-sh, X-mw, X-tsi, X-tsi-sf, X-fu…) that no hexagram file links
    (a bare X with an X-<src> page whose inline_img draws it counts as a use: see USEDBARE).
@@ -25,7 +25,7 @@ Categories:
    ALTCJK (image alt text with Chinese characters).
 
 Fonts are read with fontTools when FT_PATH points to an unzipped fonttools wheel (or it is
-installed), otherwise with pymupdf. The IDS data is srcmat/ids.txt (CJKVI), if present.
+installed), otherwise with pymupdf. The IDS data is research/ids/ids.txt (CJKVI, GPL: see its README).
 """
 import os, re, sys, glob
 import yaml
@@ -133,7 +133,7 @@ for u in USAGE:
     by_base.setdefault(SUFFIX.match(u).group(1), []).append(u)
 
 IDS = {}
-idsf = os.path.join(ROOT, 'srcmat', 'ids.txt')
+idsf = os.path.join(ROOT, 'research', 'ids', 'ids.txt')
 if os.path.exists(idsf):
     for line in open(idsf, encoding='utf-8'):
         p = line.rstrip('\n').split('\t')

@@ -1,7 +1,7 @@
 # research
 
 Our working material, kept in git because it may be published: nothing here is under someone else's copyright
-(or, for the images, each folder's SOURCES.txt gives the licence). The copyrighted books, their OCR and page crops,
+(or, for the images, each folder's SOURCES.txt gives the licence; `ids/` is the CJKVI IDS database, under the GPL). The copyrighted books, their OCR and page crops,
 the web caches and the museum photos stay in `srcmat/` (git-ignored, local only). Neither folder is mentioned in
 the site content: the pages cite the source pages in `content/sources`.
 
@@ -57,6 +57,7 @@ the site content: the pages cite the source pages in `content/sources`.
 - `mawangdui/commentaries.tsv`: every passage of the Mawangdui silk commentaries (二三子問, 繫辭, 衷, 要, 繆和,
   昭力) that quotes a line or a judgment: commentary, column, hexagram/line, the passage as printed in Jicheng III, PDF page.
 - `tsinghua/`: scripts and our texts (`data.py`) for the -tsi usage pages (and some Mawangdui photo-matching scripts).
+- `ids/`: the CJKVI IDS database (`ids.txt`, unchanged; GPL v2 or later, as its source CHISE IDS: this folder alone; see its `README.md`). The generator reads it for the @COMPONENTS@ lines of the component pages; `tools/audit_content.py` too.
 - `images/`: public-domain or freely licensed images, each folder with its `SOURCES.txt`:
   - `dunhuang/`: BnF Pelliot chinois photos (Gallica IIIF; rightsstatements.org NoC-NC: no copyright,
     non-commercial reuse, attribution "Source gallica.bnf.fr / BnF").

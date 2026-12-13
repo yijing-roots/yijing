@@ -28,6 +28,8 @@ pub struct Variant
   /** the source key and its edition (None: no label, the reference names the book) */
   pub src: Option<(String, Option<String>)>,
   pub p: String,
+  /** the note in English (`p_en`), empty when there is none (then `p` is used on English pages) */
+  pub p_en: String,
 }
 
 #[derive(Default)]
@@ -88,7 +90,7 @@ impl Zhouyi
                 (Some(i), true) => (&part[..i], Some(part[i + '（'.len_utf8()..part.len() - '）'.len_utf8()].to_owned())),
                 _ => (part, None),
               };
-              z.variants.push(Variant { page: page.clone(), r: r.trim().to_owned(), v: v.to_owned(), src: Some((k.to_owned(), e.filter(|e| !e.is_empty()))), p: String::new() });
+              z.variants.push(Variant { page: page.clone(), r: r.trim().to_owned(), v: v.to_owned(), src: Some((k.to_owned(), e.filter(|e| !e.is_empty()))), p: String::new(), p_en: String::new() });
             }
           }
         }
@@ -99,9 +101,10 @@ impl Zhouyi
         {
           let s = v["s"].as_str().unwrap_or("").to_owned();
           let p = text(&v["p"]).unwrap_or_default().replace("[[Wang Huaping 2020]] ", "");
+          let p_en = text(&v["p_en"]).unwrap_or_default().replace("[[Wang Huaping 2020]] ", "");
           // a quotation whose reference already links the book: the reference alone
           let src = if s == "yin" && p.starts_with("[[") { None } else { Some((s, text(&v["e"]).filter(|e| !e.is_empty()))) };
-          z.variants.push(Variant { page: page.clone(), r: text(&v["r"]).unwrap_or_default(), v: text(&v["v"]).unwrap_or_default(), src, p });
+          z.variants.push(Variant { page: page.clone(), r: text(&v["r"]).unwrap_or_default(), v: text(&v["v"]).unwrap_or_default(), src, p, p_en });
         }
       }
     }
@@ -121,7 +124,7 @@ fn source(p: &Phrases, src: &Option<(String, Option<String>)>) -> String
 }
 
 /** the variants grouped by (page, received, variant), in the order first seen */
-fn group(p: &Phrases, rows: &[&Variant]) -> Vec<String>
+fn group(p: &Phrases, rows: &[&Variant], lang: Language) -> Vec<String>
 {
   let mut order: Vec<(&str, &str, &str)> = Vec::new();
   let mut by: HashMap<(&str, &str, &str), Vec<String>> = HashMap::new();
@@ -129,26 +132,27 @@ fn group(p: &Phrases, rows: &[&Variant]) -> Vec<String>
   {
     let key = (v.page.as_str(), v.r.as_str(), v.v.as_str());
     let s = source(p, &v.src);
-    let one = if !v.p.is_empty() && !s.is_empty() { format!("{}, {}", s, v.p) } else { format!("{}{}", s, v.p) };
+    let note = if lang == Language::En && !v.p_en.is_empty() { &v.p_en } else { &v.p };
+    let one = if !note.is_empty() && !s.is_empty() { format!("{}, {}", s, note) } else { format!("{}{}", s, note) };
     by.entry(key).or_insert_with(|| { order.push(key); Vec::new() }).push(one);
   }
   order.iter().map(|k| format!("    * [[{}]]: {} → {} — {}", k.0, k.1, k.2, by[k].join("; "))).collect()
 }
 
-fn variants(z: &Zhouyi, c: &str, p: &Phrases) -> Vec<String>
+fn variants(z: &Zhouyi, c: &str, p: &Phrases, lang: Language) -> Vec<String>
 {
   let mut out = Vec::new();
   let rows: Vec<&Variant> = z.variants.iter().filter(|v| v.r.contains(c)).collect();
   if !rows.is_empty()
   {
     out.push(p.variants_head.to_owned());
-    out.extend(group(p, &rows));
+    out.extend(group(p, &rows, lang));
   }
   let rows: Vec<&Variant> = z.variants.iter().filter(|v| v.v.contains(c) && !v.r.contains(c)).collect();
   if !rows.is_empty()
   {
     out.push(format!("* {} {}", c, p.as_variant));
-    out.extend(group(p, &rows));
+    out.extend(group(p, &rows, lang));
   }
   out
 }
@@ -215,7 +219,7 @@ pub fn block(z: &Zhouyi, c: &str, lang: Language) -> String
       }
     }
   }
-  out.extend(variants(z, c, p));
+  out.extend(variants(z, c, p, lang));
   out.join("\n")
 }
 
@@ -229,10 +233,10 @@ mod tests
     let mut z = Zhouyi::default();
     z.rows = vec![("Hex07".into(), "師：貞，丈人吉，无咎。".into()), ("Hex13".into(), "同人于野，亨。".into())];
     z.variants = vec![
-      Variant { page: "Hex07".into(), r: "丈人".into(), v: "大人".into(), src: Some(("jj".into(), Some("崔憬引《子夏傳》".into()))), p: "p.56".into() },
-      Variant { page: "Hex08L3".into(), r: "匪人".into(), v: "匪人凶".into(), src: Some(("jd".into(), Some("王肅".into()))), p: "p.69".into() },
-      Variant { page: "Hex08L3".into(), r: "匪人".into(), v: "匪人凶".into(), src: Some(("yin".into(), None)), p: String::new() },
-      Variant { page: "Hex01".into(), r: "乾".into(), v: "鍵".into(), src: Some(("mw-ezw".into(), None)), p: String::new() },
+      Variant { page: "Hex07".into(), r: "丈人".into(), v: "大人".into(), src: Some(("jj".into(), Some("崔憬引《子夏傳》".into()))), p: "p.56".into(), p_en: String::new() },
+      Variant { page: "Hex08L3".into(), r: "匪人".into(), v: "匪人凶".into(), src: Some(("jd".into(), Some("王肅".into()))), p: "p.69".into(), p_en: String::new() },
+      Variant { page: "Hex08L3".into(), r: "匪人".into(), v: "匪人凶".into(), src: Some(("yin".into(), None)), p: "citado em X".into(), p_en: "quoted in X".into() },
+      Variant { page: "Hex01".into(), r: "乾".into(), v: "鍵".into(), src: Some(("mw-ezw".into(), None)), p: String::new(), p_en: String::new() },
     ];
     z
   }
@@ -244,7 +248,7 @@ mod tests
     assert_eq!(b, "* 2 vezes no texto recebido, em 2 trechos.\n    * [[Hex07]]: 師：貞，丈**人**吉，无咎。\n    * [[Hex13]]: 同**人**于野，亨。\n\
       * Variantes registradas pelo [[Wang Huaping 2020]] em textos que não transcrevemos por inteiro (edições antigas, comentários e citações; veja a seção \"Variantes\" de cada linha):\n\
       \x20   * [[Hex07]]: 丈人 → 大人 — [[Zhouyi Jijie]] (崔憬引《子夏傳》), p.56\n\
-      \x20   * [[Hex08L3]]: 匪人 → 匪人凶 — [[Jingdian Shiwen]] (王肅), p.69; citação");
+      \x20   * [[Hex08L3]]: 匪人 → 匪人凶 — [[Jingdian Shiwen]] (王肅), p.69; citação, citado em X");
     assert_eq!(block(&z(), "鍵", Language::PtBr), "* Não aparece no texto recebido.\n* 鍵 aparece como variante (em vez do texto recebido), segundo o [[Wang Huaping 2020]]:\n    * [[Hex01]]: 乾 → 鍵 — [[Ersanzi wen]]");
   }
 
@@ -253,6 +257,8 @@ mod tests
   {
     let b = block(&z(), "丈", Language::En);
     assert!(b.starts_with("* 1 time in the received text, in 1 passage.\n    * [[Hex07]]: 師：貞，**丈**人吉，无咎。\n* Variants recorded by"));
+    // the English note (p_en) on English pages, p when there is none
+    assert!(block(&z(), "匪", Language::En).ends_with("[[Jingdian Shiwen]] (王肅), p.69; quotation, quoted in X"));
   }
 
   #[test]

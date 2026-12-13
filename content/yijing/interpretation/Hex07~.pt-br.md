@@ -8,7 +8,7 @@ title:
 
 Este Hexagrama lhe convida a analisar o que faz uma pessoa ser digna de ser ouvida por muitos.
 
-### 元
+### [[Yuan|元]]
 O que mais ecoa em mim é que o 師 também escuta. No [[Zhouli]], o 大師 não é um general: é o mestre de música, o chefe dos músicos cegos. Diante da tropa, ele "segura os tubos afinados e escuta o som da tropa" (執同律以聽軍聲), e por esse som anuncia se ela vai bem ou mal. No [[Zuozhuan]] (襄公 18, 555 AEC), quando chega a notícia de que o exército de 楚 se aproxima, o mestre de música cego de 晉, 師曠, que leva 師 no próprio nome, canta as árias do norte e do sul e ouve que "o vento do sul não se impõe, tem muitos sons de morte" (南風不競，多死聲): 楚 nada conseguirá. A mesma palavra é a multidão e quem a escuta.
 
 Talvez seja essa uma resposta à pergunta do Cauê, sobre o que faz alguém ser digno de ser ouvido por muitos: ser antes quem ouve muitos. A tropa da [[Hex07L1]] sai 以律, "com o 律": a regra, e também a afinação. Ninguém afina um coro cantando mais alto que ele; afina escutando.
