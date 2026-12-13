@@ -115,7 +115,7 @@ impl<'a> MarkdownMapper<'a>
             }
 
             self.deque.insert(deque_pos, Event::Start(Tag::Heading {
-              level: *level, id: Some(CowStr::from(self.file_contents[start..self.last_range.end].trim())), classes: classes.clone(), attrs: attrs.clone()
+              level: *level, id: Some(CowStr::from(heading_id(self.file_contents[start..self.last_range.end].trim()))), classes: classes.clone(), attrs: attrs.clone()
             }));
           } else {
             self.deque.push_back(event);
@@ -261,7 +261,9 @@ impl<'a> MarkdownMapper<'a>
     {
       // a word with a page (幽人): the longest one that starts here, its characters written one after the other
       // (a line break, a punctuation mark or any other character in between ends the run)
-      if let (true, MarkdownExt::ChineseChar(first)) = (longest > 1, &items[i].0)
+      // inside the text of a [[X|text]] link, a character or a word is not a link of its own (no link inside a link)
+      let inside_link = matches!(self.pothole_close, Some("</a>"));
+      if let (true, MarkdownExt::ChineseChar(first)) = (longest > 1 && !inside_link, &items[i].0)
       {
         let mut run = vec![*first];
         while run.len() < longest && i + run.len() < items.len()
@@ -316,7 +318,10 @@ impl<'a> MarkdownMapper<'a>
                 name = format!("<ruby lang=\"zh-Hant\">{}<rp>{}</rp></ruby>", name, pinyin);
               }
 
-              let content = match (page.is_empty, page.title.get(self.transformer.lang)) {
+              let content = if inside_link {
+                // the link around it gives the tooltip
+                (html! { span.zh-elt.(cls) lang="zh-Hant" { (PreEscaped(name)) { (after) } } }).into_string()
+              } else { match (page.is_empty, page.title.get(self.transformer.lang)) {
                   (false, Some(v)) => {
                     let location = absolute_adress_of_page(page, self.transformer.lang);
                     (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
@@ -326,7 +331,7 @@ impl<'a> MarkdownMapper<'a>
                     (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
                   }
                   _ => name
-                };
+                } };
               self.deque.push_back(Event::InlineHtml(CowStr::Boxed(content.into_boxed_str())))
             }
             _ => {
@@ -890,5 +895,38 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     assert_eq!(tilde_html("a ~b~ c").trim(), "<p>a <sub>b</sub> c</p>");
     assert_eq!(tilde_html("a ~~b~~ c").trim(), "<p>a <del>b</del> c</p>");
     assert_no_error();
+  }
+}
+
+/** the id of a heading: its text, with [[X|text]] written as text and [[X]] as X */
+fn heading_id(s: &str) -> String
+{
+  let mut out = String::new();
+  let mut rest = s;
+  while let Some(a) = rest.find("[[")
+  {
+    out.push_str(&rest[..a]);
+    match rest[a + 2..].find("]]") {
+      Some(b) => {
+        let inner = &rest[a + 2..a + 2 + b];
+        out.push_str(inner.rsplit('|').next().unwrap_or(inner));
+        rest = &rest[a + 2 + b + 2..];
+      }
+      None => { out.push_str(&rest[a..]); rest = ""; }
+    }
+  }
+  out.push_str(rest);
+  out
+}
+
+#[cfg(test)]
+mod heading_id_tests
+{
+  #[test]
+  fn heading_id()
+  {
+    assert_eq!(super::heading_id("[[Yuan|元]]"), "元");
+    assert_eq!(super::heading_id("O [[Hex07]] e mais"), "O Hex07 e mais");
+    assert_eq!(super::heading_id("Cauê"), "Cauê");
   }
 }
