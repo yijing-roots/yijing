@@ -526,6 +526,21 @@ a:has(> ruby:only-child):hover {
   opacity: 1;
 }
 
+/* a word with a page (幽人): one link around its characters; when the word is marked, all its characters are */
+a.zh-word {
+  color: inherit;
+  text-decoration-color: var(--half-color);
+}
+
+a.zh-word:hover {
+  color: var(--link-color);
+  text-decoration-color: currentColor;
+}
+
+.has-zh-selected .zh-word.zh-selected .zh-elt {
+  opacity: 1;
+}
+
 .hidden-text {
   position: absolute;
   color: transparent;
@@ -841,7 +856,7 @@ p.variants-intro small {
   color: var(--color);
 }
 
-.tr-zh a.zh-elt, .tr-zh a:has(> ruby:only-child) {
+.tr-zh a.zh-elt, .tr-zh a.zh-word, .tr-zh a:has(> ruby:only-child) {
   color: inherit;
 }
 
@@ -1501,11 +1516,11 @@ article.hex .sources dd {
 
 article.hex .tr-zh { font-size: 1.05em; }
 
-article.hex .sources dd a.zh-elt, article.hex .tr-zh a.zh-elt, article.hex .sources dt cite a {
+article.hex .sources dd a.zh-elt, article.hex .tr-zh a.zh-elt, article.hex .sources dd a.zh-word, article.hex .tr-zh a.zh-word, article.hex .sources dt cite a {
   text-decoration-color: transparent;
 }
 
-article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, article.hex .sources dt cite a:hover {
+article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, article.hex .sources dd a.zh-word:hover, article.hex .tr-zh a.zh-word:hover, article.hex .sources dt cite a:hover {
   text-decoration-color: currentColor;
 }
 

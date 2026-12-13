@@ -34,3 +34,5 @@ content/chinese/C.{pt-br,en}.md are the source, with marker lines (@FORMS@, @FOR
 
 ## To check: Fuyang 幽 in Hex54L2 (2026-12-12)
 Our `fu` of Hex54L2 has 幽 (…幽人之貞□…). In Hex10L2 the Fuyang print has ⿺辶⿰卣欠 for 幽, and until 2026-12-09 our `fu` there had 幽 by mistake. Check the Fuyang print (and the photo) for Hex54L2: is it 幽, or the same ⿺辶⿰卣欠?
+## Follow-ups (2026-12-13)
+- The `tuanzhuan` key of the line files holds the 小象 (the [[Xiangzhuan]] on the line), not the 彖傳: only the name of the key is off (internal). Rename it (e.g. `xiaoxiang` for lines) if it ever confuses a reader or the site.
