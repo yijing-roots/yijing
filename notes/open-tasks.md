@@ -32,6 +32,7 @@ content/chinese/C.{pt-br,en}.md are the source, with marker lines (@FORMS@, @FOR
 * Done 2026-12-12 (ws/complines): the component lines are the `@COMPONENTS@` marker (computed by the generator; the CJKVI IDS is in git under the GPL, in research/ids/ alone); the variant notes have an optional `p_en` (filled for the 9 notes with Portuguese words; notes/conventions.md).
 * Still Portuguese on the English pages: the `et` (gloss of the edition) and `d` (date) of the variants (e.g. "edição de Xun Shuang (荀)", "séc. I AEC"): an `et_en` / `d_en`, or English glossary/dates tables for insert.py, would fix it.
 
+## To check: Fuyang 幽 in Hex54L2 (2026-12-12)
+Our `fu` of Hex54L2 has 幽 (…幽人之貞□…). In Hex10L2 the Fuyang print has ⿺辶⿰卣欠 for 幽, and until 2026-12-09 our `fu` there had 幽 by mistake. Check the Fuyang print (and the photo) for Hex54L2: is it 幽, or the same ⿺辶⿰卣欠?
 ## Follow-ups (2026-12-13)
-- When PR #3 (Hex10L2~) is merged: on 幽人.pt-br.md / .en.md, turn the plain "Hex10L2~" into [[Hex10L2~]], and the plain names Yu Fan / Wang Bi into [[Yu Fan]] / [[Wang Bi]] (their pages come with PR #3).
 - The `tuanzhuan` key of the line files holds the 小象 (the [[Xiangzhuan]] on the line), not the 彖傳: only the name of the key is off (internal). Rename it (e.g. `xiaoxiang` for lines) if it ever confuses a reader or the site.
