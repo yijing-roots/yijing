@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex07 - O Mestre (o centro da multidão)
+  pt-br: Hex07 - O Líder (o centro da multidão)
   en: Hex07
 seq:
   kingwen: 7
@@ -20,7 +20,7 @@ name:
     pt-br:
       - phrases:
           - o: 師
-            t: O Mestre (o centro da multidão)
+            t: O Líder (o centro da multidão)
 
 zhouyi: # judgement
   sources:
