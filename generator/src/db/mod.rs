@@ -21,6 +21,9 @@ pub struct DB
   pages: HashMap<String, PageOrRef>,
   /** the characters our Chinese font draws (None: assume all) */
   font_chars: Option<HashSet<char>>,
+  /** the words of more than one character that have a page (content/chinese/幽人.md): by their first character,
+   * the words as characters with the key of their page, longest first (see `word_at`) */
+  words: HashMap<char, Vec<(Vec<char>, String)>>,
 }
 
 /** the usage-page suffixes, in the order we look for an image of a character */
@@ -40,6 +43,7 @@ impl DB
       stage: DBStage::PopulatingPages,
       pages: HashMap::new(),
       font_chars: None,
+      words: HashMap::new(),
     }
   }
 
@@ -128,6 +132,37 @@ impl DB
   {
     assert_eq!(self.stage, DBStage::PopulatingPages);
     self.stage = DBStage::PopulatingReferences;
+    self.collect_words();
+  }
+
+  /** the word pages: content/chinese/W.md where W is two or more Chinese characters (not the usage pages, not the
+   * redirects; a page of another folder with a Chinese name, such as studies/元亨利貞, is a study, not a word) */
+  fn collect_words(&mut self)
+  {
+    self.words.clear();
+    for (key, v) in &self.pages
+    {
+      let PageOrRef::Page(p) = v else { continue };
+      if p.redirect.is_some() || p.path.len() != 2 || p.path[0] != "chinese" || *key != p.path[1] { continue; }
+      let cs: Vec<char> = key.chars().collect();
+      if cs.len() < 2 || !cs.iter().all(|c| crate::input::markdown::is_chinese(*c)) { continue; }
+      self.words.entry(cs[0]).or_default().push((cs, key.clone()));
+    }
+    for ws in self.words.values_mut() { ws.sort_by(|a, b| b.0.len().cmp(&a.0.len()).then(a.0.cmp(&b.0))); }
+  }
+
+  /** the longest word with a page that starts the characters `cs`: (its length, its page) */
+  pub fn word_at(&self, cs: &[char]) -> Option<(usize, &BasePage)>
+  {
+    let ws = self.words.get(cs.first()?)?;
+    let (w, key) = ws.iter().find(|(w, _)| cs.starts_with(w))?;
+    match self.pages.get(key) { Some(PageOrRef::Page(p)) => Some((w.len(), p)), _ => None }
+  }
+
+  /** the length of the longest word with a page (0 when there is none) */
+  pub fn longest_word(&self) -> usize
+  {
+    self.words.values().filter_map(|ws| ws.first()).map(|(w, _)| w.len()).max().unwrap_or(0)
   }
 
   pub fn query_path(&self, path: &Path, lang: Language) -> Option<&BasePage>

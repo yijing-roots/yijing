@@ -254,8 +254,37 @@ impl<'a> MarkdownMapper<'a>
       }
     }
 
-    for (ext, range) in MarkdownExtIter::new(text)
+    let items: Vec<(MarkdownExt, Range<usize>)> = MarkdownExtIter::new(text).collect();
+    let longest = self.transformer.db.longest_word();
+    let mut i = 0;
+    while i < items.len()
     {
+      // a word with a page (幽人): the longest one that starts here, its characters written one after the other
+      // (a line break, a punctuation mark or any other character in between ends the run)
+      if let (true, MarkdownExt::ChineseChar(first)) = (longest > 1, &items[i].0)
+      {
+        let mut run = vec![*first];
+        while run.len() < longest && i + run.len() < items.len()
+        {
+          let k = i + run.len();
+          match &items[k].0 {
+            MarkdownExt::ChineseChar(c) if items[k].1.start == items[k - 1].1.end => run.push(*c),
+            _ => break,
+          }
+        }
+        if let Some((n, page)) = self.transformer.db.word_at(&run).filter(|(_, p)| p.title.get(self.transformer.lang).is_some())
+        {
+          advance!(items[i].1.start..items[i + n - 1].1.end);
+          let html = self.word_html(page, &run[..n]);
+          self.deque.push_back(Event::InlineHtml(CowStr::Boxed(html.into_boxed_str())));
+          i += n;
+          continue;
+        }
+      }
+
+      let (ext, range) = &items[i];
+      let (ext, range) = (ext.clone(), range.clone());
+      i += 1;
       advance!(range.clone());
 
       match ext
@@ -367,6 +396,39 @@ impl<'a> MarkdownMapper<'a>
 
     let last_range = text.len()..text.len()+1;
     advance!(last_range);
+  }
+
+  /** a word with a page (content/chinese/幽人.md), as one link with its title as the tooltip and the class
+   * `zhw-N-M…` (the code points), so the hover marks every occurrence of the word; each character inside stays a
+   * `zh-elt utfN` (not a link), so the hover of the character elsewhere marks it here too, and the structuring
+   * words (view/yijing/formula.rs) still see it */
+  fn word_html(&mut self, page: &crate::model::BasePage, word: &[char]) -> String
+  {
+    let db = self.transformer.db;
+    let page = db.follow(page);
+    let mut inner = String::new();
+    for &c in word
+    {
+      self.chinese_chars.insert(c);
+      let glyph = if db.covers(c) { None } else { db.glyph_image(c).map(|(i, _)| i) };
+      match glyph {
+        Some(img) => inner.push_str(&format!("<span lang=\"zh-Hant\" class=\"zh-elt zh-img utf{}\">{}</span>", c as u32, DB::glyph_html(img, Some(&c.to_string())))),
+        None => inner.push_str(&format!("<span lang=\"zh-Hant\" class=\"zh-elt utf{}\">{}</span>", c as u32, c)),
+      }
+    }
+    if let Some(pinyin) = &page.pinyin
+    {
+      inner = format!("<ruby lang=\"zh-Hant\">{}<rp>{}</rp></ruby>", inner, attr(pinyin));
+    }
+    let cls: Vec<String> = word.iter().map(|c| (*c as u32).to_string()).collect();
+    let title = attr(page.title.get(self.transformer.lang).unwrap_or(""));
+    if page.is_empty
+    {
+      format!("<span class=\"zh-word zhw-{}\" lang=\"zh-Hant\" data-tooltip=\"{}\">{}</span>", cls.join("-"), title, inner)
+    } else {
+      format!("<a class=\"zh-word zhw-{}\" href=\"{}\" lang=\"zh-Hant\" data-tooltip=\"{}\">{}</a>", cls.join("-"),
+        attr(&absolute_adress_of_page(page, self.transformer.lang)), title, inner)
+    }
   }
 
   #[must_use]
@@ -752,6 +814,47 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     // a page that shows one character: its class utfN (the 𥝢 of Shanghai is seen as 利 by formula.rs)
     assert_eq!(pothole_html("[[𥝢-sh]]"),
       "<p><a class=\"zh-elt utf153442\" data-tooltip=\"𥝢 for 利\" href=\"/en/chinese/usage/𥝢-sh.html\">𥝢</a></p>");
+    assert_no_error();
+  }
+
+  /** the html of a markdown text, with the pages 幽人 (a word), 幽 and 人 (characters), studies/月幾望 */
+  fn word_html(text: &str) -> String
+  {
+    let mut db = DB::new();
+    for (path, title, pinyin) in [("chinese/幽人", "the hidden one", Some("yōu rén")), ("chinese/幽", "dark", None), ("chinese/人", "person", None),
+      ("chinese/幽人貞", "longer", None), ("studies/月幾望", "study", None)]
+    {
+      let mut page = BasePage::default();
+      page.title = crate::model::MultiLang::Single(title.to_owned());
+      page.pinyin = pinyin.map(|s: &str| s.to_owned());
+      db.add_page(&mut PathBuf::from(path), page, false);
+    }
+    db.on_populated_pages();
+    let mut transformer = Transformer::new(&db, crate::model::Language::En, text, "test".to_owned(), 0);
+    transformer.transform_markdown(&mut Document::new(), &mut std::collections::HashSet::new(), text).trim().to_owned()
+  }
+
+  /** a word with a page is linked whole, the longest first; not across punctuation, spaces or line breaks */
+  #[test]
+  fn words()
+  {
+    let w = "<a class=\"zh-word zhw-24189-20154\" href=\"/en/chinese/幽人.html\" lang=\"zh-Hant\" data-tooltip=\"the hidden one\">\
+<ruby lang=\"zh-Hant\"><span lang=\"zh-Hant\" class=\"zh-elt utf24189\">幽</span><span lang=\"zh-Hant\" class=\"zh-elt utf20154\">人</span><rp>yōu rén</rp></ruby></a>";
+    let you = "<a class=\"zh-elt utf24189\" href=\"/en/chinese/幽.html\" lang=\"zh-Hant\" data-tooltip=\"dark\">幽</a>";
+    let ren = "<a class=\"zh-elt utf20154\" href=\"/en/chinese/人.html\" lang=\"zh-Hant\" data-tooltip=\"person\">人</a>";
+    let ji = "<span lang=\"zh-Hant\" class=\"zh-elt utf21513\">吉</span>";
+    assert_eq!(word_html("幽人吉"), format!("<p>{}{}</p>", w, ji));
+    // longest first: 幽人貞 wins over 幽人
+    assert!(word_html("幽人貞").contains("data-tooltip=\"longer\""));
+    assert_eq!(word_html("幽，人"), format!("<p>{}，{}</p>", you, ren));
+    assert_eq!(word_html("幽 人"), format!("<p>{} {}</p>", you, ren));
+    assert_eq!(word_html("幽\n人"), format!("<p>{}\n{}</p>", you, ren));
+    assert_eq!(word_html("人幽人幽"), format!("<p>{}{}{}</p>", ren, w, you));
+    // inside emphasis, and in a wikilink to the word
+    assert_eq!(word_html("**幽人**"), format!("<p><strong>{}</strong></p>", w));
+    assert!(word_html("[[幽人]]").contains("href=\"/en/chinese/%E5%B9%BD%E4%BA%BA.html\""));
+    // a page with a Chinese name outside content/chinese is not a word
+    assert!(!word_html("月幾望").contains("zh-word"));
     assert_no_error();
   }
 

@@ -156,7 +156,8 @@ function handleTooltip(ev)
 
 function handleZhHover(ev)
 {
-  const el = ev.target.closest('.zh-elt');
+  // a word with a page (幽人) is one element: its characters inside are marked with it
+  const el = ev.target.closest('.zh-word') || ev.target.closest('.zh-elt');
   if (!el)
   {
     document.body.classList.remove("has-zh-selected");
@@ -168,8 +169,8 @@ function handleZhHover(ev)
     return;
   };
 
-  // find the u-class for this unicode character
-  const uClass = [...el.classList].find(cls => cls.startsWith('utf'));
+  // find the u-class for this unicode character (utfN), or for this word (zhw-N-M)
+  const uClass = [...el.classList].find(cls => cls.startsWith('utf') || cls.startsWith('zhw-'));
   if (!uClass)
   {
     if (ev.type === 'touchend') handleTooltip(ev);
