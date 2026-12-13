@@ -1,0 +1,8 @@
+---
+title: Wang Guiyuan (1999), the system of character forms of the Mawangdui silk manuscripts
+---
+王貴元 著 (1999-08). 《馬王堆帛書漢字構形系統研究》. 南寧: 廣西教育出版社 (漢字研究新視野叢書). ISBN 7-5435-2750-2. 574 pages (the PDF we have: book page = PDF page − 34).
+
+A study of the forms of the characters (the 隸 script of the beginning of the Han) in four Mawangdui silk texts: the [[Laozi]] A with the texts copied after it (五行, 九主, 明君, 德聖), the 春秋事語, the 戰國縱橫家書 and the [[Laozi]] B with the texts copied before it (經法, 十六經, 稱, 道原). **The Zhouyi is not among them.** About 40 thousand characters, 1779 different characters, 4344 forms. The book shows how the parts of the characters are written in these texts, which are exchanged and which are confused (ch. 3 and 5), and explains some difficult forms (ch. 6).
+
+The most useful part for us is table 1 (附表一, 馬王堆帛書字形表, pp.108-298): for each character, in the order of the [[Shuowen Jiezi]], the forms taken from the photos (《馬王堆漢墓帛書》 壹 and 叁), in four bands, one per text, from top to bottom: [[Laozi]] A and the texts copied after it; 春秋事語; 戰國縱橫家書; [[Laozi]] B and the texts copied before it. Under each form, the line number (行) in the photos; in the [[Laozi]] B, 上 or 下 is the upper or the lower half of the line. Only clear forms are included. There follow notes on the unusual forms (pp.299-311), the table of variant forms (附表二, p.312), the parts compared with the writing before Qin (附表三, p.318), the parts and their functions (附表四, p.339; 附表五, p.469) and each character with its analysis (附表六, p.492). According to the book itself (p.41), the [[Laozi]] A and the 春秋事語 were copied by the same scribe.
