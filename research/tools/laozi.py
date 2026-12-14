@@ -9,7 +9,7 @@ usage:
                                 --from DIR: read the pages already downloaded in DIR (wb.txt = the raw wikitext of
                                 "道德經 (王弼本)", jia.html / yi.html = the rendered html of "老子 (帛書甲本)" / "(帛書乙本)").
   laozi.py page                 write content/studies/Daodejing.pt-br.md and Daodejing.en.md from research/texts/道德經
-                                (the 81 chapters, a heading per chapter: [[Daodejing#42]] links to chapter 42).
+                                (the index) and content/studies/Daodejing/Daodejing N.md (one page per chapter: [[Daodejing 42]]).
   laozi.py grep CHARS           every chapter (received text) with any of CHARS, the characters marked with ** **.
 """
 import sys, os, re, time, html, urllib.parse, urllib.request
@@ -98,30 +98,48 @@ INTRO = {
     'pt-br': ('Daodejing (老子): o texto recebido, 81 capítulos',
               'O texto recebido do [[Laozi]] (老子, também chamado 道德經), na edição de 王弼 (século III EC), '
               'sem as notas dele, tirado da edição do Wikisource. Não traduzimos os capítulos. '
-              'Cada capítulo tem o seu número como título, para ser citado assim: [[Daodejing#42]].\n\n'
+              'Cada capítulo tem a sua página, para ser lido e citado assim: [[Daodejing 42]].\n\n'
               'Os caracteres que têm página no site estão ligados a ela. O que o Laozi tem em comum com o Yi '
               'está em [[Laozi and the Yi]].\n\n'
               'Capítulos 1-37: 道經 (o livro do caminho); 38-81: 德經 (o livro da virtude). '
-              'Nas duas cópias em seda de Mawangdui, o 德經 vem primeiro.'),
+              'Nas duas cópias em seda de Mawangdui, o 德經 vem primeiro.',
+              'Daodejing, cap. %d'),
     'en': ('Daodejing (老子): the received text, 81 chapters',
            'The received text of the [[Laozi]] (老子, also called 道德經), in the edition of 王弼 (3rd c. CE), '
            'without his notes, from the Wikisource edition. We do not translate the chapters. '
-           'Each chapter has its number as its heading, so that it can be cited like this: [[Daodejing#42]].\n\n'
+           'Each chapter has its own page, to be read and cited like this: [[Daodejing 42]].\n\n'
            'The characters that have a page on the site are linked to it. What the Laozi shares with the Yi '
            'is in [[Laozi and the Yi]].\n\n'
            'Chapters 1-37: 道經 (the book of the way); 38-81: 德經 (the book of virtue). '
-           'In the two silk copies from Mawangdui, the 德經 comes first.'),
+           'In the two silk copies from Mawangdui, the 德經 comes first.',
+           'Daodejing, ch. %d'),
 }
 
 
+def first_clause(t):
+    return re.split('[，。；：？！]', t)[0]
+
+
 def page():
+    """The index (one line per chapter, in each language) and one page per chapter (a stub with the
+    titles and the Chinese text, which is the same in every language; a page for the whole text was too
+    slow to open: Cauê, 2026-12-14)."""
     ch = chapters()
-    for lang, (title, intro) in INTRO.items():
+    for lang, (title, intro, _) in INTRO.items():
         out = ['---', 'title: "%s"' % title, '---', intro, '']
         for n in range(1, 82):
-            out += ['## %d' % n, ch[n], '']
-        with open('%s.%s.md' % (PAGE, lang), 'w', encoding='utf8') as f: f.write('\n'.join(out))
-    print('wrote', PAGE + '.{pt-br,en}.md')
+            out.append('* [[Daodejing %d|%d]]: %s…' % (n, n, first_clause(ch[n])))
+        with open('%s.%s.md' % (PAGE, lang), 'w', encoding='utf8') as f: f.write('\n'.join(out) + '\n')
+    os.makedirs(PAGE, exist_ok=True)
+    for n in range(1, 82):
+        nav = ' · '.join(x for x in (
+            '[[Daodejing %d|← %d]]' % (n - 1, n - 1) if n > 1 else '',
+            '[[Daodejing]]',
+            '[[Daodejing %d|%d →]]' % (n + 1, n + 1) if n < 81 else '') if x)
+        out = ['---', 'title:', '  pt-br: "%s"' % (INTRO['pt-br'][2] % n), '  en: "%s"' % (INTRO['en'][2] % n),
+               '---', ch[n], '', nav, '']
+        with open(os.path.join(PAGE, 'Daodejing %d.md' % n), 'w', encoding='utf8') as f: f.write('\n'.join(out))
+    print('wrote', PAGE + '.{pt-br,en}.md and', PAGE + '/Daodejing N.md (81)')
 
 
 def grep(chars):

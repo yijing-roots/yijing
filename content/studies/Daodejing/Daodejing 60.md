@@ -1,0 +1,8 @@
+---
+title:
+  pt-br: "Daodejing, cap. 60"
+  en: "Daodejing, ch. 60"
+---
+治大國，若烹小鮮。以道莅天下，其鬼不神；非其鬼不神，其神不傷人；非其神不傷人，聖人亦不傷人。夫兩不相傷，故德交歸焉。
+
+[[Daodejing 59|← 59]] · [[Daodejing]] · [[Daodejing 61|61 →]]

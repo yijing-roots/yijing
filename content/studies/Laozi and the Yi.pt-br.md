@@ -6,7 +6,7 @@ O [[Laozi]] e o Zhouyi falam de muitas coisas parecidas: o vazio e o cheio, o re
 ## Fatos
 
 ### Os livros e os manuscritos
-* **O texto recebido** é o da edição de [[Wang Bi]] (século III EC), que também comentou o Yi. As citações abaixo vêm dela (a edição do Wikisource), com o número do capítulo: [[Daodejing#42|cap. 42]].
+* **O texto recebido** é o da edição de [[Wang Bi]] (século III EC), que também comentou o Yi. As citações abaixo vêm dela (a edição do Wikisource), com o número do capítulo: [[Daodejing 42|cap. 42]].
 * **Guodian** (túmulo de Chu fechado por volta de 300 AEC, ver [[Guodian]]): três grupos de tiras de bambu com partes do Laozi, 甲 (39 tiras), 乙 (18) e 丙 (14), ao todo cerca de dois quintos do texto recebido, numa ordem diferente. Os capítulos 4, 6 e 42 **não** estão lá; os capítulos 15, 16, 32, 37, 40, 48 e 66 estão (conferido na lista dos editores, [[Guodian]] p.111, e no texto, pp.111-112).
 * **Mawangdui**: no túmulo 3 (fechado em 168 AEC), além do Zhouyi em seda e dos seus comentários ([[Mawangdui Yizhuan]]), havia duas cópias do Laozi em seda, chamadas 甲 ("A") e 乙 ("B"). Nas duas, o 德經 (caps. 38-81) vem antes do 道經 (caps. 1-37). Lemos essas cópias na transcrição do Wikisource (que diz que vêm do túmulo 3); não conferimos nas fotos nem num livro.
 * **Os comentários antigos do Yi leem o Laozi.** O [[Xici]] cita [[Hex41L3]] e diz 言致一也, "fala de chegar ao um". No [[Zhouyi Zhengyi]], 孔穎達 explica o 易有太極，是生兩儀 do [[Xici]] com o capítulo 42: o 太極 "é o 道生一 do Laozi", e o 生兩儀 "é o 一生二". O [[Zhouyi Jijie]] também cita 道生一，一生二，二生三.
@@ -25,36 +25,36 @@ Quantas vezes as palavras próprias do oráculo aparecem no Laozi recebido (e no
 | 咎 | 2 | 9, 46 | 100 |
 | 悔, 吝, 孚, 厲 | 0 | | 34, 20, 42, 27 |
 
-* O Laozi quase não usa a língua do oráculo. 利 está lá no sentido comum de "proveito". O único 貞 é [[Daodejing#39|cap. 39]]: 侯王得一以為天下貞. Em Guodian há mais um: no cap. 37, onde o recebido tem 吾將鎮之以無名之樸, as tiras escrevem 貞 e os editores leem 鎮 "assentar, conter" ([[Guodian]] p.112).
-* 吉 e 凶 aparecem juntos uma vez, [[Daodejing#31|cap. 31]]: 吉事尚左，凶事尚右, "nos assuntos de bom augúrio, honra-se a esquerda; nos de mau augúrio, a direita". 咎: 自遺其咎 (cap. 9), 咎莫大於欲得 (cap. 46).
+* O Laozi quase não usa a língua do oráculo. 利 está lá no sentido comum de "proveito". O único 貞 é [[Daodejing 39|cap. 39]]: 侯王得一以為天下貞. Em Guodian há mais um: no cap. 37, onde o recebido tem 吾將鎮之以無名之樸, as tiras escrevem 貞 e os editores leem 鎮 "assentar, conter" ([[Guodian]] p.112).
+* 吉 e 凶 aparecem juntos uma vez, [[Daodejing 31|cap. 31]]: 吉事尚左，凶事尚右, "nos assuntos de bom augúrio, honra-se a esquerda; nos de mau augúrio, a direita". 咎: 自遺其咎 (cap. 9), 咎莫大於欲得 (cap. 46).
 * **Nomes de hexagramas** que aparecem como palavras no Laozi: 師 (caps. 27, 30), 比 (55), 泰 (29), 豫 (15), 隨 (2, 14, 29), 觀 (1, 16, 26, 54), 復 (15 vezes), 離 (10, 26, 28), 解 (4, 27, 56), 損 (42, 48, 77), 益 (42, 43, 48, 55), 豐 (54), 兌 (52, 56), 渙 (15). Não aparecem: 乾, 坤, 屯, 蒙, 需, 訟, 履, 否, 謙, 蠱, 臨, 賁, 剝, 頤, 坎, 咸, 恆, 遯, 晉, 睽, 蹇, 夬, 姤, 萃, 升, 困, 井, 革, 鼎, 震, 艮, 漸, 旅, 巽, 節.
 
 ### Passagens que se respondem
-* **Um, dois, três; perder e ganhar.** [[Daodejing#42|Cap. 42]]: 道生一，一生二，二生三，三生萬物。萬物負陰而抱陽，沖氣以為和。……故物或損之而益，或益之而損。
+* **Um, dois, três; perder e ganhar.** [[Daodejing 42|Cap. 42]]: 道生一，一生二，二生三，三生萬物。萬物負陰而抱陽，沖氣以為和。……故物或損之而益，或益之而損。
     * [[Hex41L3]]: 三人行，則損一人；一人行，則得其友。 (três, um, perder; o [[Xici]]: 言致一也)
     * [[Hex41L5]] e [[Hex42L2]]: 或益之，十朋之龜弗克違. [[Hex42L6]]: 莫益之，或擊之. O 或益之 do Laozi é, palavra por palavra, o 或益之 destas linhas.
     * [[Hex40L3]]: 負且乘，致寇至 (負, "carregar nas costas").
     * [[Hex61L2]]: 鳴鶴在陰，其子和之, o único 陰 do Zhouyi recebido, e na mesma linha o 和 do Laozi. O Zhouyi recebido não tem 陽.
     * O [[Huainanzi]] (精神訓) cita o capítulo como 萬物**背**陰而抱陽: "as costas" (背) em vez de "carregar nas costas" (負). 背 está em [[Hex52]]: 艮其背.
-    * O Laozi volta a 損 e 益 no [[Daodejing#48|cap. 48]]: 為學日益，為道日損。損之又損，以至於無為. São os hexagramas 41 e 42, um seguido do outro.
-* **O vazio que não enche.** [[Daodejing#4|Cap. 4]]: 道沖而用之或不盈. [[Daodejing#45|Cap. 45]]: 大盈若沖，其用不窮. [[Daodejing#15|Cap. 15]]: 保此道者不欲盈.
+    * O Laozi volta a 損 e 益 no [[Daodejing 48|cap. 48]]: 為學日益，為道日損。損之又損，以至於無為. São os hexagramas 41 e 42, um seguido do outro.
+* **O vazio que não enche.** [[Daodejing 4|Cap. 4]]: 道沖而用之或不盈. [[Daodejing 45|Cap. 45]]: 大盈若沖，其用不窮. [[Daodejing 15|Cap. 15]]: 保此道者不欲盈.
     * [[Hex29L5]]: 坎不盈，祗既平，无咎, "a cova (de água) não se enche".
     * [[Hex08L1]]: 有孚盈缶.
-* **O retorno.** [[Daodejing#16|Cap. 16]]: 萬物並作，吾以觀復。夫物芸芸，各復歸其根。歸根曰靜，是謂復命. [[Daodejing#40|Cap. 40]]: 反者道之動.
+* **O retorno.** [[Daodejing 16|Cap. 16]]: 萬物並作，吾以觀復。夫物芸芸，各復歸其根。歸根曰靜，是謂復命. [[Daodejing 40|Cap. 40]]: 反者道之動.
     * [[Hex24]]: 反復其道，七日來復. As linhas do hexagrama são todas modos de voltar: 不遠復 (L1), 休復 (L2), 頻復 (L3), 中行獨復 (L4), 敦復 (L5), 迷復 (L6).
     * No mesmo cap. 16, 觀 e 復 juntos: 觀 é o hexagrama 20.
     * Em Guodian, o cap. 16 é outro: 至虛，亙也；獸（守）中，篤也。萬物方作，居以須復也。天道員員，各復其根 ([[Guodian]] p.112, a transcrição dos editores; não vimos a foto). Onde o recebido diz 守靜 "guardar a quietude", Guodian diz **守中**, "guardar o centro"; onde diz 吾以觀復 "eu observo o retorno", Guodian diz 居以須復, "ficar, para esperar o retorno" (須 "esperar", como no [[Shijing]] 卬須我友, "eu espero o meu amigo"). A cópia B de Mawangdui já tem 守靜 e 觀.
     * *(interpretação nossa)* Guardar o centro e esperar o retorno: 中 e 復, as duas palavras do nome que o Zhouyi de Mawangdui dá ao [[Hex61]], **中復** (o 中孚 recebido). E esperar com confiança é o [[Hex05]], 需, cujo julgamento é 有孚 (em Mawangdui, 有復). Talvez a verdade no centro (中孚) e o retorno ao centro (中復) sejam o mesmo movimento visto de dois lados.
-* **Atravessar o rio no inverno.** [[Daodejing#15|Cap. 15]]: 豫焉若冬涉川，猶兮若畏四鄰，儼兮其若容，渙兮若冰之將釋.
+* **Atravessar o rio no inverno.** [[Daodejing 15|Cap. 15]]: 豫焉若冬涉川，猶兮若畏四鄰，儼兮其若容，渙兮若冰之將釋.
     * Dois nomes de hexagrama, 豫 ([[Hex16]]) e 渙 ([[Hex59]]), e o 涉川 da fórmula do Zhouyi 利涉大川 (12 vezes, por exemplo no julgamento de [[Hex59]]: 王假有廟，利涉大川). O frio do gelo: [[Hex02L1]] 履霜，堅冰至.
-* **Olhar.** [[Daodejing#54|Cap. 54]]: 以身觀身，以家觀家，以鄉觀鄉，以國觀國，以天下觀天下.
+* **Olhar.** [[Daodejing 54|Cap. 54]]: 以身觀身，以家觀家，以鄉觀鄉，以國觀國，以天下觀天下.
     * [[Hex20]]: 觀我生 (L3, L5), 觀其生 (L6), 觀國之光 (L4). Nos dois, o olhar vai do próprio corpo ao reino.
-* **O vale, a fêmea escura, a mãe.** [[Daodejing#6|Cap. 6]]: 谷神不死，是謂玄牝。玄牝之門，是謂天地根.
+* **O vale, a fêmea escura, a mãe.** [[Daodejing 6|Cap. 6]]: 谷神不死，是謂玄牝。玄牝之門，是謂天地根.
     * 牝: [[Hex02]] 利牝馬之貞; [[Hex30]] 畜牝牛，吉. No Laozi, também caps. 55 (牝牡之合) e 61 (牝常以靜勝牡).
     * 玄: [[Hex02L6]] 其血玄黃, o único 玄 do Zhouyi, também em 坤.
     * 谷: [[Hex47L1]] 入于幽谷; [[Hex48L2]] 井谷射鮒. No Laozi, o vale está em sete capítulos (6, 15, 28, 32, 39, 41, 66).
-    * 母: [[Daodejing#52|cap. 52]] 既得其母，以知其子; [[Hex35L2]] 受茲介福，于其王母.
-* **O exército.** [[Daodejing#30|Cap. 30]]: 師之所處，荊棘生焉。大軍之後，必有凶年. [[Hex24L6]]: 用行師，終有大敗……至于十年，不克征.
+    * 母: [[Daodejing 52|cap. 52]] 既得其母，以知其子; [[Hex35L2]] 受茲介福，于其王母.
+* **O exército.** [[Daodejing 30|Cap. 30]]: 師之所處，荊棘生焉。大軍之後，必有凶年. [[Hex24L6]]: 用行師，終有大敗……至于十年，不克征.
 
 ### Caracteres parecidos, mas não iguais
 Aqui está o que mais nos interessa: lugares em que os dois textos não usam a mesma palavra, mas caracteres que se parecem, que partilham uma parte, ou que os manuscritos trocam.
@@ -68,7 +68,7 @@ Aqui está o que mais nos interessa: lugares em que os dois textos não usam a m
 * **抱 e 包.** O Laozi "abraça": 抱陽 (cap. 42), 抱一 (caps. 10, 22). 抱 é 扌 "mão" + 包 "envolver". O Zhouyi tem 包 em sete linhas: 包蒙 ([[Hex04L2]]), 包荒 ([[Hex11L2]]), 包有魚 e 包无魚 ([[Hex44L2]], [[Hex44L4]]), 以杞包瓜 ([[Hex44L5]]).
 * **牝 e 牛.** 牝 "fêmea" é 牛 "boi" + 匕. O Laozi tem 牝 em três capítulos; o Zhouyi, em 坤 (牝馬) e 離 (牝牛).
 * **損, 云, 員.** No cap. 48, a cópia B de Mawangdui escreve 聞道者日**云**﹦ onde o recebido tem 為道日損，損之: 云 por 損. No [[Guicang]] reconstituído por 馬國翰, o nome do hexagrama 41 (損) é **員**. E em Guodian, onde o recebido tem 夫物**芸芸** (cap. 16), as tiras dizem 天道**員員** ([[Guodian]] p.112). 云, 員, 芸 e 損 soam perto (de memória, a conferir).
-* **逝 e 筮.** No [[Daodejing#25|cap. 25]], o recebido diz do caminho: 大曰逝，逝曰遠，遠曰反, "o grande se chama ir-se, ir-se se chama afastar-se, afastar-se se chama voltar". As duas cópias de Mawangdui escrevem **筮** no lugar de 逝: 大曰筮，筮曰遠，遠曰反. 筮 é a palavra do Yi para consultar com as varetas de milefólio: 初筮告 ([[Hex04]]), 原筮 ([[Hex08]]). Na cópia B, a forma está na tabela do [[Wang Guiyuan 1999]] (p.166, linha 240上 na numeração do livro, que é a linha 66上 da transcrição); na cópia A, só na transcrição. Os dois caracteres soam perto, e é comum ler o 筮 da seda como 逝 (de memória, a conferir).
+* **逝 e 筮.** No [[Daodejing 25|cap. 25]], o recebido diz do caminho: 大曰逝，逝曰遠，遠曰反, "o grande se chama ir-se, ir-se se chama afastar-se, afastar-se se chama voltar". As duas cópias de Mawangdui escrevem **筮** no lugar de 逝: 大曰筮，筮曰遠，遠曰反. 筮 é a palavra do Yi para consultar com as varetas de milefólio: 初筮告 ([[Hex04]]), 原筮 ([[Hex08]]). Na cópia B, a forma está na tabela do [[Wang Guiyuan 1999]] (p.166, linha 240上 na numeração do livro, que é a linha 66上 da transcrição); na cópia A, só na transcrição. Os dois caracteres soam perto, e é comum ler o 筮 da seda como 逝 (de memória, a conferir).
 
 ## Ecos que vemos *(interpretação nossa)*
 * **O capítulo 42 parece uma leitura do hexagrama 41.** Os dois falam de um, dois e três, e os dois terminam em perder e ganhar: 三人行，則損一人；一人行，則得其友 no Yi, 一生二，二生三……或損之而益，或益之而損 no Laozi. O Laozi usa até a expressão das linhas, 或益之. O [[Xici]] já lia [[Hex41L3]] como "chegar ao um" (致一), e 孔穎達 leu o 太極 do [[Xici]] com o 道生一 do Laozi. Não sabemos quem escreveu primeiro (o Laozi ou o [[Xici]]); sabemos que, no tempo dos Han, as duas leituras já andavam juntas. *(interpretação nossa)*

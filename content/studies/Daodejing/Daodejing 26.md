@@ -1,0 +1,8 @@
+---
+title:
+  pt-br: "Daodejing, cap. 26"
+  en: "Daodejing, ch. 26"
+---
+重為輕根，靜為躁君。是以聖人終日行不離輜重。雖有榮觀，燕處超然。奈何萬乘之主，而以身輕天下？輕則失本，躁則失君。
+
+[[Daodejing 25|← 25]] · [[Daodejing]] · [[Daodejing 27|27 →]]
