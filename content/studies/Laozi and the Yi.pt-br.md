@@ -81,4 +81,4 @@ Aqui está o que mais nos interessa: lugares em que os dois textos não usam a m
 
 ## O que conferimos e o que não
 * Conferidos: os textos recebidos (o Laozi na edição do Wikisource, o Zhouyi nas nossas páginas), as contagens, a citação do [[Huainanzi]], as do [[Zhouyi Zhengyi]], do [[Zhouyi Jijie]] e do [[Shuowen Jiezi]] (nas edições do Wikisource); Guodian no livro ([[Guodian]], a lista dos capítulos e as pp.111-112, na transcrição dos editores, não nas fotos).
-* Não conferidos: as cópias de Mawangdui (só a transcrição do Wikisource, nem fotos nem livro; a exceção é o 恆 da cópia A, visto na tabela do [[Wang Guiyuan 1999]]); a troca de 恆 por 常 por causa do nome do imperador; a proximidade dos sons (豫/夜/與/餘, 損/云/員/芸).
+* Não conferidos: as cópias de Mawangdui (só a transcrição do Wikisource, nem fotos nem livro; as exceções são o 恆 da cópia A e o 沖 e o 筮 da cópia B, vistos na tabela do [[Wang Guiyuan 1999]]); a leitura comum do 筮 como 逝; a troca de 恆 por 常 por causa do nome do imperador; a proximidade dos sons (豫/夜/與/餘, 損/云/員/芸).
