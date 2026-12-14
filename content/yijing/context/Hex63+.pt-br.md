@@ -11,3 +11,6 @@ title: Hex63 - contexto
 * **鄭玄** (via [[Jingdian Shiwen]]): 旣濟〈節計反下卦同鄭云旣已也盡也濟度也坎宫三世卦〉 — "já, inteiramente; atravessar (o rio)".
 * [[Jingdian Shiwen]]: 亨小〈絶句以小連利貞者非〉 — a frase se corta em 亨小; quem junta 小 a 利貞 erra.
 * **虞翻** (via [[Zhouyi Jijie]], 卷12): 六爻得位，各正性命……初，始也。……二上之五，終止於泰，則反成否。子弒其父，臣弒其君 — "as seis linhas no lugar": cada uma acerta a sua natureza; 初 é "o começo"; mas, completo o 泰, vira 否: "o filho mata o pai, o ministro mata o soberano": daí o 終亂.
+
+## Nome
+Veja [[Hex63 and Hex64 names]].

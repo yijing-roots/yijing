@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex63
+  pt-br: Hex63 - Após a Travessia
   en: Hex63
 seq:
   kingwen: 63
@@ -15,6 +15,11 @@ name:
     sh: …
     xp: 既濟
     mw-zh: "既齎"
+  translations:
+    pt-br:
+      - phrases:
+          - o: 既濟
+            t: Após a Travessia
 
 zhouyi: # judgement
   sources:
@@ -24,6 +29,17 @@ zhouyi: # judgement
     sh: …
     xp: ䷾既濟亨小利貞初吉終亂
     dh: ䷾既濟亨小利貞初吉亂
+  translations:
+    pt-br:
+      - phrases:
+          - o: 既濟：亨
+            t: "Após a Travessia: [[亨|entrega (ato de fé)]]"
+          - o: 小利貞
+            t: "pequena [[利|colheita]] e [[貞|pôr em prática]]"
+          - o: 初吉
+            t: começar `[um novo ciclo]` é auspicioso
+          - o: 終亂
+            t: no fim, desembaraçar a corda no carretel `[finalizar traz desordem]`
   source_notes:
     dh: P.3872 B
 tuanzhuan: # commentary
