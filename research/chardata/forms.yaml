@@ -1967,3 +1967,21 @@
 窈: {}
 枉: {zt: {hanjian: [['156_0_0', '張家山, túmulo de c. 186 AEC']]}}
 豈: {zt: {qinjian: [['140_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+驟: {zt: {chuanchao: [['968_5_0', '古文四聲韻, dinastia Song']]}}
+跨: {zt: {chuanchao: [['192_7_1', '古文四聲韻, dinastia Song']]}}
+寂: {}
+周: {jiaguwen: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11], zt: {jiaguwen: [['78_1_1', 'Zhou do Oeste, c. 1046-771 AEC']], jinwen: [['123_1_2', 'Zhou do Oeste inicial, c. 1046-950 AEC']], chujian: [['116_10_0', '郭店, túmulo de c. 300 AEC']], qinjian: [['32_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+輜: {}
+轍: {}
+瑕: {zt: {hanjian: [['7_3_0', '張家山, túmulo de c. 186 AEC']]}}
+籌: {zt: {chuanchao: [['455_1_0', '古文四聲韻, dinastia Song']]}}
+楗: {}
+雄: {zt: {qinjian: [['106_3_0', '睡虎地, túmulo de c. 217 AEC']]}}
+吹: {zt: {jiaguwen: [['73_7_2', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']], jinwen: [['1243_1_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']], hanjian: [['243_6_0', '張家山, túmulo de c. 186 AEC']]}}
+奢: {zt: {jinwen: [['1463_2_0', 'Zhou do Oeste inicial, c. 1046-950 AEC']]}}
+還: {zt: {jiaguwen: [['115_1_0', 'Zhou do Oeste, c. 1046-771 AEC']], jinwen: [['183_2_0', 'Zhou do Oeste médio, c. 950-850 AEC']], chujian: [['159_2_0', '郭店, túmulo de c. 300 AEC, forma de 𨘣']], qinjian: [['42_2_0', '睡虎地, túmulo de c. 217 AEC']]}}
+佳: {zt: {chuanchao: [['775_2_0', '集篆古文韻海, dinastia Song']]}}
+悲: {zt: {chujian: [['920_10_0', '上博, c. 300 AEC']], qinjian: [['313_0_0', '睡虎地, túmulo de c. 217 AEC']]}}
+露: {zt: {qinjian: [['328_1_0', '關沮, c. 209 AEC']]}}
+氾: {zt: {qinjian: [['319_1_0', '睡虎地, túmulo de c. 217 AEC']]}}
+鎮: {}
