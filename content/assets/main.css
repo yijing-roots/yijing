@@ -1495,6 +1495,18 @@ p.tr-by {
   .sources dt .src-note .sep { display: none; }
 }
 
+/* an alias with a hyphen (mw-a, mw-zh) never breaks */
+.sources dt cite { white-space: nowrap; }
+
+/* the chapters of the Laozi have longer notes (the columns of the silk, its order): under the alias, in a
+ * narrow column, so the texts keep their width */
+article.laozi .sources dl { grid-template-columns: fit-content(11rem) minmax(0, 1fr); }
+article.laozi .sources dt .src-note { display: block; white-space: normal; font-size: 0.9em; }
+article.laozi .sources dt .src-note .sep { display: none; }
+@media (max-width: 699px) {
+  article.laozi .sources dl { grid-template-columns: fit-content(6.5rem) minmax(0, 1fr); }
+}
+
 .sources dt .src-note a {
   color: inherit;
   text-decoration-color: var(--half-color);
@@ -1512,18 +1524,21 @@ article.hex h2 {
   color: var(--muted);
 }
 
-article.hex .sources dd {
+/* the chapters of the Laozi show their sources the same way (2026-12-14) */
+article.hex .sources dd, article.laozi .sources dd {
   font-size: 1.2em;
   letter-spacing: 0.04em;
 }
 
-article.hex .tr-zh { font-size: 1.05em; }
+article.hex .tr-zh, article.laozi .tr-zh { font-size: 1.05em; }
 
-article.hex .sources dd a.zh-elt, article.hex .tr-zh a.zh-elt, article.hex .sources dd a.zh-word, article.hex .tr-zh a.zh-word, article.hex .sources dt cite a {
+article.hex .sources dd a.zh-elt, article.hex .tr-zh a.zh-elt, article.hex .sources dd a.zh-word, article.hex .tr-zh a.zh-word, article.hex .sources dt cite a,
+article.laozi .sources dd a.zh-elt, article.laozi .tr-zh a.zh-elt, article.laozi .sources dd a.zh-word, article.laozi .tr-zh a.zh-word, article.laozi .sources dt cite a {
   text-decoration-color: transparent;
 }
 
-article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, article.hex .sources dd a.zh-word:hover, article.hex .tr-zh a.zh-word:hover, article.hex .sources dt cite a:hover {
+article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, article.hex .sources dd a.zh-word:hover, article.hex .tr-zh a.zh-word:hover, article.hex .sources dt cite a:hover,
+article.laozi .sources dd a.zh-elt:hover, article.laozi .tr-zh a.zh-elt:hover, article.laozi .sources dd a.zh-word:hover, article.laozi .tr-zh a.zh-word:hover, article.laozi .sources dt cite a:hover {
   text-decoration-color: currentColor;
 }
 

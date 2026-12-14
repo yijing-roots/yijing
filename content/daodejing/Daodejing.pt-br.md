@@ -1,7 +1,7 @@
 ---
 title: "Daodejing (老子): o texto recebido, 81 capítulos"
 ---
-O texto recebido do [[Laozi]] (老子, também chamado 道德經), na edição de 王弼 (século III EC), sem as notas dele, tirado da edição do Wikisource. Não traduzimos os capítulos. Cada capítulo tem a sua página, para ser lido e citado assim: [[Daodejing 42]].
+O texto recebido do [[Laozi]] (老子, também chamado 道德經), na edição de 王弼 (século III EC), sem as notas dele, tirado da edição do Wikisource. Não traduzimos os capítulos. Cada capítulo tem a sua página, para ser lido e citado assim: [[Daodejing 42]]; ela mostra também as duas cópias em seda de Mawangdui ([[Mawangdui Laozi]]), lado a lado com o texto recebido.
 
 Os caracteres que têm página no site estão ligados a ela. O que o Laozi tem em comum com o Yi está em [[Laozi and the Yi]].
 

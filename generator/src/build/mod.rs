@@ -20,6 +20,7 @@ use crate::ctx::Ctx;
 use crate::db::DB;
 use crate::input::markdown::{Document, Transformer};
 use crate::model::yijing::hex::HexPage;
+use crate::model::laozi::LaoziPage;
 use crate::model::{BasePage, ChinesePage, Language};
 use crate::utils::relative_adress_of_page;
 use crate::view::chinese;
@@ -130,6 +131,20 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
   let mut transformer = Transformer::new(db, lang, &raw, shown(&path), offset);
   let html_body = transformer.transform_markdown(&mut Document::new(), &mut ctx.all_chars, &parsed.content);
 
+  // a chapter of the Laozi (content/daodejing/Daodejing NN.md): the text of each source, like a hexagram page
+  // (the texts are in the stub NN.md: a NN.pt-br.md with its own words and title takes them from there)
+  let laozi_json = || -> anyhow::Result<serde_json::Value> {
+    if json().get("text").is_some() || path == entry { return Ok(json()); }
+    Ok(matter.parse(&fs::read_to_string(entry)?).data.map(|d| d.into()).unwrap_or_default())
+  };
+  if is_laozi_chapter(entry) && laozi_json()?.get("text").is_some()
+  {
+    let Some(meta) = front_matter::<LaoziPage>(entry, laozi_json()?) else { return Ok(None) };
+    let body = crate::view::laozi::body(ctx, db, &meta, title, html_body);
+    let more = plus::link(ctx, db, page, ctx.t.extended_link);
+    return Ok(Some((maud::html! { (body) (more) }, "wiki laozi")));
+  }
+
   if entry.parent().and_then(|v| v.file_name()) == Some(OsStr::new("chinese"))
   {
     let Some(mut meta) = front_matter::<ChinesePage>(&path, json()) else { return Ok(None) };
@@ -157,6 +172,12 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
   // the extended page X+, when there is one
   let body = format!("{}{}", body, plus::link(ctx, db, page, ctx.t.extended_link).into_string());
   Ok(Some((PreEscaped(body), "wiki")))
+}
+
+/** a page of content/daodejing (the chapters are the ones with a `text` in their front matter) */
+fn is_laozi_chapter(entry: &Path) -> bool
+{
+  entry.strip_prefix(config::content()).map_or(false, |p| p.starts_with("daodejing"))
 }
 
 /** the name of a character page (content/chinese/C.md, C.pt-br.md…: C), None for any other page */

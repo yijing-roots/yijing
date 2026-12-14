@@ -1,5 +1,6 @@
 pub mod main;
 pub mod yijing;
+pub mod laozi;
 pub mod chinese;
 pub mod index;
 pub mod guide;

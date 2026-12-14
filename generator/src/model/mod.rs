@@ -1,4 +1,5 @@
 pub mod yijing;
+pub mod laozi;
 
 use serde::Deserialize;
 use std::collections::HashMap;

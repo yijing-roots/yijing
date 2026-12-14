@@ -1,5 +1,6 @@
 use maud::{html, Markup};
-use crate::{ctx::Ctx, db::DB, input::markdown::{Document, Transformer}, model::yijing::{HexSource, MultiSourceLang, hex::HexPage}};
+use crate::model::Language;
+use crate::{ctx::Ctx, db::DB, input::markdown::{Document, Transformer}, model::yijing::{HexSource, MultiSourceLang, Work, hex::HexPage}};
 
 fn add_or(first: &mut bool, ctx: &Ctx) -> &'static str
 {
@@ -35,15 +36,19 @@ fn fw(m: Markup) -> Markup
 }
 
 /** the source's alias, linked to the page that explains it */
-fn source_cite(ctx: &Ctx, source: HexSource) -> Markup
+fn source_cite(ctx: &Ctx, source: HexSource) -> Markup { source_cite_in(ctx, source, Work::Zhouyi) }
+
+/** the source's alias, linked to the page that explains it, in the text it is used for (Zhou Yi or Laozi) */
+fn source_cite_in(ctx: &Ctx, source: HexSource, work: Work) -> Markup
 {
+  let desc = source.description_in(ctx, work);
   html!
   {
-    @if let Some(page) = source.page()
+    @if let Some(page) = source.page_in(work)
     {
-      cite data-tooltip=(source.description(ctx)) { a href=(format!("/{}/sources/{}.html", ctx.t.lang.as_str(), page.replace(' ', "%20"))) { (source.alias()) } }
+      cite data-tooltip=(desc) { a href=(format!("/{}/sources/{}.html", ctx.t.lang.as_str(), page.replace(' ', "%20"))) { (source.alias()) } }
     } @else {
-      cite data-tooltip=(source.description(ctx)) { (source.alias()) }
+      cite data-tooltip=(desc) { (source.alias()) }
     }
   }
 }
@@ -52,9 +57,9 @@ fn source_cite(ctx: &Ctx, source: HexSource) -> Markup
  * the note after a source's alias (e.g. the Dunhuang manuscript), linked to the section of the source's page
  * whose heading contains it, when there is one
  */
-fn source_note(ctx: &Ctx, source: HexSource, note: &str) -> Markup
+fn source_note(ctx: &Ctx, source: HexSource, note: &str, work: Work) -> Markup
 {
-  let anchor = source.page().and_then(|page| {
+  let anchor = source.page_in(work).and_then(|page| {
     let dir = crate::config::content().join("sources");
     let text = std::fs::read_to_string(dir.join(format!("{}.{}.md", page, ctx.t.lang.as_str())))
       .or_else(|_| std::fs::read_to_string(dir.join(format!("{}.md", page)))).ok()?;
@@ -72,6 +77,14 @@ fn source_note(ctx: &Ctx, source: HexSource, note: &str) -> Markup
 
 fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str) -> Markup
 {
+  sources_and_translations(ctx, db, docs, msl, path, Work::Zhouyi)
+}
+
+/** the text of each source, side by side, then the translations: for the hexagram and line pages (`Work::Zhouyi`:
+ * the oracle words are marked) and for the chapters of the Laozi (`Work::Laozi`) */
+pub fn sources_and_translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Markup
+{
+  let marks = |m: Markup| if work == Work::Zhouyi { fw(m) } else { m };
   html!
   {
     section.sources aria-labelledby="sources"
@@ -82,10 +95,11 @@ fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path:
           @if source != HexSource::Simplified // simplified is not very useful for our work here
           {
             dt {
-              (source_cite(ctx, source))
-              @if let Some(note) = msl.source_notes.get(&source) { (source_note(ctx, source, note)) }
+              (source_cite_in(ctx, source, work))
+              // a note in the reader's language, or the one there is
+              @if let Some(note) = msl.source_notes.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) { (source_note(ctx, source, note, work)) }
             }
-            dd lang="zh-Hant" translate="no" { (fw(mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path)))) }
+            dd lang="zh-Hant" translate="no" { (marks(mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path)))) }
           }
         }
       }
@@ -97,7 +111,7 @@ fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path:
       @for (ti, entry) in translations.iter().enumerate()
       {
         (add_or(&mut first, ctx))
-        (translation(ctx, db, docs, entry, &format!("{}.translations.{}.{}", path, ctx.t.lang.as_str(), ti)))
+        (translation(ctx, db, docs, entry, &format!("{}.translations.{}.{}", path, ctx.t.lang.as_str(), ti), work))
       }
     }
   }
@@ -136,8 +150,9 @@ fn phrase_details(ctx: &mut Ctx, db: &DB, docs: &mut Document, part: &crate::mod
 }
 
 /** a translation, phrase by phrase: the Chinese on the left, the translation on the right (stacked on phones) */
-fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model::yijing::TranslationEntry, path: &str) -> Markup
+fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model::yijing::TranslationEntry, path: &str, work: Work) -> Markup
 {
+  let marks = |m: Markup| if work == Work::Zhouyi { fw(m) } else { m };
   use crate::model::yijing::TranslationEntry;
   html!
   {
@@ -158,7 +173,7 @@ fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model
       {
         @let ppath = format!("{}.{}", path, pi);
         div.tr-row {
-          div.tr-zh lang="zh-Hant" translate="no" { (fw(html! {
+          div.tr-zh lang="zh-Hant" translate="no" { (marks(html! {
             // a glossed character: its gloss is its tooltip
             @if !part.gloss.is_empty() && !part.original.contains('[') {
               @for c in part.original.chars() {
