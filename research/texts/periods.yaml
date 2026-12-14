@@ -45,6 +45,7 @@ books:
   孟子: {page: Mengzi, period: c}
   墨子: {page: Mozi, period: c}
   莊子: {page: Zhuangzi, period: c}
+  道德經: {page: Laozi, period: c, uncertain: true, note: "the received text (王弼 ed., 3rd c. CE); Guodian slips with parts of it c. 300 BCE, Mawangdui silk copies before 168 BCE; when the whole was composed is disputed"}
   荀子: {page: Xunzi, period: c}
   韓非子: {page: Hanfeizi, period: c}
   管子: {page: Guanzi, period: c, uncertain: true, note: "chapters from the 4th c. BCE to the Han"}

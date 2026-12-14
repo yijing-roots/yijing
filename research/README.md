@@ -42,6 +42,7 @@ the site content: the pages cite the source pages in `content/sources`.
   characters inside 後漢書 and 儀禮; 已/己 in the other 注疏 texts were fixed only where a pattern was clear.
   Checks: `tools/textcheck.py` (short files, leftover markup); `tools/quotecheck.py` (the Chinese quotations of the
   content pages against these texts, output `quotes/quotecheck.tsv`).
+- `texts/道德經/`: the received 老子 (道德經), chapters 01-81, from the Wikisource page 道德經 (王弼本) (the 王弼 edition, without his notes; the page marks its quality as 75%: not checked against a printed edition). Written by `tools/laozi.py fetch` (2026-12-13), which also writes `excavated/老子帛書/`.
 - `excavated/`: transcriptions of excavated manuscripts from zh.wikisource (郭店, 清華, 戰國縱橫家書…), to search for Zhouyi quotations; see its README.
 - `oldcomm/`: `zh.py`, which checks and inserts the commentators' own words in the "Comentários antigos" sections of the context pages (`content/yijing/context`, the source since 2026-12-12; the old drafts and their `apply.py` are in `tools/old/oldcomm`); `tools/oldcomm.py NN` prints the 集解, 王弼/孔穎達 and 釋文 for each line, to write them.
 - `variants/`: our reading of the variant lists of 王化平《周易卦爻辭校釋》 (`variants.tsv`, `dates.tsv`,
