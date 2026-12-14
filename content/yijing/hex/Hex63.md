@@ -39,7 +39,7 @@ zhouyi: # judgement
           - o: 初吉
             t: começar `[um novo ciclo]` é auspicioso
           - o: 終亂
-            t: no fim, desembaraçar a corda no carretel `[finalizar traz desordem]`
+            t: no fim, desembaraçar a corda no carretel
   source_notes:
     dh: P.3872 B
 tuanzhuan: # commentary
