@@ -13,6 +13,7 @@ check the book before quoting):
   normalised characters.
 * `安徽大學藏戰國竹簡/`: only 仲尼曰 (vol. 2); the 申徒狄見周公 page failed.
 * `戰國縱橫家書/`: the 27 chapters of the Mawangdui 戰國縱橫家書, with loan readings in （ ）.
+* `老子帛書/`: the two Mawangdui silk copies of the 老子 (`甲本.txt`, `乙本.txt`), as the Wikisource pages 老子 (帛書甲本) / (帛書乙本) transcribe them (their note: the text after 老子 (帛書本), the line numbers after 《長沙馬王堆漢墓簡帛集成》), in the silk's chapter order (德經 first), `## N` = chapter N of the received text; □ a lost character, ﹦ the ditto mark, ∠ the silk's mark. Read from the rendered pages (the text is transcluded from the scans) by `research/tools/laozi.py fetch` (2026-12-13). Not checked against the book or the plates. The Guodian 老子 is not on Wikisource (no page 老子 (郭店楚簡本), 2026-12-13).
 * `馬王堆簡帛/`: the Mawangdui medical and sexual-cultivation texts (十問, 養生方…): not relevant, kept as downloaded.
 
 Searched with `research/tools/zhouyi_ngrams.py . 4 research/excavated/*/*.txt` and for 易: the only Yi passages
