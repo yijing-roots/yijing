@@ -42,7 +42,7 @@ The published site is `main` plus every open PR labelled `live`, merged on the f
 python3 -I research/tools/live.py    # http://localhost:8017/ ; rebuilds when your files change
 ```
 
-It needs the GitHub CLI (`gh`, logged in) to list the PRs. It merges `origin/main` + the `live` PRs + a snapshot of your working tree in a temporary worktree (your tree and index are never touched), builds and serves it. On a conflict it lists the files and keeps the last good build. Options: `--no-prs`, `--only N...`, `--once`, `--port`, `--no-fonts`, `--no-fetch` (see `research/tools/README.md`).
+It needs the GitHub CLI (`gh`, logged in) to list the PRs. Until the first build is done, a page that is not there yet says "construindo o site…" and reloads by itself. It merges `origin/main` + the `live` PRs + a snapshot of your working tree in a temporary worktree (your tree and index are never touched), builds and serves it. On a conflict it lists the files and keeps the last good build. Options: `--no-prs`, `--only N...`, `--once`, `--port`, `--no-fonts`, `--no-fetch` (see `research/tools/README.md`).
 
 ### Merging the shared notes (once per clone)
 `notes/review.md` and `research/chardata/forms.yaml` are written by many branches at once. Git merges them section by section with our own driver (`.gitattributes`), but each clone has to turn it on once:
