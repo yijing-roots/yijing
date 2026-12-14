@@ -23,6 +23,16 @@ use crate::model::Language;
  * line or judgement has 2 items in the median and 12 at most, a chapter of the Daodejing 7 and 21) */
 pub const MAX_UNITS: usize = 12;
 
+/** a part in more passages than `MAX_UNITS`, and at most this many, gets a short line after the others: only the
+ * other characters that have it, without their passages (Cauê's idea, 2026-12-14: 谷, in 31 passages, with 浴 欲
+ * 俗…); a part in more passages than this (吉, 不…) is left out. `MAX_CHARS`: the characters of a short line */
+pub const MAX_COMMON: usize = 40;
+const MAX_CHARS: usize = 8;
+/** at most this many short lines on a page, the rest only counted, so that a long chapter of the Daodejing stays
+ * short. First the parts that this passage writes with more than one character (the silk's 浴 where the received
+ * text has 谷, in chapter 6), then the rarest (2026-12-14) */
+const MAX_COMMON_LINES: usize = 5;
+
 /** parts that are left out whatever their count: the everyday radicals (water, heart, mouth, person, hand), and
  * pieces of today's shape that are only strokes or that join different old drawings (亽 in 今 令 倉, 𡗗 in 奉 春 泰,
  * 龷 in 共 散 昔…); 乚 is the silk's punctuation mark */
@@ -134,6 +144,20 @@ fn parts(ids: &HashMap<char, String>, form: &str) -> Vec<String>
   out
 }
 
+/** the texts of a chapter page of the Daodejing (`text.sources` of its front matter), none when there is no page */
+fn chapter_sources(path: &Path) -> anyhow::Result<Vec<(String, String)>>
+{
+  let Ok(raw) = std::fs::read_to_string(path) else { return Ok(Vec::new()) };
+  let fm = raw.split("---").nth(1).unwrap_or("");
+  let docs = yaml_rust2::YamlLoader::load_from_str(fm).map_err(|e| anyhow::anyhow!("{}: {}", path.display(), e))?;
+  let mut out = Vec::new();
+  if let Some(yaml_rust2::Yaml::Hash(h)) = docs.first().map(|y| &y["text"]["sources"])
+  {
+    for (k, v) in h { if let (Some(k), Some(v)) = (k.as_str(), v.as_str()) { out.push((k.to_owned(), v.to_owned())); } }
+  }
+  Ok(out)
+}
+
 /** char -> its first IDS ([entity] tags left out) */
 fn read_ids(path: &Path) -> anyhow::Result<HashMap<char, String>>
 {
@@ -156,16 +180,21 @@ impl Shared
 {
   /** the passages: the hexagram and line pages (from `z`) and the chapters of research/texts/道德經; `pages` is
    * the name of every page of the site (to know which chapters have a page) */
-  pub fn load(z: &Zhouyi, research: &Path, pages: &HashSet<String>) -> anyhow::Result<Shared>
+  pub fn load(z: &Zhouyi, content: &Path, research: &Path, pages: &HashSet<String>) -> anyhow::Result<Shared>
   {
     let mut texts: Vec<(String, bool, Vec<(String, String)>)> = z.texts.iter().map(|(p, t)| (p.clone(), true, t.clone())).collect();
     let dir = research.join("texts/道德經");
     for n in 1..=81
     {
-      let f = dir.join(format!("{:02}.txt", n));
-      let t = std::fs::read_to_string(&f).map_err(|e| anyhow::anyhow!("{}: {}", f.display(), e))?;
       let name = ddj_page(n);
-      texts.push((name.clone(), pages.contains(&name), vec![("re".into(), t)]));
+      // the texts of the chapter page (`text.sources`: re, mw-a, mw-b…), or the received text of research/texts
+      let mut srcs = chapter_sources(&content.join("daodejing").join(format!("{}.md", name)))?;
+      if srcs.is_empty()
+      {
+        let f = dir.join(format!("{:02}.txt", n));
+        srcs.push(("re".into(), std::fs::read_to_string(&f).map_err(|e| anyhow::anyhow!("{}: {}", f.display(), e))?));
+      }
+      texts.push((name.clone(), pages.contains(&name), srcs));
     }
     let ids = read_ids(&research.join("ids/ids.txt"))?;
     Ok(Shared::build(texts, &ids))
@@ -205,11 +234,36 @@ impl Shared
     let unit = &self.units[u];
     // (count, first character of this passage that carries it, part, line)
     let mut items: Vec<(usize, usize, &str, String)> = Vec::new();
+    // (one character only here, count, first character, part, line)
+    let mut common: Vec<(bool, usize, usize, &str, String)> = Vec::new();
     for (part, us) in &self.index
     {
       let Some(mine) = us.get(&u) else { continue };
-      if us.len() > MAX_UNITS { continue; }
+      if us.len() > MAX_COMMON { continue; }
       let my_forms: Vec<&str> = mine.iter().map(|&t| unit.toks[t].form.as_str()).collect();
+      let here: Vec<String> = mine.iter().map(|&t| format!("{}{}", unit.toks[t].shown, sources(p, &unit.toks[t].sources))).collect();
+      let shown_part = if part.chars().count() > 1 { mine.iter().map(|&t| &unit.toks[t]).find(|t| &t.form == part).map(|t| t.shown.clone()).unwrap_or(part.clone()) } else { part.clone() };
+      if us.len() > MAX_UNITS
+      {
+        // a common part: the other characters only, in the order of their first passage
+        let mut chars: Vec<(&str, &str)> = Vec::new();
+        for (&o, ts) in us
+        {
+          if o == u || !self.units[o].linked { continue; }
+          for &t in ts
+          {
+            let tok = &self.units[o].toks[t];
+            if !my_forms.contains(&tok.form.as_str()) && !chars.iter().any(|(f, _)| *f == tok.form) { chars.push((&tok.form, &tok.shown)); }
+          }
+        }
+        let mut chars: Vec<&str> = chars.into_iter().map(|(_, s)| s).collect();
+        if chars.is_empty() { continue; }
+        let more = if chars.len() > MAX_CHARS { "…" } else { "" };
+        chars.truncate(MAX_CHARS);
+        common.push((mine.len() == 1, us.len(), mine[0], part, format!("* **{}**: {} {}; {} {}{} ({})", shown_part, p.shared_here, here.join(", "),
+          p.shared_also, chars.join(", "), more, (p.shared_passages)(us.len()))));
+        continue;
+      }
       // the other characters, in the order of their first passage, each with its passages in the text's order
       let mut others: Vec<(&str, &str, Vec<String>)> = Vec::new();
       for (&o, ts) in us
@@ -228,16 +282,24 @@ impl Shared
         }
       }
       if others.is_empty() { continue; }
-      let here: Vec<String> = mine.iter().map(|&t| format!("{}{}", unit.toks[t].shown, sources(p, &unit.toks[t].sources))).collect();
-      let shown_part = if part.chars().count() > 1 { mine.iter().map(|&t| &unit.toks[t]).find(|t| &t.form == part).map(|t| t.shown.clone()).unwrap_or(part.clone()) } else { part.clone() };
       let mut line = format!("* **{}**: {} {}", shown_part, p.shared_here, here.join(", "));
       for (_, shown, at) in &others { line += &format!("; {} {} {}", shown, p.shared_in, at.join(", ")); }
       items.push((us.len(), mine[0], part, line));
     }
-    if items.is_empty() { return String::new(); }
+    if items.is_empty() && common.is_empty() { return String::new(); }
     items.sort();
+    common.sort();
     let mut out = vec![format!("<details class=\"shared-parts\">\n<summary>{}</summary>\n", p.shared_summary), (p.shared_intro)(MAX_UNITS), String::new()];
     out.extend(items.into_iter().map(|i| i.3));
+    if !out.last().map_or(true, |l| l.is_empty()) { out.push(String::new()); }
+    if !common.is_empty()
+    {
+      out.push((p.shared_common)(MAX_UNITS));
+      out.push(String::new());
+      let rest = common.len().saturating_sub(MAX_COMMON_LINES);
+      out.extend(common.into_iter().take(MAX_COMMON_LINES).map(|i| i.4));
+      if rest > 0 { out.push(String::new()); out.push((p.shared_more)(rest)); }
+    }
     out.push(String::new());
     out.push("</details>".into());
     out.join("\n")
@@ -299,5 +361,20 @@ mod tests
     assert!(b.starts_with("<details class=\"shared-parts\">\n<summary>") && b.ends_with("\n\n</details>"));
     assert_eq!(b.lines().filter(|l| l.starts_with('*')).collect::<Vec<_>>(), vec!["* **谷**: aqui 谷; 欲 em [[Daodejing 01|Daodejing 01]]"]);
     assert_eq!(s.block("Hex99", Language::PtBr), "");
+  }
+
+  #[test]
+  fn common_parts()
+  {
+    // 谷 is in 15 passages (more than MAX_UNITS): a short line with the other characters only, after its heading
+    let mut texts = vec![("Hex01".to_owned(), true, vec![("re".to_owned(), "谷".to_owned())])];
+    for n in 1..=13 { texts.push((ddj_page(n), true, vec![("re".into(), "欲".into())])); }
+    texts.push((ddj_page(14), true, vec![("re".into(), "谷".into()), ("mw-a".into(), "浴".into())]));
+    let s = Shared::build(texts, &ids());
+    let b = s.block("Hex01", Language::PtBr);
+    let lines: Vec<&str> = b.lines().collect();
+    let k = lines.iter().position(|l| l.starts_with("Partes mais comuns (em mais de 12 passagens)")).unwrap();
+    assert_eq!(lines[k + 2], "* **谷**: aqui 谷; também 欲, 浴 (15 passagens)");
+    assert!(s.block(&ddj_page(14), Language::En).contains("* **谷**: here 谷, 浴 (Mawangdui A); also 欲 (15 passages)"));
   }
 }

@@ -53,7 +53,7 @@ impl Data
     let pages: std::collections::HashSet<String> = walkdir::WalkDir::new(content).into_iter().filter_map(|e| e.ok())
       .filter_map(|e| e.file_name().to_str().filter(|f| f.ends_with(".md")).and_then(|f| f.split('.').next()).map(|s| s.to_owned()))
       .collect();
-    let shared = shared::Shared::load(&zhouyi, research, &pages).unwrap_or_else(|e| {
+    let shared = shared::Shared::load(&zhouyi, content, research, &pages).unwrap_or_else(|e| {
       crate::report::error(format!("shared parts: {}", e)); Default::default()
     });
     Data { forms, zhouyi, components, shared, texts_dir: research.join("texts") }

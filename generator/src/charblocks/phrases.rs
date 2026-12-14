@@ -50,6 +50,12 @@ pub struct Phrases
   pub shared_intro: fn(usize) -> String,
   pub shared_here: &'static str,
   pub shared_in: &'static str,
+  /** the short lines of the common parts: their heading (with the count), "também", "(N passagens)" */
+  pub shared_common: fn(usize) -> String,
+  pub shared_also: &'static str,
+  pub shared_passages: fn(usize) -> String,
+  /** after the short lines, when some were left out */
+  pub shared_more: fn(usize) -> String,
   pub shared_sources: &'static [(&'static str, &'static str)],
 }
 
@@ -131,7 +137,11 @@ static PT: Phrases = Phrases {
   shared_intro: |n| format!("Os caracteres desta passagem que têm uma parte em comum com um caractere diferente de outra passagem (do Zhouyi ou do Daodejing, no texto recebido ou nos manuscritos). As partes são as da forma de hoje (as descrições IDS da CHISE: uma mesma parte de hoje pode vir de desenhos antigos diferentes), e só entram as que aparecem em até {} passagens. São relações de desenho ou de som, não de sentido: pistas para comparar, não leituras. Entre parênteses, os manuscritos em que o caractere está, quando ele não está no texto recebido.", n),
   shared_here: "aqui",
   shared_in: "em",
-  shared_sources: &[("mw", "Mawangdui"), ("sh", "Xangai"), ("fu", "Fuyang"), ("xp", "Xiping"), ("dh", "Dunhuang")],
+  shared_common: |n| format!("Partes mais comuns (em mais de {} passagens): só os outros caracteres que as têm.", n),
+  shared_also: "também",
+  shared_passages: |n| format!("{} passagens", n),
+  shared_more: |n| format!("E mais {} parte{} comu{}, não listada{}.", n, if n > 1 { "s" } else { "" }, if n > 1 { "ns" } else { "m" }, if n > 1 { "s" } else { "" }),
+  shared_sources: &[("mw-a", "Mawangdui A"), ("mw-b", "Mawangdui B"), ("mw", "Mawangdui"), ("sh", "Xangai"), ("fu", "Fuyang"), ("xp", "Xiping"), ("dh", "Dunhuang")],
 };
 
 static EN: Phrases = Phrases {
@@ -189,5 +199,9 @@ static EN: Phrases = Phrases {
   shared_intro: |n| format!("The characters of this passage that have a part in common with a different character of another passage (of the Zhouyi or the Daodejing, in the received text or in the manuscripts). The parts are those of today's shape (the CHISE IDS descriptions: one part of today may come from different old drawings), and only those found in at most {} passages are listed. These are relations of drawing or of sound, not of meaning: leads to compare, not readings. In parentheses, the manuscripts that have the character, when the received text does not.", n),
   shared_here: "here",
   shared_in: "in",
-  shared_sources: &[("mw", "Mawangdui"), ("sh", "Shanghai"), ("fu", "Fuyang"), ("xp", "Xiping"), ("dh", "Dunhuang")],
+  shared_common: |n| format!("More common parts (in more than {} passages): only the other characters that have them.", n),
+  shared_also: "also",
+  shared_passages: |n| format!("{} passages", n),
+  shared_more: |n| format!("And {} more common part{}, not listed.", n, if n > 1 { "s" } else { "" }),
+  shared_sources: &[("mw-a", "Mawangdui A"), ("mw-b", "Mawangdui B"), ("mw", "Mawangdui"), ("sh", "Shanghai"), ("fu", "Fuyang"), ("xp", "Xiping"), ("dh", "Dunhuang")],
 };
