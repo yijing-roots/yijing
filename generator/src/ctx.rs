@@ -43,6 +43,10 @@ pub struct Translations
   pub sec_sources_desc: &'static str,
   pub sec_history_desc: &'static str,
   pub hex_index_desc: &'static str,
+  /** the Daodejing section on the home page, and the received Laozi in the source rows of its chapters */
+  pub sec_daodejing: &'static str,
+  pub sec_daodejing_desc: &'static str,
+  pub laozi_received_desc: &'static str,
   pub symbols_desc: &'static str,
 
   // sources
@@ -117,6 +121,9 @@ impl Translations
       sec_sources_desc: "Manuscritos, livros e artigos citados",
       sec_history_desc: "O contexto histórico",
       hex_index_desc: "O texto de cada hexagrama e de cada linha, em todos os manuscritos",
+      sec_daodejing: "Daodejing",
+      sec_daodejing_desc: "O Laozi (老子), capítulo por capítulo: o texto recebido e as cópias em seda de Mawangdui",
+      laozi_received_desc: "Texto recebido do Laozi, edição de 王弼 (séc. III EC), sem as notas dele, na edição do Wikisource",
       symbols_desc: "O que os desenhos dos caracteres mostram",
 
       simplified: "Simplificada",
@@ -183,6 +190,9 @@ impl Translations
       sec_sources_desc: "Manuscripts, books and articles cited",
       sec_history_desc: "The historical context",
       hex_index_desc: "The text of every hexagram and line, in every manuscript",
+      sec_daodejing: "Daodejing",
+      sec_daodejing_desc: "The Laozi (老子), chapter by chapter: the received text and the Mawangdui silk copies",
+      laozi_received_desc: "The received text of the Laozi, 王弼's edition (3rd c. CE), without his notes, in the Wikisource edition",
       symbols_desc: "What the drawings of the characters show",
 
       simplified: "Received Simplified",
