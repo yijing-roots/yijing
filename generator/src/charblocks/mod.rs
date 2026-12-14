@@ -6,11 +6,14 @@
 //!   @TEXTS@     how many times C is in research/texts, per period (computed from them)
 //!   @COMPONENTS@ in which of our characters the component C appears (our pages' Composição bullets, and today's
 //!               shape by research/ids/ids.txt); see `components`
+//! And at the end of the context pages X+ of the hexagrams and lines, and of the chapter pages of the Daodejing, a
+//! folded block of the parts their characters share with other passages (`shared`, appended by `with_shared`).
 //! Until 2026-12-12 research/tools/charpage.py wrote these blocks into the pages; the phrases are in `phrases`.
 
 pub mod components;
 pub mod forms;
 pub mod phrases;
+pub mod shared;
 pub mod srcnames;
 pub mod texts;
 pub mod zhouyi;
@@ -25,6 +28,7 @@ pub struct Data
   pub forms: forms::Forms,
   pub zhouyi: zhouyi::Zhouyi,
   pub components: components::Components,
+  pub shared: shared::Shared,
   texts_dir: std::path::PathBuf,
 }
 
@@ -45,11 +49,32 @@ impl Data
     let components = components::Components::load(content, research).unwrap_or_else(|e| {
       crate::report::error(format!("@COMPONENTS@: {}", e)); Default::default()
     });
-    Data { forms, zhouyi, components, texts_dir: research.join("texts") }
+    // the name of every page (a chapter of the Daodejing is linked only when its page exists)
+    let pages: std::collections::HashSet<String> = walkdir::WalkDir::new(content).into_iter().filter_map(|e| e.ok())
+      .filter_map(|e| e.file_name().to_str().filter(|f| f.ends_with(".md")).and_then(|f| f.split('.').next()).map(|s| s.to_owned()))
+      .collect();
+    let shared = shared::Shared::load(&zhouyi, research, &pages).unwrap_or_else(|e| {
+      crate::report::error(format!("shared parts: {}", e)); Default::default()
+    });
+    Data { forms, zhouyi, components, shared, texts_dir: research.join("texts") }
+  }
+
+  /** the text of the page `name` with the block of the parts it shares with other passages at its end: a context
+   * page X+ of a hexagram or line page X, or a chapter page of the Daodejing, when the text has a body (an English
+   * stub without text is left as it is) */
+  pub fn with_shared(&self, raw: &str, name: &str, lang: Language) -> String
+  {
+    let unit = name.strip_suffix('+').filter(|x| x.starts_with("Hex")).unwrap_or(name);
+    if unit == name && !name.starts_with("Daodejing ") { return raw.to_owned(); }
+    let body = raw.strip_prefix("---").and_then(|r| r.find("\n---").map(|i| &r[i + 4..])).unwrap_or(raw);
+    if body.trim().is_empty() { return raw.to_owned(); }
+    let block = self.shared.block(unit, lang);
+    if block.is_empty() { return raw.to_owned(); }
+    format!("{}\n\n{}\n", raw.trim_end(), block)
   }
 
   /** an empty set (for tests) */
-  pub fn empty() -> Data { Data { forms: Default::default(), zhouyi: Default::default(), components: Default::default(), texts_dir: Default::default() } }
+  pub fn empty() -> Data { Data { forms: Default::default(), zhouyi: Default::default(), components: Default::default(), shared: Default::default(), texts_dir: Default::default() } }
 
   /** the lines of a marker (None: not a marker) */
   fn block(&self, line: &str, c: &str, lang: Language, file: &str) -> Option<Vec<String>>

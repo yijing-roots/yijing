@@ -44,6 +44,13 @@ pub struct Phrases
   pub quotation: &'static str,
   /** the counts in research/texts */
   pub texts_head: &'static str,
+  /** the shared parts (`shared`): the summary of the folded block, its first paragraph (with the count), "here",
+   * "in", and the names of the manuscripts */
+  pub shared_summary: &'static str,
+  pub shared_intro: fn(usize) -> String,
+  pub shared_here: &'static str,
+  pub shared_in: &'static str,
+  pub shared_sources: &'static [(&'static str, &'static str)],
 }
 
 impl Phrases
@@ -120,6 +127,11 @@ static PT: Phrases = Phrases {
   as_variant: "aparece como variante (em vez do texto recebido), segundo o [[Wang Huaping 2020]]:",
   quotation: "citação",
   texts_head: "* Quantas vezes aparece nos textos antigos que temos (edições do Wikisource): ",
+  shared_summary: "Partes de desenho em comum com outras passagens",
+  shared_intro: |n| format!("Os caracteres desta passagem que têm uma parte em comum com um caractere diferente de outra passagem (do Zhouyi ou do Daodejing, no texto recebido ou nos manuscritos). As partes são as da forma de hoje (as descrições IDS da CHISE: uma mesma parte de hoje pode vir de desenhos antigos diferentes), e só entram as que aparecem em até {} passagens. São relações de desenho ou de som, não de sentido: pistas para comparar, não leituras. Entre parênteses, os manuscritos em que o caractere está, quando ele não está no texto recebido.", n),
+  shared_here: "aqui",
+  shared_in: "em",
+  shared_sources: &[("mw", "Mawangdui"), ("sh", "Xangai"), ("fu", "Fuyang"), ("xp", "Xiping"), ("dh", "Dunhuang")],
 };
 
 static EN: Phrases = Phrases {
@@ -173,4 +185,9 @@ static EN: Phrases = Phrases {
   as_variant: "appears as a variant (instead of the received text), according to [[Wang Huaping 2020]]:",
   quotation: "quotation",
   texts_head: "* How many times it appears in the old texts we have (Wikisource editions): ",
+  shared_summary: "Parts of drawing shared with other passages",
+  shared_intro: |n| format!("The characters of this passage that have a part in common with a different character of another passage (of the Zhouyi or the Daodejing, in the received text or in the manuscripts). The parts are those of today's shape (the CHISE IDS descriptions: one part of today may come from different old drawings), and only those found in at most {} passages are listed. These are relations of drawing or of sound, not of meaning: leads to compare, not readings. In parentheses, the manuscripts that have the character, when the received text does not.", n),
+  shared_here: "here",
+  shared_in: "in",
+  shared_sources: &[("mw", "Mawangdui"), ("sh", "Shanghai"), ("fu", "Fuyang"), ("xp", "Xiping"), ("dh", "Dunhuang")],
 };

@@ -1691,6 +1691,13 @@ a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decorati
 .wip a { color: var(--muted); text-decoration: none; }
 .wip a:hover, .wip a:focus-visible { color: var(--color); text-decoration: underline; }
 
+/* the parts shared with other passages, at the end of the context pages and the chapters of the Daodejing:
+ * folded, opened with a click (generator charblocks/shared.rs) */
+details.shared-parts { margin: 2.5rem 0 1rem; font-size: var(--text-small); }
+details.shared-parts > summary { cursor: pointer; color: var(--muted); }
+details.shared-parts > summary:hover, details.shared-parts > summary:focus-visible { color: var(--color); }
+details.shared-parts[open] > summary { margin-bottom: 0.75rem; }
+
 /* the smallest phones: a little less space, so the header stays on one line */
 @media (max-width: 379px) {
   header.site { gap: 0.5rem 0.6rem; font-size: calc(var(--text-small) * 0.9); padding-left: 1rem; padding-right: 1rem; }

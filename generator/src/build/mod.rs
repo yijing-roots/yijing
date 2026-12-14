@@ -167,13 +167,17 @@ fn char_name(entry: &Path) -> Option<String>
   Some(name)
 }
 
-/** the text of a page file, with the markers of a character page filled (see `charblocks`) */
+/** the text of a page file, with the markers of a character page filled, and the shared parts at the end of a
+ * context page or a chapter of the Daodejing (see `charblocks`) */
 fn read_page(blocks: &charblocks::Data, entry: &Path, path: &Path, lang: Language) -> anyhow::Result<String>
 {
   let raw = fs::read_to_string(path)?;
   Ok(match char_name(entry) {
     Some(c) => blocks.expand(&raw, &c, lang, &shown(path)),
-    None => raw,
+    None => {
+      let name = entry.file_name().and_then(|f| f.to_str()).and_then(|f| f.split('.').next()).unwrap_or("");
+      blocks.with_shared(&raw, name, lang)
+    }
   })
 }
 

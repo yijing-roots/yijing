@@ -62,6 +62,7 @@ The generator is a Rust project that crawls through the content folder, reads th
     * `@ZHOUYI@`: C in the received Zhouyi and in the variants of the hexagram pages, counted live
     * `@TEXTS@`: how many times C is in `research/texts`, per period (`research/texts/periods.yaml`)
     * `@COMPONENTS@` (component pages): where the component is, in our pages and manuscripts, and by today's form from `research/ids/ids.txt` (CJKVI/CHISE IDS; that folder alone is GPL v2 or later, see its README); replaced compuse.py
+    * shared parts (2026-12-14, the person asked; not a marker): at the end of each context page `X+` of a hexagram or line, and of each chapter page `Daodejing NN`, a folded block (`<details>`) lists the other passages (hexagrams, lines, chapters; received text and manuscripts) where a *different* character shares a rare part of today's shape (IDS) with a character of this one, e.g. 淒 (Shanghai, Hex64L3) and 妻 (Hex09L3); drawing or sound, not meaning. `src/charblocks/shared.rs` (the count limit, the excluded parts; a chapter is linked only when its page exists); details in notes/conventions.md
     * the fixed phrases of the blocks, in both languages, are in `src/charblocks/phrases.rs`; `cargo run -- --expand DIR` writes the pages with the markers filled, to see what the generator reads
 * Special output for Chinese words:
     * Each chinese word being outputted contains a special markup so that all words of the same character are highlighted when a mouse over happens
