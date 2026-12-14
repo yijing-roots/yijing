@@ -457,7 +457,9 @@ impl<'a> MarkdownMapper<'a>
       return true; // handled
     }
 
-    if let Some(v) = self.transformer.db.query_page(dest_url.as_ref())
+    // [[X#frag]]: a place in page X (a heading's id is its text, e.g. [[Daodejing#42]]): the link goes to X, at #frag
+    let (name, frag) = match dest_url.find('#') { Some(i) => (&dest_url[..i], &dest_url[i..]), None => (dest_url.as_ref(), "") };
+    if let Some(v) = self.transformer.db.query_page(name)
     {
       match v
       {
@@ -485,14 +487,14 @@ impl<'a> MarkdownMapper<'a>
           {
             // [[X|text]]: the text, linked to X, with X's title as the tooltip; a link to one of the four words
             // 元亨利貞 (or a manuscript's form of it) gets their class (view/yijing/formula.rs)
-            let four = crate::view::yijing::formula::four_page(dest_url);
+            let four = crate::view::yijing::formula::four_page(name);
             let cls = four.as_ref().map(|c| format!(" class=\"{}\"", c)).unwrap_or_default();
             if page.is_empty
             {
               self.pothole_close = Some(if four.is_some() { "</span>" } else { "" });
               if four.is_some() { self.deque.push_back(Event::InlineHtml(format!("<span{} data-tooltip=\"{}\">", cls, attr(&title)).into())); }
             } else {
-              let href = absolute_adress_of_page(page, self.transformer.lang);
+              let href = absolute_adress_of_page(page, self.transformer.lang) + frag;
               self.pothole_close = Some("</a>");
               self.deque.push_back(Event::InlineHtml(format!("<a{} href=\"{}\" data-tooltip=\"{}\">", cls, attr(&href), attr(&title)).into()));
             }
@@ -517,7 +519,9 @@ impl<'a> MarkdownMapper<'a>
             return true;
           }
 
-          let dest_url = absolute_adress_of_page(page, self.transformer.lang);
+          let dest_url = absolute_adress_of_page(page, self.transformer.lang) + frag;
+          // [[X#frag]] without a text: X's title, then the place
+          let title: CowStr = if frag.is_empty() { title } else { format!("{} §{}", title, &frag[1..]).into() };
           let ev = Event::Start(Tag::Link {
             link_type: LinkType::Inline,
             dest_url: dest_url.clone().into(),
@@ -740,6 +744,16 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
       assert_eq!(mapper.next(), None);
       assert_no_error();
     });
+  }
+
+  /** [[X#frag]] links to a place in X; [[X#frag|text]] shows the text */
+  #[test]
+  fn wikilink_fragment()
+  {
+    let html = pothole_html("[[page#42]] e [[page#42|cap. 42]]");
+    assert_eq!(html, "<p><a href=\"/en/page.html#42\" title=\"some title §42\">some title §42</a> e \
+<a href=\"/en/page.html#42\" data-tooltip=\"some title\">cap. 42</a></p>");
+    assert_no_error();
   }
 
   #[test]
