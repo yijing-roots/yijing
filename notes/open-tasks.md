@@ -36,3 +36,6 @@ content/chinese/C.{pt-br,en}.md are the source, with marker lines (@FORMS@, @FOR
 Our `fu` of Hex54L2 has 幽 (…幽人之貞□…). In Hex10L2 the Fuyang print has ⿺辶⿰卣欠 for 幽, and until 2026-12-09 our `fu` there had 幽 by mistake. Check the Fuyang print (and the photo) for Hex54L2: is it 幽, or the same ⿺辶⿰卣欠?
 ## Follow-ups (2026-12-13)
 - The `tuanzhuan` key of the line files holds the 小象 (the [[Xiangzhuan]] on the line), not the 彖傳: only the name of the key is off (internal). Rename it (e.g. `xiaoxiang` for lines) if it ever confuses a reader or the site.
+
+## Laozi (Cauê, 2026-12-13)
+Bring the 道德經 into research/texts (the folder exists but is empty; Wikisource, public domain) and into periods.yaml, so @TEXTS@ counts it and the character pages can quote it. Later, Cauê wants a study of the parallels: Laozi's echoes of the Yi, also through parts of characters (components) and not only whole words; e.g. ch. 42 道生一，一生二，二生三 (the two piglets of 師; 沖氣以為和: the empty that harmonizes the full). Note: Mawangdui tomb 3 held two silk Laozi (甲, 乙) beside the silk Zhouyi; the Guodian bamboo Laozi (c. 300 BCE) is the oldest. Their texts would be facts to compare, as we do with the Zhouyi manuscripts.
