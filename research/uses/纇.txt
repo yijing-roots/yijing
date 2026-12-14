@@ -1,0 +1,12 @@
+===== 纇  a:0  b:1  c:1  d:2  x:0
+-- b Primaveras e Outonos (770-c. 450 AEC): 1 occurrences, 1 clusters
+  [忿纇] x1
+     春秋左氏傳 昭公 28 (514 AEC) #0: 忿纇無期  ‖ 忿纇無期．
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [若纇] x1
+     道德經? 41 #0: 夷道若纇  ‖ 夷道若纇，
+-- d Han (206 AEC - 220 EC): 2 occurrences, 2 clusters
+  [無纇] x1
+     淮南子 氾論訓 #0: 明月之珠不能無纇  ‖ 夫夏后氏之璜不能無考，明月之珠不能無纇，然而天下寶之者，何也？
+  [瑕纇] x1
+     漢書 漢書敘例 #0: 妄指瑕纇  ‖ 是以向、歆、班、馬、仲舒、子雲所引諸經或有殊異，與近代儒者訓義弗同，不可追駮前賢，妄指瑕纇，曲從後說，苟會扃塗。
