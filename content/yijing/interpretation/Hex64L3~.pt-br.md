@@ -9,7 +9,7 @@ Talvez ela se desfaça olhando as palavras. **征** não é "avançar" em geral:
 
 Então a linha diria: a travessia ainda não está feita (未濟); ir tomar a outra margem à força traz desgraça (征凶); entrar no rio, passo a passo, é favorável (利涉大川). Os dois são ir adiante, mas o 征 vai contra, e o 涉 vai através, sem vencer o rio.
 
-É o que vimos no [[Hex07~]]: o problema não é se mover, é se mover a partir da divisão, contra o outro.
+É o que vimos no [[Hex07]]: o problema não é se mover, é se mover a partir da divisão, contra o outro.
 
 ### Cauê
 Eu não consigo ver como avançar seria uma armadilha, e ao mesmo tempo seria benéfico 涉 o Grande Rio. Mas talvez isso seja mais um problema em relação ao 征凶.
