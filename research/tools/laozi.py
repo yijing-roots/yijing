@@ -8,8 +8,9 @@ usage:
                                 Wikisource transcribes them, in the silk's chapter order, one heading per chapter).
                                 --from DIR: read the pages already downloaded in DIR (wb.txt = the raw wikitext of
                                 "道德經 (王弼本)", jia.html / yi.html = the rendered html of "老子 (帛書甲本)" / "(帛書乙本)").
-  laozi.py page                 write content/studies/Daodejing.pt-br.md and Daodejing.en.md from research/texts/道德經
-                                (the index) and content/studies/Daodejing/Daodejing N.md (one page per chapter: [[Daodejing 42]]).
+  laozi.py page                 write content/daodejing/Daodejing.pt-br.md and Daodejing.en.md from research/texts/道德經
+                                (the index) and content/daodejing/Daodejing NN.md (one page per chapter, two digits:
+                                [[Daodejing 05]], [[Daodejing 42]]; the section of the site since 2026-12-14).
   laozi.py grep CHARS           every chapter (received text) with any of CHARS, the characters marked with ** **.
 """
 import sys, os, re, time, html, urllib.parse, urllib.request
@@ -17,7 +18,8 @@ import sys, os, re, time, html, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 TEXT = os.path.join(ROOT, 'research', 'texts', '道德經')
 SILK = os.path.join(ROOT, 'research', 'excavated', '老子帛書')
-PAGE = os.path.join(ROOT, 'content', 'studies', 'Daodejing')
+DIR = os.path.join(ROOT, 'content', 'daodejing')
+PAGE = os.path.join(DIR, 'Daodejing')
 UA = {'User-Agent': 'classics-text-reader/0.1'}
 
 NUM = {'一': 1, '二': 2, '三': 3, '四': 4, '五': 5, '六': 6, '七': 7, '八': 8, '九': 9}
@@ -128,18 +130,18 @@ def page():
     for lang, (title, intro, _) in INTRO.items():
         out = ['---', 'title: "%s"' % title, '---', intro, '']
         for n in range(1, 82):
-            out.append('* [[Daodejing %d|%d]]: %s…' % (n, n, first_clause(ch[n])))
+            out.append('* [[Daodejing %02d|%d]]: %s…' % (n, n, first_clause(ch[n])))
         with open('%s.%s.md' % (PAGE, lang), 'w', encoding='utf8') as f: f.write('\n'.join(out) + '\n')
-    os.makedirs(PAGE, exist_ok=True)
+    os.makedirs(DIR, exist_ok=True)
     for n in range(1, 82):
         nav = ' · '.join(x for x in (
-            '[[Daodejing %d|← %d]]' % (n - 1, n - 1) if n > 1 else '',
+            '[[Daodejing %02d|← %d]]' % (n - 1, n - 1) if n > 1 else '',
             '[[Daodejing]]',
-            '[[Daodejing %d|%d →]]' % (n + 1, n + 1) if n < 81 else '') if x)
+            '[[Daodejing %02d|%d →]]' % (n + 1, n + 1) if n < 81 else '') if x)
         out = ['---', 'title:', '  pt-br: "%s"' % (INTRO['pt-br'][2] % n), '  en: "%s"' % (INTRO['en'][2] % n),
                '---', ch[n], '', nav, '']
-        with open(os.path.join(PAGE, 'Daodejing %d.md' % n), 'w', encoding='utf8') as f: f.write('\n'.join(out))
-    print('wrote', PAGE + '.{pt-br,en}.md and', PAGE + '/Daodejing N.md (81)')
+        with open(os.path.join(DIR, 'Daodejing %02d.md' % n), 'w', encoding='utf8') as f: f.write('\n'.join(out))
+    print('wrote', PAGE + '.{pt-br,en}.md and', DIR + '/Daodejing NN.md (81)')
 
 
 def grep(chars):

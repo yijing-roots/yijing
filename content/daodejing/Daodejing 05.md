@@ -1,0 +1,8 @@
+---
+title:
+  pt-br: "Daodejing, cap. 5"
+  en: "Daodejing, ch. 5"
+---
+天地不仁，以萬物為芻狗；聖人不仁，以百姓為芻狗。天地之間，其猶橐籥乎？虛而不屈，動而愈出。多言數窮，不如守中。
+
+[[Daodejing 04|← 4]] · [[Daodejing]] · [[Daodejing 06|6 →]]
