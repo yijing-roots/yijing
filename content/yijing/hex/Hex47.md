@@ -34,7 +34,7 @@ zhouyi: # judgement
           - o: 困：亨，貞
             t: "a porta fechada: [[亨|entrega (ato de fé)]] e [[貞|pôr em prática]]"
           - o: 大人吉
-            t: Grande Pessoa favorável
+            t: "[[大人|Grande Pessoa]] favorável"
           - o: 无咎
             t: não há erro
           - o: 有言不信
