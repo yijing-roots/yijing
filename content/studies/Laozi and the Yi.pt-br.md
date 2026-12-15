@@ -37,7 +37,7 @@ Quantas vezes as palavras próprias do oráculo aparecem no Laozi recebido (e no
     * [[Hex61L2]]: 鳴鶴在陰，其子和之, o único 陰 do Zhouyi recebido, e na mesma linha o 和 do Laozi. O Zhouyi recebido não tem 陽.
     * O [[Huainanzi]] (精神訓) cita o capítulo como 萬物**背**陰而抱陽: "as costas" (背) em vez de "carregar nas costas" (負). 背 está em [[Hex52]]: 艮其背.
     * O Laozi volta a 損 e 益 no [[Daodejing 48|cap. 48]]: 為學日益，為道日損。損之又損，以至於無為. São os hexagramas 41 e 42, um seguido do outro.
-* **O vazio que não enche.** [[Daodejing 4|Cap. 4]]: 道沖而用之或不盈. [[Daodejing 45|Cap. 45]]: 大盈若沖，其用不窮. [[Daodejing 15|Cap. 15]]: 保此道者不欲盈.
+* **O vazio que não enche.** [[Daodejing 04|Cap. 4]]: 道沖而用之或不盈. [[Daodejing 45|Cap. 45]]: 大盈若沖，其用不窮. [[Daodejing 15|Cap. 15]]: 保此道者不欲盈.
     * [[Hex29L5]]: 坎不盈，祗既平，无咎, "a cova (de água) não se enche".
     * [[Hex08L1]]: 有孚盈缶.
 * **O retorno.** [[Daodejing 16|Cap. 16]]: 萬物並作，吾以觀復。夫物芸芸，各復歸其根。歸根曰靜，是謂復命. [[Daodejing 40|Cap. 40]]: 反者道之動.
@@ -49,7 +49,7 @@ Quantas vezes as palavras próprias do oráculo aparecem no Laozi recebido (e no
     * Dois nomes de hexagrama, 豫 ([[Hex16]]) e 渙 ([[Hex59]]), e o 涉川 da fórmula do Zhouyi 利涉大川 (12 vezes, por exemplo no julgamento de [[Hex59]]: 王假有廟，利涉大川). O frio do gelo: [[Hex02L1]] 履霜，堅冰至.
 * **Olhar.** [[Daodejing 54|Cap. 54]]: 以身觀身，以家觀家，以鄉觀鄉，以國觀國，以天下觀天下.
     * [[Hex20]]: 觀我生 (L3, L5), 觀其生 (L6), 觀國之光 (L4). Nos dois, o olhar vai do próprio corpo ao reino.
-* **O vale, a fêmea escura, a mãe.** [[Daodejing 6|Cap. 6]]: 谷神不死，是謂玄牝。玄牝之門，是謂天地根.
+* **O vale, a fêmea escura, a mãe.** [[Daodejing 06|Cap. 6]]: 谷神不死，是謂玄牝。玄牝之門，是謂天地根.
     * 牝: [[Hex02]] 利牝馬之貞; [[Hex30]] 畜牝牛，吉. No Laozi, também caps. 55 (牝牡之合) e 61 (牝常以靜勝牡).
     * 玄: [[Hex02L6]] 其血玄黃, o único 玄 do Zhouyi, também em 坤.
     * 谷: [[Hex47L1]] 入于幽谷; [[Hex48L2]] 井谷射鮒. No Laozi, o vale está em sete capítulos (6, 15, 28, 32, 39, 41, 66).

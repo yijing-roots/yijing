@@ -1,8 +1,6 @@
 ---
 title:
-  pt-br: "Daodejing, cap. 7"
   en: "Daodejing, ch. 7"
+  pt-br: "Daodejing, cap. 7"
+redirect: "Daodejing 07"
 ---
-天長地久。天地所以能長且久者，以其不自生，故能長生。是以聖人後其身而身先；外其身而身存。非以其無私邪，故能成其私。
-
-[[Daodejing 6|← 6]] · [[Daodejing]] · [[Daodejing 8|8 →]]
