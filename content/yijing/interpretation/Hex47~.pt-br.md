@@ -2,7 +2,7 @@
 title: Hex47 - interpretação
 ---
 ## Em resumo
-A porta está fechada. As palavras da Grande Pessoa não saem; ou, se saem, não são escutadas. A palavra verdadeira não agrada.
+A porta está fechada. As palavras da Grande Pessoa não saem; ou, se saem, não são escutadas. Tenha fé e firmeza.
 
 ## As nossas vozes
 ### Cauê
