@@ -243,7 +243,7 @@ fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model
  * A hexagram or line page. Open: the figure, the name, the received text, our translations and the summary of our
  * interpretation (the page X~, under its own heading: a reading, kept apart from the facts). Folded, each behind a
  * small arrow: the manuscripts side by side (with the sequence numbers) and, in the same group, the variants recorded
- * in the old texts; then our voices (the rest of X~). Last, the link to the context page X+. The Ten Wings are not shown (Cauê, 2026-12-14).
+ * in the old texts; then the rest of the interpretation (X~). Last, the link to the context page X+. The Ten Wings are not shown (Cauê, 2026-12-14).
  *
  * `drawn`: the figure is drawn line by line above (nav::line_figure), so the glyph is kept only for screen readers.
  * `base`: the page in the DB (its path finds the context page HexNN+ and the interpretation page HexNN~).
@@ -312,7 +312,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
         @if let Some(v) = vars { h3 { (ctx.t.variants) } (v) }
       }))
     }
-    // our voices, after the facts (Cauê, 2026-12-14)
+    // the rest of the interpretation, after the facts (Cauê, 2026-12-14)
     @if let Some(v) = interp.voices { (v) }
     // the Ten Wings are not shown here any more (Cauê, 2026-12-14: Confucius's "you must" confuses more than it
     // helps; it is not what the Zhou Yi shows). They stay in the files (tuanzhuan, xiangzhuan, wenyan).

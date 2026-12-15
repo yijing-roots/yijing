@@ -114,7 +114,7 @@ pub fn interpretation_anchor(lang: Language) -> &'static str
 }
 
 /** the interpretation of a hexagram or line page, in two places: `open`, under the text (the heading and the
- * summary), and `voices`, the rest of X~ folded behind "As nossas vozes", which the page puts after the
+ * summary), and `voices`, the rest of X~ folded behind "A interpretação inteira", which the page puts after the
  * manuscripts (Cauê, 2026-12-14) */
 #[derive(Default)]
 pub struct Interpretation { pub open: Markup, pub voices: Option<Markup> }
@@ -185,7 +185,7 @@ const SUMMARY_HEADINGS: [&str; 2] = ["Em resumo", "In short"];
 
 /**
  * an interpretation (its html, headings already one level down) split into its summary, the section under
- * `## Em resumo` / `## In short` without that heading, shown open in X, and the rest (the voices, the readings that
+ * `## Em resumo` / `## In short` without that heading, shown open in X, and the rest (the article, the readings that
  * accompany us), folded; without a summary, everything is the rest
  */
 fn split_summary(html: &str) -> (Option<String>, String)
