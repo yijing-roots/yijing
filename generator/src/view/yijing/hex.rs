@@ -75,36 +75,52 @@ fn source_note(ctx: &Ctx, source: HexSource, note: &str, work: Work) -> Markup
   }
 }
 
-fn msl(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str) -> Markup
-{
-  sources_and_translations(ctx, db, docs, msl, path, Work::Zhouyi)
-}
-
-/** the text of each source, side by side, then the translations: for the hexagram and line pages (`Work::Zhouyi`:
- * the oracle words are marked) and for the chapters of the Laozi (`Work::Laozi`) */
-pub fn sources_and_translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Markup
+/** the rows of the sources that `pick` keeps, side by side (None when there is none): the received text open on the
+ * page, the others (the manuscripts) in the folded group */
+fn source_rows(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work, pick: impl Fn(HexSource) -> bool) -> Option<Markup>
 {
   let marks = |m: Markup| if work == Work::Zhouyi { fw(m) } else { m };
-  html!
+  // the simplified text is not very useful for our work here
+  let rows: Vec<(HexSource, &str)> = msl.sources.to_vec().into_iter().filter(|(s, _)| *s != HexSource::Simplified && pick(*s)).collect();
+  if rows.is_empty() { return None; }
+  Some(html!
   {
-    section.sources aria-labelledby="sources"
+    section.sources
     {
       dl {
-        @for (source, text) in msl.sources.to_vec()
+        @for (source, text) in rows
         {
-          @if source != HexSource::Simplified // simplified is not very useful for our work here
-          {
-            dt {
-              (source_cite_in(ctx, source, work))
-              // a note in the reader's language, or the one there is
-              @if let Some(note) = msl.source_notes.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) { (source_note(ctx, source, note, work)) }
-            }
-            dd lang="zh-Hant" translate="no" { (marks(mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path)))) }
+          dt {
+            (source_cite_in(ctx, source, work))
+            // a note in the reader's language, or the one there is
+            @if let Some(note) = msl.source_notes.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) { (source_note(ctx, source, note, work)) }
           }
+          dd lang="zh-Hant" translate="no" { (marks(mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path)))) }
         }
       }
     }
+  })
+}
 
+/** the received text of a passage (open on the page) */
+fn received(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Option<Markup>
+{
+  source_rows(ctx, db, docs, msl, path, work, |s| s == HexSource::Received)
+}
+
+/** the sources of a passage side by side, the received text first, to compare: the manuscripts, the stone
+ * classics… (in the folded group; None when there is only the received text) */
+fn manuscripts(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Option<Markup>
+{
+  if !msl.sources.to_vec().iter().any(|(s, _)| *s != HexSource::Received && *s != HexSource::Simplified) { return None; }
+  source_rows(ctx, db, docs, msl, path, work, |_| true)
+}
+
+/** our translations of a passage, in the reader's language (open on the page) */
+fn translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Markup
+{
+  html!
+  {
     @if let Some(translations) = msl.translations.get(&ctx.t.lang)
     {
       @let mut first = true;
@@ -114,6 +130,33 @@ pub fn sources_and_translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl
         (translation(ctx, db, docs, entry, &format!("{}.translations.{}.{}", path, ctx.t.lang.as_str(), ti), work))
       }
     }
+  }
+}
+
+/** a folded group: its name behind a small arrow, opened with a click (no script: `<details>`) */
+pub fn fold(label: &str, inner: Markup) -> Markup
+{
+  html!
+  {
+    details.fold {
+      summary { (label) }
+      div.fold-body { (inner) }
+    }
+  }
+}
+
+/** a chapter of the Laozi: the received text and the translations open, the other sources (the silk copies,
+ * Guodian) folded, like on the hexagram pages */
+pub fn sources_and_translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Markup
+{
+  let open = received(ctx, db, docs, msl, path, work);
+  let tr = translations(ctx, db, docs, msl, path, work);
+  let other = manuscripts(ctx, db, docs, msl, path, work);
+  html!
+  {
+    @if let Some(o) = open { (o) }
+    (tr)
+    @if let Some(m) = other { (fold(ctx.t.fold_manuscripts, m)) }
   }
 }
 
@@ -196,23 +239,39 @@ fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model
   }
 }
 
-/** `drawn`: the figure is drawn line by line above (nav::line_figure), so the glyph is kept only for screen readers */
-/** `base`: the page in the DB (its path finds the context page HexNN+ / HexNNLk+) */
+/**
+ * A hexagram or line page. Open: the figure, the name, the received text, our translations and our interpretation
+ * (the text of the page X~, under its own heading: a reading, kept apart from the facts), and the link to the context
+ * page X+. Folded, each behind a small arrow: the manuscripts side by side (with the sequence numbers), the variants
+ * recorded in the old texts, and the commentaries of the Ten Wings.
+ *
+ * `drawn`: the figure is drawn line by line above (nav::line_figure), so the glyph is kept only for screen readers.
+ * `base`: the page in the DB (its path finds the context page HexNN+ and the interpretation page HexNN~).
+ */
 pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePage, drawn: bool) -> Markup
 {
   let mut docs = Document::new();
+  let docs = &mut docs;
+  let z = Work::Zhouyi;
+
+  // open
+  let name_tr = page.name.as_ref().map(|n| translations(ctx, db, docs, n, "name", z));
+  let text = received(ctx, db, docs, &page.zhouyi, "zhouyi", z);
+  let text_tr = translations(ctx, db, docs, &page.zhouyi, "zhouyi", z);
+  let interp = crate::view::plus::interpretation(ctx, db, base);
+  let links = crate::view::plus::hex_links(ctx, db, base);
+
+  // folded
+  let name_ms = page.name.as_ref().and_then(|n| manuscripts(ctx, db, docs, n, "name", z));
+  let text_ms = manuscripts(ctx, db, docs, &page.zhouyi, "zhouyi", z);
+  let comms = commentaries(ctx, db, docs, page);
+  let vars = variants(ctx, db, docs, page);
+
   html!
   {
     @if let Some(seq) = &page.seq
     {
       @if drawn { h1.vh { (seq.utf) } } @else { h1.hexagram { (seq.utf) } }
-      dl.seq {
-        // the King Wen number is in the navigation bar
-        dt { cite data-tooltip=(ctx.t.seq_fuxi) { "fu xi" } }
-        dd { (format!("#{}",seq.fuxi)) }
-        dt { cite data-tooltip=(ctx.t.seq_mw) { "mw" } }
-        dd { (format!("#{}",seq.mawangdui)) }
-      }
     } @else {
       // the navigation bar and the figure already say which line this is
       h1.vh { (page.base.title.get(ctx.t.lang).unwrap_or_default()) }
@@ -220,61 +279,124 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
     @if let Some(name) = &page.name
     {
       h1.chinese { (name.sources.get_main()) }
-      h2 { (ctx.t.name) }
-
-      (msl(ctx, db, &mut docs, name, "name"))
+      @if let Some(tr) = name_tr { (tr) }
+      h2.vh { ("Zhou Yi") }
     }
+    @if let Some(t) = text { (t) }
+    (text_tr)
 
-    // a heading only where there are other sections to tell it from (the name, on the hexagram page)
-    @if page.name.is_some() { h2 { ("Zhou Yi") } }
-    (msl(ctx, db, &mut docs, &page.zhouyi, "zhouyi"))
+    (interp)
 
-    // the context page HexNN+ / HexNNLk+ (the words in their time, the echoes in other texts)
-    // and the interpretation page HexNN~ / HexNNLk~ (our readings), when there are
-    (crate::view::plus::hex_links(ctx, db, base))
+    // the context page HexNN+ / HexNNLk+ (the words in their time, the echoes in other texts), when there is one
+    (links)
 
-    @if !page.variants.is_empty()
+    @if page.seq.is_some() || name_ms.is_some() || text_ms.is_some()
     {
-      h2 { (ctx.t.variants) }
-      section.sources.variants
-      {
-        dl {
-          @for (gi, (r, v, items)) in group_variants(&page.variants).iter().enumerate()
+      (fold(ctx.t.fold_manuscripts, html! {
+        @if let Some(seq) = &page.seq
+        {
+          dl.seq {
+            // the King Wen number is in the navigation bar
+            dt { cite data-tooltip=(ctx.t.seq_fuxi) { "fu xi" } }
+            dd { (format!("#{}",seq.fuxi)) }
+            dt { cite data-tooltip=(ctx.t.seq_mw) { "mw" } }
+            dd { (format!("#{}",seq.mawangdui)) }
+          }
+        }
+        // on a hexagram page, the name and the judgement apart
+        @let both = name_ms.is_some() && text_ms.is_some();
+        @if let Some(m) = name_ms { @if both { h3 { (ctx.t.name) } } (m) }
+        @if let Some(m) = text_ms { @if both { h3 { ("Zhou Yi") } } (m) }
+      }))
+    }
+    @if let Some(v) = vars { (fold(ctx.t.variants, v)) }
+    @if let Some(c) = comms { (fold(ctx.t.fold_commentaries, c)) }
+  }
+}
+
+/** the commentaries of the Ten Wings on the passage, received text (and the stones, where we have them): on a
+ * hexagram page the Tuanzhuan (彖傳) and the Xiangzhuan (the 大象), on a line page the Xiangzhuan (the 小象, kept
+ * in the files under the key `tuanzhuan`), and the Wenyan (文言) of Hex01 and Hex02 */
+fn commentaries(ctx: &mut Ctx, db: &DB, docs: &mut Document, page: &HexPage) -> Option<Markup>
+{
+  let is_hex = page.seq.is_some();
+  let list: Vec<(&str, &str, &MultiSourceLang, &str)> = [
+    if is_hex { Some(("Tuanzhuan", "彖傳", &page.tuanzhuan, "tuanzhuan")) } else { Some(("Xiangzhuan", "象傳", &page.tuanzhuan, "tuanzhuan")) },
+    page.xiangzhuan.as_ref().map(|m| ("Xiangzhuan", "象傳", m, "xiangzhuan")),
+    page.wenyan.as_ref().map(|m| ("Wenyan", "文言", m, "wenyan")),
+  ].into_iter().flatten().filter(|(_, _, m, _)| !m.sources.to_vec().is_empty()).collect();
+  if list.is_empty() { return None; }
+  let lang = ctx.t.lang.as_str();
+  Some(html!
+  {
+    section.sources.commentaries
+    {
+      dl {
+        @for (name, zh, m, path) in &list
+        {
+          @for (source, text) in m.sources.to_vec()
           {
-            div.vrow {
-            dt {
-              @for (k, (i, x)) in items.iter().enumerate()
-              {
-                @if k > 0 { ", " }
-                (source_cite(ctx, x.s))
-                @if let Some(e) = &x.e { " " span lang="zh-Hant" translate="no" data-tooltip=[x.et.as_deref()] { (mkdwn_inline(ctx, db, &mut docs, e, &format!("variants.{}.e", i))) } }
-                // when: the quotation's own date, or the source's
-                @if let Some(d) = &x.d { " " span.vdate { (d) } }
-                @else if let Some(d) = x.s.date(ctx.t.lang) { " " span.vdate.short { (d) } }
+            @if source != HexSource::Simplified
+            {
+              dt {
+                cite data-tooltip=(zh) { a href=(format!("/{}/sources/{}.html", lang, name)) { (name) } }
+                @if source != HexSource::Received { span.src-note { span.sep { " · " } (source_cite(ctx, source)) } }
               }
-            }
-            dd {
-              span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, &mut docs, &format!("{} → {}", r, v), &format!("variants.{}.v", gi))) }
-              @let refs: Vec<&String> = { let mut rs: Vec<&String> = Vec::new(); for (_, x) in items.iter() { if let Some(p) = x.note(ctx.t.lang) { if !rs.contains(&p) { rs.push(p); } } } rs };
-              @if !refs.is_empty()
-              {
-                // the references are shown on hover / tap only, to keep the list minimal
-                " "
-                span.ref-mark.has-tip tabindex="0" aria-label=(ctx.t.variants_ref) {
-                  "※"
-                  span.tip-body {
-                    @for (k, p) in refs.iter().enumerate() { @if k > 0 { br; } (mkdwn_inline(ctx, db, &mut docs, p, &format!("variants.{}.p{}", gi, k))) }
-                  }
-                }
-              }
-            }
+              dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
             }
           }
         }
       }
+      @for (_, _, m, path) in &list { (translations(ctx, db, docs, m, path, Work::Zhouyi)) }
     }
-  }
+  })
 }
+
+/** the variant readings recorded in the old texts and the collations (None when there is none) */
+fn variants(ctx: &mut Ctx, db: &DB, docs: &mut Document, page: &HexPage) -> Option<Markup>
+{
+  if page.variants.is_empty() { return None; }
+  Some(html!
+  {
+    section.sources.variants
+    {
+      dl {
+        @for (gi, (r, v, items)) in group_variants(&page.variants).iter().enumerate()
+        {
+          div.vrow {
+          dt {
+            @for (k, (i, x)) in items.iter().enumerate()
+            {
+              @if k > 0 { ", " }
+              (source_cite(ctx, x.s))
+              @if let Some(e) = &x.e { " " span lang="zh-Hant" translate="no" data-tooltip=[x.et.as_deref()] { (mkdwn_inline(ctx, db, docs, e, &format!("variants.{}.e", i))) } }
+              // when: the quotation's own date, or the source's
+              @if let Some(d) = &x.d { " " span.vdate { (d) } }
+              @else if let Some(d) = x.s.date(ctx.t.lang) { " " span.vdate.short { (d) } }
+            }
+          }
+          dd {
+            span lang="zh-Hant" translate="no" { (mkdwn_inline(ctx, db, docs, &format!("{} → {}", r, v), &format!("variants.{}.v", gi))) }
+            @let refs: Vec<&String> = { let mut rs: Vec<&String> = Vec::new(); for (_, x) in items.iter() { if let Some(p) = x.note(ctx.t.lang) { if !rs.contains(&p) { rs.push(p); } } } rs };
+            @if !refs.is_empty()
+            {
+              // the references are shown on hover / tap only, to keep the list minimal
+              " "
+              span.ref-mark.has-tip tabindex="0" aria-label=(ctx.t.variants_ref) {
+                "※"
+                span.tip-body {
+                  @for (k, p) in refs.iter().enumerate() { @if k > 0 { br; } (mkdwn_inline(ctx, db, docs, p, &format!("variants.{}.p{}", gi, k))) }
+                }
+              }
+            }
+          }
+          }
+        }
+      }
+    }
+  })
+}
+
 /** the variants with the same received text and variant, in order of first appearance */
 fn group_variants(vs: &[crate::model::yijing::variants::Variant]) -> Vec<(String, String, Vec<(usize, &crate::model::yijing::variants::Variant)>)>
 {

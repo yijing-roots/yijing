@@ -1719,3 +1719,63 @@ details.shared-parts[open] > summary { margin-bottom: 0.75rem; }
   header.site nav { gap: 0.25rem 0.5rem; }
   header.site .langs { gap: 0.4rem; padding-left: 0.5rem; }
 }
+
+/* the hexagram and line pages, and the chapters of the Daodejing (2026-12-14, the person asked for "setinhas"):
+ * the essential open (the name, the received text, our translations and interpretation), the rest folded behind
+ * a small arrow, no script (hex.rs `fold`): the manuscripts, the variants, the commentaries */
+details.fold { margin: 0.5rem 0 0; font-size: var(--text-small); }
+:not(details.fold) + details.fold { margin-top: 3rem; }
+details.fold > summary {
+  cursor: pointer;
+  color: var(--muted);
+  width: fit-content;
+  padding: 0.35rem 0;
+  letter-spacing: 0.04em;
+}
+details.fold > summary::marker { color: var(--half-color); }
+details.fold > summary:hover, details.fold > summary:focus-visible { color: var(--color); }
+details.fold[open] > summary { color: var(--color); }
+details.fold > .fold-body {
+  font-size: var(--text-size);
+  padding: 1rem 0 2rem;
+  border-bottom: 1px solid #1e2024;
+}
+details.fold dl.seq { margin: 0 0 1.5rem; text-align: left; }
+article.hex details.fold h3 {
+  font-family: 'JetBrainsMono', 'LXGW WenKai TC';
+  font-size: var(--text-vsmall);
+  font-weight: 400;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 2rem 0 1rem;
+}
+article.hex details.fold h3:first-child { margin-top: 0; }
+
+/* our interpretation (the text of X~), in the hexagram or line page X: after the facts, under its own heading */
+section.interpretation { margin-top: var(--section-gap); }
+section.interpretation > h2 { margin-bottom: 0.5rem; }
+p.interp-intro {
+  text-align: center;
+  color: var(--muted);
+  font-size: var(--text-small);
+  font-style: italic;
+  margin-bottom: 2.5rem;
+}
+section.interpretation h3 {
+  font-size: var(--text-large);
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #1e2024;
+}
+section.interpretation h4 {
+  font-family: 'JetBrainsMono', 'LXGW WenKai TC';
+  font-size: var(--text-small);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-top: 2.5rem;
+}
+section.interpretation ul { margin-bottom: 1.5rem; }
+section.interpretation li { margin-bottom: 0.6rem; }

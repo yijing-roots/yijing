@@ -280,6 +280,19 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
           if let Some(dest) = write_redirect(db, page, lang)? { built.pages.push((dest, path.to_path_buf())); }
           continue;
         }
+        if let Some(target) = plus::interpretation_of(db, page)
+        {
+          // an interpretation page X~: its text is shown in X, and X~.html sends the reader there
+          if let Some(title) = target.title.get(lang)
+          {
+            let dest = dist.join(relative_adress_of_page(page, lang));
+            if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
+            fs::write(&dest, crate::view::redirect::interpretation(&crate::utils::absolute_adress_of_page(target, lang),
+              plus::interpretation_anchor(lang), title, lang, config::base()))?;
+            built.pages.push((dest, path.to_path_buf()));
+          }
+          continue;
+        }
         let Some(title) = page.title.get(lang) else { continue };
         info!("building {} ({})", shown(path), lang);
         if li == 0 { if let Some(problem) = plus::check_interpretation(db, page) { crate::warn!("{}: {}", shown(path), problem); } }
