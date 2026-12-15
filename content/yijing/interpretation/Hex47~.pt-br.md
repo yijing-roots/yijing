@@ -33,3 +33,6 @@ O [[Laozi]] tem ainda outra porta, no [[Daodejing 27]]: 善閉無關楗而不可
 * [[Peter Muller]]: "Your words have no authenticity. No one will listen to you." E logo depois: "Do not try to convince anyone – except yourself!" ("não tente convencer ninguém, a não ser você mesmo").
 * [[Bradford Hatcher]]: o sábio, nos tempos de esgotamento, "makes no speeches and speaks no promises that he hasn't the power to keep" ("não faz discursos e não faz promessas que não tem o poder de cumprir").
 * Sebastian, [[Mysterious Center]] ([o Yijing no site dele](https://mysterious.center/yi/yijing/)): "**Gathering Maturity**, **Aligning Toward Completion**, great people auspicious, not having trouble or regret, with explanations not believed." Os destaques são dele: as quatro palavras (亨, 貞).
+
+---
+A conversa inteira, como foi: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-14%20Hex47.md).
