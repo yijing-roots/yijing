@@ -2,7 +2,7 @@
 title: Hex03 - interpretação
 ---
 ## Em resumo
-屯 é o broto que fura a terra. Antes de subir, ele cresce para baixo: primeiro a raiz. É um momento muito bom (元亨利貞), mas não de partidas: 勿用有攸往, "não tenha um destino". O broto não escolhe ainda para onde vai crescer; ele se firma (利建侯, "é bom estabelecer um senhor"). Para quem quer partir, tudo é dificuldade, e é isso que as linhas mostram: travado, rodando no lugar, os cavalos que não andam. Para quem está criando raiz, é exatamente o que tem que ser. E para emergir é preciso fé de que se chegará ao Sol.
+O broto emerge. A realização divina toma forma. É hora de se fortalecer, trabalhar as raízes. Não tenha um destino.
 
 ## As nossas vozes
 ### Cauê
