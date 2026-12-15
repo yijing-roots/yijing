@@ -20,7 +20,7 @@ Ctrl-C stops everything and removes the worktree (the built site stays in DIST).
 Network: only git (fetch from origin) and gh. A change to the generator itself needs a restart.
 """
 
-import argparse, json, os, shutil, signal, subprocess, sys, tempfile, time
+import argparse, functools, http.server, json, os, shutil, signal, subprocess, sys, tempfile, threading, time
 from pathlib import Path
 
 LABEL = "live"
@@ -157,6 +157,38 @@ class Snapshot:
 
 # --- the program ---------------------------------------------------------------------------------------------
 
+BUILDING = """<!DOCTYPE html><html lang="pt-br"><head><meta charset="utf-8"><meta http-equiv="refresh" content="3">
+<title>construindo o site…</title><style>body{font-family:sans-serif;margin:4rem auto;max-width:32rem;color:#555;line-height:1.5}</style>
+</head><body><p><b>Construindo o site…</b> a página abre sozinha quando o primeiro build terminar.</p>
+<p><i>Building the site… this page reloads by itself when the first build is done.</i></p></body></html>"""
+
+
+def serve(dist, port, started):
+    """a static server on dist; until the first build of this run is done (dist/pt-br/index.html written after
+    `started`), a page that is not there yet answers "construindo o site…" and reloads itself (Cauê, 2026-12-14)"""
+    built = lambda: (dist / "pt-br" / "index.html").exists() and (dist / "pt-br" / "index.html").stat().st_mtime >= started
+
+    class Handler(http.server.SimpleHTTPRequestHandler):
+        def send_error(self, code, message=None, explain=None):
+            if code == 404 and not built():
+                body = BUILDING.encode("utf-8")
+                self.send_response(503)
+                self.send_header("Content-Type", "text/html; charset=utf-8")
+                self.send_header("Content-Length", str(len(body)))
+                self.send_header("Cache-Control", "no-store")
+                self.end_headers()
+                self.wfile.write(body)
+                return
+            super().send_error(code, message, explain)
+
+        def log_message(self, *a):
+            pass
+
+    httpd = http.server.ThreadingHTTPServer(("127.0.0.1", port), functools.partial(Handler, directory=str(dist)))
+    threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    return httpd
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0], formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--once", action="store_true", help="build once (generator --check) and exit")
@@ -204,13 +236,13 @@ def main():
             say(f"serve it with: python3 -m http.server {args.port} -b 127.0.0.1 -d '{dist}'")
             return code
 
+        started = time.time() - 1
         children.append(subprocess.Popen(gen, cwd=wt / "generator", env=env))
         if args.no_serve:
             say(f"serve it with: python3 -m http.server {args.port} -b 127.0.0.1 -d '{dist}'")
         else:
             dist.mkdir(parents=True, exist_ok=True)
-            children.append(subprocess.Popen([sys.executable, "-I", "-m", "http.server", str(args.port), "-b", "127.0.0.1",
-                                              "-d", str(dist)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL))
+            serve(dist, args.port, started)
             say(f"serving http://localhost:{args.port}/pt-br/index.html")
         say("watching your tree (Ctrl-C to stop)")
 

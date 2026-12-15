@@ -5,6 +5,7 @@ title: Hex23 - contexto
 * **剝** (esfolar, descascar, cortar)
     * 中田有廬，疆埸有瓜。是剝是菹，獻之皇祖 ([[Shijing]], 小雅 信南山): "no meio do campo há uma cabana, na borda há melões: descascam-nos, curtem-nos e oferecem ao grande ancestral".
     * 或剝或亨，或肆或將 ([[Shijing]], 小雅 楚茨): no sacrifício, "uns esfolam (as vítimas), outros cozinham, outros dispõem, outros apresentam".
+* **Fuyang, o julgamento** (tira 112): …□冬得不喜罪人不吉. O 剝：不利有攸往 se perdeu na parte quebrada da tira; o que sobra é o fim da frase de adivinhação que o copista de Fuyang acrescenta depois de cada texto (冬得, "no fim, consegue"; 不喜, "não há alegria"; 罪人不吉, "para quem está preso, não é auspicioso"), não o Zhouyi. O ponto (・) de 初六, logo depois, marca o começo da primeira linha.
 
 ## Comentários antigos
 * **馬融** (via [[Jingdian Shiwen]]): 剥〈……馬云落也文云裂也……〉 — 剝 é 落, "cair (as folhas)"; o [[Shuowen Jiezi]]: 裂, "rasgar".

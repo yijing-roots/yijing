@@ -35,7 +35,27 @@ cargo run -- --help    # the other options
 
 Each build removes from `dist/` the files it did not write (pages deleted or renamed in `content/`).
 
-The site is published at **https://yiji.ng/** (GitHub Pages): every push to `main` builds it (`.github/workflows/pages.yml`, with the fonts, failing on any content error) and deploys it. The urls of the site start at the root of its host; to serve it under a sub-path, build with `--base`, e.g. `cargo run -- --check --base /yijing` for https://yijing-roots.github.io/yijing/ (in the workflow: `SITE_BASE`).
+### The live site on your machine
+The published site is `main` plus every open PR labelled `live`, merged on the fly. To see the same thing locally, with your own uncommitted work on top:
+
+```bash
+python3 -I research/tools/live.py    # http://localhost:8017/ ; rebuilds when your files change
+```
+
+It needs the GitHub CLI (`gh`, logged in) to list the PRs. Until the first build is done, a page that is not there yet says "construindo o site…" and reloads by itself. It merges `origin/main` + the `live` PRs + a snapshot of your working tree in a temporary worktree (your tree and index are never touched), builds and serves it. On a conflict it lists the files and keeps the last good build. Options: `--no-prs`, `--only N...`, `--once`, `--port`, `--no-fonts`, `--no-fetch` (see `research/tools/README.md`).
+
+### Merging the shared notes (once per clone)
+`notes/review.md` and `research/chardata/forms.yaml` are written by many branches at once. Git merges them section by section with our own driver (`.gitattributes`), but each clone has to turn it on once:
+
+```bash
+git config merge.sections.name "section-aware merge"
+git config merge.sections.driver "python3 research/tools/merge_shared.py %O %A %B %P"
+```
+
+Without it, `git merge` stops with a conflict in those files that the driver would have solved. The publishing workflow turns it on by itself.
+
+### Publishing
+The site is published at **https://yiji.ng/** (GitHub Pages): every push to `main` (and every change to a `live` PR) builds it (`.github/workflows/pages.yml`: `main` + the `live` PRs, with the fonts, failing on any content error) and deploys it. The urls of the site start at the root of its host; to serve it under a sub-path, build with `--base`, e.g. `cargo run -- --check --base /yijing` for https://yijing-roots.github.io/yijing/ (in the workflow: `SITE_BASE`).
 
 ## Licence
 Content under CC BY-NC 4.0, code under PolyForm Noncommercial 1.0.0; see [LICENSE.md](LICENSE.md).
