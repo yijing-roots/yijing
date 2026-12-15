@@ -1,0 +1,14 @@
+===== 皦  a:0  b:2  c:1  d:3  x:5
+-- b Primaveras e Outonos (770-c. 450 AEC): 2 occurrences, 2 clusters
+  [如皦] x1
+     詩經 國風 大車 #0: 有如皦日  ‖ 謂予不信，有如皦日。
+  [皦如] x1
+     論語 八佾第三 #0: 皦如也  ‖ 從之，純如也，皦如也，繹如也。
+-- c Reinos Combatentes (c. 450-221 AEC): 1 occurrences, 1 clusters
+  [不皦] x1
+     道德經? 14 #0: 其上不皦  ‖ 其上不皦，其下不昧。
+-- d Han (206 AEC - 220 EC): 3 occurrences, 2 clusters
+  [皦然] x2
+     春秋繁露 卷13 #0: 其驗皦然也  ‖ 故氣同則會，聲比則應，其驗皦然也。
+  [皦如] x1
+     史記 卷47 #0: 皦如  ‖ 始作翕如，縱之純如，皦如，繹如也，以成。

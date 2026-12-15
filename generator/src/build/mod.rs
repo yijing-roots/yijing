@@ -20,6 +20,7 @@ use crate::ctx::Ctx;
 use crate::db::DB;
 use crate::input::markdown::{Document, Transformer};
 use crate::model::yijing::hex::HexPage;
+use crate::model::laozi::LaoziPage;
 use crate::model::{BasePage, ChinesePage, Language};
 use crate::utils::relative_adress_of_page;
 use crate::view::chinese;
@@ -124,11 +125,27 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
     let fig = nav::line_figure(ctx, hexes, &stem);
     let drawn = !fig.0.is_empty();
     let body = hex::body(ctx, db, &meta, page, drawn);
+    // a hexagram page: the navigation and the figure fill the first screen, alone (Cauê, 2026-12-14; css .first-screen)
+    if meta.seq.is_some() { return Ok(Some((maud::html! { div.first-screen { (nav) (fig) } (body) }, "hex"))); }
     return Ok(Some((maud::html! { (nav) (fig) (body) }, "hex")));
   }
 
   let mut transformer = Transformer::new(db, lang, &raw, shown(&path), offset);
   let html_body = transformer.transform_markdown(&mut Document::new(), &mut ctx.all_chars, &parsed.content);
+
+  // a chapter of the Laozi (content/daodejing/Daodejing NN.md): the text of each source, like a hexagram page
+  // (the texts are in the stub NN.md: a NN.pt-br.md with its own words and title takes them from there)
+  let laozi_json = || -> anyhow::Result<serde_json::Value> {
+    if json().get("text").is_some() || path == entry { return Ok(json()); }
+    Ok(matter.parse(&fs::read_to_string(entry)?).data.map(|d| d.into()).unwrap_or_default())
+  };
+  if is_laozi_chapter(entry) && laozi_json()?.get("text").is_some()
+  {
+    let Some(meta) = front_matter::<LaoziPage>(entry, laozi_json()?) else { return Ok(None) };
+    let body = crate::view::laozi::body(ctx, db, &meta, title, html_body);
+    let more = plus::link(ctx, db, page, ctx.t.extended_link);
+    return Ok(Some((maud::html! { (body) (more) }, "wiki laozi")));
+  }
 
   if entry.parent().and_then(|v| v.file_name()) == Some(OsStr::new("chinese"))
   {
@@ -159,6 +176,12 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
   Ok(Some((PreEscaped(body), "wiki")))
 }
 
+/** a page of content/daodejing (the chapters are the ones with a `text` in their front matter) */
+fn is_laozi_chapter(entry: &Path) -> bool
+{
+  entry.strip_prefix(config::content()).map_or(false, |p| p.starts_with("daodejing"))
+}
+
 /** the name of a character page (content/chinese/C.md, C.pt-br.md…: C), None for any other page */
 fn char_name(entry: &Path) -> Option<String>
 {
@@ -167,13 +190,17 @@ fn char_name(entry: &Path) -> Option<String>
   Some(name)
 }
 
-/** the text of a page file, with the markers of a character page filled (see `charblocks`) */
+/** the text of a page file, with the markers of a character page filled, and the shared parts at the end of a
+ * context page or a chapter of the Daodejing (see `charblocks`) */
 fn read_page(blocks: &charblocks::Data, entry: &Path, path: &Path, lang: Language) -> anyhow::Result<String>
 {
   let raw = fs::read_to_string(path)?;
   Ok(match char_name(entry) {
     Some(c) => blocks.expand(&raw, &c, lang, &shown(path)),
-    None => raw,
+    None => {
+      let name = entry.file_name().and_then(|f| f.to_str()).and_then(|f| f.split('.').next()).unwrap_or("");
+      blocks.with_shared(&raw, name, lang)
+    }
   })
 }
 
@@ -253,6 +280,19 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
         {
           // an old name: a page that sends to the new one, in every language the new page has
           if let Some(dest) = write_redirect(db, page, lang)? { built.pages.push((dest, path.to_path_buf())); }
+          continue;
+        }
+        if let Some(target) = plus::interpretation_of(db, page)
+        {
+          // an interpretation page X~: its text is shown in X, and X~.html sends the reader there
+          if let Some(title) = target.title.get(lang)
+          {
+            let dest = dist.join(relative_adress_of_page(page, lang));
+            if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
+            fs::write(&dest, crate::view::redirect::interpretation(&crate::utils::absolute_adress_of_page(target, lang),
+              plus::interpretation_anchor(lang), title, lang, config::base()))?;
+            built.pages.push((dest, path.to_path_buf()));
+          }
           continue;
         }
         let Some(title) = page.title.get(lang) else { continue };
