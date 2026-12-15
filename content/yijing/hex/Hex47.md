@@ -28,6 +28,17 @@ zhouyi: # judgement
     fu: …言不…
     mw: 困亨貞大人吉无咎有言不信乚
     sh: …
+  translations:
+    pt-br:
+      - phrases:
+          - o: 困：亨，貞
+            t: "a porta fechada: [[亨|entrega (ato de fé)]] e [[貞|pôr em prática]]"
+          - o: 大人吉
+            t: Grande Pessoa favorável
+          - o: 无咎
+            t: não há erro
+          - o: 有言不信
+            t: ter palavra não crida
 tuanzhuan: # commentary
   sources:
     re: |

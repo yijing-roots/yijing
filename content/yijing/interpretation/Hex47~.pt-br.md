@@ -2,7 +2,7 @@
 title: Hex47 - interpretação
 ---
 ## Em resumo
-困 desenha uma madeira atravessada numa moldura: a trave da porta. É o tempo de estar retido, em que a palavra não passa. Ela não passa quando quem fala não está nela, e também quando é verdadeira, porque a palavra verdadeira não é bonita e não convence (有言不信). A pessoa inteira (大人) não força a porta: continua sendo o que é, sem precisar convencer, e por isso vai bem. As linhas mostram o que nos prende, muitas vezes aquilo que seguramos, e a saída: devagar, a palavra volta (乃徐有說), e passar, apesar do medo, é bom. Uma porta fechada ainda é uma porta.
+A porta está fechada. As palavras da Grande Pessoa não saem; ou, se saem, não são escutadas. A palavra verdadeira não agrada.
 
 ## As nossas vozes
 ### Cauê
