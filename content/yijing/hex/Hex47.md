@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex47
+  pt-br: Hex47 - A Porta Fechada
   en: Hex47
 seq:
   kingwen: 47
@@ -15,6 +15,11 @@ name:
     wj: 囷
     ma: 困
     sh: …
+  translations:
+    pt-br:
+      - phrases:
+          - o: 困
+            t: A Porta Fechada
 
 zhouyi: # judgement
   sources:
