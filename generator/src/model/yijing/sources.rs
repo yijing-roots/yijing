@@ -76,7 +76,25 @@ pub enum HexSource
   Quote,
   /** The suggested version, from the sources */
   #[serde(alias = "sg")]
-  Suggested
+  Suggested,
+  /** The Laozi: Guodian bamboo slips (郭店楚簡, c. 300 BCE), groups 甲/乙/丙 (not transcribed yet) */
+  #[serde(alias = "gd")]
+  Guodian,
+  /** The Laozi: Mawangdui silk copy A (老子甲本, before 168 BCE), the Wikisource transcription */
+  #[serde(alias = "mw-a")]
+  MwLaoziA,
+  /** The Laozi: Mawangdui silk copy B (老子乙本, before 168 BCE), the Wikisource transcription */
+  #[serde(alias = "mw-b")]
+  MwLaoziB,
+}
+
+/** the text a source row belongs to: the same sources (re, mw…) say different things in the Zhou Yi and in the
+ * Laozi (the received text is another book; the oracle words are marked only in the Zhou Yi) */
+#[derive(Debug, PartialEq, Eq, Clone, Copy)]
+pub enum Work
+{
+  Zhouyi,
+  Laozi,
 }
 
 impl HexSource
@@ -86,10 +104,13 @@ impl HexSource
     HexSource::Received,
     HexSource::Simplified,
     HexSource::Shanghai,
+    HexSource::Guodian,
     HexSource::Tsinghua,
     HexSource::TsinghuaShifa,
     HexSource::Wangjiatai,
     HexSource::Mawangdui,
+    HexSource::MwLaoziA,
+    HexSource::MwLaoziB,
     HexSource::MwErsanzi,
     HexSource::MwXici,
     HexSource::MwZhong,
@@ -127,6 +148,7 @@ impl HexSource
       Self::MwYao => "mw-yao", Self::MwMiuhe => "mw-mh", Self::MwZhaoli => "mw-zl", Self::Shuowen => "sw",
       Self::Shiwen => "jd", Self::Jijie => "jj", Self::TangStone => "ts", Self::SongPrint => "sn",
       Self::Jiaokanji => "jk", Self::Quote => "yin",
+      Self::Guodian => "gd", Self::MwLaoziA => "mw-a", Self::MwLaoziB => "mw-b",
     }
   }
 
@@ -136,7 +158,9 @@ impl HexSource
   {
     let pt = matches!(lang, crate::model::Language::PtBr);
     let (p, e) = match self {
-      Self::Shanghai | Self::Tsinghua | Self::TsinghuaShifa => ("c. 300 AEC", "c. 300 BCE"),
+      Self::Shanghai | Self::Tsinghua | Self::TsinghuaShifa | Self::Guodian => ("c. 300 AEC", "c. 300 BCE"),
+      // the tomb was closed in 168 BCE; the copies are older (A before B), how much is debated
+      Self::MwLaoziA | Self::MwLaoziB => ("antes de 168 AEC", "before 168 BCE"),
       Self::Wangjiatai => ("séc. III AEC", "3rd c. BCE"),
       Self::Mawangdui | Self::MwErsanzi | Self::MwXici | Self::MwZhong | Self::MwYao | Self::MwMiuhe | Self::MwZhaoli => ("c. 168 AEC", "c. 168 BCE"),
       Self::Fuyang => ("c. 165 AEC", "c. 165 BCE"),
@@ -173,6 +197,7 @@ impl HexSource
       Self::MwZhong => "Mawangdui Zhong", Self::MwYao => "Mawangdui Yao", Self::MwMiuhe => "Mawangdui Miu He",
       Self::MwZhaoli => "Mawangdui Zhao Li", Self::Shuowen => "Shuowen Jiezi", Self::Shiwen => "Jingdian Shiwen", Self::Jijie => "Zhouyi Jijie",
       Self::TangStone => "Tang Stone Classics", Self::SongPrint => "Song print", Self::Jiaokanji => "Jiaokanji", Self::Quote => "引",
+      Self::Guodian => "Guodian", Self::MwLaoziA => "Mawangdui A", Self::MwLaoziB => "Mawangdui B",
     }
   }
 
@@ -212,6 +237,9 @@ impl HexSource
       Self::SongPrint => if pt { "Edição impressa do início dos Song do Sul (南宋初刻本, séc. XII)" } else { "Early Southern Song printed edition (南宋初刻本, 12th c.)" },
       Self::Jiaokanji => if pt { "阮元, 周易注疏校勘記 (c. 1808, impresso em 1815-16): as variantes das edições antigas (segue qual)" } else { "阮元, 周易注疏校勘記 (c. 1808, printed 1815-16): the variants of the old editions (which one follows)" },
       Self::Quote => if pt { "Citação do Yi em outro texto (segue qual)" } else { "A quotation of the Yi in another text (which one follows)" },
+      Self::Guodian => if pt { "Tiras de bambu de Guodian (郭店楚簡, c. 300 AEC): três grupos (甲, 乙, 丙) com partes do Laozi" } else { "The Guodian bamboo slips (郭店楚簡, c. 300 BCE): three groups (甲, 乙, 丙) with parts of the Laozi" },
+      Self::MwLaoziA => if pt { "Mawangdui, a cópia A do Laozi em seda (老子甲本, antes de 168 AEC), na transcrição do Wikisource" } else { "Mawangdui, copy A of the Laozi on silk (老子甲本, before 168 BCE), in the Wikisource transcription" },
+      Self::MwLaoziB => if pt { "Mawangdui, a cópia B do Laozi em seda (老子乙本, antes de 168 AEC), na transcrição do Wikisource" } else { "Mawangdui, copy B of the Laozi on silk (老子乙本, before 168 BCE), in the Wikisource transcription" },
       _ => "",
     }
   }
@@ -230,9 +258,31 @@ impl HexSource
       Self::MwErsanzi | Self::MwXici | Self::MwZhong | Self::MwYao | Self::MwMiuhe | Self::MwZhaoli => Some("Mawangdui Yizhuan"),
       Self::Shuowen => Some("Shuowen Jiezi"), Self::Shiwen => Some("Jingdian Shiwen"), Self::Jijie => Some("Zhouyi Jijie"),
       Self::TangStone => Some("Tang Stone Classics"), Self::SongPrint => Some("Nan Song Chukeben"), Self::Jiaokanji => Some("Ruan Yuan Jiaokanji"),
+      Self::Guodian => Some("Guodian"), Self::MwLaoziA | Self::MwLaoziB => Some("Mawangdui Laozi"),
       _ => None,
     }
   }
+
+  /** the description, in the text it is used for (the received Laozi is not the received Zhou Yi) */
+  pub fn description_in(&self, ctx: &Ctx, work: Work) -> &'static str
+  {
+    match (work, self) {
+      (Work::Laozi, Self::Received) => ctx.t.laozi_received_desc,
+      _ => self.description(ctx),
+    }
+  }
+
+  /** the source page, in the text it is used for */
+  pub fn page_in(&self, work: Work) -> Option<&'static str>
+  {
+    match (work, self) {
+      (Work::Laozi, Self::Received) => Some("Laozi"),
+      _ => self.page(),
+    }
+  }
+
+  /** the sources of the Laozi pages, in the order they are shown */
+  pub const LAOZI: &[HexSource] = &[HexSource::Received, HexSource::Guodian, HexSource::MwLaoziA, HexSource::MwLaoziB];
 }
 
 /** one phrase of a translation (see CLAUDE.md, "Translations") */
@@ -299,9 +349,10 @@ fn one_or_many<'de, D: serde::Deserializer<'de>>(d: D) -> Result<Vec<String>, D:
 pub struct MultiSourceLang
 {
   pub sources: MultiSource,
-  /** a short note shown after a source's alias, e.g. which manuscript: `source_notes: {dh: P.2530}` */
+  /** a short note shown after a source's alias, e.g. which manuscript: `source_notes: {dh: P.2530}`; a note
+   * with words can be given per language: `source_notes: {mw-a: {pt-br: colunas 9-12, en: columns 9-12}}` */
   #[serde(default)]
-  pub source_notes: HashMap<HexSource, String>,
+  pub source_notes: HashMap<HexSource, crate::model::MultiLang>,
   /** for each language, one or more translations */
   #[serde(default)]
   pub translations: HashMap<Language, Vec<TranslationEntry>>,

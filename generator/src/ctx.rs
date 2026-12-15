@@ -43,6 +43,10 @@ pub struct Translations
   pub sec_sources_desc: &'static str,
   pub sec_history_desc: &'static str,
   pub hex_index_desc: &'static str,
+  /** the Daodejing section on the home page, and the received Laozi in the source rows of its chapters */
+  pub sec_daodejing: &'static str,
+  pub sec_daodejing_desc: &'static str,
+  pub laozi_received_desc: &'static str,
   pub symbols_desc: &'static str,
 
   // sources
@@ -70,10 +74,17 @@ pub struct Translations
   pub transl_or: &'static str,
   /** the link from a hexagram or line page to its context page (HexNNLk+) */
   pub context_link: &'static str,
-  /** the link from a hexagram or line page to its interpretation page (HexNNLk~) */
-  pub interpretation_link: &'static str,
   /** the link from any other page X to its extended page X+ */
   pub extended_link: &'static str,
+  /** on a hexagram or line page: the heading of the interpretation (the text of X~, shown in X; also its anchor),
+   * the line under it, and the note when X~ has text only in the other language */
+  pub interpretation_title: &'static str,
+  pub interpretation_intro: &'static str,
+  pub interpretation_untranslated: &'static str,
+  /** the folded part of the interpretation (all but the `## Em resumo` section) */
+  pub interpretation_more: &'static str,
+  /** on a hexagram or line page and a chapter of the Daodejing: the folded groups (opened with a click) */
+  pub fold_manuscripts: &'static str,
   /** on a page that has text only in the other language: the note, and the link to the other language */
   pub untranslated: &'static str,
   pub untranslated_link: &'static str,
@@ -117,6 +128,9 @@ impl Translations
       sec_sources_desc: "Manuscritos, livros e artigos citados",
       sec_history_desc: "O contexto histórico",
       hex_index_desc: "O texto de cada hexagrama e de cada linha, em todos os manuscritos",
+      sec_daodejing: "Daodejing",
+      sec_daodejing_desc: "O Laozi (老子), capítulo por capítulo: o texto recebido e as cópias em seda de Mawangdui",
+      laozi_received_desc: "Texto recebido do Laozi, edição de 王弼 (séc. III EC), sem as notas dele, na edição do Wikisource",
       symbols_desc: "O que os desenhos dos caracteres mostram",
 
       simplified: "Simplificada",
@@ -140,8 +154,12 @@ impl Translations
 
       transl_or: "ou",
       context_link: "contexto",
-      interpretation_link: "interpretação",
       extended_link: "aprofundar",
+      interpretation_title: "Interpretação",
+      interpretation_intro: "A nossa leitura: sempre uma aproximação.",
+      interpretation_untranslated: "A interpretação ainda não foi traduzida para o português.",
+      interpretation_more: "A interpretação inteira",
+      fold_manuscripts: "Manuscritos",
       untranslated: "Esta página ainda não foi traduzida para o português.",
       untranslated_link: "Ler em inglês",
     }
@@ -183,6 +201,9 @@ impl Translations
       sec_sources_desc: "Manuscripts, books and articles cited",
       sec_history_desc: "The historical context",
       hex_index_desc: "The text of every hexagram and line, in every manuscript",
+      sec_daodejing: "Daodejing",
+      sec_daodejing_desc: "The Laozi (老子), chapter by chapter: the received text and the Mawangdui silk copies",
+      laozi_received_desc: "The received text of the Laozi, 王弼's edition (3rd c. CE), without his notes, in the Wikisource edition",
       symbols_desc: "What the drawings of the characters show",
 
       simplified: "Received Simplified",
@@ -206,8 +227,12 @@ impl Translations
 
       transl_or: "or",
       context_link: "context",
-      interpretation_link: "interpretation",
       extended_link: "in depth",
+      interpretation_title: "Interpretation",
+      interpretation_intro: "Our reading: always an approximation.",
+      interpretation_untranslated: "The interpretation is not translated into English yet.",
+      interpretation_more: "The whole interpretation",
+      fold_manuscripts: "Manuscripts",
       untranslated: "This page is not translated into English yet.",
       untranslated_link: "Read it in Portuguese",
     }

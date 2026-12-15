@@ -1127,6 +1127,9 @@ a[href*=":"]::after {
 
 /* phones: a compact header */
 @media (max-width: 699px) {
+  header.site {
+    gap: 0.5rem 0.9rem;   /* the title and the nav on one line on a phone */
+  }
   header.site .site-sub {
     display: none;
   }
@@ -1492,6 +1495,18 @@ p.tr-by {
   .sources dt .src-note .sep { display: none; }
 }
 
+/* an alias with a hyphen (mw-a, mw-zh) never breaks */
+.sources dt cite { white-space: nowrap; }
+
+/* the chapters of the Laozi have longer notes (the columns of the silk, its order): under the alias, in a
+ * narrow column, so the texts keep their width */
+article.laozi .sources dl { grid-template-columns: fit-content(11rem) minmax(0, 1fr); }
+article.laozi .sources dt .src-note { display: block; white-space: normal; font-size: 0.9em; }
+article.laozi .sources dt .src-note .sep { display: none; }
+@media (max-width: 699px) {
+  article.laozi .sources dl { grid-template-columns: fit-content(6.5rem) minmax(0, 1fr); }
+}
+
 .sources dt .src-note a {
   color: inherit;
   text-decoration-color: var(--half-color);
@@ -1509,18 +1524,21 @@ article.hex h2 {
   color: var(--muted);
 }
 
-article.hex .sources dd {
+/* the chapters of the Laozi show their sources the same way (2026-12-14) */
+article.hex .sources dd, article.laozi .sources dd {
   font-size: 1.2em;
   letter-spacing: 0.04em;
 }
 
-article.hex .tr-zh { font-size: 1.05em; }
+article.hex .tr-zh, article.laozi .tr-zh { font-size: 1.05em; }
 
-article.hex .sources dd a.zh-elt, article.hex .tr-zh a.zh-elt, article.hex .sources dd a.zh-word, article.hex .tr-zh a.zh-word, article.hex .sources dt cite a {
+article.hex .sources dd a.zh-elt, article.hex .tr-zh a.zh-elt, article.hex .sources dd a.zh-word, article.hex .tr-zh a.zh-word, article.hex .sources dt cite a,
+article.laozi .sources dd a.zh-elt, article.laozi .tr-zh a.zh-elt, article.laozi .sources dd a.zh-word, article.laozi .tr-zh a.zh-word, article.laozi .sources dt cite a {
   text-decoration-color: transparent;
 }
 
-article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, article.hex .sources dd a.zh-word:hover, article.hex .tr-zh a.zh-word:hover, article.hex .sources dt cite a:hover {
+article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, article.hex .sources dd a.zh-word:hover, article.hex .tr-zh a.zh-word:hover, article.hex .sources dt cite a:hover,
+article.laozi .sources dd a.zh-elt:hover, article.laozi .tr-zh a.zh-elt:hover, article.laozi .sources dd a.zh-word:hover, article.laozi .tr-zh a.zh-word:hover, article.laozi .sources dt cite a:hover {
   text-decoration-color: currentColor;
 }
 
@@ -1687,3 +1705,215 @@ a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decorati
 }
 .wip a { color: var(--muted); text-decoration: none; }
 .wip a:hover, .wip a:focus-visible { color: var(--color); text-decoration: underline; }
+
+/* the parts shared with other passages, at the end of the context pages and the chapters of the Daodejing:
+ * folded, opened with a click (generator charblocks/shared.rs) */
+details.shared-parts { margin: 2.5rem 0 1rem; font-size: var(--text-small); }
+details.shared-parts[open] > summary { margin-bottom: 0.75rem; }
+
+/* the smallest phones: a little less space, so the header stays on one line */
+@media (max-width: 379px) {
+  header.site { gap: 0.5rem 0.6rem; font-size: calc(var(--text-small) * 0.9); padding-left: 1rem; padding-right: 1rem; }
+  header.site nav { gap: 0.25rem 0.5rem; }
+  header.site .langs { gap: 0.4rem; padding-left: 0.5rem; }
+}
+
+/* the hexagram and line pages, and the chapters of the Daodejing (2026-12-14, the person asked for "setinhas"):
+ * the essential open (the name, the received text, our translations and interpretation), the rest folded behind
+ * a small arrow, no script (hex.rs `fold`): the manuscripts, the variants, the commentaries */
+details.fold { margin: 0.25rem 0 0; font-size: var(--text-small); }
+:not(details.fold) + details.fold { margin-top: 3rem; }
+/* the arrows (designer, 2026-12-14): discreet but easy to find. The browser's ▸ is replaced by one we draw
+ * (summary::before), the same on every page, so that
+ * - it turns a quarter (▸ → ▾) when the group opens, gently, instead of jumping to another glyph;
+ * - it sits in a column of its own (1.4em), so the words of the small list at the end of the page
+ *   (Manuscritos, Variantes, As nossas vozes) start on one vertical line;
+ * - the line is tall enough for a thumb (min 2.5rem; the word stays small, the place to touch is not), and
+ *   only as wide as the words (fit-content), so a click beside it on the empty page opens nothing. */
+details.fold > summary, details.shared-parts > summary {
+  cursor: pointer;
+  color: var(--muted);
+  width: fit-content;
+  min-height: 2.5rem;
+  display: flex;
+  align-items: center;
+  list-style: none;
+  letter-spacing: 0.04em;
+  transition: color 0.15s;
+}
+details.fold > summary::-webkit-details-marker, details.shared-parts > summary::-webkit-details-marker { display: none; }
+/* the arrow is drawn (a small triangle cut with clip-path), not a glyph: the ▸ of the font was a speck at
+ * this size, and the column for it is 1.4em whatever the font draws */
+details.fold > summary::before, details.shared-parts > summary::before {
+  content: "";
+  flex: none;
+  width: 0.46em;
+  height: 0.62em;
+  margin-right: 0.94em;   /* the triangle and this make the column of 1.4em */
+  background: #5b616b;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  transition: rotate 0.2s ease, background-color 0.15s;
+}
+details.fold[open] > summary::before, details.shared-parts[open] > summary::before { rotate: 90deg; }
+details.fold > summary:hover, details.fold > summary:focus-visible,
+details.shared-parts > summary:hover, details.shared-parts > summary:focus-visible { color: var(--color); }
+details.fold > summary:hover::before, details.fold > summary:focus-visible::before,
+details.shared-parts > summary:hover::before, details.shared-parts > summary:focus-visible::before,
+details.fold[open] > summary::before, details.shared-parts[open] > summary::before { background: var(--muted); }
+details.fold[open] > summary { color: var(--color); }
+@media (prefers-reduced-motion: reduce) {
+  details.fold > summary::before, details.shared-parts > summary::before { transition: none; }
+}
+details.fold > .fold-body {
+  font-size: var(--text-size);
+  padding: 1rem 0 2rem;
+  border-bottom: 1px solid #1e2024;
+}
+details.fold dl.seq { margin: 0 0 1.5rem; text-align: left; }
+article.hex details.fold:not(.interp-rest) h3 {
+  font-family: 'JetBrainsMono', 'LXGW WenKai TC';
+  font-size: var(--text-vsmall);
+  font-weight: 400;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 2rem 0 1rem;
+}
+article.hex details.fold:not(.interp-rest) h3:first-child { margin-top: 0; }
+
+/* our interpretation (the text of X~), in the hexagram or line page X: after the facts, under its own heading */
+section.interpretation { margin-top: var(--section-gap); }
+section.interpretation > h2 { margin-bottom: 0.5rem; }
+p.interp-intro {
+  text-align: center;
+  color: var(--muted);
+  font-size: var(--text-small);
+  font-style: italic;
+  margin-bottom: 2.5rem;
+}
+:is(section.interpretation, details.interp-rest) h3 {
+  font-size: var(--text-large);
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #1e2024;
+}
+:is(section.interpretation, details.interp-rest) h4 {
+  font-family: 'JetBrainsMono', 'LXGW WenKai TC';
+  font-size: var(--text-small);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-top: 2.5rem;
+}
+:is(section.interpretation, details.interp-rest) ul { margin-bottom: 1.5rem; }
+:is(section.interpretation, details.interp-rest) li { margin-bottom: 0.6rem; }
+details.interp-rest > .fold-body > h3:first-child { margin-top: 1rem; }
+
+/* ---- the rhythm of a hexagram or line page (designer, 2026-12-14; Cauê asked for more space between the
+ * figure and the rest, and for the page to be looked at as a whole) ----
+ * "os vazios têm tanta importância quanto os cheios": the page is a few things in a column, each with the
+ * room it needs, and the rooms (but the first screen) are measured from the figure, not from the screen, so the proportions are
+ * the same on a phone and on a computer:
+ *   the figure, alone on the first screen · the name and its translation, close together, one thing ·
+ *   (a breath) · the received text · (the section gap) · Interpretação and its summary ·
+ *   (a breath) · the small list: ▸ Manuscritos, ▸ Variantes, ▸ As nossas vozes · and last, "contexto →",
+ *   the link to another page
+ * --fig is the size of the figure (the same clamp as .hexfig and h1.hexagram; 1em of the figure = --fig). */
+:root { --fig: clamp(150px, 42vw, 400px); }
+
+/* a hexagram page: the first screen is the figure alone (Cauê, 2026-12-14: "acho que conversava melhor entre os
+ * cheios e vazios", as it was before the folds). The navigation and the figure are one block (div.first-screen,
+ * build/mod.rs) as tall as the screen under the site header (~4.75rem); the figure is centred in the room under
+ * the navigation, a little above the middle (the eye's centre is higher than the screen's), and the name waits
+ * under the fold. 100svh: the small viewport of phones, so the browser's bars do not cover the figure's floor.
+ * On a screen too short for it (a phone held sideways) the block simply grows with its content. */
+article.hex .first-screen {
+  min-height: calc(100svh - 4.75rem);
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 12svh;   /* lifts the figure: centred in the room under the navigation it looked low */
+}
+article.hex .first-screen > .hexfig.whole { margin: auto; }
+/* scrolled: the name comes after a breath of its own, so it is not glued to the figure seen above it */
+article.hex .first-screen + h1.vh + h1.chinese { margin-top: calc(var(--fig) * 0.3); }
+/* a line page has no name: the figure leads straight to the text, after the same breath, a little shorter
+ * (a line is one step of the figure, not a new thing) */
+article.hex .hexfig-wrap { margin-bottom: calc(var(--fig) * 0.4); }
+
+/* the name: the big character, and right under it our translation of it, as a caption (centred, one line
+ * of air between them). The character is a live character (hex.rs): its page, its pinyin as tooltip, and
+ * on hover every 困 of the page lights up; no underline, it is a title */
+article.hex h1.chinese { margin: 0; line-height: 1.1; }
+article.hex h1.chinese a.zh-elt, article.hex h1.chinese a.zh-word { font-size: 100%; text-decoration: none; }
+article.hex h1.chinese a.zh-elt:hover { color: var(--strong-color); }
+article.hex .name-tr { text-align: center; margin-top: 0.75rem; }
+/* the grid of a phrase-by-phrase translation is not needed for a name: no hairline, no columns, no row hover */
+article.hex .name-tr .translation { display: block; margin: 0; padding: 0; border: 0; }
+article.hex .name-tr .tr-row { display: block; margin: 0; padding: 0; }
+article.hex .name-tr .tr-row:hover { background: none; }
+article.hex .name-tr .tr-t { padding: 0; letter-spacing: 0.06em; color: var(--color); }
+/* a name translated as one phrase: the small Chinese beside it would only repeat the big character above */
+article.hex .name-tr .tr-row:only-child .tr-zh { display: none; }
+/* a name translated phrase by phrase (two words glossed apart): each phrase with its Chinese, quiet, inline */
+article.hex .name-tr .tr-zh { display: inline; margin-right: 0.75em; }
+article.hex .name-tr .tr-by { text-align: center; }
+
+/* name → text: a breath, smaller than the one after the figure (the name and the judgement belong together) */
+article.hex h2.vh + section.sources { margin-top: calc(var(--section-gap) * 0.75); }
+
+/* "As nossas vozes" opened, when X~ has no summary: the line "A nossa leitura: sempre uma aproximação." heads
+ * the fold (the fold is then the whole interpretation), on the left like the voices under it */
+details.interp-rest > .fold-body > p.interp-intro { text-align: left; margin-bottom: 1.5rem; }
+
+/* "contexto" (Cauê, 2026-12-14: among the arrows it looked like one more thing to open, and then the page was
+ * left): it is the last thing on the page, apart from the arrows, and looks like what it is, a link to the next
+ * page: below a hairline, on the right, where one turns a page, underlined like every link of the site, with the
+ * arrow after the word (as the Daodejing's "2 →"). The arrows above open in place; this one leaves. */
+article.hex p.context-link {
+  text-align: right;
+  margin: calc(var(--section-gap) * 0.6) 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid #1e2024;
+  letter-spacing: 0.04em;
+}
+article.hex p.context-link a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: var(--half-color);
+  text-underline-offset: 0.25em;
+}
+article.hex p.context-link a::after { content: " →"; }
+article.hex p.context-link a:hover, article.hex p.context-link a:focus-visible { color: var(--color); text-decoration-color: currentColor; }
+/* the first arrow: a breath after the text (or the summary) */
+article.hex :not(details.fold) + details.fold { margin-top: calc(var(--section-gap) * 0.6); }
+
+/* the chapters of the Daodejing: the same list (▸ Manuscritos, then the way ← / →, then ▸ the shared parts):
+ * the way is a line of its own, with air above and below, so it does not read as part of the group above */
+article.laozi > details.fold { margin-top: calc(var(--section-gap) * 0.6); }
+article.laozi > details.fold + p { margin: 2rem 0 0; font-size: var(--text-small); color: var(--muted); }
+article.laozi > details.fold + p a { color: var(--muted); text-decoration-color: var(--half-color); }
+article.laozi > details.fold + p a:hover { color: var(--color); }
+article.laozi details.shared-parts { margin-top: 1.5rem; }
+
+/* "As nossas vozes" opened: the arrow already says the name, so the heading that repeats it right under the
+ * arrow is hidden from the eye (kept for screen readers, and as the target of [[Hex47~#As nossas vozes]]);
+ * the voices begin at once, each name a small label. Only that heading: any other first heading stays */
+details.interp-rest > .fold-body > h3:first-child:is([id="As nossas vozes"], [id="Our voices"]) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+details.interp-rest > .fold-body > h3:first-child:is([id="As nossas vozes"], [id="Our voices"]) + h4 { margin-top: 1rem; }
+/* a voice named by a character (元) is a label like the others (CAUÊ): the same muted grey, no underline until
+ * hover; the character keeps its link, tooltip and highlight */
+details.interp-rest h4 a.zh-elt { color: inherit; text-decoration-color: transparent; }
+details.interp-rest h4 a.zh-elt:hover { color: var(--color); text-decoration-color: currentColor; }
+/* the last group open right above "contexto →": one hairline between them, not two (the group's own and the link's) */
+article.hex details.fold:has(+ p.context-link) > .fold-body { border-bottom: 0; }
