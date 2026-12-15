@@ -1,5 +1,5 @@
 ---
-title: favorável, benéfico, proveitoso, afiado (o ato da colheita)
+title: "𥝢, o 利 de Xangai: favorável, o ato da colheita"
 ---
 A forma de 利 ("favorável", "o proveito") nas tiras de Xangai: o grão (禾) ao lado de uma forma como 勿, e não do 刂 (a faca). Aparece em todas as 49 vezes em que o texto recebido tem 利 nas partes que sobrevivem das tiras. É o terceiro dos quatro caracteres que compõe [[元亨利貞]].
 
