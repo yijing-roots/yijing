@@ -84,7 +84,19 @@ if (!isTouchDevice)
 /* ---- highlighting every occurrence of the same character ---- */
 document.addEventListener('mouseover', handleZhHover);
 document.addEventListener('mouseout', handleZhHover);
-document.addEventListener('touchend', handleZhHover, { passive: false });
+/* a touch that moved is a scroll, not a tap: it selects nothing and opens no tooltip (Cauê, 2026-12-15) */
+let touchStart = null;
+document.addEventListener('touchstart', ev => {
+  const t = ev.touches[0];
+  touchStart = t ? { x: t.clientX, y: t.clientY } : null;
+}, { passive: true });
+function isScroll(ev)
+{
+  if (ev.type !== 'touchend' || !touchStart) return false;
+  const t = ev.changedTouches[0];
+  return !!t && Math.hypot(t.clientX - touchStart.x, t.clientY - touchStart.y) > 10;
+}
+document.addEventListener('touchend', ev => { if (!isScroll(ev)) handleZhHover(ev); }, { passive: false });
 
 /* on touch devices the tooltip goes to a bar at the bottom of the screen, with a link to follow */
 let caption = undefined;
@@ -108,7 +120,8 @@ if (isTouchDevice)
  * On a phone, a tap on something whose tooltip is the point (a glossed character, ※, an IDS mark, a label
  * with an explanation) shows the tooltip in the bar at the bottom. A Chinese character with a page shows its
  * tooltip too, with » to open the page (the tooltip says what the character is, which is what one wants
- * while reading). Every other link (navigation, sources, lines of the figure…) simply opens on tap.
+ * while reading). A source's alias (fu, dh, mw…) shows what the source is, with » to open its page (Cauê,
+ * 2026-12-15). Every other link (navigation, lines of the figure…) simply opens on tap.
  */
 function interceptsTap(ev)
 {
@@ -116,7 +129,7 @@ function interceptsTap(ev)
   const tooltip = tipTarget(ev.target);
   if (!tooltip) return false;
   if (!a || !a.href) return true;
-  return !!ev.target.closest('.zh-elt');
+  return !!ev.target.closest('.zh-elt, cite[data-tooltip]');
 }
 
 function handleTooltip(ev)

@@ -29,6 +29,13 @@ zhouyi: # judgement
     dh: 剝不利有攸往
   source_notes:
     dh: P.2530
+    fu:
+      pt-br: tira 112
+      en: strip 112
+  source_tips:
+    fu:
+      pt-br: "O julgamento se perdeu na parte quebrada da tira. O que sobra é o fim da frase de adivinhação que o copista de Fuyang acrescenta depois de cada texto, não o Zhouyi: 冬得, \"no fim, consegue\"; 不喜, \"não há alegria\"; 罪人不吉, \"para quem está preso, não é auspicioso\"."
+      en: "The judgement is lost in the broken part of the strip. What remains is the end of the divination phrase the Fuyang scribe adds after each text, not the Zhouyi: 冬得, \"in the end, obtains\"; 不喜, \"no joy\"; 罪人不吉, \"for someone held, not auspicious\"."
 tuanzhuan: # commentary
   sources:
     re: |

@@ -94,6 +94,10 @@ fn source_rows(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLan
             (source_cite_in(ctx, source, work))
             // a note in the reader's language, or the one there is
             @if let Some(note) = msl.source_notes.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) { (source_note(ctx, source, note, work)) }
+            // a longer note, behind a ※ (shown on hover / tap)
+            @if let Some(tip) = msl.source_tips.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) {
+              " " span.ref-mark.has-tip tabindex="0" aria-label=(ctx.t.tr_details) { "※" span.tip-body { (mkdwn_inline(ctx, db, docs, tip, &format!("{}.source_tips", path))) } }
+            }
           }
           dd lang="zh-Hant" translate="no" { (marks(mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path)))) }
         }
