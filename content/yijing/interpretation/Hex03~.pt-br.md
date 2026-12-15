@@ -21,3 +21,6 @@ E não é 勿往, "não vá" (que o Zhouyi nunca escreve): é 有攸往, com 攸
 * A primeira linha diz isso com todas as letras: 磐桓；利居貞，利建侯 ([[Hex03L1]]), "a pedra, rodando no lugar; é bom ficar e 貞, é bom estabelecer um senhor". O 利建侯 do julgamento volta aqui, com 利居, "é bom morar, ficar".
 * E há uma partida que é boa: 乘馬班如，求婚媾，往吉，无不利 ([[Hex03L4]]), "os cavalos não andam; buscar a união: ir é auspicioso, nada que não seja favorável". O que não é bom é ter um destino próprio; ir ao encontro de outro, para unir, é. A raiz também busca a água.
 * Na [[Hex03L3]], quem persegue o cervo sem guia entra na floresta: 君子幾不如舍，往吝, "o nobre percebe o sinal: melhor deixar; ir, embaraço".
+
+---
+A conversa inteira, como foi: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-14%20Hex03.md).
