@@ -149,7 +149,7 @@ Todas as ocorrências de 貞 no texto recebido (julgamentos e linhas, com 用九
 | 貞吉 | 需于酒食，貞吉 ([[Hex05L5]]) | ✓ | ✓ | ✓ | ✓ |
 | 貞凶 / 貞厲 / 貞吝 | 苦節，貞凶 ([[Hex60L6]]); 蔑貞凶 ([[Hex23L1]]) | ✓ "a consulta: armadilha" | ✗ "a firmeza é uma armadilha?" | ✓ | ✓ |
 | 小貞 / 大貞 | 屯其膏，小貞吉，大貞凶 ([[Hex03L5]]) | ✓ (a consulta pequena e a grande) | ~ | ✓ | ✓ "a gordura: cozinhar pouco, auspicioso; muito, armadilha" |
-| outros | 貞疾，恆不死 ([[Hex16L5]]) | ✓ "consultar sobre a doença" | ✗ | ✗ | ✗ |
+| outros | 貞疾，恆不死 ([[Hex16L5]]) | ✓ "consultar sobre a doença" | ✗ | ✗ | ✓ "cozinhar às pressas; a lua ainda cresce, não se esgota" (疾 "às pressas", como em 不可疾貞, [[Hex36L3]]; 恆 a lua que cresce; 死 "esgotar-se", como em [[Hex30L4]] 焚如，死如，棄如) |
 | outros | 女子貞不字 ([[Hex03L2]]) | ~ (o Yi não costuma falar assim) | ~ (com 字 = "noivar") | ~ | ✓ "a jovem cozinha, sem filhos; dez anos, então filhos" (o 采蘋 do [[Shijing]]: a moça que cozinha a oferenda antes do casamento) |
 | outros | 得童僕貞 ([[Hex56L2]]) | ~ | ~ | ~ | ~ |
 
