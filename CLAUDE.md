@@ -184,6 +184,7 @@ When a drawing could show different things, include every interpretation found, 
 The user doesn't read Chinese and reviews the work later: keep the list under "Pending review by the user" (notes/review.md) current, and say in each report what was checked and what was not. The user cares only about what is true: correct anything in this file, in notes/ or in the content that turns out to be wrong, including the user's own text.
 
 ## Notes (index)
+* [notes/method.md](notes/method.md): how we read a passage: every word is a question mark (variants, drawings, other uses, then the reading); read it before any reading session.
 * [notes/coordination.md](notes/coordination.md): who 元 is, how the work is shared with sub-agents, what is planned.
 * [notes/conventions.md](notes/conventions.md): front-matter formats (hexagrams, lines, `source_notes`, translations), and the "Notes for future sessions" (detailed content conventions and generator / styling internals).
 * [notes/sources.md](notes/sources.md): the srcmat catalogue (every book and folder, page offsets) and "Books to look for".
