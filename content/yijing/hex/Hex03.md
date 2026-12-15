@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex03
+  pt-br: Hex03 - O Broto
   en: Hex03
 seq:
   kingwen: 3
@@ -15,6 +15,11 @@ name:
     wj: 肫
     ma: 屯
     sh: …
+  translations:
+    pt-br:
+      - phrases:
+          - o: 屯
+            t: O Broto
 
 zhouyi: # judgement
   sources:
