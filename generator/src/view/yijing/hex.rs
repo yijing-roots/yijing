@@ -256,6 +256,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
 
   // open
   let name_tr = page.name.as_ref().map(|n| translations(ctx, db, docs, n, "name", z));
+  let name_zh = page.name.as_ref().map(|n| mkdwn_inline(ctx, db, docs, n.sources.get_main(), "name.sources"));
   let text = received(ctx, db, docs, &page.zhouyi, "zhouyi", z);
   let text_tr = translations(ctx, db, docs, &page.zhouyi, "zhouyi", z);
   let interp = crate::view::plus::interpretation(ctx, db, base);
@@ -276,10 +277,12 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
       // the navigation bar and the figure already say which line this is
       h1.vh { (page.base.title.get(ctx.t.lang).unwrap_or_default()) }
     }
-    @if let Some(name) = &page.name
+    @if page.name.is_some()
     {
-      h1.chinese { (name.sources.get_main()) }
-      @if let Some(tr) = name_tr { (tr) }
+      // the name is a live character like the others (its page, its tooltip, every other 困 marked on hover);
+      // our translation of it right under it, as its caption (css .name-tr)
+      @if let Some(n) = &name_zh { h1.chinese { (n) } }
+      @if let Some(tr) = name_tr { div.name-tr { (tr) } }
       h2.vh { ("Zhou Yi") }
     }
     @if let Some(t) = text { (t) }
