@@ -81,6 +81,8 @@ pub struct Translations
   pub interpretation_title: &'static str,
   pub interpretation_intro: &'static str,
   pub interpretation_untranslated: &'static str,
+  /** the folded part of the interpretation (all but the `## Em resumo` section) */
+  pub interpretation_more: &'static str,
   /** on a hexagram or line page and a chapter of the Daodejing: the folded groups (opened with a click) */
   pub fold_manuscripts: &'static str,
   pub fold_commentaries: &'static str,
@@ -157,6 +159,7 @@ impl Translations
       interpretation_title: "Interpretação",
       interpretation_intro: "A nossa leitura: sempre uma aproximação.",
       interpretation_untranslated: "A interpretação ainda não foi traduzida para o português.",
+      interpretation_more: "As nossas vozes",
       fold_manuscripts: "Manuscritos",
       fold_commentaries: "Comentários",
       untranslated: "Esta página ainda não foi traduzida para o português.",
@@ -230,6 +233,7 @@ impl Translations
       interpretation_title: "Interpretation",
       interpretation_intro: "Our reading: always an approximation.",
       interpretation_untranslated: "The interpretation is not translated into English yet.",
+      interpretation_more: "Our voices",
       fold_manuscripts: "Manuscripts",
       fold_commentaries: "Commentaries",
       untranslated: "This page is not translated into English yet.",

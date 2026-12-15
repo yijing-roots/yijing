@@ -1741,7 +1741,7 @@ details.fold > .fold-body {
   border-bottom: 1px solid #1e2024;
 }
 details.fold dl.seq { margin: 0 0 1.5rem; text-align: left; }
-article.hex details.fold h3 {
+article.hex details.fold:not(.interp-rest) h3 {
   font-family: 'JetBrainsMono', 'LXGW WenKai TC';
   font-size: var(--text-vsmall);
   font-weight: 400;
@@ -1750,7 +1750,7 @@ article.hex details.fold h3 {
   color: var(--muted);
   margin: 2rem 0 1rem;
 }
-article.hex details.fold h3:first-child { margin-top: 0; }
+article.hex details.fold:not(.interp-rest) h3:first-child { margin-top: 0; }
 
 /* our interpretation (the text of X~), in the hexagram or line page X: after the facts, under its own heading */
 section.interpretation { margin-top: var(--section-gap); }
@@ -1779,3 +1779,5 @@ section.interpretation h4 {
 }
 section.interpretation ul { margin-bottom: 1.5rem; }
 section.interpretation li { margin-bottom: 0.6rem; }
+section.interpretation details.interp-rest { margin-top: 1.5rem; }
+section.interpretation details.interp-rest > .fold-body > h3:first-child { margin-top: 1rem; }

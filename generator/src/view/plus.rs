@@ -130,13 +130,21 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Markup
     let offset = raw.len() - parsed.content.len();
     let mut transformer = crate::input::markdown::Transformer::new(db, ctx.t.lang, &raw, crate::build::shown(&path), offset);
     let body = transformer.transform_markdown(&mut crate::input::markdown::Document::new(), &mut ctx.all_chars, &parsed.content);
+    let (summary, rest) = split_summary(&headings_down(&body));
     return html!
     {
       section.interpretation
       {
         h2 id=(anchor) { (ctx.t.interpretation_title) }
         p.interp-intro { (ctx.t.interpretation_intro) }
-        (maud::PreEscaped(headings_down(&body)))
+        @if let Some(s) = summary { div.interp-summary { (maud::PreEscaped(s)) } }
+        @if !rest.trim().is_empty()
+        {
+          details.fold.interp-rest {
+            summary { (ctx.t.interpretation_more) }
+            div.fold-body { (maud::PreEscaped(rest)) }
+          }
+        }
       }
     };
   }
@@ -152,6 +160,28 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Markup
       }
     }
   }
+}
+
+/** the headings that open the short summary of an interpretation page X~ (`## Em resumo` / `## In short`) */
+const SUMMARY_HEADINGS: [&str; 2] = ["Em resumo", "In short"];
+
+/**
+ * an interpretation (its html, headings already one level down) split into its summary, the section under
+ * `## Em resumo` / `## In short` without that heading, shown open in X, and the rest (the voices, the readings that
+ * accompany us), folded; without a summary, everything is the rest
+ */
+fn split_summary(html: &str) -> (Option<String>, String)
+{
+  for h in SUMMARY_HEADINGS
+  {
+    let open = format!("<h3 id=\"{}\">", h);
+    let Some(start) = html.find(&open) else { continue };
+    let Some(close) = html[start..].find("</h3>").map(|i| start + i + "</h3>".len()) else { continue };
+    let end = html[close..].find("<h3").map_or(html.len(), |i| close + i);
+    let rest = format!("{}{}", &html[..start], &html[end..]);
+    return (Some(html[close..end].trim().to_owned()), rest.trim().to_owned());
+  }
+  (None, html.trim().to_owned())
 }
 
 /** the headings of an html text one level down (h1 → h2 … h5 → h6), to sit under a heading of the page */
@@ -195,6 +225,21 @@ pub fn check_interpretation(db: &DB, page: &BasePage) -> Option<String>
 mod tests
 {
   use super::*;
+
+  #[test]
+  fn summary()
+  {
+    let (s, r) = split_summary("<h3 id=\"Em resumo\">Em resumo</h3>\n<p>curto</p>\n<h3 id=\"As nossas vozes\">As nossas vozes</h3><h4>元</h4><p>longo</p>");
+    assert_eq!(s.as_deref(), Some("<p>curto</p>"));
+    assert_eq!(r, "<h3 id=\"As nossas vozes\">As nossas vozes</h3><h4>元</h4><p>longo</p>");
+    let (s, r) = split_summary("<h3 id=\"As nossas vozes\">x</h3><p>a</p>");
+    assert!(s.is_none());
+    assert_eq!(r, "<h3 id=\"As nossas vozes\">x</h3><p>a</p>");
+    // the summary last, in English
+    let (s, r) = split_summary("<h3 id=\"Our voices\">x</h3><p>a</p><h3 id=\"In short\">In short</h3><p>b</p>");
+    assert_eq!(s.as_deref(), Some("<p>b</p>"));
+    assert_eq!(r, "<h3 id=\"Our voices\">x</h3><p>a</p>");
+  }
 
   #[test]
   fn headings()
