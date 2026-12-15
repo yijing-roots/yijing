@@ -35,7 +35,7 @@ zhouyi: # judgement
           - o: 既濟：亨
             t: "Após a Travessia: [[亨|entrega (ato de fé)]]"
           - o: 小利貞
-            t: "pequena [[利|colheita]] e [[貞|pôr em prática]]"
+            t: "pequena [[利|colheita]] e [[貞|cozinhar]]"
           - o: 初吉
             t: começar `[um novo ciclo]` é auspicioso
           - o: 終亂
