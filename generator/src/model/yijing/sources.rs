@@ -353,6 +353,10 @@ pub struct MultiSourceLang
    * with words can be given per language: `source_notes: {mw-a: {pt-br: colunas 9-12, en: columns 9-12}}` */
   #[serde(default)]
   pub source_notes: HashMap<HexSource, crate::model::MultiLang>,
+  /** a longer note on a source, shown on hover / tap behind a ※ after its alias (markdown; per language like
+   * `source_notes`): `source_tips: {fu: {pt-br: "…", en: "…"}}` (Cauê, 2026-12-15) */
+  #[serde(default)]
+  pub source_tips: HashMap<HexSource, crate::model::MultiLang>,
   /** for each language, one or more translations */
   #[serde(default)]
   pub translations: HashMap<Language, Vec<TranslationEntry>>,
