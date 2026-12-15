@@ -113,43 +113,60 @@ pub fn interpretation_anchor(lang: Language) -> &'static str
   match lang { Language::PtBr => "Interpretação", Language::En => "Interpretation" }
 }
 
+/** the interpretation of a hexagram or line page, in two places: `open`, under the text (the heading and the
+ * summary), and `voices`, the rest of X~ folded behind "As nossas vozes", which the page puts after the
+ * manuscripts (Cauê, 2026-12-14) */
+#[derive(Default)]
+pub struct Interpretation { pub open: Markup, pub voices: Option<Markup> }
+
 /**
- * on a hexagram or line page X, the text of its interpretation page X~ in the reader's language, under the heading
- * "Interpretação" / "Interpretation": our reading, kept apart from the facts above it (its headings one level
- * down, under that one). When X~ has text only in the other language, the heading and a note with the link to it.
+ * on a hexagram or line page X, the text of its interpretation page X~ in the reader's language: our reading,
+ * kept apart from the facts (its headings one level down). With a summary (`## Em resumo`), the heading
+ * "Interpretação" / "Interpretation", its line and the summary are `open`; the rest is `voices`. Without one, there is
+ * nothing open: `voices` alone, carrying the anchor #Interpretação (where X~.html sends the reader). When X~ has
+ * text only in the other language, the heading and a note with the link to it.
  */
-pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Markup
+pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
 {
-  let Some(interp) = interpretation_page(db, page) else { return html! {} };
+  let Some(interp) = interpretation_page(db, page) else { return Interpretation::default() };
   let anchor = interpretation_anchor(ctx.t.lang);
   if interp.title.get(ctx.t.lang).is_some() && has_text(interp, ctx.t.lang)
   {
-    let Some(path) = text_file(interp, ctx.t.lang) else { return html! {} };
-    let Ok(raw) = std::fs::read_to_string(&path) else { return html! {} };
+    let Some(path) = text_file(interp, ctx.t.lang) else { return Interpretation::default() };
+    let Ok(raw) = std::fs::read_to_string(&path) else { return Interpretation::default() };
     let parsed = gray_matter::Matter::<gray_matter::engine::YAML>::new().parse(&raw);
     let offset = raw.len() - parsed.content.len();
     let mut transformer = crate::input::markdown::Transformer::new(db, ctx.t.lang, &raw, crate::build::shown(&path), offset);
     let body = transformer.transform_markdown(&mut crate::input::markdown::Document::new(), &mut ctx.all_chars, &parsed.content);
     let (summary, rest) = split_summary(&headings_down(&body));
-    return html!
+    let has_summary = summary.is_some();
+    let open = html!
     {
-      section.interpretation
+      @if let Some(s) = summary
       {
-        h2 id=(anchor) { (ctx.t.interpretation_title) }
-        p.interp-intro { (ctx.t.interpretation_intro) }
-        @if let Some(s) = summary { div.interp-summary { (maud::PreEscaped(s)) } }
-        @if !rest.trim().is_empty()
+        section.interpretation
         {
-          details.fold.interp-rest {
-            summary { (ctx.t.interpretation_more) }
-            div.fold-body { (maud::PreEscaped(rest)) }
-          }
+          h2 id=(anchor) { (ctx.t.interpretation_title) }
+          p.interp-intro { (ctx.t.interpretation_intro) }
+          div.interp-summary { (maud::PreEscaped(s)) }
         }
       }
     };
+    let voices = (!rest.trim().is_empty()).then(|| html!
+    {
+      // without a summary the fold is the interpretation: it carries the anchor, and the line "sempre uma aproximação"
+      details.fold.interp-rest id=[(!has_summary).then_some(anchor)] {
+        summary { (ctx.t.interpretation_more) }
+        div.fold-body {
+          @if !has_summary { p.interp-intro { (ctx.t.interpretation_intro) } }
+          (maud::PreEscaped(rest))
+        }
+      }
+    });
+    return Interpretation { open, voices };
   }
   let other = Language::ALL.iter().copied().find(|&l| l != ctx.t.lang && interp.title.get(l).is_some() && has_text(interp, l));
-  html!
+  let open = html!
   {
     @if let Some(l) = other
     {
@@ -159,7 +176,8 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Markup
         p.untranslated { (ctx.t.interpretation_untranslated) " " a href=(format!("{}#{}", absolute_adress_of_page(page, l).replace(' ', "%20"), interpretation_anchor(l))) hreflang=(l.as_str()) { (ctx.t.untranslated_link) } }
       }
     }
-  }
+  };
+  Interpretation { open, voices: None }
 }
 
 /** the headings that open the short summary of an interpretation page X~ (`## Em resumo` / `## In short`) */

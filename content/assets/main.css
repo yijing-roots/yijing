@@ -1726,9 +1726,8 @@ details.fold { margin: 0.25rem 0 0; font-size: var(--text-small); }
 /* the arrows (designer, 2026-12-14): discreet but easy to find. The browser's ▸ is replaced by one we draw
  * (summary::before), the same on every page, so that
  * - it turns a quarter (▸ → ▾) when the group opens, gently, instead of jumping to another glyph;
- * - it sits in a column of its own (1.4em), and the "contexto →" link above the groups uses the same column:
- *   the words of the small list at the end of the page (contexto, Manuscritos, Variantes, Comentários) start
- *   on one vertical line, and the sign before each says what it does: → goes to another page, ▸ opens here;
+ * - it sits in a column of its own (1.4em), so the words of the small list at the end of the page
+ *   (Manuscritos, Variantes, As nossas vozes) start on one vertical line;
  * - the line is tall enough for a thumb (min 2.5rem; the word stays small, the place to touch is not), and
  *   only as wide as the words (fit-content), so a click beside it on the empty page opens nothing. */
 details.fold > summary, details.shared-parts > summary {
@@ -1792,13 +1791,13 @@ p.interp-intro {
   font-style: italic;
   margin-bottom: 2.5rem;
 }
-section.interpretation h3 {
+:is(section.interpretation, details.interp-rest) h3 {
   font-size: var(--text-large);
   margin-top: 3rem;
   padding-top: 1.25rem;
   border-top: 1px solid #1e2024;
 }
-section.interpretation h4 {
+:is(section.interpretation, details.interp-rest) h4 {
   font-family: 'JetBrainsMono', 'LXGW WenKai TC';
   font-size: var(--text-small);
   font-weight: 800;
@@ -1807,25 +1806,37 @@ section.interpretation h4 {
   color: var(--muted);
   margin-top: 2.5rem;
 }
-section.interpretation ul { margin-bottom: 1.5rem; }
-section.interpretation li { margin-bottom: 0.6rem; }
-section.interpretation details.interp-rest { margin-top: 1.5rem; }
-section.interpretation details.interp-rest > .fold-body > h3:first-child { margin-top: 1rem; }
+:is(section.interpretation, details.interp-rest) ul { margin-bottom: 1.5rem; }
+:is(section.interpretation, details.interp-rest) li { margin-bottom: 0.6rem; }
+details.interp-rest > .fold-body > h3:first-child { margin-top: 1rem; }
 
 /* ---- the rhythm of a hexagram or line page (designer, 2026-12-14; Cauê asked for more space between the
  * figure and the rest, and for the page to be looked at as a whole) ----
  * "os vazios têm tanta importância quanto os cheios": the page is a few things in a column, each with the
- * room it needs, and the rooms are measured from the figure, not from the screen, so the proportions are
+ * room it needs, and the rooms (but the first screen) are measured from the figure, not from the screen, so the proportions are
  * the same on a phone and on a computer:
- *   figure · (a wide breath) · the name and its translation, close together, one thing ·
- *   (a breath) · the received text · (the section gap) · Interpretação, the summary, ▸ As nossas vozes ·
- *   (a breath) · the small list: → contexto, ▸ Manuscritos, ▸ Variantes, ▸ Comentários
+ *   the figure, alone on the first screen · the name and its translation, close together, one thing ·
+ *   (a breath) · the received text · (the section gap) · Interpretação and its summary ·
+ *   (a breath) · the small list: ▸ Manuscritos, ▸ Variantes, ▸ As nossas vozes · and last, "contexto →",
+ *   the link to another page
  * --fig is the size of the figure (the same clamp as .hexfig and h1.hexagram; 1em of the figure = --fig). */
 :root { --fig: clamp(150px, 42vw, 400px); }
 
-/* figure → name: a little more than half the height of the figure (the figure is ~0.9 --fig tall): 90px on a phone of 390px,
- * 220px on a computer; before it was ~45px and ~150px, and on a phone the name seemed glued to the figure */
-article.hex .hexfig.whole { margin-bottom: calc(var(--fig) * 0.55); }
+/* a hexagram page: the first screen is the figure alone (Cauê, 2026-12-14: "acho que conversava melhor entre os
+ * cheios e vazios", as it was before the folds). The navigation and the figure are one block (div.first-screen,
+ * build/mod.rs) as tall as the screen under the site header (~4.75rem); the figure is centred in the room under
+ * the navigation, a little above the middle (the eye's centre is higher than the screen's), and the name waits
+ * under the fold. 100svh: the small viewport of phones, so the browser's bars do not cover the figure's floor.
+ * On a screen too short for it (a phone held sideways) the block simply grows with its content. */
+article.hex .first-screen {
+  min-height: calc(100svh - 4.75rem);
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 12svh;   /* lifts the figure: centred in the room under the navigation it looked low */
+}
+article.hex .first-screen > .hexfig.whole { margin: auto; }
+/* scrolled: the name comes after a breath of its own, so it is not glued to the figure seen above it */
+article.hex .first-screen + h1.vh + h1.chinese { margin-top: calc(var(--fig) * 0.3); }
 /* a line page has no name: the figure leads straight to the text, after the same breath, a little shorter
  * (a line is one step of the figure, not a new thing) */
 article.hex .hexfig-wrap { margin-bottom: calc(var(--fig) * 0.4); }
@@ -1851,36 +1862,31 @@ article.hex .name-tr .tr-by { text-align: center; }
 /* name → text: a breath, smaller than the one after the figure (the name and the judgement belong together) */
 article.hex h2.vh + section.sources { margin-top: calc(var(--section-gap) * 0.75); }
 
-/* Interpretação: the label and its line, then the summary. When there is no summary (only the arrow "As nossas
- * vozes"), the arrow comes right under the line, not after the room meant for a paragraph */
-p.interp-intro:has(+ details) { margin-bottom: 1rem; }
-section.interpretation details.interp-rest { margin-top: 1rem; }
+/* "As nossas vozes" opened, when X~ has no summary: the line "A nossa leitura: sempre uma aproximação." heads
+ * the fold (the fold is then the whole interpretation), on the left like the voices under it */
+details.interp-rest > .fold-body > p.interp-intro { text-align: left; margin-bottom: 1.5rem; }
 
-/* the small list at the end: "contexto" goes first, in the column of the arrows, with → (another page) where
- * the groups have ▸ (opens here); after the text by a breath, and the groups close under it. Before, it stood
- * alone on the right, far from the arrows, and was easy to miss (a question in the PR) */
+/* "contexto" (Cauê, 2026-12-14: among the arrows it looked like one more thing to open, and then the page was
+ * left): it is the last thing on the page, apart from the arrows, and looks like what it is, a link to the next
+ * page: below a hairline, on the right, where one turns a page, underlined like every link of the site, with the
+ * arrow after the word (as the Daodejing's "2 →"). The arrows above open in place; this one leaves. */
 article.hex p.context-link {
-  text-align: left;
+  text-align: right;
   margin: calc(var(--section-gap) * 0.6) 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid #1e2024;
   letter-spacing: 0.04em;
 }
 article.hex p.context-link a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 2.5rem;
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: var(--half-color);
+  text-underline-offset: 0.25em;
 }
-article.hex p.context-link a::before {
-  content: "→";
-  width: 1.4em;
-  flex: none;
-  color: #5b616b;   /* the grey of the drawn arrows below */
-  transition: color 0.15s;
-}
-article.hex p.context-link a:hover::before, article.hex p.context-link a:focus-visible::before { color: var(--muted); }
-article.hex p.context-link a:hover, article.hex p.context-link a:focus-visible { text-decoration: none; }
-article.hex p.context-link + details.fold { margin-top: 0.25rem; }
-/* without "contexto", the first arrow keeps the same breath after the text */
-article.hex :not(p.context-link, details.fold) + details.fold { margin-top: calc(var(--section-gap) * 0.6); }
+article.hex p.context-link a::after { content: " →"; }
+article.hex p.context-link a:hover, article.hex p.context-link a:focus-visible { color: var(--color); text-decoration-color: currentColor; }
+/* the first arrow: a breath after the text (or the summary) */
+article.hex :not(details.fold) + details.fold { margin-top: calc(var(--section-gap) * 0.6); }
 
 /* the chapters of the Daodejing: the same list (▸ Manuscritos, then the way ← / →, then ▸ the shared parts):
  * the way is a line of its own, with air above and below, so it does not read as part of the group above */
@@ -1893,7 +1899,7 @@ article.laozi details.shared-parts { margin-top: 1.5rem; }
 /* "As nossas vozes" opened: the arrow already says the name, so the heading that repeats it right under the
  * arrow is hidden from the eye (kept for screen readers, and as the target of [[Hex47~#As nossas vozes]]);
  * the voices begin at once, each name a small label. Only that heading: any other first heading stays */
-section.interpretation details.interp-rest > .fold-body > h3:first-child:is([id="As nossas vozes"], [id="Our voices"]) {
+details.interp-rest > .fold-body > h3:first-child:is([id="As nossas vozes"], [id="Our voices"]) {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -1904,8 +1910,8 @@ section.interpretation details.interp-rest > .fold-body > h3:first-child:is([id=
   padding: 0;
   border: 0;
 }
-section.interpretation details.interp-rest > .fold-body > h3:first-child:is([id="As nossas vozes"], [id="Our voices"]) + h4 { margin-top: 1rem; }
+details.interp-rest > .fold-body > h3:first-child:is([id="As nossas vozes"], [id="Our voices"]) + h4 { margin-top: 1rem; }
 /* a voice named by a character (元) is a label like the others (CAUÊ): the same muted grey, no underline until
  * hover; the character keeps its link, tooltip and highlight */
-section.interpretation h4 a.zh-elt { color: inherit; text-decoration-color: transparent; }
-section.interpretation h4 a.zh-elt:hover { color: var(--color); text-decoration-color: currentColor; }
+details.interp-rest h4 a.zh-elt { color: inherit; text-decoration-color: transparent; }
+details.interp-rest h4 a.zh-elt:hover { color: var(--color); text-decoration-color: currentColor; }

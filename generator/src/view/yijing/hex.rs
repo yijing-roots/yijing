@@ -240,10 +240,10 @@ fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model
 }
 
 /**
- * A hexagram or line page. Open: the figure, the name, the received text, our translations and our interpretation
- * (the text of the page X~, under its own heading: a reading, kept apart from the facts), and the link to the context
- * page X+. Folded, each behind a small arrow: the manuscripts side by side (with the sequence numbers), the variants
- * recorded in the old texts, and the commentaries of the Ten Wings.
+ * A hexagram or line page. Open: the figure, the name, the received text, our translations and the summary of our
+ * interpretation (the page X~, under its own heading: a reading, kept apart from the facts). Folded, each behind a
+ * small arrow: the manuscripts side by side (with the sequence numbers), the variants recorded in the old texts, and
+ * our voices (the rest of X~). Last, the link to the context page X+. The Ten Wings are not shown (Cauê, 2026-12-14).
  *
  * `drawn`: the figure is drawn line by line above (nav::line_figure), so the glyph is kept only for screen readers.
  * `base`: the page in the DB (its path finds the context page HexNN+ and the interpretation page HexNN~).
@@ -265,7 +265,6 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
   // folded
   let name_ms = page.name.as_ref().and_then(|n| manuscripts(ctx, db, docs, n, "name", z));
   let text_ms = manuscripts(ctx, db, docs, &page.zhouyi, "zhouyi", z);
-  let comms = commentaries(ctx, db, docs, page);
   let vars = variants(ctx, db, docs, page);
 
   html!
@@ -288,10 +287,8 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
     @if let Some(t) = text { (t) }
     (text_tr)
 
-    (interp)
-
-    // the context page HexNN+ / HexNNLk+ (the words in their time, the echoes in other texts), when there is one
-    (links)
+    // the interpretation: the heading and the summary, open (the voices come after the manuscripts)
+    (interp.open)
 
     @if page.seq.is_some() || name_ms.is_some() || text_ms.is_some()
     {
@@ -313,46 +310,15 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
       }))
     }
     @if let Some(v) = vars { (fold(ctx.t.variants, v)) }
-    @if let Some(c) = comms { (fold(ctx.t.fold_commentaries, c)) }
-  }
-}
+    // our voices, after the facts (Cauê, 2026-12-14)
+    @if let Some(v) = interp.voices { (v) }
+    // the Ten Wings are not shown here any more (Cauê, 2026-12-14: Confucius's "you must" confuses more than it
+    // helps; it is not what the Zhou Yi shows). They stay in the files (tuanzhuan, xiangzhuan, wenyan).
 
-/** the commentaries of the Ten Wings on the passage, received text (and the stones, where we have them): on a
- * hexagram page the Tuanzhuan (彖傳) and the Xiangzhuan (the 大象), on a line page the Xiangzhuan (the 小象, kept
- * in the files under the key `tuanzhuan`), and the Wenyan (文言) of Hex01 and Hex02 */
-fn commentaries(ctx: &mut Ctx, db: &DB, docs: &mut Document, page: &HexPage) -> Option<Markup>
-{
-  let is_hex = page.seq.is_some();
-  let list: Vec<(&str, &str, &MultiSourceLang, &str)> = [
-    if is_hex { Some(("Tuanzhuan", "彖傳", &page.tuanzhuan, "tuanzhuan")) } else { Some(("Xiangzhuan", "象傳", &page.tuanzhuan, "tuanzhuan")) },
-    page.xiangzhuan.as_ref().map(|m| ("Xiangzhuan", "象傳", m, "xiangzhuan")),
-    page.wenyan.as_ref().map(|m| ("Wenyan", "文言", m, "wenyan")),
-  ].into_iter().flatten().filter(|(_, _, m, _)| !m.sources.to_vec().is_empty()).collect();
-  if list.is_empty() { return None; }
-  let lang = ctx.t.lang.as_str();
-  Some(html!
-  {
-    section.sources.commentaries
-    {
-      dl {
-        @for (name, zh, m, path) in &list
-        {
-          @for (source, text) in m.sources.to_vec()
-          {
-            @if source != HexSource::Simplified
-            {
-              dt {
-                cite data-tooltip=(zh) { a href=(format!("/{}/sources/{}.html", lang, name)) { (name) } }
-                @if source != HexSource::Received { span.src-note { span.sep { " · " } (source_cite(ctx, source)) } }
-              }
-              dd lang="zh-Hant" translate="no" { (mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path))) }
-            }
-          }
-        }
-      }
-      @for (_, _, m, path) in &list { (translations(ctx, db, docs, m, path, Work::Zhouyi)) }
-    }
-  })
+    // the context page HexNN+ / HexNNLk+ (the words in their time, the echoes in other texts), when there is one:
+    // last, a link to another page, apart from the arrows that open in place
+    (links)
+  }
 }
 
 /** the variant readings recorded in the old texts and the collations (None when there is none) */

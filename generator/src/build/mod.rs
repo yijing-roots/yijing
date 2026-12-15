@@ -125,6 +125,8 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
     let fig = nav::line_figure(ctx, hexes, &stem);
     let drawn = !fig.0.is_empty();
     let body = hex::body(ctx, db, &meta, page, drawn);
+    // a hexagram page: the navigation and the figure fill the first screen, alone (Cauê, 2026-12-14; css .first-screen)
+    if meta.seq.is_some() { return Ok(Some((maud::html! { div.first-screen { (nav) (fig) } (body) }, "hex"))); }
     return Ok(Some((maud::html! { (nav) (fig) (body) }, "hex")));
   }
 
