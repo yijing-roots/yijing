@@ -1,4 +1,4 @@
 ---
 title: Peter Muller
 ---
-Peter Muller, a Yi Jing practitioner. We know of him only the comment on [[Hex20L4]] quoted in [[History and customs]]; we do not have the complete work or the reference of the publication.
+Peter Muller, author of *The Book of Changes, Troubles, Problems, Lightness, and Calm*, with comments on every line. Quoted in [[History and customs]] (on [[Hex20L4]]) and in [[Hex10L2~]].

@@ -136,6 +136,30 @@ Todas as ocorrências de 貞 no texto recebido (julgamentos e linhas, com 用九
 * [[Hex47]]: 困：亨，**貞**，大人吉，无咎，有言不信。
 * [[Hex56L2]]: 六二：旅即次，懷其資，得童僕**貞**。
 
+## Testando as traduções
+*(Interpretação nossa, um trabalho em andamento; a conversa que a começou está no repositório, em research/conversas.)* Cada linha é um grupo acima, com uma frase de exemplo; cada coluna, uma tradução candidata de 貞, lida como se lê a frase. 凶 = "armadilha", 厲 = "perigo", 吝 = "embaraço". ✓ a frase faz sentido; ~ força um pouco; ✗ quebra.
+
+| grupo | exemplo | consultar | firmeza | pôr em prática | cozinhar |
+|---|---|---|---|---|---|
+| 利貞 | 乾：元亨，利貞 | ✓ | ✓ | ✓ | ✓ |
+| 利 + X + 貞 | 利艱貞 ([[Hex36]]); 利于不息之貞 ([[Hex46L6]]) | ✓ "consultar sobre a dificuldade" | ✓ | ✓ | ✓ "cozinhar na dificuldade"; "o fogo que não cessa" |
+| 利 + pessoa + 之貞 | 利武人之貞 ([[Hex57L1]]); 利牝馬之貞 ([[Hex02]]) | ✓ "a consulta do guerreiro" | ✓ | ~ | ~ "o cozinhar do guerreiro, da égua" |
+| 永貞 | 利永貞 ([[Hex52L1]]); 勿用永貞 ([[Hex62L4]]) | ✓ "consulta de longo prazo" | ✓ | ~ | ✓ "cozinhar longamente" |
+| 可貞 / 不可貞 | 苦節，不可貞 ([[Hex60]]); 不可疾貞 ([[Hex36L3]]) | ~ | ~ | ✓ | ✓ "o amargo não se cozinha"; "não se pode cozinhar às pressas" |
+| 貞吉 | 需于酒食，貞吉 ([[Hex05L5]]) | ✓ | ✓ | ✓ | ✓ |
+| 貞凶 / 貞厲 / 貞吝 | 苦節，貞凶 ([[Hex60L6]]); 蔑貞凶 ([[Hex23L1]]) | ✓ "a consulta: armadilha" | ✗ "a firmeza é uma armadilha?" | ✓ | ✓ |
+| 小貞 / 大貞 | 屯其膏，小貞吉，大貞凶 ([[Hex03L5]]) | ✓ (a consulta pequena e a grande) | ~ | ✓ | ✓ "a gordura: cozinhar pouco, auspicioso; muito, armadilha" |
+| outros | 貞疾，恆不死 ([[Hex16L5]]) | ✓ "consultar sobre a doença" | ✗ | ✗ | ✓ "cozinhar às pressas; a lua ainda cresce, não se esgota" (疾 "às pressas", como em 不可疾貞, [[Hex36L3]]; 恆 a lua que cresce; 死 "esgotar-se", como em [[Hex30L4]] 焚如，死如，棄如) |
+| outros | 女子貞不字 ([[Hex03L2]]) | ~ (o Yi não costuma falar assim) | ~ (com 字 = "noivar") | ~ | ✓ "a jovem cozinha, sem filhos; dez anos, então filhos" (o 采蘋 do [[Shijing]]: a moça que cozinha a oferenda antes do casamento) |
+| outros | 得童僕貞 ([[Hex56L2]]) | ~ | ~ | ~ | ~ |
+
+* **Firmeza** (a leitura tradicional, 正 / 固) quebra no 貞凶: a firmeza não pode ser uma armadilha.
+* **Consultar** (o [[Shuowen Jiezi]]: 貞，卜問也; os ossos oraculares) passa quase em toda parte, e é a única que lê bem 貞疾 ("consultar sobre a doença").
+* **Cozinhar** (o desenho com o caldeirão 鼎) passa em quase tudo, e lê melhor que as outras as frases com comida (abaixo) e o 不可貞.
+* As duas talvez sejam uma: na consulta, a carapaça vai ao fogo, racha, e a rachadura é a resposta. O fogo que transforma é o mesmo que revela.
+
+**Fato:** o 貞 está na mesma frase que uma palavra de comida ou de cozinha em [[Hex03L5]] (膏, a gordura), [[Hex05L5]] (酒食, vinho e comida), [[Hex06L3]] (食舊德, "comer da virtude antiga"), [[Hex11L3]] (于食有福, "no comer há fortuna"), [[Hex21L4]] e [[Hex21L5]] (噬, morder a carne seca), [[Hex27]], [[Hex27L3]] e [[Hex27L5]] (頤, a boca, o nutrir), [[Hex37L2]] (在中饋, "no meio da comida servida") e [[Hex50L5]] (o caldeirão, 利貞); e em [[Hex18L2]], 蠱 é o desenho de vermes num vaso (皿).
+
 ## Fora do Zhouyi: os registros de adivinhação de Chu (séc. IV AEC)
 Conferido no texto impresso pelos editores ([[Baoshan]], [[Wangshan]], [[Xincai]]); não vimos as fotos das tiras.
 

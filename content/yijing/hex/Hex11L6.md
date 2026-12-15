@@ -24,6 +24,7 @@ variants:
     r: "隍"
     v: "湟"
     p: "[[Wang Huaping 2020]] p.93 (o [[Jingdian Shiwen]] da edição 通志堂, no Wikisource, traz 姚作皇)"
+    p_en: "[[Wang Huaping 2020]] p.93 (the [[Jingdian Shiwen]] of the 通志堂 edition, on Wikisource, has 姚作皇)"
   - s: yin
     e: "呂祖謙《古易音訓》引《晁氏易》古文"
     et: "Lü Zuqian citando o Yi de Chao: escrita antiga (古文)"

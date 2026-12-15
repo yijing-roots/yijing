@@ -1,0 +1,9 @@
+===== 讁  a:0  b:1  c:2  d:0  x:8
+-- b Primaveras e Outonos (770-c. 450 AEC): 1 occurrences, 1 clusters
+  [徧讁] x1
+     詩經 國風 北門 #0: 室人交徧讁我  ‖ 王事適我，政事一埤益我，我入自外，室人交徧讁我，已焉哉，天實為之，謂之何哉。
+-- c Reinos Combatentes (c. 450-221 AEC): 2 occurrences, 2 clusters
+  [教讁] x1
+     莊子 人間世 #0: 其言雖教讁之  ‖ 其言雖教讁之，實也古之有也，非吾有也。
+  [瑕讁] x1
+     道德經? 27 #0: 善言無瑕讁  ‖ 善言無瑕讁；

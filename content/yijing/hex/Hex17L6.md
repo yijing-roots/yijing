@@ -20,6 +20,7 @@ variants:
     r: "亨"
     v: "享"
     p: "[[Wang Huaping 2020]] p.134 (sem dizer a fonte; não está no [[Jingdian Shiwen]] desta linha)"
+    p_en: "[[Wang Huaping 2020]] p.134 (without naming the source; not in the [[Jingdian Shiwen]] for this line)"
 tuanzhuan: # commentary
   sources:
     re: |

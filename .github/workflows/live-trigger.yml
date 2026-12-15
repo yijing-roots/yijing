@@ -1,0 +1,45 @@
+# The published site is main + every open PR labelled `live` (see pages.yml). When one of those PRs changes
+# (a push to its branch, the label set or removed, the PR closed, reopened…), this asks for a new publish:
+# it runs the Pages workflow on main (the `github-pages` environment only deploys from main), which merges
+# the `live` PRs again. A push to main runs the Pages workflow by itself.
+#
+# Both triggers are kept on purpose: a `pull_request` event does not run while the PR conflicts with main
+# (GitHub makes no merge commit then), and a `push` runs the workflow file of the pushed branch (a branch made
+# before this file existed does not have it). Two dispatches for one push are harmless: the Pages workflow
+# cancels the older run.
+name: Live trigger
+
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+    types: [opened, reopened, synchronize, labeled, unlabeled, closed, ready_for_review]
+
+permissions:
+  actions: write        # gh workflow run (a workflow_dispatch made with GITHUB_TOKEN does start a run)
+  pull-requests: read   # gh pr list
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    # PRs from forks are never published (and their token cannot dispatch)
+    if: >-
+      github.event_name == 'push' ||
+      (github.event.pull_request.head.repo.full_name == github.repository &&
+        (((github.event.action == 'labeled' || github.event.action == 'unlabeled') && github.event.label.name == 'live') ||
+         (github.event.action != 'labeled' && github.event.action != 'unlabeled' &&
+          contains(github.event.pull_request.labels.*.name, 'live'))))
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Publish again
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            # only when the branch is the head of an open `live` PR
+            branch="${GITHUB_REF#refs/heads/}"
+            n=$(gh pr list --label live --state open --head "$branch" --json number --jq 'length')
+            if [ "$n" = 0 ]; then echo "no open live PR on $branch: nothing to publish"; exit 0; fi
+          fi
+          gh workflow run pages.yml --ref main
+          echo "Pages workflow dispatched on main" >> "$GITHUB_STEP_SUMMARY"

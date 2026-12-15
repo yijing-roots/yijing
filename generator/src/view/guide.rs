@@ -5,7 +5,7 @@ use maud::{Markup, html};
 
 use crate::ctx::Ctx;
 use crate::model::Language;
-use crate::model::yijing::HexSource;
+use crate::model::yijing::{HexSource, Work};
 
 /** the sources that are transcribed line by line (the others appear only in the variants) */
 const MAIN: &[HexSource] = &[
@@ -13,25 +13,27 @@ const MAIN: &[HexSource] = &[
   HexSource::Fuyang, HexSource::Xiping, HexSource::Dunhuang, HexSource::MaGuohan,
 ];
 
-fn cite(ctx: &Ctx, s: HexSource) -> Markup
+fn cite(ctx: &Ctx, s: HexSource, work: Work) -> Markup
 {
   html!
   {
-    @if let Some(page) = s.page() {
+    @if let Some(page) = s.page_in(work) {
       cite { a href=(format!("/{}/sources/{}.html", ctx.t.lang.as_str(), page.replace(' ', "%20"))) { (s.alias()) } }
     } @else { cite { (s.alias()) } }
   }
 }
 
-fn sources(ctx: &Ctx, list: &[HexSource]) -> Markup
+fn sources(ctx: &Ctx, list: &[HexSource]) -> Markup { sources_in(ctx, list, Work::Zhouyi) }
+
+fn sources_in(ctx: &Ctx, list: &[HexSource], work: Work) -> Markup
 {
   html!
   {
     section.sources { dl {
       // short: the name and the date; the whole description on hover, and on the source's page
       @for s in list {
-        dt { (cite(ctx, *s)) }
-        dd data-tooltip=(s.description(ctx)) { (s.to_string(ctx)) @if let Some(d) = s.date(ctx.t.lang) { " " span.vdate { (d) } } }
+        dt { (cite(ctx, *s, work)) }
+        dd data-tooltip=(s.description_in(ctx, work)) { (s.to_string(ctx)) @if let Some(d) = s.date(ctx.t.lang) { " " span.vdate { (d) } } }
       }
     } }
   }
@@ -44,7 +46,7 @@ pub fn body(ctx: &mut Ctx) -> Markup
   let pt = ctx.t.lang == Language::PtBr;
   let t = |p: &'static str, e: &'static str| if pt { p } else { e };
   let others: Vec<HexSource> = HexSource::ALL.iter().copied()
-    .filter(|s| !MAIN.contains(s) && !matches!(s, HexSource::Simplified | HexSource::Suggested)).collect();
+    .filter(|s| !MAIN.contains(s) && !HexSource::LAOZI.contains(s) && !matches!(s, HexSource::Simplified | HexSource::Suggested)).collect();
 
   // (sign, what it means)
   let signs: Vec<(Markup, &str)> = vec![
@@ -62,6 +64,7 @@ pub fn body(ctx: &mut Ctx) -> Markup
   ];
   for c in signs.iter().flat_map(|(m, d)| m.0.chars().chain(d.chars()).collect::<Vec<_>>()) { ctx.all_chars.insert(c); }
   for s in HexSource::ALL { ctx.all_chars.extend(s.description(ctx).chars().chain(s.to_string(ctx).chars())); }
+  ctx.all_chars.extend(ctx.t.laozi_received_desc.chars());
   ctx.all_chars.extend("乾之姤左傳昭公二十九年".chars());
 
   html!
@@ -72,6 +75,8 @@ pub fn body(ctx: &mut Ctx) -> Markup
     (sources(ctx, MAIN))
     h3 { (t("Nas variantes", "In the variants")) }
     (sources(ctx, &others))
+    h3 { (t("No Daodejing", "In the Daodejing")) }
+    (sources_in(ctx, HexSource::LAOZI, Work::Laozi))
 
     h2 id="signs" { (t("Os sinais", "The signs")) }
     section.sources.signs { dl {

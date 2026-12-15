@@ -21,7 +21,10 @@ const USAGE: &str = "usage: cargo run [-- OPTIONS]
                  as the generator reads them, and exit
   --base PATH    the path the site is served under, put in front of every url from the root
                  (default none: the site is the root of its host; `--base /yijing` for
-                 https://yijing-roots.github.io/yijing/). dist/ itself is laid out the same";
+                 https://yijing-roots.github.io/yijing/). dist/ itself is laid out the same
+  --wip FILE     a JSON file of the content files changed by open PRs ({path: [{number, title, url}]},
+                 paths relative to the content folder, e.g. yijing/hex/Hex07.md): each of those pages
+                 says 'In progress: PR #N — title' near its top (the file is read again at every build)";
 
 struct Options { check: bool, fonts: bool, expand: Option<PathBuf> }
 
@@ -40,6 +43,7 @@ fn parse_args() -> Options
       "--dist" => config::set_dist(PathBuf::from(args.next().expect("--dist needs a folder"))),
       "--research" => config::set_research(PathBuf::from(args.next().expect("--research needs a folder"))),
       "--expand" => o.expand = Some(PathBuf::from(args.next().expect("--expand needs a folder"))),
+      "--wip" => config::set_wip(PathBuf::from(args.next().expect("--wip needs a JSON file"))),
       "--base" => config::set_base(&args.next().expect("--base needs a path, e.g. /yijing")),
       "-h" | "--help" => { println!("{}", USAGE); std::process::exit(0); }
       _ => { eprintln!("unknown option {}\n{}", a, USAGE); std::process::exit(2); }

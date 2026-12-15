@@ -74,6 +74,10 @@ Please note that I don't read Chinese, so please let me know if you find anythin
     * `李學勤《周易溯源》 (巴蜀書社, 2006).pdf` and `周易溯源 -- 李学勤著.pdf`: the same file (identical md5) as the `周易溯源.pdf` already in srcmat: 李學勤《周易溯源》 (巴蜀書社, 2006-01; ISBN 7-80659-788-3; 448 pages) — source page [[Li Xueqin 2006]]. Book page = PDF page − 16. Ch.3 筮法 in archaeology (pp.177-249: numerical hexagrams), ch.4 the Yi in Warring States to Han slips (p.250 on; 〈談上博楚簡《周易》〉 p.285), ch.5 the Mawangdui silk Zhouyi and its commentaries (pp.302-395). p.286 (checked): the 訟 character is 衷 "on close look at the photos of the original" (now on 哀-mw). OCR of the whole book (2026-12-10): `srcmat/ocr/lixueqin/pNNN.txt`, numbered by **PDF** page (chi_sim, 250 dpi; simplified print, rare characters misread). Read: pp.210-219, 273-301, 315-335 (summary on [[Li Xueqin 2006]]); not read: ch.1, 2, 6 and the rest of ch.3.
     * `出土文献研究视野与方法 第一辑.pdf` (281 pages): 國立政治大學中國文學系 (ed.)《出土文獻研究視野與方法》 第一輯 (2009-10). Book page = PDF page − 8. Its first article is 陳伯适〈出土簡帛《周易》參校鄭玄與王弼異文——異文考釋與版本問題之探討〉 (book pp.1-52, PDF pp.9-60). Read 2026-12-10 — [[Chen Bokuo 2009]]; OCR in `srcmat/ocr/chenbokuo` (PDF 19-60).
 
+## /src/compartilhado/livros (local, outside the repo; 2026-12-13)
+Books Cauê shares for reading, copyrighted: quote briefly with credit, never publish whole, never mention the path in content.
+* `PeterMuller.epub`: Peter Muller, *The Book of Changes, Troubles, Problems, Lightness, and Calm* (English; 84 html files). One chapter per hexagram: an essay, "Thoughts", then "Lines". [[Peter Muller]].
+
 ## Books to look for
 * (2026-12-10, for [[Rituals and sacrifices]] / [[Bronze vessels]]) a book on Zhou bronzes and ritual archaeology, to check what is marked "não conferido em fonte primária": Lothar von Falkenhausen, *Chinese Society in the Age of Confucius* (2006); Li Feng, *Early China: A Social and Cultural History* (2013); 《殷墟婦好墓》 (文物出版社, 1980).
 The user looks for these little by little (2026-12-08); most useful first. Put what is found in srcmat and note it above.

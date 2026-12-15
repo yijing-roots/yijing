@@ -115,7 +115,7 @@ impl<'a> MarkdownMapper<'a>
             }
 
             self.deque.insert(deque_pos, Event::Start(Tag::Heading {
-              level: *level, id: Some(CowStr::from(self.file_contents[start..self.last_range.end].trim())), classes: classes.clone(), attrs: attrs.clone()
+              level: *level, id: Some(CowStr::from(heading_id(self.file_contents[start..self.last_range.end].trim()))), classes: classes.clone(), attrs: attrs.clone()
             }));
           } else {
             self.deque.push_back(event);
@@ -254,8 +254,39 @@ impl<'a> MarkdownMapper<'a>
       }
     }
 
-    for (ext, range) in MarkdownExtIter::new(text)
+    let items: Vec<(MarkdownExt, Range<usize>)> = MarkdownExtIter::new(text).collect();
+    let longest = self.transformer.db.longest_word();
+    let mut i = 0;
+    while i < items.len()
     {
+      // a word with a page (幽人): the longest one that starts here, its characters written one after the other
+      // (a line break, a punctuation mark or any other character in between ends the run)
+      // inside the text of a [[X|text]] link, a character or a word is not a link of its own (no link inside a link)
+      let inside_link = matches!(self.pothole_close, Some("</a>"));
+      if let (true, MarkdownExt::ChineseChar(first)) = (longest > 1 && !inside_link, &items[i].0)
+      {
+        let mut run = vec![*first];
+        while run.len() < longest && i + run.len() < items.len()
+        {
+          let k = i + run.len();
+          match &items[k].0 {
+            MarkdownExt::ChineseChar(c) if items[k].1.start == items[k - 1].1.end => run.push(*c),
+            _ => break,
+          }
+        }
+        if let Some((n, page)) = self.transformer.db.word_at(&run).filter(|(_, p)| p.title.get(self.transformer.lang).is_some())
+        {
+          advance!(items[i].1.start..items[i + n - 1].1.end);
+          let html = self.word_html(page, &run[..n]);
+          self.deque.push_back(Event::InlineHtml(CowStr::Boxed(html.into_boxed_str())));
+          i += n;
+          continue;
+        }
+      }
+
+      let (ext, range) = &items[i];
+      let (ext, range) = (ext.clone(), range.clone());
+      i += 1;
       advance!(range.clone());
 
       match ext
@@ -287,7 +318,10 @@ impl<'a> MarkdownMapper<'a>
                 name = format!("<ruby lang=\"zh-Hant\">{}<rp>{}</rp></ruby>", name, pinyin);
               }
 
-              let content = match (page.is_empty, page.title.get(self.transformer.lang)) {
+              let content = if inside_link {
+                // the link around it gives the tooltip
+                (html! { span.zh-elt.(cls) lang="zh-Hant" { (PreEscaped(name)) { (after) } } }).into_string()
+              } else { match (page.is_empty, page.title.get(self.transformer.lang)) {
                   (false, Some(v)) => {
                     let location = absolute_adress_of_page(page, self.transformer.lang);
                     (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
@@ -297,7 +331,7 @@ impl<'a> MarkdownMapper<'a>
                     (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
                   }
                   _ => name
-                };
+                } };
               self.deque.push_back(Event::InlineHtml(CowStr::Boxed(content.into_boxed_str())))
             }
             _ => {
@@ -369,6 +403,39 @@ impl<'a> MarkdownMapper<'a>
     advance!(last_range);
   }
 
+  /** a word with a page (content/chinese/幽人.md), as one link with its title as the tooltip and the class
+   * `zhw-N-M…` (the code points), so the hover marks every occurrence of the word; each character inside stays a
+   * `zh-elt utfN` (not a link), so the hover of the character elsewhere marks it here too, and the structuring
+   * words (view/yijing/formula.rs) still see it */
+  fn word_html(&mut self, page: &crate::model::BasePage, word: &[char]) -> String
+  {
+    let db = self.transformer.db;
+    let page = db.follow(page);
+    let mut inner = String::new();
+    for &c in word
+    {
+      self.chinese_chars.insert(c);
+      let glyph = if db.covers(c) { None } else { db.glyph_image(c).map(|(i, _)| i) };
+      match glyph {
+        Some(img) => inner.push_str(&format!("<span lang=\"zh-Hant\" class=\"zh-elt zh-img utf{}\">{}</span>", c as u32, DB::glyph_html(img, Some(&c.to_string())))),
+        None => inner.push_str(&format!("<span lang=\"zh-Hant\" class=\"zh-elt utf{}\">{}</span>", c as u32, c)),
+      }
+    }
+    if let Some(pinyin) = &page.pinyin
+    {
+      inner = format!("<ruby lang=\"zh-Hant\">{}<rp>{}</rp></ruby>", inner, attr(pinyin));
+    }
+    let cls: Vec<String> = word.iter().map(|c| (*c as u32).to_string()).collect();
+    let title = attr(page.title.get(self.transformer.lang).unwrap_or(""));
+    if page.is_empty
+    {
+      format!("<span class=\"zh-word zhw-{}\" lang=\"zh-Hant\" data-tooltip=\"{}\">{}</span>", cls.join("-"), title, inner)
+    } else {
+      format!("<a class=\"zh-word zhw-{}\" href=\"{}\" lang=\"zh-Hant\" data-tooltip=\"{}\">{}</a>", cls.join("-"),
+        attr(&absolute_adress_of_page(page, self.transformer.lang)), title, inner)
+    }
+  }
+
   #[must_use]
   fn wikilink(&mut self, range: Range<usize>, dest_url: &CowStr<'a>, title: &CowStr<'a>, id: &CowStr<'a>, has_pothole: bool) -> bool
   {
@@ -390,7 +457,9 @@ impl<'a> MarkdownMapper<'a>
       return true; // handled
     }
 
-    if let Some(v) = self.transformer.db.query_page(dest_url.as_ref())
+    // [[X#frag]]: a place in page X (a heading's id is its text, e.g. [[Daodejing#42]]): the link goes to X, at #frag
+    let (name, frag) = match dest_url.find('#') { Some(i) => (&dest_url[..i], &dest_url[i..]), None => (dest_url.as_ref(), "") };
+    if let Some(v) = self.transformer.db.query_page(name)
     {
       match v
       {
@@ -418,14 +487,14 @@ impl<'a> MarkdownMapper<'a>
           {
             // [[X|text]]: the text, linked to X, with X's title as the tooltip; a link to one of the four words
             // 元亨利貞 (or a manuscript's form of it) gets their class (view/yijing/formula.rs)
-            let four = crate::view::yijing::formula::four_page(dest_url);
+            let four = crate::view::yijing::formula::four_page(name);
             let cls = four.as_ref().map(|c| format!(" class=\"{}\"", c)).unwrap_or_default();
             if page.is_empty
             {
               self.pothole_close = Some(if four.is_some() { "</span>" } else { "" });
               if four.is_some() { self.deque.push_back(Event::InlineHtml(format!("<span{} data-tooltip=\"{}\">", cls, attr(&title)).into())); }
             } else {
-              let href = absolute_adress_of_page(page, self.transformer.lang);
+              let href = absolute_adress_of_page(page, self.transformer.lang) + frag;
               self.pothole_close = Some("</a>");
               self.deque.push_back(Event::InlineHtml(format!("<a{} href=\"{}\" data-tooltip=\"{}\">", cls, attr(&href), attr(&title)).into()));
             }
@@ -450,7 +519,9 @@ impl<'a> MarkdownMapper<'a>
             return true;
           }
 
-          let dest_url = absolute_adress_of_page(page, self.transformer.lang);
+          let dest_url = absolute_adress_of_page(page, self.transformer.lang) + frag;
+          // [[X#frag]] without a text: X's title, then the place
+          let title: CowStr = if frag.is_empty() { title } else { format!("{} §{}", title, &frag[1..]).into() };
           let ev = Event::Start(Tag::Link {
             link_type: LinkType::Inline,
             dest_url: dest_url.clone().into(),
@@ -675,6 +746,16 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     });
   }
 
+  /** [[X#frag]] links to a place in X; [[X#frag|text]] shows the text */
+  #[test]
+  fn wikilink_fragment()
+  {
+    let html = pothole_html("[[page#42]] e [[page#42|cap. 42]]");
+    assert_eq!(html, "<p><a href=\"/en/page.html#42\" title=\"some title §42\">some title §42</a> e \
+<a href=\"/en/page.html#42\" data-tooltip=\"some title\">cap. 42</a></p>");
+    assert_no_error();
+  }
+
   #[test]
   fn wikilink_empty()
   {
@@ -755,6 +836,47 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     assert_no_error();
   }
 
+  /** the html of a markdown text, with the pages 幽人 (a word), 幽 and 人 (characters), studies/月幾望 */
+  fn word_html(text: &str) -> String
+  {
+    let mut db = DB::new();
+    for (path, title, pinyin) in [("chinese/幽人", "the hidden one", Some("yōu rén")), ("chinese/幽", "dark", None), ("chinese/人", "person", None),
+      ("chinese/幽人貞", "longer", None), ("studies/月幾望", "study", None)]
+    {
+      let mut page = BasePage::default();
+      page.title = crate::model::MultiLang::Single(title.to_owned());
+      page.pinyin = pinyin.map(|s: &str| s.to_owned());
+      db.add_page(&mut PathBuf::from(path), page, false);
+    }
+    db.on_populated_pages();
+    let mut transformer = Transformer::new(&db, crate::model::Language::En, text, "test".to_owned(), 0);
+    transformer.transform_markdown(&mut Document::new(), &mut std::collections::HashSet::new(), text).trim().to_owned()
+  }
+
+  /** a word with a page is linked whole, the longest first; not across punctuation, spaces or line breaks */
+  #[test]
+  fn words()
+  {
+    let w = "<a class=\"zh-word zhw-24189-20154\" href=\"/en/chinese/幽人.html\" lang=\"zh-Hant\" data-tooltip=\"the hidden one\">\
+<ruby lang=\"zh-Hant\"><span lang=\"zh-Hant\" class=\"zh-elt utf24189\">幽</span><span lang=\"zh-Hant\" class=\"zh-elt utf20154\">人</span><rp>yōu rén</rp></ruby></a>";
+    let you = "<a class=\"zh-elt utf24189\" href=\"/en/chinese/幽.html\" lang=\"zh-Hant\" data-tooltip=\"dark\">幽</a>";
+    let ren = "<a class=\"zh-elt utf20154\" href=\"/en/chinese/人.html\" lang=\"zh-Hant\" data-tooltip=\"person\">人</a>";
+    let ji = "<span lang=\"zh-Hant\" class=\"zh-elt utf21513\">吉</span>";
+    assert_eq!(word_html("幽人吉"), format!("<p>{}{}</p>", w, ji));
+    // longest first: 幽人貞 wins over 幽人
+    assert!(word_html("幽人貞").contains("data-tooltip=\"longer\""));
+    assert_eq!(word_html("幽，人"), format!("<p>{}，{}</p>", you, ren));
+    assert_eq!(word_html("幽 人"), format!("<p>{} {}</p>", you, ren));
+    assert_eq!(word_html("幽\n人"), format!("<p>{}\n{}</p>", you, ren));
+    assert_eq!(word_html("人幽人幽"), format!("<p>{}{}{}</p>", ren, w, you));
+    // inside emphasis, and in a wikilink to the word
+    assert_eq!(word_html("**幽人**"), format!("<p><strong>{}</strong></p>", w));
+    assert!(word_html("[[幽人]]").contains("href=\"/en/chinese/%E5%B9%BD%E4%BA%BA.html\""));
+    // a page with a Chinese name outside content/chinese is not a word
+    assert!(!word_html("月幾望").contains("zh-word"));
+    assert_no_error();
+  }
+
   /** the html of a markdown text, with the interpretation pages Hex07~, Hex07L1~, Hex08~ in the db */
   fn tilde_html(text: &str) -> String
   {
@@ -787,5 +909,38 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     assert_eq!(tilde_html("a ~b~ c").trim(), "<p>a <sub>b</sub> c</p>");
     assert_eq!(tilde_html("a ~~b~~ c").trim(), "<p>a <del>b</del> c</p>");
     assert_no_error();
+  }
+}
+
+/** the id of a heading: its text, with [[X|text]] written as text and [[X]] as X */
+fn heading_id(s: &str) -> String
+{
+  let mut out = String::new();
+  let mut rest = s;
+  while let Some(a) = rest.find("[[")
+  {
+    out.push_str(&rest[..a]);
+    match rest[a + 2..].find("]]") {
+      Some(b) => {
+        let inner = &rest[a + 2..a + 2 + b];
+        out.push_str(inner.rsplit('|').next().unwrap_or(inner));
+        rest = &rest[a + 2 + b + 2..];
+      }
+      None => { out.push_str(&rest[a..]); rest = ""; }
+    }
+  }
+  out.push_str(rest);
+  out
+}
+
+#[cfg(test)]
+mod heading_id_tests
+{
+  #[test]
+  fn heading_id()
+  {
+    assert_eq!(super::heading_id("[[Yuan|元]]"), "元");
+    assert_eq!(super::heading_id("O [[Hex07]] e mais"), "O Hex07 e mais");
+    assert_eq!(super::heading_id("Cauê"), "Cauê");
   }
 }

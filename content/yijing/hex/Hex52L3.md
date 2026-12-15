@@ -44,6 +44,7 @@ variants:
     r: "厲"
     v: "危"
     p: "[[Wang Huaping 2020]] p.366 (a edição do 韓詩外傳 no Wikisource, 卷2, traz 厲薰心, como o texto recebido)"
+    p_en: "[[Wang Huaping 2020]] p.366 (the Wikisource edition of the 韓詩外傳, 卷2, has 厲薰心, like the received text)"
   - s: jd
     e: "荀"
     et: "edição de Xun Shuang (荀)"

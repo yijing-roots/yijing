@@ -1,7 +1,7 @@
 # research
 
 Our working material, kept in git because it may be published: nothing here is under someone else's copyright
-(or, for the images, each folder's SOURCES.txt gives the licence). The copyrighted books, their OCR and page crops,
+(or, for the images, each folder's SOURCES.txt gives the licence; `ids/` is the CJKVI IDS database, under the GPL). The copyrighted books, their OCR and page crops,
 the web caches and the museum photos stay in `srcmat/` (git-ignored, local only). Neither folder is mentioned in
 the site content: the pages cite the source pages in `content/sources`.
 
@@ -42,6 +42,7 @@ the site content: the pages cite the source pages in `content/sources`.
   characters inside 後漢書 and 儀禮; 已/己 in the other 注疏 texts were fixed only where a pattern was clear.
   Checks: `tools/textcheck.py` (short files, leftover markup); `tools/quotecheck.py` (the Chinese quotations of the
   content pages against these texts, output `quotes/quotecheck.tsv`).
+- `texts/道德經/`: the received 老子 (道德經), chapters 01-81, from the Wikisource page 道德經 (王弼本) (the 王弼 edition, without his notes; the page marks its quality as 75%: not checked against a printed edition). Written by `tools/laozi.py fetch` (2026-12-13), which also writes `excavated/老子帛書/`.
 - `excavated/`: transcriptions of excavated manuscripts from zh.wikisource (郭店, 清華, 戰國縱橫家書…), to search for Zhouyi quotations; see its README.
 - `oldcomm/`: `zh.py`, which checks and inserts the commentators' own words in the "Comentários antigos" sections of the context pages (`content/yijing/context`, the source since 2026-12-12; the old drafts and their `apply.py` are in `tools/old/oldcomm`); `tools/oldcomm.py NN` prints the 集解, 王弼/孔穎達 and 釋文 for each line, to write them.
 - `variants/`: our reading of the variant lists of 王化平《周易卦爻辭校釋》 (`variants.tsv`, `dates.tsv`,
@@ -57,6 +58,7 @@ the site content: the pages cite the source pages in `content/sources`.
 - `mawangdui/commentaries.tsv`: every passage of the Mawangdui silk commentaries (二三子問, 繫辭, 衷, 要, 繆和,
   昭力) that quotes a line or a judgment: commentary, column, hexagram/line, the passage as printed in Jicheng III, PDF page.
 - `tsinghua/`: scripts and our texts (`data.py`) for the -tsi usage pages (and some Mawangdui photo-matching scripts).
+- `ids/`: the CJKVI IDS database (`ids.txt`, unchanged; GPL v2 or later, as its source CHISE IDS: this folder alone; see its `README.md`). The generator reads it for the @COMPONENTS@ lines of the component pages; `tools/audit_content.py` too.
 - `images/`: public-domain or freely licensed images, each folder with its `SOURCES.txt`:
   - `dunhuang/`: BnF Pelliot chinois photos (Gallica IIIF; rightsstatements.org NoC-NC: no copyright,
     non-commercial reuse, attribution "Source gallica.bnf.fr / BnF").

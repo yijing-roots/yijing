@@ -323,7 +323,7 @@ article.wiki h1:not(.page-title) {
   font-size: var(--text-large);
   margin-bottom: 3rem;
 }
-article.wiki > h1:not(.page-title):first-child, article.wiki > .plus-back + h1 {
+article.wiki > h1:not(.page-title):first-child, article.wiki > .plus-back + h1, article.wiki > .wip:first-child + h1 {
   margin-top: 2rem;
 }
 /* an h1 that is only an image (the character pages that draw their character as the title) keeps its size */
@@ -523,6 +523,21 @@ a:has(> ruby:only-child):hover {
 }
 
 .has-zh-selected .zh-elt.zh-selected {
+  opacity: 1;
+}
+
+/* a word with a page (幽人): one link around its characters; when the word is marked, all its characters are */
+a.zh-word {
+  color: inherit;
+  text-decoration-color: var(--half-color);
+}
+
+a.zh-word:hover {
+  color: var(--link-color);
+  text-decoration-color: currentColor;
+}
+
+.has-zh-selected .zh-word.zh-selected .zh-elt {
   opacity: 1;
 }
 
@@ -841,7 +856,7 @@ p.variants-intro small {
   color: var(--color);
 }
 
-.tr-zh a.zh-elt, .tr-zh a:has(> ruby:only-child) {
+.tr-zh a.zh-elt, .tr-zh a.zh-word, .tr-zh a:has(> ruby:only-child) {
   color: inherit;
 }
 
@@ -1112,6 +1127,9 @@ a[href*=":"]::after {
 
 /* phones: a compact header */
 @media (max-width: 699px) {
+  header.site {
+    gap: 0.5rem 0.9rem;   /* the title and the nav on one line on a phone */
+  }
   header.site .site-sub {
     display: none;
   }
@@ -1477,6 +1495,18 @@ p.tr-by {
   .sources dt .src-note .sep { display: none; }
 }
 
+/* an alias with a hyphen (mw-a, mw-zh) never breaks */
+.sources dt cite { white-space: nowrap; }
+
+/* the chapters of the Laozi have longer notes (the columns of the silk, its order): under the alias, in a
+ * narrow column, so the texts keep their width */
+article.laozi .sources dl { grid-template-columns: fit-content(11rem) minmax(0, 1fr); }
+article.laozi .sources dt .src-note { display: block; white-space: normal; font-size: 0.9em; }
+article.laozi .sources dt .src-note .sep { display: none; }
+@media (max-width: 699px) {
+  article.laozi .sources dl { grid-template-columns: fit-content(6.5rem) minmax(0, 1fr); }
+}
+
 .sources dt .src-note a {
   color: inherit;
   text-decoration-color: var(--half-color);
@@ -1494,18 +1524,21 @@ article.hex h2 {
   color: var(--muted);
 }
 
-article.hex .sources dd {
+/* the chapters of the Laozi show their sources the same way (2026-12-14) */
+article.hex .sources dd, article.laozi .sources dd {
   font-size: 1.2em;
   letter-spacing: 0.04em;
 }
 
-article.hex .tr-zh { font-size: 1.05em; }
+article.hex .tr-zh, article.laozi .tr-zh { font-size: 1.05em; }
 
-article.hex .sources dd a.zh-elt, article.hex .tr-zh a.zh-elt, article.hex .sources dt cite a {
+article.hex .sources dd a.zh-elt, article.hex .tr-zh a.zh-elt, article.hex .sources dd a.zh-word, article.hex .tr-zh a.zh-word, article.hex .sources dt cite a,
+article.laozi .sources dd a.zh-elt, article.laozi .tr-zh a.zh-elt, article.laozi .sources dd a.zh-word, article.laozi .tr-zh a.zh-word, article.laozi .sources dt cite a {
   text-decoration-color: transparent;
 }
 
-article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, article.hex .sources dt cite a:hover {
+article.hex .sources dd a.zh-elt:hover, article.hex .tr-zh a.zh-elt:hover, article.hex .sources dd a.zh-word:hover, article.hex .tr-zh a.zh-word:hover, article.hex .sources dt cite a:hover,
+article.laozi .sources dd a.zh-elt:hover, article.laozi .tr-zh a.zh-elt:hover, article.laozi .sources dd a.zh-word:hover, article.laozi .tr-zh a.zh-word:hover, article.laozi .sources dt cite a:hover {
   text-decoration-color: currentColor;
 }
 
@@ -1661,3 +1694,28 @@ a.fw-tr:hover, a.fw-tr:focus-visible { color: var(--strong-color); text-decorati
 }
 .untranslated a { color: var(--muted); }
 .untranslated a:hover, .untranslated a:focus-visible { color: var(--color); }
+
+/* a page that an open PR shown on the site changes (the published site is main + the PRs labelled `live`):
+ * a quiet line at the top, with the link to the PR (generator --wip, view/wip.rs) */
+.wip {
+  color: var(--muted);
+  font-size: var(--text-small);
+  font-style: italic;
+  margin: 0 0 1rem;
+}
+.wip a { color: var(--muted); text-decoration: none; }
+.wip a:hover, .wip a:focus-visible { color: var(--color); text-decoration: underline; }
+
+/* the parts shared with other passages, at the end of the context pages and the chapters of the Daodejing:
+ * folded, opened with a click (generator charblocks/shared.rs) */
+details.shared-parts { margin: 2.5rem 0 1rem; font-size: var(--text-small); }
+details.shared-parts > summary { cursor: pointer; color: var(--muted); }
+details.shared-parts > summary:hover, details.shared-parts > summary:focus-visible { color: var(--color); }
+details.shared-parts[open] > summary { margin-bottom: 0.75rem; }
+
+/* the smallest phones: a little less space, so the header stays on one line */
+@media (max-width: 379px) {
+  header.site { gap: 0.5rem 0.6rem; font-size: calc(var(--text-small) * 0.9); padding-left: 1rem; padding-right: 1rem; }
+  header.site nav { gap: 0.25rem 0.5rem; }
+  header.site .langs { gap: 0.4rem; padding-left: 0.5rem; }
+}

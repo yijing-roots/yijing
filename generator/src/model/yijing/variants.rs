@@ -23,4 +23,16 @@ pub struct Variant
   /** where it was found (markdown) */
   #[serde(default)]
   pub p: Option<String>,
+  /** `p` in English, when `p` has Portuguese words (optional; English pages fall back to `p`) */
+  #[serde(default)]
+  pub p_en: Option<String>,
+}
+
+impl Variant
+{
+  /** the note shown in LANG: `p_en` on English pages when there is one, otherwise `p` */
+  pub fn note(&self, lang: crate::model::Language) -> Option<&String>
+  {
+    match (lang, &self.p_en) { (crate::model::Language::En, Some(e)) if !e.is_empty() => Some(e), _ => self.p.as_ref() }
+  }
 }

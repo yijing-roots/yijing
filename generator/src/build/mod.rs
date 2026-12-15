@@ -20,6 +20,7 @@ use crate::ctx::Ctx;
 use crate::db::DB;
 use crate::input::markdown::{Document, Transformer};
 use crate::model::yijing::hex::HexPage;
+use crate::model::laozi::LaoziPage;
 use crate::model::{BasePage, ChinesePage, Language};
 use crate::utils::relative_adress_of_page;
 use crate::view::chinese;
@@ -130,6 +131,20 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
   let mut transformer = Transformer::new(db, lang, &raw, shown(&path), offset);
   let html_body = transformer.transform_markdown(&mut Document::new(), &mut ctx.all_chars, &parsed.content);
 
+  // a chapter of the Laozi (content/daodejing/Daodejing NN.md): the text of each source, like a hexagram page
+  // (the texts are in the stub NN.md: a NN.pt-br.md with its own words and title takes them from there)
+  let laozi_json = || -> anyhow::Result<serde_json::Value> {
+    if json().get("text").is_some() || path == entry { return Ok(json()); }
+    Ok(matter.parse(&fs::read_to_string(entry)?).data.map(|d| d.into()).unwrap_or_default())
+  };
+  if is_laozi_chapter(entry) && laozi_json()?.get("text").is_some()
+  {
+    let Some(meta) = front_matter::<LaoziPage>(entry, laozi_json()?) else { return Ok(None) };
+    let body = crate::view::laozi::body(ctx, db, &meta, title, html_body);
+    let more = plus::link(ctx, db, page, ctx.t.extended_link);
+    return Ok(Some((maud::html! { (body) (more) }, "wiki laozi")));
+  }
+
   if entry.parent().and_then(|v| v.file_name()) == Some(OsStr::new("chinese"))
   {
     let Some(mut meta) = front_matter::<ChinesePage>(&path, json()) else { return Ok(None) };
@@ -159,6 +174,12 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
   Ok(Some((PreEscaped(body), "wiki")))
 }
 
+/** a page of content/daodejing (the chapters are the ones with a `text` in their front matter) */
+fn is_laozi_chapter(entry: &Path) -> bool
+{
+  entry.strip_prefix(config::content()).map_or(false, |p| p.starts_with("daodejing"))
+}
+
 /** the name of a character page (content/chinese/C.md, C.pt-br.md…: C), None for any other page */
 fn char_name(entry: &Path) -> Option<String>
 {
@@ -167,13 +188,17 @@ fn char_name(entry: &Path) -> Option<String>
   Some(name)
 }
 
-/** the text of a page file, with the markers of a character page filled (see `charblocks`) */
+/** the text of a page file, with the markers of a character page filled, and the shared parts at the end of a
+ * context page or a chapter of the Daodejing (see `charblocks`) */
 fn read_page(blocks: &charblocks::Data, entry: &Path, path: &Path, lang: Language) -> anyhow::Result<String>
 {
   let raw = fs::read_to_string(path)?;
   Ok(match char_name(entry) {
     Some(c) => blocks.expand(&raw, &c, lang, &shown(path)),
-    None => raw,
+    None => {
+      let name = entry.file_name().and_then(|f| f.to_str()).and_then(|f| f.split('.').next()).unwrap_or("");
+      blocks.with_shared(&raw, name, lang)
+    }
   })
 }
 
@@ -234,6 +259,11 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
   let hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
   // what the markers of the character pages are filled with
   let blocks = charblocks::Data::load(config::content(), config::research());
+  // the pages changed by the open `live` PRs (--wip): an unreadable file is an error, and no page is marked
+  let wip = match config::wip() {
+    Some(f) => crate::view::wip::Wip::load(f).unwrap_or_else(|e| { crate::report::error(format!("{:#}", e)); Default::default() }),
+    None => Default::default(),
+  };
   for (li, &lang) in Language::ALL.iter().enumerate()
   {
     ctx = ctx.with_lang(lang);
@@ -257,6 +287,8 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
         ctx.all_chars.extend(title.chars());
 
         let Some((body, cls)) = page_body(&mut ctx, db, &blocks, &hexes, &matter, path, page, title, lang)? else { continue };
+        // a page that an open `live` PR changes says so first
+        let body = maud::html! { (wip.note(&ctx, page)) (body) };
         let alts: Vec<(Language, String)> = Language::ALL.iter().rev()
           .filter(|l| page.title.get(**l).is_some())
           .map(|l| (*l, crate::utils::absolute_adress_of_page(page, *l)))

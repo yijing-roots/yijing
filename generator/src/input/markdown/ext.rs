@@ -1,6 +1,6 @@
 use std::{iter::Peekable, ops::Range, str::CharIndices};
 
-fn is_chinese(c: char) -> bool
+pub fn is_chinese(c: char) -> bool
 {
   match c {
     // --- Basic Multilingual Plane (BMP) ---
@@ -42,6 +42,7 @@ fn is_chinese(c: char) -> bool
   }
 }
 
+#[derive(Clone)]
 pub enum MarkdownExt
 {
   ChineseChar(char),
