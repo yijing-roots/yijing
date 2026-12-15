@@ -12,3 +12,11 @@ To read a passage (a line, a judgement, a hard phrase), never start from a recei
 6. Facts and interpretations stay apart, as everywhere in the project.
 
 An example of a fact found this way: the Shijing poem 采蘋 shows a young woman (季女) cooking (湘) in the tripod and the pot before her marriage; the 毛詩正義 calls it the 教成之祭, the girl's sacrifice in her parents' house. It grounds 女子貞不字 read as "a jovem cozinha, sem filhos; dez anos, então filhos".
+
+## A greater truth guides the reading
+Cauê, 2026-12-15: "existe algo sobre a verdade maior que eu sei de antemão: a guerra não é favorável a ninguém. Isso é uma verdade maior e ela pauta o nosso trabalho. Buscamos o posicionamento em que o I Ching e a verdade estão em acordo, e não em desacordo."
+
+So, when a line seems to favour war, violence or harm, we do not stop at that reading: we look for the reading in which the Yi and this truth agree (another sense of a word, a variant, the drawing), and keep looking while there is none. This guides the *interpretation* only: the facts stay as they are (the text, the manuscripts, how others read the line, the military vocabulary of the time), and every reading of ours is marked as ours.
+
+## A working translation, tested in use
+Also 2026-12-15: 貞 = "cozinhar" is our working translation. We fit it as we translate the lines, and reconsider it when a line brings a problem that cannot be solved (Cauê: "definimos cozinhar, e tentemos encaixar conforme formos traduzindo essas linhas").
