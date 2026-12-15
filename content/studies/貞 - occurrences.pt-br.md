@@ -137,6 +137,8 @@ Todas as ocorrências de 貞 no texto recebido (julgamentos e linhas, com 用九
 * [[Hex56L2]]: 六二：旅即次，懷其資，得童僕**貞**。
 
 ## Testando as traduções
+**Decisão (2026-12-15):** "cozinhar" é a nossa tradução de trabalho do 貞. Vamos encaixá-la conforme traduzimos as linhas; se uma linha trouxer um problema que não se resolve, reconsideramos ali.
+
 *(Interpretação nossa, um trabalho em andamento; a conversa que a começou está no repositório, em research/conversas.)* Cada linha é um grupo acima, com uma frase de exemplo; cada coluna, uma tradução candidata de 貞, lida como se lê a frase. 凶 = "armadilha", 厲 = "perigo", 吝 = "embaraço". ✓ a frase faz sentido; ~ força um pouco; ✗ quebra.
 
 | grupo | exemplo | consultar | firmeza | pôr em prática | cozinhar |
