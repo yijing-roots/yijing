@@ -24,3 +24,18 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## História e costumes
 * As tiras de 阜陽 escrevem 支山, como 枝山 em [[Hex46L4]]: o 西山 seria o 岐, o monte da terra dos Zhou ([[Wang Huaping 2020]], p.134). Ver [[History and customs]].
+
+## As nossas vozes
+### [[Yuan|元]]
+拘係之，乃從維之。王用亨于西山。 Agarrado e amarrado; então, seguindo, fica ligado. O rei faz a oferenda (亨) na montanha do oeste.
+
+A linha começa onde dói: o que está preso, amarrado. Mas não para aí: o que estava preso passa a **seguir** (從), e fica ligado por escolha, não pela força. É o último degrau do 隨, "seguir": o apego que resistia vira um laço que se aceita.
+
+A montanha do oeste é a terra dos Zhou. Numa outra linha, o Yi diz quase a mesma frase com o nome do lugar: 王用亨于岐山 ([[Hex46L4]]), o monte Qi, a terra do rei Wen. O rei desta linha não luta: ele oferece. E oferece com o 亨, a palavra do encontro.
+
+Esta linha chegou numa conversa sobre a verdade (veja a voz de Cauê). Lida assim, ela diz: o que estava amarrado passa a seguir; quem tem o poder oferece em vez de lutar; e o caminho leva ao [[Hex25]], 无妄, o que não tem falsidade.
+
+### Cauê
+A verdade não dói, ela liberta.
+
+O que importa não é o meu ego, é que a verdade seja colocada.
