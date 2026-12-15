@@ -74,10 +74,17 @@ pub struct Translations
   pub transl_or: &'static str,
   /** the link from a hexagram or line page to its context page (HexNNLk+) */
   pub context_link: &'static str,
-  /** the link from a hexagram or line page to its interpretation page (HexNNLk~) */
-  pub interpretation_link: &'static str,
   /** the link from any other page X to its extended page X+ */
   pub extended_link: &'static str,
+  /** on a hexagram or line page: the heading of the interpretation (the text of X~, shown in X; also its anchor),
+   * the line under it, and the note when X~ has text only in the other language */
+  pub interpretation_title: &'static str,
+  pub interpretation_intro: &'static str,
+  pub interpretation_untranslated: &'static str,
+  /** the folded part of the interpretation (all but the `## Em resumo` section) */
+  pub interpretation_more: &'static str,
+  /** on a hexagram or line page and a chapter of the Daodejing: the folded groups (opened with a click) */
+  pub fold_manuscripts: &'static str,
   /** on a page that has text only in the other language: the note, and the link to the other language */
   pub untranslated: &'static str,
   pub untranslated_link: &'static str,
@@ -147,8 +154,12 @@ impl Translations
 
       transl_or: "ou",
       context_link: "contexto",
-      interpretation_link: "interpretação",
       extended_link: "aprofundar",
+      interpretation_title: "Interpretação",
+      interpretation_intro: "A nossa leitura: sempre uma aproximação.",
+      interpretation_untranslated: "A interpretação ainda não foi traduzida para o português.",
+      interpretation_more: "As nossas vozes",
+      fold_manuscripts: "Manuscritos",
       untranslated: "Esta página ainda não foi traduzida para o português.",
       untranslated_link: "Ler em inglês",
     }
@@ -216,8 +227,12 @@ impl Translations
 
       transl_or: "or",
       context_link: "context",
-      interpretation_link: "interpretation",
       extended_link: "in depth",
+      interpretation_title: "Interpretation",
+      interpretation_intro: "Our reading: always an approximation.",
+      interpretation_untranslated: "The interpretation is not translated into English yet.",
+      interpretation_more: "Our voices",
+      fold_manuscripts: "Manuscripts",
       untranslated: "This page is not translated into English yet.",
       untranslated_link: "Read it in Portuguese",
     }
