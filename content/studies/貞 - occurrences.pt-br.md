@@ -150,7 +150,8 @@ Todas as ocorrências de 貞 no texto recebido (julgamentos e linhas, com 用九
 | 貞凶 / 貞厲 / 貞吝 | 苦節，貞凶 ([[Hex60L6]]); 蔑貞凶 ([[Hex23L1]]) | ✓ "a consulta: armadilha" | ✗ "a firmeza é uma armadilha?" | ✓ | ✓ |
 | 小貞 / 大貞 | 屯其膏，小貞吉，大貞凶 ([[Hex03L5]]) | ✓ (a consulta pequena e a grande) | ~ | ✓ | ✓ "a gordura: cozinhar pouco, auspicioso; muito, armadilha" |
 | outros | 貞疾，恆不死 ([[Hex16L5]]) | ✓ "consultar sobre a doença" | ✗ | ✗ | ✗ |
-| outros | 女子貞不字 ([[Hex03L2]]); 得童僕貞 ([[Hex56L2]]) | ~ | ~ | ~ | ~ |
+| outros | 女子貞不字 ([[Hex03L2]]) | ~ (o Yi não costuma falar assim) | ~ (com 字 = "noivar") | ~ | ✓ "a jovem cozinha, sem filhos; dez anos, então filhos" (o 采蘋 do [[Shijing]]: a moça que cozinha a oferenda antes do casamento) |
+| outros | 得童僕貞 ([[Hex56L2]]) | ~ | ~ | ~ | ~ |
 
 * **Firmeza** (a leitura tradicional, 正 / 固) quebra no 貞凶: a firmeza não pode ser uma armadilha.
 * **Consultar** (o [[Shuowen Jiezi]]: 貞，卜問也; os ossos oraculares) passa quase em toda parte, e é a única que lê bem 貞疾 ("consultar sobre a doença").
