@@ -137,12 +137,13 @@ fn translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLa
   }
 }
 
-/** a folded group: its name behind a small arrow, opened with a click (no script: `<details>`) */
-pub fn fold(label: &str, inner: Markup) -> Markup
+/** a folded group: its name behind a small arrow, opened with a click (no script: `<details>`); `key` names the
+ * kind of fold, and the script keeps it open on the next pages when the reader left it open (Cauê, 2026-12-15) */
+pub fn fold(key: &str, label: &str, inner: Markup) -> Markup
 {
   html!
   {
-    details.fold {
+    details.fold data-fold=(key) {
       summary { (label) }
       div.fold-body { (inner) }
     }
@@ -160,7 +161,7 @@ pub fn sources_and_translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl
   {
     @if let Some(o) = open { (o) }
     (tr)
-    @if let Some(m) = other { (fold(ctx.t.fold_manuscripts, m)) }
+    @if let Some(m) = other { (fold("manuscripts", ctx.t.fold_manuscripts, m)) }
   }
 }
 
@@ -298,7 +299,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
     // (Cauê, 2026-12-15: no reason to keep them apart)
     @if page.seq.is_some() || name_ms.is_some() || text_ms.is_some() || vars.is_some()
     {
-      (fold(ctx.t.fold_manuscripts, html! {
+      (fold("manuscripts", ctx.t.fold_manuscripts, html! {
         @if let Some(seq) = &page.seq
         {
           dl.seq {

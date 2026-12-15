@@ -155,7 +155,7 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
     let voices = (!rest.trim().is_empty()).then(|| html!
     {
       // without a summary the fold is the interpretation: it carries the anchor, and the line "sempre uma aproximação"
-      details.fold.interp-rest id=[(!has_summary).then_some(anchor)] {
+      details.fold.interp-rest data-fold="interpretation" id=[(!has_summary).then_some(anchor)] {
         summary { (ctx.t.interpretation_more) }
         div.fold-body {
           @if !has_summary { p.interp-intro { (ctx.t.interpretation_intro) } }
