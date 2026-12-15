@@ -125,6 +125,8 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
     let fig = nav::line_figure(ctx, hexes, &stem);
     let drawn = !fig.0.is_empty();
     let body = hex::body(ctx, db, &meta, page, drawn);
+    // a hexagram page: the navigation and the figure fill the first screen, alone (Cauê, 2026-12-14; css .first-screen)
+    if meta.seq.is_some() { return Ok(Some((maud::html! { div.first-screen { (nav) (fig) } (body) }, "hex"))); }
     return Ok(Some((maud::html! { (nav) (fig) (body) }, "hex")));
   }
 
@@ -278,6 +280,19 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
         {
           // an old name: a page that sends to the new one, in every language the new page has
           if let Some(dest) = write_redirect(db, page, lang)? { built.pages.push((dest, path.to_path_buf())); }
+          continue;
+        }
+        if let Some(target) = plus::interpretation_of(db, page)
+        {
+          // an interpretation page X~: its text is shown in X, and X~.html sends the reader there
+          if let Some(title) = target.title.get(lang)
+          {
+            let dest = dist.join(relative_adress_of_page(page, lang));
+            if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
+            fs::write(&dest, crate::view::redirect::interpretation(&crate::utils::absolute_adress_of_page(target, lang),
+              plus::interpretation_anchor(lang), title, lang, config::base()))?;
+            built.pages.push((dest, path.to_path_buf()));
+          }
           continue;
         }
         let Some(title) = page.title.get(lang) else { continue };
