@@ -2,7 +2,7 @@
 title: Hex55L2 - interpretação
 ---
 ## Em resumo
-A abundância repartida. O Sol do meio-dia, a fonte da vida e da energia compartilhada por todos os seres vivos, olha a colher que serve, que partilha. Ela tomará apenas para si? Ou ela seguirá o exemplo do Sol, e repartirá, trazendo bênçãos a todos?
+A abundância repartida. O Sol do meio-dia, a fonte da vida e da energia compartilhada por todos os seres vivos, olha a colher que serve, que partilha. Quem a segura tomará apenas para si? Ou ela seguirá o exemplo do Sol, e repartirá, trazendo bênçãos a todos?
 
 ## A leitura
 Nada é nosso realmente. É uma ilusão achar que é. A comida que recebemos, a energia que temos, vem da energia radiante do Sol de uma forma ou de outra - a mesma energia que aqui olha se a colher serve a todos.
