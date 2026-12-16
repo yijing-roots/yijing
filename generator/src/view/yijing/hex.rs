@@ -106,10 +106,13 @@ fn source_rows(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLan
   })
 }
 
-/** the received text of a passage (open on the page) */
+/** the text of a passage open on the page: our suggested text (`sg`, the text we read, chosen from the sources) when
+ * there is one, else the received text (Cauê, 2026-12-16, Hex55L2); the received text then stays with the others in
+ * the folded group */
 fn received(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Option<Markup>
 {
-  source_rows(ctx, db, docs, msl, path, work, |s| s == HexSource::Received)
+  let open = if msl.sources.to_vec().iter().any(|(s, _)| *s == HexSource::Suggested) { HexSource::Suggested } else { HexSource::Received };
+  source_rows(ctx, db, docs, msl, path, work, |s| s == open)
 }
 
 /** the sources of a passage side by side, the received text first, to compare: the manuscripts, the stone

@@ -146,7 +146,7 @@ impl Translations
       xp_desc: "Estelas de pedra Xiping (熹平石經, gravadas em 175-183 EC; texto da escola 梁丘) - os fragmentos conhecidos, a partir da transcrição e dos decalques do 漢石經集存 de 馬衡 (1957); o que não sobreviveu é escrito …",
       dh_desc: "Manuscritos de Dunhuang (敦煌寫本, dinastia Tang e depois, séculos VII-X) - nossa transcrição, a partir das fotos; só o texto do Zhouyi, sem o comentário de 王弼; qual manuscrito cobre cada linha está na página Dunhuang",
       ma_desc: "Ma Guohan Gui Cang (1794-1857 - 馬國翰)",
-      suggested_desc: "Sugestão",
+      suggested_desc: "A nossa sugestão: o texto que lemos, escolhido entre as fontes (a nota diz o porquê)",
 
       seq_title: "Sequência",
       seq_fuxi: "Sequência do Fu Xi (binária)",
@@ -219,7 +219,7 @@ impl Translations
       xp_desc: "Xiping stone classics (熹平石經, carved 175-183 CE; the 梁丘 text) - the known fragments, from the transcription and the rubbings in 馬衡's 漢石經集存 (1957); what did not survive is written …",
       dh_desc: "Dunhuang manuscripts (敦煌寫本, Tang dynasty and later, 7th-10th centuries) - our own transcription, from the photos; only the Zhouyi text, without 王弼's commentary; the Dunhuang page says which manuscript covers each line",
       ma_desc: "Ma Guohan Gui Cang (1794-1857 - 馬國翰)",
-      suggested_desc: "Suggestion",
+      suggested_desc: "Our suggestion: the text we read, chosen from the sources (the note says why)",
 
       seq_title: "Sequence",
       seq_fuxi: "Fu Xi Sequence (binary)",
