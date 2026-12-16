@@ -22,7 +22,7 @@ zhouyi: # judgement
             t: "ir e ganhar `[tomar para si]` traz desconfiança e flechas `[flecha na criança]`"
             note: "A flecha na criança: o [[⿰𠤕子-mw]] de Mawangdui tem, no mesmo caractere, a flecha (矢) e a criança (子)."
           - o: 有復洫若
-            t: "devolver, `[e]` a água repartida, assim"
+            t: "há devolução, `[e]` a água repartida, assim"
           - o: 吉
             t: "auspicioso."
   source_tips:
