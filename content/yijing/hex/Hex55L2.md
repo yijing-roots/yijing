@@ -25,6 +25,19 @@ zhouyi: # judgement
             t: "há devolução, `[e]` a água repartida, assim"
           - o: 吉
             t: "auspicioso."
+    en:
+      - phrases:
+          - o: 豐其剖
+            t: "Abundance `[and]` its sharing"
+          - o: 日中見斗
+            t: "the midday sun looks at the ladle `[that serves]`"
+          - o: 往得[[⿰𠤕子-mw]]
+            t: "going and gaining `[taking for oneself]` brings distrust and arrows `[an arrow in the child]`"
+            note: "The arrow in the child: Mawangdui's [[⿰𠤕子-mw]] has, in the same character, the arrow (矢) and the child (子)."
+          - o: 有復洫若
+            t: "there is giving back, `[and]` the water shared out, thus"
+          - o: 吉
+            t: "auspicious."
   source_tips:
     sg:
       pt-br: "O texto que lemos. Onde o texto recebido tem 蔀 (a cobertura), seguimos Mawangdui, 剖 (repartir), que Xangai apoia com 坿 (a mão que entrega). Onde tem 疑疾, escolhemos o [[⿰𠤕子-mw]] de Mawangdui, embora o caractere seguinte se tenha perdido na seda: com a flecha (矢) e a criança (子) num só desenho, ele diz 疑疾 (a desconfiança e as flechas) com uma imagem mais forte. No fim, seguimos Mawangdui, 有復洫若 (devolver; o canal que reparte a água; 恤, o cuidado), onde o texto recebido tem 有孚發若."
