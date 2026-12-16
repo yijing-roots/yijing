@@ -2,12 +2,10 @@
 title: Hex55L2 - interpretação
 ---
 ## Em resumo
-A abundância repartida. O sol do meio-dia olha a colher que serve. Ir e tomar para si traz a dúvida, a flecha na criança. Devolver, e a água repartida: auspicioso.
+Nada é nosso realmente. É uma ilusão achar que é. A abundância que recebemos é divina e deve ser partilhada. A comida que recebemos, a energia que temos, vem da energia radiante do Sol de uma forma ou de outra, a mesma energia que aqui olha se a colher serve a todos.
 
-## A leitura
-Um vaso cheio no meio da mesa, e uma colher que serve a todos: é meio-dia, a hora em que a luz chega ao alto. Quem sai para tomar para si volta com a dúvida, e a flecha acerta o mais frágil, a criança. Quem devolve encontra a água que corre repartida entre os campos. A abundância que se reparte não fere.
+Tomar tudo para si é sustentar a mentira de que o que recebemos é nosso. Essa mentira gera desconfiança, violência e doença, e acerta o mais frágil e amado - a criança.
 
-O caminho até aqui, palavra por palavra, está no contexto ([[Hex55L2+]]).
+A abundância é transbordar de bênçãos. Transbordamos aos outros, que por sua vez transbordam aos outros, gerando 吉, bons presságios e bênçãos a todos, porque a Verdade beneficia a todos, assim como a luz radiante do Sol do meio-dia.
 
----
-A conversa inteira, como foi: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-15%20Hex55L2.md).
+Para mais informações sobre a interpretação, consulte o contexto: [[Hex55L2+]].

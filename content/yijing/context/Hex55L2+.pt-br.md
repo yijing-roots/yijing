@@ -18,3 +18,6 @@ Depois, dois movimentos. Ir (往) e ganhar (得): a dúvida (疑) e a flecha (�
 O mesmo vocabulário está na [[Hex11L3]]: 无往不復 … 勿恤其孚，于食有福, "não há ida sem volta … não se aflija com o seu 孚; na comida há bênção" (texto recebido). Ali Mawangdui escreve 勿血亓復: 復 onde o texto recebido tem 孚, e 血 por 恤, a mesma troca da nossa linha (有孚 / 有復); a pedra de Xiping tem 孚 (…其孚于…). E o 疾 volta na [[Hex24]], o Retorno (復): 出入无疾, "sair e entrar sem 疾"; 反復其道, "voltar pelo seu caminho" (e na [[Hex09L1]], 復自道). *(Interpretação nossa:)* na Hex24, quem vai e volta não leva a flecha; na nossa linha, quem vai e ganha para si a leva. Devolver é voltar ao caminho: o que foi tomado volta a correr. E a Hex11L3 diz para não se afligir com o que se devolve: na mesa há bênção.
 
 A abundância que se reparte não fere. Quem vai tomar para si colhe a dúvida e fere o que há de mais frágil; quem volta para a mesa de todos desfaz a aflição.
+
+---
+A conversa inteira, como foi: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-15%20Hex55L2.md).
