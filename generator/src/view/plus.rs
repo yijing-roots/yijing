@@ -3,7 +3,8 @@
 //! * `X~`, the interpretation page (our readings, comments): only for the hexagrams and lines (`HexNN~`, `HexNNLk~`, `HexNN_ALL~`).
 //!   `~` means "approximately": an interpretation is always an approximation.
 //!
-//! X links to its companions (when they have text in the reader's language), and each companion links back to X.
+//! X links to its extended page X+ (when it has text in the reader's language), and X+ links back to X. The text of
+//! X~ is shown inside X (`interpretation`), and X~.html sends the reader there.
 
 use maud::{Markup, html};
 
@@ -75,26 +76,141 @@ pub fn link(ctx: &Ctx, db: &DB, page: &BasePage, label: &str) -> Markup
   }
 }
 
-/** on a hexagram or line page, the quiet links to its context page X+ and its interpretation page X~ (those that exist) */
-pub fn hex_links(ctx: &Ctx, db: &DB, page: &BasePage) -> Markup
+/** on a hexagram or line page, the quiet link to its context page X+ (when there is one; the interpretation X~ is
+ * shown in the page itself, see `interpretation`) */
+pub fn hex_links(ctx: &Ctx, db: &DB, page: &BasePage) -> Markup { link(ctx, db, page, ctx.t.context_link) }
+
+/** the interpretation page `X~` of a hexagram or line page X, if there is one */
+fn interpretation_page<'a>(db: &'a DB, page: &BasePage) -> Option<&'a BasePage>
 {
-  let links: Vec<(String, &str)> = [('+', ctx.t.context_link), ('~', ctx.t.interpretation_link)].into_iter()
-    .filter_map(|(s, label)| Some((companion_url(ctx, db, page, s)?, label)))
-    .collect();
-  html!
+  let (name, folder) = page.path.split_last()?;
+  if is_companion(name) || !is_hex_name(name) { return None; }
+  find(db, &format!("{}~", name), folder)
+}
+
+/** the hexagram or line page X of an interpretation page `X~` (None for any other page): the page X~ is not
+ * written on its own, its text is shown in X, and X~.html sends the reader there (at #Interpretação) */
+pub fn interpretation_of<'a>(db: &'a DB, page: &BasePage) -> Option<&'a BasePage>
+{
+  let (name, folder) = page.path.split_last()?;
+  let base = name.strip_suffix('~')?;
+  if !is_hex_name(base) { return None; }
+  find(db, base, folder).filter(|p| p.path.iter().any(|f| f == "hex"))
+}
+
+/** the file with the text of a page in a language: `X.<lang>.md`, else `X.md` */
+fn text_file(page: &BasePage, lang: Language) -> Option<std::path::PathBuf>
+{
+  let base = config::content().join(page.path.join("/"));
+  let file = |ext: &str| { let mut f = base.clone().into_os_string(); f.push(ext); std::path::PathBuf::from(f) };
+  [file(&format!(".{}.md", lang.as_str())), file(".md")].into_iter().find(|p| p.exists())
+}
+
+/** the anchor of the interpretation in a hexagram or line page, in a language (the heading's text, as the ids of
+ * the headings written in markdown) */
+pub fn interpretation_anchor(lang: Language) -> &'static str
+{
+  match lang { Language::PtBr => "Interpretação", Language::En => "Interpretation" }
+}
+
+/** the interpretation of a hexagram or line page, in two places: `open`, under the text (the heading and the
+ * summary), and `voices`, the rest of X~ folded behind "A interpretação inteira", which the page puts after the
+ * manuscripts (Cauê, 2026-12-14) */
+#[derive(Default)]
+pub struct Interpretation { pub open: Markup, pub voices: Option<Markup> }
+
+/**
+ * on a hexagram or line page X, the text of its interpretation page X~ in the reader's language: our reading,
+ * kept apart from the facts (its headings one level down). With a summary (`## Em resumo`), the heading
+ * "Interpretação" / "Interpretation", its line and the summary are `open`; the rest is `voices`. Without one, there is
+ * nothing open: `voices` alone, carrying the anchor #Interpretação (where X~.html sends the reader). When X~ has
+ * text only in the other language, the heading and a note with the link to it.
+ */
+pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
+{
+  let Some(interp) = interpretation_page(db, page) else { return Interpretation::default() };
+  let anchor = interpretation_anchor(ctx.t.lang);
+  if interp.title.get(ctx.t.lang).is_some() && has_text(interp, ctx.t.lang)
   {
-    @if !links.is_empty()
+    let Some(path) = text_file(interp, ctx.t.lang) else { return Interpretation::default() };
+    let Ok(raw) = std::fs::read_to_string(&path) else { return Interpretation::default() };
+    let parsed = gray_matter::Matter::<gray_matter::engine::YAML>::new().parse(&raw);
+    let offset = raw.len() - parsed.content.len();
+    let mut transformer = crate::input::markdown::Transformer::new(db, ctx.t.lang, &raw, crate::build::shown(&path), offset);
+    let body = transformer.transform_markdown(&mut crate::input::markdown::Document::new(), &mut ctx.all_chars, &parsed.content);
+    let (summary, rest) = split_summary(&headings_down(&body));
+    let has_summary = summary.is_some();
+    let open = html!
     {
-      p.context-link
+      @if let Some(s) = summary
       {
-        @for (i, (href, label)) in links.iter().enumerate()
+        section.interpretation
         {
-          @if i > 0 { " · " }
-          a href=(href) { (label) }
+          h2 id=(anchor) { (ctx.t.interpretation_title) }
+          p.interp-intro { (ctx.t.interpretation_intro) }
+          div.interp-summary { (maud::PreEscaped(s)) }
         }
       }
-    }
+    };
+    let voices = (!rest.trim().is_empty()).then(|| html!
+    {
+      // without a summary the fold is the interpretation: it carries the anchor, and the line "sempre uma aproximação"
+      details.fold.interp-rest data-fold="interpretation" id=[(!has_summary).then_some(anchor)] {
+        summary { (ctx.t.interpretation_more) }
+        div.fold-body {
+          @if !has_summary { p.interp-intro { (ctx.t.interpretation_intro) } }
+          (maud::PreEscaped(rest))
+        }
+      }
+    });
+    return Interpretation { open, voices };
   }
+  let other = Language::ALL.iter().copied().find(|&l| l != ctx.t.lang && interp.title.get(l).is_some() && has_text(interp, l));
+  let open = html!
+  {
+    @if let Some(l) = other
+    {
+      section.interpretation
+      {
+        h2 id=(anchor) { (ctx.t.interpretation_title) }
+        p.untranslated { (ctx.t.interpretation_untranslated) " " a href=(format!("{}#{}", absolute_adress_of_page(page, l).replace(' ', "%20"), interpretation_anchor(l))) hreflang=(l.as_str()) { (ctx.t.untranslated_link) } }
+      }
+    }
+  };
+  Interpretation { open, voices: None }
+}
+
+/** the headings that open the short summary of an interpretation page X~ (`## Em resumo` / `## In short`) */
+const SUMMARY_HEADINGS: [&str; 2] = ["Em resumo", "In short"];
+
+/**
+ * an interpretation (its html, headings already one level down) split into its summary, the section under
+ * `## Em resumo` / `## In short` without that heading, shown open in X, and the rest (the article, the readings that
+ * accompany us), folded; without a summary, everything is the rest
+ */
+fn split_summary(html: &str) -> (Option<String>, String)
+{
+  for h in SUMMARY_HEADINGS
+  {
+    let open = format!("<h3 id=\"{}\">", h);
+    let Some(start) = html.find(&open) else { continue };
+    let Some(close) = html[start..].find("</h3>").map(|i| start + i + "</h3>".len()) else { continue };
+    let end = html[close..].find("<h3").map_or(html.len(), |i| close + i);
+    let rest = format!("{}{}", &html[..start], &html[end..]);
+    return (Some(html[close..end].trim().to_owned()), rest.trim().to_owned());
+  }
+  (None, html.trim().to_owned())
+}
+
+/** the headings of an html text one level down (h1 → h2 … h5 → h6), to sit under a heading of the page */
+fn headings_down(html: &str) -> String
+{
+  let mut out = html.to_owned();
+  for n in (1..=5).rev()
+  {
+    out = out.replace(&format!("<h{}", n), &format!("<h{}", n + 1)).replace(&format!("</h{}>", n), &format!("</h{}>", n + 1));
+  }
+  out
 }
 
 /** on a companion page X+ / X~, the link back to X ("← X"), at the top */
@@ -127,6 +243,27 @@ pub fn check_interpretation(db: &DB, page: &BasePage) -> Option<String>
 mod tests
 {
   use super::*;
+
+  #[test]
+  fn summary()
+  {
+    let (s, r) = split_summary("<h3 id=\"Em resumo\">Em resumo</h3>\n<p>curto</p>\n<h3 id=\"As nossas vozes\">As nossas vozes</h3><h4>元</h4><p>longo</p>");
+    assert_eq!(s.as_deref(), Some("<p>curto</p>"));
+    assert_eq!(r, "<h3 id=\"As nossas vozes\">As nossas vozes</h3><h4>元</h4><p>longo</p>");
+    let (s, r) = split_summary("<h3 id=\"As nossas vozes\">x</h3><p>a</p>");
+    assert!(s.is_none());
+    assert_eq!(r, "<h3 id=\"As nossas vozes\">x</h3><p>a</p>");
+    // the summary last, in English
+    let (s, r) = split_summary("<h3 id=\"Our voices\">x</h3><p>a</p><h3 id=\"In short\">In short</h3><p>b</p>");
+    assert_eq!(s.as_deref(), Some("<p>b</p>"));
+    assert_eq!(r, "<h3 id=\"Our voices\">x</h3><p>a</p>");
+  }
+
+  #[test]
+  fn headings()
+  {
+    assert_eq!(headings_down("<h2 id=\"a\">A</h2><h3>B</h3><p>h2</p>"), "<h3 id=\"a\">A</h3><h4>B</h4><p>h2</p>");
+  }
 
   #[test]
   fn names()
