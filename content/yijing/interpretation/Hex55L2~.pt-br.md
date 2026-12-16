@@ -2,10 +2,10 @@
 title: Hex55L2 - interpretação
 ---
 ## Em resumo
-A abundância repartida. O sol do meio-dia olha a colher que serve. Ir e tomar para si traz a dúvida, a flecha na criança. Voltar para casa, e a água repartida, o cuidado com o outro: auspicioso.
+A abundância repartida. O sol do meio-dia olha a colher que serve. Ir e tomar para si traz a dúvida, a flecha na criança. Devolver, e a água repartida: auspicioso.
 
 ## A leitura
-Um vaso cheio no meio da mesa, e uma colher que serve a todos: é meio-dia, a hora em que a luz chega ao alto. Quem sai para tomar para si volta com a dúvida, e a flecha acerta o mais frágil, a criança. Quem volta para casa encontra a água que corre repartida entre os campos, e o cuidado com o outro. A abundância que se reparte não fere.
+Um vaso cheio no meio da mesa, e uma colher que serve a todos: é meio-dia, a hora em que a luz chega ao alto. Quem sai para tomar para si volta com a dúvida, e a flecha acerta o mais frágil, a criança. Quem devolve encontra a água que corre repartida entre os campos. A abundância que se reparte não fere.
 
 O caminho até aqui, palavra por palavra, está no contexto ([[Hex55L2+]]).
 

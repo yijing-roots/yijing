@@ -22,13 +22,13 @@ zhouyi: # judgement
             t: "ir e ganhar `[tomar para si]` traz desconfiança e flechas `[flecha na criança]`"
             note: "A flecha na criança: o [[⿰𠤕子-mw]] de Mawangdui tem, no mesmo caractere, a flecha (矢) e a criança (子)."
           - o: 有復洫若
-            t: "voltar para casa, `[e]` a água repartida, o cuidado `[com o outro]`, assim"
+            t: "devolver, `[e]` a água repartida, assim"
           - o: 吉
             t: "auspicioso."
   source_tips:
     sg:
-      pt-br: "O texto que lemos. Onde o texto recebido tem 蔀 (a cobertura), seguimos Mawangdui, 剖 (repartir), que Xangai apoia com 坿 (a mão que entrega). Onde tem 疑疾, escolhemos o [[⿰𠤕子-mw]] de Mawangdui, embora o caractere seguinte se tenha perdido na seda: com a flecha (矢) e a criança (子) num só desenho, ele diz 疑疾 (a desconfiança e as flechas) com uma imagem mais forte. No fim, seguimos Mawangdui, 有復洫若 (voltar para casa; o canal que reparte a água; 恤, o cuidado), onde o texto recebido tem 有孚發若."
-      en: "The text we read. Where the received text has 蔀 (the cover), we follow Mawangdui, 剖 (to share out), which Shanghai supports with 坿 (the hand that hands over). Where it has 疑疾, we chose Mawangdui's [[⿰𠤕子-mw]], though the next character is lost on the silk: with the arrow (矢) and the child (子) in one drawing, it says 疑疾 (distrust and arrows) with a stronger image. At the end we follow Mawangdui, 有復洫若 (to return home; the canal that shares the water; 恤, care), where the received text has 有孚發若."
+      pt-br: "O texto que lemos. Onde o texto recebido tem 蔀 (a cobertura), seguimos Mawangdui, 剖 (repartir), que Xangai apoia com 坿 (a mão que entrega). Onde tem 疑疾, escolhemos o [[⿰𠤕子-mw]] de Mawangdui, embora o caractere seguinte se tenha perdido na seda: com a flecha (矢) e a criança (子) num só desenho, ele diz 疑疾 (a desconfiança e as flechas) com uma imagem mais forte. No fim, seguimos Mawangdui, 有復洫若 (devolver; o canal que reparte a água; 恤, o cuidado), onde o texto recebido tem 有孚發若."
+      en: "The text we read. Where the received text has 蔀 (the cover), we follow Mawangdui, 剖 (to share out), which Shanghai supports with 坿 (the hand that hands over). Where it has 疑疾, we chose Mawangdui's [[⿰𠤕子-mw]], though the next character is lost on the silk: with the arrow (矢) and the child (子) in one drawing, it says 疑疾 (distrust and arrows) with a stronger image. At the end we follow Mawangdui, 有復洫若 (to give back; the canal that shares the water; 恤, care), where the received text has 有孚發若."
 variants:
   - s: jd
     e: "鄭、薛"
