@@ -1990,6 +1990,8 @@
 露: {zt: {qinjian: [['328_1_0', '關沮, c. 209 AEC']]}}
 氾: {zt: {qinjian: [['319_1_0', '睡虎地, túmulo de c. 217 AEC']]}}
 鎮: {}
+杲: {zt: {jiaguwen: [['381_1_0', 'grupo 𠂤, reinado de 武丁, c. 1250-1190 AEC']]}}
+沂: {zt: {hanjian: [['293_0_0', '張家山, túmulo de c. 186 AEC']]}}
 薠: {comp: {煩: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {hanjian: [['249_1_0', '張家山, túmulo de c. 186 AEC']]}}}}
 苿: {comp: {未: {jiaguwen: [5], jinwen: [0], chuwenzi: [0], qinwenzi: [0]}}}
 䦈: {zt: {hanjian: [['261_3_0', '張家山, túmulo de c. 186 AEC']]}, comp: {左: {jiaguwen: [7], jinwen: [68], chuwenzi: [0], qinwenzi: [0]}, 長: {jiaguwen: [0], jinwen: [7], chuwenzi: [1], qinwenzi: [0]}}}
