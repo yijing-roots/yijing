@@ -1987,3 +1987,7 @@
 鎮: {}
 薠: {comp: {煩: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [0], zt: {hanjian: [['249_1_0', '張家山, túmulo de c. 186 AEC']]}}}}
 苿: {comp: {未: {jiaguwen: [5], jinwen: [0], chuwenzi: [0], qinwenzi: [0]}}}
+䦈: {zt: {hanjian: [['261_3_0', '張家山, túmulo de c. 186 AEC']]}, comp: {左: {jiaguwen: [7], jinwen: [68], chuwenzi: [0], qinwenzi: [0]}, 長: {jiaguwen: [0], jinwen: [7], chuwenzi: [1], qinwenzi: [0]}}}
+𡜓: {comp: {厸: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['416_1_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC, forma de 鄰']]}}}}
+伓: {jiaguwen: [], jinwen: [], chuwenzi: [], qinwenzi: [], zt: {jiaguwen: [['504_3_0', 'grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}, comp: {不: {jiaguwen: [3], jinwen: [0], chuwenzi: [0], qinwenzi: [0]}}}
+剶: {comp: {彖: {jiaguwen: [], jinwen: [0, 1], chuwenzi: [0], qinwenzi: [], zt: {jiaguwen: [['575_4_1', 'Shang, grupo 賓, reinado de 武丁, c. 1250-1190 AEC']]}}}}
