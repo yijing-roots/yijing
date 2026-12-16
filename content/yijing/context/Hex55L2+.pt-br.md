@@ -9,7 +9,7 @@ title: Hex55L2 - contexto
 ## A nossa leitura
 Onde o texto recebido tem 蔀, a cobertura de erva, os dois manuscritos mais antigos dizem outra coisa: Xangai escreve [[坿-sh|坿]], a mão que entrega (付) sobre a terra (a tira desta linha se perdeu; o 坿 é o das linhas 4 e 6), e Mawangdui [[剖-mw|剖]], repartir: no [[Zuozhuan]] (襄公 14), 與女剖分而食之, as terras repartidas "para que comessem delas". O 蔀 não aparece nos textos antes dos Han. Lemos com os manuscritos: a abundância e a sua partilha.
 
-O resto da linha é um banquete. 豐 é o vaso de pé alto cheio (o [[Shuowen Jiezi]] lembra o 豐侯 do banquete de vinho da aldeia). 日中 é o meio-dia, a hora que o julgamento diz ser a certa (宜日中). 斗 é a colher de servir, e as estrelas da Ursa, que têm a forma dela; o [[Shijing]] (行葦) tem, no mesmo banquete, 酌以大斗, "servem com a colher grande", e 曾孫維主, "o descendente é o anfitrião" (孟喜 escrevia 見主).
+O resto da linha é um banquete. 豐 é o vaso de pé alto cheio (o [[Shuowen Jiezi]] lembra o 豐侯 do banquete de vinho da aldeia). 日中 é o meio-dia, a hora que o julgamento diz ser a certa (宜日中). 斗 é a concha de servir, e as estrelas da Ursa, que têm a forma dela; o [[Shijing]] (行葦) tem, no mesmo banquete, 酌以大斗, "servem com a concha grande", e 曾孫維主, "o descendente é o anfitrião" (孟喜 escrevia 見主).
 
 Esta é a segunda linha, o centro do trigrama de baixo (nos comentários, as linhas 2 e 5 são "o centro", 中). A linha do centro fala do meio-dia, o centro do dia; e a mesa repartida também é um centro, onde todos se reúnem *(eco nosso)*. O [[Shangshu]] (堯典) tem ainda 日中 como "o dia do meio", o equinócio: luz e escuro iguais, o ponto em que tudo começa a virar.
 
