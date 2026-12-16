@@ -20,3 +20,20 @@ So, when a line seems to favour war, violence or harm, we do not stop at that re
 
 ## A working translation, tested in use
 Also 2026-12-15: 貞 = "cozinhar" is our working translation. We fit it as we translate the lines, and reconsider it when a line brings a problem that cannot be solved (Cauê: "definimos cozinhar, e tentemos encaixar conforme formos traduzindo essas linhas").
+
+## How we work together, learned on Hex55L2 (2026-12-15)
+Cauê: "isso é um puzzle, tipo sudoku… um sudoku que tem mais graus de incerteza. O nosso trabalho é devagarinho, baseado no que essa visão explica, e no que contradiz." He asked 元 to keep what we learned (the conversation: research/conversas/2026-12-15 Hex55L2.md, PR #23).
+
+* **Cauê reads, 元 brings the pieces.** He goes through the line and finds the image; 元 brings, word by word, the facts that the research holds (variants, drawings, oldest uses). A reading is kept by what it explains and dropped by what it contradicts.
+* **Say when there is no support**, not when there is: he knows his reading leans on the research. Lead with what is unsupported or contradicted.
+* **No arguments of authority** (premise 1): "the scholars read it as a sound loan" is not a reason; only their reasons are. A Han dictionary's gloss is weighed against the oldest uses in the texts.
+* **A sound is not only a sound.** A component that gives the sound can also carry meaning (the Shuowen's 亦聲); a manuscript that writes another character of the same sound may be saying something (Hex55L2: Mawangdui 剖 "repartir" and Shanghai 坿 "the hand that hands over", where the received text has 蔀 "the cover"). Read every version together; the oldest copies may keep the sense.
+* **Look in the same hexagram and in the whole Zhouyi.** The same word in the other lines (蔀 in L2, L4, L6) and in the judgement (勿憂 and the line's 恤); the same formula elsewhere (有復 + 血/洫 in Hex06, Hex09L4, Hex55L2; 有孚顒若 like 有孚發若).
+* **The oldest use can decide**: 剖 in the Zuozhuan is dividing land (與女剖分而食之); 洫 is the canal that shares the water between fields; 恤 is also caring for the neighbour (救災恤鄰).
+* **Say which version each piece comes from.** When two texts are joined (the received 發 and Mawangdui's 洫), say so: joining them is our choice.
+* **Keep the strong image.** Words that evoke (the arrow in the child, from the one Mawangdui character with 矢 and 子) are worth more than a flat word; the source of the image goes in the phrase note (※). Words we add go in `` `[ ]` ``.
+* **Keep the traditional sense when the received text is clear** (若 stays "assim" while 吉 says "auspicious" without doubt).
+* **Titles as we go**: every character page the translation rests on gets its sense as title (the lexicon grows, and inconsistencies show up); a word still undecided keeps its old title.
+* **Where things go**: X~ is short, clear and evocative, images rather than arguments ("Em resumo" and a few lines); the whole reading, word by word, goes to X+ (`## A nossa leitura`); the conversation, word for word, to research/conversas, refreshed as we talk. One line at a time: when a reading touches another line (Hex55L6), leave a note on that line's X~ saying where we stopped.
+* **Before approving, Cauê asks the I Ching.**
+* **元's replies are shorter, and end with what is still open** (the questions not answered, the offers not taken), carried over until he answers.
