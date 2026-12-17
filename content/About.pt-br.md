@@ -9,6 +9,7 @@ Cada palavra é uma pergunta: o que dizem os manuscritos mais antigos, o que o d
 ## Gratidão
 Nada disto existiria sem os que vieram antes: os escribas que copiaram o texto no bambu e na seda, e os comentadores de dois mil anos que o guardaram. E, nomeando quem nos deu o que temos nas mãos:
 
+* **Quem escreveu, quem guardou, quem achou:** os escribas sem nome que copiaram, à mão, as tiras de bambu e a seda; quem pediu que fossem escritas, e as quis levar consigo; quem as guardou na terra por dois mil anos, a família do marquês de Dai em Mawangdui (168 AEC), o marquês de Ruyin em Fuyang (165 AEC), e os túmulos de Chu, de que nem sabemos os nomes; os monges de Dunhuang, que fecharam a gruta com os seus livros, e 王圓籙, que a abriu em 1900; os que gravaram o Yi na pedra, em Xiping (175-183 EC); e todos os que cavaram, limparam, fotografaram e trouxeram estes textos de volta ao saber comum.
 * **A seda de Mawangdui:** 張政烺, que a leu primeiro e deixou as suas notas à mão ([[Zhang Zhenglang]]); o Museu de Hunan e o Centro de Fudan, com 裘錫圭, que a publicaram inteira ([[Jicheng I]], [[Jicheng III]]).
 * **As tiras de Xangai:** o Museu de Xangai e 馬承源 ([[Shangbo III]]).
 * **As tiras de Tsinghua:** a Universidade Tsinghua e 李學勤 ([[Tsinghua IV]]).
