@@ -3,6 +3,7 @@
 Moved from CLAUDE.md on 2026-12-10.
 
 ## Open threads with Cauê (kept by 元; Cauê asked 元 to hold them, 2026-12-16)
+* **For the next talk (2026-12-17):** (1) 孚 in the Western Zhou bronzes is always 俘 "capture, captive, booty" (36 rows, Sinica 詞彙資料庫; agent report): it questions our reading 孚 = "a entrega"; Cauê asks how the other manuscripts use the word, and whether it was replaced by another (study: research/readings/孚 俘.md, agent 2026-12-17). (2) The 繫辭 inventions: only the silk has 大有 for writing (received, Hanshu 藝文志, Shuowen: 夬); 張政烺 defends 大有, 李學勤 and 趙建偉 see a copying error (research/readings/繫辭 inventions.md; Hex43+, Hex14+). (3) The Guicang now on 56 context pages (小過 named 大过; 恒我 and the moon in 歸妹). (4) The Mawangdui 衷 list: a short phrase per hexagram. (5) Fuyang divinations kept as data only (Cauê: they confuse a newcomer). (6) Books: almost none digital (share/livros onde comprar.md); letters to publishers to buy PDFs (paying the authors) — 元 drafts when Cauê says; or a buyer in China who scans and donates the book.
 元 reminds Cauê of these at the end of a talk ("Ainda em aberto"); update this list when one moves.
 * **Gratitude, made real** (talk of 2026-12-16, research/conversas/2026-12-16 Together.md):
     1. Names in "Sobre este trabalho" — draft in PR #29 (where to link the page from: open).
