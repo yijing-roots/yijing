@@ -4,6 +4,12 @@ title: Hex11 - context
 ## Echoes
 * [[Guoyu]], 晉語四 (c. 636 BCE): 董因 consults for 重耳 and obtains 泰之八: 是謂天地配亨，小往大來: he reads the hexagram as "heaven and earth uniting and communicating" (see [[Early quotations]]).
 
+## In the Mawangdui commentaries
+
+The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) speak of this hexagram:
+
+* **衷** ([[Yi zhi yi]], col. 3下; [[Jicheng III]] PDF p.92): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 益〈泰〉者，上下交矣, "泰 is the high and the low meeting". The silk writes 益; the editors read it as a mistake for 泰, the name that fits that place in the list.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 泰〈如字大通也……〉 — 泰 is "great passing through".
 * **鄭玄** (via [[Jingdian Shiwen]]): 泰〈……鄭云通也……〉 — 通, "to pass through, to communicate".

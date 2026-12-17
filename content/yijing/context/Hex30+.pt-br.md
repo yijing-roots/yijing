@@ -6,6 +6,12 @@ title: Hex30 - contexto
     * 古人有言：『牝雞無晨。牝雞之晨，惟家之索。』 ([[Shangshu]], 牧誓): 武王: "os antigos diziam: a galinha não canta de manhã; quando a galinha canta de manhã, a casa se desfaz" (contra o rei 受 de 商, que "só usa a palavra da mulher").
     * 秉心塞淵，騋牝三千 ([[Shijing]], 國風 定之方中): "o coração firme e profundo: três mil éguas altas".
 
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:
+
+* **繫辭** ([[Mawangdui Xici]], col. 32下-33上; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: fazer redes de cordas com nós para caçar e pescar: "tirado de 離" (escrito 羅, "rede").
+
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 離〈列池反麗也麗著也八純卦象日象火〉……草木麗〈如字文作䕻〉 — 離 é 麗, 著, "prender-se a, estar pegado" ("as plantas pegadas à terra"); o trigrama é o sol e o fogo.
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 畜，養也。坤為牝牛。……俗說皆以離為牝牛，失之矣。 — "criar"; a vaca é 坤; e critica os "vulgares" que fazem de 離 a vaca.

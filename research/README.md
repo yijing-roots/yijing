@@ -63,7 +63,8 @@ the site content: the pages cite the source pages in `content/sources`.
 - `symbols/`: `pages.py` (our summaries; writes `content/symbols`), `china.py`, `list.tsv`, and two search
   helpers (`kw.py`, `allan.py`) that read the plain texts of the books in `srcmat/symbols/`.
 - `mawangdui/commentaries.tsv`: every passage of the Mawangdui silk commentaries (二三子問, 繫辭, 衷, 要, 繆和,
-  昭力) that quotes a line or a judgment: commentary, column, hexagram/line, the passage as printed in Jicheng III, PDF page.
+  昭力) that quotes or discusses a line, a judgment or a hexagram: commentary, column, hexagram/line, the passage as printed in
+  Jicheng III, PDF page; coverage in `mawangdui/README.md`.
 - `tsinghua/`: scripts and our texts (`data.py`) for the -tsi usage pages (and some Mawangdui photo-matching scripts).
 - `ids/`: the CJKVI IDS database (`ids.txt`, unchanged; GPL v2 or later, as its source CHISE IDS: this folder alone; see its `README.md`). The generator reads it for the @COMPONENTS@ lines of the component pages; `tools/audit_content.py` too.
 - `images/`: public-domain or freely licensed images, each folder with its `SOURCES.txt`:

@@ -27,6 +27,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 26上-26下; [[Jicheng III]] p.102 do PDF): os seis traços flexíveis de 川, seguindo-se uns aos outros, são "o máximo do refinamento (文)"; 先迷後得主 é "aprender com os outros" (學人), e 東北喪崩，西南得崩 é "buscar os capazes". O 衷 escreve 喪崩 onde o nosso mw tem 亡朋.
 * **衷** ([[Yi zhi yi]], col. 35下-36下; [[Jicheng III]] p.106 do PDF): 川 é "o caminho da fêmea"; o 牝馬 é um animal manso, da família de 川: o bom cavalo é largo na frente e redondo atrás, recebe de cima e obedece, e fica quieto embaixo: é a virtude do refinamento (文德). 先迷後得主 é de novo "aprender com os outros".
 * **衷** ([[Yi zhi yi]], col. 37上-38上; [[Jicheng III]] p.107 do PDF): o ano começa no nordeste e se completa no sudoeste; o senhor vê o começo e não o contraria. Cita 東北喪崩，西南得崩，吉, e Confúcio diz: "não é uma pedra da sorte" (非吉石); é a sinceridade com os capazes: o guerreiro tem quem o corrija, o letrado tem quem o ajude.
+* **繫辭** ([[Mawangdui Xici]], col. 34下; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: o Imperador Amarelo, 堯 e 舜 deixaram as roupas pender e o mundo ficou em ordem: "tirado de 鍵 e 川" (como no 繫辭下 recebido).
+* **衷** ([[Yi zhi yi]], col. 3上; [[Jicheng III]] p.92 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 川者，得之陰也, "川 é obter o yin" (a segunda frase da lista; ver [[Hex01+]]).
 
 ## Comentários antigos
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 行天者莫若龍，行地者莫若馬，故乾以龍繇，坤以馬象也。 — "no céu ninguém anda como o dragão, na terra ninguém como o cavalo": por isso 乾 fala por dragões e 坤 pelo cavalo.

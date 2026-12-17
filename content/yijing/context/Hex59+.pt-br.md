@@ -13,6 +13,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **衷** ([[Yi zhi yi]], col. 28上; [[Jicheng III]] p.102 do PDF): o texto do julgamento de 渙 é "militar e sabe a paz".
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude, 渙 está no lugar do 巽 do 繫辭下 recebido: 渙 é "a regra da virtude".
+* **繫辭** ([[Mawangdui Xici]], col. 34下-35上; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: escavar a madeira em barco e talhar remos, para atravessar onde não se passava e chegar longe: "tirado de 渙" (escrito 奐).
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 渙〈呼亂反散也序卦云離也離宫五世卦〉 — 渙 é 散, "dispersar"; o [[Xugua]]: 離, "separar-se".

@@ -15,6 +15,7 @@ title: Hex10 - context
 The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) quote this hexagram:
 
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] PDF p.110): in the list of the hexagrams of virtue (the received 繫辭下 has a similar list, with 巽 in place of 渙): 履 is "the foundation of virtue".
+* **衷** ([[Yi zhi yi]], col. 3下; [[Jicheng III]] PDF p.92): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 履者，誘之已行也: 履 is "guiding along what has already been walked" (uncertain sense).
 
 ## Old commentaries
 * [[Jingdian Shiwen]]: 履〈利恥反禮也艮宫五世卦〉咥〈直結反齧也……〉 — 履 is 禮, "rite, conduct"; 咥 is 齧, "to bite".

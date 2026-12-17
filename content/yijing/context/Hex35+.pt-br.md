@@ -14,6 +14,7 @@ title: Hex35 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
 
 * **二三子問** ([[Ersanzi wen]], col. 11上-13上; [[Jicheng III]] p.48 do PDF): cita 康侯用錫馬番庶，晝日三接 (o nosso mw tem [[𨲎-mw]] e 緁). Confúcio: "fala do rei sábio que pacifica o mundo": 錫馬 e 番庶 têm cada um a sua explicação, e 三接 lembra que o rei sábio tem três duques e três ministros.
+* **衷** ([[Yi zhi yi]], col. 6上; [[Jicheng III]] p.94 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 晉，先爭而後☑……能害未□: "primeiro disputa, depois…" (lacunar).
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 晉，進也。坤為康。康，安也；初動體屯，震為侯，故曰「康侯」。震為馬，坤為用，故「用錫馬」。……離日在上，故「晝日」。三陰在下，故「三接」矣。 — "avançar"; 康，安也, "tranquilo"; 震 é o senhor (侯) e o cavalo; o sol (離) em cima: daí o 晝日; as três linhas yin embaixo: daí o 三接.

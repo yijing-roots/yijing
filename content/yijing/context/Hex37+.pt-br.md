@@ -5,6 +5,12 @@ title: Hex37 - contexto
 * **家人**
     * 亦惟君惟長，不能厥家人越厥小臣、外正，惟威惟虐 ([[Shangshu]], 康誥): "e também os senhores e chefes que não conseguem (governar) a sua gente da casa (家人), nem os seus pequenos oficiais e os de fora, e só usam o medo e a crueldade".
 
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:
+
+* **衷** ([[Yi zhi yi]], col. 6上; [[Jicheng III]] p.95 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 家人者，得處也, "家人 é obter um lugar onde ficar (處)".
+
 ## Comentários antigos
 * **馬融** (via [[Zhouyi Jijie]], 卷8): 家人以女為奧主。長女中女，各得其正，故特曰「利女貞」矣。 — "na casa, a mulher é a senhora do canto de dentro (奧)": as duas filhas (巽 e 離) estão cada uma no seu lugar certo.
 * [[Jingdian Shiwen]]: 家人〈文家居也案人所居稱家爾雅室内謂之家是也巽宫二世卦〉 — o [[Shuowen Jiezi]]: 家 é "morar"; "o lugar onde as pessoas moram se chama 家" (o [[Erya]]: "dentro da casa é o 家").

@@ -6,6 +6,12 @@ title: Hex46 - context
     * 昭王南征而不復，寡人是問 ([[Zuozhuan]], 僖公 4, 656 BCE): 管仲 to 楚: "king 昭 went on campaign to the south (南征) and did not come back: that is what I ask about".
 * **勿恤**: see [[Hex35L5+]].
 
+## In the Mawangdui commentaries
+
+The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) speak of this hexagram:
+
+* **衷** ([[Yi zhi yi]], col. 7上; [[Jicheng III]] PDF p.95): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 登(升)者，得□□於☑瞿也: "… fear" (瞿, read 懼 with a doubt; lacunar).
+
 ## Old commentaries
 * **鄭玄** (via [[Zhouyi Jijie]], 卷9): 升，上也。坤地巽木，木生地中，日長而上，猶聖人在諸侯之中，明德日益高大也，故謂之「升」。 — "to rise": 坤 is the earth, 巽 wood: "the tree is born inside the earth and every day grows upwards", like the sage among the lords, whose bright virtue grows higher every day.
 * [[Jingdian Shiwen]]: 升〈式陵反序卦云上也上音時掌反鄭本作昇馬云髙也震宫四世卦〉 — **鄭玄** writes 昇; **馬融**: 高, "high".

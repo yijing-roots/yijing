@@ -22,6 +22,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 22上; [[Jicheng III]] p.101 do PDF): o 炕龍 de 鍵 é o primeiro dos "cinco textos" que mostram a falha do firme: mover-se sem saber ficar quieto.
 * **衷** ([[Yi zhi yi]], col. 26上; [[Jicheng III]] p.102 do PDF): 炕龍有悔 é "alto e briguento" (高而爭).
 * **衷** ([[Yi zhi yi]], col. 31上-31下; [[Jicheng III]] p.104 do PDF): quem sobe e corta os laços com os de baixo não fica muito tempo no lugar e acumula culpas.
+* **衷** ([[Yi zhi yi]], col. 29上-30下; [[Jicheng III]] p.104 do PDF): ao descrever 鍵, diz que o dragão "mora embaixo e chega em cima": embaixo é 潛, em cima é 亢 (ver [[Hex01+]]).
 
 ## Comentários antigos
 * **子夏傳** (via [[Jingdian Shiwen]]): 亢〈苦浪反子夏傳云極也廣雅云髙也〉 — 亢 é 極, "o extremo"; o [[Guangya]]: 高, "alto".

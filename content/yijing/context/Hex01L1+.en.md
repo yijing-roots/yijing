@@ -24,6 +24,7 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 * **二三子問** ([[Ersanzi wen]], col. 4下-5上; [[Jicheng III]] PDF p.45): quotes 寑龍勿用 (our mw has 濅). Confucius: the dragon is hidden and does not show itself; the time has come and it still does not come out: that is 寑. The great man stays at peace and does not go to court; his way of acting is dimmed and cannot be used.
 * **衷** ([[Yi zhi yi]], col. 25下; [[Jicheng III]] PDF p.102): 潛蠪勿用 "is hiding" (匿).
 * **衷** ([[Yi zhi yi]], col. 30下-31下; [[Jicheng III]] PDF p.104): quotes 潛龍勿用 twice: when someone's hidden virtue (陰德) does not act, their visible side (陽) loses its place; and, together with 亢龍有悔 ([[Hex01L6]]), it "speaks of excesses".
+* **衷** ([[Yi zhi yi]], col. 29上-30下; [[Jicheng III]] PDF p.104): describing 鍵, it says that the dragon "lives below and reaches above": below it is 潛, above it is 亢 (see [[Hex01+]]).
 
 ## Old commentaries
 * **馬融** (via [[Zhouyi Jijie]], 卷1): 物莫大於龍，故借龍以喻天之陽氣也。初九，建子之月。陽氣始動於黃泉，既未萌芽，猶是潛伏，故曰「潛龍」也。 — "nothing is greater than the dragon; so the dragon stands for the yang breath of heaven". Line 1 is the 11th month (that of the winter solstice): the yang begins to move in the Yellow Springs (黃泉, under the earth), not yet sprouting: hence "hidden".

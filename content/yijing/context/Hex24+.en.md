@@ -12,6 +12,7 @@ title: Hex24 - context
 The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) quote this hexagram:
 
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] PDF p.110): in the list of the hexagrams of virtue: 復 is "the root of virtue".
+* **衷** ([[Yi zhi yi]], col. 4上; [[Jicheng III]] PDF p.93): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 復之卦留□□□而周，所以人槼(?)也: "the hexagram 復 … and goes round (周)" (lacunar; the last character is uncertain).
 
 ## Old commentaries
 * **何妥** (via [[Zhouyi Jijie]], 卷6): 復者，歸本之名。群陰剝陽，至於幾盡，一陽來下，故稱反復。 — "復 is the name of going back to the root": the yin have worn away the yang almost to the end, and one yang comes back below.
