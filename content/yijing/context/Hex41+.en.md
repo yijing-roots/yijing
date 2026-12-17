@@ -11,6 +11,7 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] PDF p.110): in the list of the hexagrams of virtue: 損 is "the cultivation of virtue".
 * **要** ([[Yao]], col. 18下-24上; [[Jicheng III]] PDF p.121): Confucius, when reading the Yi, always stopped at 損 and 益, put the book down and sighed, and told his disciples that the way of the two must be well examined: 益 is the passage from spring to summer, when things are born and the days grow; 損 is the passage from autumn to winter, when things grow old and the nights grow.
+* **衷** ([[Yi zhi yi]], col. 9上; [[Jicheng III]] PDF p.97): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 損，以□□也: "損 serves to …" (lost).
 
 ## Old commentaries
 * **鄭玄** (via [[Zhouyi Jijie]], 卷8): 艮為山，兌為澤。互體坤，坤為地。山在地上，澤在地下，澤以自損增山之高也。猶諸侯損其國之富以貢獻於天子，故謂之損矣。 — 艮 is the mountain, 兌 the marsh, and inside there is 坤, the earth: the mountain above the earth, the marsh below: "the marsh diminishes itself to increase the height of the mountain"; like the lords who diminish the wealth of their country to bring tribute to the Son of Heaven.

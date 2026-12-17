@@ -8,6 +8,12 @@ title: Hex20 - context
 * **顒**
     * 顒顒卬卬，如圭如璋 ([[Shijing]], 大雅 卷阿): "grave and lofty, like the jade tablets 圭 and 璋".
 
+## In the Mawangdui commentaries
+
+The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) speak of this hexagram:
+
+* **衷** ([[Yi zhi yi]], col. 7上-7下; [[Jicheng III]] PDF p.96): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 觀之卦，盈而能平, "the hexagram 觀: full and able to stay level (平)".
+
 ## Old commentaries
 * **馬融** (via [[Zhouyi Jijie]], 卷5): 盥者，進爵灌地，以降神也。此是祭祀盛時，及神降薦牲，其禮簡略，不足允也。……故孔子曰：禘自既灌而往者，吾不欲觀之矣。……孚，信。颙，敬也。 — "the 盥 is offering the cup and pouring (the wine) on the ground, to make the spirits come down": it is the high point of the sacrifice; afterwards, the offering of the victims (薦) is simple and "not worth watching". He quotes Confucius: "in the 禘 sacrifice, from the pouring on, I no longer wish to watch" ([[Lunyu]] 八佾). 孚，信。顒，敬也: the people, looking up from below, trust and revere.
 * **鄭玄** (via [[Zhouyi Jijie]], 卷5): 坤為地，為眾。巽為木，為風。九五，天子之爻。互體有艮。艮為鬼門，又為宮闕。地上有木。而為鬼門宮闕者，天子宗廟之象也。 — 坤 is the earth and the crowd, 巽 wood and wind; inside the hexagram there is 艮, which is "the gate of the spirits" and the palace: wood on the earth, gate of the spirits: "the image of the ancestral temple of the Son of Heaven".

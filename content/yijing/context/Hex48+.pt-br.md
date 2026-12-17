@@ -12,6 +12,7 @@ title: Hex48 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
 
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude: 井 é "o chão da virtude".
+* **衷** ([[Yi zhi yi]], col. 6上-6下; [[Jicheng III]] p.95 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 井者，得之微也, "井 é obter o pequeno, o escondido (微)".
 
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷10): 坎，水也。巽，木，桔橰也。互體離兌，離外堅中，虛瓶也，兌為暗澤，泉口也。言桔橰引瓶，下入泉口，汲水而出，井之象也。井以汲人，水無空竭，猶人君以政教養天下，惠澤無窮也。 — o 坎 é a água; o 巽 é a madeira: o 桔橰 (o balde de contrapeso, uma alavanca); dentro há 離, "duro por fora e oco no meio": o jarro vazio; e 兌, o pântano escuro: a boca da fonte: "o balde de contrapeso puxa o jarro, que desce à fonte, tira a água e sobe: a imagem do poço". O poço dá de beber sem se esgotar, como o soberano que nutre o mundo.

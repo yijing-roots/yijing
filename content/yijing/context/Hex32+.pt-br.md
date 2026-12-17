@@ -11,6 +11,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **二三子問** ([[Ersanzi wen]], col. 30下-31上; [[Jicheng III]] p.57 do PDF): cita 恆，亨，无咎，利貞. Muito lacunar: quem é constante na sua virtude dura muito, e por isso "利貞".
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude: 恆 é "a firmeza da virtude".
+* **衷** ([[Yi zhi yi]], col. 5下 e 8上-8下; [[Jicheng III]] p.93, 96 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 恆，□財而无□ (lacunar); e 恆言不已, "恆 fala do que não para".
 
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷7): 恒，久也。巽為風，震為雷，雷風相須而養物，猶長女承長男，夫婦同心而成家，久長之道也。 — "durar": 巽 é o vento, 震 o trovão; vento e trovão precisam um do outro para nutrir as coisas, como a filha mais velha serve ao filho mais velho: "marido e mulher de um só coração fazem a casa, caminho do longo e duradouro".

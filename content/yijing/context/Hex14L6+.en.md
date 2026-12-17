@@ -15,6 +15,7 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **繫辭** ([[Mawangdui Xici]], col. 4上; [[Jicheng III]] PDF p.65): the lord, at rest, observes the images and savours the words; in motion, he observes the changes and savours the oracles: so 自天右之，吉无不利 (右, like our mw).
 * **繫辭** ([[Mawangdui Xici]], col. 25下-26上; [[Jicheng III]] PDF p.75): 右 "is helping": heaven helps the one who obeys, people help the one who is trustworthy.
+* **繫辭** ([[Mawangdui Xici]], col. 34上-34下; [[Jicheng III]] PDF p.78): in the passage on the inventions (the Yellow Emperor, 堯 and 舜 made things change without wearing out the people): when the Yi comes to an end it changes; changing, it gets through; getting through, it lasts: "therefore 自天右之，吉无不利" (as in the received 繫辭下).
 
 ## Old commentaries
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 右，助也。……天之所助者順，人之所助者信。履信思順，又以尚賢，故「自天右之，吉無不利」。 — "to help", with the words of the [[Xici]] (see above).

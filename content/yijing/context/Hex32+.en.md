@@ -11,6 +11,7 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **二三子問** ([[Ersanzi wen]], col. 30下-31上; [[Jicheng III]] PDF p.57): quotes 恆，亨，无咎，利貞. Very fragmentary: whoever is constant in his virtue lasts long, and therefore "利貞".
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] PDF p.110): in the list of the hexagrams of virtue: 恆 is "the firmness of virtue".
+* **衷** ([[Yi zhi yi]], col. 5下 and 8上-8下; [[Jicheng III]] PDF p.93, 96): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 恆，□財而无□ (lacunar); and 恆言不已, "恆 speaks of what does not stop".
 
 ## Old commentaries
 * **鄭玄** (via [[Zhouyi Jijie]], 卷7): 恒，久也。巽為風，震為雷，雷風相須而養物，猶長女承長男，夫婦同心而成家，久長之道也。 — "to last": 巽 is the wind, 震 the thunder; wind and thunder need each other to nourish things, as the eldest daughter serves the eldest son: "husband and wife of one heart make the house, the way of the long and lasting".

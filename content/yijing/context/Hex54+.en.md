@@ -8,6 +8,12 @@ title: Hex54 - context
 ## Echoes
 * [[Zuozhuan]], 僖公 15 (645 BCE): the 歸妹之睽 of 史蘇, for the marriage of 伯姬 with 秦; the speech begins with 士刲羊，亦無衁也；女承筐，亦無貺也, almost [[Hex54L6]] (see [[Hex38+]]).
 
+## In the Mawangdui commentaries
+
+The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) speak of this hexagram:
+
+* **衷** ([[Yi zhi yi]], col. 9上-9下; [[Jicheng III]] PDF p.97): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 歸妹，以正女也, "歸妹 serves to set the girl right (正)".
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 歸妹〈婦人謂嫁曰歸妹者少女之稱兊宫歸魂卦〉 — 婦人謂嫁曰歸, 妹者，少女之稱, "women call marrying 歸; 妹 is the name of the youngest girl".
 * **王弼** ([[Zhouyi Zhengyi]]): 妹者，少女之稱也。兌為少陰，震為長陽，少陰而乘長陽，說以動，嫁妹之象也。 — the same words; 兌 (the girl) rides on 震 (the elder young man), "joyful, it moves": the image of the girl who marries.

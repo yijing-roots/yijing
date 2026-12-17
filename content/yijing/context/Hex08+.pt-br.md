@@ -11,6 +11,12 @@ title: Hex08 - contexto
     * 昔禹致群神於會稽之山，防風氏後至，禹殺而戮之 ([[Guoyu]], 魯語下): 孔子 conta: "禹 reuniu os espíritos no monte 會稽; 防風 chegou depois, e 禹 o matou". Também no [[Hanfeizi]] (飾邪): 防風之君後至而禹斬之.
 * **筮**: ver [[Hex04+]].
 
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:
+
+* **衷** ([[Yi zhi yi]], col. 3上 e 9下; [[Jicheng III]] p.92, 97 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 比者，得□也, "比 é obter …" (o caractere está perdido); e mais adiante 余比貧☑也, 豫 e 比 juntos, "pobres…" (lacunar).
+
 ## Comentários antigos
 * **子夏傳** (via [[Zhouyi Jijie]], 卷3, e [[Jingdian Shiwen]]): 地得水而柔，水得土而流，比之象也。 — "a terra recebe a água e fica macia, a água recebe a terra e corre: é a imagem de 比" (juntar-se, ficar ao lado).
 * **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫凶」也。 — "原 é consultar o casco": o [[Zhouli]] tem três modos de consulta, e o primeiro se chama 原兆. Lembra a consulta dos Zhou para fundar 洛 (卜惟洛食, do [[Shangshu]]) e o tripé posto em 郟鄏, com "trinta gerações e setecentos anos" de reino previstos; 後夫 é quem se submete por último.

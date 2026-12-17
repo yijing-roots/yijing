@@ -8,6 +8,12 @@ title: Hex38 - contexto
 ## Ecos
 * [[Zuozhuan]], 僖公 15 (645 AEC): 史蘇 obtém 歸妹之睽 e responde "não é bom": 歸妹之睽，猶無相也, "歸妹 que vai a 睽: ainda não há quem ajude". Ver [[Hex38L4+]] e [[Hex38L6+]].
 
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:
+
+* **繫辭** ([[Mawangdui Xici]], col. 36上; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: o arco e as flechas, para impor respeito ao mundo: "tirado de 睽" (escrito 諦).
+
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷8): 睽，乖也。火欲上，澤欲下，猶人同居而志異也，故謂之「睽」。二五相應，君陰臣陽，君而應臣，故「小事吉。」。 — "divergir": o fogo quer subir, o pântano descer: "como pessoas que moram juntas e querem coisas diferentes". O soberano (linha 5) é yin e responde ao ministro yang: só as coisas pequenas dão certo.
 * [[Jingdian Shiwen]]: 睽〈苦圭反馬鄭王肅徐吕忱並音圭序卦云乖也雜卦云外也文云目不相視也艮宫四世卦〉 — o [[Xugua]]: 乖; o [[Zagua]]: 外, "de fora"; o [[Shuowen Jiezi]]: "olhos que não se olham".

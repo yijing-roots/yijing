@@ -13,6 +13,7 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 28上; [[Jicheng III]] PDF p.102): the text of the judgement of 渙 is "martial and knows peace".
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] PDF p.110): in the list of the hexagrams of virtue, 渙 is in the place of the 巽 of the received 繫辭下: 渙 is "the rule of virtue".
+* **繫辭** ([[Mawangdui Xici]], col. 34下-35上; [[Jicheng III]] PDF p.78): in the passage on the inventions of the ancient sages, which says of each invention that it "was taken from" (蓋取諸) a hexagram: hollowing wood into a boat and cutting oars, to cross where there was no way and reach far: "taken from 渙" (written 奐).
 
 ## Old commentaries
 * [[Jingdian Shiwen]]: 渙〈呼亂反散也序卦云離也離宫五世卦〉 — 渙 is 散, "to disperse"; the [[Xugua]]: 離, "to separate".

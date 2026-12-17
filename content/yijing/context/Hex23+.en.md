@@ -7,6 +7,12 @@ title: Hex23 - context
     * 或剝或亨，或肆或將 ([[Shijing]], 小雅 楚茨): in the sacrifice, "some flay (the victims), others cook, others set out, others present".
 * **Fuyang, the judgement** (strip 112): …□冬得不喜罪人不吉. The 剝：不利有攸往 is lost in the broken part of the strip; what remains is the end of the divination phrase the Fuyang scribe adds after each text (冬得, "in the end, obtains"; 不喜, "no joy"; 罪人不吉, "for someone held or accused, not auspicious"), not the Zhouyi. The dot (・) of 初六, right after, marks the start of the first line.
 
+## In the Mawangdui commentaries
+
+The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) speak of this hexagram:
+
+* **衷** ([[Yi zhi yi]], col. 7下-8上; [[Jicheng III]] PDF p.96): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 剝之卦，草□□亓善(?)富(?)……學而好□: very lacunar.
+
 ## Old commentaries
 * **馬融** (via [[Jingdian Shiwen]]): 剥〈……馬云落也文云裂也……〉 — 剝 is 落, "to fall (of leaves)"; the [[Shuowen Jiezi]]: 裂, "to tear".
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 陰消乾也，與夬旁通。以柔變剛，小人道長 — the yin consumes the 乾, the yielding changes the firm: "the way of the small grows".
