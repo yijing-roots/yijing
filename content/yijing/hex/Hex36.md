@@ -13,6 +13,7 @@ name:
     tsi: |
       [[𡰥-tsi]]＝
     mw: 眀夷
+    wj: 明夷
     ma: 明𡰥
     sh: …
 

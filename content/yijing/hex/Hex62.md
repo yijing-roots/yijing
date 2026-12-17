@@ -13,10 +13,15 @@ name:
     tsi: |
       [[⿱少𲅒-tsi]]＝
     mw: 少過
+    wj: 大過
     ma: 小過
     sh: …
     xp: …過
     mw-xc: "少過"
+  source_notes:
+    wj:
+      pt-br: tira 523
+      en: slip 523
 
 zhouyi: # judgement
   sources:

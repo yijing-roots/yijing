@@ -29,8 +29,8 @@ The table `research/guicang/guicang.tsv` (in the project's repository) has, for 
 * **支占** = the 枚占 / 枚卜 of the [[Zuozhuan]] (哀公十七年): divining without stating the question.
 * **The names of the hexagrams:** many coincide with those of Mawangdui (于豪亮 had already noted it). He sorts the differences into five kinds:
     * really different names: 夜 = 蠱; 陵 = 謙; 勞 = 坎 (from the 「勞乎坎」 of the [[Shuogua]]); 散 = 家人; 鼒 = 鼎;
-    * old forms: 㚇 for 坤 (as in the [[Hanjian]]); 明巳 = 明夷; 遂 = 遯;
-    * loans by sound: 溽 = 需, 仆 = 剝, 毋亡 = 無妄, 員 = 損, 稱 = 升, 狠 = 艮, 奐 = 渙, 罽 = 夬;
+    * old forms: 㚇 for 坤 (as in the [[Hanjian]]); 明𡰥 = 明夷 (𡰥 is the old form of 夷; in 馬國翰's collection); 𨔵 = 遯;
+    * loans by sound: in 馬國翰's collection, 溽 = 需, 僕 = 剝, 毋亡 = 無妄, 員 = 損, 稱 = 升, 狠 = 艮, 奐 = 渙; on the slips, 夜 = 蠱 and 罽 = 夬 (pp.291-292);
     * extra characters: 散家人, 小毒畜;
     * copying mistakes: 介 for 豫 (from 余), 瞿 for 睽, 中絕 for 中孚 (the 色 of the Warring States looks like 孚), 䒢 for 既濟.
     * Some names that seemed to be of hexagrams (熒惑 etc.) are names of diviners.
