@@ -69,6 +69,7 @@ pub struct Translations
   pub seq_title: &'static str,
   pub seq_fuxi: &'static str,
   pub seq_mw: &'static str,
+  pub seq_gc: &'static str,
 
   // translations
   pub transl_or: &'static str,
@@ -151,6 +152,7 @@ impl Translations
       seq_title: "Sequência",
       seq_fuxi: "Sequência do Fu Xi (binária)",
       seq_mw: "Sequência de Mǎwángduī",
+      seq_gc: "Ordem do Guicang (a lista de 李過, dinastia Song, como 馬國翰 a numera)",
 
       transl_or: "ou",
       context_link: "contexto",
@@ -224,6 +226,7 @@ impl Translations
       seq_title: "Sequence",
       seq_fuxi: "Fu Xi Sequence (binary)",
       seq_mw: "Mǎwángduī Sequence",
+      seq_gc: "Guicang order (the list of 李過, Song dynasty, as 馬國翰 numbers it)",
 
       transl_or: "or",
       context_link: "context",
