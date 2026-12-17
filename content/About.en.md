@@ -13,7 +13,9 @@ None of this would exist without those who came before: the scribes who copied t
 * **The Shanghai strips:** the Shanghai Museum and 馬承源 ([[Shangbo III]]).
 * **The Tsinghua strips:** Tsinghua University and 李學勤 ([[Tsinghua IV]]).
 * **The Fuyang strips:** 韓自強 ([[Fuyang]]).
-* **The classics:** the volunteers of [[Wikisource]], who typed, character by character, the texts we read.
+* **Those who gathered and compared the versions:** 王化平, with the book of variants, line by line ([[Wang Huaping 2020]]); 侯乃峰 ([[Hou Naifeng 2009]]); 丁四新 ([[Ding Sixin 2011]]); 俞紹宏 and 張青松 ([[Shangbo Jishi III]]); 馬衡, for the Xiping stones ([[Ma Heng Jicun]]); and 聞一多, who read the images of the Yi as hidden speech ([[Wen Yiduo]]).
+* **The Dunhuang manuscripts:** the National Library of France (Gallica), which photographed them and opened them to all.
+* **The classics:** the volunteers of [[Wikisource]], who typed, character by character, the texts we read; and the [Chinese Text Project](https://ctext.org), which keeps and links the ancient texts.
 * **The ancient drawings:** [[Xiaoxuetang]] (Academia Sinica), [[Zi Tools]] and [[CUHK Lexis]]: open, free tools without which we could not read a single drawing.
 * **Those who read before us in other languages:** Edward Shaughnessy ([[Unearthing the Changes]]).
 * **The letters of this site:** the fonts LXGW WenKai, Iansui, JetBrains Mono and Crimson Pro, and the CJKVI/CHISE database, which describes the characters.

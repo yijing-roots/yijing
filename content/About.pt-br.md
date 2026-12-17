@@ -13,7 +13,9 @@ Nada disto existiria sem os que vieram antes: os escribas que copiaram o texto n
 * **As tiras de Xangai:** o Museu de Xangai e 馬承源 ([[Shangbo III]]).
 * **As tiras de Tsinghua:** a Universidade Tsinghua e 李學勤 ([[Tsinghua IV]]).
 * **As tiras de Fuyang:** 韓自強 ([[Fuyang]]).
-* **Os clássicos:** os voluntários do [[Wikisource]], que digitaram, caractere por caractere, os textos que lemos.
+* **Quem reuniu e comparou as versões:** 王化平, com o livro das variantes, linha por linha ([[Wang Huaping 2020]]); 侯乃峰 ([[Hou Naifeng 2009]]); 丁四新 ([[Ding Sixin 2011]]); 俞紹宏 e 張青松 ([[Shangbo Jishi III]]); 馬衡, pelas pedras de Xiping ([[Ma Heng Jicun]]); e 聞一多, que leu as imagens do Yi como fala escondida ([[Wen Yiduo]]).
+* **Os manuscritos de Dunhuang:** a Biblioteca Nacional da França (Gallica), que os fotografou e os abriu a todos.
+* **Os clássicos:** os voluntários do [[Wikisource]], que digitaram, caractere por caractere, os textos que lemos; e o [Chinese Text Project](https://ctext.org), que guarda e liga os textos antigos.
 * **Os desenhos antigos:** o [[Xiaoxuetang]] (Academia Sinica), o [[Zi Tools]] e o [[CUHK Lexis]]: ferramentas abertas e gratuitas, sem as quais não leríamos um único desenho.
 * **Quem leu antes de nós em outras línguas:** Edward Shaughnessy ([[Unearthing the Changes]]).
 * **As letras deste site:** as fontes LXGW WenKai, Iansui, JetBrains Mono e Crimson Pro, e a base de dados CJKVI/CHISE, que descreve os caracteres.

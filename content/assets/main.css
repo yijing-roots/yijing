@@ -1935,3 +1935,15 @@ article.hex details.fold:has(+ p.context-link) > .fold-body { border-bottom: 0; 
   article.hex .translation:not(.name-tr .translation) .tr-t,
   article.laozi .translation .tr-t { padding-left: 0; }
 }
+
+/* the quiet footer (Cauê, 2026-12-16): one link, About this work */
+footer.site {
+  max-width: var(--measure);
+  margin: 3rem auto 0;
+  padding: 1rem var(--gutter) 2rem;
+  border-top: 1px solid #1e2024;
+  font-size: var(--text-small);
+  text-align: center;
+}
+footer.site a { color: var(--muted); text-decoration: none; }
+footer.site a:hover { color: var(--link-color); }
