@@ -16,6 +16,10 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **二三子問** ([[Ersanzi wen]], col. 32下-33下; [[Jicheng III]] PDF p.58): quotes 根亓北，不獲亓身；行亓廷，不見亓人 (like our mw, 根 for 艮). Confucius: 根亓北 "speaks of taking on the charge"; 不獲亓身 is being pure and clean (精白); "whoever manages to be pure and clean will be an honoured guest"; leading the people with that purity is rare: hence 行亓庭，不見亓人.
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** no slip of this hexagram in the published transcriptions.
+* **[[Guicang]] (transmitted):** the name is 佷 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰 (狠 in the 初經, according to 李過 and 黃宗炎).
+
 ## Old commentaries
 * **鄭玄** (via [[Zhouyi Jijie]], 卷10): 艮為山。山立峙各於其所，無相順之時。猶君在上，臣在下，恩敬不相與通，故謂之艮也。 — 艮 is the mountain: "the mountains stand each in its own place, never following one another", like sovereign above and minister below without favour and respect passing from one to the other.
 * [[Jingdian Shiwen]]: 艮〈根恨反止也鄭云艮之言很也八純卦象山〉 — 艮 is 止, "to stop"; **鄭玄**: 艮之言很也, "艮 means stubborn, unyielding".

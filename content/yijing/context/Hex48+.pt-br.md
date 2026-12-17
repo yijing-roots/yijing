@@ -13,6 +13,11 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude: 井 é "o chão da virtude".
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 井. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.177):
+    * tira 319: 「□井曰昔者夏后启贞卜…」
+* **[[Guicang]] transmitido:** o nome é 井 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
+
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷10): 坎，水也。巽，木，桔橰也。互體離兌，離外堅中，虛瓶也，兌為暗澤，泉口也。言桔橰引瓶，下入泉口，汲水而出，井之象也。井以汲人，水無空竭，猶人君以政教養天下，惠澤無窮也。 — o 坎 é a água; o 巽 é a madeira: o 桔橰 (o balde de contrapeso, uma alavanca); dentro há 離, "duro por fora e oco no meio": o jarro vazio; e 兌, o pântano escuro: a boca da fonte: "o balde de contrapeso puxa o jarro, que desce à fonte, tira a água e sobe: a imagem do poço". O poço dá de beber sem se esgotar, como o soberano que nutre o mundo.
 * [[Jingdian Shiwen]]: 井〈精領反雜卦云通也云養而不窮周書云黃帝穿井世本云化益作井宋衷云化益伯益也堯臣廣雅云井〉〈深也鄭云井法也……〉 — o [[Zagua]]: 井 é 通, "passar"; o 周書: "黃帝 cavou o poço"; o 世本: "化益 fez o poço" (**宋衷**: 化益 é 伯益, ministro de 堯); **鄭玄**: 井 é 法, "a regra".

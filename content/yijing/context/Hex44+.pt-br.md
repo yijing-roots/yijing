@@ -4,6 +4,12 @@ title: Hex44 - contexto
 ## Ecos
 * [[Zuozhuan]], 昭公 29 (513 AEC): 蔡墨 nomeia as linhas de 乾 pelo hexagrama a que levam: 在《乾》之《姤》，曰：『潛龍勿用』. O nome 姤 aparece aqui pela primeira vez (ver [[Hex01L1+]] e [[Early quotations]]).
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome se perdeu. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.180):
+    * tira 5: 「□曰昔者…」
+* **[[Guicang]] transmitido:** o nome não está na lista do [[Xixi Yishuo]] (李過, dinastia Song).
+* **Dúvida:** A transcrição do [[Wikisource]] diz que a tira 5 tem a figura de 姤; Shaughnessy (p.180) a põe com 兌. Nenhum nome da lista transmitida é claramente 姤; 馬國翰 pensava em 夜.
+
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 姤〈古豆反薛云古文作遘鄭同序卦及皆云遇也乾宫一世卦〉 — **薛虞**: o texto antigo (古文) escreve 遘, e **鄭玄** também; o [[Xugua]]: 遇, "encontrar".
 * **虞翻** (via [[Zhouyi Jijie]], 卷9): 巽，長女；女壯，傷也。陰傷陽，柔消剛，故「女壯」也。 — o 巽 é a filha mais velha; 壯 é 傷, "ferir": o yin fere o yang, o brando gasta o firme.

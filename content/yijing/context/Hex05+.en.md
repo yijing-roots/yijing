@@ -9,6 +9,10 @@ title: Hex05 - context
 * **孚**
     * 永言配命，成王之孚 ([[Shijing]], 大雅 下武): "always equal to the mandate: the trust (孚) of an accomplished king".
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** no slip of this hexagram in the published transcriptions.
+* **[[Guicang]] (transmitted):** the name is 溽 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * **鄭玄** (via [[Jingdian Shiwen]]): 需〈……鄭讀爲秀解云陽氣秀而不直前者畏上坎也……〉 — read 需 as 秀, "to ear (of grain)": the yang breath puts out ears but does not go straight ahead, because it fears the 坎 (the danger) above.
 * [[Jingdian Shiwen]]: 需〈音須字從兩重而者非飲食之道也訓養……〉有孚〈徐音敷信也又作旉〉光〈師讀絶句〉亨貞吉〈一句馬鄭揔爲一句〉 — 需 is also 養, "to nourish"; the master (of 陸德明) broke the sentence after 光; 馬融 and 鄭玄 read 有孚光亨貞吉 in one go.

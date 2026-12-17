@@ -8,6 +8,12 @@ title: Hex43 - context
 * **告自邑**
     * 江漢湯湯，武夫洸洸。經營四方，告成于王 ([[Shijing]], 大雅 江漢): "the rivers 江 and 漢 flow wide, the warriors are strong: they put the four quarters in order and announced (告) the success to the king".
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 罽. Published transcription, in simplified characters ([[Unearthing the Changes]] p.180):
+    * slip 212: 「罽曰昔者赤乌止木之遽初鸣曰鹊后鸣曰乌有夫取妻存归亓家…」
+* **[[Guicang]] (transmitted):** the name is not in the list of the [[Xixi Yishuo]] (李過, Song dynasty).
+* **Doubt:** No name of the transmitted list is clearly 夬; 馬國翰 thought of 規.
+
 ## Old commentaries
 * **鄭玄** (via [[Zhouyi Jijie]], 卷9): 夬，決也。陽氣浸長，至於五，五，尊位也。而陰先之，是猶聖人積德悅天下，以漸消去小人，至於受命為天子，故謂之「決」。揚，越也。……陰爻越其上，小人乘君子，罪惡上聞於聖人之朝 — "to decide, to break through (like the dyke)": the yang grows up to line 5, like the sage who accumulates virtue and removes the small men little by little until he receives the mandate; 揚，越也, "to pass over": the yin line is above the sovereign, "and the crimes of the small man reach the ears of the sage's court".
 * **虞翻** (via [[Zhouyi Jijie]], 卷9): 乾為揚，為王，剝艮為庭，故「揚於王庭」矣。……二變時，離為戎。 — 乾 is raising (揚) and the king; the 艮 (of the paired hexagram, 剝) is the courtyard (庭); 離 is weapons (戎).

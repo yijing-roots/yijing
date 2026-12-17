@@ -28,6 +28,13 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 * **衷** ([[Yi zhi yi]], col. 35下-36下; [[Jicheng III]] PDF p.106): 川 is "the way of the female"; the 牝馬 is a gentle animal, of the family of 川: the good horse is broad in front and round behind, receives from above and obeys, and keeps still below: it is the virtue of refinement (文德). 先迷後得主 is again "learning from others".
 * **衷** ([[Yi zhi yi]], col. 37上-38上; [[Jicheng III]] PDF p.107): the year begins in the northeast and is completed in the southwest; the lord sees the beginning and does not go against it. It quotes 東北喪崩，西南得崩，吉, and Confucius says: "it is not a lucky stone" (非吉石); it is sincerity with the able: the warrior has someone to correct him, the scholar has someone to help him.
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 寡. Published transcription, in simplified characters ([[Unearthing the Changes]] p.174):
+    * slip 501: 「寡曰不仁昔者夏后启是以登天啻弗良而投之渊寅共工以□江□」
+* **[[Guicang]] (transmitted):** the name is not in the list of the [[Xixi Yishuo]] (李過, Song dynasty); 馬國翰 puts at its head, from the 初經, [[unk-char-kun]], an old form of 坤: see [[Guicang]]. Quotation:
+    * 「帝堯降二女為舜妃」 (賈公彥's subcommentary on the [[Zhouli]] (太卜), which gives it to the 坤開筮 (= 坤 of the 啟筮))
+* **Doubt:** The first character of slip 501 is a rare form: reading it 寡 is 蔡運章's proposal, "by no means certain" for Shaughnessy (p.306, n.74).
+
 ## Old commentaries
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 行天者莫若龍，行地者莫若馬，故乾以龍繇，坤以馬象也。 — "in heaven nothing moves like the dragon, on earth nothing like the horse": so 乾 speaks through dragons and 坤 through the horse.
 * **王弼** ([[Zhouyi Zhengyi]]): 馬在下而行者也，而又牝焉，順之至也。……西南致養之地，與「坤」同道者也，故曰「得朋」。東北反西南者也，故曰「喪朋」。 — the horse walks below, and the mare even more: 順之至也, "it is the height of docility". The southwest is "the land that nourishes", of the same kind as 坤 (得朋); the northeast, the opposite (喪朋).

@@ -16,6 +16,15 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude (o 繫辭下 recebido tem uma lista parecida, com 巽 no lugar de 渙): 履 é "a base da virtude".
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 履. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.176):
+    * tira 461: 「履曰昔者羿射陼比莊石上羿果射之曰履□…」
+    * tira 470: 「□曰昔者羿卜毕十日羿果毕之思十日并出以…」
+* **[[Guicang]] transmitido:** o nome é 履 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰. Citações:
+    * 「昔者羿善射彃十日果畢之」 (comentário de 郭璞 ao [[Shanhaijing]], 海外東經)
+    * 「借者起射羿而賊其家久有其奴」 ([[Yuzhu Baodian]] 1)
+* **Dúvida:** A tira 470 (sem nome) e a citação do [[Yuzhu Baodian]] estão aqui só pela semelhança com a tira 461 (Shaughnessy, notas 8 e 10).
+
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 履〈利恥反禮也艮宫五世卦〉咥〈直結反齧也……〉 — 履 é 禮, "rito, conduta"; 咥 é 齧, "morder".
 * **馬融** (via [[Jingdian Shiwen]]): 咥〈……馬云齕〉 — 齕, "morder, roer".

@@ -7,6 +7,11 @@ title: Hex23 - contexto
     * 或剝或亨，或肆或將 ([[Shijing]], 小雅 楚茨): no sacrifício, "uns esfolam (as vítimas), outros cozinham, outros dispõem, outros apresentam".
 * **Fuyang, o julgamento** (tira 112): …□冬得不喜罪人不吉. O 剝：不利有攸往 se perdeu na parte quebrada da tira; o que sobra é o fim da frase de adivinhação que o copista de Fuyang acrescenta depois de cada texto (冬得, "no fim, consegue"; 不喜, "não há alegria"; 罪人不吉, "para quem está preso, não é auspicioso"), não o Zhouyi. O ponto (・) de 初六, logo depois, marca o começo da primeira linha.
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** nenhuma tira deste hexagrama nas transcrições publicadas.
+* **[[Guicang]] transmitido:** o nome é 僕 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰. Citação:
+    * 「剝良人得其玉小人得其粟」 ([[Taiping Yulan]] 840)
+
 ## Comentários antigos
 * **馬融** (via [[Jingdian Shiwen]]): 剥〈……馬云落也文云裂也……〉 — 剝 é 落, "cair (as folhas)"; o [[Shuowen Jiezi]]: 裂, "rasgar".
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 陰消乾也，與夬旁通。以柔變剛，小人道長 — o yin consome o 乾, o brando muda o firme: "o caminho dos pequenos cresce".

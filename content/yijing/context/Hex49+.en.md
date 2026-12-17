@@ -1,6 +1,10 @@
 ---
 title: Hex49 - context
 ---
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** no slip of this hexagram in the published transcriptions.
+* **[[Guicang]] (transmitted):** the name is 革 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * **鄭玄** (via [[Zhouyi Jijie]], 卷10): 革，改也。水火相息而更用事，猶王者受命，改正朔，易服色，故謂之革也。 — "to change" (so also **馬融**, via [[Jingdian Shiwen]]): water and fire put each other out and take turns, "like the king who receives the mandate and changes the start of the year and the colour of the robes".
 * **虞翻** (via [[Zhouyi Jijie]], 卷10): 離為日，孚謂坎。 — 離 is the sun (日), 坎 trust.

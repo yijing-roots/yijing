@@ -12,6 +12,12 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 30下-31上; [[Jicheng III]] p.57 do PDF): cita 恆，亨，无咎，利貞. Muito lacunar: quem é constante na sua virtude dura muito, e por isso "利貞".
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude: 恆 é "a firmeza da virtude".
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 恒我. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.179):
+    * tira 476: 「□恒我曰昔者女过卜作为缄而…」
+* **[[Guicang]] transmitido:** o nome é 恒 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰. Citação:
+    * 「昔者女媧筮張雲幕而枚占神明占之曰吉昭昭九州日月代極平均土地和合萬國」 ([[Beitang Shuchao]] 132)
+
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷7): 恒，久也。巽為風，震為雷，雷風相須而養物，猶長女承長男，夫婦同心而成家，久長之道也。 — "durar": 巽 é o vento, 震 o trovão; vento e trovão precisam um do outro para nutrir as coisas, como a filha mais velha serve ao filho mais velho: "marido e mulher de um só coração fazem a casa, caminho do longo e duradouro".
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 恒，久也。與益旁通。 — também 恒，久也.

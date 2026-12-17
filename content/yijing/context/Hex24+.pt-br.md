@@ -13,6 +13,11 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude: 復 é "a raiz da virtude".
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 复. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.178):
+    * tira sem número: 「复曰昔者陼王卜复白雉□…」
+* **[[Guicang]] transmitido:** o nome é 復 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
+
 ## Comentários antigos
 * **何妥** (via [[Zhouyi Jijie]], 卷6): 復者，歸本之名。群陰剝陽，至於幾盡，一陽來下，故稱反復。 — "復 é o nome de voltar à raiz": as yin desgastaram o yang quase até o fim, e um yang volta embaixo.
 * **李鼎祚** ([[Zhouyi Jijie]], 卷6): 剝卦陽氣盡於九月之終，至十月末，純坤用事。坤卦將盡，則復陽來。隔坤之一卦六爻。為六日。復來成震，一陽爻生，為七日。……天道玄邈，理絕希慕，先儒已論，雖各指於日月，後學尋討，猶未測其端倪。 — conta os 七日 pelo calendário dos hexagramas (o "易軌" que ele cita): cada linha dos 60 hexagramas cobre um dia do ano; o yang acaba com 剝 (9º mês), passa o 坤 (seis linhas, seis dias) e volta no sétimo. E admite: "o caminho do céu é distante; os antigos já discutiram, e quem veio depois ainda não viu o fundo".

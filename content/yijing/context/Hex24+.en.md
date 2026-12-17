@@ -13,6 +13,11 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] PDF p.110): in the list of the hexagrams of virtue: 復 is "the root of virtue".
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 复. Published transcription, in simplified characters ([[Unearthing the Changes]] p.178):
+    * unnumbered slip: 「复曰昔者陼王卜复白雉□…」
+* **[[Guicang]] (transmitted):** the name is 復 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * **何妥** (via [[Zhouyi Jijie]], 卷6): 復者，歸本之名。群陰剝陽，至於幾盡，一陽來下，故稱反復。 — "復 is the name of going back to the root": the yin have worn away the yang almost to the end, and one yang comes back below.
 * **李鼎祚** ([[Zhouyi Jijie]], 卷6): 剝卦陽氣盡於九月之終，至十月末，純坤用事。坤卦將盡，則復陽來。隔坤之一卦六爻。為六日。復來成震，一陽爻生，為七日。……天道玄邈，理絕希慕，先儒已論，雖各指於日月，後學尋討，猶未測其端倪。 — counts the 七日 by the calendar of the hexagrams (the "易軌" he quotes): each line of the 60 hexagrams covers one day of the year; the yang ends with 剝 (9th month), passes through the 坤 (six lines, six days) and comes back on the seventh. And he admits: "the way of heaven is remote; the ancients have already discussed it, and those who came after have still not seen to the bottom".

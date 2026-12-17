@@ -7,6 +7,11 @@ title: Hex12 - contexto
 * **匪人**: ver [[Hex08L3+]].
 * **大往小來**: o contrário do 小往大來 de [[Hex11+]].
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 㫘. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.176):
+    * tira sem número: 「㫘曰昔者□□□…」
+* **[[Guicang]] transmitido:** o nome é 否 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
+
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 否〈備鄙反卦内同閉也塞也乾宫三世卦〉 — 否 é 閉, 塞, "fechado, tapado".
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 陰消乾，又反泰也。謂三。比坤滅乾，以臣弒其君子弒其父，故曰「匪人」。……則是天地不交而萬物不通 — o yin consome o 乾: é o súdito que mata o soberano, o filho que mata o pai: por isso 匪人; céu e terra não se unem, e as coisas não passam.

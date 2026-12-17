@@ -16,6 +16,10 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **二三子問** ([[Ersanzi wen]], col. 32下-33下; [[Jicheng III]] p.58 do PDF): cita 根亓北，不獲亓身；行亓廷，不見亓人 (como o nosso mw, 根 por 艮). Confúcio: 根亓北 "fala de assumir o encargo"; 不獲亓身 é ser puro e limpo (精白); "quem consegue ser puro e limpo será hóspede de honra"; liderar o povo com essa pureza é raro: por isso 行亓庭，不見亓人.
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** nenhuma tira deste hexagrama nas transcrições publicadas.
+* **[[Guicang]] transmitido:** o nome é 佷 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰 (狠 no 初經, segundo 李過 e 黃宗炎).
+
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷10): 艮為山。山立峙各於其所，無相順之時。猶君在上，臣在下，恩敬不相與通，故謂之艮也。 — o 艮 é a montanha: "as montanhas ficam cada uma no seu lugar, sem nunca se seguirem", como soberano em cima e ministro embaixo sem que o favor e o respeito passem de um ao outro.
 * [[Jingdian Shiwen]]: 艮〈根恨反止也鄭云艮之言很也八純卦象山〉 — 艮 é 止, "parar"; **鄭玄**: 艮之言很也, "艮 quer dizer teimoso, que não cede".

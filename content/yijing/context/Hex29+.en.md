@@ -6,6 +6,11 @@ title: Hex29 - context
     * 坎坎伐檀兮，寘之河之干兮 ([[Shijing]], 國風 伐檀): "chop, chop (坎坎), they cut the sandalwood and set it on the river bank".
     * 坎坎鼓我，蹲蹲舞我 ([[Shijing]], 小雅 伐木): "boom, boom (坎坎), we beat the drums; leaping, we dance". In the poems, 坎 is almost always the sound of blows.
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 劳. Published transcription, in simplified characters ([[Unearthing the Changes]] p.180):
+    * slip 536: 「劳曰昔者蚩尤卜铸五兵而支占赤□…」
+* **[[Guicang]] (transmitted):** the name is 犖 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 坎〈徐苦感反本亦作埳京劉作欿險也陷也八純卦象水〉 — 坎 (also 埳; **京房** and **劉** write 欿) is 險, 陷, "danger, a pit one falls into".
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 習，常也。孚，信，謂二五。水行往來，朝宗於海，不失其時，如月行天，故習坎為孚也。……坎為心。 — "constant"; water comes and goes and reaches the sea "without missing its time", like the moon in the sky: hence trust (孚); 坎 is the heart.

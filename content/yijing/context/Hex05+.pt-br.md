@@ -9,6 +9,10 @@ title: Hex05 - contexto
 * **孚**
     * 永言配命，成王之孚 ([[Shijing]], 大雅 下武): "sempre à altura do mandato: a confiança (孚) de um rei completo".
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** nenhuma tira deste hexagrama nas transcrições publicadas.
+* **[[Guicang]] transmitido:** o nome é 溽 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
+
 ## Comentários antigos
 * **鄭玄** (via [[Jingdian Shiwen]]): 需〈……鄭讀爲秀解云陽氣秀而不直前者畏上坎也……〉 — lia 需 como 秀, "espigar": o sopro yang espiga mas não avança direto, porque teme o 坎 (o perigo) de cima.
 * [[Jingdian Shiwen]]: 需〈音須字從兩重而者非飲食之道也訓養……〉有孚〈徐音敷信也又作旉〉光〈師讀絶句〉亨貞吉〈一句馬鄭揔爲一句〉 — 需 é também 養, "nutrir"; o mestre (de 陸德明) cortava a frase depois de 光; 馬融 e 鄭玄 liam 有孚光亨貞吉 de uma vez só.

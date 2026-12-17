@@ -6,6 +6,11 @@ title: Hex30 - contexto
     * 古人有言：『牝雞無晨。牝雞之晨，惟家之索。』 ([[Shangshu]], 牧誓): 武王: "os antigos diziam: a galinha não canta de manhã; quando a galinha canta de manhã, a casa se desfaz" (contra o rei 受 de 商, que "só usa a palavra da mulher").
     * 秉心塞淵，騋牝三千 ([[Shijing]], 國風 定之方中): "o coração firme e profundo: três mil éguas altas".
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 丽. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.180):
+    * tira sem número: 「丽曰昔者上…」
+* **[[Guicang]] transmitido:** o nome é 離 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
+
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 離〈列池反麗也麗著也八純卦象日象火〉……草木麗〈如字文作䕻〉 — 離 é 麗, 著, "prender-se a, estar pegado" ("as plantas pegadas à terra"); o trigrama é o sol e o fogo.
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 畜，養也。坤為牝牛。……俗說皆以離為牝牛，失之矣。 — "criar"; a vaca é 坤; e critica os "vulgares" que fazem de 離 a vaca.

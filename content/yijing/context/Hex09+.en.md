@@ -13,6 +13,11 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 22下-23上; [[Jicheng III]] PDF p.101): the 密雲 of 小蓄 (our mw has 少蓺) is one of the "five texts" of the flaw of the yin.
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 少督. Published transcription, in simplified characters ([[Unearthing the Changes]] p.176):
+    * slip 206: 「少督曰昔者□小子卜亓邦尚毋有吝而支…」
+* **[[Guicang]] (transmitted):** the name is 小毒畜 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 小畜〈本又作蓄同敕六反積也聚也卦内皆同……〉 — 畜 (also written 蓄) is 積, 聚, "to accumulate, to gather".
 * **鄭玄** (via [[Jingdian Shiwen]]): 小畜〈……鄭許六反養也……〉 — reads it with another pronunciation: 養, "to rear, to nourish".

@@ -6,6 +6,10 @@ title: Hex46 - context
     * 昭王南征而不復，寡人是問 ([[Zuozhuan]], 僖公 4, 656 BCE): 管仲 to 楚: "king 昭 went on campaign to the south (南征) and did not come back: that is what I ask about".
 * **勿恤**: see [[Hex35L5+]].
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 升; no published text; the name is in Tables 4.1 and 5.1 of [[Unearthing the Changes]] (pp.169, 172).
+* **[[Guicang]] (transmitted):** the name is 稱 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * **鄭玄** (via [[Zhouyi Jijie]], 卷9): 升，上也。坤地巽木，木生地中，日長而上，猶聖人在諸侯之中，明德日益高大也，故謂之「升」。 — "to rise": 坤 is the earth, 巽 wood: "the tree is born inside the earth and every day grows upwards", like the sage among the lords, whose bright virtue grows higher every day.
 * [[Jingdian Shiwen]]: 升〈式陵反序卦云上也上音時掌反鄭本作昇馬云髙也震宫四世卦〉 — **鄭玄** writes 昇; **馬融**: 高, "high".

@@ -28,6 +28,13 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 35下-36下; [[Jicheng III]] p.106 do PDF): 川 é "o caminho da fêmea"; o 牝馬 é um animal manso, da família de 川: o bom cavalo é largo na frente e redondo atrás, recebe de cima e obedece, e fica quieto embaixo: é a virtude do refinamento (文德). 先迷後得主 é de novo "aprender com os outros".
 * **衷** ([[Yi zhi yi]], col. 37上-38上; [[Jicheng III]] p.107 do PDF): o ano começa no nordeste e se completa no sudoeste; o senhor vê o começo e não o contraria. Cita 東北喪崩，西南得崩，吉, e Confúcio diz: "não é uma pedra da sorte" (非吉石); é a sinceridade com os capazes: o guerreiro tem quem o corrija, o letrado tem quem o ajude.
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 寡. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.174):
+    * tira 501: 「寡曰不仁昔者夏后启是以登天啻弗良而投之渊寅共工以□江□」
+* **[[Guicang]] transmitido:** o nome não está na lista do [[Xixi Yishuo]] (李過, dinastia Song); 馬國翰 põe no começo, pelo 初經, [[unk-char-kun]], uma forma antiga de 坤: ver [[Guicang]]. Citação:
+    * 「帝堯降二女為舜妃」 (subcomentário de 賈公彥 ao [[Zhouli]] (太卜), que o atribui ao 坤開筮 (= 坤 do 啟筮))
+* **Dúvida:** O primeiro caractere da tira 501 é uma forma rara: ler 寡 é proposta de 蔡運章, "de modo algum certa" para Shaughnessy (p.306, n.74).
+
 ## Comentários antigos
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 行天者莫若龍，行地者莫若馬，故乾以龍繇，坤以馬象也。 — "no céu ninguém anda como o dragão, na terra ninguém como o cavalo": por isso 乾 fala por dragões e 坤 pelo cavalo.
 * **王弼** ([[Zhouyi Zhengyi]]): 馬在下而行者也，而又牝焉，順之至也。……西南致養之地，與「坤」同道者也，故曰「得朋」。東北反西南者也，故曰「喪朋」。 — o cavalo anda embaixo, e a égua ainda mais: 順之至也, "é o extremo da docilidade". O sudoeste é "a terra que nutre", do mesmo tipo que 坤 (得朋); o nordeste, o oposto (喪朋).

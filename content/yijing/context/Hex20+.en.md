@@ -8,6 +8,13 @@ title: Hex20 - context
 * **顒**
     * 顒顒卬卬，如圭如璋 ([[Shijing]], 大雅 卷阿): "grave and lofty, like the jade tablets 圭 and 璋".
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 灌. Published transcription, in simplified characters ([[Unearthing the Changes]] p.178):
+    * unnumbered slip: 「灌曰昔者夏后启卜⿰酉昜…」
+* **[[Guicang]] (transmitted):** the name is 觀 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰. Quotation:
+    * 「昔夏后啟筮饗神于大陵而上鈞台枚占皋陶曰不吉」 ([[Beitang Shuchao]] 82)
+* **Doubt:** It is not certain that this quotation belongs to the 灌 of Wangjiatai (Shaughnessy, n.14). ⿰酉昜 describes a character that Unicode lacks.
+
 ## Old commentaries
 * **馬融** (via [[Zhouyi Jijie]], 卷5): 盥者，進爵灌地，以降神也。此是祭祀盛時，及神降薦牲，其禮簡略，不足允也。……故孔子曰：禘自既灌而往者，吾不欲觀之矣。……孚，信。颙，敬也。 — "the 盥 is offering the cup and pouring (the wine) on the ground, to make the spirits come down": it is the high point of the sacrifice; afterwards, the offering of the victims (薦) is simple and "not worth watching". He quotes Confucius: "in the 禘 sacrifice, from the pouring on, I no longer wish to watch" ([[Lunyu]] 八佾). 孚，信。顒，敬也: the people, looking up from below, trust and revere.
 * **鄭玄** (via [[Zhouyi Jijie]], 卷5): 坤為地，為眾。巽為木，為風。九五，天子之爻。互體有艮。艮為鬼門，又為宮闕。地上有木。而為鬼門宮闕者，天子宗廟之象也。 — 坤 is the earth and the crowd, 巽 wood and wind; inside the hexagram there is 艮, which is "the gate of the spirits" and the palace: wood on the earth, gate of the spirits: "the image of the ancestral temple of the Son of Heaven".

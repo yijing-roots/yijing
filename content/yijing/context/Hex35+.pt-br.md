@@ -15,6 +15,13 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **二三子問** ([[Ersanzi wen]], col. 11上-13上; [[Jicheng III]] p.48 do PDF): cita 康侯用錫馬番庶，晝日三接 (o nosso mw tem [[𨲎-mw]] e 緁). Confúcio: "fala do rei sábio que pacifica o mundo": 錫馬 e 番庶 têm cada um a sua explicação, e 三接 lembra que o rei sábio tem três duques e três ministros.
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é [[unk-char-jin-2]]. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.181):
+    * tira sem número: 「[[unk-char-jin-2]]曰昔者//卜⿰酉昜帝[[unk-char-jin-2]]之虚作为□…」
+    * tira 336: 「[[unk-char-jin-2]]曰昔者夏后启卜⿰酉昜帝[[unk-char-jin-2]]…」
+* **[[Guicang]] transmitido:** o nome é 晉 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰. Citação:
+    * 「昔者夏后啓筮享神于晉之墟作為璿臺於水之陽」 ([[Yiwen Leiju]] 62)
+
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 晉，進也。坤為康。康，安也；初動體屯，震為侯，故曰「康侯」。震為馬，坤為用，故「用錫馬」。……離日在上，故「晝日」。三陰在下，故「三接」矣。 — "avançar"; 康，安也, "tranquilo"; 震 é o senhor (侯) e o cavalo; o sol (離) em cima: daí o 晝日; as três linhas yin embaixo: daí o 三接.
 * **孟喜** (via [[Jingdian Shiwen]]): 晉〈云進也孟作齊齊子西反義同乾宫遊魂卦〉 — escreve 齊 por 晉.

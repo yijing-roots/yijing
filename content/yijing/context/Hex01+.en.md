@@ -19,6 +19,12 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 * **衷** ([[Yi zhi yi]], col. 29上-30上; [[Jicheng III]] PDF p.104): 鍵 (the name of the hexagram on the silk) is "the eldest of the eight trigrams", and the nine (九) "the greatest of the lines". And it describes the drawing: "the shape of 九: head bent down, snake's body, curved: it is of the dragon's family"; so the dragon "lives below and reaches the top": below is 潛, on top is 亢. A reading of the drawing of the character 九 itself, from about 190 BCE.
 * **衷** ([[Yi zhi yi]], col. 1上-1下; [[Jicheng III]] PDF p.90) and (col. 28上-28下, p.102-103): six firm lines with no yielding one are "the great yang", the way of heaven; the highest virtue of 鍵 is "firm and able to yield" (剛而能讓).
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 天目. Published transcription, in simplified characters ([[Unearthing the Changes]] pp.174-175):
+    * slip 181: 「天目朝＝不利为草木賛＝偁下□…」
+* **[[Guicang]] (transmitted):** the name is not in the list of the [[Xixi Yishuo]] (李過, Song dynasty); 馬國翰 puts 乾 at its head, from the 初經. Quotation:
+    * 「乾者積石風穴之琴亭之者弗亭終身不瘳」 ([[Beitang Shuchao]] 158)
+
 ## Old commentaries
 * **子夏傳** (via [[Zhouyi Jijie]], 卷1): 元，始也。亨，通也。利，和也。貞，正也。……是以君子法乾而行四德 — 元 is "beginning", 亨 "passing through, communicating", 利 "harmony", 貞 "rightness". It is the reading of the "four virtues" (四德) that the whole tradition followed.
 * **孔穎達** ([[Zhouyi Zhengyi]]): 故《說卦》云：「乾，健也」。言天之體，以健為用。……欲使人法天之用，不法天之體，故名「乾」，不名天也。 — the hexagram is called 乾 and not 天 ("heaven") because 天 is the name of the body and 乾 that of its acting: the [[Shuogua]] says 乾，健也, "vigour".

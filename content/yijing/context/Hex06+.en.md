@@ -10,6 +10,11 @@ title: Hex06 - context
 * **大人**: see [[Hex01L2+]].
 * **大川**: see [[Hex05+]].
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 讼. Published transcription, in simplified characters ([[Unearthing the Changes]] p.175):
+    * unnumbered slip: 「讼曰昔者□□卜讼启□□□…」
+* **[[Guicang]] (transmitted):** the name is 訟 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 訟〈才用反爭也言之於公也……〉 — 訟 is 爭, "dispute", "taking the matter to the public (to the lord)".
 * **鄭玄** (via [[Jingdian Shiwen]]): 訟〈……鄭云辯則曰訟……〉 — 辯財曰訟, "disputing over goods is 訟".

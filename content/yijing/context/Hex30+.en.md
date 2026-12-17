@@ -6,6 +6,11 @@ title: Hex30 - context
     * 古人有言：『牝雞無晨。牝雞之晨，惟家之索。』 ([[Shangshu]], 牧誓): 武王: "the ancients said: the hen does not crow in the morning; when the hen crows in the morning, the house falls apart" (against king 受 of 商, who "uses only the word of the woman").
     * 秉心塞淵，騋牝三千 ([[Shijing]], 國風 定之方中): "the heart firm and deep: three thousand tall mares".
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 丽. Published transcription, in simplified characters ([[Unearthing the Changes]] p.180):
+    * unnumbered slip: 「丽曰昔者上…」
+* **[[Guicang]] (transmitted):** the name is 離 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 離〈列池反麗也麗著也八純卦象日象火〉……草木麗〈如字文作䕻〉 — 離 is 麗, 著, "to cling to, to be attached" ("plants attached to the earth"); the trigram is the sun and fire.
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 畜，養也。坤為牝牛。……俗說皆以離為牝牛，失之矣。 — "to rear"; the cow is 坤; and he criticises the "vulgar" who make 離 the cow.

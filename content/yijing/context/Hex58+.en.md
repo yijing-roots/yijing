@@ -6,6 +6,12 @@ title: Hex58 - context
     * 柞棫拔矣，行道兌矣 ([[Shijing]], 大雅 緜): "the bushes pulled up, the roads are open (兌)".
     * 帝省其山，柞棫斯拔，松柏斯兌 ([[Shijing]], 大雅 皇矣): "the god looked at the mountain: the bushes pulled up, the pines and cypresses cleared". In the poems, 兌 is "open, free"; the sense "joy" (說) is that of the tradition.
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 兑. Published transcription, in simplified characters ([[Unearthing the Changes]] p.180):
+    * slip 334: 「□兑曰兑＝黄衣以生金日月并出兽□…」
+* **[[Guicang]] (transmitted):** the name is 兌 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+* **Doubt:** Shaughnessy also places slip 5 here (「□曰昔者…」), which the [[Wikisource]] gives to 姤.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 兊〈徒外反恱也八純卦象澤〉……麗澤〈如字麗連也鄭作離云猶併也〉 — 兌 is 說 (悅), "to rejoice"; the trigram is the marsh. In the 象 (麗澤), 麗 is "to link"; **鄭玄** writes 離: "to join side by side".
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): 剛中而柔外 — "firm in the middle, yielding outside".

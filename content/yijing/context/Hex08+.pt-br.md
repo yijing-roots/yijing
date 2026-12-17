@@ -11,6 +11,12 @@ title: Hex08 - contexto
     * 昔禹致群神於會稽之山，防風氏後至，禹殺而戮之 ([[Guoyu]], 魯語下): 孔子 conta: "禹 reuniu os espíritos no monte 會稽; 防風 chegou depois, e 禹 o matou". Também no [[Hanfeizi]] (飾邪): 防風之君後至而禹斬之.
 * **筮**: ver [[Hex04+]].
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 比. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.175):
+    * tira 216: 「比曰比之荣＝比之苍＝生子二人或司阴司阳不□姓□…」
+    * tira 563: 「比曰比之筞＝比之苍＝生子二人或司阴司阳…」
+* **[[Guicang]] transmitido:** o nome é 比 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
+
 ## Comentários antigos
 * **子夏傳** (via [[Zhouyi Jijie]], 卷3, e [[Jingdian Shiwen]]): 地得水而柔，水得土而流，比之象也。 — "a terra recebe a água e fica macia, a água recebe a terra e corre: é a imagem de 比" (juntar-se, ficar ao lado).
 * **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫凶」也。 — "原 é consultar o casco": o [[Zhouli]] tem três modos de consulta, e o primeiro se chama 原兆. Lembra a consulta dos Zhou para fundar 洛 (卜惟洛食, do [[Shangshu]]) e o tripé posto em 郟鄏, com "trinta gerações e setecentos anos" de reino previstos; 後夫 é quem se submete por último.
