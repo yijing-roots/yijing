@@ -21,3 +21,6 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 ## Old commentaries
 * [[Jingdian Shiwen]]: 否〈備鄙反卦内同閉也塞也乾宫三世卦〉 — 否 is 閉, 塞, "closed, blocked".
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 陰消乾，又反泰也。謂三。比坤滅乾，以臣弒其君子弒其父，故曰「匪人」。……則是天地不交而萬物不通 — the yin consumes the 乾: it is the subject who kills the ruler, the son who kills the father: hence 匪人; heaven and earth do not unite, and things do not pass through.
+
+---
+The talk of 2026-12-17 (the first notes, before the translation; in Portuguese): [in the repository](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-17%20Hex12.md).
