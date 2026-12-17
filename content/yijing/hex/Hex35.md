@@ -7,6 +7,7 @@ seq:
   utf: ䷢
   fuxi: 5
   mw: 51
+  gc: 54
 name:
   sources:
     re: 晉

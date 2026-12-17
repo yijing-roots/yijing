@@ -7,6 +7,7 @@ seq:
   fuxi: 17
   utf: ䷃
   mw: 13
+  gc: 4
 name:
   sources:
     re: 蒙

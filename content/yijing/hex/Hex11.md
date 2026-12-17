@@ -7,6 +7,7 @@ seq:
   utf: ䷊
   fuxi: 56
   mw: 34
+  gc: 11
 name:
   sources:
     re: 泰

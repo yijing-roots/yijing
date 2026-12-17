@@ -7,6 +7,7 @@ seq:
   utf: ䷳
   fuxi: 9
   mw: 9
+  gc: 15
 name:
   sources:
     re: 艮

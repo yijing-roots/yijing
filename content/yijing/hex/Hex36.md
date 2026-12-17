@@ -7,6 +7,7 @@ seq:
   utf: ䷣
   fuxi: 40
   mw: 38
+  gc: 55
 name:
   sources:
     re: 明夷

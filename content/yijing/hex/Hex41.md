@@ -7,6 +7,7 @@ seq:
   utf: ䷨
   fuxi: 49
   mw: 12
+  gc: 40
 name:
   sources:
     re: 損

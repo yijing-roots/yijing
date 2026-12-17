@@ -7,6 +7,7 @@ seq:
   utf: ䷽
   fuxi: 12
   mw: 28
+  gc: 25
 name:
   sources:
     re: 小過

@@ -7,6 +7,7 @@ seq:
   utf: ䷎
   fuxi: 8
   mw: 35
+  gc: 50
 name:
   sources:
     re: 謙

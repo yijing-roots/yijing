@@ -7,6 +7,7 @@ seq:
   utf: ䷞
   fuxi: 14
   mw: 44
+  gc: 42
 name:
   sources:
     re: 咸

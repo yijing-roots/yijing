@@ -7,6 +7,7 @@ seq:
   utf: ䷘
   fuxi: 39
   mw: 7
+  gc: 32
 name:
   sources:
     re: 无妄

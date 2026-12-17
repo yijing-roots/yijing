@@ -7,6 +7,7 @@ seq:
   utf: ䷒
   fuxi: 48
   mw: 36
+  gc: 26
 name:
   sources:
     re: 臨

@@ -7,6 +7,7 @@ seq:
   utf: ䷧
   fuxi: 20
   mw: 30
+  gc: 39
 name:
   sources:
     re: 解

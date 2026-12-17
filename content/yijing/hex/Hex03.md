@@ -7,6 +7,7 @@ seq:
   fuxi: 34
   utf: ䷂
   mw: 23
+  gc: 3
 name:
   sources:
     re: 屯

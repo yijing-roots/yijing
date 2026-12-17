@@ -7,6 +7,7 @@ seq:
   fuxi: 63
   utf: ䷀
   mw: 1
+  gc: 1
 name:
   sources:
     re: 乾

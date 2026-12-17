@@ -7,6 +7,7 @@ seq:
   utf: ䷱
   fuxi: 29
   mw: 56
+  gc: 22
 name:
   sources:
     re: 鼎

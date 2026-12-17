@@ -7,6 +7,7 @@ seq:
   utf: ䷠
   fuxi: 15
   mw: 3
+  gc: 58
 name:
   sources:
     re: 遯

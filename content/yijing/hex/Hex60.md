@@ -7,6 +7,7 @@ seq:
   utf: ䷻
   fuxi: 50
   mw: 21
+  gc: 36
 name:
   sources:
     re: 節

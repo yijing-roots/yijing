@@ -7,6 +7,7 @@ seq:
   utf: ䷭
   fuxi: 24
   mw: 40
+  gc: 29
 name:
   sources:
     re: 升

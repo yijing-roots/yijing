@@ -7,6 +7,7 @@ seq:
   utf: ䷸
   fuxi: 27
   mw: 57
+  gc: 46
 name:
   sources:
     re: 巽

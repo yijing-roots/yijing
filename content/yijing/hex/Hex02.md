@@ -7,6 +7,7 @@ seq:
   fuxi: 0
   utf: ䷁
   mw: 33
+  gc: 2
 name:
   sources:
     re: 坤

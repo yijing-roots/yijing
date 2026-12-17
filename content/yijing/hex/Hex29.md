@@ -7,6 +7,7 @@ seq:
   utf: ䷜
   fuxi: 18
   mw: 17
+  gc: 49
 name:
   sources:
     re: 坎

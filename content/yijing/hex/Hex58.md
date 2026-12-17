@@ -7,6 +7,7 @@ seq:
   utf: ䷹
   fuxi: 54
   mw: 41
+  gc: 47
 name:
   sources:
     re: 兌

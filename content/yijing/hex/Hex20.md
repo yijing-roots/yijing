@@ -7,6 +7,7 @@ seq:
   utf: ䷓
   fuxi: 3
   mw: 59
+  gc: 27
 name:
   sources:
     re: 觀

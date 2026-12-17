@@ -7,6 +7,7 @@ seq:
   utf: ䷅
   fuxi: 23
   mw: 5
+  gc: 6
 name:
   sources:
     re: 訟

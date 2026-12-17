@@ -7,6 +7,7 @@ seq:
   utf: ䷯
   fuxi: 26
   mw: 24
+  gc: 20
 name:
   sources:
     re: 井
