@@ -11,7 +11,7 @@ name:
   sources:
     re: 乾
     mw: 鍵
-    wj: 天
+    wj: 天目
     ma: 乾
     sh: …
     mw-ezw: "鍵"
