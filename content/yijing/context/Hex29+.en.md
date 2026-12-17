@@ -12,6 +12,11 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 8下-9上; [[Jicheng III]] PDF p.96-97): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 勞之☑列誘也 (lacunar). 勞 is the 衷's name for 坎 (the received [[Shuogua]] says 勞乎坎; [[Jicheng III]], note).
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 劳. Published transcription, in simplified characters ([[Unearthing the Changes]] p.180):
+    * slip 536: 「劳曰昔者蚩尤卜铸五兵而支占赤□…」
+* **[[Guicang]] (transmitted):** the name is 犖 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 坎〈徐苦感反本亦作埳京劉作欿險也陷也八純卦象水〉 — 坎 (also 埳; **京房** and **劉** write 欿) is 險, 陷, "danger, a pit one falls into".
 * **虞翻** (via [[Zhouyi Jijie]], 卷6): 習，常也。孚，信，謂二五。水行往來，朝宗於海，不失其時，如月行天，故習坎為孚也。……坎為心。 — "constant"; water comes and goes and reaches the sea "without missing its time", like the moon in the sky: hence trust (孚); 坎 is the heart.

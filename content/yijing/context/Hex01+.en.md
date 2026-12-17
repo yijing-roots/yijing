@@ -21,6 +21,12 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 * **衷** ([[Yi zhi yi]], col. 3上; [[Jicheng III]] PDF p.92): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 鍵者，得之陽也, "鍵 (the hexagram's name on the silk) is obtaining the yang". The list starts here; the names from 鍵 to 否 follow the order of the received text (with one name lost, which the editors restore as 需; 張政烺 read 蒙), not the order of the silk Zhouyi ([[Jicheng III]], note 2, following 廖名春).
 * **繫辭** ([[Mawangdui Xici]], col. 34下; [[Jicheng III]] PDF p.78): in the passage on the inventions of the ancient sages, which says of each invention that it "was taken from" (蓋取諸) a hexagram: the Yellow Emperor, 堯 and 舜 let their robes hang down and the world was in order: "taken from 鍵 and 川" (as in the received 繫辭下).
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 天目. Published transcription, in simplified characters ([[Unearthing the Changes]] pp.174-175):
+    * slip 181: 「天目朝＝不利为草木賛＝偁下□…」
+* **[[Guicang]] (transmitted):** the name is not in the list of the [[Xixi Yishuo]] (李過, Song dynasty); 馬國翰 puts 乾 at its head, from the 初經. Quotation:
+    * 「乾者積石風穴之琴亭之者弗亭終身不瘳」 ([[Beitang Shuchao]] 158)
+
 ## Old commentaries
 * **子夏傳** (via [[Zhouyi Jijie]], 卷1): 元，始也。亨，通也。利，和也。貞，正也。……是以君子法乾而行四德 — 元 is "beginning", 亨 "passing through, communicating", 利 "harmony", 貞 "rightness". It is the reading of the "four virtues" (四德) that the whole tradition followed.
 * **孔穎達** ([[Zhouyi Zhengyi]]): 故《說卦》云：「乾，健也」。言天之體，以健為用。……欲使人法天之用，不法天之體，故名「乾」，不名天也。 — the hexagram is called 乾 and not 天 ("heaven") because 天 is the name of the body and 乾 that of its acting: the [[Shuogua]] says 乾，健也, "vigour".

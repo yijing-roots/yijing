@@ -13,6 +13,11 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 7下-8上; [[Jicheng III]] PDF p.96): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 剝之卦，草□□亓善(?)富(?)……學而好□: very lacunar.
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** no slip of this hexagram in the published transcriptions.
+* **[[Guicang]] (transmitted):** the name is 僕 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰. Quotation:
+    * 「剝良人得其玉小人得其粟」 ([[Taiping Yulan]] 840)
+
 ## Old commentaries
 * **馬融** (via [[Jingdian Shiwen]]): 剥〈……馬云落也文云裂也……〉 — 剝 is 落, "to fall (of leaves)"; the [[Shuowen Jiezi]]: 裂, "to tear".
 * **虞翻** (via [[Zhouyi Jijie]], 卷5): 陰消乾也，與夬旁通。以柔變剛，小人道長 — the yin consumes the 乾, the yielding changes the firm: "the way of the small grows".

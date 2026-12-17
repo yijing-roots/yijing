@@ -13,6 +13,11 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **衷** ([[Yi zhi yi]], col. 3下; [[Jicheng III]] p.92 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 婦(否)者，陰陽姦矣，下多陰而紑□: "否 é o yin e o yang em choque (姦, lido 干, 'ofender'); embaixo há muito yin…" (o fim está perdido).
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 㫘. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.176):
+    * tira sem número: 「㫘曰昔者□□□…」
+* **[[Guicang]] transmitido:** o nome é 否 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
+
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 否〈備鄙反卦内同閉也塞也乾宫三世卦〉 — 否 é 閉, 塞, "fechado, tapado".
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 陰消乾，又反泰也。謂三。比坤滅乾，以臣弒其君子弒其父，故曰「匪人」。……則是天地不交而萬物不通 — o yin consome o 乾: é o súdito que mata o soberano, o filho que mata o pai: por isso 匪人; céu e terra não se unem, e as coisas não passam.

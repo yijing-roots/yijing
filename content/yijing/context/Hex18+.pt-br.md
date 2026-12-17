@@ -11,6 +11,13 @@ title: Hex18 - contexto
 * [[Zuozhuan]], 僖公 15 (645 AEC): 其卦遇蠱, numa consulta com outro texto (千乘三去…); ver [[Early quotations]].
 * [[Fayan]], 9: 先甲一日易，後甲一日難, "um dia antes de 甲 é fácil, um dia depois é difícil".
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 夜, 亦. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.182):
+    * tira 343: 「亦曰昔者北□…」
+    * tira sem número: 「夜曰昔者北□[敢]夫＝卜逆女…」
+* **[[Guicang]] transmitido:** o nome é 夜 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
+* **Dúvida:** Na lista transmitida, 夜 é 蠱 para Shaughnessy (p.173), mas 黃宗炎 lia 蜀 como 蠱 e 馬國翰 achava que 夜 era 姤.
+
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 蠱〈音古事也惑也亂也左傳云於文皿蟲爲蠱又云女惑男風落山謂之蠱……〉 — 蠱 é 事, 惑, 亂, "assunto; engano; desordem"; e cita o [[Zuozhuan]] (ver acima), com 於文皿蟲為蠱, "na escrita, 皿 (vaso) e 蟲 (vermes) fazem 蠱".
 * **伏曼容** (via [[Zhouyi Jijie]], 卷5): 蠱，惑亂也。萬事從惑而起，故以蠱為事也。 — "todo assunto nasce de uma desordem".

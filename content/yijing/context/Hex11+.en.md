@@ -10,6 +10,12 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 3下; [[Jicheng III]] PDF p.92): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 益〈泰〉者，上下交矣, "泰 is the high and the low meeting". The silk writes 益; the editors read it as a mistake for 泰, the name that fits that place in the list.
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 柰. Published transcription, in simplified characters ([[Unearthing the Changes]] p.176):
+    * slip 2: 「柰曰昔者𢎼龙卜□□而支占囷＝京＝占之曰不吉柰之□…」
+* **[[Guicang]] (transmitted):** the name is 泰 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+* **Doubt:** The [[Wikisource]] transcription has 考 for 𢎼, 不吉不柰之, and the number 11 for the slip.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 泰〈如字大通也……〉 — 泰 is "great passing through".
 * **鄭玄** (via [[Jingdian Shiwen]]): 泰〈……鄭云通也……〉 — 通, "to pass through, to communicate".

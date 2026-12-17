@@ -14,6 +14,13 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **衷** ([[Yi zhi yi]], col. 7上-7下; [[Jicheng III]] p.96 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 觀之卦，盈而能平, "o hexagrama 觀: cheio e capaz de ficar plano (平)".
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 灌. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.178):
+    * tira sem número: 「灌曰昔者夏后启卜⿰酉昜…」
+* **[[Guicang]] transmitido:** o nome é 觀 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰. Citação:
+    * 「昔夏后啟筮饗神于大陵而上鈞台枚占皋陶曰不吉」 ([[Beitang Shuchao]] 82)
+* **Dúvida:** Não é certo que esta citação seja do 灌 de Wangjiatai (Shaughnessy, n.14). ⿰酉昜 descreve um caractere que o Unicode não tem.
+
 ## Comentários antigos
 * **馬融** (via [[Zhouyi Jijie]], 卷5): 盥者，進爵灌地，以降神也。此是祭祀盛時，及神降薦牲，其禮簡略，不足允也。……故孔子曰：禘自既灌而往者，吾不欲觀之矣。……孚，信。颙，敬也。 — "o 盥 é oferecer a taça e derramar (o vinho) na terra, para fazer descer os espíritos": é o auge do sacrifício; depois, a oferta das vítimas (薦) é simples e "não vale a pena olhar". Cita Confúcio: "no sacrifício 禘, do derramamento em diante, não quero mais olhar" ([[Lunyu]] 八佾). 孚，信。顒，敬也: o povo, olhando de baixo, confia e respeita.
 * **鄭玄** (via [[Zhouyi Jijie]], 卷5): 坤為地，為眾。巽為木，為風。九五，天子之爻。互體有艮。艮為鬼門，又為宮闕。地上有木。而為鬼門宮闕者，天子宗廟之象也。 — 坤 é a terra e a multidão, 巽 a madeira e o vento; dentro do hexagrama há 艮, que é "a porta dos espíritos" e o palácio: madeira sobre a terra, porta dos espíritos: "a imagem do templo dos antepassados do Filho do Céu".

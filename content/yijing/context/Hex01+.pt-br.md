@@ -21,6 +21,12 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **衷** ([[Yi zhi yi]], col. 3上; [[Jicheng III]] p.92 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 鍵者，得之陽也, "鍵 (o nome do hexagrama na seda) é obter o yang". A lista começa aqui; os nomes de 鍵 a 否 seguem a ordem do texto recebido (com um nome perdido, que os editores restituem como 需; 張政烺 lia 蒙), não a do Zhouyi da seda ([[Jicheng III]], nota 2, seguindo 廖名春).
 * **繫辭** ([[Mawangdui Xici]], col. 34下; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: o Imperador Amarelo, 堯 e 舜 deixaram as roupas pender e o mundo ficou em ordem: "tirado de 鍵 e 川" (como no 繫辭下 recebido).
 
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 天目. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] pp.174-175):
+    * tira 181: 「天目朝＝不利为草木賛＝偁下□…」
+* **[[Guicang]] transmitido:** o nome não está na lista do [[Xixi Yishuo]] (李過, dinastia Song); 馬國翰 põe 乾 no começo, pelo 初經. Citação:
+    * 「乾者積石風穴之琴亭之者弗亭終身不瘳」 ([[Beitang Shuchao]] 158)
+
 ## Comentários antigos
 * **子夏傳** (via [[Zhouyi Jijie]], 卷1): 元，始也。亨，通也。利，和也。貞，正也。……是以君子法乾而行四德 — 元 é "começo", 亨 "passar, comunicar", 利 "harmonia", 貞 "retidão". É a leitura das "quatro virtudes" (四德) que toda a tradição seguiu.
 * **孔穎達** ([[Zhouyi Zhengyi]]): 故《說卦》云：「乾，健也」。言天之體，以健為用。……欲使人法天之用，不法天之體，故名「乾」，不名天也。 — o hexagrama se chama 乾 e não 天 ("céu") porque 天 é o nome do corpo e 乾 o do seu agir: o [[Shuogua]] diz 乾，健也, "vigor".

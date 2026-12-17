@@ -17,6 +17,12 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 3上 and 9下; [[Jicheng III]] PDF p.92, 97): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 比者，得□也, "比 is obtaining …" (the character is lost); and further on 余比貧☑也, 豫 and 比 together, "poor…" (lacunar).
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 比. Published transcription, in simplified characters ([[Unearthing the Changes]] p.175):
+    * slip 216: 「比曰比之荣＝比之苍＝生子二人或司阴司阳不□姓□…」
+    * slip 563: 「比曰比之筞＝比之苍＝生子二人或司阴司阳…」
+* **[[Guicang]] (transmitted):** the name is 比 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * **子夏傳** (via [[Zhouyi Jijie]], 卷3, and [[Jingdian Shiwen]]): 地得水而柔，水得土而流，比之象也。 — "the earth receives the water and becomes soft, the water receives the earth and flows: it is the image of 比" (joining, standing side by side).
 * **干寶** (via [[Zhouyi Jijie]], 卷3): 原，卜也。《周禮》三卜，一曰原兆。……大相東土，卜惟洛食，遂乃定鼎郟鄏。卜世三十，卜年七百……後服之夫，違夭失人，必災其身故曰「後夫凶」也。 — "原 is consulting the shell": the [[Zhouli]] has three modes of consultation, and the first is called 原兆. He recalls the Zhou consultation for founding 洛 (卜惟洛食, from the [[Shangshu]]) and the tripod set at 郟鄏, with "thirty generations and seven hundred years" of reign foreseen; 後夫 is the one who submits last.

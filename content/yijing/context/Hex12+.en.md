@@ -13,6 +13,11 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 3下; [[Jicheng III]] PDF p.92): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 婦(否)者，陰陽姦矣，下多陰而紑□: "否 is yin and yang clashing (姦, read 干, 'to offend'); below there is much yin…" (the end is lost).
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 㫘. Published transcription, in simplified characters ([[Unearthing the Changes]] p.176):
+    * unnumbered slip: 「㫘曰昔者□□□…」
+* **[[Guicang]] (transmitted):** the name is 否 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 否〈備鄙反卦内同閉也塞也乾宫三世卦〉 — 否 is 閉, 塞, "closed, blocked".
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 陰消乾，又反泰也。謂三。比坤滅乾，以臣弒其君子弒其父，故曰「匪人」。……則是天地不交而萬物不通 — the yin consumes the 乾: it is the subject who kills the ruler, the son who kills the father: hence 匪人; heaven and earth do not unite, and things do not pass through.

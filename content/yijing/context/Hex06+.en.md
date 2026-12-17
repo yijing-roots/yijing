@@ -16,6 +16,11 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **衷** ([[Yi zhi yi]], col. 3上, 5上, 7上 and 8下; [[Jicheng III]] PDF p.92-96): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 訟 (written 容) appears four times: "it is obtaining doubt" (得之疑也); "loses itself…" (失諸已, lacunar); "it is obtaining discernment" (得辨也); and 容獄凶得也, which speaks of a lawsuit (獄) and of misfortune (凶) (uncertain sense).
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 讼. Published transcription, in simplified characters ([[Unearthing the Changes]] p.175):
+    * unnumbered slip: 「讼曰昔者□□卜讼启□□□…」
+* **[[Guicang]] (transmitted):** the name is 訟 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 訟〈才用反爭也言之於公也……〉 — 訟 is 爭, "dispute", "taking the matter to the public (to the lord)".
 * **鄭玄** (via [[Jingdian Shiwen]]): 訟〈……鄭云辯則曰訟……〉 — 辯財曰訟, "disputing over goods is 訟".

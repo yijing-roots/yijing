@@ -30,6 +30,13 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 * **繫辭** ([[Mawangdui Xici]], col. 34下; [[Jicheng III]] PDF p.78): in the passage on the inventions of the ancient sages, which says of each invention that it "was taken from" (蓋取諸) a hexagram: the Yellow Emperor, 堯 and 舜 let their robes hang down and the world was in order: "taken from 鍵 and 川" (as in the received 繫辭下).
 * **衷** ([[Yi zhi yi]], col. 3上; [[Jicheng III]] PDF p.92): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 川者，得之陰也, "川 is obtaining the yin" (the second phrase of the list; see [[Hex01+]]).
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is 寡. Published transcription, in simplified characters ([[Unearthing the Changes]] p.174):
+    * slip 501: 「寡曰不仁昔者夏后启是以登天啻弗良而投之渊寅共工以□江□」
+* **[[Guicang]] (transmitted):** the name is not in the list of the [[Xixi Yishuo]] (李過, Song dynasty); 馬國翰 puts at its head, from the 初經, [[unk-char-kun]], an old form of 坤: see [[Guicang]]. Quotation:
+    * 「帝堯降二女為舜妃」 (賈公彥's subcommentary on the [[Zhouli]] (太卜), which gives it to the 坤開筮 (= 坤 of the 啟筮))
+* **Doubt:** The first character of slip 501 is a rare form: reading it 寡 is 蔡運章's proposal, "by no means certain" for Shaughnessy (p.306, n.74).
+
 ## Old commentaries
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 行天者莫若龍，行地者莫若馬，故乾以龍繇，坤以馬象也。 — "in heaven nothing moves like the dragon, on earth nothing like the horse": so 乾 speaks through dragons and 坤 through the horse.
 * **王弼** ([[Zhouyi Zhengyi]]): 馬在下而行者也，而又牝焉，順之至也。……西南致養之地，與「坤」同道者也，故曰「得朋」。東北反西南者也，故曰「喪朋」。 — the horse walks below, and the mare even more: 順之至也, "it is the height of docility". The southwest is "the land that nourishes", of the same kind as 坤 (得朋); the northeast, the opposite (喪朋).

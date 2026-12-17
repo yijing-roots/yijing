@@ -24,6 +24,11 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 * **繆和** ([[Miao He]], col. 24下-29下; [[Jicheng III]] PDF p.132): the disciple 呂昌 quotes the judgement as 蒙，亯，非我求童蒙，童蒙求我。初筮吉，再參讀，讀則不吉。利貞: like our mw, 吉 where the received text has 告, and 讀 where it has 瀆. The answer is largely lost: it speaks of the horses and the deer of old and of now; 蒙 is "being ignorant, young, not yet knowing", and 初筮吉 is knowing the end from the beginning (our summary of a fragmentary passage).
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** the name is lost; Shaughnessy restores it from the hexagram figure. Published transcription, in simplified characters ([[Unearthing the Changes]] p.175):
+    * unnumbered slip: 「[蒙]曰昔者□□卜□…」
+* **[[Guicang]] (transmitted):** the name is 蒙 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 蒙〈莫公反蒙蒙也稚也稽覽圖云無以敎天下曰蒙方言云蒙萌也離宫四世卦〉 — 蒙 is 稚, "small child, sprout" (the [[Fangyan]]: 蒙，萌也, "sprout").
 * **鄭玄** (via [[Jingdian Shiwen]]): 童〈如字字書作僮鄭云未冠〉……筮〈市制反決也鄭云問〉……〈鄭云䙝也〉 — 童 is "one who has not yet received the cap" (未冠, the coming-of-age rite of boys); 筮 is 問, "to ask"; 瀆 is 褻, "to disrespect".
