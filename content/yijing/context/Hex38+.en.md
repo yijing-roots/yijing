@@ -12,7 +12,7 @@ title: Hex38 - context
 
 The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) speak of this hexagram:
 
-* **繫辭** ([[Mawangdui Xici]], col. 36上; [[Jicheng III]] PDF p.78): in the passage on the inventions of the ancient sages, which says of each invention that it "was taken from" (蓋取諸) a hexagram: the bow and the arrows, to make the world respect: "taken from 睽" (written 諦).
+* **繫辭** ([[Mawangdui Xici]], col. 36上; [[Jicheng III]] PDF p.78): in the passage on the inventions of the ancient sages, which says of each invention that it "was taken from" (蓋取諸) a hexagram: the bow and the arrows, to make the world respect: "taken from 睽" (written ⿰言乖: 言 + 乖; the silk Zhouyi writes 乖).
 
 ## In the Guicang (歸藏)
 * **[[Wangjiatai]]:** the name is 䂂. Published transcription, in simplified characters ([[Unearthing the Changes]] p.178):

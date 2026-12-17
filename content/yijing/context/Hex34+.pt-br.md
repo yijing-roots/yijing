@@ -9,7 +9,7 @@ title: Hex34 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:
 
 * **衷** ([[Yi zhi yi]], col. 5上 e 9上; [[Jicheng III]] p.93, 97 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 大𤖣(壯)，小僮而大從, "pequeno movimento, grande seguimento"; e 大𤖣，以卑□也 (lacunar).
-* **繫辭** ([[Mawangdui Xici]], col. 36上-36下; [[Jicheng III]] p.78-79 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: antes moravam em cavernas e no campo; os sábios de depois deram casas, viga em cima e beiral embaixo, contra o vento e a chuva: "tirado de 大壯" (escrito 大莊).
+* **繫辭** ([[Mawangdui Xici]], col. 36上-36下; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: antes moravam em cavernas e no campo; os sábios de depois deram casas, viga em cima e beiral embaixo, contra o vento e a chuva: "tirado de 大壯" (escrito 大莊).
 
 ## No Guicang (歸藏)
 * **[[Wangjiatai]]:** o nome é 大□, 壮. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.183):

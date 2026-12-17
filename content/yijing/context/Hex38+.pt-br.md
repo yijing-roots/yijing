@@ -12,7 +12,7 @@ title: Hex38 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:
 
-* **繫辭** ([[Mawangdui Xici]], col. 36上; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: o arco e as flechas, para impor respeito ao mundo: "tirado de 睽" (escrito 諦).
+* **繫辭** ([[Mawangdui Xici]], col. 36上; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: o arco e as flechas, para impor respeito ao mundo: "tirado de 睽" (escrito ⿰言乖: 言 + 乖; o Zhouyi da seda escreve 乖).
 
 ## No Guicang (歸藏)
 * **[[Wangjiatai]]:** o nome é 䂂. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.178):

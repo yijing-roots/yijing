@@ -17,7 +17,7 @@ Checked against [[Jicheng III]] (PDF pp.43-155) on 2026-12-17:
   one row; now one row per hexagram and column (48 rows; the first names follow the received order, 乾 to 否).
   Col. 12上 (中孚, its words lost) added to the 11下-12下 row.
 * 繫辭 cols 32下-37上: the inventions (蓋取諸…), one row per hexagram (13 rows; the silk has 大有 where the
-  received 繫辭下 has 夬, and 以挨旅客 for 以待暴客), and the 自天右之 of col. 34上-34下 (Hex14L6).
+  received 繫辭下 has 夬, and 以族〈挨〉旅客 for 以待暴客; the whole passage is on PDF p.78; study: research/readings/繫辭 inventions.md), and the 自天右之 of col. 34上-34下 (Hex14L6).
 * Read again with no new passage: 繫辭 cols 43下-47 (end), 衷 cols 9-21 and 40-51 (end), 要 cols 1-24
   (the 子貢 conversation quotes no line). 繫辭 cols 1-12 and 17-25 and the 二三子問, 繆和, 昭力 were checked
   only against the continuity of the rows and the received 繫辭 (no line is quoted there in the received text).

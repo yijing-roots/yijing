@@ -12,7 +12,7 @@ title: Hex16 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:
 
 * **衷** ([[Yi zhi yi]], col. 4下, 5下 e 9下; [[Jicheng III]] p.93, 97 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 豫 (escrito 余) aparece três vezes: 余之卦，歸而強，士詩也, "voltar e ser forte; é o poema do oficial (士詩)" (sentido incerto); 余，知患也, "豫 é conhecer o perigo"; e, com 比, 余比貧☑也 (lacunar).
-* **繫辭** ([[Mawangdui Xici]], col. 35上-35下; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: portas duplas e matracas de vigia 以挨旅客, "para esperar os viajantes": "tirado de 豫" (escrito 余). O 繫辭下 recebido tem 以待暴客, "para esperar os bandidos".
+* **繫辭** ([[Mawangdui Xici]], col. 35上-35下; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: portas duplas e matracas de vigia 以族〈挨〉旅客 (族, que os editores leem como erro por 挨 = 俟, "esperar"), "para esperar os viajantes": "tirado de 豫" (escrito 余). O 繫辭下 recebido tem 以待暴客, "para esperar os bandidos".
 
 ## No Guicang (歸藏)
 * **[[Wangjiatai]]:** o nome é 介. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.180):
