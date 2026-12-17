@@ -21,3 +21,6 @@ title: Hex03L2 - context
 
 ## History and customs
 * The groom went to fetch the bride in a chariot, with other chariots and torches (乘墨車，從車二乘，執燭前馬, [[Yili]], 士昬禮); 百兩彭彭, a hundred chariots ([[Shijing]], 韓奕). [[Rutt]] speaks of marriage by capture, "real or feigned" (pp.30, 316); we found no record of ritual capture in the Zhou texts. See [[History and customs]].
+
+---
+The whole talk, as it went (Hex03L2 is in its second half, inside the talk on 貞; in Portuguese): [in the repository](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-15%20Zhen.md).
