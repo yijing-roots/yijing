@@ -40,6 +40,13 @@ the site content: the pages cite the source pages in `content/sources`.
   was, now, reason). Left as they are: genuine textual variants, the 革 巳日 cases, the 說文 entry 巳 (巳，巳也…), the
   uncertain cases listed in notes/review.md, 爾雅 大陵詓阿 (for 曰), 經典釋文 辯則曰訟 (for 財), the simplified
   characters inside 後漢書 and 儀禮; 已/己 in the other 注疏 texts were fixed only where a pattern was clear.
+  Fix of 2026-12-16 (`wsget.py`): the conversion markup `-{zh-hans:余; zh-hant:餘;}-` with a space before `zh-hant`
+  had given the simplified form (found by the Wikisource upstream check, `texts/wikisource-upstream`). Of our books,
+  24 pages have such markup (searched on Wikisource and read again, 2026-12-16): 25 places corrected with `textfix.py`
+  (reason `wsget conv fix`): 史記 卷048 (庸, 閒, 弟, 餘 ×6), 詩經 關雎 (統, 貳, 靜, 隱, 宮, 內, 詠, 粵 ×3), 漢書 卷056 and
+  毛詩正義 序 and 周易正義 01乾 (markup left raw), 孟子 公孫丑下 (a hidden title rule written as a line). Where the page's
+  zh-hant is itself wrong (后夫人, 至于王道衰, 之迹, 王于興師, 始并, 史記 閒令 where the page has 彊), our text keeps the
+  text's character, and a `keep` rule puts it back after a new download.
   Checks: `tools/textcheck.py` (short files, leftover markup); `tools/quotecheck.py` (the Chinese quotations of the
   content pages against these texts, output `quotes/quotecheck.tsv`).
 - `texts/道德經/`: the received 老子 (道德經), chapters 01-81, from the Wikisource page 道德經 (王弼本) (the 王弼 edition, without his notes; the page marks its quality as 75%: not checked against a printed edition). Written by `tools/laozi.py fetch` (2026-12-13), which also writes `excavated/老子帛書/`.
