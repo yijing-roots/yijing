@@ -56,7 +56,7 @@ the site content: the pages cite the source pages in `content/sources`.
   `glossary.tsv`, `pages.tsv`, `doubts.txt`) and `insert.py`, which writes them into the hexagram files.
   The page crops of the book (`crops/`, `mont/`, `tags/`) stay in `srcmat/variants/`.
 - `dunhuang/`: our readings of the Dunhuang manuscripts (`p*.tsv`) and `notes.py` (the `source_notes`).
-- `fuyang/`: our reading of 韓自強's 釋文 (`hzq.txt`), notes, and the build/apply scripts for `fu`.
+- `fuyang/`: our reading of 韓自強's 釋文 (`hzq.txt`), notes, and the build/apply scripts for `fu`; `divinations.tsv`, the divination texts (卜辭) after each line, with the counts and topics at its top (data for us, not shown on the site).
 - `xiping/`: our transcriptions of the Xiping stones (from 馬衡's 集存, Luo, the Shanghai Museum photo) and `align.py`.
 - `quotes/`: the search for quotations of the Yi in `texts/` (scripts and their tsv output).
 - `chardata/`: what the old-form blocks (@FORMS@) of the character pages show, for the generator: `forms.json` (written by `tools/chardata.py` from our caches of the sites) and `forms.yaml` (which forms each page shows). The templates of research/charmanual became the content pages on 2026-12-12 (charpage.py and the rest in `tools/old`).
