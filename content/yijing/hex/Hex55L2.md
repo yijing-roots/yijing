@@ -19,7 +19,7 @@ zhouyi: # judgement
           - o: 日中見斗
             t: "o sol do meio-dia olha a concha `[de servir]`"
           - o: 往得[[⿰𠤕子-mw]]
-            t: "ir e ganhar `[tomar para si]` traz desconfiança e flechas `[flecha na criança]`"
+            t: "ir e ganhar `[tomando para si]`: desconfiança e flechas `[a flecha na criança]`"
             note: "A flecha na criança: o [[⿰𠤕子-mw]] de Mawangdui tem, no mesmo caractere, a flecha (矢) e a criança (子)."
           - o: 有復洫若
             t: "`[se]` há devolução, `[e]` a água repartida, assim"
@@ -32,7 +32,7 @@ zhouyi: # judgement
           - o: 日中見斗
             t: "the midday sun looks at the `[serving]` ladle"
           - o: 往得[[⿰𠤕子-mw]]
-            t: "going after gain `[taking for oneself]` brings distrust and arrows `[an arrow in the child]`"
+            t: "going after gain `[taking for oneself]`, one gains distrust and arrows `[an arrow in the child]`"
             note: "The arrow in the child: Mawangdui's [[⿰𠤕子-mw]] has, in the same character, the arrow (矢) and the child (子)."
           - o: 有復洫若
             t: "`[if]` there is giving back, `[and]` the water shared out, thus"
