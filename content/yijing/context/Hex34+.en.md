@@ -9,7 +9,7 @@ title: Hex34 - context
 The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) speak of this hexagram:
 
 * **衷** ([[Yi zhi yi]], col. 5上 and 9上; [[Jicheng III]] PDF p.93, 97): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 大𤖣(壯)，小僮而大從, "a small movement, a great following"; and 大𤖣，以卑□也 (lacunar).
-* **繫辭** ([[Mawangdui Xici]], col. 36上-36下; [[Jicheng III]] PDF p.78-79): in the passage on the inventions of the ancient sages, which says of each invention that it "was taken from" (蓋取諸) a hexagram: of old they lived in caves and in the open; the later sages gave them houses, ridgepole above and eaves below, against wind and rain: "taken from 大壯" (written 大莊).
+* **繫辭** ([[Mawangdui Xici]], col. 36上-36下; [[Jicheng III]] PDF p.78): in the passage on the inventions of the ancient sages, which says of each invention that it "was taken from" (蓋取諸) a hexagram: of old they lived in caves and in the open; the later sages gave them houses, ridgepole above and eaves below, against wind and rain: "taken from 大壯" (written 大莊).
 
 ## Old commentaries
 * [[Jingdian Shiwen]]: 大壯〈莊亮反威盛強猛之名鄭云氣力浸強之名王肅云壯盛也廣雅云健也馬云傷也郭璞云今淮南〉〈人呼壯爲傷坤宫四世卦〉 — 壯 is "the name of majestic and fierce strength"; **鄭玄**: "the strength of the breath that grows"; **王肅**: 盛, "full"; **馬融**: 傷, "to wound" (and 郭璞 says that in 淮南 "they still call 壯 傷").

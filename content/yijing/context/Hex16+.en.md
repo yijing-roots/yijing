@@ -12,7 +12,7 @@ title: Hex16 - context
 The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangdui Yizhuan]]) speak of this hexagram:
 
 * **衷** ([[Yi zhi yi]], col. 4下, 5下 and 9下; [[Jicheng III]] PDF p.93, 97): in the 衷's list that gives each hexagram a short phrase (cols 3上-10上, very lacunar): 豫 (written 余) appears three times: 余之卦，歸而強，士詩也, "returning and being strong; it is the poem of the officer (士詩)" (uncertain sense); 余，知患也, "豫 is knowing danger"; and, with 比, 余比貧☑也 (lacunar).
-* **繫辭** ([[Mawangdui Xici]], col. 35上-35下; [[Jicheng III]] PDF p.78): in the passage on the inventions of the ancient sages, which says of each invention that it "was taken from" (蓋取諸) a hexagram: double gates and watchmen's clappers 以挨旅客, "to wait for the travellers": "taken from 豫" (written 余). The received 繫辭下 has 以待暴客, "to wait for the bandits".
+* **繫辭** ([[Mawangdui Xici]], col. 35上-35下; [[Jicheng III]] PDF p.78): in the passage on the inventions of the ancient sages, which says of each invention that it "was taken from" (蓋取諸) a hexagram: double gates and watchmen's clappers 以族〈挨〉旅客 (族, which the editors read as a mistake for 挨 = 俟, "to wait"), "to wait for the travellers": "taken from 豫" (written 余). The received 繫辭下 has 以待暴客, "to wait for the bandits".
 
 ## Old commentaries
 * **鄭玄** (via [[Zhouyi Jijie]], 卷4): 坤，順也。震，動也。順其性而動者，莫不得，得其所，故謂之豫。豫，喜逸說樂之貌也。震又為雷，諸侯之象。坤又為眾，師役之象。 — 坤 is docility, 震 movement: moving according to one's own nature, and everything finds its place: 豫，喜逸說樂之貌也, "豫 is the look of one who is glad, at ease, content". Thunder (震) is the image of the feudal lords, the crowd (坤) that of the soldiers.

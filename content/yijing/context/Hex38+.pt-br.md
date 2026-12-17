@@ -12,7 +12,7 @@ title: Hex38 - contexto
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:
 
-* **繫辭** ([[Mawangdui Xici]], col. 36上; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: o arco e as flechas, para impor respeito ao mundo: "tirado de 睽" (escrito 諦).
+* **繫辭** ([[Mawangdui Xici]], col. 36上; [[Jicheng III]] p.78 do PDF): no trecho sobre as invenções dos sábios antigos, que diz de cada invenção que "foi tirada de" (蓋取諸) um hexagrama: o arco e as flechas, para impor respeito ao mundo: "tirado de 睽" (escrito ⿰言乖: 言 + 乖; o Zhouyi da seda escreve 乖).
 
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷8): 睽，乖也。火欲上，澤欲下，猶人同居而志異也，故謂之「睽」。二五相應，君陰臣陽，君而應臣，故「小事吉。」。 — "divergir": o fogo quer subir, o pântano descer: "como pessoas que moram juntas e querem coisas diferentes". O soberano (linha 5) é yin e responde ao ministro yang: só as coisas pequenas dão certo.
