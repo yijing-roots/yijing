@@ -642,3 +642,35 @@
 周易正義	lit	舍初系四	舍初係四	conversion 係 > 系: Hex17L3
 周易正義	lit	系於所在	係於所在	conversion 係 > 系: Hex33L3
 周易正義	lit	小人系戀	小人係戀	conversion 係 > 系: Hex33L4
+# ---- wsget conv fix (2026-12-16): wsget.py read -{zh-hans:X; zh-hant:Y}- (a space before zh-hant) as X, the simplified
+# form. Found by reading again the 24 pages of our books that have conversion markup. Where the page's zh-hant form is
+# itself wrong (a modern form put over the text's own character), the text's character is kept: the rules marked "keep"
+# change nothing now, but put it back after a new download with the fixed wsget.py.
+史記/卷048.txt	lit	若為佣耕	若為庸耕	wsget conv fix
+史記/卷048.txt	lit	又间令	又閒令	wsget conv fix: the page has -{zh-hans:间; zh-hant:彊;}-; 彊 looks like a slip of the page, 閒令 "secretly ordered" (as 史記 卷039 閒令; 漢書 卷031 間令)
+史記/卷048.txt	lit	又彊令吳廣	又閒令吳廣	wsget conv fix (keep): the page's zh-hant 彊 looks like a slip, see the rule above
+史記/卷048.txt	lit	藉第令	藉弟令	wsget conv fix
+史記/卷048.txt	lit	騎千余，	騎千餘，	wsget conv fix
+史記/卷048.txt	lit	澠池十余日	澠池十餘日	wsget conv fix
+史記/卷048.txt	lit	秦有余力	秦有餘力	wsget conv fix
+史記/卷048.txt	lit	六世之余烈	六世之餘烈	wsget conv fix
+史記/卷048.txt	lit	既沒，余威	既沒，餘威	wsget conv fix
+史記/卷048.txt	lit	百有余年	百有餘年	wsget conv fix
+詩經/關雎.txt	lit	神靈之统	神靈之統	wsget conv fix
+詩經/關雎.txt	lit	不贰其操	不貳其操	wsget conv fix
+詩經/關雎.txt	lit	形乎動静	形乎動靜	wsget conv fix
+詩經/關雎.txt	lit	隐蔽於無人	隱蔽於無人	wsget conv fix
+詩經/關雎.txt	lit	入於私宫	入於私宮	wsget conv fix
+詩經/關雎.txt	lit	大人内傾	大人內傾	wsget conv fix
+詩經/關雎.txt	lit	故咏《關雎》	故詠《關雎》	wsget conv fix
+詩經/關雎.txt	lit	粤音	粵音	wsget conv fix (the modern notes of the page)
+詩經/關雎.txt	lit	後夫人之行	后夫人之行	wsget conv fix (keep): 后夫人 "the queen"; the page's zh-hant 後 is wrong
+詩經/關雎.txt	lit	至於王道衰	至于王道衰	wsget conv fix (keep): the 毛詩序 has 至于; the page's zh-hant is 於
+詩經/關雎.txt	lit	得失之跡	得失之迹	wsget conv fix (keep): the 毛詩序 has 迹; the page's zh-hant is 跡
+詩經/無衣 (秦風).txt	lit	王於興師	王于興師	wsget conv fix (keep): the poem has 王于興師; the page's zh-hant is 於
+詩經/無衣 (唐風).txt	lit	武公始並	武公始并	wsget conv fix (keep): the 毛詩序 has 并 "to annex"; the page's zh-hant is 並
+漢書/卷056.txt	re	論(?:誼；zh-hans:议；zh-hant:議|議)考問	論誼考問	wsget conv fix: -{zh:誼；zh-hans:议；zh-hant:議}- (full-width ； in the markup) was kept raw; the edition's zh form 誼
+漢書/卷056.txt	re	(?:厪；zh-hans:仅；zh-hant:僅|僅)(?=能勿失耳)	厪	wsget conv fix: -{zh:厪；zh-hans:仅；zh-hant:僅}- was kept raw; the edition's zh form 厪 (師古曰：厪與僅同)
+孟子/公孫丑下.txt	re	\A公孫丑\n		wsget conv fix: a hidden title rule -{H|…}- was written as the first line
+毛詩正義/序.txt	lit	zh:閒;zh-hant:閒;zh-hans:间	閒	wsget conv fix: -{zh:閒;zh-hant:閒;zh-hans:间}- left raw by an earlier download (before wsget read the markup)
+周易正義/01乾.txt	re	(?m)^zh:乾;zh-hans:乾;zh-hant:乾 alt=䷀$	乾	wsget conv fix: the heading -{A|zh:乾;…}- and the hexagram image's alt text, left raw by an earlier download

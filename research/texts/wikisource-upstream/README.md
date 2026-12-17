@@ -28,7 +28,10 @@ Counts: STILL_LIVE 2310, ALREADY_FIXED 1, CANNOT_LOCATE 0
 
 The one ALREADY_FIXED (史記 卷048 七百餘里) was never wrong on Wikisource: the page writes
 `-{zh-hans:余; zh-hant:餘;}-`, and `wsget.py` did not strip the space before `zh-hant`, so it took the simplified form.
-That is a bug of our tool (the same markup elsewhere may have given other slips in research/texts).
+That was a bug of our tool, fixed on 2026-12-16 (the other slips it gave in research/texts are corrected: see
+research/README.md, "Fix of 2026-12-16"). Some of the page markup is itself wrong: 史記 卷048 `-{zh-hans:间; zh-hant:彊;}-`
+(閒令), 詩經 關雎 `zh-hant:後` for 后夫人, `zh-hant:於` for 至于 and (無衣, 秦風) 王于興師, `zh-hant:跡` for 迹, 無衣 (唐風)
+`zh-hant:並` for 并 "to annex": worth a fix there too.
 
 Live fixes by book: 周易集解 925, 後漢書 484, 周易正義 374, 毛詩正義 136, 潛夫論 62, 釋名 39, 新序 34, 孔子家語 28, 漢書 26, 論衡 24, 儀禮注疏 21, 淮南子 21, 鹽鐵論 18, 春秋左氏傳 17, 史記 15, 白虎通 14, 周禮注疏 12, 晏子春秋 11, 周禮 11, 儀禮 9, 說文解字 7, 論語注疏 5, 禮記 4, 經典釋文 3, 春秋公羊傳 3, 春秋穀梁傳 3, 列子 2, 孟子 1, 楚辭章句 1.
 
