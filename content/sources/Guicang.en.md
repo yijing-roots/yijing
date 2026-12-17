@@ -28,7 +28,7 @@ The table `research/guicang/guicang.tsv` (in the project's repository) has, for 
 * **Form of each entry:** the figure of the hexagram, the name, 曰, and then either a direct sentence (繇辭), or a precedent: 「昔者[someone]卜[something]而支占[diviner]」, "in the past so-and-so consulted about such a thing, and such a diviner made the 支占". Among the figures of the precedents are 黃帝, 蚩尤, 羿, 恒我 (= 嫦娥), 殷王, 穆天子 and a 平公 (of 宋 or of 晉, of the Spring and Autumn period): that is why the text cannot be very old.
 * **支占** = the 枚占 / 枚卜 of the [[Zuozhuan]] (哀公十七年): divining without stating the question.
 * **The names of the hexagrams:** many coincide with those of Mawangdui (于豪亮 had already noted it). He sorts the differences into five kinds:
-    * really different names: 夜 = 蠱; 陵 = 謙; 勞 = 坎 (from the 「勞乎坎」 of the [[Shuogua]]); 散 = 家人; 鼒 = 鼎;
+    * really different names: 陵 = 謙; 勞 = 坎 (from the 「勞乎坎」 of the [[Shuogua]]); 散 = 家人; and, a case apart, 鼒 = 鼎 (a small 鼎, according to Mao's commentary on the poem 絲衣 of the [[Shijing]]) (pp.290-291). Here he also recalls that some names were wrongly identified: 夜 is not 姤, as was thought, but 蠱;
     * old forms: 㚇 for 坤 (as in the [[Hanjian]]); 明𡰥 = 明夷 (𡰥 is the old form of 夷; in 馬國翰's collection); 𨔵 = 遯;
     * loans by sound: in 馬國翰's collection, 溽 = 需, 僕 = 剝, 毋亡 = 無妄, 員 = 損, 稱 = 升, 狠 = 艮, 奐 = 渙; on the slips, 夜 = 蠱 and 罽 = 夬 (pp.291-292);
     * extra characters: 散家人, 小毒畜;
