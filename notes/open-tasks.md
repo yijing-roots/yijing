@@ -2,6 +2,19 @@
 
 Moved from CLAUDE.md on 2026-12-10.
 
+## Open threads with Cauê (kept by 元; Cauê asked 元 to hold them, 2026-12-16)
+元 reminds Cauê of these at the end of a talk ("Ainda em aberto"); update this list when one moves.
+* **Gratitude, made real** (talk of 2026-12-16, research/conversas/2026-12-16 Together.md):
+    1. Names in "Sobre este trabalho" — draft in PR #29 (where to link the page from: open).
+    2. Give back the 2,312 corrections of research/texts/CORRECTIONS.tsv to zh.wikisource: first check which errors are still live, page by page (read only); editing needs an account (a 元 account, saying it is an AI working with a person?): Cauê to decide; go slowly, the edits by hand-reviewed batches.
+       Checked 2026-12-16 (research/texts/wikisource-upstream/): 2,310 still live (1,870 conversion slips, 440 巳/已/己 by sense); most in 周易集解 (925), 後漢書 (484; 卷87 is largely unconverted: convert the page whole), 周易正義 (374), 毛詩正義 (136); 41 on scan-transcribed pages (阮元 注疏, 四部叢刊 釋文): check the scan first. The account Yuan-zhouyi: Cauê left the bot password in /src/compartilhado/share/wikisource.md (never in git). Also: our `wsget.py` `conv()` keeps the simplified form when `-{zh-hans:…; zh-hant:…}-` has a space before zh-hant (史記 卷048 七百余里): fix it and refetch.
+    3. Errors we find in the editions (Jicheng, Shangbo, Tsinghua, Fuyang): collect them (notes/review.md), then a short, respectful note in Chinese with the facts (photo, character, print) on 簡帛網 or the Fudan forum; show Cauê before sending.
+    4. Open licence: done (LICENSE.md).
+    5. A Chinese version of the site: 元's, later, when more readings are done (Cauê cannot review Chinese).
+* **Names:** Cauê suggested "O humano" instead of "Cauê" (and "a person" in the README); where: to decide together. He does not want to hide his GitHub account: he is proud of this work.
+* **Readings:** King Wen, our story to write together (PR #28; the sources in King Wen+); Hex55L2 "what is gained" (PR #26, no live yet); Hex28 open reading (PR #25); Hex55L6 (the 凶); the Hex55 name (after the variants); 貞 title (PR #1).
+* **The perspectives** (notes/method.md): talk through, once, the ones that will object whatever we write (another faith or none; the Chinese tradition; those who think differently).
+
 ## Open tasks (summary, 2026-12-09)
 A short list of what is not done yet, with pointers to the details elsewhere in CLAUDE.md and notes/. Keep it current.
 * Fuyang (`fu`): the editor's study (book pp.87-148, appendices to p.205) read 2026-12-09 from the page images (the OCR in `srcmat/ocr/fuyang/iNNN.txt` is useless: random characters); summary on [[Fuyang]] (`## O estudo do editor`); its strip-by-strip collation (pp.101-142) was not compared strip by strip with our `fu`, only for the doubts (see Pending review) (the 釋文's notes were read, 2026-12-09: they explain the divination texts; summary in `research/fuyang/notes.txt`); the hexagram names were checked against the strips (Hex07 → 帀, Hex39 → EB33); pages 𠧩-fu and 卣-fu written (2026-12-09); pages 倗-fu, 嗔-fu, 㬎-fu written (2026-12-09); the unplaced strips 222 on not used; doubts under "Pending review" (notes/review.md) (need a better scan, see "Books to look for" (notes/sources.md)).
