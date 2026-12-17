@@ -38,5 +38,7 @@ The 大雅 poems are generally held to be from the [[Western Zhou]].
 * **無逸** (周公 speaks): 文王卑服，即康功田功。徽柔懿恭，懷保小民，惠鮮鰥寡。自朝至于日中昃，不遑暇食，用咸和萬民。文王不敢盤于遊田 — "King Wen, in humble clothes (卑服; the edition reads 俾服), went to the works of peace and of the fields. Good, gentle, fine and respectful, he protected the small people and was kind to widowers and widows. From morning until the sun passed noon he had no time to eat, to bring all the people into harmony. King Wen did not dare to amuse himself with outings and hunts". And: 文王受命惟中身，厥享國五十年 — "King Wen received the mandate in the middle of his life, and ruled fifty years".
 * **康誥** (the king speaks to his younger brother, 封): 惟乃丕顯考文王，克明德慎罰，不敢侮鰥寡 … 天乃大命文王，殪戎殷，誕受厥命 — "your greatly illustrious father, King Wen, was able to make virtue bright and to be careful in punishment, and did not dare to mistreat widowers and widows… Heaven then gave the great mandate to King Wen: to strike down great 殷 and receive its mandate".
 
+See also the context of [[Hex55L2+]], where the story of 虞 and 芮 (讓畔) goes with our reading of the line.
+
 ## Our reading
 *(to be written together)*

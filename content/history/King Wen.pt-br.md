@@ -38,5 +38,7 @@ Os poemas 大雅 são em geral tidos como dos [[Western Zhou]].
 * **無逸** (周公 fala): 文王卑服，即康功田功。徽柔懿恭，懷保小民，惠鮮鰥寡。自朝至于日中昃，不遑暇食，用咸和萬民。文王不敢盤于遊田 — "o rei Wen, em roupa humilde (卑服; a edição lê 俾服), ia aos trabalhos da paz e dos campos. Bom, brando, belo e respeitoso, protegia o povo pequeno e era bom com os viúvos e as viúvas. Da manhã até o sol passar do meio-dia não tinha tempo para comer, para pôr de acordo todo o povo. O rei Wen não ousava divertir-se em passeios e caçadas". E: 文王受命惟中身，厥享國五十年 — "o rei Wen recebeu o mandato no meio da vida, e governou cinquenta anos".
 * **康誥** (o rei fala ao irmão mais novo, 封): 惟乃丕顯考文王，克明德慎罰，不敢侮鰥寡 … 天乃大命文王，殪戎殷，誕受厥命 — "o teu pai muito ilustre, o rei Wen, soube fazer clara a virtude e ser cuidadoso nos castigos, não ousou maltratar os viúvos e as viúvas… o Céu deu então o grande mandato ao rei Wen: abater o grande 殷 e receber o seu mandato".
 
+Veja também o contexto da [[Hex55L2+]], onde a história de 虞 e 芮 (讓畔) acompanha a nossa leitura da linha.
+
 ## A nossa leitura
 *(a escrever juntos)*
