@@ -7,6 +7,7 @@ seq:
   utf: ䷤
   fuxi: 43
   mw: 63
+  gc: 35
 name:
   sources:
     re: 家人

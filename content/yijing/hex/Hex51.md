@@ -7,6 +7,7 @@ seq:
   utf: ䷲
   fuxi: 36
   mw: 25
+  gc: 16
 name:
   sources:
     re: 震

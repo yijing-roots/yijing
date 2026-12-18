@@ -7,6 +7,7 @@ seq:
   utf: ䷷
   fuxi: 13
   mw: 52
+  gc: 23
 name:
   sources:
     re: 旅

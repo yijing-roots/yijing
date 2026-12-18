@@ -7,6 +7,7 @@ seq:
   utf: ䷟
   fuxi: 28
   mw: 32
+  gc: 43
 name:
   sources:
     re: 恆

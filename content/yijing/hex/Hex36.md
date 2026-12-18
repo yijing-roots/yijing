@@ -7,12 +7,14 @@ seq:
   utf: ䷣
   fuxi: 40
   mw: 38
+  gc: 55
 name:
   sources:
     re: 明夷
     tsi: |
       [[𡰥-tsi]]＝
     mw: 眀夷
+    wj: 明夷
     ma: 明𡰥
     sh: …
 

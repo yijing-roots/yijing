@@ -24,6 +24,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 4下-5上; [[Jicheng III]] p.45 do PDF): cita 寑龍勿用 (o nosso mw tem 濅). Confúcio: o dragão está escondido e não se mostra; o tempo chegou e ele ainda não sai: isso é 寑. O grande homem fica em paz e não vai à corte; seu modo de agir está apagado e não pode ser usado.
 * **衷** ([[Yi zhi yi]], col. 25下; [[Jicheng III]] p.102 do PDF): 潛蠪勿用 "é esconder-se" (匿).
 * **衷** ([[Yi zhi yi]], col. 30下-31下; [[Jicheng III]] p.104 do PDF): cita 潛龍勿用 duas vezes: quando a virtude escondida (陰德) de alguém não age, seu lado visível (陽) perde o seu lugar; e, junto com 亢龍有悔 ([[Hex01L6]]), "fala dos excessos".
+* **衷** ([[Yi zhi yi]], col. 29上-30下; [[Jicheng III]] p.104 do PDF): ao descrever 鍵, diz que o dragão "mora embaixo e chega em cima": embaixo é 潛, em cima é 亢 (ver [[Hex01+]]).
 
 ## Comentários antigos
 * **馬融** (via [[Zhouyi Jijie]], 卷1): 物莫大於龍，故借龍以喻天之陽氣也。初九，建子之月。陽氣始動於黃泉，既未萌芽，猶是潛伏，故曰「潛龍」也。 — "nada é maior que o dragão; por isso o dragão figura o sopro yang do céu". A linha 1 é o 11º mês (o do solstício de inverno): o yang começa a se mover nas Fontes Amarelas (黃泉, debaixo da terra), ainda sem brotar: por isso "escondido".

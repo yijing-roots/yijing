@@ -7,6 +7,7 @@ seq:
   utf: ䷈
   fuxi: 59
   mw: 58
+  gc: 9
 name:
   sources:
     re: 小畜

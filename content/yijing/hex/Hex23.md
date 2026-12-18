@@ -7,6 +7,7 @@ seq:
   utf: ䷖
   fuxi: 1
   mw: 11
+  gc: 30
 name:
   sources:
     re: 剝

@@ -7,6 +7,7 @@ seq:
   utf: ䷶
   fuxi: 44
   mw: 31
+  gc: 24
 name:
   sources:
     re: 豐

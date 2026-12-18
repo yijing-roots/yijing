@@ -7,6 +7,7 @@ seq:
   utf: ䷮
   fuxi: 22
   mw: 45
+  gc: 19
 name:
   sources:
     re: 困

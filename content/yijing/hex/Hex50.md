@@ -7,13 +7,14 @@ seq:
   utf: ䷱
   fuxi: 29
   mw: 56
+  gc: 22
 name:
   sources:
     re: 鼎
     tsi: 鼑
     mw: 鼎
     fu: 鼎
-    wj: 鼑
+    wj: 鼒
     ma: 鼎
     sh: …
 

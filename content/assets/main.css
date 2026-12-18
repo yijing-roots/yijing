@@ -1917,3 +1917,33 @@ details.interp-rest h4 a.zh-elt { color: inherit; text-decoration-color: transpa
 details.interp-rest h4 a.zh-elt:hover { color: var(--color); text-decoration-color: currentColor; }
 /* the last group open right above "contexto →": one hairline between them, not two (the group's own and the link's) */
 article.hex details.fold:has(+ p.context-link) > .fold-body { border-bottom: 0; }
+
+/* our translations of a passage, on phones (designer, 2026-12-16; Cauê asked whether to centre the Chinese).
+ * On a computer the Chinese phrase stands beside its translation (the grid above) and stays so. On a phone
+ * there is no room beside it, so each pair is set like the lines of a poem: the Chinese phrase centred, its
+ * translation centred right under it, no indent, and a clear breath between one pair and the next, so the
+ * eye knows which words go together. Centred, like the figure and the name above; the phrases of the Zhou Yi
+ * are short, like verses. Not the name's translation (.name-tr, already a centred caption). */
+@media (max-width: 699px) {
+  article.hex .translation:not(.name-tr .translation) .tr-row,
+  article.laozi .translation .tr-row {
+    text-align: center;
+    margin: 0 0 1.4rem;
+  }
+  article.hex .translation:not(.name-tr .translation) .tr-zh,
+  article.laozi .translation .tr-zh { margin-bottom: 0.15rem; }
+  article.hex .translation:not(.name-tr .translation) .tr-t,
+  article.laozi .translation .tr-t { padding-left: 0; }
+}
+
+/* the quiet footer (Cauê, 2026-12-16): one link, About this work */
+footer.site {
+  max-width: var(--measure);
+  margin: 3rem auto 0;
+  padding: 1rem var(--gutter) 2rem;
+  border-top: 1px solid #1e2024;
+  font-size: var(--text-small);
+  text-align: center;
+}
+footer.site a { color: var(--muted); text-decoration: none; }
+footer.site a:hover { color: var(--link-color); }

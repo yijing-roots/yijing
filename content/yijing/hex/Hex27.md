@@ -7,6 +7,7 @@ seq:
   utf: ䷚
   fuxi: 33
   mw: 15
+  gc: 18
 name:
   sources:
     re: 頤

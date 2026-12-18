@@ -7,6 +7,7 @@ seq:
   utf: ䷴
   fuxi: 11
   mw: 60
+  gc: 53
 name:
   sources:
     re: 漸

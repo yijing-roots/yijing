@@ -12,6 +12,12 @@ title: Hex09 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
 
 * **衷** ([[Yi zhi yi]], col. 22下-23上; [[Jicheng III]] p.101 do PDF): o 密雲 de 小蓄 (o nosso mw tem 少蓺) é um dos "cinco textos" da falha do yin.
+* **衷** ([[Yi zhi yi]], col. 3上-3下; [[Jicheng III]] p.92 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 小蓄者，□之未□也: "… ainda não …" (dois caracteres perdidos).
+
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 少督. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.176):
+    * tira 206: 「少督曰昔者□小子卜亓邦尚毋有吝而支…」
+* **[[Guicang]] transmitido:** o nome é 小毒畜 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
 
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 小畜〈本又作蓄同敕六反積也聚也卦内皆同……〉 — 畜 (também escrito 蓄) é 積, 聚, "acumular, juntar".

@@ -7,6 +7,7 @@ seq:
   utf: ䷬
   fuxi: 6
   mw: 43
+  gc: 28
 name:
   sources:
     re: 萃

@@ -7,6 +7,7 @@ seq:
   utf: ䷙
   fuxi: 57
   mw: 10
+  gc: 33
 name:
   sources:
     re: 大畜

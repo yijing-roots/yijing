@@ -7,6 +7,7 @@ seq:
   utf: ䷌
   fuxi: 47
   mw: 6
+  gc: 13
 name:
   sources:
     re: 同人

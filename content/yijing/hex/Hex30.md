@@ -7,6 +7,7 @@ seq:
   utf: ䷝
   fuxi: 45
   mw: 49
+  gc: 48
 name:
   sources:
     re: 離

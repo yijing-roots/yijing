@@ -7,6 +7,7 @@ seq:
   utf: ䷆
   fuxi: 16
   mw: 37
+  gc: 7
 name:
   sources:
     re: 師

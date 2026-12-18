@@ -7,6 +7,7 @@ seq:
   utf: ䷑
   fuxi: 26
   mw: 16
+  gc: 45
 name:
   sources:
     re: 蠱

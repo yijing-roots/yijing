@@ -7,6 +7,7 @@ seq:
   utf: ䷍
   fuxi: 61
   mw: 50
+  gc: 14
 name:
   sources:
     re: 大有

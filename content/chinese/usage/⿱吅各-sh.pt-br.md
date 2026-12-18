@@ -17,7 +17,7 @@ No julgamento do [[Hex45]] (王假有廟), onde o texto recebido tem 假 ("chega
 * **Composição:** ⿱吅各
     * 吅: duas bocas lado a lado (falar alto, chamar).
     * 各: um pé (夂) que chega a uma entrada ou cova (口): "chegar"; dá o som.
-* O Manuscrito de Mawangdui escreve 段 (lido 假), e o texto recebido 假.
+* O Manuscrito de Mawangdui escreve 叚 (lido 假), e o texto recebido 假.
 * O nome ⿱吅各 só descreve a forma impressa; não existe no Unicode.
 * O [[CUHK Lexis]] liga o 假 desta linha ao 各 dos bronzes: o 卲各 dos bronzes é o 昭假 dos textos recebidos, "chamar (os espíritos) para que venham". No 㝬鐘 (Zhou do Oeste, rei 厲王): "用卲各丕顯祖考先王", "para chamar os ilustres antepassados e os reis anteriores" (leitura de 郭沫若). O [[CUHK Lexis]] cita, como exemplo de 假 = "chegar", o 王假有家 do [[Hex37]], frase igual à deste julgamento.
 

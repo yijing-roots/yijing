@@ -7,6 +7,7 @@ seq:
   utf: ䷏
   fuxi: 4
   mw: 27
+  gc: 51
 name:
   sources:
     re: 豫

@@ -7,6 +7,7 @@ seq:
   utf: ䷵
   fuxi: 52
   mw: 29
+  gc: 52
 name:
   sources:
     re: 歸妹

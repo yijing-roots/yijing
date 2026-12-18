@@ -7,6 +7,7 @@ seq:
   utf: ䷺
   fuxi: 19
   mw: 62
+  gc: 37
 name:
   sources:
     re: 渙

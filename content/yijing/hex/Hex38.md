@@ -7,6 +7,7 @@ seq:
   utf: ䷥
   fuxi: 53
   mw: 53
+  gc: 34
 name:
   sources:
     re: 睽

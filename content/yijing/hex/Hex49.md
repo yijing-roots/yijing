@@ -7,6 +7,7 @@ seq:
   utf: ䷰
   fuxi: 46
   mw: 46
+  gc: 21
 name:
   sources:
     re: 革
