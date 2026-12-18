@@ -11,4 +11,4 @@ From the books on ancient China (the quotations of the Shijing, the Shangshu and
 
 ## With the drawings
 
-* 德: the eye and the straight line, "looking straight", on the road, and later with the heart: seeing that becomes conduct. 童: the wounded (or blinded) eye, the opposite of seeing; the 瞳 "pupil", "the child of the eye", recalls Jung's pupil-child (our interpretation).
+* 德: the eye and the straight line, "looking straight", on the road, and later with the heart: seeing that becomes conduct. 童: the wounded (or blinded) eye, the opposite of seeing; the 瞳 "pupil" is "the child of the eye" (our interpretation).

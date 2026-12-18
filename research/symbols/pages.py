@@ -69,7 +69,7 @@ S = [
  []),
 
 ('Eye', 'Olho', [('德', 'o olho com a linha reta em cima (直)'), ('童', 'o olho atingido pela lâmina'), ('懷', 'o olho com lágrimas, envolvido pela roupa')],
- ['德: o olho e a linha reta, "olhar reto", no caminho, e depois com o coração: o ver que se torna conduta. 童: o olho ferido (ou cego), o contrário do ver; o 瞳 "pupila", "a criança do olho", lembra a pupila-criança de Jung (interpretação nossa).']),
+ ['德: o olho e a linha reta, "olhar reto", no caminho, e depois com o coração: o ver que se torna conduta. 童: o olho ferido (ou cego), o contrário do ver; o 瞳 "pupila" é "a criança do olho" (interpretação nossa).']),
 
 ('Heart', 'Coração', [('恆', 'o coração 心 ao lado da lua'), ('懷', 'o coração ao lado do olho em lágrimas'), ('德', 'nos bronzes, o coração sob o "olhar reto"')],
  ['O 心 entra em 德 e 恆 só nos bronzes, como se a palavra passasse do gesto visível (o olhar reto, a lua constante) para o interior (interpretação nossa).']),

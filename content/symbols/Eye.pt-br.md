@@ -11,4 +11,4 @@ Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuoz
 
 ## Com os desenhos
 
-* 德: o olho e a linha reta, "olhar reto", no caminho, e depois com o coração: o ver que se torna conduta. 童: o olho ferido (ou cego), o contrário do ver; o 瞳 "pupila", "a criança do olho", lembra a pupila-criança de Jung (interpretação nossa).
+* 德: o olho e a linha reta, "olhar reto", no caminho, e depois com o coração: o ver que se torna conduta. 童: o olho ferido (ou cego), o contrário do ver; o 瞳 "pupila" é "a criança do olho" (interpretação nossa).

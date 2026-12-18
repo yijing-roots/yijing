@@ -173,7 +173,7 @@ EN = {
  chars=['the eye with the straight line above it (直)',
   'the eye struck by the blade',
   'the eye with tears, wrapped in the clothes'],
- ours=['德: the eye and the straight line, "looking straight", on the road, and later with the heart: seeing that becomes conduct. 童: the wounded (or blinded) eye, the opposite of seeing; the 瞳 "pupil", "the child of the eye", recalls Jung\'s pupil-child (our interpretation).'],
+ ours=['德: the eye and the straight line, "looking straight", on the road, and later with the heart: seeing that becomes conduct. 童: the wounded (or blinded) eye, the opposite of seeing; the 瞳 "pupil" is "the child of the eye" (our interpretation).'],
  cn=['[[Chang 1983]] (p. 74): the 山海經 describes 燭陰, the god of Mount 鍾: when he opens his eyes it is day, when he closes them it is night.',
   '[[Rutt]] (p. 186): in the 左傳 (成公 16), a diviner draws [[Hex24]] and foretells that the enemy king will be wounded in the eye; the king of 楚 was hit by an arrow in the eye at 鄢陵.']),
 
