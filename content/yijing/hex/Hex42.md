@@ -17,8 +17,14 @@ name:
     sh: …
     xp: 益
     dh: 益
+    hh: "益"
   source_notes:
     dh: P.2532
+    hh: "下經 12"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 益者，益之也, \"益 é acrescentar-lhe\"."
+      en: "The slip's gloss: 益者，益之也, \"益 is to add to it\"."
 
 zhouyi: # judgement
   sources:

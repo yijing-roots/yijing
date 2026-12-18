@@ -16,6 +16,13 @@ name:
     sh: 敂
     mw-zh: "坸; 句"
     jd: "遘（古文（薛））; 遘（鄭）"
+    hh: "笱"
+  source_notes:
+    hh: "下經 14"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 笱者，笱也: a glosa repete o nome (笱, a nassa de bambu para peixes). Li Ling lê 姤."
+      en: "The slip's gloss: 笱者，笱也: the gloss repeats the name (笱, the bamboo fish trap). Li Ling reads 姤."
 
 zhouyi: # judgement
   sources:

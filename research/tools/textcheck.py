@@ -3,7 +3,7 @@
 
 usage: textcheck.py [-n MIN] [DIR...]   (default: every book folder in research/texts; MIN = 200 characters)
   SHORT   fewer than MIN Chinese characters (an empty or lost chapter, an index page)
-  MARKUP  leftover wiki markup: {{ }}, [[ ]], -{ }-, html tags, |param=, __TOC__, &entities;
+  MARKUP  leftover wiki markup: {{ }}, [[ ]], -{ }- and its variants (zh-hant:…), html tags, |param=, __TOC__, &entities;
   MANYX   many □ / ■ / □ (characters missing in the source)
 The commentary editions (wsget.py --notes) hold their notes in （ ） and 〈 〉: those are not markup.
 """
@@ -13,7 +13,7 @@ a = sys.argv[1:]
 MIN = 200
 if '-n' in a: i = a.index('-n'); MIN = int(a[i + 1]); del a[i:i + 2]
 dirs = a or sorted(d for d in glob.glob(os.path.join(T, '*')) if os.path.isdir(d))
-MARK = re.compile(r'\{\{|\}\}|\[\[|\]\]|-\{|\}-|</?[a-zA-Z][^>]*>|^\s*\|\s*\w+\s*=|__[A-Z]+__|&[a-z]+;|^=+[^=]+=+\s*$', re.M)
+MARK = re.compile(r'\{\{|\}\}|\[\[|\]\]|-\{|\}-|</?[a-zA-Z][^>]*>|^\s*\|\s*\w+\s*=|__[A-Z]+__|&[a-z]+;|^=+[^=]+=+\s*$|(?<![A-Za-z])zh(?:-[a-z]+)?[:：]', re.M)
 n = 0
 for d in dirs:
     for f in sorted(glob.glob(os.path.join(d, '*.txt'))):

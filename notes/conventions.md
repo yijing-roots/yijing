@@ -32,6 +32,7 @@ name:
     # Ma Guohan Gui Cang
     ma: 蒙
     # not contained here: wj for Wangjiatai Gui Cang, sg for our suggested version
+    # also: hh for the Haihun 易占 (59 BCE; names only: the 上經/下經 number in source_notes, the gloss in source_tips; research/haihun)
   translations:
     pt-br:
       -
@@ -142,6 +143,8 @@ Translations (`translations:` under `name`, `zhouyi`, … ; one list per languag
             alt: [Não é o ego que busca a cegueira]
             note: 匪 pode ser lido 非.
 ```
+
+Our suggested text (`sg`, 2026-12-16, Cauê asked, Hex55L2): when we read a passage with words chosen from the manuscripts, `sources.sg` holds the text we read (the received text with those words replaced, the same punctuation), and the page shows it open in place of the received text (`hex::received`); `re` stays with the other sources in "Manuscritos". `source_tips.sg` says, per language, what was chosen and why (behind the ※ of the `sg` alias). The translation then follows `sg` (its `o` are the `sg` phrases). Put a ※ (a phrase `note`) only where a reader needs it, e.g. where an image comes from; glosses and other readings on every phrase make the page heavy (Cauê).
 
 ## Notes for future sessions
 Things learned while working that are not obvious from the files:

@@ -7,6 +7,7 @@ seq:
   utf: ䷹
   fuxi: 54
   mw: 41
+  gc: 47
 name:
   sources:
     re: 兌
@@ -17,6 +18,13 @@ name:
     xp: 兌
     tsi-sf: "兌"
     mw-zh: "說"
+    hh: "說"
+  source_notes:
+    hh: "下經 28"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 說者，說也; Li Ling lê o segundo 說 como 悅, \"說 é a alegria\". 說 é também o nome do trigrama 兌 nestas tiras."
+      en: "The slip's gloss: 說者，說也; Li Ling reads the second 說 as 悅, \"說 is joy\". 說 is also the name of the trigram 兌 on these slips."
 
 zhouyi: # judgement
   sources:

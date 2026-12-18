@@ -36,8 +36,17 @@ pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language
                 main.container {
                     article.(cls) { (body) }
                 }
+                // a quiet footer: the spirit of the work and the gratitude (Cauê, 2026-12-16)
+                footer.site {
+                    a href=(format!("/{}/About.html", lang)) { (about_title(ctx.t.lang)) }
+                }
                 script src="/assets/script.js" {}
             }
         }
     }
+}
+
+/** the title of the page content/About, for the footer and the home page */
+pub fn about_title(lang: crate::model::Language) -> &'static str {
+    match lang { crate::model::Language::PtBr => "Sobre este trabalho", crate::model::Language::En => "About this work" }
 }

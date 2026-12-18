@@ -7,14 +7,23 @@ seq:
   utf: ䷣
   fuxi: 40
   mw: 38
+  gc: 55
 name:
   sources:
     re: 明夷
     tsi: |
       [[𡰥-tsi]]＝
     mw: 眀夷
+    wj: 明夷
     ma: 明𡰥
     sh: …
+    hh: "明夷"
+  source_notes:
+    hh: "下經 6"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 明夷者，明荑也. Li Ling lê 萌荑, \"os brotos\". Esta tira tem foto no livro, e ela confirma 明荑."
+      en: "The slip's gloss: 明夷者，明荑也. Li Ling reads 萌荑, \"the sprouts\". This slip has a photo in the book, which confirms 明荑."
 
 zhouyi: # judgement
   sources:

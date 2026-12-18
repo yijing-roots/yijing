@@ -7,6 +7,7 @@ seq:
   utf: ䷮
   fuxi: 22
   mw: 45
+  gc: 19
 name:
   sources:
     re: 困
@@ -15,6 +16,13 @@ name:
     wj: 囷
     ma: 困
     sh: …
+    hh: "困"
+  source_notes:
+    hh: "下經 17"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 困者，削也, \"困 é cortar, reduzir\"; Li Ling não tem certeza do caractere 削."
+      en: "The slip's gloss: 困者，削也, \"困 is to cut down, to pare\"; Li Ling is not sure of the character 削."
 
 zhouyi: # judgement
   sources:

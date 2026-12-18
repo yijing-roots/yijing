@@ -49,4 +49,7 @@ pub struct SeqNumber
   /** taken from http://www.ciolek.com/spec/sivin-hexagrams.html */
   #[serde(alias = "mw")]
   pub mawangdui: u8,
+  /** the place in the Guicang's list of names (李過's 西溪易說, Song, as 馬國翰 numbers it); not every hexagram has one */
+  #[serde(default)]
+  pub gc: Option<u8>,
 }

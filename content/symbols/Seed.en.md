@@ -3,12 +3,6 @@ title: Seed
 ---
 In the drawings: 屯 (for the [[Shuowen Jiezi]], the sprout piercing the earth); 不 (for some, the roots under the ground).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry seed): the latent forces, not yet manifest, the hidden possibilities that justify hope; the mystic centre from which each branch of the world tree comes.
-* [[Chevalier Gheerbrant]] (p. 841): the seed that dies and sprouts: the alternation of life and death, of the hidden and the manifest; the mysteries of Eleusis.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

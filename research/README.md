@@ -40,8 +40,17 @@ the site content: the pages cite the source pages in `content/sources`.
   was, now, reason). Left as they are: genuine textual variants, the 革 巳日 cases, the 說文 entry 巳 (巳，巳也…), the
   uncertain cases listed in notes/review.md, 爾雅 大陵詓阿 (for 曰), 經典釋文 辯則曰訟 (for 財), the simplified
   characters inside 後漢書 and 儀禮; 已/己 in the other 注疏 texts were fixed only where a pattern was clear.
+  Fix of 2026-12-16 (`wsget.py`): the conversion markup `-{zh-hans:余; zh-hant:餘;}-` with a space before `zh-hant`
+  had given the simplified form (found by the Wikisource upstream check, `texts/wikisource-upstream`). Of our books,
+  24 pages have such markup (searched on Wikisource and read again, 2026-12-16): 25 places corrected with `textfix.py`
+  (reason `wsget conv fix`): 史記 卷048 (庸, 閒, 弟, 餘 ×6), 詩經 關雎 (統, 貳, 靜, 隱, 宮, 內, 詠, 粵 ×3), 漢書 卷056 and
+  毛詩正義 序 and 周易正義 01乾 (markup left raw), 孟子 公孫丑下 (a hidden title rule written as a line). Where the page's
+  zh-hant is itself wrong (后夫人, 至于王道衰, 之迹, 王于興師, 始并, 史記 閒令 where the page has 彊), our text keeps the
+  text's character, and a `keep` rule puts it back after a new download.
   Checks: `tools/textcheck.py` (short files, leftover markup); `tools/quotecheck.py` (the Chinese quotations of the
   content pages against these texts, output `quotes/quotecheck.tsv`).
+- `texts/歸藏/`: the transmitted 歸藏 (Guicang), from zh.wikisource (2026-12-17, `wsget.py --notes 歸藏 research/texts/歸藏 --pages 輯校 啟筮篇`; not in `periods.yaml`): `輯校.txt` is the page 傳本《歸藏》輯校, the collections of 馬國翰 and 嚴可均 put together with their notes on the sources in （ ） (and a few notes of the Wikisource editor); `啟筮篇.txt` is a page with the quotations (no sources) and, at its end, a transcription of the Wangjiatai slips (simplified characters, numbered entries, by the Wikisource user 知北遊, after 王明欽).
+- `guicang/`: `make.py` holds our table of the 歸藏 for each hexagram (Wangjiatai names and texts as printed in Shaughnessy, *Unearthing the Changes*, ch. 5, read on the page images; the 西溪易說 names; the quotations with their first source; the doubts) and writes `guicang.tsv` and, with `--write [--skip FILE]`, the section "No Guicang (歸藏)" / "In the Guicang (歸藏)" of the context pages `HexNN+`.
 - `texts/道德經/`: the received 老子 (道德經), chapters 01-81, from the Wikisource page 道德經 (王弼本) (the 王弼 edition, without his notes; the page marks its quality as 75%: not checked against a printed edition). Written by `tools/laozi.py fetch` (2026-12-13), which also writes `excavated/老子帛書/`.
 - `excavated/`: transcriptions of excavated manuscripts from zh.wikisource (郭店, 清華, 戰國縱橫家書…), to search for Zhouyi quotations; see its README.
 - `oldcomm/`: `zh.py`, which checks and inserts the commentators' own words in the "Comentários antigos" sections of the context pages (`content/yijing/context`, the source since 2026-12-12; the old drafts and their `apply.py` are in `tools/old/oldcomm`); `tools/oldcomm.py NN` prints the 集解, 王弼/孔穎達 and 釋文 for each line, to write them.
@@ -49,14 +58,15 @@ the site content: the pages cite the source pages in `content/sources`.
   `glossary.tsv`, `pages.tsv`, `doubts.txt`) and `insert.py`, which writes them into the hexagram files.
   The page crops of the book (`crops/`, `mont/`, `tags/`) stay in `srcmat/variants/`.
 - `dunhuang/`: our readings of the Dunhuang manuscripts (`p*.tsv`) and `notes.py` (the `source_notes`).
-- `fuyang/`: our reading of 韓自強's 釋文 (`hzq.txt`), notes, and the build/apply scripts for `fu`.
+- `fuyang/`: our reading of 韓自強's 釋文 (`hzq.txt`), notes, and the build/apply scripts for `fu`; `divinations.tsv`, the divination texts (卜辭) after each line, with the counts and topics at its top (data for us, not shown on the site).
 - `xiping/`: our transcriptions of the Xiping stones (from 馬衡's 集存, Luo, the Shanghai Museum photo) and `align.py`.
 - `quotes/`: the search for quotations of the Yi in `texts/` (scripts and their tsv output).
 - `chardata/`: what the old-form blocks (@FORMS@) of the character pages show, for the generator: `forms.json` (written by `tools/chardata.py` from our caches of the sites) and `forms.yaml` (which forms each page shows). The templates of research/charmanual became the content pages on 2026-12-12 (charpage.py and the rest in `tools/old`).
 - `symbols/`: `pages.py` (our summaries; writes `content/symbols`), `china.py`, `list.tsv`, and two search
   helpers (`kw.py`, `allan.py`) that read the plain texts of the books in `srcmat/symbols/`.
 - `mawangdui/commentaries.tsv`: every passage of the Mawangdui silk commentaries (二三子問, 繫辭, 衷, 要, 繆和,
-  昭力) that quotes a line or a judgment: commentary, column, hexagram/line, the passage as printed in Jicheng III, PDF page.
+  昭力) that quotes or discusses a line, a judgment or a hexagram: commentary, column, hexagram/line, the passage as printed in
+  Jicheng III, PDF page; coverage in `mawangdui/README.md`.
 - `tsinghua/`: scripts and our texts (`data.py`) for the -tsi usage pages (and some Mawangdui photo-matching scripts).
 - `ids/`: the CJKVI IDS database (`ids.txt`, unchanged; GPL v2 or later, as its source CHISE IDS: this folder alone; see its `README.md`). The generator reads it for the @COMPONENTS@ lines of the component pages; `tools/audit_content.py` too.
 - `images/`: public-domain or freely licensed images, each folder with its `SOURCES.txt`:

@@ -15,6 +15,13 @@ name:
     sh: …
     xp: 既濟
     mw-zh: "既齎"
+    hh: "氣濟"
+  source_notes:
+    hh: "下經 33"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 濟者，已也, \"濟 é terminar\". Li Ling lê o nome como 既濟."
+      en: "The slip's gloss: 濟者，已也, \"濟 is to finish\". Li Ling reads the name as 既濟."
   translations:
     pt-br:
       - phrases:

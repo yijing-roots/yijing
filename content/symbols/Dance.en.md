@@ -3,13 +3,6 @@ title: Dance
 ---
 In the drawings: 无 (in 無, the person dancing while holding something).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry dance): the image of becoming and of the passing of time (the dance of Shiva); every dance is a pantomime of metamorphosis, which seeks to transform the dancer into a god; that is why it is one of the oldest forms of magic.
-* [[Chevalier Gheerbrant]] (p. 271): dance is celebration and language beyond words.
-* [[Chetwynd]] (PDF p.130): the threads of energy that bring order to chaos; the round dance around the axis of the world.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 
