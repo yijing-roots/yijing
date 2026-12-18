@@ -74,7 +74,8 @@ f'Shijing (無羊): o pastor sonha com peixes, e o adivinho interpreta: "衆維�
        f'{R} (p. 331, [[Hex38]]): o 牛 do "boi puxado" (其牛掣) pode ser a mansão lunar 牛 (牽牛, "o homem que puxa o boi").',
        f'{E} (PDF p.279): o boi puxa o arado e simboliza a primavera, quando começava a lavra ritual.'],
 'Wheat': [f'{R} (p. 328): o Shijing (碩鼠: "碩鼠碩鼠，無食我黍", "rato grande, rato grande, não coma o nosso milhete") e o rato do [[Hex35]].',
-          f'{E} (PDF p.397): o trigo corresponde à madeira, à primavera, ao verde e ao carneiro (teoria das correspondências, mais tardia).'],
+          f'{E} (PDF p.397): o trigo corresponde à madeira, à primavera, ao verde e ao carneiro (teoria das correspondências, mais tardia).',
+          'O próprio 說文 diz que o 來 é o trigo "que veio do céu", dado aos Zhou como bom augúrio (veja 來).'],
 'Eye': [f'{K} (p. 74): o 山海經 descreve 燭陰, o deus do monte 鍾: quando abre os olhos é dia, quando os fecha é noite.',
         f'{R} (p. 186): no 左傳 (成公 16), um adivinho tira o [[Hex24]] e prevê que o rei inimigo será ferido no olho; o rei de 楚 foi atingido por uma flecha no olho em 鄢陵.'],
 'Heart': [
@@ -152,7 +153,9 @@ f'{R} (p. 346): a dança 萬, com flautas e plumas de faisão (Shijing, 簡兮: 
 'Plough': [
 f'{WY} (p. 70): a pegada de 姜嫄 seria uma dança que imita a lavra (象耕), feita no altar do sacrifício ao céu (veja [[Foot]]).',
 f'{R} (p. 421): o 繫辭 diz que 神農 talhou a madeira para fazer o arado e ensinou a lavra, a partir do [[Hex42]].',
-           f'{K} (p. 65): nos ossos oraculares, o caractere 物 (o animal de pelo mesclado, para o sacrifício) às vezes se confunde com 犁, "arado" (李孝定).'],
+           f'{K} (p. 65): nos ossos oraculares, o caractere 物 (o animal de pelo mesclado, para o sacrifício) às vezes se confunde com 犁, "arado" (李孝定).',
+           'O 籍, o campo que o rei lavra no rito da primavera, aparece já no 國語 (周語上): "宣王即位，不籍千畝", e 虢文公 censura o rei por isso (conferido no texto baixado).'],
+'Shell': ['O cauri (貝) foi dinheiro e presente de prestígio nas dinastias Shang e Zhou; por isso 貝 aparece nos caracteres de riqueza (資, 財, 貨).'],
 'Vase': [
 f'{WY} (《伏羲考》, pp. 48-52): nos mitos do dilúvio dos povos do sul (Miao, Yao e outros), um irmão e uma irmã se salvam numa cabaça e depois geram a humanidade; a cabaça é o centro do mito, e os homens saem dela. Para ele, 伏羲 e 女媧 seriam a própria cabaça: o nome 包犧 seria 匏瓠, "cabaça", e 女媧 teria feito o 笙, o órgão de boca feito de cabaça.',
 

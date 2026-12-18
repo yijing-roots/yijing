@@ -3,12 +3,6 @@ title: Semente e broto
 ---
 Nos desenhos: 屯 (para o [[Shuowen Jiezi]], o broto que fura a terra); 不 (para alguns, as raízes sob o chão).
 
-## Nos dicionários de símbolos
-Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do inconsciente coletivo). São interpretações, resumidas por nós.
-
-* [[Cirlot]] (verbete seed): as forças latentes, ainda não manifestas, as possibilidades escondidas que justificam a esperança; o centro místico de onde sai cada ramo da árvore do mundo.
-* [[Chevalier Gheerbrant]] (p. 841): a semente que morre e brota: a alternância da vida e da morte, do escondido e do manifesto; os mistérios de Elêusis.
-
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 

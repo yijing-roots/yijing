@@ -7,6 +7,7 @@ seq:
   utf: ䷘
   fuxi: 39
   mw: 7
+  gc: 32
 name:
   sources:
     re: 无妄
@@ -19,6 +20,13 @@ name:
     sh: 亡忘
     mw-zh: "无孟"
     yin: "毋望（史記〈春申君列傳〉）"
+    hh: "無亡"
+  source_notes:
+    hh: "上經 25"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 無亡者，非其事而至者, \"無亡 é o que chega sem ser coisa sua\". Li Ling lê o nome como 無妄."
+      en: "The slip's gloss: 無亡者，非其事而至者, \"無亡 is what arrives without being one's affair\". Li Ling reads the name as 無妄."
 
 zhouyi: # judgement
   sources:

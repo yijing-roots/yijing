@@ -3,17 +3,6 @@ title: Flag
 ---
 In the drawings: 旅 (the pole with the flag 㫃, with the people below).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry flag): the flag comes from totemic emblems. What matters is not the figure, but that it is always at the top of a pole: raising the figure above the common level is exalting it.
-* [[Chevalier Gheerbrant]] (p. 65): all organised societies have their standards, always in a high place; they are the sign of authority and the rallying point. In Taoism, flags call the spirits and the elements and protect.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant: in ancient China, standards were not only emblems of groups or chiefs, but held their spirit; in the secret societies, flags took the place of the ancestors.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 
@@ -24,4 +13,4 @@ From the books on ancient China (the quotations of the Shijing, the Shangshu and
 
 ## With the drawings
 
-* 旅: the people gathered under the standard of the clan. If the standard carried the spirit of the clan (Chevalier & Gheerbrant), the 旅 is the journey made under that protection. (our interpretation)
+* 旅: the people gathered under the standard of the clan; the 旅 would be the journey made under the protection of the standard. (our interpretation)

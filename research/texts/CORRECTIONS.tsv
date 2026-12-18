@@ -2310,3 +2310,28 @@ file	line	was	now	reason
 周易正義/04遯.txt	50	辱而危厲也。系於所在，「畜臣妾」	辱而危厲也。係於所在，「畜臣妾」	conversion 係 > 系: Hex33L3
 周易正義/04遯.txt	58	，故能舍之，小人系戀，是以「否」	，故能舍之，小人係戀，是以「否」	conversion 係 > 系: Hex33L4
 說文解字/14.txt	993	尢：異也。从乙又聲。	尤：異也。从乙又聲。	slip: this is the entry of 尤 (異也, 从乙又聲); the real 尢 entry is 尣 (10.txt:1005)
+史記/卷048.txt	2	笑而應曰：「若為佣耕，何富貴也？	笑而應曰：「若為庸耕，何富貴也？	wsget conv fix
+史記/卷048.txt	4	固以怪之矣。又间令吳廣之次所旁	固以怪之矣。又閒令吳廣之次所旁	wsget conv fix: the page has -{zh-hans:间; zh-hant:彊;}-; 彊 looks like a slip of the page, 閒令 "secretly ordered" (as 史記 卷039 閒令; 漢書 卷031 間令)
+史記/卷048.txt	6	，失期當斬。藉第令毋斬，而戍死	，失期當斬。藉弟令毋斬，而戍死	wsget conv fix
+史記/卷048.txt	6	車六七百乘，騎千余，卒數萬人。攻	車六七百乘，騎千餘，卒數萬人。攻	wsget conv fix
+史記/卷048.txt	12	敗之，復走次澠池十余日。章邯擊，大	敗之，復走次澠池十餘日。章邯擊，大	wsget conv fix
+史記/卷048.txt	46	割地而賂秦。秦有余力而制其獘，追	割地而賂秦。秦有餘力而制其獘，追	wsget conv fix
+史記/卷048.txt	48	及至始皇，奮六世之余烈，振長策而御	及至始皇，奮六世之餘烈，振長策而御	wsget conv fix
+史記/卷048.txt	50	也。⏎⏎始皇既沒，余威振於殊俗。然	也。⏎⏎始皇既沒，餘威振於殊俗。然	wsget conv fix
+史記/卷048.txt	52	州而朝同列，百有余年矣。然後以六	州而朝同列，百有餘年矣。然後以六	wsget conv fix
+詩經/關雎.txt	10	地，則無以奉神靈之统而理萬物之宜	地，則無以奉神靈之統而理萬物之宜	wsget conv fix
+詩經/關雎.txt	10	能致其貞淑，不贰其操，情欲之感無	能致其貞淑，不貳其操，情欲之感無	wsget conv fix
+詩經/關雎.txt	10	，晏私之意不形乎動静，夫然後可以	，晏私之意不形乎動靜，夫然後可以	wsget conv fix
+詩經/關雎.txt	12	，以聲相求，隐蔽於無人之處，故人君	，以聲相求，隱蔽於無人之處，故人君	wsget conv fix
+詩經/關雎.txt	12	，故人君退朝入於私宫，后妃御見有	，故人君退朝入於私宮，后妃御見有	wsget conv fix
+詩經/關雎.txt	12	安志明。今時大人内傾於色，賢人見	安志明。今時大人內傾於色，賢人見	wsget conv fix
+詩經/關雎.txt	12	賢人見其萌，故咏《關雎》，説淑女、正	賢人見其萌，故詠《關雎》，説淑女、正	wsget conv fix
+詩經/關雎.txt	44	樣子」。窈，粤音讀若「妖」。	樣子」。窈，粵音讀若「妖」。	wsget conv fix (the modern notes of the page)
+詩經/關雎.txt	47	在水底。荇，粤音讀若「杏」。	在水底。荇，粵音讀若「杏」。	wsget conv fix (the modern notes of the page)
+詩經/關雎.txt	50	寐：睡不着。粤音讀若「悟未」	寐：睡不着。粵音讀若「悟未」	wsget conv fix (the modern notes of the page)
+漢書/卷056.txt	67	良方正之士，論誼；zh-hans:议；zh-hant:議考問，將欲興仁誼	良方正之士，論誼考問，將欲興仁誼	wsget conv fix: -{zh:誼；zh-hans:议；zh-hant:議}- (full-width ； in the markup) was kept raw; the edition's zh form 誼
+漢書/卷056.txt	67	，道師之言，厪；zh-hans:仅；zh-hant:僅能勿失耳。若	，道師之言，厪能勿失耳。若	wsget conv fix: -{zh:厪；zh-hans:仅；zh-hant:僅}- was kept raw; the edition's zh form 厪 (師古曰：厪與僅同)
+孟子/公孫丑下.txt	1	公孫丑⏎⏎⏎1⏎孟子	⏎⏎1⏎孟子	wsget conv fix: a hidden title rule -{H|…}- was written as the first line
+毛詩正義/序.txt	7	魯僖，四百年zh:閒;zh-hant:閒;zh-hans:间，六詩備矣。	魯僖，四百年閒，六詩備矣。	wsget conv fix: -{zh:閒;zh-hant:閒;zh-hans:间}- left raw by an earlier download (before wsget read the markup)
+毛詩正義/序.txt	7	齊、魏兩河之zh:閒;zh-hant:閒;zh-hans:间，兹風不墜。	齊、魏兩河之閒，兹風不墜。	wsget conv fix: -{zh:閒;zh-hant:閒;zh-hans:间}- left raw by an earlier download (before wsget read the markup)
+周易正義/01乾.txt	5	　第一卦⏎⏎zh:乾;zh-hans:乾;zh-hant:乾 alt=䷀⏎⏎乾下乾上	　第一卦⏎⏎乾⏎⏎乾下乾上	wsget conv fix: the heading -{A|zh:乾;…}- and the hexagram image's alt text, left raw by an earlier download
