@@ -32,6 +32,7 @@ name:
     # Ma Guohan Gui Cang
     ma: 蒙
     # not contained here: wj for Wangjiatai Gui Cang, sg for our suggested version
+    # also: hh for the Haihun 易占 (59 BCE; names only: the 上經/下經 number in source_notes, the gloss in source_tips; research/haihun)
   translations:
     pt-br:
       -
@@ -112,6 +113,8 @@ zhouyi:
 
 When the source has a page (`HexSource::page()`) and a heading of that page contains the note, the note links to that section (e.g. [[Dunhuang]] "Pelliot chinois 2530 (P.2530)"). Every `dh` value has one (which Dunhuang manuscript), written by `research/dunhuang/notes.py` from the `p*.tsv` lists (it only inserts the two lines; lines from Hex61L3 on are marked P.3872 B, as the 校釋 cites them). The same field can carry fragment numbers for `xp` or strip numbers for `sh`.
 
+Source tips (2026-12-15, Cauê asked): `source_tips:`, next to `source_notes:` and in the same format (a plain string, or per language), is a longer note (markdown) shown behind a ※ after the source's alias, on hover or tap (the `.has-tip` tooltip). Use it when a note does not fit the narrow column, e.g. Hex23 `fu` (strip 112: the added divination phrase, not the Zhouyi).
+
 Variants (`variants:`, a list; written by `research/variants/insert.py` from `research/variants/variants.tsv`): each item has `s` (the source key), optional `e` (the edition or text inside the source, as the 校釋 writes it), `et` (what `e` means, the tooltip of `e`), `d` (the date, for `yin`), then `r` (the received text), `v` (what the source has), `p` (where it was found: "[[Wang Huaping 2020]] p.N", markdown, behind the ※ of the hexagram page and in the @ZHOUYI@ blocks of the character pages) and `p_en` (2026-12-12, optional): `p` in English, for the items whose `p` has Portuguese words (a note in parentheses); the English pages use `p_en` and fall back to `p`. Write it with the same source links and page numbers, and keep the Chinese as it is. In `variants.tsv` it is the optional 7th column (without the " · [[page]]" that insert.py adds from `pages.tsv`), so a rerun of insert.py keeps it. `et` and `d` are still Portuguese only (they show in Portuguese on the English pages).
 
 ```yaml
@@ -140,6 +143,8 @@ Translations (`translations:` under `name`, `zhouyi`, … ; one list per languag
             alt: [Não é o ego que busca a cegueira]
             note: 匪 pode ser lido 非.
 ```
+
+Our suggested text (`sg`, 2026-12-16, Cauê asked, Hex55L2): when we read a passage with words chosen from the manuscripts, `sources.sg` holds the text we read (the received text with those words replaced, the same punctuation), and the page shows it open in place of the received text (`hex::received`); `re` stays with the other sources in "Manuscritos". `source_tips.sg` says, per language, what was chosen and why (behind the ※ of the `sg` alias). The translation then follows `sg` (its `o` are the `sg` phrases). Put a ※ (a phrase `note`) only where a reader needs it, e.g. where an image comes from; glosses and other readings on every phrase make the page heavy (Cauê).
 
 ## Notes for future sessions
 Things learned while working that are not obvious from the files:

@@ -3,12 +3,6 @@ title: Ossos e esqueleto
 ---
 Nos desenhos: 死 (a pessoa diante dos ossos descarnados 歺).
 
-## Nos dicionários de símbolos
-Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do inconsciente coletivo). São interpretações, resumidas por nós.
-
-* [[Cirlot]] (verbete skeleton): a personificação da morte; na alquimia, o negro, a putrefação, a separação dos elementos.
-* [[Chevalier Gheerbrant]] (p. 887): não é a morte como fim, mas uma morte dinâmica, que anuncia e abre uma vida nova. O esqueleto sabe os segredos do além; nos sonhos, anuncia um acontecimento que vai transformar a vida.
-
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 

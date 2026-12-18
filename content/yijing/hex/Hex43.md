@@ -16,6 +16,13 @@ name:
     wj: 罽
     sh: …
     xp: 夬
+    hh: "決"
+  source_notes:
+    hh: "下經 13"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 決者，決之也, \"決 é rompê-lo (abrir, decidir)\". Li Ling lê o nome como 夬."
+      en: "The slip's gloss: 決者，決之也, \"決 is to break it open (to decide)\". Li Ling reads the name as 夬."
 
 zhouyi: # judgement
   sources:

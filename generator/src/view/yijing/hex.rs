@@ -94,6 +94,10 @@ fn source_rows(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLan
             (source_cite_in(ctx, source, work))
             // a note in the reader's language, or the one there is
             @if let Some(note) = msl.source_notes.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) { (source_note(ctx, source, note, work)) }
+            // a longer note, behind a ※ (shown on hover / tap)
+            @if let Some(tip) = msl.source_tips.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) {
+              " " span.ref-mark.has-tip tabindex="0" aria-label=(ctx.t.tr_details) { "※" span.tip-body { (mkdwn_inline(ctx, db, docs, tip, &format!("{}.source_tips", path))) } }
+            }
           }
           dd lang="zh-Hant" translate="no" { (marks(mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path)))) }
         }
@@ -102,10 +106,13 @@ fn source_rows(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLan
   })
 }
 
-/** the received text of a passage (open on the page) */
+/** the text of a passage open on the page: our suggested text (`sg`, the text we read, chosen from the sources) when
+ * there is one, else the received text (Cauê, 2026-12-16, Hex55L2); the received text then stays with the others in
+ * the folded group */
 fn received(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Option<Markup>
 {
-  source_rows(ctx, db, docs, msl, path, work, |s| s == HexSource::Received)
+  let open = if msl.sources.to_vec().iter().any(|(s, _)| *s == HexSource::Suggested) { HexSource::Suggested } else { HexSource::Received };
+  source_rows(ctx, db, docs, msl, path, work, |s| s == open)
 }
 
 /** the sources of a passage side by side, the received text first, to compare: the manuscripts, the stone
@@ -133,12 +140,13 @@ fn translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLa
   }
 }
 
-/** a folded group: its name behind a small arrow, opened with a click (no script: `<details>`) */
-pub fn fold(label: &str, inner: Markup) -> Markup
+/** a folded group: its name behind a small arrow, opened with a click (no script: `<details>`); `key` names the
+ * kind of fold, and the script keeps it open on the next pages when the reader left it open (Cauê, 2026-12-15) */
+pub fn fold(key: &str, label: &str, inner: Markup) -> Markup
 {
   html!
   {
-    details.fold {
+    details.fold data-fold=(key) {
       summary { (label) }
       div.fold-body { (inner) }
     }
@@ -156,7 +164,7 @@ pub fn sources_and_translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl
   {
     @if let Some(o) = open { (o) }
     (tr)
-    @if let Some(m) = other { (fold(ctx.t.fold_manuscripts, m)) }
+    @if let Some(m) = other { (fold("manuscripts", ctx.t.fold_manuscripts, m)) }
   }
 }
 
@@ -294,7 +302,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
     // (Cauê, 2026-12-15: no reason to keep them apart)
     @if page.seq.is_some() || name_ms.is_some() || text_ms.is_some() || vars.is_some()
     {
-      (fold(ctx.t.fold_manuscripts, html! {
+      (fold("manuscripts", ctx.t.fold_manuscripts, html! {
         @if let Some(seq) = &page.seq
         {
           dl.seq {
@@ -303,6 +311,11 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
             dd { (format!("#{}",seq.fuxi)) }
             dt { cite data-tooltip=(ctx.t.seq_mw) { "mw" } }
             dd { (format!("#{}",seq.mawangdui)) }
+            @if let Some(gc) = seq.gc
+            {
+              dt { cite data-tooltip=(ctx.t.seq_gc) { "gc" } }
+              dd { (format!("#{}",gc)) }
+            }
           }
         }
         // on a hexagram page, the name and the judgement apart

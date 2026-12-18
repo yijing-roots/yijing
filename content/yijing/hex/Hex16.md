@@ -7,6 +7,7 @@ seq:
   utf: ䷏
   fuxi: 4
   mw: 27
+  gc: 51
 name:
   sources:
     re: 豫
@@ -19,6 +20,13 @@ name:
       [[⿸余彡-sh]]
     mw-xc: "余"
     mw-zh: "余"
+    hh: "伃"
+  source_notes:
+    hh: "上經 16"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 伃者，喜也, \"伃 é a alegria\". Li Ling lê o nome como 豫. Na nossa imagem do livro, o nome pode ser 伃 ou 仔 (子 e 予 não se distinguem); escolhemos 伃, que tem o som de 豫."
+      en: "The slip's gloss: 伃者，喜也, \"伃 is joy\". Li Ling reads the name as 豫. On our image of the book the name may be 伃 or 仔 (子 and 予 cannot be told apart); we chose 伃, which has the sound of 豫."
 
 zhouyi: # judgement
   sources:

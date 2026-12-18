@@ -7,6 +7,7 @@ seq:
   utf: ䷸
   fuxi: 27
   mw: 57
+  gc: 46
 name:
   sources:
     re: 巽
@@ -15,6 +16,13 @@ name:
     sh: …
     tsi-sf: "[[巺-tsi]]"
     sw: "顨"
+    hh: "巽"
+  source_notes:
+    hh: "下經 27"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 巽者，孫也; Li Ling lê 遜, \"ceder, ser humilde\". Esta tira tem foto no livro."
+      en: "The slip's gloss: 巽者，孫也; Li Ling reads 遜, \"to yield, to be humble\". This slip has a photo in the book."
 
 zhouyi: # judgement
   sources:

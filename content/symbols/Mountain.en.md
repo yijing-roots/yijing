@@ -3,17 +3,6 @@ title: Mountain
 ---
 In the drawings: 師 (the small mound of earth 𠂤, where the troops camp).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry mountain): height, verticality, mass: the elevation of the spirit; the axis of the world, which links heaven and earth.
-* [[Chevalier Gheerbrant]] (p. 679 and p. 505): the mountain is where heaven and earth meet, where the gods live; the centre of the world and the axis. The hill is the first place to rise out of chaos (in Egypt), on a human scale.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant: the Chinese emperors sacrificed on the tops of mountains (the 封禪 on 泰山), the 崑崙 is the axis mountain of China, and the Taoist immortals rose to heaven from the mountains. [[Cirlot]]: the mountain is the fourth of the twelve Chinese imperial emblems.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 
