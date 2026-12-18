@@ -21,6 +21,13 @@ So, when a line seems to favour war, violence or harm, we do not stop at that re
 ## A working translation, tested in use
 Also 2026-12-15: 貞 = "cozinhar" is our working translation. We fit it as we translate the lines, and reconsider it when a line brings a problem that cannot be solved (Cauê: "definimos cozinhar, e tentemos encaixar conforme formos traduzindo essas linhas").
 
+## Open concepts, and refactoring (2026-12-17)
+Cauê, after Hex45 (萃 read as "todos juntos", not "o povo"): "O que fazemos aqui não é fácil de fazer, deixar tudo como incógnita. [...] o que fazemos aqui não é diferente do que um reverse engineer, ou tentar criar um código para executar algo complexo - é preciso deixar os conceitos abertos e ir fazendo escolhas conforme o caminho. Talvez uma escolha não seja boa, e teremos que refatorar. Mas isso faz parte."
+
+* **Names are provisional**, like a function's name in reverse engineering: given from what the word does in the text, changed when a use appears that does not fit. A name given too early hides what the word is doing. "(a interpretar)" is an honest TODO, visible to the reader.
+* **Refactoring is part of the work**: a reading that explains more with less replaces one that worked (Hex45: "o povo" → "o todo que se reúne"). The first version was the way to the second.
+* **The majority is a fact, not the verdict** (Cauê, the same day): "se houver um caso que lê de outra forma, é possível que seja. O que determina se é ou não é o quanto isso explica a realidade." Give the count of uses (悔亡 23, 无悔 7), then weigh the exception that reads otherwise by what it explains; never close a reading because most uses go the other way ("probably only sound", "the usual sense").
+
 ## How we work together, learned on Hex55L2 (2026-12-15)
 Cauê: "isso é um puzzle, tipo sudoku… um sudoku que tem mais graus de incerteza. O nosso trabalho é devagarinho, baseado no que essa visão explica, e no que contradiz." He asked 元 to keep what we learned (the conversation: research/conversas/2026-12-15 Hex55L2.md, PR #23).
 

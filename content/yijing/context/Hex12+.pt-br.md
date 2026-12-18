@@ -21,3 +21,6 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 否〈備鄙反卦内同閉也塞也乾宫三世卦〉 — 否 é 閉, 塞, "fechado, tapado".
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 陰消乾，又反泰也。謂三。比坤滅乾，以臣弒其君子弒其父，故曰「匪人」。……則是天地不交而萬物不通 — o yin consome o 乾: é o súdito que mata o soberano, o filho que mata o pai: por isso 匪人; céu e terra não se unem, e as coisas não passam.
+
+---
+A conversa de 2026-12-17 (as primeiras notas, antes da tradução): [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-17%20Hex12.md).

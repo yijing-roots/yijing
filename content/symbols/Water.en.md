@@ -3,13 +3,6 @@ title: Water
 ---
 In the drawings: 攸 (for the [[Shuowen Jiezi]], the flowing water (for 劉釗, only decoration)).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry water): water is the origin of life (the Chinese make it the dwelling of the dragon). Modern psychology reads it as the unconscious, the dynamic and feminine side of the personality.
-* [[Chevalier Gheerbrant]] (p. 1081): source of life, means of purification and centre of regeneration. Plunging in and coming out without dissolving is dying symbolically and being reborn.
-* [[Chetwynd]] (PDF p.440): without water there is no life: water is the symbol of life, the realm of the possible; in the psyche, the feminine unconscious that moistens and gives life to the dry ego.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

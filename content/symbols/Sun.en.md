@@ -3,18 +3,6 @@ title: Sun
 ---
 In the drawings: 婚 (in 昏, the sun going down below the person: dusk); 邅 (in 亶, 旦, the sun over the horizon: dawn); 西 (the west, where the sun sets).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry sun, dawn and twilight): the sun sees everything and knows everything: it is the eye of the sky god among many peoples. Dawn is every beginning and awakening. Twilight is the line that joins and separates opposites; evening is linked to the west, the place of death.
-* [[Chevalier Gheerbrant]] (p. 945, 275 and 1047): the sun gives life and burns. Dawn is promise and hope. Twilight is linked to the west, where the sun goes to die: the end of a cycle and the preparation of another; the great deeds that change the world happen on a journey to the west.
-* [[Chetwynd]] (PDF p.405): the conscious, masculine self: the force that brings light, form and order to chaos, that separates and distinguishes.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant: the Chinese believed that the excessive heat of the sun had to be destroyed with arrows (the legend of 羿).
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 
@@ -26,4 +14,4 @@ From the books on ancient China (the quotations of the Shijing, the Shangshu and
 
 ## With the drawings
 
-* 婚: by the rite, the bride was received at dusk (昏), and woman is yin (the [[Shuowen Jiezi]]). Twilight as the passage from one state to another (Cirlot, Chevalier & Gheerbrant) fits marriage (our interpretation).
+* 婚: by the rite, the bride was received at dusk (昏), and woman is yin (the [[Shuowen Jiezi]]). Twilight, the passage from one state to another, fits marriage (our interpretation).

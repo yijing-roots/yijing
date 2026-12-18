@@ -30,9 +30,9 @@ A tabela `research/guicang/guicang.tsv` (no repositório do projeto) tem, para c
 * **Forma de cada entrada:** a figura do hexagrama, o nome, 曰, e então ou uma frase direta (繇辭), ou um precedente: 「昔者[alguém]卜[algo]而支占[adivinho]」, "outrora fulano consultou sobre tal coisa, e o adivinho tal fez o 支占". Entre as figuras dos precedentes estão 黃帝, 蚩尤, 羿, 恒我 (= 嫦娥), 殷王, 穆天子 e um 平公 (de 宋 ou de 晉, da Primavera e Outono): por isso o texto não pode ser muito antigo.
 * **支占** = o 枚占 / 枚卜 do [[Zuozhuan]] (哀公十七年): adivinhar sem dizer a pergunta.
 * **Os nomes dos hexagramas:** muitos coincidem com os de Mawangdui (于豪亮 já o notara). Ele separa as diferenças em cinco tipos:
-    * nomes diferentes de verdade: 夜 = 蠱; 陵 = 謙; 勞 = 坎 (do 「勞乎坎」 do [[Shuogua]]); 散 = 家人; 鼒 = 鼎;
-    * formas antigas: 㚇 por 坤 (como no [[Hanjian]]); 明巳 = 明夷; 遂 = 遯;
-    * empréstimos pelo som: 溽 = 需, 仆 = 剝, 毋亡 = 無妄, 員 = 損, 稱 = 升, 狠 = 艮, 奐 = 渙, 罽 = 夬;
+    * nomes diferentes de verdade: 陵 = 謙; 勞 = 坎 (do 「勞乎坎」 do [[Shuogua]]); 散 = 家人; e, caso à parte, 鼒 = 鼎 (um 鼎 pequeno, segundo o comentário de Mao ao poema 絲衣 do [[Shijing]]) (pp.290-291). Aqui ele lembra também que alguns nomes eram mal identificados: 夜 não é 姤, como se pensava, mas 蠱;
+    * formas antigas: 㚇 por 坤 (como no [[Hanjian]]); 明𡰥 = 明夷 (𡰥 é a forma antiga de 夷; na coleção de 馬國翰); 𨔵 = 遯;
+    * empréstimos pelo som: na coleção de 馬國翰, 溽 = 需, 僕 = 剝, 毋亡 = 無妄, 員 = 損, 稱 = 升, 狠 = 艮, 奐 = 渙; nas tiras, 夜 = 蠱 e 罽 = 夬 (p.291-292);
     * caracteres a mais: 散家人, 小毒畜;
     * erros de cópia: 介 por 豫 (de 余), 瞿 por 睽, 中絕 por 中孚 (o 色 dos Reinos Combatentes parece 孚), 䒢 por 既濟.
     * Alguns nomes que pareciam de hexagramas (熒惑 etc.) são nomes de adivinhos.

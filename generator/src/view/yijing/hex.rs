@@ -311,6 +311,11 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
             dd { (format!("#{}",seq.fuxi)) }
             dt { cite data-tooltip=(ctx.t.seq_mw) { "mw" } }
             dd { (format!("#{}",seq.mawangdui)) }
+            @if let Some(gc) = seq.gc
+            {
+              dt { cite data-tooltip=(ctx.t.seq_gc) { "gc" } }
+              dd { (format!("#{}",gc)) }
+            }
           }
         }
         // on a hexagram page, the name and the judgement apart

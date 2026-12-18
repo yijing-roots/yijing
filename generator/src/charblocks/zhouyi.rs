@@ -10,7 +10,7 @@ use super::phrases::Phrases;
 use crate::model::Language;
 
 /** the sources of a hexagram name that are transcribed in full (the others are variants) */
-const MAIN: &[&str] = &["re", "si", "sg", "mw", "sh", "tsi", "wj", "fu", "xp", "dh", "ma"];
+const MAIN: &[&str] = &["re", "si", "sg", "mw", "sh", "tsi", "wj", "fu", "hh", "xp", "dh", "ma"];
 /** the source pages of the variants, by key (a key not listed is its own page name) */
 const VPAGE: &[(&str, &str)] = &[("tsi-sf", "Tsinghua Shifa"), ("sw", "Shuowen Jiezi"), ("jd", "Jingdian Shiwen"), ("jj", "Zhouyi Jijie"),
   ("ts", "Tang Stone Classics"), ("sn", "Nan Song Chukeben"), ("jk", "Ruan Yuan Jiaokanji")];

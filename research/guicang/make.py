@@ -62,7 +62,8 @@ h(3, '屯', '肫', [('□肫曰昔者效龙卜为上天而支…', '323', '175')
 h(4, '蒙', '', [('[蒙]曰昔者□□卜□…', '', '175')],
   wjnote=('o nome se perdeu; Shaughnessy o restitui pela figura do hexagrama', 'the name is lost; Shaughnessy restores it from the hexagram figure'),
   ma='蒙')
-h(5, '需', '', ma='溽')
+h(5, '需', '', ma='溽',
+  notes='No Wangjiatai name published: none in Shaughnessy (text, Tables 4.1 and 5.1), in the Wikisource transcription or in Li Xueqin 2006 (checked 2026-12-17). Li Xueqin 2006 p.291 lists 溽 = 需 among the sound loans, but "in the transmitted collection" (辑本所见), not on the slips (checked on the page image, 2026-12-17).')
 h(6, '訟', '讼', [('讼曰昔者□□卜讼启□□□…', '', '175')], ma='訟')
 h(7, '師', '师', [('师曰昔者穆天子卜出师而支占□□□/(439)/龙降于天而□//远飞而中天苍/', '439', '175')], ma='師',
   tr=[('昔穆王天子筮出于西征不吉曰龍降于天而道里修遠飛而中天蒼蒼其羽', 'TY', '85'),
@@ -116,11 +117,11 @@ h(22, '賁', '', [('[贲]曰昔…', '', '183')],
   doubts=[('岑𩃟 é 賁 para 黃宗炎 (e na Tabela 4.1 de Shaughnessy, p.168), mas 既濟 para 朱彝尊 (e na Tabela 5.1, p.173).',
            '岑𩃟 is 賁 for 黃宗炎 (and in Shaughnessy\'s Table 4.1, p.168), but 既濟 for 朱彝尊 (and in Table 5.1, p.173).')])
 h(23, '剝', '', ma='僕', tr=[('剝良人得其玉小人得其粟', 'TY', '840')],
-  notes='Also 秘府略 (Japan) 粟: 剝：良人得其粟。其玉亦瘕，其粟亦沙 (Wikisource 輯校).')
+  notes='No Wangjiatai name published: none in Shaughnessy (text, Tables 4.1 and 5.1), in the Wikisource transcription or in Li Xueqin 2006 (checked 2026-12-17). Li Xueqin 2006 p.291 lists 仆 (simplified 僕) = 剝 among the sound loans, but "in the transmitted collection" (辑本所见), not on the slips (checked on the page image, 2026-12-17). Also 秘府略 (Japan) 粟: 剝：良人得其粟。其玉亦瘕，其粟亦沙 (Wikisource 輯校).')
 h(24, '復', '复', [('复曰昔者陼王卜复白雉□…', '', '178')], ma='復')
 h(25, '无妄', '毋亡', [('毋亡出入汤＝室安处而⿱予土安藏毋亡…', '471', '178')], ma='毋亡',
   doubts=[('⿱予土 descreve um caractere que o Unicode não tem (o [[Wikisource]] o descreve igual).', '⿱予土 describes a character that Unicode lacks (the [[Wikisource]] describes it the same way).')])
-h(26, '大畜', '', ma='大毒畜')
+h(26, '大畜', '', ma='大毒畜', notes='No Wangjiatai name published: none in Shaughnessy (text, Tables 4.1 and 5.1), in the Wikisource transcription or in Li Xueqin 2006 (checked 2026-12-17).')
 h(27, '頤', '亦', [('亦曰昔…', '', '177')], ma='頤')
 h(28, '大過', '大过', [('大过曰昔者日月卜望□…', '', '177')], ma='大過')
 h(29, '坎', '劳', [('劳曰昔者蚩尤卜铸五兵而支占赤□…', '536', '180')], ma='犖')
@@ -141,7 +142,7 @@ h(36, '明夷', '明夷', [('明夷曰昔者夏后启卜乘飞龙以登于天而
   tr=[('明夷曰昔夏后莖乘飛龍而登于天而牧占四華陶陶曰吉', 'BWZ', '9'), ('夏后啓筮御飛龍登于天吉', 'SHJ', '海外西經, que o atribui ao 鄭母經|海外西經, which gives it to the 鄭母經')],
   doubts=[('O [[Bowuzhi]] escreve 莖 por 筮 e 牧 por 枚, e 四華陶陶 por 皋陶 (Shaughnessy p.174 e 181). A mesma viagem de 啟 está também no comentário de 郭璞 ao [[Mu Tianzi Zhuan]] (5) e no [[Taiping Yulan]] (82, atribuída ali ao [[Shiji]]).',
            'The [[Bowuzhi]] writes 莖 for 筮, 牧 for 枚, and 四華陶陶 for 皋陶 (Shaughnessy pp.174 and 181). The same journey of 啟 is also in 郭璞\'s commentary on the [[Mu Tianzi Zhuan]] (5) and in the [[Taiping Yulan]] (82, attributed there to the [[Shiji]]).')],
-  notes='李過: 垂其翼 comes from the Guicang (輯校 lists 明，垂其翼). Wikisource: 卜成乘飞龙. Our Hex36 ma is 明𡰥.')
+  notes='李過: 垂其翼 comes from the Guicang (輯校 lists 明，垂其翼). Wikisource: 卜成乘飞龙. Our Hex36 ma is 明𡰥. Wangjiatai name 明夷: unnumbered slip, Shaughnessy pp.142-143 (n.9) and p.181; the Wikisource transcription has it too. Li Xueqin 2006 p.291: 明𡰥 (𡰥 = old form of 夷) is the name in the transmitted collection, not on the slips. Added to Hex36 wj 2026-12-17.')
 h(37, '家人', '散', [('散曰昔者//□卜□散实而支占大＝…', '', '179'), ('/□曰昔者禹卜食散实而支占大明占之曰不吉散其…', '333', '179')], ma='散家人')
 h(38, '睽', '䂂', [('䂂曰昔者殷王贞卜亓□尚毋有咎…', '', '178')], ma='瞿',
   tr=[('瞿有瞿有魚瓜宵梁為酒尊于兩壺兩羭飲之二日後穌士有澤我取其魚', 'EY', '')],
@@ -149,10 +150,11 @@ h(38, '睽', '䂂', [('䂂曰昔者殷王贞卜亓□尚毋有咎…', '', '178'
   notes='Wikisource 啟筮篇 text: 瞿有瞿有䱄宵梁為酒尊于兩壺兩羭飲之三日然後穌士有澤我取其魚.')
 h(39, '蹇', '', [('[蹇]□□…', '', '179')],
   wjnote=('só a figura do hexagrama (Shaughnessy, n.19)', 'only the hexagram figure (Shaughnessy, n.19)'), ma='蹇')
-h(40, '解', '', ma='荔', notes='Our Hex40 page writes 茘.')
+h(40, '解', '', ma='荔', notes='No Wangjiatai name published: none in Shaughnessy (text, Tables 4.1 and 5.1), in the Wikisource transcription or in Li Xueqin 2006 (checked 2026-12-17). Our Hex40 page writes 茘.')
 h(41, '損', '损', [('损曰…', '', '179')], ma='員')
 h(42, '益', '', ma='諴',
-  manote=('que 諴 seja 益 é leitura de 朱彝尊 (黃宗炎: 咸), citados por 馬國翰; Shaughnessy marca a dúvida', 'that 諴 is 益 is 朱彝尊\'s reading (黃宗炎: 咸), quoted by 馬國翰; Shaughnessy marks it as doubtful'))
+  manote=('que 諴 seja 益 é leitura de 朱彝尊 (黃宗炎: 咸), citados por 馬國翰; Shaughnessy marca a dúvida', 'that 諴 is 益 is 朱彝尊\'s reading (黃宗炎: 咸), quoted by 馬國翰; Shaughnessy marks it as doubtful'),
+  notes='No Wangjiatai name published: none in Shaughnessy (text, Tables 4.1 and 5.1), in the Wikisource transcription or in Li Xueqin 2006 (checked 2026-12-17).')
 h(43, '夬', '罽', [('罽曰昔者赤乌止木之遽初鸣曰鹊后鸣曰乌有夫取妻存归亓家…', '212', '180')], ma='',
   doubts=[('Nenhum nome da lista transmitida é claramente 夬; 馬國翰 pensava em 規.', 'No name of the transmitted list is clearly 夬; 馬國翰 thought of 規.')])
 h(44, '姤', '', [('□曰昔者…', '5', '180')],
@@ -163,14 +165,14 @@ h(45, '萃', '卒', [('[卒]曰昔者□卜出云而支占□…', '', '178'), (
 h(46, '升', '升', [], wjnote=('sem texto publicado; o nome está nas Tabelas 4.1 e 5.1 de [[Unearthing the Changes]] (pp.169, 172)', 'no published text; the name is in Tables 4.1 and 5.1 of [[Unearthing the Changes]] (pp.169, 172)'), ma='稱')
 h(47, '困', '囷', [('囷曰昔者夏后启卜亓邦尚毋有吝而支占…', '208', '177')], ma='困')
 h(48, '井', '井', [('□井曰昔者夏后启贞卜…', '319', '177')], ma='井')
-h(49, '革', '', ma='革')
+h(49, '革', '', ma='革', notes='No Wangjiatai name published: none in Shaughnessy (text, Tables 4.1 and 5.1), in the Wikisource transcription or in Li Xueqin 2006 (checked 2026-12-17).')
 h(50, '鼎', '鼒', [('鼒曰昔者宋君卜封□而支占巫＝苍＝占之曰吉…', '214', '177')], ma='鼎',
   tr=[('鼎有黃耳利得鱣鯉', 'YWLJ', '99')],
   doubts=[('A tira continua com duas frases de 鼒之 e dois caracteres raros, lidos de modo diferente por Shaughnessy e pelo [[Wikisource]] (芲, 焠), e termina 初有吝后果述, com a marca de fim.',
            'The slip goes on with two phrases of 鼒之 and two rare characters, read differently by Shaughnessy and by the [[Wikisource]] (芲, 焠), and ends 初有吝后果述, with the end mark.')],
   notes='Our Hex50 page had wj: 鼑 (corrected to 鼒, 2026-12-17: Shaughnessy text and tables, the Wikisource transcription and Li Xueqin 2006 all have 鼒).')
-h(51, '震', '', ma='釐')
-h(52, '艮', '', ma='佷', manote=('狠 no 初經, segundo 李過 e 黃宗炎', '狠 in the 初經, according to 李過 and 黃宗炎'), notes='Our Hex52 page has ma: 狠.')
+h(51, '震', '', ma='釐', notes='No Wangjiatai name published: none in Shaughnessy (text, Tables 4.1 and 5.1), in the Wikisource transcription or in Li Xueqin 2006 (checked 2026-12-17).')
+h(52, '艮', '', ma='佷', manote=('狠 no 初經, segundo 李過 e 黃宗炎', '狠 in the 初經, according to 李過 and 黃宗炎'), notes='No Wangjiatai name published: none in Shaughnessy (text, Tables 4.1 and 5.1), in the Wikisource transcription or in Li Xueqin 2006 (checked 2026-12-17). Li Xueqin 2006 p.291 lists 狠 = 艮 among the sound loans, but "in the transmitted collection" (辑本所见), not on the slips (checked on the page image, 2026-12-17). Our Hex52 page has ma: 狠.')
 h(53, '漸', '渐', [('渐曰昔者殷王贞卜亓邦尚毋有咎而支占巫咸＝占之曰不吉不渐于…', '335', '181')], ma='漸',
   manote=('李過 diz que o 取女 do Zhouyi vem do Guicang', '李過 says that the 取女 of the Zhouyi comes from the Guicang'))
 h(54, '歸妹', '归妹', [('□归妹曰昔者恒我窃毋死之[药]/(307)……奔月而支占□□□…', '307, 201', '180')], ma='歸妹',
@@ -178,7 +180,7 @@ h(54, '歸妹', '归妹', [('□归妹曰昔者恒我窃毋死之[药]/(307)…�
   tr=[('羿請不死之藥于西王母姮娥竊之以奔月將往枚筮之于有黃有黃占之曰吉翩翩歸妹獨將西行逢天晦芒毋驚毋恐後且大昌恒娥遂托身于月是為蟾蠩', 'HHS', '')])
 h(55, '豐', '丰', [('丰曰昔者上帝卜处□□而支占大＝明＝占之曰不吉□臣體＝牝□雉＝…', '304', '177')], ma='豐')
 h(56, '旅', '旅', [], wjnote=('sem texto publicado; o nome está nas Tabelas 4.1 e 5.1 de [[Unearthing the Changes]] (pp.169, 172)', 'no published text; the name is in Tables 4.1 and 5.1 of [[Unearthing the Changes]] (pp.169, 172)'), ma='旅')
-h(57, '巽', '', ma='巽')
+h(57, '巽', '', ma='巽', notes='No Wangjiatai name published: none in Shaughnessy (text, Tables 4.1 and 5.1), in the Wikisource transcription or in Li Xueqin 2006 (checked 2026-12-17).')
 h(58, '兌', '兑', [('□兑曰兑＝黄衣以生金日月并出兽□…', '334', '180')], ma='兌',
   doubts=[('Shaughnessy põe aqui também a tira 5 (「□曰昔者…」), que o [[Wikisource]] dá ao 姤.', 'Shaughnessy also places slip 5 here (「□曰昔者…」), which the [[Wikisource]] gives to 姤.')])
 h(59, '渙', '涣', [('涣曰昔者高…', '328', '179')], ma='奐')
@@ -187,9 +189,11 @@ h(60, '節', '节', [('节曰昔者武王卜伐殷而支占老＝耆＝占曰吉
   doubts=[('A citação do [[Bowuzhi]] não diz o nome do hexagrama: está aqui pela tira 194.', 'The quotation of the [[Bowuzhi]] does not give the hexagram name: it is placed here because of slip 194.')])
 h(61, '中孚', '中[[unk-char-bao]]', [('中[[unk-char-bao]]曰啻□卜…', '317', '183')], ma='')
 h(62, '小過', '大过', [('大过曰昔者□小臣卜逃唐而支占中＝虺＝占之曰不吉过亓门言者□…', '523', '177')], ma='小過',
-  wjnote=('mas a tira tem a figura de 小過; para Shaughnessy (n.13), 大过 é erro de cópia', 'but the slip has the figure of 小過; for Shaughnessy (n.13), 大过 is a copying mistake'))
+  wjnote=('mas a tira tem a figura de 小過; para Shaughnessy (n.13), 大过 é erro de cópia', 'but the slip has the figure of 小過; for Shaughnessy (n.13), 大过 is a copying mistake'),
+  notes='Wikisource also has slip 523 as 大过 (no picture note). Shaughnessy Table 5.1 (p.173): 大過 (?) under 小過. Added to Hex62 wj (大過, with source note slip 523) 2026-12-17.')
 h(63, '既濟', '䖭', [('䖭曰昔者殷王贞卜亓邦尚毋有咎而支占巫咸＝占之曰不吉䖭亓席投之⿰亦谷䖭在北为牝□…', '213', '182')], ma='')
-h(64, '未濟', '', [('[未济]□□□□□支卜□□□…', '', '182')], ma='未濟')
+h(64, '未濟', '', [('[未济]□□□□□支卜□□□…', '', '182')], ma='未濟',
+  notes='The name is lost: Shaughnessy restores [未济] from the hexagram figure; the Wikisource transcription notes the 未濟 figure and gives no name. Hex64 page: no wj.')
 
 SRC['JDSW'] = ('[[Jingdian Shiwen]] (sobre o [[Zhuangzi]], 大宗師)', '[[Jingdian Shiwen]] (on the [[Zhuangzi]], 大宗師)')
 

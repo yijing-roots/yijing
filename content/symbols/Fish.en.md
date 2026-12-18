@@ -3,19 +3,6 @@ title: Fish
 ---
 In the drawings: 媾 (in 冓, two fish mouth to mouth (孫雍長)).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry fish): the fish is a psychic being, a movement that penetrates the things below, the unconscious. Because of the link between the sea and the Great Mother, some peoples held it sacred. It is also fertility.
-* [[Chevalier Gheerbrant]] (p. 383): symbol of water, where it lives; of birth and rebirth.
-* [[Chetwynd]] (PDF p.169): the most precious content of life, which can only be reached through the emotions (the sea) or through intuition (fresh water); the fish are the treasures of the waters, which symbolise the psyche and the unconscious.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant: in China, fish were a symbol of luck, and, with the cranes (longevity), of happiness. [[Cirlot]]: the fish as fertility appears among the Babylonians, the Phoenicians, the Assyrians and the Chinese.
-* 聞一多 (quoted in the [[CUHK Lexis]], on the page of 媾) showed that the fish is the image of the loving couple in the Shijing and in folk songs.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

@@ -3,17 +3,6 @@ title: Bird and nest
 ---
 In the drawings: 西 (the nest (or the bird on the nest, for the [[Shuowen Jiezi]])); 不 (for the [[Shuowen Jiezi]], the bird that rises and does not come down).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry bird): every winged being is a symbol of spiritualisation. For Jung, the bird is a beneficial animal: spirits or angels, supernatural help, thoughts and flights of fancy. In the Upanishads, two birds on the same tree: one eats the fruit, the other only watches (the individual soul and the spirit).
-* [[Chevalier Gheerbrant]] (p. 85): by their flight, birds link heaven and earth; in Greek, the word "bird" also meant omen, a message from heaven. In Taoism, the immortals take the form of birds, for their lightness.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant: in the Chinese literature of the Han period, the blue birds are fairies, immortals and messengers of heaven; Chaos (混沌) is a faceless bird, with six feet and four wings; and, for the ancient Chinese, the bird that destroys its own nest announces disorder in the empire.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

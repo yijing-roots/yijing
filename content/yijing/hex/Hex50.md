@@ -7,6 +7,7 @@ seq:
   utf: ䷱
   fuxi: 29
   mw: 56
+  gc: 22
 name:
   sources:
     re: 鼎
@@ -16,6 +17,13 @@ name:
     wj: 鼒
     ma: 鼎
     sh: …
+    hh: "鼎"
+  source_notes:
+    hh: "下經 20"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 鼎者，□也 (ilegível)."
+      en: "The slip's gloss: 鼎者，□也 (illegible)."
 
 zhouyi: # judgement
   sources:

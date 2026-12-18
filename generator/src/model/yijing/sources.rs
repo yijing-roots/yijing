@@ -28,6 +28,9 @@ pub enum HexSource
   /** Fuyang Zhou Yi Manuscript (Han Dynasty 阜阳汉简 - c. 165 BCE) */
   #[serde(alias = "fu")]
   Fuyang,
+  /** Haihun bamboo slips, 易占 (tomb closed 59 BCE): the hexagram names with a short gloss, from 李零's transcription */
+  #[serde(alias = "hh")]
+  Haihun,
   /** Xiping stone classics (熹平石經, carved 175-183 CE), our own transcription of the fragments */
   #[serde(alias = "xp")]
   Xiping,
@@ -118,6 +121,7 @@ impl HexSource
     HexSource::MwMiuhe,
     HexSource::MwZhaoli,
     HexSource::Fuyang,
+    HexSource::Haihun,
     HexSource::Shuowen,
     HexSource::Xiping,
     HexSource::Shiwen,
@@ -140,6 +144,7 @@ impl HexSource
       Self::Tsinghua => "tsi",
       Self::Wangjiatai => "wj",
       Self::Fuyang => "fu",
+      Self::Haihun => "hh",
       Self::Xiping => "xp",
       Self::Dunhuang => "dh",
       Self::MaGuohan => "ma",
@@ -164,6 +169,8 @@ impl HexSource
       Self::Wangjiatai => ("séc. III AEC", "3rd c. BCE"),
       Self::Mawangdui | Self::MwErsanzi | Self::MwXici | Self::MwZhong | Self::MwYao | Self::MwMiuhe | Self::MwZhaoli => ("c. 168 AEC", "c. 168 BCE"),
       Self::Fuyang => ("c. 165 AEC", "c. 165 BCE"),
+      // the tomb of the marquis of 海昏 was closed in 59 BCE
+      Self::Haihun => ("antes de 59 AEC", "before 59 BCE"),
       Self::Shuowen => ("100 EC", "100 CE"),
       Self::Xiping => ("175-183 EC", "175-183 CE"),
       Self::Shiwen => ("c. 583", "c. 583"),
@@ -188,6 +195,7 @@ impl HexSource
       Self::Tsinghua => "Tsinghua",
       Self::Wangjiatai => "Wangjiatai",
       Self::Fuyang => "Fuyang",
+      Self::Haihun => "Haihun",
       Self::Xiping => "Xiping",
       Self::Dunhuang => "Dunhuang",
       Self::MaGuohan => "Ma Guohan",
@@ -211,6 +219,7 @@ impl HexSource
       Self::Tsinghua => ctx.t.tsi_desc,
       Self::Wangjiatai => ctx.t.wj_desc,
       Self::Fuyang => ctx.t.fu_desc,
+      Self::Haihun => ctx.t.hh_desc,
       Self::Xiping => ctx.t.xp_desc,
       Self::Dunhuang => ctx.t.dh_desc,
       Self::MaGuohan => ctx.t.ma_desc,
@@ -253,6 +262,7 @@ impl HexSource
       Self::Tsinghua => Some("Tsinghua Biegua"),
       Self::Wangjiatai | Self::MaGuohan => Some("Unearthing the Changes"),
       Self::Fuyang => Some("Fuyang"),
+      Self::Haihun => Some("Haihun Yizhan"),
       Self::Xiping => Some("Xiping"), Self::Dunhuang => Some("Dunhuang"),
       Self::TsinghuaShifa => Some("Tsinghua Shifa"),
       Self::MwErsanzi | Self::MwXici | Self::MwZhong | Self::MwYao | Self::MwMiuhe | Self::MwZhaoli => Some("Mawangdui Yizhuan"),

@@ -4,6 +4,15 @@ title: Hex33 - contexto
 ## As palavras no seu tempo
 * **遯** (fugir, retirar-se)
     * 昊天上帝，寧俾我遯 ([[Shijing]], 大雅 雲漢): o rei 宣 na grande seca: "grande céu, deus do alto: queres que eu fuja (遯)?". É o único 遯 nos textos dos Zhou do Oeste.
+* **O porco no nome, em cada cópia:**
+    * recebido 遯: 辶 "andar" e 豚, "o leitão" (肉 e 豕).
+    * Xangai [[𬛊-sh]]: 肉 e 㒸, que é 八 sobre 豕, o porco.
+    * Mawangdui 掾 (mão e 彖) e Fuyang 椽 (madeira e 彖): 彖 é, para o [[Shuowen Jiezi]], "彖，豕走也", "o porco que corre" (veja [[彖]]).
+    * Guicang de 王家臺 e de 馬國翰 [[𨔵-wj]]: 辶 "andar" e 彖, o porco que corre.
+    * Tsinghua 敚: a exceção, sem porco. 敚 é a forma antiga de 奪, "tomar à força" ([[Shuowen Jiezi]]: "敓，彊取也"; veja [[敚]]).
+* **奪 também na linha 2:** onde o recebido tem 莫之勝說, Mawangdui escreve 莫之勝奪 ([[Hex33L2]]). O nome de Tsinghua e a linha 2 de Mawangdui têm a mesma palavra, "tomar à força".
+* **奪 e 兌:** o mesmo encontro está no [[Hex58]]: onde o recebido tem o nome 兌 (nos poemas, "aberto, desimpedido"; o [[Shuowen Jiezi]]: "兌，說也", lido "alegria"), Mawangdui escreve 奪, "tomar à força". 敚 é 兌 com 攵, a mão com a vara.
+* **As palavras das linhas:** L1 遯尾, "o rabo" (Xangai 丌尾, "o seu rabo"); L2 執之用黃牛之革, "prendê-lo com couro de boi amarelo"; L3 係遯, "amarrado" (e 畜臣妾, 畜 "criar", como se criam animais); L6 肥遯, "gordo".
 
 ## Comentários antigos
 * **鄭玄** (via [[Zhouyi Jijie]], 卷7, e [[Jingdian Shiwen]]): 遁，逃去之名也。艮為門闕。乾有健德。互體有巽，巽為進退。君子出門，行有進退，逃去之象。……始仕他國，當尚謙謙。小其和順之道，居小官，幹小事其進以漸，則遠妨忌之害，昔陳敬仲奔齊辭卿是也。 — "遯 é o nome de fugir, ir embora": 艮 é o portão, e dentro há 巽 (avançar e recuar): o 君子 sai pela porta. Quem começa a servir num país estrangeiro deve ser humilde, aceitar cargos pequenos e subir aos poucos, "como 陳敬仲, que fugiu para 齊 e recusou ser ministro".
