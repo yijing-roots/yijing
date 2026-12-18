@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex07
+  pt-br: Hex07 - O Líder (o centro da multidão)
   en: Hex07
 seq:
   kingwen: 7
@@ -24,6 +24,11 @@ name:
     hh:
       pt-br: "Glosa da tira: 師者，將也, \"師 é comandar (o general)\"."
       en: "The slip's gloss: 師者，將也, \"師 is to command (the general)\"."
+  translations:
+    pt-br:
+      - phrases:
+          - o: 師
+            t: O Líder (o centro da multidão)
 
 zhouyi: # judgement
   sources:
