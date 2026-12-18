@@ -11,6 +11,7 @@ title: Hex33 - context
     * Guicang of 王家臺 and of 馬國翰 [[𨔵-wj]]: 辶 "to walk" and 彖, the running pig.
     * Tsinghua 敚: the exception, no pig. 敚 is the old form of 奪, "to take by force" ([[Shuowen Jiezi]]: "敓，彊取也"; see [[敚]]).
 * **奪 in line 2 too:** where the received text has 莫之勝說, Mawangdui writes 莫之勝奪 ([[Hex33L2]]). The Tsinghua name and Mawangdui's line 2 have the same word, "to take by force".
+* **奪 and 兌:** the same meeting is in [[Hex58]]: where the received text has the name 兌 (in the poems, "open, unobstructed"; the [[Shuowen Jiezi]]: "兌，說也", read as "joy"), Mawangdui writes 奪, "to take by force". 敚 is 兌 with 攵, the hand with the stick.
 * **The words of the lines:** L1 遯尾, "the tail" (Shanghai 丌尾, "its tail"); L2 執之用黃牛之革, "to hold it with the hide of a yellow ox"; L3 係遯, "tied" (and 畜臣妾, 畜 "to raise", as animals are raised); L6 肥遯, "fat".
 
 ## Old commentaries
