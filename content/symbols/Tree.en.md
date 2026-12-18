@@ -3,18 +3,6 @@ title: Tree
 ---
 In the drawings: 乘 (the person on top of the tree 木); 困 (the tree inside the enclosure).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry tree): one of the most essential traditional symbols: the life of the cosmos, its consistency, growth and renewal. Many peoples have a sacred tree (the oak of the Celts, the ash of the Scandinavians, the fig tree of India), and many gods have their tree.
-* [[Chevalier Gheerbrant]] (p. 1025): follows Mircea Eliade: all the readings start from the idea of the living cosmos, which regenerates without end. The tree links the three levels of the world: the roots in the world below, the trunk on the earth, the crown in the sky. It is the symbol of verticality, and also of the cycle of death and rebirth (the tree that loses and regains its leaves).
-* [[Chetwynd]] (PDF p.423): the intermediate force that unites the three realms. The roots go down into the world below, where the dead and the past are; the trunk is the One from which the Many branches come; the birds in the branches may be conscious thoughts. Climbing the tree is the oldest means of rising: ascent step by step.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant: in China, the tree 建木 (Kien Mu) grows at the centre of the world; at noon it casts no shadow and gives no echo.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 
@@ -28,5 +16,5 @@ From the books on ancient China (the quotations of the Shijing, the Shangshu and
 
 ## With the drawings
 
-* 乘: on the bones, the person is on top of the tree, and the meaning is "to climb, to mount". It is the image Chetwynd describes: climbing the tree as the oldest form of ascent. (our interpretation)
+* 乘: on the bones, the person is on top of the tree, and the meaning is "to climb, to mount". (our interpretation)
 * 困: the tree caught in the enclosure; if the tree is life that grows, the drawing shows that life held in, without room (but for 俞樾 the drawing is the bar of the door, see [[Door]]). (our interpretation)

@@ -3,17 +3,6 @@ title: Arrow
 ---
 In the drawings: 疾 (the person struck by the arrow 矢 (or the swift arrow)).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry arrow): the weapon of Apollo and Diana, the light of supreme power; in Greece and in ancient America, the rays of the sun.
-* [[Chevalier Gheerbrant]] (p. 43): as a tool, the arrow symbolises penetration and opening; also the power of thought that enlightens, and swiftness.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant ([[Sun]]): the Chinese believed that the excessive heat of the sun had to be destroyed with arrows (the legend of 羿, who shot down nine of the ten suns).
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 
@@ -24,4 +13,4 @@ From the books on ancient China (the quotations of the Shijing, the Shangshu and
 
 ## With the drawings
 
-* 疾: the two readings of the drawing (the swift arrow, or the person wounded by the arrow) correspond to the two sides of the symbol: swiftness and the blow that penetrates. Illness (the other 疾) comes from outside, suddenly, like an arrow (our interpretation).
+* 疾: the two readings of the drawing (the swift arrow, or the person wounded by the arrow) are the two sides of the arrow: swiftness and the blow that penetrates. Illness (the other 疾) comes from outside, suddenly, like an arrow (our interpretation).

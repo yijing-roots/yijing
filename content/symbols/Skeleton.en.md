@@ -3,12 +3,6 @@ title: Skeleton
 ---
 In the drawings: 死 (the person before the stripped bones 歺).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry skeleton): the personification of death; in alchemy, the black, putrefaction, the separation of the elements.
-* [[Chevalier Gheerbrant]] (p. 887): not death as an end, but a dynamic death, which announces and opens a new life. The skeleton knows the secrets of the beyond; in dreams, it announces an event that will transform one's life.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

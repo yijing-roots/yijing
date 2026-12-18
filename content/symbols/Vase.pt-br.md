@@ -3,12 +3,6 @@ title: Vaso
 ---
 Nos desenhos: 即 (a pessoa ajoelhada diante do vaso de grãos 皀).
 
-## Nos dicionários de símbolos
-Leituras da mitologia comparada e da psicologia de Jung (os arquétipos do inconsciente coletivo). São interpretações, resumidas por nós.
-
-* [[Cirlot]] (verbete vase e vessel): o vaso cheio liga-se à planta da vida e à fertilidade; o recipiente em geral é o lugar onde as forças se misturam e dão origem ao mundo material, e daí a matriz feminina.
-* [[Chevalier Gheerbrant]] (p. 1059): na Cabala, o vaso é o tesouro; o vaso alquímico é o lugar onde se dão os milagres, o ventre onde se forma o novo nascimento.
-
 ## Na China antiga
 Dos livros sobre a China antiga (as citações do Shijing, do Shangshu e do Zuozhuan foram conferidas nos textos baixados).
 
