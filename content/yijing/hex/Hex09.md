@@ -7,6 +7,7 @@ seq:
   utf: ䷈
   fuxi: 59
   mw: 58
+  gc: 9
 name:
   sources:
     re: 小畜
@@ -16,6 +17,13 @@ name:
     wj: 少督
     ma: 小毒畜
     sh: …
+    hh: "小畜"
+  source_notes:
+    hh: "上經 9"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 小畜者，小□也, \"小畜 é pequeno □\" (um caractere ilegível)."
+      en: "The slip's gloss: 小畜者，小□也, \"小畜 is small □\" (one character illegible)."
 
 zhouyi: # judgement
   sources:

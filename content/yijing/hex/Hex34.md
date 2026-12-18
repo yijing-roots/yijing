@@ -17,6 +17,13 @@ name:
     sh: …
     mw-xc: "大莊"
     mw-zh: "大牀"
+    hh: "大壯"
+  source_notes:
+    hh: "下經 4"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 大壯者，□也 (ilegível)."
+      en: "The slip's gloss: 大壯者，□也 (illegible)."
 
 zhouyi: # judgement
   sources:

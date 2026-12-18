@@ -215,3 +215,15 @@ function handleZhHover(ev)
 
   document.body.classList[action]("has-zh-selected");
 }
+
+/* ---- folds that remember ----
+ * A fold (`details[data-fold]`: "manuscripts", "interpretation") that the reader left open stays open on the next
+ * pages, and closed once closed again (Cauê, 2026-12-15). Kept in localStorage, one key per kind of fold.
+ */
+document.querySelectorAll('details[data-fold]').forEach(d => {
+  const key = 'fold:' + d.dataset.fold;
+  try { if (localStorage.getItem(key) === 'open') d.open = true; } catch (e) {}
+  d.addEventListener('toggle', () => {
+    try { if (d.open) localStorage.setItem(key, 'open'); else localStorage.removeItem(key); } catch (e) {}
+  });
+});

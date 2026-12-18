@@ -17,6 +17,13 @@ name:
     sh: …
     xp: 未濟
     mw-zh: "齎"
+    hh: "未濟"
+  source_notes:
+    hh: "下經 34"
+  source_tips:
+    hh:
+      pt-br: "Só se lê o nome, 未濟; a glosa se perdeu."
+      en: "Only the name can be read, 未濟; the gloss is lost."
 
 zhouyi: # judgement
   sources:

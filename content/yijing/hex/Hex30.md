@@ -7,6 +7,7 @@ seq:
   utf: ䷝
   fuxi: 45
   mw: 49
+  gc: 48
 name:
   sources:
     re: 離
@@ -17,6 +18,13 @@ name:
     sh: …
     tsi-sf: "羅"
     mw-xc: "羅"
+    hh: "⿱丽丙"
+  source_notes:
+    hh: "上經 30"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: ⿱丽丙者，⿱丽丙也: a glosa repete o nome. Li Ling imprime 麗 (lido 離), mas diz que a tira escreve 丽 sobre 丙."
+      en: "The slip's gloss: ⿱丽丙者，⿱丽丙也: the gloss repeats the name. Li Ling prints 麗 (read 離), but says the slip writes 丽 over 丙."
 
 zhouyi: # judgement
   sources:

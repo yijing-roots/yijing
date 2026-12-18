@@ -3,12 +3,6 @@ title: Cauldron
 ---
 In the drawings: 貞 (on the earliest bones, the bronze cauldron 鼎, used for its sound).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry cauldron): like the skull, it is the container of the forces of transmutation and germination; but, open at the top, it shows the forces of nature. The mythical cauldrons of the Celts lie at the bottom of the sea or of lakes: the cauldron joins the symbol of water, the vehicle of life.
-* [[Chevalier Gheerbrant]] (p. 165): the large metal vessel for boiling and cooking, and also for magic potions. Among the Celts, it is the cauldron of plenty, which is never empty and is also boundless knowledge; and the cauldron of rebirth, where the dead come back to life.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

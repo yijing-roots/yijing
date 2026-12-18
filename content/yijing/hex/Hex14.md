@@ -7,6 +7,7 @@ seq:
   utf: ䷍
   fuxi: 61
   mw: 50
+  gc: 14
 name:
   sources:
     re: 大有
@@ -18,6 +19,13 @@ name:
     ma: 大有
     sh: …
     xp: 大有
+    hh: "大有"
+  source_notes:
+    hh: "上經 14"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 大有者，大有天下者也, \"大有 é possuir grandemente o mundo\"."
+      en: "The slip's gloss: 大有者，大有天下者也, \"大有 is to possess the world greatly\"."
 
 zhouyi: # judgement
   sources:

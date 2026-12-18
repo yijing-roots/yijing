@@ -7,6 +7,7 @@ seq:
   utf: ䷇
   fuxi: 2
   mw: 19
+  gc: 8
 name:
   sources:
     re: 比
@@ -15,6 +16,13 @@ name:
     wj: 比
     ma: 比
     sh: 比
+    hh: "比"
+  source_notes:
+    hh: "上經 8"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 比者，二也, \"比 é dois\"."
+      en: "The slip's gloss: 比者，二也, \"比 is two\"."
 
 zhouyi: # judgement
   sources:

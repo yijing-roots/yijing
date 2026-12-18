@@ -72,6 +72,7 @@ pub fn home(ctx: &mut Ctx, db: &DB, n_hex: usize) -> Markup
       {
         li { a href=(format!("/{}/{}/index.html", lang, f)) { span.entry-title { (t) } span.entry-desc { (d) } } span.count { (n) } }
       }
+      li { a href=(format!("/{}/About.html", lang)) { span.entry-title { (crate::view::main::about_title(ctx.t.lang)) } span.entry-desc { (if ctx.t.lang == crate::model::Language::PtBr { "o espírito do trabalho, e a quem agradecemos" } else { "the spirit of the work, and whom we thank" }) } } }
       li { a href=(REPOSITORY) rel="external" { span.entry-title { (ctx.t.contribute_title) " ↗" } span.entry-desc { (ctx.t.contribute_desc) } } }
     }
   }
