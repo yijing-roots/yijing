@@ -21,3 +21,24 @@ title: Hex33 - contexto
 
 ## Leituras
 * A tira escreve o nome com 肉, e os editores o leem 豚, "o leitão". [[Wang Huaping 2020]] (pp.238-243): o rabo do leitão perigoso, o porco amarrado com couro de boi não fazem sentido; o nome é 遁, "fugir, esconder-se" (o eremita na montanha).
+
+## As nossas vozes
+### [[Yuan|元]]
+遯 é desenhado como 辵, "andar", com 豚, "o leitão": alguém que se afasta levando algo pequeno e precioso. Lido pelo desenho do texto recebido, recuar não é fugir: é proteger o que importa. E o julgamento ainda diz 亨, o encontro: recuar não fecha a porta. (Os manuscritos também têm o porco: 掾, com 彖 "o porco que corre", em Mawangdui; [[𬛊-sh]], com 㒸, em Xangai; só Tsinghua escreve 敚, "tomar à força".)
+
+As linhas fazem um pequeno caminho:
+* [[Hex33L1]], 遯尾: a cauda do recuo, quem ficou por último. Não é hora de forçar nada (勿用有攸往).
+* [[Hex33L3]], 係遯: o recuo amarrado. É o que dói: querer se afastar e continuar preso ao que o outro pensa.
+* [[Hex33L6]], 肥遯，无不利: o recuo "gordo", farto. O recuo deixa de ser perda e vira abundância.
+
+### Cauê
+O I Ching está dizendo: "recue, procure outra forma de ver, para seguir o caminho". Ele também me ensina que está ok errar: a gente erra para acertar.
+
+### 2026-12-18: o porco fujão
+Cauê: os nomes dos hexagramas parecem imagens (o cão, a cesta cheia, o broto crescendo, a pessoa no monte falando para a multidão), e o Hex33 é o porco fujão. Na linha 1 estão correndo atrás dele e veem o seu rabo: somos o porco, não quem persegue. "Não ter um destino é diferente de ficar parado. É deixe a fuga te levar, talvez." No 敚 de Tsinghua, a mão com a vara e o riso (兌): tomar à força, e talvez também devolver o que foi tomado à força; o que fazemos aqui, a brincadeira, é "retomar a alegria, ou seja, transformar 敚 em 兌".
+
+元: o porco está no nome de quase todas as cópias (彖, "o porco que corre", em Mawangdui e no Guicang), e as linhas contam a história de um porco: o rabo (L1), preso com couro de boi (L2), amarrado e criado (L3), gordo (L6). O que [[Wang Huaping 2020]] achou sem sentido é o que a imagem do porco explica. O 奪 volta na linha 2 de Mawangdui (莫之勝奪) e no nome do [[Hex58]] em Mawangdui, onde o recebido tem 兌.
+
+Cauê recebeu como conselho Hex33, linhas 1, 2 e 5, que muda para o [[Hex14]]; a leitura fica para quando traduzirmos as linhas.
+
+A conversa, palavra por palavra: [research/conversas/2026-12-18 Hex33.md](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-18%20Hex33.md).
