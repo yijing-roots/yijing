@@ -21,3 +21,24 @@ title: Hex33 - context
 
 ## Readings
 * The strip writes the name with 肉, and the editors read it 豚, "the piglet". [[Wang Huaping 2020]] (pp.238-243): the tail of the dangerous piglet, the pig tied with ox hide make no sense; the name is 遁, "to flee, to hide" (the hermit in the mountain).
+
+## Our voices
+### [[Yuan|元]]
+遯 is drawn as 辵, "to walk", with 豚, "the piglet": someone who moves away carrying something small and precious. Read by the drawing of the received text, retreating is not running away: it is protecting what matters. And the judgement still says 亨, the meeting: retreating does not close the door. (The manuscripts have the pig too: 掾, with 彖 "the running pig", in Mawangdui; [[𬛊-sh]], with 㒸, in Shanghai; only Tsinghua writes 敚, "to take by force".)
+
+The lines make a short path:
+* [[Hex33L1]], 遯尾: the tail of the retreat, the one who stayed last. It is not the time to force anything (勿用有攸往).
+* [[Hex33L3]], 係遯: the tied retreat. This is what hurts: wanting to move away and still being tied to what others think.
+* [[Hex33L6]], 肥遯，无不利: the "fat" retreat, abundant. The retreat stops being a loss and becomes abundance.
+
+### Cauê
+The I Ching is saying: "retreat, look for another way of seeing, to follow the path". It also teaches me that it is ok to make mistakes: we err in order to get it right.
+
+### 2026-12-18: the runaway pig
+Cauê: the names of the hexagrams look like images (the dog, the full basket, the growing sprout, the person on the hill speaking to the crowd), and Hex33 is the runaway pig. In line 1 they are running after it and see its tail: we are the pig, not the one who chases. "Having no destination is different from standing still. It is: let the flight carry you, perhaps." In Tsinghua's 敚, the hand with the stick and the laughter (兌): to take by force, and perhaps also to give back what was taken by force; what we do here, the game, is "getting joy back, that is, turning 敚 into 兌".
+
+元: the pig is in the name in almost every copy (彖, "the running pig", in Mawangdui and in the Guicang), and the lines tell the story of a pig: the tail (L1), held with ox hide (L2), tied and raised (L3), fat (L6). What [[Wang Huaping 2020]] found senseless is what the image of the pig explains. 奪 comes back in Mawangdui's line 2 (莫之勝奪) and in Mawangdui's name of [[Hex58]], where the received text has 兌.
+
+Cauê received as advice Hex33, lines 1, 2 and 5, changing to [[Hex14]]; the reading waits until we translate the lines.
+
+The conversation, word for word: [research/conversas/2026-12-18 Hex33.md](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-18%20Hex33.md).
