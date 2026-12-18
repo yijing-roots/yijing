@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex47
+  pt-br: Hex47 - A Porta Fechada
   en: Hex47
 seq:
   kingwen: 47
@@ -23,6 +23,11 @@ name:
     hh:
       pt-br: "Glosa da tira: 困者，削也, \"困 é cortar, reduzir\"; Li Ling não tem certeza do caractere 削."
       en: "The slip's gloss: 困者，削也, \"困 is to cut down, to pare\"; Li Ling is not sure of the character 削."
+  translations:
+    pt-br:
+      - phrases:
+          - o: 困
+            t: A Porta Fechada
 
 zhouyi: # judgement
   sources:
@@ -31,6 +36,17 @@ zhouyi: # judgement
     fu: …言不…
     mw: 困亨貞大人吉无咎有言不信乚
     sh: …
+  translations:
+    pt-br:
+      - phrases:
+          - o: 困：亨，貞
+            t: "a porta fechada: [[亨|entrega (ato de fé)]] e [[貞|cozinhar]]"
+          - o: 大人吉
+            t: "[[大人|Grande Pessoa]] favorável"
+          - o: 无咎
+            t: não há erro
+          - o: 有言不信
+            t: ter palavra não crida
 tuanzhuan: # commentary
   sources:
     re: |
