@@ -5,6 +5,7 @@ title: Hex58 - contexto
 * **兌** (abrir, desimpedir)
     * 柞棫拔矣，行道兌矣 ([[Shijing]], 大雅 緜): "arrancados os arbustos, os caminhos ficam abertos (兌)".
     * 帝省其山，柞棫斯拔，松柏斯兌 ([[Shijing]], 大雅 皇矣): "o deus olhou o monte: os arbustos arrancados, os pinheiros e ciprestes desimpedidos". Nos poemas, 兌 é "aberto, livre"; o sentido "alegria" (說) é o da tradição.
+* **O nome em Mawangdui:** 奪, "tomar à força", onde o recebido tem 兌. No [[Hex33]], Tsinghua escreve o nome 敚, a forma antiga de 奪, e Mawangdui tem 奪 na linha 2 (莫之勝奪, recebido 莫之勝說).
 
 ## Nos comentários de Mawangdui
 
