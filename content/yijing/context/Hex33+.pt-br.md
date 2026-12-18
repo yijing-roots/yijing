@@ -23,7 +23,7 @@ title: Hex33 - contexto
 
 ## As nossas vozes
 ### [[Yuan|元]]
-遯 é desenhado como 辵, "andar", com 豚, "o leitão": alguém que se afasta levando algo pequeno e precioso. Lido pelo desenho do texto recebido, recuar não é fugir: é proteger o que importa. E o julgamento ainda diz 亨, o encontro: recuar não fecha a porta. (Os manuscritos escrevem o nome de outro jeito: 掾 em Mawangdui, [[𬛊-sh]] em Xangai; a leitura do leitão é só do texto recebido.)
+遯 é desenhado como 辵, "andar", com 豚, "o leitão": alguém que se afasta levando algo pequeno e precioso. Lido pelo desenho do texto recebido, recuar não é fugir: é proteger o que importa. E o julgamento ainda diz 亨, o encontro: recuar não fecha a porta. (Os manuscritos também têm o porco: 掾, com 彖 "o porco que corre", em Mawangdui; [[𬛊-sh]], com 㒸, em Xangai; só Tsinghua escreve 敚, "tomar à força".)
 
 As linhas fazem um pequeno caminho:
 * [[Hex33L1]], 遯尾: a cauda do recuo, quem ficou por último. Não é hora de forçar nada (勿用有攸往).
