@@ -20,6 +20,13 @@ name:
     sh: …
     sw: "㬜（日部）"
     jd: "齊（孟）"
+    hh: "⿰亻晉"
+  source_notes:
+    hh: "下經 5"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: ⿰亻晉者，進也, \"avançar\". O nome impresso parece 亻 + 晉 (não está no Unicode), talvez 僭; a nossa imagem do livro é pouco nítida."
+      en: "The slip's gloss: ⿰亻晉者，進也, \"to advance\". The printed name looks like 亻 + 晉 (not in Unicode), perhaps 僭; our image of the book is not clear."
 
 zhouyi: # judgement
   sources:

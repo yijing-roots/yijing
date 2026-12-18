@@ -19,6 +19,13 @@ name:
     ma: 同人
     sh: …
     xp: …人
+    hh: "同人"
+  source_notes:
+    hh: "上經 13"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 同人。人同，天下一心也, \"同人: as pessoas juntas, o mundo inteiro com um só coração\"."
+      en: "The slip's gloss: 同人。人同，天下一心也, \"同人: people together, the whole world of one heart\"."
 
 zhouyi: # judgement
   sources:

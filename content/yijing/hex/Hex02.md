@@ -21,6 +21,13 @@ name:
     mw-mh: "川"
     jd: "巛"
     tsi-sf: "[[⿱𦥑大-tsi]]"
+    hh: "□"
+  source_notes:
+    hh: "上經 2"
+  source_tips:
+    hh:
+      pt-br: "O nome e a glosa se perderam (Li Ling restaura 巛, lido 坤)."
+      en: "The name and the gloss are lost (Li Ling restores 巛, read 坤)."
 
 zhouyi: # judgement
   sources:

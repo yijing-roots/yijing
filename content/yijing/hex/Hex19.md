@@ -19,6 +19,13 @@ name:
     ma: 林禍
     sh: …
     mw-zh: "林"
+    hh: "臨"
+  source_notes:
+    hh: "上經 19"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 臨者，大也, \"臨 é grande\"."
+      en: "The slip's gloss: 臨者，大也, \"臨 is great\"."
 
 zhouyi: # judgement
   sources:

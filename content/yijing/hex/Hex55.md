@@ -18,6 +18,13 @@ name:
     sh: …
     xp: 豐
     mw-zh: "酆"
+    hh: "豐"
+  source_notes:
+    hh: "下經 25"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 豐者，大也, \"豐 é grande\"."
+      en: "The slip's gloss: 豐者，大也, \"豐 is great\"."
 
 zhouyi: # judgement
   sources:

@@ -17,6 +17,13 @@ name:
     wj: 咸
     ma: 欽
     sh: 欽
+    hh: "咸"
+  source_notes:
+    hh: "下經 1"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 咸者，□也 (ilegível)."
+      en: "The slip's gloss: 咸者，□也 (illegible)."
 
 zhouyi: # judgement
   sources:

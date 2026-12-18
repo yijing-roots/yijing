@@ -17,6 +17,13 @@ name:
     ma: 訟
     sh: 訟
     mw-zh: "容"
+    hh: "訟"
+  source_notes:
+    hh: "上經 6"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 訟者，㖽也. Li Ling supõe que 㖽 (口 + 頁) se lê 頌, \"louvar, recitar\"."
+      en: "The slip's gloss: 訟者，㖽也. Li Ling supposes that 㖽 (口 + 頁) is read 頌, \"to praise, to recite\"."
 
 zhouyi: # judgement
   sources:

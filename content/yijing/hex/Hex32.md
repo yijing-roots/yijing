@@ -19,6 +19,13 @@ name:
     ma: 恆
     sh: |
       [[𠄨-sh]]
+    hh: "□"
+  source_notes:
+    hh: "下經 2"
+  source_tips:
+    hh:
+      pt-br: "O nome e a glosa se perderam."
+      en: "The name and the gloss are lost."
 
 zhouyi: # judgement
   sources:

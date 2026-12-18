@@ -18,6 +18,13 @@ name:
     sh: …
     xp: 觀
     tsi: 觀
+    hh: "觀"
+  source_notes:
+    hh: "上經 20"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 觀者，觀也: a glosa repete o nome (觀, olhar)."
+      en: "The slip's gloss: 觀者，觀也: the gloss repeats the name (觀, to look)."
 
 zhouyi: # judgement
   sources:

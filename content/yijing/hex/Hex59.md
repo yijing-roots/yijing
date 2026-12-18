@@ -19,6 +19,13 @@ name:
     sh: |
       [[⿱⿰睿爰廾-sh]]
     mw-xc: "奐"
+    hh: "奐"
+  source_notes:
+    hh: "下經 29"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 奐者，推也; o caractere 推 não é claro para Li Ling, que o liga a 焞, \"abundante\" (奐 também diz abundância)."
+      en: "The slip's gloss: 奐者，推也; the character 推 is not clear to Li Ling, who links it to 焞, \"abundant\" (奐 also means abundance)."
 
 zhouyi: # judgement
   sources:

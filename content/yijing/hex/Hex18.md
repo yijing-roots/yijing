@@ -17,6 +17,13 @@ name:
     wj: 夜
     ma: 夜
     sh: 蛊
+    hh: "蠱"
+  source_notes:
+    hh: "上經 18"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 蠱者，事也, \"蠱 é o assunto, a tarefa\"."
+      en: "The slip's gloss: 蠱者，事也, \"蠱 is the matter, the task\"."
 
 zhouyi: # judgement
   sources:

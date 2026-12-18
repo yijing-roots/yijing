@@ -16,6 +16,13 @@ name:
     wj: 節
     ma: 節
     sh: …
+    hh: "節"
+  source_notes:
+    hh: "下經 30"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 節者，節之也, \"節 é pôr-lhe medida\"."
+      en: "The slip's gloss: 節者，節之也, \"節 is to set a measure to it\"."
 
 zhouyi: # judgement
   sources:

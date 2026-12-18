@@ -18,6 +18,13 @@ name:
     wj: 履
     ma: 履
     sh: …
+    hh: "履"
+  source_notes:
+    hh: "上經 10"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 履者，禮也, \"履 é o rito\"."
+      en: "The slip's gloss: 履者，禮也, \"履 is the rite\"."
 
 zhouyi: # judgement
   sources:

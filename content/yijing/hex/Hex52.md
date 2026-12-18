@@ -18,6 +18,13 @@ name:
     tsi-sf: "艮"
     mw-ezw: "根"
     mw-zh: "謹"
+    hh: "根"
+  source_notes:
+    hh: "下經 22"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 根者，止也, \"根 é parar\". Li Ling lê o nome como 艮; 根 é também o nome do trigrama 艮 nestas tiras."
+      en: "The slip's gloss: 根者，止也, \"根 is to stop\". Li Ling reads the name as 艮; 根 is also the name of the trigram 艮 on these slips."
 
 zhouyi: # judgement
   sources:

@@ -19,6 +19,13 @@ name:
     sh: 楑
     xp: 睽
     mw-xc: "[[⿰言乖-mw]]"
+    hh: "癸"
+  source_notes:
+    hh: "下經 8"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 癸者，□也 (ilegível). Li Ling lê o nome como 睽."
+      en: "The slip's gloss: 癸者，□也 (illegible). Li Ling reads the name as 睽."
 
 zhouyi: # judgement
   sources:

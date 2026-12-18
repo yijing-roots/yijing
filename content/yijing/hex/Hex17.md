@@ -19,6 +19,13 @@ name:
       [[陵-sh]]
     mw-xc: "隋"
     mw-zh: "隋"
+    hh: "⿰彳有"
+  source_notes:
+    hh: "上經 17"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: ⿰彳有者，相⿰彳有也, \"seguir-se um ao outro\" (Li Ling lê 隨). O nome impresso parece 彳 + 有 (talvez a parte 左/月 de 隋), um caractere que não está no Unicode; a nossa imagem do livro é pouco nítida."
+      en: "The slip's gloss: ⿰彳有者，相⿰彳有也, \"to follow one another\" (Li Ling reads 隨). The printed name looks like 彳 + 有 (perhaps the 左/月 part of 隋), a character not in Unicode; our image of the book is not clear."
 
 zhouyi: # judgement
   sources:

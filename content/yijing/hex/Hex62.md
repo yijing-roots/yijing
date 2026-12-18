@@ -19,10 +19,18 @@ name:
     sh: …
     xp: …過
     mw-xc: "少過"
+    hh: "小過"
   source_notes:
     wj:
       pt-br: tira 523
       en: slip 523
+    hh:
+      pt-br: "下經 22 (sic)"
+      en: "下經 22 (sic)"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 小過者，有小過也; Li Ling lê o último 過 como 禍: \"小過 é ter uma pequena desgraça\". A tira diz 下經廿二, um erro por 卅二. Esta tira tem foto no livro."
+      en: "The slip's gloss: 小過者，有小過也; Li Ling reads the last 過 as 禍: \"小過 is to have a small misfortune\". The slip says 下經廿二, a mistake for 卅二. This slip has a photo in the book."
 
 zhouyi: # judgement
   sources:

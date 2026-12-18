@@ -32,6 +32,7 @@ name:
     # Ma Guohan Gui Cang
     ma: 蒙
     # not contained here: wj for Wangjiatai Gui Cang, sg for our suggested version
+    # also: hh for the Haihun 易占 (59 BCE; names only: the 上經/下經 number in source_notes, the gloss in source_tips; research/haihun)
   translations:
     pt-br:
       -

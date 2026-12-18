@@ -17,6 +17,13 @@ name:
     sh: 訐
     yin: "謇（一切經音義）"
     mw-zh: "䞿"
+    hh: "蹇"
+  source_notes:
+    hh: "下經 9"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 蹇者，難也, \"蹇 é a dificuldade\"."
+      en: "The slip's gloss: 蹇者，難也, \"蹇 is difficulty\"."
 
 zhouyi: # judgement
   sources:

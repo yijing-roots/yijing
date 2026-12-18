@@ -18,6 +18,15 @@ name:
     sh: 汬
     xp: 井
     mw-zh: "丼"
+    hh: "□"
+  source_notes:
+    hh:
+      pt-br: "下經 □ (18)"
+      en: "下經 □ (18)"
+  source_tips:
+    hh:
+      pt-br: "O nome e a glosa se perderam: só a figura e o fim da tira se leem."
+      en: "The name and the gloss are lost: only the figure and the end of the slip can be read."
 
 zhouyi: # judgement
   sources:

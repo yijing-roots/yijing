@@ -17,6 +17,13 @@ name:
     wj: 漸
     ma: 漸
     sh: 漸
+    hh: "漸"
+  source_notes:
+    hh: "下經 23"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 漸者，進也, \"avançar\"."
+      en: "The slip's gloss: 漸者，進也, \"to advance\"."
 
 zhouyi: # judgement
   sources:

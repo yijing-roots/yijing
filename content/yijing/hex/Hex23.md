@@ -18,6 +18,13 @@ name:
     ma: 僕
     sh: …
     mw-zh: "剶"
+    hh: "濮"
+  source_notes:
+    hh: "上經 23"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 濮者，□也 (ilegível). Li Ling lê o nome como 剝."
+      en: "The slip's gloss: 濮者，□也 (illegible). Li Ling reads the name as 剝."
 
 zhouyi: # judgement
   sources:

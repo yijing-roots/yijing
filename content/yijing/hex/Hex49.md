@@ -16,6 +16,13 @@ name:
     mw: 勒
     ma: 革
     sh: 革
+    hh: "□"
+  source_notes:
+    hh: "下經 19"
+  source_tips:
+    hh:
+      pt-br: "O nome e a glosa se perderam (só o 也 final)."
+      en: "The name and the gloss are lost (only the final 也)."
 
 zhouyi: # judgement
   sources:

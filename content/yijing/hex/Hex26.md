@@ -16,6 +16,13 @@ name:
     mw: 泰蓄
     ma: 大毒畜
     sh: 大[[⿱竺土-sh]]
+    hh: "大畜"
+  source_notes:
+    hh: "上經 26"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 大畜者，大□也, \"大畜 é grande □\" (um caractere ilegível)."
+      en: "The slip's gloss: 大畜者，大□也, \"大畜 is great □\" (one character illegible)."
 
 zhouyi: # judgement
   sources:

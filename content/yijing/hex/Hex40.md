@@ -16,6 +16,13 @@ name:
     mw: 解
     ma: 茘
     sh: 繲
+    hh: "解"
+  source_notes:
+    hh: "下經 10"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 解者，解也: a glosa repete o nome (解, soltar)."
+      en: "The slip's gloss: 解者，解也: the gloss repeats the name (解, to loosen)."
 
 zhouyi: # judgement
   sources:

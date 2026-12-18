@@ -16,6 +16,13 @@ name:
     sh: …
     tsi-sf: "[[⿱來土-tsi]]; [[⿱䢅日-tsi]]"
     mw-zh: "辰"
+    hh: "侲"
+  source_notes:
+    hh: "下經 21"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 侲者，恐懼也, \"侲 é o medo, o tremor\". Li Ling lê o nome como 震. Esta tira tem foto no livro: nela o nome pode ser 侲 ou 振."
+      en: "The slip's gloss: 侲者，恐懼也, \"侲 is fear, trembling\". Li Ling reads the name as 震. This slip has a photo in the book: there the name may be 侲 or 振."
 
 zhouyi: # judgement
   sources:

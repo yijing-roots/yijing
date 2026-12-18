@@ -19,6 +19,13 @@ name:
     mw-zh: "鍵"
     tsi-sf: "[[⿰𠦝𠂉-tsi]]"
     jd: "幹（董遇）"
+    hh: "建"
+  source_notes:
+    hh: "上經 1"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 建者，建也. Li Ling lê o segundo 建 como 健: \"建 é ser forte\". O nome 建 é também o nome do trigrama 乾 nestas tiras."
+      en: "The slip's gloss: 建者，建也. Li Ling reads the second 建 as 健: \"建 is to be strong\". The name 建 is also the name of the trigram 乾 on these slips."
 
 zhouyi: # judgement
   sources:

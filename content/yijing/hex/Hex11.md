@@ -18,6 +18,13 @@ name:
     ma: 泰
     sh: …
     mw-zl: "奈; 柰"
+    hh: "□"
+  source_notes:
+    hh: "上經 11"
+  source_tips:
+    hh:
+      pt-br: "O nome e a glosa se perderam."
+      en: "The name and the gloss are lost."
 
 zhouyi: # judgement
   sources:

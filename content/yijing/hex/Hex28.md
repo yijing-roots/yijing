@@ -18,6 +18,13 @@ name:
     wj: 大過
     ma: 大過
     sh: …
+    hh: "大過"
+  source_notes:
+    hh: "上經 28"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 大過者，大過也. Li Ling lê o segundo 過 como 禍: \"大過 é uma grande desgraça\"."
+      en: "The slip's gloss: 大過者，大過也. Li Ling reads the second 過 as 禍: \"大過 is a great misfortune\"."
 
 zhouyi: # judgement
   sources:

@@ -19,8 +19,14 @@ name:
     ma: 員
     sh: …
     dh: 損
+    hh: "損"
   source_notes:
     dh: P.2532
+    hh: "下經 11"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 損者，損也: a glosa repete o nome (損, diminuir)."
+      en: "The slip's gloss: 損者，損也: the gloss repeats the name (損, to decrease)."
 
 zhouyi: # judgement
   sources:

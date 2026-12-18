@@ -20,6 +20,13 @@ name:
     sh: …
     mw-zh: "登"
     jd: "昇（鄭本）"
+    hh: "升"
+  source_notes:
+    hh: "下經 16"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 升者，尚也; Li Ling lê 上, \"升 é subir\"."
+      en: "The slip's gloss: 升者，尚也; Li Ling reads 上, \"升 is to go up\"."
 
 zhouyi: # judgement
   sources:
