@@ -2,7 +2,7 @@
 
 Moved from CLAUDE.md on 2026-12-10.
 
-**Which books we read** (Cauê, 2026-12-18): "nós não lemos livros que não compramos"; and "se não for possível comprar o livro, então o conhecimento deveria ser livre e usamos também". So a book is read when it was bought, or when it cannot be bought (out of print, not sold anywhere, or not buyable from Brazil: no shipping here, no credit card payment; say what was checked). DRM is never removed: a DRM e-book is read in its app, and the pages we need come as screenshots. Where to buy the books we use: /src/compartilhado/share (local).
+**Which books we read** (Cauê, 2026-12-18): "nós não lemos livros que não compramos"; and "se não for possível comprar o livro, então o conhecimento deveria ser livre e usamos também". So a book is read when it was bought, or when it cannot be bought (out of print, not sold anywhere, or not buyable from Brazil: no shipping here, no credit card payment; say what was checked). DRM is never removed: a DRM e-book is read in its app, and the pages we need come as screenshots. Once a book is bought it is ours: until the printed copy arrives we keep using the copy we have (agreed 2026-12-18). Where to buy the books we use: /src/compartilhado/share (local).
 
 ## srcmat
 Page numbers below are **PDF page numbers** (the books' printed numbers differ). `research/index.yaml` lists, for every hexagram, its page in each PDF; `research/tools/` holds the helper scripts (see `research/tools/README.md`).
