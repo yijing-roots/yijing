@@ -18,3 +18,5 @@ title: Hex45 - context
 * **王弼** ([[Zhouyi Zhengyi]]): 假，至也，王以聚至有廟也。……全乎聚道，「用大牲乃吉」也。聚道不全，而用大牲，神不福也。 — reads 王假有廟 as the king who, through the gathering, arrives at the temple; if the gathering is not complete, offering the great victim does not bring the blessing of the spirits.
 
 The full studies, in the repository: [廟, the temple](https://github.com/yijing-roots/yijing/blob/main/research/readings/%E5%BB%9F%20the%20temple.md); [卒, 萃, 啐](https://github.com/yijing-roots/yijing/blob/main/research/readings/%E5%8D%92%20%E8%90%83%20%E5%95%90.md).
+
+The talk of 2026-12-17 (to understand the hexagram, before the translation; in Portuguese): [in the repository](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-17%20Hex45.md).
