@@ -7,6 +7,7 @@ Batches done (character pages updated in Fatos → Usos antigos, "Bronzes de Zho
 * Batch 3 (2026-12-19, commit 3fef2755): 咎 大 子 君 人 用 凶 行 往 得 (凶: only 2 clan emblems; 小人 and 勿用: no record; 君子: only 交君子 in the Western Zhou; corrections to 元亨利貞+)
 * Batch 4 (2026-12-19, commit 33d0b51d): 有 悔 攸 如 終 厲 來 亡 見 吝 (有孚: no record; 悔: one bronze, 亡悔; the 貞 = 鼎 count of batch 2 re-checked, 43 of 47, unchanged; the database splits 匄 into 亡 and a rare character into 日尹見: those hits are not counted as 亡 / 見)
 * Batch 5 (2026-12-19, commit 6a244728): 王 征 日 復 匪 我 涉 井 震 履 (復 with 孚 = the captives on the 多友鼎 and 敔簋; 震: no record; 匪: one Warring States record, the Western Zhou "not" is 非; 井: model/norm/邢, never the well in the hits seen; the database splits a rare character of the 司 formula into ...井..., and 日尹見 again: not counted)
+* Batch 6 (2026-12-19, commit 64605829): 出 自 食 川 言 師 遇 可 家 事 (川: 14 records, no 大川, no 涉 with 川; 遇: 3, the Western Zhou one read 隅, the bronze word is 遘, and 婚遘 = 婚媾; 言: hardly ever "word" in the Western Zhou records seen; 可: most hits are the split 何; 食: about 20 Western Zhou hits are split rare characters, not counted; 飤 searched too; 震 searched as 辰: dates, clan, names, read 振 twice, no thunder)
 * 也: left out of batch 3 (its oldest forms are from the Spring and Autumn: see the 也 page)
 
 Rules: one request every 30 s at least (Cauê, 2026-12-19); generic User-Agent; no login; cite chosen examples, never mirror the database (its terms forbid reproducing the content).
