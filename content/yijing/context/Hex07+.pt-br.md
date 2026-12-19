@@ -11,6 +11,7 @@ title: Hex07 - contexto
 ## Leituras
 * **O nome nos manuscritos.** O texto recebido, Mawangdui e o [[Guicang]] de 馬國翰 escrevem 師; Xangai, Fuyang, o [[Tsinghua Biegua]] e o [[Guicang]] de Wangjiatai escrevem **帀**, só a parte que dá o som. Nenhum manuscrito traz outra palavra: as diferenças são de grafia.
 * **O que 師 diz nas fontes** (ver a página 師): para o [[Shuowen Jiezi]], a multidão reunida (二千五百人爲師; 𠂤 cercado por todos os lados, "a ideia de multidão"); o [[Tuanzhuan]] abre com 師，眾也, "師 é a multidão"; nos ossos e bronzes, a tropa acampada e quem a conduz (o 師氏, que também educava); depois, o mestre. O [[Jingdian Shiwen]] e 馬融 repetem: 衆也, 二千五百人爲師.
+* **師 nos bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]; ver a página 師): o exército do rei (西六師, "os seis exércitos do oeste", 殷八師, "os oito de 殷"), o título de quem comanda (師 antes do nome; o 師氏) e a capital (京師). O sentido "a multidão" não aparece nesses bronzes: vem depois, no [[Guoyu]] (坎…眾也, c. 637 AEC), no [[Tuanzhuan]] e no [[Erya]] (師，眾也). A tira de Haihun glosa 師者，將也, "師 é quem comanda".
 * **O julgamento: 貞，丈人，吉无咎** (Xangai: 貞丈人吉亡咎). O [[Jingdian Shiwen]] explica 丈人 como 嚴莊之稱, "o nome que se dá a quem é sério e digno", e 鄭玄 como 能以法度長於人之稱, "quem, pela regra e pela medida, está acima dos outros": o mais velho, o respeitado.
 * **As linhas, uma a uma** (as traduções curtas são nossas):
     * **L1 初六：師出以律，否臧凶** — "o 師 sai com o 律; se não é bom, desgraça". 律 é a regra, a disciplina, e também os tubos de afinação: o [[Zhouli]] (春官) diz 大師，執同律以聽軍聲而詔吉凶, "o grande mestre de música segura os tubos afinados, escuta o som da tropa e anuncia sorte ou desgraça". Xangai escreve 聿 (a mão que segura o pincel), só a parte do som de 律.
@@ -24,7 +25,7 @@ title: Hex07 - contexto
 
 ## As nossas vozes
 ### Cauê
-師 retrata um monte de terra rodeado, e é utilizado nos textos antigos para se referir a multidões. Não só multidões, mas multidões com um monte de terra em seu centro. Quando falamos a muitas pessoas, precisamos estar ao alto para sermos ouvidos. Ou seja, o [[Hex07]] indica a posição e as qualidades exibidas por alguém que é escutado por muitos. De um ponto de vista psicológico, é a parte de nossa psiquê que é ouvida pelas outras, é aquela que traz ordem para que as outras - pessoas ou parte de nós - se sintam contempladas e busquem um direcionamento comum. Note que trazer ordem é diferente de dar ordem, uma diferença sublinhada no [[Hex07L3]].
+師 retrata um monte de terra rodeado. Nos bronzes da época é a tropa e quem a conduz, e nos textos um pouco posteriores passa a se referir a multidões. Não só multidões, mas multidões com um monte de terra em seu centro. Quando falamos a muitas pessoas, precisamos estar ao alto para sermos ouvidos. Ou seja, o [[Hex07]] indica a posição e as qualidades exibidas por alguém que é escutado por muitos. De um ponto de vista psicológico, é a parte de nossa psiquê que é ouvida pelas outras, é aquela que traz ordem para que as outras - pessoas ou parte de nós - se sintam contempladas e busquem um direcionamento comum. Note que trazer ordem é diferente de dar ordem, uma diferença sublinhada no [[Hex07L3]].
 
 Este Hexagrama lhe convida a analisar o que faz uma pessoa ser digna de ser ouvida por muitos.
 

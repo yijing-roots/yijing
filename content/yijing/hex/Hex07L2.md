@@ -5,6 +5,8 @@ title:
 
 zhouyi: # judgement
   sources:
+    sg: |
+      九二：在帀中吉，无咎，王三錫命。
     re: |
       九二：在師中吉，无咎，王三錫命。
     mw: 九二在師中吉无咎王三湯命乚

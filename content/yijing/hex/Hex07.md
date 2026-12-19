@@ -10,6 +10,7 @@ seq:
   gc: 7
 name:
   sources:
+    sg: 帀
     re: 師
     tsi: 帀
     mw: 師
@@ -21,17 +22,22 @@ name:
   source_notes:
     hh: "上經 7"
   source_tips:
+    sg:
+      pt-br: "O texto que lemos: onde o texto recebido tem 師, seguimos Xangai, Fuyang, Tsinghua e o Guicang de Wangjiatai, que escrevem 帀 (o que rodeia, a volta inteira). Na escrita de Chu, 帀 é a grafia comum de 師: a escolha é de leitura, pelo desenho, não uma palavra diferente."
+      en: "The text we read: where the received text has 師, we follow Shanghai, Fuyang, Tsinghua and the Wangjiatai Guicang, which write 帀 (what surrounds, the whole round). In Chu script 帀 is the usual spelling of 師: the choice is one of reading, by the drawing, not a different word."
     hh:
       pt-br: "Glosa da tira: 師者，將也, \"師 é comandar (o general)\"."
       en: "The slip's gloss: 師者，將也, \"師 is to command (the general)\"."
   translations:
     pt-br:
       - phrases:
-          - o: 師
+          - o: 帀
             t: O Líder (o centro da multidão)
 
 zhouyi: # judgement
   sources:
+    sg: |
+      帀：貞，丈人，吉无咎。
     re: |
       師：貞，丈人，吉无咎。
     mw: …人吉无咎乚

@@ -5,6 +5,8 @@ title:
 
 zhouyi: # judgement
   sources:
+    sg: |
+      六三：帀或輿尸，凶。
     re: |
       六三：師或輿尸，凶。
     fu: ・六三帀或…
