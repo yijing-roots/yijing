@@ -1,6 +1,6 @@
 # Variant tally: do the manuscript variants say more than the received text?
 
-Cauê's hypothesis (2026-12-18): "todas as mudanças nesses caracteres parecem passar a mensagem melhor que o original": the rare characters seem put there for a reason. To test it without fooling ourselves (we notice the variants that fit and forget the silent ones), 元 counts every variant we look at in a reading, **including the ones that say nothing**. Cauê reads freely; 元 keeps the count. We look at the numbers together from time to time.
+Cauê's hypothesis (2026-12-18): "todas as mudanças nesses caracteres parecem passar a mensagem melhor que o original": the rare characters seem put there for a reason. To test it without fooling ourselves (we notice the variants that fit and forget the silent ones), 元 counts every variant we look at in a reading, **including the ones that say nothing**. Cauê reads freely; 元 keeps the count **without telling him** ("sem falar pra mim", so the count does not steer his reading); the numbers are shown only when he asks.
 
 Marks: **helps** (the variant makes the scene or the sense clearer), **silent** (only sound or spelling, adds nothing we can see), **unclear**, **against** (it fits worse than the received text).
 
