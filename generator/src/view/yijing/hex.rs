@@ -108,11 +108,21 @@ fn source_rows(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLan
 
 /** the text of a passage open on the page: our suggested text (`sg`, the text we read, chosen from the sources) when
  * there is one, else the received text (Cauê, 2026-12-16, Hex55L2); the received text then stays with the others in
- * the folded group */
+ * the folded group. In the blank-page mode (view::blank) the received text is open instead, and `sg` stays only in
+ * the folded group (Cauê, 2026-12-19): both are written, the css shows one (`.ours` / `.blank-only`) */
 fn received(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Option<Markup>
 {
-  let open = if msl.sources.to_vec().iter().any(|(s, _)| *s == HexSource::Suggested) { HexSource::Suggested } else { HexSource::Received };
-  source_rows(ctx, db, docs, msl, path, work, |s| s == open)
+  if !msl.sources.to_vec().iter().any(|(s, _)| *s == HexSource::Suggested)
+  {
+    return source_rows(ctx, db, docs, msl, path, work, |s| s == HexSource::Received);
+  }
+  let sg = source_rows(ctx, db, docs, msl, path, work, |s| s == HexSource::Suggested);
+  let re = source_rows(ctx, db, docs, msl, path, work, |s| s == HexSource::Received);
+  Some(html!
+  {
+    @if let Some(s) = sg { div.ours { (s) } }
+    @if let Some(r) = re { div.blank-only { (r) } }
+  })
 }
 
 /** the sources of a passage side by side, the received text first, to compare: the manuscripts, the stone
@@ -123,18 +133,21 @@ fn manuscripts(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLan
   source_rows(ctx, db, docs, msl, path, work, |_| true)
 }
 
-/** our translations of a passage, in the reader's language (open on the page) */
+/** our translations of a passage, in the reader's language (open on the page; hidden in the blank-page mode,
+ * view::blank) */
 fn translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Markup
 {
   html!
   {
-    @if let Some(translations) = msl.translations.get(&ctx.t.lang)
+    @if let Some(translations) = msl.translations.get(&ctx.t.lang).filter(|t| !t.is_empty())
     {
+      div.ours {
       @let mut first = true;
       @for (ti, entry) in translations.iter().enumerate()
       {
         (add_or(&mut first, ctx))
         (translation(ctx, db, docs, entry, &format!("{}.translations.{}.{}", path, ctx.t.lang.as_str(), ti), work))
+      }
       }
     }
   }
@@ -289,7 +302,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
       // the name is a live character like the others (its page, its tooltip, every other 困 marked on hover);
       // our translation of it right under it, as its caption (css .name-tr)
       @if let Some(n) = &name_zh { h1.chinese { (n) } }
-      @if let Some(tr) = name_tr { div.name-tr { (tr) } }
+      @if let Some(tr) = name_tr { div.name-tr.ours { (tr) } }
       h2.vh { ("Zhou Yi") }
     }
     @if let Some(t) = text { (t) }
