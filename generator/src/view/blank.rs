@@ -32,6 +32,9 @@ fn name_cap(lang: Language) -> String
 pub fn title(lang: Language) -> &'static str { if lang == Language::PtBr { "Configurações" } else { "Settings" } }
 
 /** before paint: the class `blank` on <html> when the mode is on (no flash of the hidden texts) */
+/// The mode's defaults, inline in every page: a cached old main.css (without these rules) must not show the
+/// quiet line or the drawing titles to a reader who never turned the mode on.
+pub const HEAD_STYLE: &str = ".t-drawing,.blank-bar,.blank-only{display:none}";
 pub const HEAD_SCRIPT: &str = "try{if(localStorage.getItem('blank')==='on')document.documentElement.classList.add('blank')}catch(e){}";
 
 /** the quiet line at the top of every page while the mode is on (hidden by the css otherwise), with a link that

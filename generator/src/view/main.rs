@@ -14,6 +14,7 @@ pub fn layout(title: &str, drawing: Option<&str>, cls: &str, body: Markup, ctx: 
                 meta name="viewport" content="width=device-width, initial-scale=1";
                 title data-drawing=[drawing] { (title) }
                 link rel="stylesheet" href="/assets/main.css";
+                style { (maud::PreEscaped(crate::view::blank::HEAD_STYLE)) }
                 script { (maud::PreEscaped(crate::view::blank::HEAD_SCRIPT)) }
             }
             body {
