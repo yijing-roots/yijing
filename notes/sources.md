@@ -6,6 +6,8 @@ Moved from CLAUDE.md on 2026-12-10.
 
 **A buyer in China, later** (Cauê, 2026-12-18 evening): if we find someone in China who buys, scans and donates the books (to a library), then the books that cannot be paid by card or are not shipped to Brazil are bought through them; they stop being "free by the rule". Out-of-print and used-only books stay free. Until that person exists, the rule above stands.
 
+**The Academia Sinica bronze database** (殷周金文暨青銅器資料庫, https://bronze.asdc.sinica.edu.tw; sign-up form at w9.ihp.sinica.edu.tw/bronze/posts/1164; Cauê applied 2026-12-19, free): its terms forbid putting its content online elsewhere and commercial use, and require citing it (they also ask for an electronic copy of works that use it). So we read and cite it; we never copy its images or records into the site.
+
 ## srcmat
 Page numbers below are **PDF page numbers** (the books' printed numbers differ). `research/index.yaml` lists, for every hexagram, its page in each PDF; `research/tools/` holds the helper scripts (see `research/tools/README.md`).
 
