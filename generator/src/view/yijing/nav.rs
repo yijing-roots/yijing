@@ -287,14 +287,15 @@ pub fn hex_index(ctx: &mut Ctx, hexes: &[HexInfo]) -> Markup
       {
         @let title = h.base.title.get(lang).unwrap_or("");
         @let meaning = title.split_once(" - ").map(|(_, m)| m).unwrap_or("");
-        li { a href=(hex_url(lang, h.num)) title=(title) {
+        // in the blank-page mode, without our translation of the name (view::blank)
+        li { a href=(hex_url(lang, h.num)) title=(title) data-drawing=[title.split_once(" - ").map(|(n, _)| n)] {
           span.hexglyph { (h.utf) }
           span.num { (h.num) }
           span.zh lang="zh-Hant" { (h.name) }
           @if !meaning.is_empty() {
             @let (main, sub) = split_subtitle(meaning);
-            span.meaning { (main) }
-            @if let Some(sub) = sub { span.meaning-sub { (sub) } }
+            span.meaning.ours { (main) }
+            @if let Some(sub) = sub { span.meaning-sub.ours { (sub) } }
           }
         } }
       }
