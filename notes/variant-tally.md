@@ -1,0 +1,21 @@
+# Variant tally: do the manuscript variants say more than the received text?
+
+Cauê's hypothesis (2026-12-18): "todas as mudanças nesses caracteres parecem passar a mensagem melhor que o original": the rare characters seem put there for a reason. To test it without fooling ourselves (we notice the variants that fit and forget the silent ones), 元 counts every variant we look at in a reading, **including the ones that say nothing**. Cauê reads freely; 元 keeps the count. We look at the numbers together from time to time.
+
+Marks: **helps** (the variant makes the scene or the sense clearer), **silent** (only sound or spelling, adds nothing we can see), **unclear**, **against** (it fits worse than the received text).
+
+| Date | Passage | Received | Variant (source) | Mark | Why |
+|---|---|---|---|---|---|
+| 2026-12-18 | Hex45L1 | 亂 | 乳 (mw) | helps | the hand over the child (孚): "nurture" instead of "tangle"; ties back to 有孚 |
+| 2026-12-18 | Hex45L1 | 恤 | 血 (mw), 卹 (sh) | helps | "no blood": the shared handful against the great sacrifice |
+| 2026-12-18 | Hex45L1 | 乃 (2nd) | 卤 (sh) | silent | a second form of 乃, nothing seen in it |
+| 2026-12-18 | Hex45L1 | 終 | 冬 (sh) | silent | the usual way Chu strips write 終 |
+| 2026-12-18 | Hex45L1 | 萃 | 啐 (sh) | unclear | "to taste" (the rite of tasting wine?), not tested |
+| 2026-12-18 | Hex45L1 | 為 | 于 (mw, sh) | unclear | "goes to / in" the laughter; little change |
+| 2026-12-18 | Hex33 | 遯 | 𬛊 (sh), 掾 (mw), 椽 (fu), 𨔵 (gc) | helps | the pig is in the name in every copy: the runaway pig |
+| 2026-12-18 | Hex33 | 遯 | 敚 (Tsinghua) | helps | 奪/兌: the open way out; led to 敚→兌 |
+| 2026-12-18 | Hex48L2 | 鮒 | ⿰豕丰 (sh) | unclear | Cauê: the pig at the boundary (丰/封), same message; but 丰 surely also gives the sound |
+| 2026-12-18 | Hex48L2 | 甕 | 句 (mw), 縷 (sh) | unclear | the thing broken changes (jar / fish trap? / cord?); the scene holds in all |
+| 2026-12-18 | Hex48L2 | 谷 | 瀆 (mw), 浴 (sh) | silent | the water place, nothing new |
+
+Count so far (2026-12-18): helps 4, silent 3, unclear 4, against 0.

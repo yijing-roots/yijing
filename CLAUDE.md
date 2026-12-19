@@ -190,4 +190,5 @@ The user doesn't read Chinese and reviews the work later: keep the list under "P
 * [notes/sources.md](notes/sources.md): the srcmat catalogue (every book and folder, page offsets) and "Books to look for".
 * [notes/milestones.md](notes/milestones.md): Milestones and "Current work".
 * [notes/open-tasks.md](notes/open-tasks.md): "Open tasks (summary)".
+* [notes/variant-tally.md](notes/variant-tally.md): the count of manuscript variants that help, stay silent or go against, in every reading (testing Cauê's hypothesis that the variants say more; 元 keeps it).
 * [notes/review.md](notes/review.md): "To check on the printed books", "To check when translating", "Pending review by the user".
