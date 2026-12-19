@@ -25,7 +25,7 @@ use crate::model::{BasePage, ChinesePage, Language};
 use crate::utils::relative_adress_of_page;
 use crate::view::chinese;
 use crate::view::yijing::{hex, nav};
-use crate::view::{cast, guide, index, plus};
+use crate::view::{blank, cast, guide, index, plus};
 use crate::view::main::layout;
 use crate::{error, info, warn};
 
@@ -308,7 +308,9 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
           .filter(|l| page.title.get(**l).is_some())
           .map(|l| (*l, crate::utils::absolute_adress_of_page(page, *l)))
           .collect();
-        let html = layout(title, cls, body, &ctx, &alts);
+        // in the blank-page mode: the title by the drawing; a hexagram's name without our translation (Hex04 - …)
+        let drawing = page.drawing(lang).or_else(|| page.path.iter().any(|f| f == "hex").then(|| title.split_once(" - ").map(|(h, _)| h)).flatten());
+        let html = layout(title, drawing, cls, body, &ctx, &alts);
         let dest = dist.join(relative_adress_of_page(page, lang));
         write(&dest, &html.into_string())?;
         built.pages.push((dest, path.to_path_buf()));
@@ -333,7 +335,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
       Language::ALL.iter().rev().map(|l| (*l, format!("/{}/{}", l.as_str(), sub))).collect()
     };
     let mut write_page = |sub: &str, title: &str, cls: &str, body: maud::Markup, ctx: &Ctx| -> anyhow::Result<()> {
-      let html = layout(title, cls, body, ctx, &alts_for(sub));
+      let html = layout(title, None, cls, body, ctx, &alts_for(sub));
       let dest = dist.join(lang.as_str()).join(sub);
       write(&dest, &html.into_string())?;
       built.pages.push((dest, PathBuf::from(format!("(generated) {}/{}", lang.as_str(), sub))));
@@ -347,6 +349,8 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
     write_page("cast/index.html", cast::title(lang), "cast", body, &ctx)?;
     let body = guide::body(&mut ctx);
     write_page("guide.html", guide::title(lang), "wiki guide", body, &ctx)?;
+    let body = blank::body(&mut ctx);
+    write_page("settings.html", blank::title(lang), "wiki", body, &ctx)?;
     for (folder, title, _) in index::sections(&ctx)
     {
       let body = index::folder_index(&mut ctx, db, title, folder);

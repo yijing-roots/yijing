@@ -121,6 +121,12 @@ pub struct BasePage
   #[serde(default)]
   pub short: Option<MultiLang>,
 
+  /** the title by the drawing alone (e.g. "a curved stroke with a knot or bud (屯)"), for a character or word page
+   * whose `title` is a sense we have decided: shown instead of the title in the blank-page mode, where the reader
+   * makes their own reading (view::blank); per language, like `title` */
+  #[serde(default)]
+  pub drawing_title: Option<MultiLang>,
+
   #[serde(default)]
   pub is_empty: bool,
 
@@ -181,6 +187,17 @@ impl BasePage
       }
     }
 
+    if let Some(mut d) = added.drawing_title
+    {
+      // a language file adds its own (a plain string there is for its language only); the base file gives them all
+      if let (Some(l), true) = (lang, d.is_single()) { d.replace_lang(l); }
+      match (&mut self.drawing_title, lang.and_then(|l| d.get(l).map(|t| (l, t.to_owned()))))
+      {
+        (Some(old), Some((l, t))) => old.add(l, t),
+        _ => self.drawing_title = Some(d),
+      }
+    }
+
     if added.redirect.is_some() && self.redirect.is_none() { self.redirect = added.redirect; }
 
     if let Some(inline_text) = added.inline_text
@@ -191,11 +208,20 @@ impl BasePage
   }
 }
 
+impl BasePage
+{
+  /** the drawing title in this language, when it differs from the title (see `drawing_title`) */
+  pub fn drawing(&self, lang: Language) -> Option<&str>
+  {
+    self.drawing_title.as_ref()?.get(lang).filter(|d| Some(*d) != self.title.get(lang))
+  }
+}
+
 impl Default for BasePage
 {
   fn default() -> Self
   {
-    Self { path: Default::default(), inline_img: None, inline_text: None, title: MultiLang::Single(String::new()), pinyin: Default::default(), description: Default::default(), short: None, is_empty: false, redirect: None }
+    Self { path: Default::default(), inline_img: None, inline_text: None, title: MultiLang::Single(String::new()), pinyin: Default::default(), description: Default::default(), short: None, drawing_title: None, is_empty: false, redirect: None }
   }
 }
 

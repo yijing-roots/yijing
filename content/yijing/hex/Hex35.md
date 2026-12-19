@@ -25,8 +25,8 @@ name:
     hh: "下經 5"
   source_tips:
     hh:
-      pt-br: "Glosa da tira: ⿰亻晉者，進也, \"avançar\". O nome impresso parece 亻 + 晉 (não está no Unicode), talvez 僭; a nossa imagem do livro é pouco nítida."
-      en: "The slip's gloss: ⿰亻晉者，進也, \"to advance\". The printed name looks like 亻 + 晉 (not in Unicode), perhaps 僭; our image of the book is not clear."
+      pt-br: "Glosa da tira: ⿰亻晉者，進也, \"avançar\". O nome impresso parece 亻 + 晉 (não está no Unicode) ou 僭 (亻 + 朁): nas imagens ampliadas do livro as duas hastes do alto do lado direito passam acima do traço horizontal, como em 朁 (em 晉 o traço de cima é o mais alto), mas a imagem é borrada."
+      en: "The slip's gloss: ⿰亻晉者，進也, \"to advance\". The printed name looks like 亻 + 晉 (not in Unicode) or 僭 (亻 + 朁): on the zoomed images of the book the two upright strokes at the top of the right side rise above the horizontal stroke, as in 朁 (in 晉 the top stroke is the highest), but the image is blurred."
 
 zhouyi: # judgement
   sources:

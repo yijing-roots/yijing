@@ -25,8 +25,8 @@ name:
     hh: "上經 16"
   source_tips:
     hh:
-      pt-br: "Glosa da tira: 伃者，喜也, \"伃 é a alegria\". Li Ling lê o nome como 豫. Na nossa imagem do livro, o nome pode ser 伃 ou 仔 (子 e 予 não se distinguem); escolhemos 伃, que tem o som de 豫."
-      en: "The slip's gloss: 伃者，喜也, \"伃 is joy\". Li Ling reads the name as 豫. On our image of the book the name may be 伃 or 仔 (子 and 予 cannot be told apart); we chose 伃, which has the sound of 豫."
+      pt-br: "Glosa da tira: 伃者，喜也, \"伃 é a alegria\". Li Ling lê o nome como 豫. Mesmo nas imagens ampliadas do livro, o nome pode ser 伃 ou 仔 (o lado direito parece mais 子 que 予, mas não é nítido); escolhemos 伃, que tem o som de 豫."
+      en: "The slip's gloss: 伃者，喜也, \"伃 is joy\". Li Ling reads the name as 豫. Even on the zoomed images of the book the name may be 伃 or 仔 (the right side looks more like 子 than 予, but it is not clear); we chose 伃, which has the sound of 豫."
 
 zhouyi: # judgement
   sources:

@@ -3,6 +3,7 @@
 These are the team's review lists (moved from CLAUDE.md on 2026-12-10): doubts to settle on the printed books, doubts left for the translation, and decisions waiting for review.
 
 ## To check on the printed books
+* About, Gratidão: did Hong Kong friends (朱昌言, 董慕節 and others, from memory) donate a second lot of the Shanghai strips in 1994? Check the 前言 of [[Shangbo III]] vol. 1 (上博一); if so, thank them by name on About.
 The user will have the printed books of 馬衡《漢石經集存》 and 王化平《〈周易〉卦爻辭校釋》 (on order) and can photograph any page at any quality (the user, 2026-12-09). Every doubt that comes from a poor scan of these books is listed here, with the page, so that a good photo can settle it. When one is settled, update the content and remove it.
 * 《周易卦爻辭校釋》 (printed page numbers): glyphs we could not read in the 【異文】 sections, so those variants were not entered. The full list, with what each glyph looks like, is in `research/variants/doubts.txt`; the pages are: p.40 (Hex05), p.54 (Hex06L6), p.88 (Hex11L1), p.99 (Hex12L4, Hex12L5), p.147 (Hex20), p.176 (Hex24L1), p.199 (Hex27L4), p.218 (Hex30L3), p.228 (Hex31L4, Hex31L5), p.260 (Hex36L4), pp.272-273 (Hex38L3), p.288 (Hex40L6), p.306 (Hex43L4), p.324 (Hex46L1), pp.332-333 (Hex47L5, Hex47L6), p.338 (Hex48L2), p.341 (Hex48L5), p.355 (Hex50L6), p.357 (Hex51), p.366 (Hex52L3), p.387 (Hex55L3), p.390 (Hex55L6), p.411 (Hex59L2), p.413 (Hex59L4), p.419 (Hex61), pp.422-423 (Hex61L2), p.435 (Hex63L4), p.440 (Hex64). Entered but to confirm: ⿱艹胃 (p.88), ⿱艹是 (p.176), 犇 (p.411), 腞 (p.419), 䋈 / 絮 (p.435).
 * 《漢石經集存》:

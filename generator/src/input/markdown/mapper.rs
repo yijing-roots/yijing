@@ -10,6 +10,13 @@ fn attr(s: &str) -> String
   s.replace('&', "&amp;").replace('"', "&quot;").replace('<', "&lt;").replace('>', "&gt;")
 }
 
+/** the drawing title of a page whose title is a decided sense, as an attribute ` data-drawing="…"` (empty
+ * otherwise): the script shows it instead of the title in the blank-page mode (view::blank) */
+fn drawing_attr(page: &crate::model::BasePage, lang: crate::model::Language) -> String
+{
+  page.drawing(lang).map(|d| format!(" data-drawing=\"{}\"", attr(d))).unwrap_or_default()
+}
+
 /** what an ideographic description character says about the placement of the parts */
 fn ids_description(c: char, lang: crate::model::Language) -> Option<&'static str>
 {
@@ -324,11 +331,11 @@ impl<'a> MarkdownMapper<'a>
               } else { match (page.is_empty, page.title.get(self.transformer.lang)) {
                   (false, Some(v)) => {
                     let location = absolute_adress_of_page(page, self.transformer.lang);
-                    (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
+                    (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} data-drawing=[page.drawing(self.transformer.lang)] { (PreEscaped(name)) { (after) } } }).into_string()
                   }
                   (true, Some(v)) => {
                     let location = absolute_adress_of_page(page, self.transformer.lang);
-                    (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
+                    (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} data-drawing=[page.drawing(self.transformer.lang)] { (PreEscaped(name)) { (after) } } }).into_string()
                   }
                   _ => name
                 } };
@@ -427,12 +434,13 @@ impl<'a> MarkdownMapper<'a>
     }
     let cls: Vec<String> = word.iter().map(|c| (*c as u32).to_string()).collect();
     let title = attr(page.title.get(self.transformer.lang).unwrap_or(""));
+    let drawing = drawing_attr(page, self.transformer.lang);
     if page.is_empty
     {
-      format!("<span class=\"zh-word zhw-{}\" lang=\"zh-Hant\" data-tooltip=\"{}\">{}</span>", cls.join("-"), title, inner)
+      format!("<span class=\"zh-word zhw-{}\" lang=\"zh-Hant\" data-tooltip=\"{}\"{}>{}</span>", cls.join("-"), title, drawing, inner)
     } else {
-      format!("<a class=\"zh-word zhw-{}\" href=\"{}\" lang=\"zh-Hant\" data-tooltip=\"{}\">{}</a>", cls.join("-"),
-        attr(&absolute_adress_of_page(page, self.transformer.lang)), title, inner)
+      format!("<a class=\"zh-word zhw-{}\" href=\"{}\" lang=\"zh-Hant\" data-tooltip=\"{}\"{}>{}</a>", cls.join("-"),
+        attr(&absolute_adress_of_page(page, self.transformer.lang)), title, drawing, inner)
     }
   }
 
@@ -492,11 +500,11 @@ impl<'a> MarkdownMapper<'a>
             if page.is_empty
             {
               self.pothole_close = Some(if four.is_some() { "</span>" } else { "" });
-              if four.is_some() { self.deque.push_back(Event::InlineHtml(format!("<span{} data-tooltip=\"{}\">", cls, attr(&title)).into())); }
+              if four.is_some() { self.deque.push_back(Event::InlineHtml(format!("<span{} data-tooltip=\"{}\"{}>", cls, attr(&title), drawing_attr(page, self.transformer.lang)).into())); }
             } else {
               let href = absolute_adress_of_page(page, self.transformer.lang) + frag;
               self.pothole_close = Some("</a>");
-              self.deque.push_back(Event::InlineHtml(format!("<a{} href=\"{}\" data-tooltip=\"{}\">", cls, attr(&href), attr(&title)).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<a{} href=\"{}\" data-tooltip=\"{}\"{}>", cls, attr(&href), attr(&title), drawing_attr(page, self.transformer.lang)).into()));
             }
             return true;
           }
@@ -505,14 +513,16 @@ impl<'a> MarkdownMapper<'a>
           {
             if let Some(img) = &page.inline_img
             {
-              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img{}\" data-tooltip=\"{}\">{}</span>", shown_char_cls(page), attr(&title), DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img{}\" data-tooltip=\"{}\"{}>{}</span>", shown_char_cls(page), attr(&title), drawing_attr(page, self.transformer.lang), DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
             } else if let Some(text) = &page.inline_text {
-              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt{}\" data-tooltip=\"{}\">", shown_char_cls(page), attr(&title)).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt{}\" data-tooltip=\"{}\"{}>", shown_char_cls(page), attr(&title), drawing_attr(page, self.transformer.lang)).into()));
               self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
               self.deque.push_back(Event::InlineHtml("</span>".into()));
             } else if should_include_title {
               // through text_with_glyphs: a character of the title that the font lacks is drawn with its image
-              self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(&title, self.chinese_chars).into()));
+              let drawing = page.drawing(self.transformer.lang).map(|d| self.transformer.db.text_with_glyphs(d, self.chinese_chars));
+              let ours = self.transformer.db.text_with_glyphs(&title, self.chinese_chars);
+              self.deque.push_back(Event::InlineHtml(crate::view::blank::titles(&ours, drawing.as_deref()).into()));
             }
 
             self.consume_until_tag(TagEnd::Link, false);
@@ -532,12 +542,21 @@ impl<'a> MarkdownMapper<'a>
           if let Some(img) = &page.inline_img
           {
             // a character drawn as an image: same tooltip and colour as the other characters
-            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt zh-img{}\" data-tooltip=\"{}\" href=\"{}\">{}", shown_char_cls(page), attr(&title), dest_url, DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt zh-img{}\" data-tooltip=\"{}\"{} href=\"{}\">{}", shown_char_cls(page), attr(&title), drawing_attr(page, self.transformer.lang), dest_url, DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
             self.consume_until_tag(TagEnd::Link, true);
           } else if let Some(text) = &page.inline_text {
-            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt{}\" data-tooltip=\"{}\" href=\"{}\">", shown_char_cls(page), attr(&title), dest_url).into()));
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt{}\" data-tooltip=\"{}\"{} href=\"{}\">", shown_char_cls(page), attr(&title), drawing_attr(page, self.transformer.lang), dest_url).into()));
             self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
             self.consume_until_tag(TagEnd::Link, true);
+          } else if let (true, Some(d)) = (should_include_title, page.drawing(self.transformer.lang)) {
+            // a title that is a decided sense: the link carries the drawing title too (view::blank)
+            let d = if frag.is_empty() { d.to_owned() } else { format!("{} §{}", d, &frag[1..]) };
+            self.deque.push_back(Event::InlineHtml(format!("<a href=\"{}\" title=\"{}\" data-drawing=\"{}\">", attr(&dest_url), attr(&title), attr(&d)).into()));
+            let ours = self.transformer.db.text_with_glyphs(&title, self.chinese_chars);
+            let drawing = self.transformer.db.text_with_glyphs(&d, self.chinese_chars);
+            self.deque.push_back(Event::InlineHtml(crate::view::blank::titles(&ours, Some(&drawing)).into()));
+            self.consume_until_tag(TagEnd::Link, false);
+            self.deque.push_back(Event::InlineHtml("</a>".into()));
           } else if should_include_title {
             self.deque.push_back(ev);
             self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(&title, self.chinese_chars).into()));
