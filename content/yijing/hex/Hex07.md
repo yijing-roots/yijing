@@ -23,8 +23,8 @@ name:
     hh: "上經 7"
   source_tips:
     sg:
-      pt-br: "O texto que lemos: onde o texto recebido tem 師, seguimos Xangai, Fuyang, Tsinghua e o Guicang de Wangjiatai, que escrevem 帀 (o que rodeia, a volta inteira). Na escrita de Chu, 帀 é a grafia comum de 師: a escolha é de leitura, pelo desenho, não uma palavra diferente."
-      en: "The text we read: where the received text has 師, we follow Shanghai, Fuyang, Tsinghua and the Wangjiatai Guicang, which write 帀 (what surrounds, the whole round). In Chu script 帀 is the usual spelling of 師: the choice is one of reading, by the drawing, not a different word."
+      pt-br: "O texto que lemos: onde o texto recebido tem 師, seguimos Xangai, Fuyang, Tsinghua e o Guicang de Wangjiatai, que escrevem 帀 (no [[Shuowen Jiezi]], o que rodeia, a volta inteira). Na escrita de Chu, 帀 é a grafia comum de 師, e nos bronzes 帀 escreve 師, nunca \"rodear\": a escolha é de leitura, pelo desenho, não uma palavra diferente."
+      en: "The text we read: where the received text has 師, we follow Shanghai, Fuyang, Tsinghua and the Wangjiatai Guicang, which write 帀 (in the [[Shuowen Jiezi]], what surrounds, the whole round). In Chu script 帀 is the usual spelling of 師, and on the bronzes 帀 writes 師, never \"to surround\": the choice is one of reading, by the drawing, not a different word."
     hh:
       pt-br: "Glosa da tira: 師者，將也, \"師 é comandar (o general)\"."
       en: "The slip's gloss: 師者，將也, \"師 is to command (the general)\"."
