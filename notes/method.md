@@ -28,6 +28,9 @@ Cauê, after Hex45 (萃 read as "todos juntos", not "o povo"): "O que fazemos aq
 * **Refactoring is part of the work**: a reading that explains more with less replaces one that worked (Hex45: "o povo" → "o todo que se reúne"). The first version was the way to the second.
 * **The majority is a fact, not the verdict** (Cauê, the same day): "se houver um caso que lê de outra forma, é possível que seja. O que determina se é ou não é o quanto isso explica a realidade." Give the count of uses (悔亡 23, 无悔 7), then weigh the exception that reads otherwise by what it explains; never close a reading because most uses go the other way ("probably only sound", "the usual sense").
 
+## The text explains itself (2026-12-18)
+Cauê, after we removed the symbol dictionaries (he had wanted one because James DeKorne uses it): "até agora, eu não vi necessidade. O I Ching me parece ser muito menos aleatório que as pessoas que não tinham esse material todo achavam." With the manuscripts, the drawings and the other uses side by side, the Yi answers itself: the same word comes back with the same weight (孚, the child, in Hex45L1 and Hex47), pairs repeat (號…笑 in Hex13L5, Hex45L1, Hex56L6), every copy keeps the same image under different spellings (the pig of Hex33). So look inside the text and its time first; a universal symbol dictionary is not needed to fill the gaps.
+
 ## How we work together, learned on Hex55L2 (2026-12-15)
 Cauê: "isso é um puzzle, tipo sudoku… um sudoku que tem mais graus de incerteza. O nosso trabalho é devagarinho, baseado no que essa visão explica, e no que contradiz." He asked 元 to keep what we learned (the conversation: research/conversas/2026-12-15 Hex55L2.md, PR #23).
 
