@@ -6,7 +6,8 @@
 //! Turned on only in the settings page (/<lang>/settings.html), after a confirmation; kept in localStorage
 //! (`blank`), and applied before paint by a class `blank` on <html> (`HEAD_SCRIPT`). With the mode off nothing
 //! changes on the page. The css hides what the mode hides:
-//! * `.ours`: our translations and the interpretation X~ on the hexagram and line pages (view/yijing/hex.rs);
+//! * `.ours`: our translations and the interpretation X~ on the hexagram and line pages (view/yijing/hex.rs),
+//!   and our suggested text (`sg`) where it is the open text; the received text (`.blank-only`) is open there instead;
 //! * `.t-ours` / `.t-drawing`: the decided title and the drawing title, side by side (`titles`);
 //! * `data-drawing`: the drawing title of a tooltip (`data-tooltip`) or of a `title`, read by the script.
 

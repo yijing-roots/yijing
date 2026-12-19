@@ -1950,11 +1950,12 @@ footer.site a:hover { color: var(--link-color); }
 
 /* the blank-page mode (generator view/blank.rs, the script): with the class `blank` on <html>, our translations and
  * our interpretations of the lines (.ours) are hidden, and a character whose title is a decided sense shows its
- * drawing title (.t-drawing instead of .t-ours); a quiet line at the top says the mode is on. Off, nothing changes. */
-.t-drawing, .blank-bar { display: none; }
+ * drawing title (.t-drawing instead of .t-ours); where our suggested text (sg) is open, the received text
+ * (.blank-only) is open instead; a quiet line at the top says the mode is on. Off, nothing changes. */
+.t-drawing, .blank-bar, .blank-only { display: none; }
 html.blank .ours, html.blank .t-ours { display: none; }
 html.blank .t-drawing { display: inline; }
-html.blank .blank-bar { display: block; }
+html.blank .blank-bar, html.blank .blank-only { display: block; }
 .blank-bar {
   color: var(--muted);
   font-size: var(--text-small);
