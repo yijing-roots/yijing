@@ -123,18 +123,21 @@ fn manuscripts(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLan
   source_rows(ctx, db, docs, msl, path, work, |_| true)
 }
 
-/** our translations of a passage, in the reader's language (open on the page) */
+/** our translations of a passage, in the reader's language (open on the page; hidden in the blank-page mode,
+ * view::blank) */
 fn translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Markup
 {
   html!
   {
-    @if let Some(translations) = msl.translations.get(&ctx.t.lang)
+    @if let Some(translations) = msl.translations.get(&ctx.t.lang).filter(|t| !t.is_empty())
     {
+      div.ours {
       @let mut first = true;
       @for (ti, entry) in translations.iter().enumerate()
       {
         (add_or(&mut first, ctx))
         (translation(ctx, db, docs, entry, &format!("{}.translations.{}.{}", path, ctx.t.lang.as_str(), ti), work))
+      }
       }
     }
   }
@@ -289,7 +292,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
       // the name is a live character like the others (its page, its tooltip, every other 困 marked on hover);
       // our translation of it right under it, as its caption (css .name-tr)
       @if let Some(n) = &name_zh { h1.chinese { (n) } }
-      @if let Some(tr) = name_tr { div.name-tr { (tr) } }
+      @if let Some(tr) = name_tr { div.name-tr.ours { (tr) } }
       h2.vh { ("Zhou Yi") }
     }
     @if let Some(t) = text { (t) }

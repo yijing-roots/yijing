@@ -3,7 +3,8 @@ use maud::{DOCTYPE, Markup, html};
 use crate::{ctx::Ctx, model::Language};
 
 /** `alts`: the same page in every language it exists in (language, absolute url) */
-pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language, String)]) -> maud::Markup {
+/** `drawing`: the title by the drawing alone, shown in the blank-page mode (view::blank) */
+pub fn layout(title: &str, drawing: Option<&str>, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language, String)]) -> maud::Markup {
     let lang = ctx.t.lang.as_str();
     html! {
         (DOCTYPE)
@@ -11,8 +12,9 @@ pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language
             head {
                 meta charset="utf-8";
                 meta name="viewport" content="width=device-width, initial-scale=1";
-                title { (title) }
+                title data-drawing=[drawing] { (title) }
                 link rel="stylesheet" href="/assets/main.css";
+                script { (maud::PreEscaped(crate::view::blank::HEAD_SCRIPT)) }
             }
             body {
                 header.site {
@@ -34,11 +36,14 @@ pub fn layout(title: &str, cls: &str, body: Markup, ctx: &Ctx, alts: &[(Language
                     }
                 }
                 main.container {
+                    (crate::view::blank::bar(ctx))
                     article.(cls) { (body) }
                 }
                 // a quiet footer: the spirit of the work and the gratitude (Cauê, 2026-12-16)
                 footer.site {
                     a href=(format!("/{}/About.html", lang)) { (about_title(ctx.t.lang)) }
+                    span.sep { " · " }
+                    a href=(format!("/{}/settings.html", lang)) { (crate::view::blank::title(ctx.t.lang)) }
                 }
                 script src="/assets/script.js" {}
             }

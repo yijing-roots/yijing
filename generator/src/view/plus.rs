@@ -144,7 +144,7 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
     {
       @if let Some(s) = summary
       {
-        section.interpretation
+        section.interpretation.ours
         {
           h2 id=(anchor) { (ctx.t.interpretation_title) }
           p.interp-intro { (ctx.t.interpretation_intro) }
@@ -155,7 +155,7 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
     let voices = (!rest.trim().is_empty()).then(|| html!
     {
       // without a summary the fold is the interpretation: it carries the anchor, and the line "sempre uma aproximação"
-      details.fold.interp-rest data-fold="interpretation" id=[(!has_summary).then_some(anchor)] {
+      details.fold.interp-rest.ours data-fold="interpretation" id=[(!has_summary).then_some(anchor)] {
         summary { (ctx.t.interpretation_more) }
         div.fold-body {
           @if !has_summary { p.interp-intro { (ctx.t.interpretation_intro) } }
@@ -170,7 +170,7 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
   {
     @if let Some(l) = other
     {
-      section.interpretation
+      section.interpretation.ours
       {
         h2 id=(anchor) { (ctx.t.interpretation_title) }
         p.untranslated { (ctx.t.interpretation_untranslated) " " a href=(format!("{}#{}", absolute_adress_of_page(page, l).replace(' ', "%20"), interpretation_anchor(l))) hreflang=(l.as_str()) { (ctx.t.untranslated_link) } }
@@ -224,7 +224,8 @@ pub fn back(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Markup
   {
     @if let Some((p, title)) = target
     {
-      p.plus-back { a href=(absolute_adress_of_page(p, ctx.t.lang).replace(' ', "%20")) { "← " (maud::PreEscaped(db.text_with_glyphs(title, &mut ctx.all_chars))) } }
+      @let drawing = p.drawing(ctx.t.lang).map(|d| db.text_with_glyphs(d, &mut ctx.all_chars));
+      p.plus-back { a href=(absolute_adress_of_page(p, ctx.t.lang).replace(' ', "%20")) { "← " (maud::PreEscaped(crate::view::blank::titles(&db.text_with_glyphs(title, &mut ctx.all_chars), drawing.as_deref()))) } }
     }
   }
 }

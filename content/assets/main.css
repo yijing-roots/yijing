@@ -1947,3 +1947,27 @@ footer.site {
 }
 footer.site a { color: var(--muted); text-decoration: none; }
 footer.site a:hover { color: var(--link-color); }
+
+/* the blank-page mode (generator view/blank.rs, the script): with the class `blank` on <html>, our translations and
+ * our interpretations of the lines (.ours) are hidden, and a character whose title is a decided sense shows its
+ * drawing title (.t-drawing instead of .t-ours); a quiet line at the top says the mode is on. Off, nothing changes. */
+.t-drawing, .blank-bar { display: none; }
+html.blank .ours, html.blank .t-ours { display: none; }
+html.blank .t-drawing { display: inline; }
+html.blank .blank-bar { display: block; }
+.blank-bar {
+  color: var(--muted);
+  font-size: var(--text-small);
+  font-style: italic;
+  text-align: center;
+  margin: 0 0 1rem;
+}
+.blank-bar a { color: var(--muted); }
+.blank-bar a:hover, .blank-bar a:focus-visible { color: var(--color); }
+
+/* the settings page */
+.settings { margin: 1.5rem 0; }
+.settings .setting { display: flex; align-items: center; gap: 0.6rem; cursor: pointer; font-size: 1.1rem; }
+.settings .setting input { width: 1.1rem; height: 1.1rem; accent-color: var(--link-color); }
+.settings .setting-desc { color: var(--muted); font-size: var(--text-small); margin-top: 0.5rem; }
+footer.site .sep { color: var(--muted); }
