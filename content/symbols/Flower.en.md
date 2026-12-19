@@ -3,17 +3,6 @@ title: Flower
 ---
 In the drawings: 不 (for some, the calyx of the flower 柎).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry flower): the flower is the transient, spring, beauty; by its shape, the centre, and therefore an archetypal image of the soul.
-* [[Chevalier Gheerbrant]] (p. 393): a passive principle; the calyx receives the rain and the dew of heaven; the flower that comes out of the earth and the water is manifestation. Flowers are archetypal figures of the soul.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* [[Cirlot]] and Chevalier & Gheerbrant quote the 太乙金華宗旨 ("The Secret of the Golden Flower", a late Taoist text, published by Richard Wilhelm and Jung in 1929).
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

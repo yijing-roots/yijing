@@ -3,18 +3,6 @@ title: Child
 ---
 In the drawings: 子 (the child with a large head, waving its arms); 字 (the child under the roof).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry child): symbol of the future, opposed to the old man (the past); but also the new simplicity that the transformed old man reaches. For Jung, the children of dreams and myths are formative forces of the unconscious, beneficial and protective; the child is the fruit of the union of the unconscious with consciousness, and one dreams of it when a great inner change is near. The divine child who solves riddles is an archetypal figure.
-* [[Chevalier Gheerbrant]] (p. 189): childhood is innocence, the state before the fall, spontaneity: it is the meaning the Taoists give it ("despite your age, you have the freshness of a child", Zhuangzi, ch. 6).
-* [[Chetwynd]] (PDF p.95): the child is dependent and vulnerable, and may keep primitive desires that need to be transformed slowly in the light of consciousness. Every god represented as a child is a function of the psyche still in a primordial state.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant quote the [[Zhuangzi]] (ch. 6) and the Laozi: the sage becomes again like the newborn child.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

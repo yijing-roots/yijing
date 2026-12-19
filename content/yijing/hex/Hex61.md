@@ -14,6 +14,13 @@ name:
     mw: 中復
     wj: 中[[unk-char-bao]]
     sh: …
+    hh: "□□"
+  source_notes:
+    hh: "下經 31"
+  source_tips:
+    hh:
+      pt-br: "O nome (dois caracteres) se perdeu; a glosa é 中俘 (Li Ling lê 中孚)."
+      en: "The name (two characters) is lost; the gloss is 中俘 (Li Ling reads 中孚)."
 
 zhouyi: # judgement
   sources:

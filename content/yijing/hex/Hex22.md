@@ -16,6 +16,15 @@ name:
     fu: 賁
     ma: "岑[[𩃟-ma]]"
     sh: …
+    hh: "賁"
+  source_notes:
+    hh:
+      pt-br: "上經 2□ (22)"
+      en: "上經 2□ (22)"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 賁者，訪也, \"賁 é 訪 (visitar, consultar)\"."
+      en: "The slip's gloss: 賁者，訪也, \"賁 is 訪 (to visit, to consult)\"."
 
 zhouyi: # judgement
   sources:

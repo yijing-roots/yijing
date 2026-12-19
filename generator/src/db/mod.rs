@@ -27,7 +27,7 @@ pub struct DB
 }
 
 /** the usage-page suffixes, in the order we look for an image of a character */
-const USAGE_SUFFIXES: &[&str] = &["mw", "sh", "fu", "tsi", "xp", "dh", "wj", "ma"];
+const USAGE_SUFFIXES: &[&str] = &["mw", "sh", "fu", "tsi", "xp", "dh", "wj", "ma", "hh"];
 
 /** escapes text for html */
 fn esc(s: &str) -> String

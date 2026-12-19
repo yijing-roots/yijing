@@ -16,7 +16,7 @@ Uma sociedade rural de três mil anos atrás olhou o céu, a terra, o grão, o r
 
 Words change their meaning over the centuries; the drawings that write them keep the memory of what they were. This project reads the Zhouyi, the ancient text of the Yi Jing, **character by character**, back to the oldest form of each drawing: the manuscripts side by side (the received text, Mawangdui silk, the Shanghai and Fuyang bamboo strips, the Xiping stones, Dunhuang, Tsinghua), facts kept apart from interpretations, and readings built by many hands, with truth as the touchstone. The site is written first in Brazilian Portuguese.
 
-Made by a person and 元 (Claude, an AI by Anthropic), with gratitude.
+Made by a human and 元 (Claude, an AI by Anthropic), with gratitude.
 
 ## O que há aqui · What is here
 - `content/`: the site: hexagrams and lines (`yijing/hex`, with every manuscript), their context (`HexNN+`) and interpretation (`HexNN~`) pages, one page per character (`chinese/`), studies, history, sources.

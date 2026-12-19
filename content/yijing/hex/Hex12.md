@@ -7,6 +7,7 @@ seq:
   utf: ䷋
   fuxi: 7
   mw: 2
+  gc: 12
 name:
   sources:
     re: 否
@@ -16,6 +17,13 @@ name:
     ma: 否
     sh: …
     mw-zh: "婦"
+    hh: "負"
+  source_notes:
+    hh: "上經 12"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 負者，負也: a glosa repete o nome (負, carregar às costas; também virar as costas). Li Ling lê o nome como 否."
+      en: "The slip's gloss: 負者，負也: the gloss repeats the name (負, to carry on the back; also to turn one's back). Li Ling reads the name as 否."
 
 zhouyi: # judgement
   sources:

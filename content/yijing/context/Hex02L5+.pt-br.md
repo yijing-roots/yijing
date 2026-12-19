@@ -17,6 +17,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **二三子問** ([[Ersanzi wen]], col. 21上-21下; [[Jicheng III]] p.52 do PDF): cita 黃常元吉 (常 por 裳, como o nosso mw). Confúcio: "元 é o começo do bem"; o resto está perdido.
 * **衷** ([[Yi zhi yi]], col. 27上; [[Jicheng III]] p.102 do PDF): 黃常元吉 é "ter e não mostrar".
 * **衷** ([[Yi zhi yi]], col. 40下-41下; [[Jicheng III]] p.108 do PDF): cita 黃常，元吉. Confúcio: "é o refinamento denso que não se mostra" (尉文而不發): o letrado guarda a sua luz dentro e é malhado por fora; não usa a sua brancura para mostrar a negrura dos outros, e assim o seu refinamento brilha cada vez mais.
+* **二三子問** ([[Ersanzi wen]], col. 3上-4上; [[Jicheng III]] p.44-45 do PDF): falando do dragão, Confúcio diz que as palavras 黃常 "chegam perto disso" (近之矣), ao lado de 不習 ([[Hex02L2]]); ver [[Hex01+]].
 
 ## Comentários antigos
 * **干寶** (via [[Zhouyi Jijie]], 卷2): 黃，中之色。裳，下之飾。……陰登於五，柔居尊位，若成昭之主，周霍之臣也。百官總己，專斷萬機 — repete as palavras de 子服惠伯 (黃，中之色。裳，下之飾; ver Ecos) e vê o regente que governa pelo rei, como 周公.

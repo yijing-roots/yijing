@@ -3,18 +3,6 @@ title: Foot
 ---
 In the drawings: 往 (the foot 止 over 王); 咎 (the foot that comes down on the person); 復 (the foot 夂 under the house).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry foot): an ambivalent symbol: for Jung, the foot links man directly to the reality of the earth; for Diel, the foot is the soul, because it holds man upright.
-* [[Chevalier Gheerbrant]] (p. 397): footprints: the Buddha who measures the universe with seven steps in each direction, Vishnu with three steps (the earth, the middle space and the sky). The footprints of God and of the saints are venerated on earth.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant cite the footprint of the 真人, the "true man" of the Chinese tradition.
-* A fact on the Chinese side: the Shijing (大雅, 生民) tells that the mother of the Zhou, 姜嫄, conceived by stepping in the footprint of the god: "履帝武敏歆" (checked in the downloaded text).
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

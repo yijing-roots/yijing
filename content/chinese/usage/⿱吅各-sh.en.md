@@ -17,7 +17,7 @@ In the judgement of [[Hex45]] (王假有廟), where the received text has 假 ("
 * **Composition:** ⿱吅各
     * 吅: two mouths side by side (speaking loudly, calling).
     * 各: a foot (夂) arriving at an entrance or a pit (口): "to arrive"; it gives the sound.
-* The Mawangdui manuscript writes 段 (read 假), and the received text 假.
+* The Mawangdui manuscript writes 叚 (read 假), and the received text 假.
 * The name ⿱吅各 only describes the printed form; it does not exist in Unicode.
 * The [[CUHK Lexis]] links the 假 of this line to the 各 of the bronzes: the 卲各 of the bronzes is the 昭假 of the received texts, "calling (the spirits) so that they come". On the 㝬鐘 (Western Zhou, king 厲王): "用卲各丕顯祖考先王", "to call the illustrious ancestors and the former kings" (reading of 郭沫若). The [[CUHK Lexis]] quotes, as an example of 假 = "to arrive", the 王假有家 of [[Hex37]], a phrase like the one in this judgement.
 

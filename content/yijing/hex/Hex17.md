@@ -19,6 +19,13 @@ name:
       [[陵-sh]]
     mw-xc: "隋"
     mw-zh: "隋"
+    hh: "⿰彳有"
+  source_notes:
+    hh: "上經 17"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: ⿰彳有者，相⿰彳有也, \"seguir-se um ao outro\" (Li Ling lê 隨). O nome impresso é 彳 + 有 (não está no Unicode) ou 循 (彳 + 盾): nem as imagens ampliadas do livro decidem. 相循 é uma expressão comum, o que favorece 循."
+      en: "The slip's gloss: ⿰彳有者，相⿰彳有也, \"to follow one another\" (Li Ling reads 隨). The printed name is 彳 + 有 (not in Unicode) or 循 (彳 + 盾): not even the zoomed images of the book decide. 相循 is a common phrase, which favours 循."
 
 zhouyi: # judgement
   sources:

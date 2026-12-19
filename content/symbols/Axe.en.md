@@ -3,17 +3,6 @@ title: Axe
 ---
 In the drawings: 所 (the axe 斤 beside the door); 吉 (for some, the axe 士 over the mouth).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry axe): the power of light; it is equivalent to the sword, the hammer and the cross. The double-bladed axe, from the Mediterranean to India, is linked to sacrifice.
-* [[Chevalier Gheerbrant]] (p. 59): the axe falls fast like lightning and gives off sparks: that is why every culture links it to thunder, rain and fertility. For the psychologist, it is the intervention that cuts and creates the individual.
-
-## On China, in the dictionaries
-What the dictionaries say about China was not checked in the Chinese sources, unless it is said.
-
-* Chevalier & Gheerbrant: the Chinese of the Tang dynasty called stone axes "thunder stones", fallen from the sky; and an old Chinese custom links the axe to marriage (the Shijing, 豳風, 伐柯: "伐柯如何？匪斧不克。取妻如何？匪媒不得", "how is an axe handle cut? without an axe, it cannot be done; how is a wife taken? without a matchmaker, it cannot be had"; checked in the downloaded text).
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

@@ -7,6 +7,7 @@ seq:
   utf: ䷗
   fuxi: 32
   mw: 39
+  gc: 31
 name:
   sources:
     re: 復
@@ -17,6 +18,13 @@ name:
     wj: 復
     ma: 復
     sh: …
+    hh: "復"
+  source_notes:
+    hh: "上經 24"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 復者，反也, \"復 é voltar\". Esta tira tem foto no livro."
+      en: "The slip's gloss: 復者，反也, \"復 is to return\". This slip has a photo in the book."
 
 zhouyi: # judgement
   sources:

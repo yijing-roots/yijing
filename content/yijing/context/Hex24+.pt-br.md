@@ -12,6 +12,12 @@ title: Hex24 - contexto
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) citam este hexagrama:
 
 * **衷** ([[Yi zhi yi]], col. 44上-46下; [[Jicheng III]] p.110 do PDF): na lista dos hexagramas da virtude: 復 é "a raiz da virtude".
+* **衷** ([[Yi zhi yi]], col. 4上; [[Jicheng III]] p.93 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 復之卦留□□□而周，所以人槼(?)也: "o hexagrama 復 … e dá a volta (周)" (lacunar; o último caractere é incerto).
+
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 复. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.178):
+    * tira sem número: 「复曰昔者陼王卜复白雉□…」
+* **[[Guicang]] transmitido:** o nome é 復 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
 
 ## Comentários antigos
 * **何妥** (via [[Zhouyi Jijie]], 卷6): 復者，歸本之名。群陰剝陽，至於幾盡，一陽來下，故稱反復。 — "復 é o nome de voltar à raiz": as yin desgastaram o yang quase até o fim, e um yang volta embaixo.
