@@ -7,6 +7,7 @@ seq:
   utf: ䷷
   fuxi: 13
   mw: 52
+  gc: 23
 name:
   sources:
     re: 旅
@@ -18,6 +19,13 @@ name:
     ma: 旅
     sh: |
       [[⿺辶旅-sh]]
+    hh: "旅"
+  source_notes:
+    hh: "下經 26"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 旅者，□也 (ilegível)."
+      en: "The slip's gloss: 旅者，□也 (illegible)."
 
 zhouyi: # judgement
   sources:

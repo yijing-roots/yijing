@@ -6,6 +6,10 @@ title: Hex40 - context
 * **其來**
     * 彼留子嗟，將其來施施 ([[Shijing]], 國風 丘中有麻): "that 子嗟 of 留: may he come, slowly".
 
+## In the Guicang (歸藏)
+* **[[Wangjiatai]]:** no slip of this hexagram in the published transcriptions.
+* **[[Guicang]] (transmitted):** the name is 荔 in the list of the [[Xixi Yishuo]] (李過, Song dynasty), followed by 馬國翰.
+
 ## Old commentaries
 * [[Jingdian Shiwen]]: 解〈音蟹序卦云緩也震宫二世卦〉……坼〈勑宅反文云裂也廣雅云分也馬陸作宅云根也〉 — the [[Xugua]]: 解 is 緩, "to loosen". In the 彖 (甲坼): the [[Shuowen Jiezi]]: 坼 is 裂, "to split" (the husk of the seeds); **馬融** and **陸績** write 宅 and explain it as 根, "root".
 * **虞翻** (via [[Zhouyi Jijie]], 卷8): 夙，早也。離為日，為甲。日出甲上，故早也。 — "early": the sun (離) rises over 甲 (the east).

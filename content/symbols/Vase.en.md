@@ -3,12 +3,6 @@ title: Vase
 ---
 In the drawings: 即 (the person kneeling before the grain vessel 皀).
 
-## In the symbol dictionaries
-Readings from comparative mythology and Jung's psychology (the archetypes of the collective unconscious). They are interpretations, summarised by us.
-
-* [[Cirlot]] (entry vase and vessel): the full vase is linked to the plant of life and to fertility; the container in general is the place where the forces mix and give rise to the material world, and hence the feminine womb.
-* [[Chevalier Gheerbrant]] (p. 1059): in the Kabbalah, the vase is the treasure; the alchemical vessel is the place where miracles happen, the womb where the new birth is formed.
-
 ## In ancient China
 From the books on ancient China (the quotations of the Shijing, the Shangshu and the Zuozhuan were checked in the downloaded texts).
 

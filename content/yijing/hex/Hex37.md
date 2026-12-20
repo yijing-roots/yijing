@@ -7,6 +7,7 @@ seq:
   utf: ䷤
   fuxi: 43
   mw: 63
+  gc: 35
 name:
   sources:
     re: 家人
@@ -16,6 +17,13 @@ name:
     wj: 散
     ma: 散家人
     sh: …
+    hh: "家人"
+  source_notes:
+    hh: "下經 7"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 家人者，□人也, \"家人 é □ pessoa\" (um caractere ilegível)."
+      en: "The slip's gloss: 家人者，□人也, \"家人 is □ person\" (one character illegible)."
 
 zhouyi: # judgement
   sources:

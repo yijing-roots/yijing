@@ -7,6 +7,7 @@ seq:
   utf: ䷠
   fuxi: 15
   mw: 3
+  gc: 58
 name:
   sources:
     re: 遯
@@ -19,6 +20,13 @@ name:
     ma: "[[𨔵-ma]]"
     mw-zh: "掾"
     jd: "𨔵（又）; 遁（又）"
+    hh: "□"
+  source_notes:
+    hh: "下經 3"
+  source_tips:
+    hh:
+      pt-br: "O nome e a glosa se perderam (Li Ling: talvez fosse 豚; não se pode saber)."
+      en: "The name and the gloss are lost (Li Ling: perhaps 豚; it cannot be known)."
 
 zhouyi: # judgement
   sources:

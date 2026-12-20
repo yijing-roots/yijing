@@ -76,13 +76,20 @@ fn source_note(ctx: &Ctx, source: HexSource, note: &str, work: Work) -> Markup
 }
 
 /** the rows of the sources that `pick` keeps, side by side (None when there is none): the received text open on the
- * page, the others (the manuscripts) in the folded group */
-fn source_rows(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work, pick: impl Fn(HexSource) -> bool) -> Option<Markup>
+ * page, the others (the manuscripts) in the folded group. `tips_below`: the longer notes (`source_tips`) are written
+ * in full under the rows, where their Chinese words keep their links and hover, and the ※ of the row points to them
+ * (Cauê, 2026-12-19: in a tooltip the Haihun glosses could not be clicked); else (a row open on the page, e.g. `sg`)
+ * they stay behind the ※, on hover / tap */
+fn source_rows(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work, tips_below: bool, pick: impl Fn(HexSource) -> bool) -> Option<Markup>
 {
   let marks = |m: Markup| if work == Work::Zhouyi { fw(m) } else { m };
   // the simplified text is not very useful for our work here
   let rows: Vec<(HexSource, &str)> = msl.sources.to_vec().into_iter().filter(|(s, _)| *s != HexSource::Simplified && pick(*s)).collect();
   if rows.is_empty() { return None; }
+  let lang = ctx.t.lang;
+  let tip_of = |source: &HexSource| msl.source_tips.get(source).and_then(|n| n.get(lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))).map(|t| t.to_owned());
+  let tip_id = |source: &HexSource| format!("nota-{}-{}", path, source.alias());
+  let below: Vec<(HexSource, String)> = if tips_below { rows.iter().filter_map(|(s, _)| tip_of(s).map(|t| (*s, t))).collect() } else { Vec::new() };
   Some(html!
   {
     section.sources
@@ -92,24 +99,54 @@ fn source_rows(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLan
         {
           dt {
             (source_cite_in(ctx, source, work))
-            // a note in the reader's language, or the one there is
-            @if let Some(note) = msl.source_notes.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) { (source_note(ctx, source, note, work)) }
-            // a longer note, behind a ※ (shown on hover / tap)
-            @if let Some(tip) = msl.source_tips.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) {
-              " " span.ref-mark.has-tip tabindex="0" aria-label=(ctx.t.tr_details) { "※" span.tip-body { (mkdwn_inline(ctx, db, docs, tip, &format!("{}.source_tips", path))) } }
+            // a longer note: written under the rows, the ※ points to it; or behind the ※ (shown on hover / tap)
+            @if let Some(tip) = tip_of(&source) {
+              @if tips_below {
+                " " a.ref-mark href=(format!("#{}", tip_id(&source))) aria-label=(ctx.t.tr_details) { "※" }
+              } @else {
+                " " span.ref-mark.has-tip tabindex="0" aria-label=(ctx.t.tr_details) { "※" span.tip-body { (mkdwn_inline(ctx, db, docs, &tip, &format!("{}.source_tips", path))) } }
+              }
             }
+            // a note in the reader's language, or the one there is (after the ※, so the ※ stays by the alias when
+            // the note goes under it)
+            @if let Some(note) = msl.source_notes.get(&source).and_then(|n| n.get(ctx.t.lang).or_else(|| Language::ALL.iter().find_map(|l| n.get(*l)))) { (source_note(ctx, source, note, work)) }
           }
           dd lang="zh-Hant" translate="no" { (marks(mkdwn(ctx, db, docs, &text.replace("\n", "\n\n"), &format!("{}.sources.text", path)))) }
+        }
+      }
+      @if !below.is_empty()
+      {
+        div.src-tips {
+          @for (source, tip) in &below
+          {
+            p.src-tip id=(tip_id(source)) {
+              span.src-tip-mark { "※ " } (source_cite_in(ctx, *source, work)) span.sep { " · " }
+              (mkdwn_inline(ctx, db, docs, tip, &format!("{}.source_tips", path)))
+            }
+          }
         }
       }
     }
   })
 }
 
-/** the received text of a passage (open on the page) */
+/** the text of a passage open on the page: our suggested text (`sg`, the text we read, chosen from the sources) when
+ * there is one, else the received text (Cauê, 2026-12-16, Hex55L2); the received text then stays with the others in
+ * the folded group. In the blank-page mode (view::blank) the received text is open instead, and `sg` stays only in
+ * the folded group (Cauê, 2026-12-19): both are written, the css shows one (`.ours` / `.blank-only`) */
 fn received(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Option<Markup>
 {
-  source_rows(ctx, db, docs, msl, path, work, |s| s == HexSource::Received)
+  if !msl.sources.to_vec().iter().any(|(s, _)| *s == HexSource::Suggested)
+  {
+    return source_rows(ctx, db, docs, msl, path, work, false, |s| s == HexSource::Received);
+  }
+  let sg = source_rows(ctx, db, docs, msl, path, work, false, |s| s == HexSource::Suggested);
+  let re = source_rows(ctx, db, docs, msl, path, work, false, |s| s == HexSource::Received);
+  Some(html!
+  {
+    @if let Some(s) = sg { div.ours { (s) } }
+    @if let Some(r) = re { div.blank-only { (r) } }
+  })
 }
 
 /** the sources of a passage side by side, the received text first, to compare: the manuscripts, the stone
@@ -117,21 +154,24 @@ fn received(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, 
 fn manuscripts(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Option<Markup>
 {
   if !msl.sources.to_vec().iter().any(|(s, _)| *s != HexSource::Received && *s != HexSource::Simplified) { return None; }
-  source_rows(ctx, db, docs, msl, path, work, |_| true)
+  source_rows(ctx, db, docs, msl, path, work, true, |_| true)
 }
 
-/** our translations of a passage, in the reader's language (open on the page) */
+/** our translations of a passage, in the reader's language (open on the page; hidden in the blank-page mode,
+ * view::blank) */
 fn translations(ctx: &mut Ctx, db: &DB, docs: &mut Document, msl: &MultiSourceLang, path: &str, work: Work) -> Markup
 {
   html!
   {
-    @if let Some(translations) = msl.translations.get(&ctx.t.lang)
+    @if let Some(translations) = msl.translations.get(&ctx.t.lang).filter(|t| !t.is_empty())
     {
+      div.ours {
       @let mut first = true;
       @for (ti, entry) in translations.iter().enumerate()
       {
         (add_or(&mut first, ctx))
         (translation(ctx, db, docs, entry, &format!("{}.translations.{}.{}", path, ctx.t.lang.as_str(), ti), work))
+      }
       }
     }
   }
@@ -286,7 +326,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
       // the name is a live character like the others (its page, its tooltip, every other 困 marked on hover);
       // our translation of it right under it, as its caption (css .name-tr)
       @if let Some(n) = &name_zh { h1.chinese { (n) } }
-      @if let Some(tr) = name_tr { div.name-tr { (tr) } }
+      @if let Some(tr) = name_tr { div.name-tr.ours { (tr) } }
       h2.vh { ("Zhou Yi") }
     }
     @if let Some(t) = text { (t) }
@@ -308,6 +348,11 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
             dd { (format!("#{}",seq.fuxi)) }
             dt { cite data-tooltip=(ctx.t.seq_mw) { "mw" } }
             dd { (format!("#{}",seq.mawangdui)) }
+            @if let Some(gc) = seq.gc
+            {
+              dt { cite data-tooltip=(ctx.t.seq_gc) { "gc" } }
+              dd { (format!("#{}",gc)) }
+            }
           }
         }
         // on a hexagram page, the name and the judgement apart

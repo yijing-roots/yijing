@@ -15,6 +15,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 * **繫辭** ([[Mawangdui Xici]], col. 4上; [[Jicheng III]] p.65 do PDF): o senhor, parado, observa as imagens e saboreia as palavras; em movimento, observa as mudanças e saboreia os oráculos: por isso 自天右之，吉无不利 (右, como o nosso mw).
 * **繫辭** ([[Mawangdui Xici]], col. 25下-26上; [[Jicheng III]] p.75 do PDF): 右 "é ajudar": o céu ajuda quem obedece, as pessoas ajudam quem é de confiança.
+* **繫辭** ([[Mawangdui Xici]], col. 34上-34下; [[Jicheng III]] p.78 do PDF): no trecho das invenções (o Imperador Amarelo, 堯 e 舜 fizeram as coisas mudar sem cansar o povo): quando o Yi chega ao fim, muda; mudando, passa; passando, dura: "por isso 自天右之，吉无不利" (como no 繫辭下 recebido).
 
 ## Comentários antigos
 * **虞翻** (via [[Zhouyi Jijie]], 卷4): 右，助也。……天之所助者順，人之所助者信。履信思順，又以尚賢，故「自天右之，吉無不利」。 — "ajudar", com as palavras do [[Xici]] (ver acima).

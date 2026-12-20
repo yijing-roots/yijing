@@ -7,6 +7,7 @@ seq:
   utf: ䷆
   fuxi: 16
   mw: 37
+  gc: 7
 name:
   sources:
     re: 師
@@ -16,6 +17,13 @@ name:
     wj: 帀
     ma: 師
     sh: 帀
+    hh: "師"
+  source_notes:
+    hh: "上經 7"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 師者，將也, \"師 é comandar (o general)\"."
+      en: "The slip's gloss: 師者，將也, \"師 is to command (the general)\"."
 
 zhouyi: # judgement
   sources:

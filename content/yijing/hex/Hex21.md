@@ -18,6 +18,13 @@ name:
     sh: …
     mw-zh: "筮閘"
     mw-xc: "筮蓋"
+    hh: "□□"
+  source_notes:
+    hh: "上經 21"
+  source_tips:
+    hh:
+      pt-br: "O nome (dois caracteres) se perdeu. Glosa: …者，□蓋也 (蓋, cobrir; o caractere antes é ilegível)."
+      en: "The name (two characters) is lost. Gloss: …者，□蓋也 (蓋, to cover; the character before it is illegible)."
 
 zhouyi: # judgement
   sources:

@@ -7,6 +7,7 @@ seq:
   utf: ䷚
   fuxi: 33
   mw: 15
+  gc: 18
 name:
   sources:
     re: 頤
@@ -17,6 +18,13 @@ name:
     wj: 亦
     ma: 頤
     sh: 頤
+    hh: "頤"
+  source_notes:
+    hh: "上經 27"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 頤者，□也 (ilegível)."
+      en: "The slip's gloss: 頤者，□也 (illegible)."
 
 zhouyi: # judgement
   sources:

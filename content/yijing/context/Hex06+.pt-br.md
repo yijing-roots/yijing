@@ -10,6 +10,17 @@ title: Hex06 - contexto
 * **大人**: ver [[Hex01L2+]].
 * **大川**: ver [[Hex05+]].
 
+## Nos comentários de Mawangdui
+
+Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:
+
+* **衷** ([[Yi zhi yi]], col. 3上, 5上, 7上 e 8下; [[Jicheng III]] p.92-96 do PDF): na lista do 衷 que dá a cada hexagrama uma frase curta (col. 3上-10上, muito lacunar): 訟 (escrito 容) aparece quatro vezes: "é obter a dúvida" (得之疑也); "perde-se em si mesmo…" (失諸已, lacunar); "é obter a distinção" (得辨也); e 容獄凶得也, que fala de processo (獄) e de desgraça (凶) (sentido incerto).
+
+## No Guicang (歸藏)
+* **[[Wangjiatai]]:** o nome é 讼. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.175):
+    * tira sem número: 「讼曰昔者□□卜讼启□□□…」
+* **[[Guicang]] transmitido:** o nome é 訟 na lista do [[Xixi Yishuo]] (李過, dinastia Song), seguida por 馬國翰.
+
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 訟〈才用反爭也言之於公也……〉 — 訟 é 爭, "disputa", "levar a questão ao público (ao senhor)".
 * **鄭玄** (via [[Jingdian Shiwen]]): 訟〈……鄭云辯則曰訟……〉 — 辯財曰訟, "disputar bens é 訟".

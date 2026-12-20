@@ -10,7 +10,7 @@ use crate::model::yijing::{HexSource, Work};
 /** the sources that are transcribed line by line (the others appear only in the variants) */
 const MAIN: &[HexSource] = &[
   HexSource::Received, HexSource::Shanghai, HexSource::Tsinghua, HexSource::Wangjiatai, HexSource::Mawangdui,
-  HexSource::Fuyang, HexSource::Xiping, HexSource::Dunhuang, HexSource::MaGuohan,
+  HexSource::Fuyang, HexSource::Haihun, HexSource::Xiping, HexSource::Dunhuang, HexSource::MaGuohan,
 ];
 
 fn cite(ctx: &Ctx, s: HexSource, work: Work) -> Markup

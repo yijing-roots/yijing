@@ -22,6 +22,7 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 * **衷** ([[Yi zhi yi]], col. 22上; [[Jicheng III]] PDF p.101): the 炕龍 of 鍵 is the first of the "five texts" that show the flaw of the firm: moving without knowing how to keep still.
 * **衷** ([[Yi zhi yi]], col. 26上; [[Jicheng III]] PDF p.102): 炕龍有悔 is "high and quarrelsome" (高而爭).
 * **衷** ([[Yi zhi yi]], col. 31上-31下; [[Jicheng III]] PDF p.104): whoever rises and cuts the ties with those below does not stay long in the place and piles up faults.
+* **衷** ([[Yi zhi yi]], col. 29上-30下; [[Jicheng III]] PDF p.104): describing 鍵, it says that the dragon "lives below and reaches above": below it is 潛, above it is 亢 (see [[Hex01+]]).
 
 ## Old commentaries
 * **子夏傳** (via [[Jingdian Shiwen]]): 亢〈苦浪反子夏傳云極也廣雅云髙也〉 — 亢 is 極, "the extreme"; the [[Guangya]]: 高, "high".
