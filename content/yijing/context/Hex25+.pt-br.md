@@ -23,3 +23,9 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 无妄〈亡亮反无妄无虚妄也文云妄亂也馬鄭王肅皆云妄猶望謂无所希望也巽宫四世卦〉 — 无妄 é "sem falsidade, sem vazio"; o [[Shuowen Jiezi]]: 妄 é 亂, "desordem"; **馬融**, **鄭玄** e **王肅**: 妄 é como 望, "esperar, desejar": 无妄 é "não esperar nada".
 * **何妥** (via [[Zhouyi Jijie]], 卷6): 乾上震下，天威下行，物皆絜齊，不敢虛妄也。 — o céu (乾) em cima e o trovão (震) embaixo: "a majestade do céu desce, as coisas todas se purificam e não ousam ser falsas".
+
+## As nossas vozes
+**A confirmação:** perguntamos ao Yi pelo nome e veio [[Hex19L4]]: 至臨，无咎, "chegar ao 臨: não há erro". 臨 é a pessoa que se inclina e olha de cima; 至, a flecha que chega ao chão. O olhar de cima não é o erro: o erro é ficar lá em cima, como no 望 (o olho no monte, de longe). Quando o olhar desce e chega às coisas, não há erro. E a glosa do Haihun diz do nome: 無亡者，非其事而至者, "é o que chega sem ser coisa sua": o mesmo 至.
+
+---
+A conversa inteira, como foi: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-19%20Hex25%20Hex30.md).
