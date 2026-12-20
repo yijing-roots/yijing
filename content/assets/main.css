@@ -1515,11 +1515,11 @@ article.laozi .sources dt .src-note .sep { display: none; }
 /* the hexagram and line pages too (Cauê, 2026-12-19): a note after the alias in the same line made the column of
  * aliases wide for every row of the group (Hex54: "hh · 下經 24 (duas tiras)"); under the alias, in a narrow column,
  * the texts keep their place */
-article.hex .sources dl { grid-template-columns: fit-content(8rem) minmax(0, 1fr); }
+article.hex .sources:not(.variants) dl { grid-template-columns: fit-content(8rem) minmax(0, 1fr); }
 article.hex .sources dt .src-note { display: block; white-space: normal; font-size: 0.9em; }
 article.hex .sources dt .src-note .sep { display: none; }
 @media (max-width: 699px) {
-  article.hex .sources dl { grid-template-columns: fit-content(6.5rem) minmax(0, 1fr); }
+  article.hex .sources:not(.variants) dl { grid-template-columns: fit-content(6.5rem) minmax(0, 1fr); }
 }
 /* inside "Manuscritos" the column has one width, so the groups (Nome, Zhou Yi) line up */
 article.hex .fold .sources:not(.variants) dl { grid-template-columns: 4.5rem minmax(0, 1fr); }
