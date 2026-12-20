@@ -5,7 +5,7 @@ title: Hex58 - context
 * **兌** (to open, to clear)
     * 柞棫拔矣，行道兌矣 ([[Shijing]], 大雅 緜): "the bushes pulled up, the roads are open (兌)".
     * 帝省其山，柞棫斯拔，松柏斯兌 ([[Shijing]], 大雅 皇矣): "the god looked at the mountain: the bushes pulled up, the pines and cypresses cleared". In the poems, 兌 is "open, free"; the sense "joy" (說) is that of the tradition.
-* **The name in Mawangdui:** 奪, "to take by force", where the received text has 兌. In [[Hex33]], Tsinghua writes the name 敚, the old form of 奪, and Mawangdui has 奪 in line 2 (莫之勝奪, received 莫之勝說).
+* **The name in Mawangdui:** 奪, "to take by force", where the received text has 兌. In [[Hex33]], Tsinghua writes the name 敚, the old form of 奪 for the [[Shuowen Jiezi]] (on the bronzes, 奪 already in the Western Zhou; 敓 only in the Warring States), and Mawangdui has 奪 in line 2 (莫之勝奪, received 莫之勝說).
 
 ## In the Mawangdui commentaries
 
