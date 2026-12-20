@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex25
+  pt-br: Hex25 - Não há vazio no coração (não há o não há)
   en: Hex25
 seq:
   kingwen: 25
@@ -31,7 +31,7 @@ name:
     pt-br:
       - phrases:
           - o: 无妄
-            t: Não há vazio no coração
+            t: Não há vazio no coração (não há o não há)
 
 zhouyi: # judgement
   sources:
