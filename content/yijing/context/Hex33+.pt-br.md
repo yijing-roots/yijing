@@ -9,7 +9,7 @@ title: Hex33 - contexto
     * Xangai [[𬛊-sh]]: 肉 e 㒸, que é 八 sobre 豕, o porco.
     * Mawangdui 掾 (mão e 彖) e Fuyang 椽 (madeira e 彖): 彖 é, para o [[Shuowen Jiezi]], "彖，豕走也", "o porco que corre" (veja [[彖]]).
     * Guicang de 王家臺 e de 馬國翰 [[𨔵-wj]]: 辶 "andar" e 彖, o porco que corre.
-    * Tsinghua 敚: a exceção, sem porco. 敚 é a forma antiga de 奪, "tomar à força" ([[Shuowen Jiezi]]: "敓，彊取也"; veja [[敚]]).
+    * Tsinghua 敚: a exceção, sem porco. 敚 é a forma antiga de 奪, "tomar à força" ([[Shuowen Jiezi]]: "敓，彊取也"; veja [[敚]]). Nos bronzes, porém, 奪 já está nos Zhou do Oeste, e a escrita 敓 só aparece nos Reinos Combatentes, a época das tiras de Tsinghua.
 * **奪 também na linha 2:** onde o recebido tem 莫之勝說, Mawangdui escreve 莫之勝奪 ([[Hex33L2]]). O nome de Tsinghua e a linha 2 de Mawangdui têm a mesma palavra, "tomar à força".
 * **奪 e 兌:** o mesmo encontro está no [[Hex58]]: onde o recebido tem o nome 兌 (nos poemas, "aberto, desimpedido"; o [[Shuowen Jiezi]]: "兌，說也", lido "alegria"), Mawangdui escreve 奪, "tomar à força". 敚 é 兌 com 攵, a mão com a vara.
 * **As palavras das linhas:** L1 遯尾, "o rabo" (Xangai 丌尾, "o seu rabo"); L2 執之用黃牛之革, "prendê-lo com couro de boi amarelo"; L3 係遯, "amarrado" (e 畜臣妾, 畜 "criar", como se criam animais); L6 肥遯, "gordo".
