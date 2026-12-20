@@ -35,5 +35,13 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. O [[CUHK Lexis]] estava fora do ar
     * Tiras de bambu de Chu (包山): ![tiras de Chu](/chinese/pict/hist/車-1179_8_0-wbg.png) — [[Zi Tools]] 1179_8_0.
 * O [[Xiaoxuetang]] arquiva sob 乘 muitas formas de Chu com 車 (曾侯乙, 包山, 望山): em Chu o 乘 "montar (num carro)" era escrito com o carro.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𨍱 está fora do Big5, que o banco usa, e não se pode buscar. Buscamos [[乘]], a palavra do texto recebido: 56 registros, e vimos todos; 23 são dos Zhou do Oeste (21 peças):
+    * "A parelha (de quatro cavalos)", nos presentes: 易汝馬乘, "dou-te uma parelha de cavalos" (集成 4184-4187, fim); o rei dá 乘馬 (虢季子白盤, 集成 10173, fim); 取良馬乘, "tomou uma parelha de bons cavalos" (集成 4262-4265, meio).
+    * Contar carros: 戎車百乘, "cem carros de guerra" (禹鼎, 集成 2833, fim); 孚車十乘, "capturou dez carros" (集成 2835, fim).
+    * "Subir, embarcar": 王乘于舟, "o rei subiu no barco" (集成 6015, início); 乘辟舟 (新收 NA0698, início ou meio).
+    * O banco escreve sempre 乘: não se vê se algum tem o 車 embaixo.
+
 ## Interpretações
 * (interpretação nossa) O 車 diz qual montaria: subir no carro, que é a imagem do [[Hex40L3]] (carregar às costas e andar de carro).
+* *(interpretação nossa)* Nos bronzes dos Zhou do Oeste, 乘 já anda com carros e cavalos (a parelha, os carros contados), e "subir" aparece com o barco: o 車 de Xangai escreve por extenso uma ligação que 乘 já tinha.
