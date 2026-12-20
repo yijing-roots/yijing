@@ -35,6 +35,9 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/復-46_6_2-wbg.png) — [[Zi Tools]] 46_6_2.
     * [[Shuowen Jiezi]]: “復，往來也。从彳，复聲。”
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𰻇 está fora do Big5 e não se pode buscar como tal. Para 復 e 复 nos bronzes (voltar, devolver, tomar de volta), veja [[復]].
+
 ### Na literatura
 * [[Tsinghua IV]], nota 22: Variante de 復 ("voltar"). Ainda não lemos outros estudos sobre esta forma.
 
