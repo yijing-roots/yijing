@@ -47,6 +47,13 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos sacrifícios, um vivo, o 尸, tomava o lugar do morto e recebia as oferendas e a comida. Como só o 尸 se sentava assim durante o rito, a postura deu nome à função. Os textos falam em "坐尸" e "立尸" (o 尸 sentado ou de pé, conforme a dinastia).
     * 尸 também designava a tabuleta do morto: "載尸以行", "levar o 尸 no carro e partir", no [[Shiji]].
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𫵖 está fora do Big5 e não se pode buscar como tal. A busca de 尸 dá 171 registros nos bronzes, e vimos todos; 84 peças são dos Zhou do Oeste:
+    * Quase metade é 尸（夷）, os povos de fora (veja [[夷]]).
+    * "Encarregar-se, cuidar de": 先正尸辥（乂）氒（厥）辟, "os antigos ministros cuidaram do seu senhor" (毛公鼎, 集成 2841, fim); 逨肇尸少（纂）朕皇且（祖）考服, "逨 começou a cuidar de (continuar) o cargo dos seus antepassados" (新收 NA0757, fim); o banco também lê 死 como 尸 nesse sentido: 余令女（汝）死（尸）我家, "ordeno-te que cuides da minha casa" (集成 4311, fim).
+    * 尸僕, servos (集成 4258, fim; 4273, início), nomes de pessoa (集成 4001-4003, fim; NA1446, meio) e 尸（肆）, um jogo de sinos (NA0891-0896, fim). Uns 尸月 (集成 187-191, 948, 2830) parecem um caractere raro partido; não contados.
+    * Nenhum 尸 "cadáver" nem "o que representa o morto no sacrifício" nos registros vistos.
+
 ### Na literatura
 * [[Liao Mingchun Mawangdui]] escreve a mesma forma \[p.9 do PDF].
 * [[Hou Naifeng 2009]] (pp.76, 78): transcreve a mesma forma (尸 sobre 示); não a comenta.
@@ -57,3 +64,4 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * ([[CUHK Lexis]]) O 尸 sentado é o personificador do morto no sacrifício, e 尸 designa também a tabuleta do morto levada no carro ("載尸以行").
 * Outra leitura antiga: 尸 é o "personificador" que, nos sacrifícios aos ancestrais, ocupava o lugar do morto e recebia as oferendas; 輿尸 seria levar o 尸 (ou as tabuletas dos ancestrais) no carro, junto com o exército.
 * *(Interpretação nossa, a verificar)* O 示 acrescentado em Mawangdui, e o 歹 + 示 em Xangai, apontam ambos para o lado ritual do 尸: não um corpo qualquer, mas o morto (歹) que recebe culto (示) — o que favorece a segunda leitura, ou ao menos mostra que os copistas associavam esse 尸 ao culto dos mortos.
+* *(interpretação nossa)* Nos bronzes dos Zhou do Oeste, 尸 (fora o 夷) é "encarregar-se, cuidar de", e não aparece como cadáver nem como o representante do morto: uma tensão com as duas leituras de 輿尸 acima.
