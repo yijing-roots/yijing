@@ -36,9 +36,17 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
     * Already on the oracle bones, 侯 is the title of the lords (侯伯, 諸侯).
     * The [[Shuowen Jiezi]] gives the rite: at the spring banquet, each rank shot at a different target (the king, at bears, tigers and leopards; the lords, at bears, boars and tigers; the great officers, at elk; the officers, at deer and boars), and the prayer said: "do not be like the lord who does not come to the king's court; that is why we shoot at you".
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𥎦 is outside Big5 and cannot be searched as such (the database prints 侯 for every form, with or without 人). We searched [[侯]], the word of the received text: 658 records; we saw the first 300 (about 120 from the Western Zhou).
+    * Almost always the lord of a territory: 匽（燕）侯 (集成 2269, 2628, early), 康侯 (集成 2153, 4059, early), 井（邢）侯 (集成 2706, early), 噩（鄂）侯 (集成 2833, late); and the ranks of the lords, 者（諸）侯：侯、田（甸）、男 (令方彝, 集成 6016, early; 小盂鼎, 集成 2839), 殷邊侯田 (大盂鼎, 集成 2837).
+    * 侯 as a verb, "to be lord in": the king orders 夨, lord of 虞, (遷)侯于宜, "move and be lord in 宜", and gives him land and people (宜侯夨簋, 集成 4320, early; the database reads 遷); 侯于井（邢）, "to be lord in 邢" (麥方尊, 集成 6015, early); "to succeed the ancestors as lord in" (集成 2816, middle or late).
+    * We also searched 建 (41 records, we saw 30): 召公建匽（燕）, "the duke of 召 established 燕" (集成 2556, early); 建 next to 侯 only on a late Warring States weapon, 天子建邦中山侯 (集成 11758). No 建侯 in the Western Zhou.
+    * In the 300 seen, no "target"; 上侯 is a place (集成 2723, 5410).
+
 ### In the literature
 According to the [[Shangbo Jishi III]], pp.46-47 of the book (PDF pp.50-51): the editors read 侯 (the [[Shuowen Jiezi]] gives 𥎦 as the 古文 of 侯; the [[Jiyun]] writes 侯 with this form); 建侯 = "to establish feudal lords". 廖名春 (2000-03) thinks that 行師 is a separate phrase.
 
 ## Interpretations
 * ([[Shuowen Jiezi]], editors) 侯: the cloth target (厂) and the arrow (矢); the lord is the one who hits the target.
 * *(Our interpretation, to be checked)* The drawing keeps the origin of the word: before being a title, 侯 was the target of the ritual shooting. "To establish lords" would be, literally, to set up the target.
+* *(our interpretation)* On the Western Zhou bronzes we saw, 侯 is already always the lord, and the king does "make lords" in new places (宜侯夨簋, 麥方尊): this supports "to establish lords" in [[Hex16]]; the "setting up the target" above stays in the drawing only.
