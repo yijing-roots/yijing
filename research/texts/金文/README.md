@@ -13,11 +13,20 @@ readings; four give only a "read" text, in the characters of the reading (marked
 there 率懷不庭方 stands where the bronze writes 行（率）褱（懷）不廷方. Cite the bronze's own forms from
 the editions or the [[Sinica Lexicon]], not from a read text.
 
+**Link on the character pages** (one rule): a bronze bullet that quotes a sentence from one of these files
+ends the vessel's parenthesis with a link to the Wikisource page of the table below, written
+`[inscrição inteira](https://zh.wikisource.org/wiki/<page>)` on the pt-br page and
+`[full inscription](https://zh.wikisource.org/wiki/<page>)` on the en page, e.g.
+`(大盂鼎, 集成 2837, início; [inscrição inteira](https://zh.wikisource.org/wiki/大盂鼎銘文))`. Quote the file's
+text as it is (with its readings in （ ））; where it differs from the [[Sinica Lexicon]] (another character,
+another reading), say so in the bullet; never change a fact silently. For a *read text* vessel, say that the
+sentence is in the reading's characters.
+
 Periods: `research/texts/periods.yaml`, book `金文` (Western Zhou; the 中山 vessels, Warring States, by
 `chapters:`). The @TEXTS@ counts of the character pages include these files (the parts in （ ） are not
 counted).
 
-| file | vessel | 集成 | Wikisource page | notes |
+| file | vessel | 集成 | Wikisource page (`<page>` of the link) | notes |
 |---|---|---|---|---|
 | 毛公鼎.txt | 毛公鼎, late WZ | 2841 | 毛公鼎銘文 | *read text* (the page says: 訓釋后的文本，并非銘文原文) |
 | 大盂鼎.txt | 大盂鼎, early WZ | 2837 | 大盂鼎銘文 | the section 寫真版 (written forms with readings); the 校訂版 and the rubbing transcription left out |

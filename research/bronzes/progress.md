@@ -64,6 +64,21 @@ Batches done (character pages updated in Fatos → Usos antigos, "Bronzes de Zho
 * Batch 60 (2026-12-20, commit 095d8485): 今 古 酆 戴 湟 支 枸 𥍋 郪 胥 (酆, 湟, 隍, 枸: not found; 𥍋: outside Big5; reused 躬 (for 今), 西, 岐 (for 支), 拘, 句 (for 枸), 巂, 維 (for 𥍋), 次 (for 郪); 今: 86 all seen, 72 WZ (58 pieces), always 'now', often 昔…今 in appointments (大克鼎 2836, 4283-4284, 4324-4325…), 今我隹即井𫳖于玟王正德 (大盂鼎 2837), oath 自今 (10285); never 躬; 中山王鼎 writes 含; 古: 254, first 200 seen (54 from 新收 not seen), 63 WZ, ~42 are the 簠 vessel split 匚+古 (not counted): 古（故） 'therefore' twice on 大盂鼎 2837, 'of old' 曰古文王 (史牆盤 10175, 251), the camp 古次 (5411, 5419-5420, 6008), 薄姑 (2739), names; 故: 14 all seen, written 故 'therefore' on 班簋 4341 (彝昧天令，故亡), 有辠有故（辜） 4469, unclear 2839, 4343; no 之故; 戴: 4, early SA, a rare character read 戴 in the name 戴叔 (608, 2690-2692); 載: 26 all seen, 3 WZ (載巿 NA1915; 4286, 4316 rare characters read 載), 'load' only WS (鄂君啟節 12110-12112); 支: 5, none WZ (late SA bells NA0492/0494 read 比, WS office 上支廚 2104); 郪: 1, 新郪虎符 12108 late WS; 胥: 20 all seen, all WZ, always written 疋/足/楚 read 胥 'assist' (2820, 4274-4275, 4469 足人, 9436/10106 unclear); 豐 (for 酆): 121 all seen again, the city 王在豐 (2742), 公大史在豐 (5432), 官司豐人 (4267); the 枝 page's '支 not searched' now answered (not this batch's page, not edited); first batch quoting whole clauses (大盂鼎, 大克鼎, 史牆盤, 班簋, 逑盤 from research/texts/金文))
 * 也: left out of batch 3 (its oldest forms are from the Spring and Autumn: see the 也 page)
 
+## Frases inteiras dos vasos famosos vêm de research/texts/金文 (Wikisource)
+
+Since 2026-12-20 the inscriptions of 22 famous vessels are in `research/texts/金文` (one file each, from
+zh.wikisource, public domain; list, 集成 numbers and page names in its README.md). When a bullet cites one
+of them (毛公鼎 2841, 大盂鼎 2837, 大克鼎 2836, 史牆盤 10175, 散氏盤 10176, 何尊 6014, 宗周鐘 260, 班簋 4341,
+兮甲盤 10174, 虢季子白盤 10173, 利簋 4131, 天亡簋 4261, 㝬簋 4317, 衛鼎 2831-2832, 趞曹鼎 2783-2784, 克罍,
+逑盤 NA0757, 中山 2840/9734/9735), give the whole sentence (a clause or two around the word) from that file,
+not from the database, with its translation, and end the vessel's parenthesis with
+`[inscrição inteira](https://zh.wikisource.org/wiki/<page>)` (en: `[full inscription](…)`), `<page>` from the
+README table. If the Wikisource text differs from the database (another character or reading), say so in the
+bullet. Four pages are *read texts* (毛公鼎, the three 中山 vessels; 班簋 partly): say so when quoting them.
+Done 2026-12-20 for the bullets citing 大盂鼎, 大克鼎, 史牆盤, 散氏盤, 何尊, 宗周鐘, 虢季子白盤, 兮甲盤, 班簋, 利簋,
+天亡簋, 㝬簋, 趞曹鼎 (not yet: 毛公鼎, the 中山 vessels, 五祀衛鼎 2832, 九年衛鼎 2831, 克罍, 逑盤, beyond the few
+done; and the pages of the batch running then).
+
 Rules: one request every 30 s at least (Cauê, 2026-12-19); generic User-Agent; no login; cite chosen examples, never mirror the database (its terms forbid reproducing the content).
 
 Zhouyi characters without a page (no bronze check until they get one): 
