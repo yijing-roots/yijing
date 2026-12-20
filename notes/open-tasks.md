@@ -3,7 +3,6 @@
 Moved from CLAUDE.md on 2026-12-10.
 
 ## Open threads with Cauê (kept by 元; Cauê asked 元 to hold them, 2026-12-16)
-* PR #36 (Vau, the hh sources display): Cauê labelled it live on 2026-12-19 to look at it on the site and asked 元 to remind him to give Vau feedback; also his decision on aligning the open lines with the fixed column.
 * Hex54 (PR #6): Cauê expects the same kind of conflict as Hex07 (2026-12-19: "estou olhando para você, Hexagrama 54"); the bronzes show 歸 only as "return" in Western Zhou (batch 7). Same way: stay open, say the choice plainly in X+, put the conversation on the site.
   元's observation (2026-12-19, facts converging, not a reading): on the Western Zhou bronzes 妹 is read 昧 ("early, dawn") or 未 ("not yet") (batch 12); the Xiping stone classic writes the name …昧; the Haihun slip names it 未酉 with the gloss 行未□也 ("going, not yet □"). Three witnesses where the 妹 of 歸妹 sits with 未/昧. Tsinghua: ⿱⿺辶⿰𠂤帚妹＝.
 * Hex07 / 師 (2026-12-19): the bronzes show 師 as the king's army in Western Zhou itself. Cauê: "Não dá para fingir que não existe, mas não faz sentido para mim haver linhas como Hex07L2. Simplesmente não faz. O lugar do exército é um 36.6, um 42.6". Open: how to read 在師中吉 (Shanghai writes 師 as 帀 throughout Hex07, the usual Chu spelling, so it is likely spelling, not a choice). PR #5.
