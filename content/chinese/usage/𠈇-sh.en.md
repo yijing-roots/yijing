@@ -36,6 +36,11 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
     * **The two old forms of 夙 in the [[Shuowen Jiezi]] (one of them, 𠈇) are in fact old forms of 宿, the same as the 宿 of the bones: the person on the mat. 許慎 put them under 夙 by mistake.** As 夙 and 宿 had the same sound, the old books swapped one for the other.
     * In the bronzes, 夙 is "early", opposed to "night": "敬夙夜用事" ("to serve with respect from morning to night", 大克鼎). The same pair appears in the [[Shijing]]: "夙夜匪解" ("from morning to night, without rest").
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𠈇 is outside Big5 and cannot be searched as such. See [[宿]], where the two searches are:
+    * 宿: 8 records, 2 Western Zhou, one of them read 夙: 用宿（夙）夜享孝, "to make offerings morning and night" (新收 NA1957, middle); and 夙 read 宿 in the name of a people, 伐夙（宿）夷 (新收 NA0871, late). The two characters already stand for each other on the bronzes.
+    * 夙: 156 records, 139 Western Zhou, nearly always 夙夜 / 夙夕, "morning and night". The 敬夙夜用事 that the [[CUHK Lexis]] quotes from the 大克鼎 is in the database (集成 2836, late).
+
 ### In the literature
 According to the [[Shangbo Jishi III]], p.105 of the book (PDF p.109), on [[Hex40]] (有攸往，夙吉):
 

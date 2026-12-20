@@ -36,6 +36,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * **As duas formas antigas de 夙 do [[Shuowen Jiezi]] (uma delas, 𠈇) são na verdade formas antigas de 宿, iguais ao 宿 dos ossos: a pessoa sobre a esteira. 許慎 as pôs sob 夙 por engano.** Como 夙 e 宿 tinham o mesmo som, os livros antigos trocavam um pelo outro.
     * Nos bronzes, 夙 é "cedo", oposto a "noite": "敬夙夜用事" ("servir com respeito de manhã à noite", 大克鼎). O mesmo par aparece no [[Shijing]]: "夙夜匪解" ("de manhã à noite, sem descanso").
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𠈇 está fora do Big5 e não se pode buscar como tal. Veja [[宿]], onde estão as duas buscas:
+    * 宿: 8 registros, 2 dos Zhou do Oeste, um deles lido 夙: 用宿（夙）夜享孝, "para oferecer de manhã e à noite" (新收 NA1957, meio); e 夙 lido 宿 num nome de povo, 伐夙（宿）夷 (新收 NA0871, fim). Os dois caracteres já se trocam nos bronzes.
+    * 夙: 156 registros, 139 dos Zhou do Oeste, quase sempre 夙夜 / 夙夕, "de manhã e à noite". O 敬夙夜用事 que o [[CUHK Lexis]] cita do 大克鼎 está no banco (集成 2836, fim).
+
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.105 do livro (p.109 do PDF), sobre o [[Hex40]] (有攸往，夙吉):
 
