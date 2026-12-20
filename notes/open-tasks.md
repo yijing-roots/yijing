@@ -3,6 +3,7 @@
 Moved from CLAUDE.md on 2026-12-10.
 
 ## Open threads with Cauê (kept by 元; Cauê asked 元 to hold them, 2026-12-16)
+* Hex54, 酉 on the bronzes (2026-12-20, batch 24; see the 酉 page): in Western Zhou mostly the day sign, 9 times for wine (大盂鼎: the Yin lost by drink); never the jar as object, never "mature", never read 未/妹. Early Spring-Autumn 9973: 我酒既清, "our wine is already clear" (ready wine = clear). 未 and 酉 are both branches of the calendar. To weigh with Cauê for 歸未酉.
 * Hex30 name in Haihun ⿱丽丙 (2026-12-20, bronze batch 17): on one bronze (集成 2775) the database reads 丙 as 兩, "a pair" (of horses); 丽 is also "the pair". To weigh with Cauê for Hex30 (離 / mw 羅 / hh 麗).
 * Hex54 (PR #6): Cauê expects the same kind of conflict as Hex07 (2026-12-19: "estou olhando para você, Hexagrama 54"); the bronzes show 歸 only as "return" in Western Zhou (batch 7). Same way: stay open, say the choice plainly in X+, put the conversation on the site.
   元's observation (2026-12-19, facts converging, not a reading): on the Western Zhou bronzes 妹 is read 昧 ("early, dawn") or 未 ("not yet") (batch 12); the Xiping stone classic writes the name …昧; the Haihun slip names it 未酉 with the gloss 行未□也 ("going, not yet □"). Three witnesses where the 妹 of 歸妹 sits with 未/昧. Tsinghua: ⿱⿺辶⿰𠂤帚妹＝.
