@@ -34,6 +34,9 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
     * In the bones and bronzes, 比 is two people (人) side by side: "to be together, in line". It is like 从 ("to follow"); the difference is that in 比 the people almost always face right, and in 从 left (following 屈萬里).
     * In the bones, 比 is used for 妣 ("the ancestral mother") and as "to help, to support" ("王比望乘", "the king supports 望乘", according to 李宗焜).
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𢻹 is outside Big5 and cannot be searched as such. The search for 比 (made for the page [[比]]) gives 50 records, and we saw them all: in the Western Zhou, "to go beside, to flank" (左比, 右比, on the 班簋, 集成 4341, early), names, and 比 for 妣, "the ancestress". The only old form of 𢻹 we know is from a bronze of the late Spring and Autumn (above).
+
 ### In the literature
 According to the [[Shangbo Jishi III]], p.42 of the book (PDF p.46): only the editors' reading (比). 廖名春 (2004-04-16) comments on the line: "外比之" is the pair of "比之自內" ([[Hex08L2]]), which is "吉"; the manuscript, with 亡不利 ("nothing that is not favourable") instead of the 貞吉 of Mawangdui and the received text, makes the meaning milder, and this would be better.
 

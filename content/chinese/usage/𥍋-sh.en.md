@@ -21,6 +21,8 @@ In [[Hex17L6]] (乃從維之), where the received text has 維 ("to tie, rope"),
     * 巂: a crested bird (the cuckoo, 子巂): the crest and the head on top, the body below (Unicode breaks it down as 崔 over 冏).
 * 巂 (the crested bird) gives the sound, as in 纗 and 攜. 𥍋 is in Unicode, but none of the fonts we use draws it.
 
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𥍋 is outside Big5, which the database uses, and cannot be searched. 巂, the sound part: 4 records (see [[巂]]), a Shang emblem and, in the middle Western Zhou, a name or title at a ceremony of lassoing the colts, 王呼巂…召達, "the king called 巂 … to summon 達" (新收 NA0692-0694; uncertain). [[維]], the word of the received text: 7 records, only one Western Zhou, 經維四方, "to order and hold together the four quarters" (虢季子白盤, 集成 10173, late). No 巂 for 維.
+
 ### Old forms
 Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
 

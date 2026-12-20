@@ -674,3 +674,30 @@
 孟子/公孫丑下.txt	re	\A公孫丑\n		wsget conv fix: a hidden title rule -{H|…}- was written as the first line
 毛詩正義/序.txt	lit	zh:閒;zh-hant:閒;zh-hans:间	閒	wsget conv fix: -{zh:閒;zh-hant:閒;zh-hans:间}- left raw by an earlier download (before wsget read the markup)
 周易正義/01乾.txt	re	(?m)^zh:乾;zh-hans:乾;zh-hant:乾 alt=䷀$	乾	wsget conv fix: the heading -{A|zh:乾;…}- and the hexagram image's alt text, left raw by an earlier download
+# ---- 金文: three Wikisource pages write some characters in their simplified form (兮甲盤 the whole text; 宗周鐘 and 五祀衛鼎 a few readings)
+金文/兮甲盤.txt	lit	从	從	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	执	執	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	讯	訊	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	赐	賜	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	马	馬	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	车	車	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	责	責	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	积	積	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	旧	舊	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	贿	賄	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	进	進	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	贾	賈	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	则	則	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	扑	撲	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	诸	諸	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	蛮	蠻	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	盘	盤	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	寿	壽	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	万	萬	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	无	無	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	孙	孫	simplified form on the Wikisource page
+金文/兮甲盤.txt	lit	宝	寶	simplified form on the Wikisource page
+金文/宗周鐘.txt	lit	觐	覲	simplified form on the Wikisource page
+金文/宗周鐘.txt	lit	报	報	simplified form on the Wikisource page
+金文/五祀衛鼎.txt	lit	随	隨	simplified form on the Wikisource page
+金文/五祀衛鼎.txt	lit	刍	芻	simplified form on the Wikisource page

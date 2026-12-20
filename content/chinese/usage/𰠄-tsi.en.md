@@ -29,6 +29,9 @@ Images from [[Xiaoxuetang]] and [[Zi Tools]].
     * Qin strips (睡虎地, tomb of c. 217 BCE): ![Qin strips](/chinese/pict/hist/卒-255_7_0-wbg.png) — [[Zi Tools]] 255_7_0.
     * [[Shuowen Jiezi]]: “卒，隸人給事者衣為卒。卒，衣有題識者。” (c. 100 CE; the other explanations of the drawing are on [[卒]]).
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𰠄 is outside Big5 and cannot be searched as such. For 卒, see [[卒]]: 20 records, always "to finish, all" in the Western Zhou; read 萃 only once, on a late Warring States weapon of 燕 (新收 NA1286).
+
 ### In the literature
 * [[Tsinghua IV]], note 25: 卒, for 萃. We have not yet read other studies on this form.
 

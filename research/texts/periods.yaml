@@ -18,6 +18,13 @@ periods:
   x: {name: depois dos Han, name_en: after the Han, dates: séc. III EC em diante}
 
 books:
+  金文:
+    page: Wikisource
+    # the inscriptions of famous bronze vessels, one file each (research/texts/金文/README.md): Western Zhou,
+    # except the three 中山 vessels (late 4th c. BCE)
+    period: a
+    chapters:
+      c: [中山王鼎, 中山王方壺, 中山𧊒壺]
   詩經:
     page: Shijing
     # 周頌, 大雅, 小雅: Western Zhou (some 小雅 poems are from the first years of the Eastern Zhou: uncertain);

@@ -20,9 +20,7 @@ name:
     xp: …昧
     hh: "未酉（54-1）; □□（54-2）"
   source_notes:
-    hh:
-      pt-br: "下經 24 (duas tiras)"
-      en: "下經 24 (two slips)"
+    hh: "下經 24"
   source_tips:
     hh:
       pt-br: "Duas tiras para este hexagrama. A primeira (54-1) tem outro nome, 未酉, e a glosa 行未□也, \"ir, ainda não □\"; Li Ling lê 未遒, \"ainda não chegou ao fim\", e acha que o caractere perdido pode ser 到, \"chegar\". Na segunda (54-2) o nome se perdeu; a glosa é □一家□□ (家, a casa)."

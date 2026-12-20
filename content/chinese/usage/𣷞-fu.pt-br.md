@@ -29,6 +29,11 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
     * Bronze (Zhou do Oeste, início): ![bronze](/chinese/pict/hist/枼-738_1_0-wbg.png) — [[Zi Tools]] 738_1_0; (Primavera e Outono, meio): ![bronze](/chinese/pict/hist/枼-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 𦅫鎛, 集成271.
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𣷞 está fora do Big5 e não se pode buscar como tal.
+    * Buscamos 枼, a parte que dá o som: 21 registros, e vimos todos; nenhum dos Zhou do Oeste. Do meio das Primaveras e Outonos em diante, quase sempre 枼（世）, "a geração", em 萬枼, "dez mil gerações", nas bênçãos dos sinos (集成 271, 182, 261).
+    * Buscamos [[曳]], a palavra do texto recebido: 11 registros, e vimos todos; nenhum dos Zhou do Oeste. Nas Primaveras e Outonos, 曳 é lido 匜 pelo banco, a bacia de água para lavar o rosto (會曳, 集成 10196, 10212; 新收 NA0398); nos Reinos Combatentes, um vaso (曳（釴）, 集成 4145). Nenhum "puxar".
+
 ### Na literatura
 * [[Unearthing the Changes]] escreve 𣷞, como a transcrição.
 

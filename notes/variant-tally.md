@@ -17,5 +17,7 @@ Marks: **helps** (the variant makes the scene or the sense clearer), **silent** 
 | 2026-12-18 | Hex48L2 | 鮒 | ⿰豕丰 (sh) | unclear | Cauê: the pig at the boundary (丰/封), same message; but 丰 surely also gives the sound |
 | 2026-12-18 | Hex48L2 | 甕 | 句 (mw), 縷 (sh) | unclear | the thing broken changes (jar / fish trap? / cord?); the scene holds in all |
 | 2026-12-18 | Hex48L2 | 谷 | 瀆 (mw), 浴 (sh) | silent | the water place, nothing new |
+| 2026-12-19 | Hex07 | 師 | 帀 (sh, fu, tsi, wj) | silent | the usual Chu spelling; on the bronzes 帀 writes 師 and never means "surround" (batch 7). Our sg keeps 帀 by the drawing, as a reading choice |
+| 2026-12-19 | Hex07L1 | 律 | 聿 (sh) | silent | the sound part only |
 
-Count so far (2026-12-18): helps 4, silent 3, unclear 4, against 0.
+Count so far (2026-12-19): helps 4, silent 5, unclear 4, against 0.
