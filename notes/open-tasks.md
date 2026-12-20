@@ -3,6 +3,7 @@
 Moved from CLAUDE.md on 2026-12-10.
 
 ## Open threads with Cauê (kept by 元; Cauê asked 元 to hold them, 2026-12-16)
+* Hex54, 弟/娣 on the bronzes (2026-12-20, batch 33): no 娣; 弟 (23 records, 17 WZ) always the younger brother (母弟, 兄弟 beside 婚媾), never a woman. The bride's companion sister appears in neither spelling. A tension to weigh (Mawangdui 弟/苐 in L1, L3, L5). Not searched: 媵 vessels for companions.
 * Hex54, marriage on the bronzes (2026-12-20, batch 26; see the 嫁 page): no 嫁 or 娶; marriage seen through the dowry (媵, 80 WZ vessels, bride named by birth order + clan) and maybe 逆 "to go and receive" (集成 9697 用逆姞氏, uncertain). No character says "marry a daughter out".
 * Hex07L3/L5 輿尸 (2026-12-20, batch 26; see 𫵖-mw): on WZ bronzes 尸 is mostly 夷 or "to take charge of", never corpse nor the dead's impersonator. A tension with both readings of 輿尸; to weigh with Cauê (fits "the leader" reading?).
 * Hex54, 酉 on the bronzes (2026-12-20, batch 24; see the 酉 page): in Western Zhou mostly the day sign, 9 times for wine (大盂鼎: the Yin lost by drink); never the jar as object, never "mature", never read 未/妹. Early Spring-Autumn 9973: 我酒既清, "our wine is already clear" (ready wine = clear). 未 and 酉 are both branches of the calendar. To weigh with Cauê for 歸未酉.
