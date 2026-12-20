@@ -21,6 +21,7 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 ## History and customs
 * 校：木囚也, "the wooden piece that holds (a prisoner)" ([[Shuowen Jiezi]]). See [[History and customs]].
+* On the Western Zhou bronzes, 校 appears only once, on a vessel from the end of the period (新收 NA1454), in a military context: putting the six armies in order, "校 in 比" (to check? to measure forces? uncertain reading). No stocks and no wooden fetters ([[Sinica Lexicon]]; see [[校]]). The bronzes record gifts, appointments and wars; their silence about punishments weighs little.
 
 ## Our voices
 *(Our interpretation, 2026-12-20.)* 校 is the stocks (the [[Shuowen Jiezi]]: 木囚也), and Fuyang confirms it with its divination phrase, 毄囚者桎梏 ("for one who is held: fetters and manacles"). The stocks are the first step of the judgement's 用獄. The first line covers the feet (滅趾) and the last covers the ears (何校滅耳, [[Hex21L6]]): from the feet to the ears. Feet held fast do not walk yet; covered ears no longer hear, and so the last line is 凶. If [[Hex21]] is closing the mouth and listening, the first line is stopping in time, and the last is the one who has stopped listening. The [[Xici]] reads the line the same way: "a small punishment, a great warning", and its Mawangdui quotation writes 構校滅止 (構, "to join"): joining the boards around the feet, staying still long enough to listen before biting.
