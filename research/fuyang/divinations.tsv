@@ -1,0 +1,107 @@
+# The divination texts (卜辭) of the Fuyang Zhouyi strips, line by line (韓自強《阜陽漢簡〈周易〉研究》, 2004).
+# Sources: our reading of the editor's transcription (釋文, strips 1-221, book pp.46-70; hzq.txt), the unplaced strips 222 onwards (book pp.70-76),
+# and the editor's own list of the 69 divination texts he links to a line (study, book pp.97-100 = PDF pp.108-111; column study_page).
+# Book page = PDF page - 11 (PDF index - 10). Text exactly as transcribed: □ one lost character, … lost text between or around strips, 〔X〕 the editor's bracket.
+# The divination is the text after the line (usually opened by 卜 'divining about…'; sometimes by 以卜, or with no 卜: e.g. 大事敗).
+# placement: same = on the same strip, right after the line text;
+#   before-next = the divination begins a strip and the next line's title (・初九…) follows on that strip, so the line is sure;
+#   joined = a strip with only divination text, joined to the line by the editor (his attribution, by content);
+#   guess = the 釋文's 按 says the strip could belong to another line (the editor's guess, by order);
+#   study = not in the 釋文's strips 1-221: the study (pp.97-100) lists it under this line; which unplaced strip it is, is our identification.
+# Everything rests on the editor's reading; the strips' photos in our PDF are too small to check the characters (see notes.txt, notes/review.md).
+# Where the study and the 釋文 differ (characters, line), the note says it: the book is not always consistent.
+#
+# Counts: 85 rows, 85 hexagram/line texts with a divination (or a piece of one); 20 judgements, 65 lines.
+# By placement: same 45, before-next 24, study 8, guess 4, joined 4.
+# In the study list: 68 rows (the editor counts 69 texts; ours merge or split a few); not in it: 17.
+# Rows where only 卜 or a bare outcome (吉, 不吉, 也…) survives, with no topic: 28.
+# Topics asked about (rows; one row may have several): requests 13, illness 8, affairs 7, rain 7, household 5, crime 5, office 5, marriage 4, hunting 4, war 2, prisoners 2, lord 2, travel 2, great men 1, children 1, troubles 1, lawsuits 1, city 1.
+#   rain = 卜雨, 齊 (霽, the rain stops), 雨久; illness = 病者, 病, 𤵸 (癃); requests = 求, 有求, 得, 不獲; office = 居官, 臨官, 百吏, 求官; crime = 罪, 有罪者, 罪人;
+#   prisoners = 毄囚; war = 戰斲 (鬭) 適 (敵); household = 家; marriage = 嫁, 妻夫不相去, 出妻, 取婦嫁女; children = 子産不孝; hunting = 田魚, 田;
+#   lord = 事君, 使君; affairs = 事, 大事, 居事, 有爲; travel = 行作, 往…乃復; lawsuits = 訟者; city = 邑; great men = 大人…小人; troubles = 患難.
+hex_line	strip	line_text_on_strip	divination	placement	topics	study_page	note
+Hex02	3	貞吉	卜□	guess			the 釋文 places strip 3 here with a 按 (a guess); 貞吉 is in the judgement (安貞吉)
+Hex02L5	5		…事	before-next	affairs	97	事 begins strip 5, before ・上六: after the line (黃裳元吉), so a divination
+Hex03	7		…家	before-next	household	97	
+Hex03L3	11	子幾不如舍往吝	卜有求不…	same	requests	97	
+Hex04	267 (unplaced)	利貞	卜雨不…	study	rain	97	only in the study, which lists 蒙: 利貞。卜雨不……有求者得不喜，罪人不吉; strip 267 (利貞卜雨不, unplaced in the 釋文, whose 按 lists the lines ending in 利貞) is our identification; the second half is close to strip 112, which the 釋文 puts under Hex23
+Hex04L2	18,19,20	老婦吉子克…家	利嫁…人不吉	joined	marriage	97	the received line ends 子克家; the study punctuates 利嫁 as the start of the divination (to marry off a daughter); strip 19 joined by the editor, strip 20 sure (before ・六三)
+Hex05L4	23	自穴	卜以…	same		97	
+Hex07L5	30		…不吉	before-next			不吉 begins strip 30, before ・上六; the line (received) ends 貞凶 (strip 29 □尸貞兇): the end of a divination; not in the study list
+Hex08L4	32		…不獲	before-next	requests	97	the received line is 外比之貞吉
+Hex09	34,35	雨自我西鄗	卜…得也	same	requests	97	strip 35 begins 得也, before ・初九
+Hex09L1	35	・初九復自道何其咎吉	有…	same		97	no 卜: the received line ends 吉; the study counts 有…… as a divination
+Hex09L5	38	五有復攣如不富以其鄗	卜家…	same	household	97	
+Hex12	48	貞大往小來	〔卜〕	same			the editor prints 卜 in brackets (〔卜〕); not in the study list
+Hex12L2	49,50,51	吉大人不…亨	以卜大人不吉小…人吉	joined	great men	97	the 按 (p.52): strip 50 is joined here because its divination fits the line; 以卜 'and divining'; strip 51 sure (before ・六三)
+Hex12L3	51	・六三枹羞	卜雨…	same	rain	97	
+Hex12L6	52	先伓後喜	卜□	same			not in the study list
+Hex13L2	55	・六二同人于宗吝	卜子産不孝吏…	same	children	97	footnote ① (book p.84): 不孝, unfilial children; the study prints the last character as 弗, the 釋文 as 吏
+Hex13L3	57,58	興	卜有罪者兇…戰斲遆强不得志卜病者不死乃𤵸	same	crime;war;illness	97	the study prints it as one text (…卜有罪者兇，戰斲適强不得志，卜病者不死乃癃); notes ②③: 斲 for 鬭 'to fight', 適 = 敵 'enemy', 𤵸 = 癃 (an illness); strip 58 sure (before ・九四)
+Hex13L4	59		…有爲不成	before-next	affairs	97	
+Hex13L5	62	相偶	卜𣪠囚…	same	prisoners	97	note ④: 毄 = 繫, a prisoner held
+Hex13L6	63	九同人于鄗无𠧩	卜居官法免…	same	office	97	note ⑤: 法 = 廢, removal from office
+Hex14	64	䷍大有元亨	卜雨不雨…	same	rain	97	
+Hex14L1	—		事…	study	affairs	97	only in the study (大有初九 …艱則无咎。事……); strip 65 ends 則 in the 釋文, with no 事: source not found
+Hex16L1	66	六鳴豫兇	卜求有得也後必□	same	requests	97	
+Hex16L3	68	□有𠧩	卜□	guess		97	the 按 (p.54): 有悔 also ends Hex01L6 (亢龍有悔), but the remains of the first character are not like 龍, so placed here; the study (p.97) puts it under 乾上九 instead (卜有……): the book is not consistent
+Hex17	69	貞无咎	卜病者…	guess	illness	98	the 按: 貞无咎 is also in Hex25L4 (可貞无咎), placed here by order
+Hex17L1	72		…吉	before-next		98	吉 begins strip 72 before ・六三係小 (六三 a scribal error for 六二, says the 按); the received line ends 出門交有功, so 吉 ends a divination; the study prints a ……吉 under 隨六二 instead, maybe the same
+Hex17L2	73	失丈夫	卜…	same			
+Hex17L3	76	得利虛貞	卜家…	same	household	98	
+Hex17L4	77		…罪	before-next	crime	98	
+Hex17L5	77,78	・九五復嘉吉	卜□…□有患難者解	same	troubles	98	strip 78 sure (before ・上六)
+Hex17L6	79	亨于支山	卜有求…	same	requests	98	
+Hex18	224 (unplaced)		…利君子	study		98	only in the study (蠱 ……利君子); strip 224 (利君子・初, unplaced) is our identification
+Hex18L1	82	咎厲冬吉	卜有…	same		98	
+Hex18L6	85	侯高上其事	卜事…	same	affairs	98	
+Hex20L1	92	君子吝	卜次…	same			the study lists …小吝。卜次…… under 萃六三 (Hex45L3), not here; the strip has 君子吝 as in 觀初六: the book is not consistent
+Hex20L2	231 (unplaced)		□復得也	study	requests	98	only in the study (觀六二 ……去復得也); strip 231 (□復得也・六, unplaced) is our identification; the study prints 去 for the lost □
+Hex20L3	94	三觀我産進退	吏君先進而後退復□	same	lord	98	no 卜; the editor reads 吏 as 使 (study: 使君先進而後退，復……)
+Hex21	97	筮閘亨利用獄	訟者…	same	lawsuits	98	the received judgement ends 利用獄; the study separates 訟者…… as a divination; the unplaced strips 279 訟者必 and 280 □可以獄訟 may belong here or to Hex06 (按, p.73)
+Hex21L1	99		毄囚者桎梏吉不兇	before-next	prisoners	98	strip 99, before ・六二; 毄 = 繫 (held prisoner)
+Hex21L4	101,102	□金矢利貞吉	卜有求也求…後吉	same	requests	98	
+Hex22	106	䷕賁亨小利有卣往	卜…	same			not in the study list
+Hex22L5	111		…後吉	before-next		98	the received line ends 吝終吉
+Hex23	112		□冬得不喜罪人不吉	before-next	requests;crime		before ・初六僕; not in the study list under 剝; the study has 有求者得不喜，罪人不吉 under 蒙 (Hex04)
+Hex23L1	113	足蔑貞兇	卜…	same			
+Hex24L1	119	智悔元吉	卜…	same			
+Hex24L2	120,121	六二休復吉	卜…出妻皆復	same	marriage	98	strip 121 sure (before ・六三)
+Hex24L5	124		…得	before-next	requests	98	
+Hex25	125,126	无亡元亨利貞其非𨒌有眚不利有卣往	卜雨不雨不□…齊＝不吏君不吉田魚不得	same	rain;lord;hunting	98	吏 = 事 (to serve the lord); 齊 = 霽 'the rain stops' (note ⑯); the study prints …解，不事君不吉，田魚不得 (解 where the 釋文 has 齊＝); strip 126 sure (before ・初九)
+Hex25L1	126	・初九无亡往吉	卜田魚得而…	same	hunting	98	
+Hex25L5	270 (unplaced)		憙卜雨久	study	rain	98	only in the study (无妄九五 …勿藥有喜。卜雨久……); strip 270 (憙卜雨久, unplaced; its 按 lists the lines ending in 喜: 否上九, 无妄九五, 兌九四) is our identification
+Hex26L2	129		…也	before-next			也 begins strip 129, before ・九三: end of a divination? not in the study list
+Hex27	131		□吉	before-next		98	the study prints ……解，吉
+Hex27L1	133		□吏	before-next		98	吏 (事 or 使?)
+Hex27L2	133	・六二奠頤弗經于丘頤政兇	求不得…	same	requests	99	no 卜
+Hex27L3	135		□□□□十年之後乃復	before-next	travel	99	before ・六四; the four lost characters may hold the end of the line (十年勿用无攸利); the study prints ……征人往之後乃復 (a man gone on a campaign comes back)
+Hex27L4	136	遂＝无咎	卜此大…	same		99	
+Hex28	138,139	䷛大過橦橈利用卣往亨	卜病者不死妻夫不相去…不死	same	illness;marriage	99	strip 139 begins 不死, before ・初六
+Hex28L1	140		…得之	before-next	requests	99	
+Hex28L2	142,143	女妻无不利	卜病者不死戰斲…適强而有勝有罪而𠨧徙	joined	illness;war;crime	99	strip 143 joined by the editor; the study prints one text; 𠨧 = 遷 'to move, be banished' (note ⑥)
+Hex28L4	144	□吉有它吝	卜邑及…	same	city	99	
+Hex29L4	148	自牖冬无咎	卜病…	same	illness	99	
+Hex29L5	149	咎	卜百吏盡吉	same	office	99	吏 = 事 (the 釋文: 吏(事)): 'all affairs' or 'all officers'
+Hex29L6	150	歲不得兇	卜齊不齊卜田不得利中…	same	rain;hunting		齊 = 霽 (note ⑯); not in the study list
+Hex30	152		居官及家不吉罪人不解	before-next	office;household;crime	99	no 卜
+Hex30L1	153,154	敬之无咎	卜臨官立衆…敬其下乃吉	joined	office	99	note ⑦: 立 = 蒞, to take office and govern; strip 154 joined by the editor; the study prints 卜臣者立(蒞)衆
+Hex30L2	155		之上吉非則兇	before-next		99	the study prints 非者凶
+Hex30L5	158	差若吉	卜…	same			
+Hex33	160		之以吉居事不吉	before-next	affairs	99	the study prints 之人吉
+Hex33L4	164		…吉	before-next			吉 begins strip 164, before ・九五; the received line ends 小人否: perhaps the end of a divination; not in the study list
+Hex33L5	164	・九五嘉椽貞吉	卜病不死行作之…	same	illness;travel	99	
+Hex34	268 (unplaced)	利貞	卜雨不雨卜有求弗得	study	rain;requests	99	only in the study (大壯 利貞。卜雨不雨，卜有求弗得……得); strip 268 (unplaced; its 按 lists the lines ending in 利貞) is our identification
+Hex34L1	166	有復	卜□	guess			the 按: lines ending with 有孚 are also Hex49L5; placed here by order
+Hex37L6	175	如冬吉	卜…	same			
+Hex38	176	吉	大事敗	same	affairs	99	no 卜; the received judgement is 小事吉; before ・初九
+Hex38L2	177		厲不得	before-next	requests	99	the received line is 遇主于巷无咎
+Hex39	186	人貞吉	卜…	same			
+Hex39L3	187	往來反	卜病不死…	same	illness	99	
+Hex45	191		吉	before-next		99	the received judgement ends 利有攸往
+Hex46L3	192	・九三登虛邑	卜病…	same	illness	99	
+Hex48L2	198	敝屢	卜半及家彼半…	same	household	99	note ⑧: 半 = 判 'to divide', 彼 = 破: dividing a household
+Hex50L5	202		大事兇	before-next	affairs	100	
+Hex50L6	274 (unplaced)?		益…	study		100	only in the study (鼎上九 …大吉无不利。益……); strip 203 ends 大吉无不; the unplaced strip 274 reads 大吉卜不利益□: maybe its source (our guess)
+Hex61L5	212		取婦嫁女不吉田不得	before-next	marriage;hunting	100	before ・上九翰音
+Hex61L6	328 (unplaced)	貞兇	以求官小官	study	office	100	only in the study (中孚上九 …貞凶。以求官小官……); strip 328 (貞兇以求官小官, unplaced) is our identification

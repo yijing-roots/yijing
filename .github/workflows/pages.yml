@@ -50,6 +50,8 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          # the section-aware merge of the shared notes (.gitattributes), as on our clones
+          git config merge.sections.driver "python3 research/tools/merge_shared.py %O %A %B %P"
           main=$(git rev-parse HEAD)
           gh pr list --label "$LIVE_LABEL" --state open --limit 200 \
             --json number,title,url,headRefName,headRefOid,headRepositoryOwner,isCrossRepository > "$RUNNER_TEMP/prs.json"

@@ -7,6 +7,7 @@ seq:
   utf: ䷎
   fuxi: 8
   mw: 35
+  gc: 50
 name:
   sources:
     re: 謙
@@ -21,6 +22,15 @@ name:
     mw-mh: "溓; 嗛"
     yin: "嗛（漢書〈藝文志〉）"
     jd: "嗛（子夏）"
+    hh: "溓"
+  source_notes:
+    hh:
+      pt-br: "上經 14 (sic)"
+      en: "上經 14 (sic)"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 溓者，歉也, \"溓 é 歉 (faltar, ficar aquém)\". Li Ling lê o nome como 謙. A tira diz 上經十四, um erro por 十五."
+      en: "The slip's gloss: 溓者，歉也, \"溓 is 歉 (to fall short)\". Li Ling reads the name as 謙. The slip says 上經十四, a mistake for 十五."
 
 zhouyi: # judgement
   sources:

@@ -17,7 +17,8 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &ChinesePage, name: &str, html_body: S
       }
       p.dict-meta {
         @if let Some(pinyin) = &page.base.pinyin { span.pinyin { (pinyin) } }
-        span.dict-title { (PreEscaped(db.text_with_glyphs(page.base.title.get(ctx.t.lang).unwrap(), &mut ctx.all_chars))) }
+        @let drawing = page.base.drawing(ctx.t.lang).map(|d| db.text_with_glyphs(d, &mut ctx.all_chars));
+        span.dict-title { (PreEscaped(crate::view::blank::titles(&db.text_with_glyphs(page.base.title.get(ctx.t.lang).unwrap(), &mut ctx.all_chars), drawing.as_deref()))) }
       }
     }
     (note)

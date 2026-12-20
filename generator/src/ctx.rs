@@ -43,6 +43,10 @@ pub struct Translations
   pub sec_sources_desc: &'static str,
   pub sec_history_desc: &'static str,
   pub hex_index_desc: &'static str,
+  /** the Daodejing section on the home page, and the received Laozi in the source rows of its chapters */
+  pub sec_daodejing: &'static str,
+  pub sec_daodejing_desc: &'static str,
+  pub laozi_received_desc: &'static str,
   pub symbols_desc: &'static str,
 
   // sources
@@ -56,6 +60,7 @@ pub struct Translations
   pub tsi_desc: &'static str,
   pub wj_desc: &'static str,
   pub fu_desc: &'static str,
+  pub hh_desc: &'static str,
   pub xp_desc: &'static str,
   pub dh_desc: &'static str,
   pub ma_desc: &'static str,
@@ -65,15 +70,23 @@ pub struct Translations
   pub seq_title: &'static str,
   pub seq_fuxi: &'static str,
   pub seq_mw: &'static str,
+  pub seq_gc: &'static str,
 
   // translations
   pub transl_or: &'static str,
   /** the link from a hexagram or line page to its context page (HexNNLk+) */
   pub context_link: &'static str,
-  /** the link from a hexagram or line page to its interpretation page (HexNNLk~) */
-  pub interpretation_link: &'static str,
   /** the link from any other page X to its extended page X+ */
   pub extended_link: &'static str,
+  /** on a hexagram or line page: the heading of the interpretation (the text of X~, shown in X; also its anchor),
+   * the line under it, and the note when X~ has text only in the other language */
+  pub interpretation_title: &'static str,
+  pub interpretation_intro: &'static str,
+  pub interpretation_untranslated: &'static str,
+  /** the folded part of the interpretation (all but the `## Em resumo` section) */
+  pub interpretation_more: &'static str,
+  /** on a hexagram or line page and a chapter of the Daodejing: the folded groups (opened with a click) */
+  pub fold_manuscripts: &'static str,
   /** on a page that has text only in the other language: the note, and the link to the other language */
   pub untranslated: &'static str,
   pub untranslated_link: &'static str,
@@ -117,6 +130,9 @@ impl Translations
       sec_sources_desc: "Manuscritos, livros e artigos citados",
       sec_history_desc: "O contexto histórico",
       hex_index_desc: "O texto de cada hexagrama e de cada linha, em todos os manuscritos",
+      sec_daodejing: "Daodejing",
+      sec_daodejing_desc: "O Laozi (老子), capítulo por capítulo: o texto recebido e as cópias em seda de Mawangdui",
+      laozi_received_desc: "Texto recebido do Laozi, edição de 王弼 (séc. III EC), sem as notas dele, na edição do Wikisource",
       symbols_desc: "O que os desenhos dos caracteres mostram",
 
       simplified: "Simplificada",
@@ -129,19 +145,25 @@ impl Translations
       tsi_desc: "Tsinghua Bie Gua (c. 300 AEC)",
       wj_desc: "Wangjiatai Gui Cang (c. 228 AEC)",
       fu_desc: "Manuscrito de Fuyang Zhou Yi (c. 165 AEC - Dinastia Han 阜阳汉简)",
+      hh_desc: "Tiras de bambu de Haihun, 易占 (antes de 59 AEC, dinastia Han): só os nomes dos hexagramas, com uma glosa curta; a partir da transcrição de 李零 (2021)",
       xp_desc: "Estelas de pedra Xiping (熹平石經, gravadas em 175-183 EC; texto da escola 梁丘) - os fragmentos conhecidos, a partir da transcrição e dos decalques do 漢石經集存 de 馬衡 (1957); o que não sobreviveu é escrito …",
       dh_desc: "Manuscritos de Dunhuang (敦煌寫本, dinastia Tang e depois, séculos VII-X) - nossa transcrição, a partir das fotos; só o texto do Zhouyi, sem o comentário de 王弼; qual manuscrito cobre cada linha está na página Dunhuang",
       ma_desc: "Ma Guohan Gui Cang (1794-1857 - 馬國翰)",
-      suggested_desc: "Sugestão",
+      suggested_desc: "A nossa sugestão: o texto que lemos, escolhido entre as fontes (a nota diz o porquê)",
 
       seq_title: "Sequência",
       seq_fuxi: "Sequência do Fu Xi (binária)",
       seq_mw: "Sequência de Mǎwángduī",
+      seq_gc: "Ordem do Guicang (a lista de 李過, dinastia Song, como 馬國翰 a numera)",
 
       transl_or: "ou",
       context_link: "contexto",
-      interpretation_link: "interpretação",
       extended_link: "aprofundar",
+      interpretation_title: "Interpretação",
+      interpretation_intro: "A nossa leitura: sempre uma aproximação.",
+      interpretation_untranslated: "A interpretação ainda não foi traduzida para o português.",
+      interpretation_more: "A interpretação inteira",
+      fold_manuscripts: "Manuscritos",
       untranslated: "Esta página ainda não foi traduzida para o português.",
       untranslated_link: "Ler em inglês",
     }
@@ -183,6 +205,9 @@ impl Translations
       sec_sources_desc: "Manuscripts, books and articles cited",
       sec_history_desc: "The historical context",
       hex_index_desc: "The text of every hexagram and line, in every manuscript",
+      sec_daodejing: "Daodejing",
+      sec_daodejing_desc: "The Laozi (老子), chapter by chapter: the received text and the Mawangdui silk copies",
+      laozi_received_desc: "The received text of the Laozi, 王弼's edition (3rd c. CE), without his notes, in the Wikisource edition",
       symbols_desc: "What the drawings of the characters show",
 
       simplified: "Received Simplified",
@@ -195,19 +220,25 @@ impl Translations
       tsi_desc: "Tsinghua Bie Gua (c. 300 BCE)",
       wj_desc: "Wangjiatai Gui Cang (c. 228 BCE)",
       fu_desc: "Fuyang Zhou Yi Manuscript (c. 165 BCE - Han Dynasty 阜阳汉简)",
+      hh_desc: "Haihun bamboo slips, 易占 (before 59 BCE, Han dynasty): only the hexagram names, with a short gloss; from 李零's transcription (2021)",
       xp_desc: "Xiping stone classics (熹平石經, carved 175-183 CE; the 梁丘 text) - the known fragments, from the transcription and the rubbings in 馬衡's 漢石經集存 (1957); what did not survive is written …",
       dh_desc: "Dunhuang manuscripts (敦煌寫本, Tang dynasty and later, 7th-10th centuries) - our own transcription, from the photos; only the Zhouyi text, without 王弼's commentary; the Dunhuang page says which manuscript covers each line",
       ma_desc: "Ma Guohan Gui Cang (1794-1857 - 馬國翰)",
-      suggested_desc: "Suggestion",
+      suggested_desc: "Our suggestion: the text we read, chosen from the sources (the note says why)",
 
       seq_title: "Sequence",
       seq_fuxi: "Fu Xi Sequence (binary)",
       seq_mw: "Mǎwángduī Sequence",
+      seq_gc: "Guicang order (the list of 李過, Song dynasty, as 馬國翰 numbers it)",
 
       transl_or: "or",
       context_link: "context",
-      interpretation_link: "interpretation",
       extended_link: "in depth",
+      interpretation_title: "Interpretation",
+      interpretation_intro: "Our reading: always an approximation.",
+      interpretation_untranslated: "The interpretation is not translated into English yet.",
+      interpretation_more: "The whole interpretation",
+      fold_manuscripts: "Manuscripts",
       untranslated: "This page is not translated into English yet.",
       untranslated_link: "Read it in Portuguese",
     }

@@ -7,6 +7,7 @@ seq:
   utf: ䷜
   fuxi: 18
   mw: 17
+  gc: 49
 name:
   sources:
     re: 坎
@@ -17,6 +18,13 @@ name:
     mw-zh: "勞"
     jd: "埳（本）; 欿（京、劉）"
     tsi-sf: "[[𬡤-tsi]]"
+    hh: "□"
+  source_notes:
+    hh: "上經 29"
+  source_tips:
+    hh:
+      pt-br: "O nome e a glosa se perderam."
+      en: "The name and the gloss are lost."
 
 zhouyi: # judgement
   sources:

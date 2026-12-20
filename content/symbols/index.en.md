@@ -1,11 +1,9 @@
 ---
 title: Symbols
 ---
-The drawings of the old characters show things (the tree, the foot, the moon, the shell…) that are also symbols in many cultures. These pages gather what three dictionaries of symbols say about them ([[Cirlot]], [[Chevalier Gheerbrant]] and [[Chetwynd]]), which read symbols through comparative mythology and Jung's psychology: the archetypes of the collective unconscious.
+The drawings of the old characters show things (the tree, the foot, the moon, the shell…). Each page gathers the characters whose drawing shows one of them, what the books on ancient China say ([[Granet 1919]], [[Rutt]], [[Chang 1983]], [[Eberhard]], [[Wang Xiaodun]], [[Ye Shuxian]], [[Allan 1991]], [[Allan 1997]], [[Benebell Wen]], [[Wen Yiduo]]) and the poems of the Shijing where the same image appears, and our notes on the drawings.
 
-Each page also has a section "In ancient China", with what books on ancient China say ([[Granet 1919]], [[Rutt]], [[Chang 1983]], [[Eberhard]], [[Wang Xiaodun]], [[Ye Shuxian]], [[Allan 1991]], [[Allan 1997]], [[Benebell Wen]], [[Wen Yiduo]]) and the poems of the Shijing where the same image appears.
-
-They are interpretations, not facts about ancient China: they help to think about what a drawing may evoke, beside the readings of the Chinese scholars, which are on the page of each character.
+They are readings, not facts about the drawing: they help to think about what a drawing may evoke, beside the readings of the Chinese scholars, which are on the page of each character.
 
 ## Symbols
 

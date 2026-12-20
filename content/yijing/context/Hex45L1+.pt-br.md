@@ -8,6 +8,12 @@ title: Hex45L1 - contexto
 * **為笑**
     * 我言維服，勿以為笑 ([[Shijing]], 大雅 板): "o que digo é coisa séria: não faças disso riso (為笑)".
 
+* **號 … 笑, o chamado e o riso**, juntos em outras duas linhas (Mawangdui escreve 芺 por 笑 nas três):
+    * [[Hex13L5]] (同人, "pessoas juntas"): 同人，先號咷而後笑 — primeiro o grito, depois o riso (Mawangdui 先號桃後芺).
+    * [[Hex56L6]]: 旅人先笑後號咷 — o viajante: primeiro o riso, depois o grito (Mawangdui 先芺後…桃).
+* **A medida, em cada cópia:** recebido 一握 "um punhado"; Mawangdui 一屋 (鄭玄 lê 握 como o 屋, medida de terra); Xangai 一斛, dez 斗 de grão (veja [[斛]]).
+* **乳**: onde o recebido tem 乃亂乃萃, Mawangdui escreve 乃乳乃卒; 乳 tem 孚 (a mão sobre a criança) e 乙 (veja [[乳]]), o mesmo 孚 do 有孚 da linha (Mawangdui 有復).
+
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 一握〈烏學反𫝊氏作渥鄭〉〈云握當讀爲夫三爲屋之屋蜀才同〉 — **鄭玄** lê 握 como o 屋 de "três 夫 fazem um 屋" (uma medida de terra; assim também **蜀才**); **傅氏** escreve 渥.
 * **虞翻** (via [[Zhouyi Jijie]], 卷9): 萃。聚也。坤為亂為聚，故「乃亂乃萃」。……艮為手，初稱一，故「一握」。初動成震，震為「笑」。 — 坤 é a desordem e o juntar; 艮 é a mão: daí o 一握; 震 é o riso.

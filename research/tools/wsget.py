@@ -10,9 +10,46 @@ when a sub-page is itself an index). Only the book name is sent to wikisource.
   commentary is put in （ ）.
 --star: the {{*|…}} template holds the text itself, not a note: kept as plain text (the 公羊傳 and
   穀梁傳 on Wikisource put each 傳 in it, under its 經 entry; without --star only the 經 is left).
---pages SUB...: fetch only these sub-pages of BOOK (e.g. --pages 卷一 卷五)."""
+--pages SUB...: fetch only these sub-pages of BOOK (e.g. --pages 卷一 卷五).
+--selftest: check the reading of the -{…}- conversion markup and exit."""
 import sys, os, re, time, urllib.parse, urllib.request
+CONV_RX = re.compile(r'-\{(?:([A-Za-z]{1,2}|zh(?:-[A-Za-z]+)?(?:\s*;\s*zh(?:-[A-Za-z]+)?)*\s*;?)\|)?([^{}]*)\}-')
+VARIANT = re.compile(r'\s*(zh(?:-[A-Za-z]+)?)\s*[:：]', re.I)
+TRAD = ('zh-hant', 'zh-tw', 'zh-hk', 'zh-mo', 'zh')
+SIMP = ('zh-hans', 'zh-cn', 'zh-sg', 'zh-my')
+def conv(m):
+    # Wikisource's conversion markup -> the traditional form, for any spacing and order of the variants:
+    # -{zh-hans:余; zh-hant:餘;}- -> 餘; -{zh:筴;zh-hans:策;zh-hant:筴}- -> 筴; -{X}- (protected) -> X.
+    # zh-hant, else zh-tw, zh-hk, zh-mo, zh, else the first variant that is not simplified.
+    # Before 2026-12-16 a space before a key ('; zh-hant:') hid it, and the simplified form was kept.
+    flag, b = m.group(1), m.group(2)
+    if flag and flag.upper() in ('H', 'T', 'D'): return ''   # a rule or a title only: nothing shown
+    if flag and flag.lower().startswith('zh'):   # -{zh-hant;zh-hans|X}-: X only in those variants
+        return b if set(re.split(r'\s*;\s*', flag.lower())) & set(TRAD) else ''
+    if flag and flag.upper() == 'R' or not VARIANT.match(b): return b
+    v = {}   # split only before a variant code, so a ； of the text inside a value stays
+    for x in re.split(r'[;；](?=\s*zh(?:-[A-Za-z]+)?\s*[:：])', b):
+        k = VARIANT.match(x)
+        v.setdefault(k.group(1).lower(), re.sub(r'[\s;]+$', '', x[k.end():].strip()))
+    for k in TRAD:
+        if v.get(k): return v[k]
+    return next((x for k, x in v.items() if k not in SIMP and x), next(iter(v.values()), ''))
+def _selftest():
+    c = lambda s: CONV_RX.sub(conv, s)
+    for s, want in [('七百-{zh-hans:余; zh-hant:餘;}-里', '七百餘里'), ('-{zh-hans:余;zh-hant:餘}-', '餘'),
+                    ('-{zh-hant:餘; zh-hans:余}-', '餘'), ('-{ zh-hans : 余 ; zh-hant : 餘 ; }-', '餘'),
+                    ('-{zh:筴;zh-hans:策;zh-hant:筴}-', '筴'), ('-{zh-cn:余；zh-tw:餘}-', '餘'),
+                    ('-{zh-hans:余;zh-hk:餘;}-', '餘'), ('-{zh-hans:余\n;zh-hant:餘\n}-', '餘'),
+                    ('-{zh-Hans:余;zh-Hant:餘}-', '餘'), ('春秋-{穀}-梁傳', '春秋穀梁傳'),
+                    ('-{A|zh-hans:余; zh-hant:餘}-', '餘'), ('-{H|zh-hans:余; zh-hant:餘}-', ''),
+                    ('-{R|zh-hans:余}-', 'zh-hans:余'), ('-{zh-hans:余;}-', '余'), ('-{雲}-', '雲'),
+                    ('-{zh-hans:甲；乙;zh-hant:丙；丁;}-', '丙；丁'),
+                    ('-{zh-hant;zh-hans|甲}-', '甲'), ('-{zh-hans|甲}-', '')]:
+        assert c(s) == want, (s, c(s), want)
+    print('conv: ok')
 A = sys.argv[1:]
+if not A: sys.exit(__doc__)
+if A == ['--selftest']: _selftest(); sys.exit()
 NOTES = '--notes' in A
 if NOTES: A.remove('--notes')
 STAR = '--star' in A
@@ -74,12 +111,6 @@ INLINE = {'專', '專名', '书', '書', '書名', '标', '標', 'propernoun', '
           'wavybookmark', 'wavy', '人名', '地名', '異體', '异体', '黑', 'yl', '讀', '加點', '着重', '缺字', '粗', 'pua'}
 UNKNOWN = {}
 ALT = []   # {{另|shown|一作…}}: the page shows the first; listed at the end, to check against the received text
-def conv(m):
-    # -{zh:筴;zh-hans:策;zh-hant:筴}- -> the zh-hant (or first) variant; -{X}- -> X
-    b = m.group(1)
-    if ':' not in b: return b
-    v = dict(x.split(':', 1) for x in b.split(';') if ':' in x)
-    return v.get('zh-hant', v.get('zh-tw', v.get('zh', next(iter(v.values()), ''))))
 COLOR = {'blue', 'red', 'green', 'deeppink', 'quote', 'color'}  # {{blue|text}}, {{color|red|text}}: coloured or quoted passages of the text
 def inline(m):
     parts = m.group(1).split('|')
@@ -94,7 +125,7 @@ def inline(m):
     return ''  # innermost first, so a note inside a quoted passage is gone before the passage is unwrapped
 def clean(t):
     t = re.sub(r'<ref[^>]*/>', '', t); t = re.sub(r'<ref[^>]*>.*?</ref>', '', t, flags=re.S)
-    t = re.sub(r'-\{(?:[A-Za-z]\|)?([^{}]*)\}-', conv, t)
+    t = CONV_RX.sub(conv, t)
     for _ in range(6): t = re.sub(r'\{\{([^{}]*)\}\}', inline, t)
     # the 漢書 marks book titles with <…> (<易>曰): keep them as 《…》 before the html tags are dropped
     t = re.sub(r'<([^<>A-Za-z/!][^<>]{0,20})>', r'《\1》', t)

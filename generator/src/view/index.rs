@@ -45,6 +45,9 @@ const REPOSITORY: &str = "https://github.com/yijing-roots/yijing";
 pub fn home(ctx: &mut Ctx, db: &DB, n_hex: usize) -> Markup
 {
   let lang = ctx.t.lang.as_str();
+  // the chapters of the Laozi (the pages of content/daodejing other than the central one)
+  let n_laozi = db.pages_in(&["daodejing"]).into_iter()
+    .filter(|p| p.path.last().map_or(false, |l| l.starts_with("Daodejing ")) && p.redirect.is_none()).count();
   let secs: Vec<_> = sections(ctx).into_iter()
     .map(|(f, t, d)| (f, t, d, folder_pages(ctx, db, f).len()))
     .filter(|s| s.3 > 0)
@@ -59,11 +62,17 @@ pub fn home(ctx: &mut Ctx, db: &DB, n_hex: usize) -> Markup
     h2.home-explore.vh { (ctx.t.home_explore) }
     ul.entries {
       li { a href=(format!("/{}/yijing/hex/index.html", lang)) { span.entry-title { (ctx.t.hex_index_title) } span.entry-desc { (ctx.t.hex_index_desc) } } span.count { (n_hex) } }
+      // the Daodejing, a section of its own (2026-12-14): its central page lists the chapters
+      @if n_laozi > 0
+      {
+        li { a href=(format!("/{}/daodejing/Daodejing.html", lang)) { span.entry-title { (ctx.t.sec_daodejing) } span.entry-desc { (ctx.t.sec_daodejing_desc) } } span.count { (n_laozi) } }
+      }
       li { a href=(format!("/{}/symbols/index.html", lang)) { span.entry-title { (ctx.t.nav_symbols) } span.entry-desc { (ctx.t.symbols_desc) } } }
       @for (f, t, d, n) in &secs
       {
         li { a href=(format!("/{}/{}/index.html", lang, f)) { span.entry-title { (t) } span.entry-desc { (d) } } span.count { (n) } }
       }
+      li { a href=(format!("/{}/About.html", lang)) { span.entry-title { (crate::view::main::about_title(ctx.t.lang)) } span.entry-desc { (if ctx.t.lang == crate::model::Language::PtBr { "o espírito do trabalho, e a quem agradecemos" } else { "the spirit of the work, and whom we thank" }) } } }
       li { a href=(REPOSITORY) rel="external" { span.entry-title { (ctx.t.contribute_title) " ↗" } span.entry-desc { (ctx.t.contribute_desc) } } }
     }
   }

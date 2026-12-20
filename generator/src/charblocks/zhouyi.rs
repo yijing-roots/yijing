@@ -10,7 +10,7 @@ use super::phrases::Phrases;
 use crate::model::Language;
 
 /** the sources of a hexagram name that are transcribed in full (the others are variants) */
-const MAIN: &[&str] = &["re", "si", "sg", "mw", "sh", "tsi", "wj", "fu", "xp", "dh", "ma"];
+const MAIN: &[&str] = &["re", "si", "sg", "mw", "sh", "tsi", "wj", "fu", "hh", "xp", "dh", "ma"];
 /** the source pages of the variants, by key (a key not listed is its own page name) */
 const VPAGE: &[(&str, &str)] = &[("tsi-sf", "Tsinghua Shifa"), ("sw", "Shuowen Jiezi"), ("jd", "Jingdian Shiwen"), ("jj", "Zhouyi Jijie"),
   ("ts", "Tang Stone Classics"), ("sn", "Nan Song Chukeben"), ("jk", "Ruan Yuan Jiaokanji")];
@@ -38,6 +38,8 @@ pub struct Zhouyi
   /** (page, received text without spaces) of every hexagram and line page, in file-name order */
   pub rows: Vec<(String, String)>,
   pub variants: Vec<Variant>,
+  /** (page, [(source key, text)]): every text of `zhouyi.sources` (re, mw, sh, fu, xp, dh…), in the page's order */
+  pub texts: Vec<(String, Vec<(String, String)>)>,
 }
 
 /** a YAML value as text (as Python's str() writes it) */
@@ -74,6 +76,11 @@ impl Zhouyi
       let page = n[..n.len() - 3].to_owned();
       let re = text(&y["zhouyi"]["sources"]["re"]).unwrap_or_default();
       z.rows.push((page.clone(), no_space(&re)));
+      if let Yaml::Hash(ss) = &y["zhouyi"]["sources"]
+      {
+        let t = ss.iter().filter_map(|(k, v)| Some((k.as_str()?.to_owned(), text(v)?))).collect();
+        z.texts.push((page.clone(), t));
+      }
       // the other sources of the name are variants ("X（edition）; Y")
       if let Yaml::Hash(ns) = &y["name"]["sources"]
       {

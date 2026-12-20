@@ -19,6 +19,10 @@ function tipTarget(node)
   return node && node.closest ? node.closest('[data-tooltip], .has-tip') : null;
 }
 
+/* in the blank-page mode, the drawing title of a character whose title is a decided sense (see below) */
+function isBlank() { return document.documentElement.classList.contains('blank'); }
+function tipText(el) { return (isBlank() && el.dataset.drawing) || el.dataset.tooltip; }
+
 function fillTip(el)
 {
   const body = el.classList.contains('has-tip') ? el.querySelector('.tip-body') : null;
@@ -27,7 +31,7 @@ function fillTip(el)
     tip.innerHTML = body.innerHTML;
     tip.classList.add('rich');
   } else {
-    tip.textContent = el.dataset.tooltip;
+    tip.textContent = tipText(el);
     tip.classList.remove('rich');
   }
 }
@@ -84,7 +88,19 @@ if (!isTouchDevice)
 /* ---- highlighting every occurrence of the same character ---- */
 document.addEventListener('mouseover', handleZhHover);
 document.addEventListener('mouseout', handleZhHover);
-document.addEventListener('touchend', handleZhHover, { passive: false });
+/* a touch that moved is a scroll, not a tap: it selects nothing and opens no tooltip (Cauê, 2026-12-15) */
+let touchStart = null;
+document.addEventListener('touchstart', ev => {
+  const t = ev.touches[0];
+  touchStart = t ? { x: t.clientX, y: t.clientY } : null;
+}, { passive: true });
+function isScroll(ev)
+{
+  if (ev.type !== 'touchend' || !touchStart) return false;
+  const t = ev.changedTouches[0];
+  return !!t && Math.hypot(t.clientX - touchStart.x, t.clientY - touchStart.y) > 10;
+}
+document.addEventListener('touchend', ev => { if (!isScroll(ev)) handleZhHover(ev); }, { passive: false });
 
 /* on touch devices the tooltip goes to a bar at the bottom of the screen, with a link to follow */
 let caption = undefined;
@@ -108,7 +124,8 @@ if (isTouchDevice)
  * On a phone, a tap on something whose tooltip is the point (a glossed character, ※, an IDS mark, a label
  * with an explanation) shows the tooltip in the bar at the bottom. A Chinese character with a page shows its
  * tooltip too, with » to open the page (the tooltip says what the character is, which is what one wants
- * while reading). Every other link (navigation, sources, lines of the figure…) simply opens on tap.
+ * while reading). A source's alias (fu, dh, mw…) shows what the source is, with » to open its page (Cauê,
+ * 2026-12-15). Every other link (navigation, lines of the figure…) simply opens on tap.
  */
 function interceptsTap(ev)
 {
@@ -116,7 +133,7 @@ function interceptsTap(ev)
   const tooltip = tipTarget(ev.target);
   if (!tooltip) return false;
   if (!a || !a.href) return true;
-  return !!ev.target.closest('.zh-elt');
+  return !!ev.target.closest('.zh-elt, cite[data-tooltip]');
 }
 
 function handleTooltip(ev)
@@ -136,7 +153,7 @@ function handleTooltip(ev)
       {
         captionText.innerHTML = body.innerHTML;
       } else if (tooltip && tooltip.dataset.tooltip) {
-        captionText.textContent = tooltip.dataset.tooltip;
+        captionText.textContent = tipText(tooltip);
       } else {
         captionText.textContent = ev.target.textContent;
       }
@@ -201,4 +218,49 @@ function handleZhHover(ev)
   });
 
   document.body.classList[action]("has-zh-selected");
+}
+
+/* ---- folds that remember ----
+ * A fold (`details[data-fold]`: "manuscripts", "interpretation") that the reader left open stays open on the next
+ * pages, and closed once closed again (Cauê, 2026-12-15). Kept in localStorage, one key per kind of fold.
+ */
+document.querySelectorAll('details[data-fold]').forEach(d => {
+  const key = 'fold:' + d.dataset.fold;
+  try { if (localStorage.getItem(key) === 'open') d.open = true; } catch (e) {}
+  d.addEventListener('toggle', () => {
+    try { if (d.open) localStorage.setItem(key, 'open'); else localStorage.removeItem(key); } catch (e) {}
+  });
+});
+
+/* ---- the blank-page mode ----
+ * A setting (the page Configurações / Settings) that hides our translations and our interpretations of the lines,
+ * and shows the characters whose title is a sense we have decided by their drawing alone, so that the reader makes
+ * their own reading (Cauê, 2026-12-19; generator view/blank.rs). The class `blank` on <html> is set before paint by
+ * a script in the head; the css hides `.ours` and swaps `.t-ours` / `.t-drawing`; here, the titles (`title`, the
+ * page's <title>) take their `data-drawing`. Turning it on asks first; turning it off does not.
+ */
+function applyBlankTitles()
+{
+  document.querySelectorAll('[data-drawing]').forEach(el => {
+    if (el.tagName === 'TITLE') document.title = el.dataset.drawing;
+    else if (el.hasAttribute('title')) el.setAttribute('title', el.dataset.drawing);
+  });
+}
+function setBlank(on)
+{
+  try { if (on) localStorage.setItem('blank', 'on'); else localStorage.removeItem('blank'); } catch (e) {}
+  if (on) { document.documentElement.classList.add('blank'); applyBlankTitles(); }
+  else location.reload();
+}
+if (isBlank()) applyBlankTitles();
+document.querySelectorAll('[data-blank-off]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); setBlank(false); }));
+const blankSwitch = document.getElementById('blank-mode');
+if (blankSwitch)
+{
+  blankSwitch.checked = isBlank();
+  blankSwitch.addEventListener('change', () => {
+    if (!blankSwitch.checked) { setBlank(false); return; }
+    if (window.confirm(blankSwitch.dataset.confirm)) setBlank(true);
+    else blankSwitch.checked = false;
+  });
 }

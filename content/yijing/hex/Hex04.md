@@ -7,6 +7,7 @@ seq:
   fuxi: 17
   utf: ䷃
   mw: 13
+  gc: 4
 name:
   sources:
     re: 蒙
@@ -17,6 +18,13 @@ name:
     ma: 蒙
     sh: |
       〔[[尨-sh]]〕
+    hh: "蒙"
+  source_notes:
+    hh: "上經 4"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 蒙者，勝也, \"蒙 é vencer\"."
+      en: "The slip's gloss: 蒙者，勝也, \"蒙 is to overcome\"."
   translations:
     pt-br:
       - phrases:

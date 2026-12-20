@@ -23,11 +23,11 @@ const MAXT: usize = 40;
 pub const MARKER: &str = "@COMPONENTS@";
 
 /** a character of the CJK blocks (compuse.py's HAN) */
-fn han(c: char) -> bool
+pub(super) fn han(c: char) -> bool
 {
   matches!(c, '\u{2E80}'..='\u{2FDF}' | '\u{3400}'..='\u{9FFF}' | '\u{F900}'..='\u{FAFF}' | '\u{20000}'..='\u{3FFFF}')
 }
-fn idc(c: char) -> bool { ('\u{2FF0}'..='\u{2FFB}').contains(&c) }
+pub(super) fn idc(c: char) -> bool { ('\u{2FF0}'..='\u{2FFB}').contains(&c) }
 
 /** the end of the IDS that starts at t[i] (an IDC and exactly its operands), None when it is not complete */
 fn ids_end(t: &[char], i: usize) -> Option<usize>

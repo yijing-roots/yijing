@@ -7,6 +7,7 @@ seq:
   fuxi: 58
   utf: ䷄
   mw: 18
+  gc: 5
 name:
   sources:
     re: 需
@@ -17,6 +18,13 @@ name:
     mw-xc: "嬬"
     mw-zh: "嬬"
     yin: "溽（胡一桂《周易啓蒙翼傳》引《歸藏》）"
+    hh: "□"
+  source_notes:
+    hh: "上經 5"
+  source_tips:
+    hh:
+      pt-br: "O nome e a glosa se perderam."
+      en: "The name and the gloss are lost."
   translations:
     pt-br:
       -

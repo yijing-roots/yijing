@@ -7,6 +7,7 @@ seq:
   utf: ䷬
   fuxi: 6
   mw: 43
+  gc: 28
 name:
   sources:
     re: 萃
@@ -16,6 +17,13 @@ name:
     wj: 卒
     ma: 萃
     sh: 啐
+    hh: "萃"
+  source_notes:
+    hh: "下經 15"
+  source_tips:
+    hh:
+      pt-br: "Glosa da tira: 萃者，取也, \"萃 é pegar\"; Li Ling lê 取 como 聚, \"juntar\"."
+      en: "The slip's gloss: 萃者，取也, \"萃 is to take\"; Li Ling reads 取 as 聚, \"to gather\"."
 
 zhouyi: # judgement
   sources:
