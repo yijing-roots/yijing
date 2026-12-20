@@ -5,6 +5,8 @@ title:
 
 zhouyi: # judgement
   sources:
+    sg: |
+      初六：帀出以律，否臧凶。
     re: |
       初六：師出以律，否臧凶。
     fu: …帀出…

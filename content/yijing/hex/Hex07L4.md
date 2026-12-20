@@ -5,6 +5,8 @@ title:
 
 zhouyi: # judgement
   sources:
+    sg: |
+      六四：帀左次，无咎。
     re: |
       六四：師左次，无咎。
     mw: 六四師左次无咎乚
