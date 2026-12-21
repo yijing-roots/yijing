@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex23
+  pt-br: Hex23 - Descascar (a troca de pele)
   en: Hex23
 seq:
   kingwen: 23
@@ -25,6 +25,11 @@ name:
     hh:
       pt-br: "Glosa da tira: 濮者，□也 (ilegível). Li Ling lê o nome como 剝."
       en: "The slip's gloss: 濮者，□也 (illegible). Li Ling reads the name as 剝."
+  translations:
+    pt-br:
+      - phrases:
+          - o: 剝
+            t: Descascar (a troca de pele)
 
 zhouyi: # judgement
   sources:
