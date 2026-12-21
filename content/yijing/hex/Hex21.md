@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex21
+  pt-br: Hex21 - Morder (a boca que pergunta e se cala)
   en: Hex21
 seq:
   kingwen: 21
@@ -25,6 +25,11 @@ name:
     hh:
       pt-br: "O nome (dois caracteres) se perdeu. Glosa: …者，□蓋也 (蓋, cobrir; o caractere antes é ilegível)."
       en: "The name (two characters) is lost. Gloss: …者，□蓋也 (蓋, to cover; the character before it is illegible)."
+  translations:
+    pt-br:
+      - phrases:
+          - o: 噬嗑
+            t: Morder (a boca que pergunta e se cala)
 
 zhouyi: # judgement
   sources:
