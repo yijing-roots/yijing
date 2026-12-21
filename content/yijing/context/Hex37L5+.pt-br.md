@@ -1,6 +1,9 @@
 ---
 title: Hex37L5 - contexto
 ---
+## As palavras no seu tempo
+* **王假**: nos bronzes de Zhou do Oeste, o rei que "chega" (王各, 各 lido 格) ao salão ou ao templo abre uma cerimônia de nomeação; no [[Hex45]] e no [[Hex59]], Mawangdui escreve 王叚于廟, com o 于 dos bronzes: ver [[The king at the temple]].
+
 ## Comentários antigos
 * **陸績** (via [[Zhouyi Jijie]], 卷8): 假，大也。五得尊位，據四應二，以天下為家，故曰「王大有家」。 — "o rei faz de todo o mundo a sua casa".
 * **馬融** (via [[Jingdian Shiwen]]): 王假〈更白反注同至也鄭云登也徐古雅反馬云大也〉 — também 大.
