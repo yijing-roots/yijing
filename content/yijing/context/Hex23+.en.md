@@ -24,3 +24,8 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 ## Readings
 * [[Hou Naifeng 2009]] (p.185): 剝 can be read 撲, "to beat" (in the 詩 七月, 八月剝棗 is "beating the dates", according to 阮元); the [[Guicang]] and Fuyang have 僕, of similar sound. [[Wang Huaping 2020]] (pp.167-168): "beating" from the 初六 to the 六四, "peeling" in the 上九.
+
+## Our voices
+*(Our interpretation, 2026-12-21.)* There is something in us asking to be freed, or let go: something needs room to grow. Three movements: seeing what it is (lines 1, 2 and 4: the foot, the frame and the skin of the bed stripped), letting go (line 3: 剝之，无咎, stripping, no fault), so that growth can happen (lines 5 and 6: the fish strung together, the great fruit not eaten, the seed that remains).
+
+The conversation of this reading: [in the repository](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-21%20Hex23.md).

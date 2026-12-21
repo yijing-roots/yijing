@@ -24,3 +24,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Leituras
 * [[Hou Naifeng 2009]] (p.185): 剝 pode ser lido 撲, "bater" (no 詩 七月, 八月剝棗 é "bater as tâmaras", segundo 阮元); o [[Guicang]] e Fuyang têm 僕, de som próximo. [[Wang Huaping 2020]] (pp.167-168): "bater" do 初六 ao 六四, "descascar" no 上九.
+
+## As nossas vozes
+*(Interpretação nossa, 2026-12-21.)* Há algo em nós que pede para ser liberto, ou deixado ir: algo precisa de espaço para crescer. Três movimentos: perceber o que é (linhas 1, 2 e 4: o pé, a armação e a pele da cama descascados), deixar ir (linha 3: 剝之，无咎, descascar, sem erro), para que o crescimento aconteça (linhas 5 e 6: os peixes enfiados, o grande fruto não comido, a semente que fica).
+
+A conversa desta leitura: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-21%20Hex23.md).
