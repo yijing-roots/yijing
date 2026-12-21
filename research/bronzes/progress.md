@@ -130,14 +130,14 @@ Batches done (character pages updated in Fatos → Usos antigos, "Bronzes de Zho
 
 ## Queue status (2026-12-21)
 
-Batch 112 ends the queue's order, but the queue was **not** finished (it is now, with batch 124, except 豐: see the verification below): 126 characters of queue.txt were never
+Batch 112 ends the queue's order, but the queue was **not** finished (it is now, with batch 124 and 豐: see the verification below): 126 characters of queue.txt were never
 taken, because a batch took "the next 10 not in progress.md" and these were already mentioned in passing in
 this file (as readings, reused searches, examples). No page of theirs has a bronze bullet (checked
 2026-12-21). Next batches should take them, checking the batch lists above (not the whole file):
 
 (empty: batch 124 took the last 16.)
 
-**Verification (2026-12-21), after batch 124:** for each of the 1141 characters of queue.txt we looked for a "Bronzes de Zhou do Oeste" bullet on its page, on the page it points to, or on its usage page. 1135 have it. Of the other 6, 5 are done under another form: 幹, 滅, 嗟 (batch 120: the bullet is labelled "**Bronzes** (via o [[Sinica Lexicon]])", none Western Zhou), 繫 (stub pointing to 係, batch 122) and 羣 (stub pointing to 群, batch 83). **Still missing: 豐** — searched in batches 15 and 60 (121 records all seen: 大豐 天亡簋 4261, 豐豐 blessings, the city 豐) but the results went to the 禮 and 酆 notes; the 豐 page itself has no bronze bullet. 腊 (done in 73) and 也 (left out, see above) are recorded. So the queue is finished except 豐.
+**Verification (2026-12-21), after batch 124:** for each of the 1141 characters of queue.txt we looked for a "Bronzes de Zhou do Oeste" bullet on its page, on the page it points to, or on its usage page. 1135 have it. Of the other 6, 5 are done under another form: 幹, 滅, 嗟 (batch 120: the bullet is labelled "**Bronzes** (via o [[Sinica Lexicon]])", none Western Zhou), 繫 (stub pointing to 係, batch 122) and 羣 (stub pointing to 群, batch 83). **Still missing: 豐** — searched in batches 15 and 60 (121 records all seen: 大豐 天亡簋 4261, 豐豐 blessings, the city 豐) but the results went to the 禮 and 酆 notes; the 豐 page itself has no bronze bullet. 腊 (done in 73) and 也 (left out, see above) are recorded. So the queue is finished except 豐. **豐 done (2026-12-21, commit 3712cc12)**, from the cached results of batch 15 (no new request): 119 WZ / 104 pieces; 豐豐 the ancestors' plenty 41 records / 40 pieces (middle/late, mostly bells; 宗周鐘 260 Wikisource 磇磇（勃勃）豐豐（蓬蓬）, the DB often writes 豐 with extra component parts), 厚福豐年 once (史牆盤 10175, Wikisource 豐秊（年）), the city 16 records / 11 pieces (王爯旂于豐 9456, 王在豐 2742, 官司豐人 4267, 官司豐還 4279-4282, NA0648-0649, NA0700), the rite 大豐 4261 and 武王豐 6014 (DB no reading; Wikisource 豊（禮）), ~60 names (豐伯, 豐姬, 豐王 weapons, eastern 豐伯 2739); interpretation line: abundance, rite and capital together (Hex55 王假之, our reading). **The queue is now complete.**
 
 Count so far (approximate, from the batch lines): 124 batches, about 1246 characters (with batches 1-12, before
 the queue); about 280 not found, about 90 not searchable (outside Big5 or not in Unicode), the rest with records;
