@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex18
+  pt-br: Hex18 - O Pote Esquecido (a sombra herdada)
   en: Hex18
 seq:
   kingwen: 18
@@ -24,6 +24,11 @@ name:
     hh:
       pt-br: "Glosa da tira: 蠱者，事也, \"蠱 é o assunto, a tarefa\"."
       en: "The slip's gloss: 蠱者，事也, \"蠱 is the matter, the task\"."
+  translations:
+    pt-br:
+      - phrases:
+          - o: 蠱
+            t: O Pote Esquecido (a sombra herdada)
 
 zhouyi: # judgement
   sources:
