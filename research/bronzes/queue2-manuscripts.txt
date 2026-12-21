@@ -4,21 +4,21 @@
 # 86 left (51 outside Big5); PUA / image-only: 148 distinct, 240 occurrences.
 # Columns: char, count, status (bullet / searched / mentioned / left), big5 (no = not searchable), page,
 # re (also in the received text, left out of queue.txt) or ms (manuscript-only).
-不	240	mentioned	yes	page	re
-于	134	mentioned	yes	page	re
-勿	57	mentioned	yes	page	re
-小	55	mentioned	yes	page	re
+不	240	bullet	yes	page	re
+于	134	bullet	yes	page	re
+勿	57	bullet	yes	page	re
+小	55	bullet	yes	page	re
 𥝢	49	left	no	page	ms
 𭙿	22	left	no	page	ms
-非	19	mentioned	yes	page	re
+非	19	bullet	yes	page	re
 𨓏	14	left	no	page	ms
 辰	14	searched	yes	page	ms
 𥖣	12	left	no	page	ms
-何	11	mentioned	yes	page	re
-公	11	mentioned	yes	page	re
-也	10	left	yes	page	re
-成	9	mentioned	yes	page	re
-交	9	mentioned	yes	page	re
+何	11	bullet	yes	page	re
+公	11	bullet	yes	page	re
+也	10	bullet	yes	page	re
+成	9	bullet	yes	page	re
+交	9	bullet	yes	page	re
 金	8	mentioned	yes	page	re
 亙	8	mentioned	yes	page	ms
 勒	8	mentioned	yes	page	ms
