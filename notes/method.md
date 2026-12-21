@@ -57,3 +57,6 @@ More unknowns to ask of each such tension (Cauê, the same day): "essa era a pal
 
 ## The interpretation evokes; it does not justify (2026-12-20)
 Cauê, 2026-12-20: in X~ (the interpretation, and above all its "Em resumo") we take care to be poetic, to evoke something more than the words themselves. It is not the place to say why we chose one reading or another: it is the moment when a person wants to listen, to learn, to understand. We try to speak of the nameless thing that whoever wrote the line perhaps called "não há o não há" (Hex25). If we manage it, it serves us too: to understand these concepts and use them to understand our own reality, which changes when we change how we interpret things. The reasons, the variants, the doubts go to X+.
+
+## Titles: the image first, then what it is (2026-12-20)
+Cauê, 2026-12-20: the Yi itself gives the image first and then says what it is (the runaway pig, the sprout, the closed door…). This may be a good pattern for our titles of the hexagrams and lines: an image, and after it, briefly, what it is (e.g. Hex23 "Descascar (a troca de pele)"). Not yet decided as a rule; try it as we revisit each hexagram. See also "The interpretation evokes; it does not justify" above, and [[Hidden speech]] (興 and 象: the image that makes the feeling arise).
