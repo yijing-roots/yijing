@@ -22,3 +22,8 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * **王弼** ([[Zhouyi Zhengyi]]): 噬，齧也；嗑，合也。凡物之不親，由有間也。物之不齊，由有過也。有間與過，齧而合之，所以通也。刑克以通，獄之利也。 — "morder; fechar (a boca)": o que separa as coisas é algo no meio; mordendo, a boca se fecha, e as coisas passam. Por isso convém para julgar os processos.
 * **李鼎祚** ([[Zhouyi Jijie]], 卷5): 頤中有物曰噬嗑，謂九四也。四互坎體，坎為法律，又為刑獄 — "algo dentro da boca" (頤中有物, do 彖) é a linha 4; o 坎 é a lei e o cárcere.
+
+## As nossas vozes
+*(Interpretação nossa, 2026-12-20.)* O nome junta a boca e as varetas (筮): perguntar ao oráculo; e depois fechar a boca (嗑) para ouvir, com carinho: quem pergunta precisa parar para escutar. No julgamento, 獄 desenha dois cães com 言, a fala, no meio, e o [[Shuowen Jiezi]] diz que os dois cães "são os que guardam" (二犬，所以守也): uma palavra guardada por dois cães. Os cães são o nosso ego, como o cão do [[Hex04]] e a fera d'A Força no tarô: não inimigos, guardiões. Quando eles se acalmam, com amor, a palavra do meio pode ser ouvida.
+
+A conversa inteira, como foi: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-20%20Hex21%20Hex23.md).

@@ -21,3 +21,14 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## História e costumes
 * 校：木囚也, "a peça de madeira que prende" ([[Shuowen Jiezi]]). Ver [[History and customs]].
+* Nos bronzes de Zhou do Oeste, 校 aparece uma vez só, num vaso do fim do período (新收 NA1454), em contexto militar: pôr em ordem os seis exércitos, "校 em 比" (conferir? medir forças? leitura incerta). Nenhum cepo nem grilhão de madeira ([[Sinica Lexicon]]; ver [[校]]). Os bronzes registram presentes, nomeações e guerras; o silêncio sobre castigos pesa pouco.
+
+## As nossas vozes
+*(Interpretação nossa, 2026-12-20.)* 校 é o cepo (o [[Shuowen Jiezi]]: 木囚也), e Fuyang o confirma com a sua frase de consulta, 毄囚者桎梏 ("para quem está preso: grilhões e algemas"). O cepo é o primeiro passo do 用獄 do julgamento. A primeira linha cobre os pés (滅趾) e a última cobre as orelhas (何校滅耳, [[Hex21L6]]): dos pés às orelhas. Os pés presos ainda não andam; as orelhas cobertas já não ouvem, e por isso a última linha é 凶. Se o [[Hex21]] é fechar a boca e escutar, a primeira linha é parar a tempo, e a última é quem parou de escutar. O [[Xici]] lê a linha do mesmo modo: "castigo pequeno, aviso grande", e a citação de Mawangdui escreve 構校滅止 (構, "juntar"): juntar as tábuas em volta dos pés, ficar parado o bastante para escutar antes de morder.
+
+Um fato de som que acompanha a leitura: Fuyang escreve 屢 e Mawangdui escreve 句 no lugar do 屨 desta linha, e os dois usam o mesmo caractere no lugar do 漏, "vazar", do [[Hex48L2]].
+
+O Yi às vezes soa áspero; o cepo pode assustar. Lido para dentro, é um aviso que liberta: parar cedo, enquanto o aviso ainda é pequeno.
+
+---
+A conversa inteira, como foi: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-20%20Hex21%20Hex23.md).
