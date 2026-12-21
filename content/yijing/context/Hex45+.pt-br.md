@@ -4,7 +4,7 @@ title: Hex45 - contexto
 ## As palavras no seu tempo
 * **大牲**
     * 古者六畜不相為用，小事不用大牲 ([[Zuozhuan]], 僖公 19, 641 AEC): ver [[Hex38+]].
-* **有廟**: 王假有廟 volta em [[Hex59]].
+* **有廟**: 王假有廟 volta em [[Hex59]]. Nos bronzes de Zhou do Oeste, o rei que "chega" (王各) ao salão ou ao templo abre uma cerimônia de nomeação; Mawangdui escreve 王叚于廟, com o 于 dos bronzes: ver [[The king at the temple]].
 
 ## No Guicang (歸藏)
 * **[[Wangjiatai]]:** o nome é 卒. Transcrição publicada, em caracteres simplificados ([[Unearthing the Changes]] p.178):
@@ -18,3 +18,5 @@ title: Hex45 - contexto
 * **王弼** ([[Zhouyi Zhengyi]]): 假，至也，王以聚至有廟也。……全乎聚道，「用大牲乃吉」也。聚道不全，而用大牲，神不福也。 — lê 王假有廟 como o rei que, pela reunião, chega ao templo; se a reunião não é completa, oferecer a grande vítima não traz a bênção dos espíritos.
 
 Os estudos inteiros, no repositório: [廟, o templo](https://github.com/yijing-roots/yijing/blob/main/research/readings/%E5%BB%9F%20the%20temple.md); [卒, 萃, 啐](https://github.com/yijing-roots/yijing/blob/main/research/readings/%E5%8D%92%20%E8%90%83%20%E5%95%90.md).
+
+A conversa de 2026-12-17 (para entender o hexagrama, antes da tradução): [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-17%20Hex45.md).
