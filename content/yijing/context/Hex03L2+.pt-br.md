@@ -2,7 +2,8 @@
 title: Hex03L2 - contexto
 ---
 ## As palavras no seu tempo
-* **屯如邅如**: ver 屯 e 邅.
+* **屯如邅如**: ver 屯 e 邅. 邅 é o caminho (辶) com 亶, o celeiro sobre a aurora, "muito grão" no [[Shuowen Jiezi]]; as outras cópias trocam só a parte de fora (驙, o cavalo; 壇, a terra em Mawangdui) e guardam o 亶.
+* **乘馬班如**: Mawangdui escreve 煩, o incômodo, a cabeça em fogo; o texto recebido, 班, o jade partido que sela um acordo.
 * **乘馬** (a parelha de quatro cavalos, presente do rei; ver 乘)
     * 其贈維何？乘馬路車……韓侯取妻 ([[Shijing]], 大雅 韓奕): o senhor de 韓 visita o rei e recebe "uma parelha e um carro"; na estrofe seguinte, "o senhor de 韓 toma esposa".
 * **匪寇婚媾**: ver 寇, 婚 e 媾.

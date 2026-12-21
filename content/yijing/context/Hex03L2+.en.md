@@ -2,7 +2,8 @@
 title: Hex03L2 - context
 ---
 ## The words in their time
-* **屯如邅如**: see 屯 and 邅.
+* **屯如邅如**: see 屯 and 邅. 邅 is the road (辶) with 亶, the granary over the dawn, "much grain" in the [[Shuowen Jiezi]]; the other copies change only the outer part (驙, the horse; 壇, the earth in Mawangdui) and keep the 亶.
+* **乘馬班如**: Mawangdui writes 煩, trouble, the head on fire; the received text, 班, the split jade that seals an agreement.
 * **乘馬** (the team of four horses, a gift from the king; see 乘)
     * 其贈維何？乘馬路車……韓侯取妻 ([[Shijing]], 大雅 韓奕): the lord of 韓 visits the king and receives "a team and a chariot"; in the next stanza, "the lord of 韓 takes a wife".
 * **匪寇婚媾**: see 寇, 婚 and 媾.

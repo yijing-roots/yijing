@@ -16,30 +16,24 @@ zhouyi: # judgement
       - phrases:
           - o: 屯如邅如
             t: "Brotando, `[pelo]` caminho da abundância,"
-            note: "邅 é o caminho (辶) com 亶, o celeiro sobre a aurora, \"muito grão\" no [[Shuowen Jiezi]]; as outras cópias trocam só a parte de fora (驙, o cavalo; 壇, a terra em Mawangdui) e guardam o 亶."
           - o: 乘馬班如
             t: "subo no cavalo `[para ver]` o incômodo:"
-            note: "Mawangdui escreve 煩, o incômodo, a cabeça em fogo; o texto recebido, 班, o jade partido que sela um acordo."
           - o: 匪寇婚媾
             t: "não são saqueadores, `[é]` uma aliança de casamento."
           - o: 女子貞不字
             t: "A moça cozinha, sem filhos;"
-            note: "No [[Shijing]] (采蘋), a jovem cozinha a oferenda na casa dos pais antes de se casar."
           - o: 十年乃字
             t: "dez anos, e então os filhos."
     en:
       - phrases:
           - o: 屯如邅如
             t: "Sprouting, `[along]` the road of abundance,"
-            note: "邅 is the road (辶) with 亶, the granary over the dawn, \"much grain\" in the [[Shuowen Jiezi]]; the other copies change only the outer part (驙, the horse; 壇, the earth in Mawangdui) and keep the 亶."
           - o: 乘馬班如
             t: "I mount the horse `[to see]` the trouble:"
-            note: "Mawangdui writes 煩, trouble, the head on fire; the received text, 班, the split jade that seals an agreement."
           - o: 匪寇婚媾
             t: "they are not raiders, `[it is]` a marriage alliance."
           - o: 女子貞不字
             t: "The young woman cooks, without children;"
-            note: "In the [[Shijing]] (采蘋), the young woman cooks the offering in her parents' house before her marriage."
           - o: 十年乃字
             t: "ten years, and then the children."
 variants:
