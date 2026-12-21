@@ -161,3 +161,11 @@ done; and the pages of the batch running then).
 Rules: one request every 30 s at least (Cauê, 2026-12-19); generic User-Agent; no login; cite chosen examples, never mirror the database (its terms forbid reproducing the content).
 
 Zhouyi characters without a page (no bronze check until they get one): 
+
+## Next queues (measured 2026-12-21)
+
+`python3 -I research/tools/bronze_nextqueues.py` (no web request) writes `queue2-manuscripts.txt` and `queue3-components.txt`. "Done" = queue.txt + the batch lists above.
+
+* **(a) manuscript characters** (every `sources` value of content/yijing/hex but `re`; `[[X-sh]]`/`[[X-mw]]` = X; marks 乚 ＝ ・ □ … 〔〕 dropped): 1277 characters, 158 not done. Of these, **49 are in the received text too** but never were in queue.txt (不 于 勿 小 非 何 公 也 成 交 金 左 受 右…: the grammar words, though the queue header promised them): only 友 has a bronze bullet; 順 and 尊 were searched as counterparts; the rest are only mentioned in batch notes. **109 are manuscript-only**: 2 covered (辰, 飤 searched as counterparts), 31 only mentioned in batch notes (亙 勒 齊 才 遘 倗 亯 簠…, maybe seen, no bullet), 76 left, of which 51 outside Big5 (not searchable): **25 searchable** (寋 剖 蠪 董 桂 懫 奈 藝 轝 濮 記 嗔 埳 欿 劉 遁 謇 崩 薛 笱 昇 劊 鼒 侲 孿). Apart: 148 private-use or image/IDS-only forms (240 occurrences), not searchable as such.
+* **(b) components** (research/ids/ids.txt, radical forms mapped to their characters, 氵 → 水; kept only when found standalone in research/texts): one level 283 (259 with a page, 92 outside Big5); full breakdown 315 (269 with a page, 107 outside Big5); none has a bronze bullet. Most frequent (full): 土 艸 水 冂 幺 宀 勹 刀 糸 辵 厶 儿 攴 冖 手 夂 阜 巾 网 皿. 163 shape-only parts (丿 丷 亠 𠂊…) left out.
+* View: (a) first, and in it the 49 received-text grammar words (不, 于, 勿, 非, 何…), which are read in every line; then the 25 searchable manuscript characters. (b) is about drawings (土, 水, 艸 as words on the bronzes), useful for the symbol pages, less for reading the lines.
