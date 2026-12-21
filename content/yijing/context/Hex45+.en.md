@@ -4,7 +4,7 @@ title: Hex45 - context
 ## The words in their time
 * **大牲**
     * 古者六畜不相為用，小事不用大牲 ([[Zuozhuan]], 僖公 19, 641 BCE): see [[Hex38+]].
-* **有廟**: 王假有廟 comes back in [[Hex59]].
+* **有廟**: 王假有廟 comes back in [[Hex59]]. On the Western Zhou bronzes, the king who "comes" (王各) to the hall or the temple opens an investiture ceremony; Mawangdui writes 王叚于廟, with the 于 of the bronzes: see [[The king at the temple]].
 
 ## In the Guicang (歸藏)
 * **[[Wangjiatai]]:** the name is 卒. Published transcription, in simplified characters ([[Unearthing the Changes]] p.178):
