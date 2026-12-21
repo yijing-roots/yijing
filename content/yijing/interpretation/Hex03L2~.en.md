@@ -2,13 +2,11 @@
 title: Hex03L2 - interpretation
 ---
 ## In short
-A road along abundance. I mount the horse to see what the trouble is: they are not raiders, they bring an offer of marriage. The girl is young, without children. She cooks, and after ten years she has children.
+On the wide road under the dawn, a disquiet: riders drawing near. They are not bandits; at dusk, they come to fetch the bride. The girl cooks, and in ten years the children are born.
 
 ## The reading
-The line is a picture that tells a story, and it fits the sprout ([[Hex03]]).
+The sprout has just broken through the earth. It is not yet time to go anywhere: it is time to take root.
 
-The procession arrives slowly, laden: the road is the road of 亶, the granary, much grain. From afar, horses arriving look like a raid. Up close, it is a wedding: the same scene comes again in [[Hex22L4]] and [[Hex38L6]].
-
-The young woman cooks. Before her marriage, a girl prepared the offering in her parents' house. The fruit does not come at once: ten years, and then the children. In the time of the sprout, the root comes first.
+What comes along the road frightens, and it is a gift. The girl cooks, tends the fire, and waits. Ten years is the time of the root: what is true is not born in a hurry, and when it is born, it is born whole.
 
 For more on the interpretation, see the context: [[Hex03L2+]].

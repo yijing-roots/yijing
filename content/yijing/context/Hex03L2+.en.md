@@ -11,6 +11,7 @@ title: Hex03L2 - context
 
 ## Echoes
 * [[Guoyu]], 晉語四: 今將婚媾以從秦, the marriage of 重耳 with a princess of 秦 (see [[Early quotations]], Indirect echoes).
+* The same scene, riders who look like raiders and come for a wedding (匪寇婚媾), returns in [[Hex22L4]] and [[Hex38L6]].
 
 ## Old commentaries
 * **馬融** (via [[Jingdian Shiwen]]): 邅如〈張連反馬云難行不進之〉……媾〈古后反馬云重㛰本作冓鄭云猶會本或作構者非〉 — 邅如 is "the manner of one who walks with difficulty and does not advance"; 媾 is 重婚, "renewed marriage" (marriage alliances between the same families).
@@ -21,6 +22,12 @@ title: Hex03L2 - context
 
 ## History and customs
 * The groom went to fetch the bride in a chariot, with other chariots and torches (乘墨車，從車二乘，執燭前馬, [[Yili]], 士昬禮); 百兩彭彭, a hundred chariots ([[Shijing]], 韓奕). [[Rutt]] speaks of marriage by capture, "real or feigned" (pp.30, 316); we found no record of ritual capture in the Zhou texts. See [[History and customs]].
+* Before her marriage, a girl prepared the offering in her parents' house ([[Shijing]], 采蘋).
+
+## Our voices
+*(Our interpretation, 2026-12-21.)* The line goes from dawn to dusk: 旦 (the dawn) is inside the 亶 of 邅, the road; 昏 (the setting sun) is inside 婚, and by the rite the bride was fetched at dusk, with torches. Riders coming along the road look like a raid, and they are the ones coming to fetch the bride. The girl cooks and waits: ten years is the time of the root, like the sprout of [[Hex03]], which should not yet go anywhere (勿用有攸往).
+
+The conversation of this reading: [in the repository](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-21%20Hex03L2%20a%20cena.md).
 
 ---
 The whole talk, as it went (Hex03L2 is in its second half, inside the talk on 貞; in Portuguese): [in the repository](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-15%20Zhen.md).
