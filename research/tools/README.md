@@ -212,6 +212,6 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
 - `sitefonts.py DIST` / `sitepages.py DIST` (2026-12-12, site audit): on a site built with fonts into DIST (`cargo run -- --check --dist DIST`), the characters missing from the subset woff2 fonts or from the site font (needs `fc-query`); the pages that show only a title, broken links, missing images and dead hrefs. Glyphs shared by two code points in the site font: `fontTools` `getBestCmap()`, group code points by glyph name (see notes/conventions.md, "Characters the font lacks").
 
 ## Backup of our conversations (2026-12-20)
-* `backup_conversas.sh [DEST]`: copies the Claude Code transcripts and memory of this project to /src/compartilhado/backup-conversas (hourly, from 元's session), and runs `talk_extract.py`.
+* `backup_conversas.sh [DEST]`: copies the Claude Code transcripts and memory of this project to /home/machina/backup-conversas (hourly, from 元's session), and runs `talk_extract.py`.
 * `talk_extract.py [DEST]`: our conversation only (Cauê's words and 元's replies, no tool outputs, agent reports or automated prompts), one markdown file per day.
 * The weekly copy to the encrypted USB drive is a script outside the repository, run by Cauê with sudo.

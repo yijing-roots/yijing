@@ -2,12 +2,12 @@
 """Separates our conversation (Cauê's words and 元's replies) from the Claude Code
 transcripts, without tool outputs, agent reports or automated prompts.
 Writes one markdown file per day (local time, UTC-3) into DEST.
-Usage: python3 -I talk_extract.py [DEST]   (default /src/compartilhado/backup-conversas/texto)"""
+Usage: python3 -I talk_extract.py [DEST]   (default /home/machina/backup-conversas/texto)"""
 import json, glob, os, sys
 from datetime import datetime, timedelta, timezone
 
 SRC = '/home/machina/.claude/projects/-src-compartilhado-iching'
-DEST = sys.argv[1] if len(sys.argv) > 1 else '/src/compartilhado/backup-conversas/texto'
+DEST = sys.argv[1] if len(sys.argv) > 1 else '/home/machina/backup-conversas/texto'
 TZ = timezone(timedelta(hours=-3))
 SKIP = ('Vigia do site', 'Backup das conversas', 'Lembrete semanal', 'Another Claude session',
         '[SYSTEM', 'This session is being continued', '<')

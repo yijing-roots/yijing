@@ -4,7 +4,7 @@
 # With a USB drive: backup_conversas.sh /run/media/$USER/<drive>/yijing  (then encrypt: see --usb)
 set -e
 SRC=/home/machina/.claude/projects/-src-compartilhado-iching
-DEST=${1:-/src/compartilhado/backup-conversas}
+DEST=${1:-/home/machina/backup-conversas}
 mkdir -p "$DEST"
 rsync -a "$SRC/" "$DEST/claude-project/"
 python3 -I /src/compartilhado/iching/research/tools/talk_extract.py "$DEST/texto" >/dev/null
