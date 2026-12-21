@@ -29,6 +29,9 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]] (nenhum dos dois tem formas antigas
     * Escrita de Chu (包山): ![escrita de Chu](/chinese/pict/hist/弟-534_10_0-wbg.png) — [[Zi Tools]] 534_10_0; ![escrita de Chu](/chinese/pict/hist/弟-xxt-ch1-wbg.png) — [[Xiaoxuetang]], 包2.80.
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𦯔 está fora do Big5 e não se pode buscar como tal. Buscamos [[稊]], a palavra do texto recebido, num lote anterior: não está nos bronzes ("找不到").
+
 ### Na literatura
 * [[Unearthing the Changes]] escreve 𦯔, como a transcrição.
 

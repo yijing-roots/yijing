@@ -1512,6 +1512,38 @@ article.laozi .sources dt .src-note .sep { display: none; }
   text-decoration-color: var(--half-color);
 }
 
+/* the hexagram and line pages too (Cauê, 2026-12-19): a note after the alias in the same line made the column of
+ * aliases wide for every row of the group (Hex54: "hh · 下經 24 (duas tiras)"); under the alias, in a narrow column,
+ * the texts keep their place */
+article.hex .sources dt .src-note { display: block; white-space: normal; font-size: 0.9em; }
+article.hex .sources dt .src-note .sep { display: none; }
+/* the column of aliases has one width on the whole page, so the open text (sg / re) and the groups inside
+ * "Manuscritos" (Nome, Zhou Yi) line up (Cauê, 2026-12-19) */
+article.hex .sources:not(.variants) dl { grid-template-columns: 4.5rem minmax(0, 1fr); }
+@media (max-width: 699px) {
+  article.hex .sources:not(.variants) dl { grid-template-columns: 4rem minmax(0, 1fr); }
+}
+
+/* the ※ of a row points to its longer note, written in full under the rows (hex::source_rows): a link, quiet */
+.sources dt a.ref-mark { color: var(--half-color); text-decoration: none; }
+.sources dt a.ref-mark:hover, .sources dt a.ref-mark:focus { color: var(--color); }
+
+/* the longer notes of the sources (source_tips) under the rows: small, quiet, their Chinese words live */
+.src-tips {
+  margin: -0.5rem 0 1.5rem;
+  font-size: var(--text-small);
+  color: var(--muted);
+  max-width: 48em;
+}
+.src-tip { margin: 0 0 0.5rem; line-height: 1.6; }
+.src-tip:last-child { margin-bottom: 0; }
+.src-tip .src-tip-mark { color: var(--half-color); }
+.src-tip cite { font-style: normal; }
+.src-tip cite a { color: var(--muted); text-decoration-color: var(--half-color); }
+.src-tip [lang="zh-Hant"], .src-tip .zh-elt, .src-tip .zh-word { color: var(--color); }
+.src-tip a.zh-elt, .src-tip a.zh-word { text-decoration-color: var(--half-color); }
+.src-tip:target { color: var(--color); }
+
 /* ---- the hexagram and line pages: quiet (2026-12-10) ----
  * the section headings are small labels; the Chinese carries the page; the links in the texts and on the
  * source aliases show only on hover (the dotted underline of a glossed character stays: it means something) */
@@ -1947,3 +1979,28 @@ footer.site {
 }
 footer.site a { color: var(--muted); text-decoration: none; }
 footer.site a:hover { color: var(--link-color); }
+
+/* the blank-page mode (generator view/blank.rs, the script): with the class `blank` on <html>, our translations and
+ * our interpretations of the lines (.ours) are hidden, and a character whose title is a decided sense shows its
+ * drawing title (.t-drawing instead of .t-ours); where our suggested text (sg) is open, the received text
+ * (.blank-only) is open instead; a quiet line at the top says the mode is on. Off, nothing changes. */
+.t-drawing, .blank-bar, .blank-only { display: none; }
+html.blank .ours, html.blank .t-ours { display: none; }
+html.blank .t-drawing { display: inline; }
+html.blank .blank-bar, html.blank .blank-only { display: block; }
+.blank-bar {
+  color: var(--muted);
+  font-size: var(--text-small);
+  font-style: italic;
+  text-align: center;
+  margin: 0 0 1rem;
+}
+.blank-bar a { color: var(--muted); }
+.blank-bar a:hover, .blank-bar a:focus-visible { color: var(--color); }
+
+/* the settings page */
+.settings { margin: 1.5rem 0; }
+.settings .setting { display: flex; align-items: center; gap: 0.6rem; cursor: pointer; font-size: 1.1rem; }
+.settings .setting input { width: 1.1rem; height: 1.1rem; accent-color: var(--link-color); }
+.settings .setting-desc { color: var(--muted); font-size: var(--text-small); margin-top: 0.5rem; }
+footer.site .sep { color: var(--muted); }

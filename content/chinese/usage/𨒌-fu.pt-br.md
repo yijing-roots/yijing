@@ -29,6 +29,9 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
     * Bronze (Zhou do Oeste, meio): ![bronze](/chinese/pict/hist/𨒌-171_4_0-wbg.png) — [[Zi Tools]] 171_4_0; ![bronze](/chinese/pict/hist/𨒌-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 追簋, 集成4221.
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𨒌 está fora do Big5, que o banco usa, e não se pode buscar. Para [[征]], a forma de hoje, veja a página dele: a busca do texto inteiro dá 113 registros, o banco conta também os 正 e 政 que lê 征, e é a campanha militar e a viagem (遹征四方, 集成 10175, meio dos Zhou do Oeste; 王征南淮夷, 集成 4459-4461, fim). A forma com 辶 do [[Xiaoxuetang]] (acima, 集成 4221) mostra que os bronzes também a escreviam.
+
 ### Na literatura
 * [[Unearthing the Changes]] escreve 𨒌, como a transcrição.
 

@@ -27,6 +27,9 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]] (nenhum dos dois tem formas antigas
 * [[Shuowen Jiezi]]: “彖，豕走也。从彑从豕省。” e “遯，逃也。从辵，从豚。” (citados do [[Xiaoxuetang]])
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𨔵 está fora do Big5, que o banco usa, e não se pode buscar; 遯, a palavra do texto recebido, não aparece nos bronzes.
+
 ## Interpretações
 * (Shaughnessy) "Piglet", o leitão, como em 遯.
 * *(Interpretação nossa)* O desenho é o porco que corre pelo caminho: o leitão que foge, "retirar-se".
