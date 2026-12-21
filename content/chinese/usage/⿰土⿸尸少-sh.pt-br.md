@@ -56,6 +56,7 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e nos primeiros bronzes, 沙 é a água com alguns pontos (pequenos 小): os grãos de areia à beira d'água. A partir do fim de Zhou do Oeste, os pontos viram 少. Um bronze (害簋) escreve 厂 (a pedra) com 小 no lugar da água.
     * Nos bronzes, "彤沙" é a borla vermelha das alabardas; havia um caractere próprio para ela, **尾 (o rabo, de iaque) com 少 embaixo**: as borlas eram feitas de rabo de iaque (segue 郭沫若). **Esse caractere de 尾 e 少 aparece também nas tiras de Chu, às vezes com 辵, lido 沙, como em "長沙"**: é o caso de 包山 citado pelos editores. Então o "尸" da forma impressa pode ser esse 尾.
+* No [[Sinica Lexicon]] (só a transcrição do banco; não vimos as formas dos bronzes): o banco escreve o 沙 de 彤沙 dividido em 尾 + 小, 彤尾小（沙）, num vaso do fim de Zhou do Oeste (集成 4311), e em 尾 + 小 + 土, 長尾小土（沙）, em duas armas dos Reinos Combatentes (集成 10914-10915): as mesmas partes da forma de Xangai (土, 尾, e 小 no lugar de 少).
 
 ### Na literatura
 * [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (lido em 2026-12-08 por meio de um resumo; conferir no artigo antes de citar palavra por palavra):
