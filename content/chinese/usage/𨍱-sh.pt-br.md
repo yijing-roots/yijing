@@ -38,7 +38,7 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. O [[CUHK Lexis]] estava fora do ar
 ### Usos antigos
 * **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𨍱 está fora do Big5, que o banco usa, e não se pode buscar. Buscamos [[乘]], a palavra do texto recebido: 56 registros, e vimos todos; 23 são dos Zhou do Oeste (21 peças):
     * "A parelha (de quatro cavalos)", nos presentes: 易汝馬乘, "dou-te uma parelha de cavalos" (集成 4184-4187, fim); o rei dá 乘馬 (虢季子白盤, 集成 10173, fim); 取良馬乘, "tomou uma parelha de bons cavalos" (集成 4262-4265, meio).
-    * Contar carros: 戎車百乘, "cem carros de guerra" (禹鼎, 集成 2833, fim); 孚車十乘, "capturou dez carros" (集成 2835, fim).
+    * Contar carros: 戎車百乘, "cem carros de guerra" (禹鼎, 集成 2833, fim); 孚戎車百乘一十又七乘, "capturou cento e dezessete carros de guerra" (多友鼎, 集成 2835, fim).
     * "Subir, embarcar": 王乘于舟, "o rei subiu no barco" (集成 6015, início); 乘辟舟 (新收 NA0698, início ou meio).
     * O banco escreve sempre 乘: não se vê se algum tem o 車 embaixo.
 

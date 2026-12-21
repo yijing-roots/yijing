@@ -38,7 +38,7 @@ Images from [[Zi Tools]] and [[Xiaoxuetang]]. The [[CUHK Lexis]] was offline (20
 ### Old uses
 * **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𨍱 is outside Big5, which the database uses, and cannot be searched. We searched [[乘]], the word of the received text: 56 records, and we saw them all; 23 are Western Zhou (21 pieces):
     * "The team (of four horses)", among gifts: 易汝馬乘, "I give you a team of horses" (集成 4184-4187, late); the king gives 乘馬 (虢季子白盤, 集成 10173, late); 取良馬乘, "took a team of good horses" (集成 4262-4265, middle).
-    * Counting chariots: 戎車百乘, "a hundred war chariots" (禹鼎, 集成 2833, late); 孚車十乘, "captured ten chariots" (集成 2835, late).
+    * Counting chariots: 戎車百乘, "a hundred war chariots" (禹鼎, 集成 2833, late); 孚戎車百乘一十又七乘, "captured a hundred and seventeen war chariots" (多友鼎, 集成 2835, late).
     * "To get on, to board": 王乘于舟, "the king got on the boat" (集成 6015, early); 乘辟舟 (新收 NA0698, early or middle).
     * The database always writes 乘: one cannot see whether any has the 車 below.
 
