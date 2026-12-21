@@ -1,7 +1,7 @@
 ---
 title:
   pt-br: Hex18 - O Pote Esquecido (a sombra herdada)
-  en: Hex18
+  en: Hex18 - The Forgotten Bowl (the inherited shadow)
 seq:
   kingwen: 18
   utf: ䷑
@@ -29,6 +29,10 @@ name:
       - phrases:
           - o: 蠱
             t: O Pote Esquecido (a sombra herdada)
+    en:
+      - phrases:
+          - o: 蠱
+            t: The Forgotten Bowl (the inherited shadow)
 
 zhouyi: # judgement
   sources:
