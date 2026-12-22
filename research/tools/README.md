@@ -64,6 +64,10 @@ opencv, PyYAML; OCR: tesseract with chi_tra / chi_tra_vert.
 - `setsrc.py FILE KEY VALUE [--section zhouyi|name]`: sets one source key in a hexagram
   file (`-` deletes it); values starting with `[[` are written as `|` blocks, and the file
   is not written if its front matter would not parse.
+- `compose_svg.py [--stroke=W] OUT.svg CHAR:x0,y0,x1,y1[:clip=...] ...`: composes a character
+  svg (`X-wbg.svg`, black, inverted by the dark theme) from glyphs of the site font, each part
+  placed in a box of a 1000x1000 em; `--stroke=W` thickens the strokes of shrunk parts (18 for
+  ⿰古夜-tsi). Needs fontTools (unzip its py3-none-any wheel, set FT_PATH).
 - `check_chars.py [HexNN]`: characters that no font (site font + OS fallbacks) renders and
   that have no page, plus wikilinks to missing pages.
 - `audit_sh.py`: compares `sh` fields with Unearthing the Changes.
