@@ -2,9 +2,26 @@
 title: Hex18 - interpretation
 ---
 ## In short
-The inherited night is what was left in the dark, kept for generations: the time when monsters come out and ghosts haunt. Our parents received it from theirs, and so on; it is old (古), we all have it, and there is no blame. Good food turns to worms if no one comes back to look; what we resist persists. It is up to us to cross the great river: to begin with the offering (元亨), coming near with care, not with force.
+There is an inheritance forgotten in the night, which needs to be remembered. The Yi trusts you, and invites you to cross the Great River to remember it and take care of it. On the other side of this crossing, a great fulfilment.
 
-Three days before the day 甲, find exactly which pot it is. On the day, open it and clean it, putting each part in its place: what has rotted goes to the compost, where the worms turn it back into soil for the sprout. Three days after, sustain the new way (幹, the timber that holds a rammed-earth wall until it stands), because the worms come back if we forget again.
+## The reading
+Drawing this hexagram may seem frightening, but its message is very positive. Of the [[元亨利貞|four words]] that make up the process of fulfilment, three are here. You received it because there is trust in your strength to cross the Great River on foot. And to cross, you need to prepare.
+
+There are things that did not begin in you, nor in your parents. Old things, handed down from generation to generation, that hide and disguise themselves.
+
+Such is our Inherited Night. We all have it, and it is not only one. There are traits inherited from our family, and traits common to all of us, the great family that we are: the blood spilled on the soil we cross, the injustices, the silencings, the wars, the violence that built and still builds our culture.
+
+Perhaps these words bring discomfort. It is uncomfortable to remember the pain and suffering that have existed and exist in the world. And it is in this very discomfort that the power of this Night grows.
+
+The Great River is frightening, even more when crossed on foot, with no company. It takes surrender and trust, and also understanding how the river works, to find a ford: the place where the water is lowest and the crossing is possible. This takes time: these are the three days before the day 甲 (jiǎ), to study the river and find the ford: to recognise this Night and understand what it feeds on.
+
+It feeds on the power we give it. The more we want to eliminate it and deny it, the more it comes back in us, as discomfort and chaos; and the more the discomfort wins, the more strength we hand over to it. The ford lies in holding our gaze on the Night and facing this discomfort, however it shows itself.
+
+To cross is to open the pot. In the received text this hexagram is called 蠱 (gǔ): a pot full of worms, which perhaps once held food and riches. We do not like worms, but they are part of the cycle of nature and give back the nutrients to make new life, as in composting. There is a place for them, but that place is not the cupboard or the basement.
+
+After the crossing, the work is not one of destruction, it is one of sustaining: not only the gaze, now also the new. In the lines it comes back as 幹 (gàn), the timber that holds a new wall until it stands. These are the three days after 甲.
+
+The only one of the four words missing is 貞, because the pot must be cleaned before one cooks in it. The ancestors, from whom we inherited the Night, are at your side in the surrender (元亨), and trust you to cross the Great River.
 
 ---
 For more on the interpretation, see the context: [[Hex18+]].

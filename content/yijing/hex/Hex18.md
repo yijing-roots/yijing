@@ -59,6 +59,16 @@ zhouyi: # judgement
             t: "antes do dia 甲 (jiǎ) `[primeiro dia, o broto que rompe a casca]`, três dias"
           - o: 後甲三日
             t: "depois do dia 甲 (jiǎ), três dias"
+    en:
+      - phrases:
+          - o: 蠱：元亨
+            t: "The Inherited Night: [[元|primordial]] [[亨|surrender]]"
+          - o: 利涉大川
+            t: "[[利|one harvests]] by crossing the Great River on foot"
+          - o: 先甲三日
+            t: "before the day 甲 (jiǎ) `[the first day, the sprout breaking its husk]`, three days"
+          - o: 後甲三日
+            t: "after the day 甲 (jiǎ), three days"
 
 tuanzhuan: # commentary
   sources:
