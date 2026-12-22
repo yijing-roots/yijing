@@ -10,23 +10,23 @@ A Noite Herdada
 
 Entrega primordial, colhe-se ao atravessar a pé o Grande Rio - antes do dia 甲 `[primeiro dia, o broto que rompe a casca]`, três dias. Depois do dia 甲, três dias
 
-Tirar esse hexagrama pode parecer assustador. Mas a mensagem dele é muito positiva. Das [[元亨利貞|quatro palavras]] que formam o processo de realização, três estão aqui. Você recebeu esse hexagrama pois há confiança na sua força para atravessar a pé o Grande Rio. E para atravessar, é preciso de preparação.
+Tirar esse hexagrama pode parecer assustador, mas a mensagem dele é muito positiva. Das [[元亨利貞|quatro palavras]] que formam o processo de realização, três estão aqui. Você o recebeu porque há confiança na sua força para atravessar a pé o Grande Rio. E para atravessar, é preciso preparação.
 
-Há coisas que não começaram em você, e não começaram nos seus pais. Coisas antigas que foram herdadas, passadas a frente de geração em geração. Coisas escondidas, elusivas, que se escondem e disfarçam.
+Há coisas que não começaram em você, nem nos seus pais. Coisas antigas, passadas adiante de geração em geração, que se escondem e se disfarçam.
 
-Tal é nossa Noite Herdada. Todos a temos. Ela não é uma só. Existem traços herdados de nossa família, e traços comuns a todos nós, como a grande família que somos: A violência de nossa cultura, o sangue derramado no solo que atravessamos, as injustiças, os silenciamentos, as guerras, e a violência que constituíram e constituem a nossa cultura.
+Tal é a nossa Noite Herdada. Todos a temos, e ela não é uma só. Há traços herdados da nossa família, e traços comuns a todos nós, a grande família que somos: o sangue derramado no solo que atravessamos, as injustiças, os silenciamentos, as guerras, a violência que constituiu e ainda constitui a nossa cultura.
 
-Talvez essas palavras tragam desconforto. É desconfortável se lembrar da injustiça, da dor e sofrimento que existem e existiram no mundo. É nesse mesmo desconforto que o poder dessa Noite se expande.
+Talvez essas palavras tragam desconforto. É desconfortável lembrar a dor e o sofrimento que existiram e existem no mundo. E é nesse mesmo desconforto que o poder dessa Noite se expande.
 
-O Grande Rio dá medo. Ainda mais atravessado a pé, sozinha. É preciso de entrega e confiança. Entender como o Grande Rio funciona, para encontrar uma vau - onde a água é mais baixa, que permita a travessia. É preciso de tempo. Tempo de preparação, tempo para reconhecer essa Noite, entender do que ela se alimenta.
+O Grande Rio dá medo, ainda mais atravessado a pé, sozinha. É preciso entrega e confiança, e também entender como o rio funciona, para encontrar uma vau: o lugar onde a água é mais baixa e a travessia é possível. Isso leva tempo: os três dias antes do dia 甲, para reconhecer essa Noite e entender do que ela se alimenta.
 
-Essa Noite se alimenta do poder que a damos. Quanto mais queremos eliminá-la e negá-la, mais ela se volta em nós sem percebermos, causando desconforto e caos. Quanto mais deixamos o desconforto ganhar, mais força e energia entregamos a ela. Portanto, a vau está em sustentar o olhar sobre ela, e enfrentar esse desconforto - seja lá como ele se mostrar.
+Ela se alimenta do poder que damos a ela. Quanto mais queremos eliminá-la e negá-la, mais ela volta em nós sem percebermos, em desconforto e caos; e quanto mais o desconforto ganha, mais força entregamos a ela. A vau está em sustentar o olhar sobre ela e enfrentar esse desconforto, como ele se mostrar.
 
-Após a travessia, é preciso entender que esse não é um trabalho de destruição, é um de sustento. O sustento agora não mais só do olhar sobre ela. Nas linhas, ele volta de outra forma - 幹 (gàn), que é a madeira que segura a parede nova: sustentar a nova estrutura.
+Depois da travessia, o trabalho não é de destruição, é de sustento: não só do olhar, agora também do novo. Nas linhas, ele volta como 幹 (gàn), a madeira que segura a parede nova até ela ficar de pé. São os três dias depois de 甲.
 
-No texto recebido, esse Hexagrama se chama 蠱 (gǔ). Um pote cheio de vermes. Talvez algum dia, esse pote tivesse comida e muitas riquezas. Não gostamos de vermes, mas eles fazem parte do ciclo da natureza, e eles devolvem os nutrientes para gerar nova vida. É o processo de compostagem. Há um lugar para os vermes. Mas não é esquecido no armário ou no porão.
+No texto recebido, esse hexagrama se chama 蠱 (gǔ): um pote cheio de vermes, que talvez um dia tenha tido comida e riquezas. Não gostamos de vermes, mas eles fazem parte do ciclo da natureza e devolvem os nutrientes para gerar nova vida, como na compostagem. Há um lugar para eles, mas esse lugar não é o armário nem o porão.
 
-A única das quatro palavras que falta - 貞, a última etapa - é porque o pote precisa ser limpo antes de se cozinhar com ele. O mundo espiritual está ao seu lado, e confia em você para atravessar o Grande Rio.
+A única das quatro palavras que falta é 貞, porque o pote precisa ser limpo antes de se cozinhar nele. O mundo espiritual está ao seu lado, e confia em você para atravessar o Grande Rio.
 
 ---
 Para mais informações sobre a interpretação, consulte o contexto: [[Hex18+]].
