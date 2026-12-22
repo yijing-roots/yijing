@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Compose a character svg from glyph outlines of the site font (LXGW WenKai TC).
-usage: compose_svg.py OUT.svg PART [PART...]
+usage: compose_svg.py [--stroke=W] OUT.svg PART [PART...]
 PART = CHAR:x0,y0,x1,y1[:clip=cy0,cy1[,cx0,cx1]]  (target box in a 1000x1000 em, y down;
 clip keeps only the glyph's band cy0..cy1 (top=0) and, if given, cx0..cx1 (left=0), as fractions
 of its bbox: e.g. the left half of 卯 is 卯:...:clip=0,1,0,0.5).
+--stroke=W adds an outline of width W (em units) to every part, to bring the strokes of shrunk parts
+back to the weight of the font's own characters (e.g. --stroke=14 for two parts side by side).
 Needs fontTools (unzip the py3-none-any wheel and set FT_PATH to it)."""
 import sys, os
 sys.path.insert(0, os.environ.get('FT_PATH', ''))
@@ -13,8 +15,11 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.transformPen import TransformPen
 FONT = os.path.join(os.path.dirname(__file__), '../../content/assets/LXGWWenKaiMonoTC-Regular.ttf')
 f = TTFont(FONT); gs = f.getGlyphSet(); cm = f.getBestCmap()
-out = sys.argv[1]; paths = []; defs = []
-for n, part in enumerate(sys.argv[2:]):
+args = sys.argv[1:]; stroke = 0
+if args and args[0].startswith('--stroke='):
+    stroke = float(args.pop(0)[9:])
+out = args[0]; paths = []; defs = []
+for n, part in enumerate(args[1:]):
     bits = part.split(':'); ch = bits[0]; x0, y0, x1, y1 = map(float, bits[1].split(','))
     clip = None
     if len(bits) > 2 and bits[2].startswith('clip='):
@@ -37,5 +42,6 @@ for n, part in enumerate(sys.argv[2:]):
         attr = f' clip-path="url(#c{n})"'
     paths.append(f'<path d="{sp.getCommands()}"{attr}/>')
 svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -40 1080 1080" width="1em" height="1em">'
-       + (f'<defs>{"".join(defs)}</defs>' if defs else '') + ''.join(paths) + '</svg>\n')
+       + (f'<g stroke="#000" stroke-width="{stroke:g}" stroke-linejoin="round">' if stroke else '')
+       + (f'<defs>{"".join(defs)}</defs>' if defs else '') + ''.join(paths) + ('</g>' if stroke else '') + '</svg>\n')
 open(out, 'w').write(svg); print(out)
