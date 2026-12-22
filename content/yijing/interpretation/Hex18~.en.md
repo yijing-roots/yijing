@@ -2,7 +2,7 @@
 title: Hex18 - interpretation
 ---
 ## In short
-There is an inheritance forgotten in the night, which needs to be remembered. The Yi trusts you, and invites you to cross the Great River to remember it and take care of it. On the other side of this crossing, a great fulfilment.
+There is an inheritance forgotten in the night that needs to be remembered. The Yi trusts you, and invites you to cross the Great River to remember it and take care of it. On the other side of this crossing, a great fulfilment.
 
 ## The reading
 Drawing this hexagram may seem frightening, but its message is very positive. Of the [[元亨利貞|four words]] that make up the process of fulfilment, three are here. You received it because there is trust in your strength to cross the Great River on foot. And to cross, you need to prepare.
