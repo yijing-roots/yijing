@@ -2004,3 +2004,36 @@ html.blank .blank-bar, html.blank .blank-only { display: block; }
 .settings .setting input { width: 1.1rem; height: 1.1rem; accent-color: var(--link-color); }
 .settings .setting-desc { color: var(--muted); font-size: var(--text-small); margin-top: 0.5rem; }
 footer.site .sep { color: var(--muted); }
+
+/* ---- how to say it: the pinyin after the Chinese words (designer, 2026-12-22; Cauê asked) ----
+ * The generator writes, after a short run of Chinese characters, its pinyin (span.py, input/markdown/mapper.rs
+ * `run_pinyin`), and it is shown only where a reader of Portuguese or English meets a Chinese word in the middle
+ * of their own language: our translations (.tr-t), the interpretation (in the hexagram or line page), the
+ * articles in prose (article.prose: studies, history, tradition, the context pages). Hidden in the Chinese texts
+ * (the sources, the Chinese column of the translations, quotations), on the character pages and in the titles:
+ * there a reader of Chinese is reading, and the pinyin would be noise.
+ * The form, "甲 (jiǎ)", after the word and in parentheses, as we used to write it by hand (Cauê's suggestion),
+ * rather than ruby above or below the character: in a line of Latin text a ruby makes the line taller where it
+ * falls and the paragraph uneven, and over a run like 有言不信 it would sit as heavy as the characters. After
+ * the word, the pinyin is read in the flow, smaller and in the muted grey of the secondary text, so it is there
+ * for whoever wants it and quiet for whoever does not. The parentheses are drawn by the css (not in the text),
+ * and the pinyin cannot be selected: copying a sentence gives the Chinese as it is written. A run already in
+ * parentheses, "(有言不信)", becomes "(有言不信, yǒu yán bù xìn)" (.py-in): no parentheses inside parentheses. */
+.py { display: none; }
+article.hex .tr-t .py,
+section.interpretation .py,
+details.interp-rest .py,
+article.prose .py {
+  display: inline;
+  font-size: 0.85em;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.py::before { content: "\00a0("; }   /* a space that does not break: the pinyin never starts a line alone */
+.py::after { content: ")"; }
+.py.py-in::before { content: ",\00a0"; }
+.py.py-in::after { content: none; }
+/* in a heading the word is the title: no pinyin */
+:is(h1, h2, h3, h4, h5, h6) .py { display: none !important; }
