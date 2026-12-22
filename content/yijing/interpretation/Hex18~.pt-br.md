@@ -6,6 +6,7 @@ A noite herdada é o que ficou no escuro, guardado há gerações: é quando os 
 
 Três dias antes do dia 甲, achar qual é exatamente o pote. No dia, abri-lo e limpar, pondo cada parte no seu lugar: o que apodreceu vai para a composteira, onde os vermes o fazem voltar como terra para o broto. Três dias depois, sustentar o novo jeito (幹, a madeira que segura a parede de taipa até ela ficar de pé), porque os vermes voltam se esquecermos de novo.
 
+## A leitura
 Tirar esse hexagrama pode parecer assustador, mas a mensagem dele é muito positiva. Das [[元亨利貞|quatro palavras]] que formam o processo de realização, três estão aqui. Você o recebeu porque há confiança na sua força para atravessar a pé o Grande Rio. E para atravessar, é preciso preparação.
 
 Há coisas que não começaram em você, nem nos seus pais. Coisas antigas, passadas adiante de geração em geração, que se escondem e se disfarçam.
