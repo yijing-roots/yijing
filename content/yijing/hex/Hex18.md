@@ -24,8 +24,8 @@ name:
     hh: "上經 18"
   source_tips:
     sg:
-      pt-br: "O nome que lemos: onde o texto recebido tem 蠱 (os vermes no vaso), seguimos Tsinghua, [[⿰古夜-tsi]]: 古 (antigo) ao lado de 夜 (a noite), como o 夜 do [[Guicang]]. Os editores de Tsinghua acham que as duas partes estão ali pelo som; nós lemos as duas pelo desenho: a noite antiga, o antigo na noite."
-      en: "The name we read: where the received text has 蠱 (the worms in the vessel), we follow Tsinghua, [[⿰古夜-tsi]]: 古 (old) beside 夜 (night), like the 夜 of the [[Guicang]]. The Tsinghua editors think both parts are there for the sound; we read both by the drawing: the old night, the old in the night."
+      pt-br: "O nome que lemos, o de Tsinghua: 古 (antigo) ao lado de 夜 (noite). O porquê, no contexto: [[Hex18+]]."
+      en: "The name we read, the Tsinghua one: 古 (old) beside 夜 (night). Why, in the context: [[Hex18+]]."
     hh:
       pt-br: "Glosa da tira: 蠱者，事也, \"蠱 é o assunto, a tarefa\"."
       en: "The slip's gloss: 蠱者，事也, \"蠱 is the matter, the task\"."
@@ -48,6 +48,18 @@ zhouyi: # judgement
     fu: …日後甲三日…
     mw: 箇□吉亨利涉大川先甲三日後甲三日乚
     sh: 蛊[[sh-solid-black]]元卿[[𥝢-sh]]涉大川选甲晶日[[𨒥-sh]]甲晶日
+  translations:
+    pt-br:
+      - phrases:
+          - o: 蠱：元亨
+            t: "A Noite Herdada: [[亨|entrega]] [[元|primordial]]"
+          - o: 利涉大川
+            t: "[[利|colhe-se]] ao atravessar a pé o Grande Rio"
+          - o: 先甲三日
+            t: "antes do dia 甲 `[primeiro dia, o broto que rompe a casca]`, três dias"
+          - o: 後甲三日
+            t: "depois do dia 甲, três dias"
+
 tuanzhuan: # commentary
   sources:
     re: |
