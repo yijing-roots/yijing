@@ -18,7 +18,7 @@ Tal é a nossa Noite Herdada. Todos a temos, e ela não é uma só. Há traços 
 
 Talvez essas palavras tragam desconforto. É desconfortável lembrar a dor e o sofrimento que existiram e existem no mundo. E é nesse mesmo desconforto que o poder dessa Noite se expande.
 
-O Grande Rio dá medo, ainda mais atravessado a pé, sozinha. É preciso entrega e confiança, e também entender como o rio funciona, para encontrar uma vau: o lugar onde a água é mais baixa e a travessia é possível. Isso leva tempo: os três dias antes do dia 甲, para reconhecer essa Noite e entender do que ela se alimenta.
+O Grande Rio dá medo, ainda mais atravessado a pé, sem companhia. É preciso entrega e confiança, e também entender como o rio funciona, para encontrar uma vau: o lugar onde a água é mais baixa e a travessia é possível. Isso leva tempo: os três dias antes do dia 甲, para reconhecer essa Noite e entender do que ela se alimenta.
 
 Ela se alimenta do poder que damos a ela. Quanto mais queremos eliminá-la e negá-la, mais ela volta em nós sem percebermos, em desconforto e caos; e quanto mais o desconforto ganha, mais força entregamos a ela. A vau está em sustentar o olhar sobre ela e enfrentar esse desconforto, como ele se mostrar.
 
