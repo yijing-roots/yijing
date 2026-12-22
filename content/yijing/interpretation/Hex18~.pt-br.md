@@ -2,7 +2,7 @@
 title: Hex18 - interpretação
 ---
 ## Em resumo
-Há uma herança esquecida que precisa ser lembrada. O Yi tem confiança em você, e lhe convida a atravessar o Grande Rio para se lembrar dela. Do outro lado dessa travessia, uma enorme realização
+Há uma herança esquecida na noite, que precisa ser lembrada. O Yi tem confiança em você, e convida você a atravessar o Grande Rio para se lembrar dela e cuidar dela. Do outro lado dessa travessia, uma enorme realização.
 
 ## A leitura
 Tirar esse hexagrama pode parecer assustador, mas a mensagem dele é muito positiva. Das [[元亨利貞|quatro palavras]] que formam o processo de realização, três estão aqui. Você o recebeu porque há confiança na sua força para atravessar a pé o Grande Rio. E para atravessar, é preciso preparação.
