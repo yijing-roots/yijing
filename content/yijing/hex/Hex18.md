@@ -56,9 +56,9 @@ zhouyi: # judgement
           - o: 利涉大川
             t: "[[利|colhe-se]] ao atravessar a pé o Grande Rio"
           - o: 先甲三日
-            t: "antes do dia 甲 (jiǎ) `[primeiro dia, o broto que rompe a casca]`, três dias"
+            t: "antes do dia 甲 `[primeiro dia, o broto que rompe a casca]`, três dias"
           - o: 後甲三日
-            t: "depois do dia 甲 (jiǎ), três dias"
+            t: "depois do dia 甲, três dias"
     en:
       - phrases:
           - o: 蠱：元亨
@@ -66,9 +66,9 @@ zhouyi: # judgement
           - o: 利涉大川
             t: "[[利|one harvests]] by crossing the Great River on foot"
           - o: 先甲三日
-            t: "before the day 甲 (jiǎ) `[the first day, the sprout breaking its husk]`, three days"
+            t: "before the day 甲 `[the first day, the sprout breaking its husk]`, three days"
           - o: 後甲三日
-            t: "after the day 甲 (jiǎ), three days"
+            t: "after the day 甲, three days"
 
 tuanzhuan: # commentary
   sources:
