@@ -2,9 +2,7 @@
 title: Hex18 - interpretação
 ---
 ## Em resumo
-A noite herdada é o que ficou no escuro, guardado há gerações: é quando os monstros saem e os fantasmas assombram. Nossos pais a receberam dos pais deles, e assim por diante; é antiga (古), todos a temos, e não há culpa. Uma comida boa vira vermes se ninguém volta a olhar; o que a gente resiste, persiste. Cabe a nós atravessar o grande rio: começar pela entrega (元亨), aproximando-se com cuidado, não com força.
-
-Três dias antes do dia 甲, achar qual é exatamente o pote. No dia, abri-lo e limpar, pondo cada parte no seu lugar: o que apodreceu vai para a composteira, onde os vermes o fazem voltar como terra para o broto. Três dias depois, sustentar o novo jeito (幹, a madeira que segura a parede de taipa até ela ficar de pé), porque os vermes voltam se esquecermos de novo.
+Há uma herança esquecida que precisa ser lembrada. O Yi tem confiança em você, e lhe convida a atravessar o Grande Rio para se lembrar dela. Do outro lado dessa travessia, uma enorme realização
 
 ## A leitura
 Tirar esse hexagrama pode parecer assustador, mas a mensagem dele é muito positiva. Das [[元亨利貞|quatro palavras]] que formam o processo de realização, três estão aqui. Você o recebeu porque há confiança na sua força para atravessar a pé o Grande Rio. E para atravessar, é preciso preparação.
