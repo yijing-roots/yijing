@@ -1,7 +1,7 @@
 ---
 title:
-  pt-br: Hex18 - O Pote Esquecido (a sombra herdada)
-  en: Hex18 - The Forgotten Bowl (the inherited shadow)
+  pt-br: Hex18 - A Noite Herdada
+  en: Hex18 - The Inherited Night
 seq:
   kingwen: 18
   utf: ䷑
@@ -10,6 +10,8 @@ seq:
   gc: 45
 name:
   sources:
+    sg: |
+      [[⿰古夜-tsi]]
     re: 蠱
     tsi: |
       [[⿰古夜-tsi]]
@@ -21,18 +23,23 @@ name:
   source_notes:
     hh: "上經 18"
   source_tips:
+    sg:
+      pt-br: "O nome que lemos: onde o texto recebido tem 蠱 (os vermes no vaso), seguimos Tsinghua, [[⿰古夜-tsi]]: 古 (antigo) ao lado de 夜 (a noite), como o 夜 do [[Guicang]]. Os editores de Tsinghua acham que as duas partes estão ali pelo som; nós lemos as duas pelo desenho: a noite antiga, o antigo na noite."
+      en: "The name we read: where the received text has 蠱 (the worms in the vessel), we follow Tsinghua, [[⿰古夜-tsi]]: 古 (old) beside 夜 (night), like the 夜 of the [[Guicang]]. The Tsinghua editors think both parts are there for the sound; we read both by the drawing: the old night, the old in the night."
     hh:
       pt-br: "Glosa da tira: 蠱者，事也, \"蠱 é o assunto, a tarefa\"."
       en: "The slip's gloss: 蠱者，事也, \"蠱 is the matter, the task\"."
   translations:
     pt-br:
       - phrases:
-          - o: 蠱
-            t: O Pote Esquecido (a sombra herdada)
+          - o: |
+              [[⿰古夜-tsi]]
+            t: A Noite Herdada
     en:
       - phrases:
-          - o: 蠱
-            t: The Forgotten Bowl (the inherited shadow)
+          - o: |
+              [[⿰古夜-tsi]]
+            t: The Inherited Night
 
 zhouyi: # judgement
   sources:
