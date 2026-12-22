@@ -258,7 +258,8 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
   let matter = Matter::<YAML>::new();
   let mut ctx = Ctx::new(Language::PtBr);
   let mut built = Built { chars: HashSet::new(), ttfs: Vec::new(), pages: Vec::new(), files: HashSet::new() };
-  let hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
+  let mut hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
+  nav::resolve_names(&mut hexes, db);
   // what the markers of the character pages are filled with
   let blocks = charblocks::Data::load(config::content(), config::research());
   // the pages changed by the open `live` PRs (--wip): an unreadable file is an error, and no page is marked
