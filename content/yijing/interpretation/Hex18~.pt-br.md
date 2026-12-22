@@ -18,9 +18,9 @@ O Grande Rio dá medo, ainda mais atravessado a pé, sem companhia. É preciso e
 
 Ela se alimenta do poder que damos a ela. Quanto mais queremos eliminá-la e negá-la, mais ela volta em nós, em desconforto e caos; e quanto mais o desconforto ganha, mais força entregamos a ela. A vau está em sustentar o olhar sobre a Noite e enfrentar esse desconforto, como ele se mostrar.
 
-Depois da travessia, o trabalho não é de destruição, é de sustento: não só do olhar, agora também do novo. Nas linhas, ele volta como 幹 (gàn), a madeira que segura a parede nova até ela ficar de pé. São os três dias depois de 甲.
+Atravessar é abrir o pote. No texto recebido, esse hexagrama se chama 蠱 (gǔ): um pote cheio de vermes, que talvez um dia tenha tido comida e riquezas. Não gostamos de vermes, mas eles fazem parte do ciclo da natureza e devolvem os nutrientes para gerar nova vida, como na compostagem. Há um lugar para eles, mas esse lugar não é o armário nem o porão.
 
-No texto recebido, esse hexagrama se chama 蠱 (gǔ): um pote cheio de vermes, que talvez um dia tenha tido comida e riquezas. Não gostamos de vermes, mas eles fazem parte do ciclo da natureza e devolvem os nutrientes para gerar nova vida, como na compostagem. Há um lugar para eles, mas esse lugar não é o armário nem o porão.
+Depois da travessia, o trabalho não é de destruição, é de sustento: não só do olhar, agora também do novo. Nas linhas, ele volta como 幹 (gàn), a madeira que segura a parede nova até ela ficar de pé. São os três dias depois de 甲.
 
 A única das quatro palavras que falta é 貞, porque o pote precisa ser limpo antes de se cozinhar nele. Os antepassados, de quem herdamos a Noite, estão ao seu lado na entrega (元亨), e confiam em você para atravessar o Grande Rio.
 
