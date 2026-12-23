@@ -32,5 +32,7 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## As nossas vozes
 **A confirmação:** perguntamos ao Yi pelo nome e veio [[Hex19L4]]: 至臨，无咎, "chegar ao 臨: não há erro". 臨 é a pessoa que se inclina e olha de cima; 至, a flecha que chega ao chão. O olhar de cima não é o erro: o erro é ficar lá em cima, como no 望 (o olho no monte, de longe). Quando o olhar desce e chega às coisas, não há erro. E a glosa do Haihun diz do nome: 無亡者，非其事而至者, "é o que chega sem ser coisa sua": o mesmo 至.
 
+**A marca que falta** (2026-12-22): no manuscrito de Xangai, todo hexagrama leva uma marca pintada depois do nome ([[Shanghai marks]]); o Hex25 tem o nome e o julgamento, mas nenhuma marca (o editor anota 首符無, "sem marca de cabeça", e não "a cor desbotou", como em outras tiras). Pode ter sido descuido de quem pintava as marcas. Mas é bonito que justamente o hexagrama do inesperado, do que vem sem falsidade, tenha ficado sem a marca que todos os outros têm (interpretação nossa; nada a sustenta além da coincidência).
+
 ---
 A conversa inteira, como foi: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-19%20Hex25%20Hex30.md).
