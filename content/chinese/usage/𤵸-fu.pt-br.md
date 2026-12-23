@@ -30,6 +30,9 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]].
 * [[Shuowen Jiezi]]: “癃，罷病也。从疒，隆聲。𤵸，籀文癃省。” — o próprio [[Shuowen Jiezi]] dá 𤵸 como a forma 籀文, abreviada, de 癃 (citado do [[Xiaoxuetang]]).
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𤵸 está fora do Big5, que o banco usa, e não se pode buscar; 癃, a leitura dos editores, também não está nos bronzes ("找不到").
+
 ### Na literatura
 * [[Fuyang]], nota ③ (p.96 do PDF): 𤵸 é uma forma alternativa (或字) de 癃; o [[Shuowen Jiezi]]: 癃，罷病也 ("doença que deixa sem forças"); o 素問 (宣明五氣篇): 膀胱不利爲癃 ("quando a bexiga não funciona, é 癃").
 

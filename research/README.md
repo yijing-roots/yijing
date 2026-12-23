@@ -8,6 +8,7 @@ the site content: the pages cite the source pages in `content/sources`.
 - `tools/`: our helper scripts (see `tools/README.md`). They read the books from `srcmat/` and write to `content/`.
 - `index.yaml`: for every hexagram, its page in each source PDF (made by `tools/build_index.py`).
 - `texts/`: classical texts downloaded from zh.wikisource (public domain; `tools/wsget.py`).
+  `texts/金文`: the inscriptions of famous bronze vessels (毛公鼎, 大盂鼎, 史牆盤…), one file each, from Wikisource (2026-12-20; list and kind of text in its README.md; book `金文` in `periods.yaml`).
   The commentary editions (`wsget.py --notes`; the commentary in （ ） or 〈 〉,
   not in `periods.yaml`, so `ancientuses.py` skips them; `quotes/find.py` and `quotes/yiyue.py` skip them by name): `毛詩正義` (毛傳, 鄭箋, 孔穎達; whole),
   `周易正義` (王弼, 孔穎達; whole), `周易集解` (李鼎祚; whole, 17 卷, from 周易集解 (李鼎祚); machine-converted from simplified characters: its slips are corrected, see below; 于 is still written 於 and 遯 遁), `經典釋文` (卷第二 only, the 周易音義, 四部叢刊 ed.), and chapters only: `周禮注疏` (阮元 ed., 卷二, 卷六, 卷三十六),

@@ -22,6 +22,8 @@ Nas tiras de Wangjiatai, cada entrada começa pela figura do hexagrama e pelo no
 * A viagem de 夏后啟 ao céu montado num dragão está em 明夷, nas tiras e nas citações ([[Hex36+]]).
 * O mesmo texto de 比 aparece em duas tiras (216 e 563), das duas cópias ([[Hex08+]]).
 
+Os nomes dos 64 hexagramas no Guicang e no Zhouyi, lado a lado, e a ordem da lista de 李過: [[Guicang and Zhouyi]].
+
 ## Os nossos dados
 A tabela `research/guicang/guicang.tsv` (no repositório do projeto) tem, para cada hexagrama, os nomes, o texto de Wangjiatai (tira, página de [[Unearthing the Changes]]), as citações com a fonte, e as dúvidas, entre elas as diferenças entre a transcrição de Shaughnessy e a do [[Wikisource]]. As citações não foram conferidas nos livros originais (o [[Taiping Yulan]] etc.): vêm das notas de Shaughnessy e de 馬國翰 / 嚴可均.
 

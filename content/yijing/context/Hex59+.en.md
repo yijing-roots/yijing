@@ -2,6 +2,7 @@
 title: Hex59 - context
 ---
 ## The words in their time
+* **王假**: on the Western Zhou bronzes, the king who "comes" (王各, 各 read 格) to the hall or the temple opens an investiture ceremony; in [[Hex45]] and [[Hex59]], Mawangdui writes 王叚于廟, with the 于 of the bronzes: see [[The king at the temple]].
 * **渙**
     * 溱與洧，方渙渙兮。士與女，方秉蕑兮 ([[Shijing]], 國風 溱洧): "the rivers 溱 and 洧 flow free, in flood (渙渙); the young men and women carry orchids" (the spring festival).
     * 將予就之，繼猶判渙 ([[Shijing]], 周頌 訪落): the young king: "I want to follow him (my father), but the way is still scattered (判渙)".

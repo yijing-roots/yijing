@@ -21,6 +21,8 @@ In [[Hex43L4]] (聞言不信), where the received text has 聞 ("to hear"), the 
 * [[Unearthing the Changes]] also transcribes 𦖞. The Mawangdui manuscript writes 聞.
 * 𦖞 is in Unicode, but none of the fonts we use draws it.
 
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𦖞 is outside Big5, which the database uses, and cannot be searched as such. But the search for [[聞]] (60 records, and we saw them all; 21 Western Zhou, 15 pieces) shows 昏 beside 耳 on two vessels of the middle Western Zhou, which the database splits into two characters and reads 聞, "to hear": 毋敢無昏耳（聞）厂智（知）, "do not dare to be without hearing and without knowing" (新收 NA0663-0664; the 厂 is unclear; we have not seen the images). This is older than the Warring States that the [[CUHK Lexis]] gives for this form (below). Written 聞 by the database, "to hear" already in the early period: 我聞殷述（墜）令（命）, "I have heard that Yin lost the mandate" (大盂鼎, 集成 2837, early; [full inscription](https://zh.wikisource.org/wiki/大盂鼎銘文)); 母（毋）敢又（有）不聞, "do not dare to be uninformed (of anything)" (集成 4340, late). Also 聞 for 昏 (毛公鼎 2841, 利簋 4131) and for 婚, the in-laws (集成 4465, 5401), and names.
+
 ### Old forms
 Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
 
@@ -40,3 +42,4 @@ According to the [[Shangbo Jishi III]], pp.109-110 of the book (PDF pp.113-114),
 * (Editors, [[Shuowen Jiezi]]) Old form of 聞; 昏 gives the sound.
 * ([[CUHK Lexis]]) In 𦖞 and in 聞, 昏 and 門 give the sound; the oldest drawing of "to hear" is the person with the ear raised, with the hand on the mouth.
 * *(Our interpretation, to be verified)* 聞 puts the ear (耳) at a door (門); 𦖞 puts the ear beside dusk (昏): hearing in the dark, when one cannot see who is speaking. The line says precisely that one hears, but does not believe.
+* *(our interpretation)* On the bronzes, 昏 beside 耳 already writes "to hear" in the middle Western Zhou, and 聞 and 昏 stand for each other: this gives weight to 昏 as the sound; "hearing in the dark" remains possible, but without support on the bronzes.

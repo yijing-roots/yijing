@@ -173,7 +173,11 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
   };
   // the extended page X+, when there is one
   let body = format!("{}{}", body, plus::link(ctx, db, page, ctx.t.extended_link).into_string());
-  Ok(Some((PreEscaped(body), "wiki")))
+  // the articles in prose (studies, history, tradition, the context pages X+): there the pinyin of the Chinese
+  // words is shown after them (css `article.prose .py`; input/markdown/mapper.rs `run_pinyin`)
+  let prose = matches!(page.path.first().map(String::as_str), Some("studies" | "history" | "tradition"))
+    || page.path.iter().any(|f| f == "context");
+  Ok(Some((PreEscaped(body), if prose { "wiki prose" } else { "wiki" })))
 }
 
 /** a page of content/daodejing (the chapters are the ones with a `text` in their front matter) */
@@ -258,7 +262,8 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
   let matter = Matter::<YAML>::new();
   let mut ctx = Ctx::new(Language::PtBr);
   let mut built = Built { chars: HashSet::new(), ttfs: Vec::new(), pages: Vec::new(), files: HashSet::new() };
-  let hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
+  let mut hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
+  nav::resolve_names(&mut hexes, db);
   // what the markers of the character pages are filled with
   let blocks = charblocks::Data::load(config::content(), config::research());
   // the pages changed by the open `live` PRs (--wip): an unreadable file is an error, and no page is marked

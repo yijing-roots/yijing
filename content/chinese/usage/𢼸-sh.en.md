@@ -36,6 +36,9 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
     * Other opinions: what is on the head is long hair, and hair is thin, hence "tiny"; for 高鴻縉, 攵 is the hand that cuts the hair, which becomes even thinner; for 張日昇 and 陳初生, it is the hand that combs the hair, and combed hair is beautiful (it is the original form of 媺, "beautiful").
     * In the bronzes, 𢼸 is read 美 ("髮𢼸", "beautiful hair", 召卣) and is the name of the country 微 (史牆盤, according to 李學勤).
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𢼸 is outside Big5, which the database uses, and cannot be searched. The search for [[微]], the editors' reading, gives 22 records, and we saw them all: in all of them the database shows only "（微）", that is, the piece has a rare character that Big5 lost and that the database reads 微 (we cannot see whether it is 𢼸 or another form). 21 are Western Zhou, and always a name: the clan or state 微, 微伯 "the lord of 微" (集成 516-520, 972-973, middle), the person 微興 (集成 10324-10325, middle), 司土微邑, "the officer of the land, 微邑" (集成 9456, middle), and 微 in a list of peoples given to a lord (新收 NA1367-1368, early). No "small" or "subtle".
+
 ### In the literature
 * [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (read on 2026-12-08 through a summary; check in the article before quoting word for word):
     * Reads the character as 耑 with 攴, that is 揣 ("to move, to shake"), like the 揣 of 京房 and the 端 of 阜陽 (the received text has 朵), quoting the 廣雅疏證 of 王念孫.
@@ -59,3 +62,4 @@ According to the [[Shangbo Jishi III]], pp.78-79 of the book (PDF pp.82-83), on 
 * (Received text) 朵頤: the jaw that hangs and moves when chewing, the wish to eat.
 * ([[CUHK Lexis]]) 𡵂 is a person with an ornament (or the hair) on the head; 𢼸 adds the hand. The readings go from "beautiful" (何琳儀; 張日昇 and 陳初生: combing the hair) to "tiny" (高鴻縉: cutting the hair, which is already thin) (see the old forms above).
 * *(Our interpretation, to be checked)* 𡵂 looks like a strand of hair or a tiny thing; with the hand (攵), a small gesture, almost hidden (close to the reading of 高鴻縉). The hexagram 頤 speaks of feeding oneself: the line criticises the one who leaves the "little" that is theirs (the sacred tortoise) to look at what the other is chewing.
+* *(our interpretation)* On the Western Zhou bronzes, the character read 微 is only the name of a clan or state, never "small": the sense "tiny" of the reading above has no support there; it is a tension to weigh, not a refutation.

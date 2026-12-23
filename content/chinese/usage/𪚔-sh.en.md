@@ -24,6 +24,8 @@ In the judgement of [[Hex48]] (汔至亦未繘井), where the received text has 
 * The Mawangdui manuscript has 汲.
 * 𪚔 exists in Unicode, but none of the fonts we use draws it.
 
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𪚔 is outside the database's character set and cannot be searched. 繘 is not in the results we have. 汲, "draw water" (Mawangdui's word here), is on a jar of the early Spring and Autumn: the lord of 紀 made it 吏（使）小臣以汲, "so that the servant may draw water with it" (集成 9632). [[龍]], in the Western Zhou, is mostly 龍（寵）, "favour" (集成 103, late), and names; no 龍 together with 大 or 犬.
+
 ### Old forms
 Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
 

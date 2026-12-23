@@ -1512,6 +1512,38 @@ article.laozi .sources dt .src-note .sep { display: none; }
   text-decoration-color: var(--half-color);
 }
 
+/* the hexagram and line pages too (Cauê, 2026-12-19): a note after the alias in the same line made the column of
+ * aliases wide for every row of the group (Hex54: "hh · 下經 24 (duas tiras)"); under the alias, in a narrow column,
+ * the texts keep their place */
+article.hex .sources dt .src-note { display: block; white-space: normal; font-size: 0.9em; }
+article.hex .sources dt .src-note .sep { display: none; }
+/* the column of aliases has one width on the whole page, so the open text (sg / re) and the groups inside
+ * "Manuscritos" (Nome, Zhou Yi) line up (Cauê, 2026-12-19) */
+article.hex .sources:not(.variants) dl { grid-template-columns: 4.5rem minmax(0, 1fr); }
+@media (max-width: 699px) {
+  article.hex .sources:not(.variants) dl { grid-template-columns: 4rem minmax(0, 1fr); }
+}
+
+/* the ※ of a row points to its longer note, written in full under the rows (hex::source_rows): a link, quiet */
+.sources dt a.ref-mark { color: var(--half-color); text-decoration: none; }
+.sources dt a.ref-mark:hover, .sources dt a.ref-mark:focus { color: var(--color); }
+
+/* the longer notes of the sources (source_tips) under the rows: small, quiet, their Chinese words live */
+.src-tips {
+  margin: -0.5rem 0 1.5rem;
+  font-size: var(--text-small);
+  color: var(--muted);
+  max-width: 48em;
+}
+.src-tip { margin: 0 0 0.5rem; line-height: 1.6; }
+.src-tip:last-child { margin-bottom: 0; }
+.src-tip .src-tip-mark { color: var(--half-color); }
+.src-tip cite { font-style: normal; }
+.src-tip cite a { color: var(--muted); text-decoration-color: var(--half-color); }
+.src-tip [lang="zh-Hant"], .src-tip .zh-elt, .src-tip .zh-word { color: var(--color); }
+.src-tip a.zh-elt, .src-tip a.zh-word { text-decoration-color: var(--half-color); }
+.src-tip:target { color: var(--color); }
+
 /* ---- the hexagram and line pages: quiet (2026-12-10) ----
  * the section headings are small labels; the Chinese carries the page; the links in the texts and on the
  * source aliases show only on hover (the dotted underline of a glossed character stays: it means something) */
@@ -1972,3 +2004,36 @@ html.blank .blank-bar, html.blank .blank-only { display: block; }
 .settings .setting input { width: 1.1rem; height: 1.1rem; accent-color: var(--link-color); }
 .settings .setting-desc { color: var(--muted); font-size: var(--text-small); margin-top: 0.5rem; }
 footer.site .sep { color: var(--muted); }
+
+/* ---- how to say it: the pinyin after the Chinese words (designer, 2026-12-22; Cauê asked) ----
+ * The generator writes, after a short run of Chinese characters, its pinyin (span.py, input/markdown/mapper.rs
+ * `run_pinyin`), and it is shown only where a reader of Portuguese or English meets a Chinese word in the middle
+ * of their own language: our translations (.tr-t), the interpretation (in the hexagram or line page), the
+ * articles in prose (article.prose: studies, history, tradition, the context pages). Hidden in the Chinese texts
+ * (the sources, the Chinese column of the translations, quotations), on the character pages and in the titles:
+ * there a reader of Chinese is reading, and the pinyin would be noise.
+ * The form, "甲 (jiǎ)", after the word and in parentheses, as we used to write it by hand (Cauê's suggestion),
+ * rather than ruby above or below the character: in a line of Latin text a ruby makes the line taller where it
+ * falls and the paragraph uneven, and over a run like 有言不信 it would sit as heavy as the characters. After
+ * the word, the pinyin is read in the flow, smaller and in the muted grey of the secondary text, so it is there
+ * for whoever wants it and quiet for whoever does not. The parentheses are drawn by the css (not in the text),
+ * and the pinyin cannot be selected: copying a sentence gives the Chinese as it is written. A run already in
+ * parentheses, "(有言不信)", becomes "(有言不信, yǒu yán bù xìn)" (.py-in): no parentheses inside parentheses. */
+.py { display: none; }
+article.hex .tr-t .py,
+section.interpretation .py,
+details.interp-rest .py,
+article.prose .py {
+  display: inline;
+  font-size: 0.85em;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.py::before { content: "\00a0("; }   /* a space that does not break: the pinyin never starts a line alone */
+.py::after { content: ")"; }
+.py.py-in::before { content: ",\00a0"; }
+.py.py-in::after { content: none; }
+/* in a heading the word is the title: no pinyin */
+:is(h1, h2, h3, h4, h5, h6) .py { display: none !important; }

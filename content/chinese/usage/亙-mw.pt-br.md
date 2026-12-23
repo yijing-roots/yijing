@@ -37,4 +37,4 @@ Onde o texto recebido tem 恆 ("constante"), o Manuscrito de Mawangdui escreve �
 
 ## Interpretações
 * ([[Jicheng III]]) 恆, como o texto recebido.
-* *(Interpretação nossa)* Como em Xangai, a seda guarda a forma mais antiga da palavra, a lua que se renova entre o céu e a terra, antes de se acrescentar o coração; o 恆 do texto recebido é a forma posterior.
+* *(Interpretação nossa)* Como em Xangai, a seda guarda a forma mais antiga da palavra, a lua que se renova entre o céu e a terra, antes de se acrescentar o coração; o 恆 do texto recebido é a forma posterior. (Nos bronzes, 亙 já escreve "sempre" no início de Zhou do Oeste; 恆, com o coração, também aparece desde então, mas só em nomes, segundo o banco: veja [[亙]].)

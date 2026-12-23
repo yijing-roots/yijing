@@ -33,6 +33,9 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
     * On the bronzes, 瓜 was already used for 孤: on the 子犯編鐘 (c. 632 BCE), "滅厥瓜(孤)" is "killed their commander" (following 裘錫圭); and for 狐, in the surname 令狐 (see [[𧲲-mw]]).
 * The [[Shuowen Jiezi]] explains 瓜 as "蓏也。象形" ("fruit of a vine; it is a drawing"), and 乖 as "戾也" ("contrary, crooked").
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𠇗 is outside Big5 and cannot be searched as such. The search for 孤 gives 7 records, and we saw them all: all the clan or place 孤竹, written with a rare character that the database splits (孤日 and others), on late Shang vessels and one early Western Zhou vessel (集成 9810). No 孤 "orphan, alone". 瓜, searched later: 4 records, none Western Zhou (see [[孤]]).
+
 ### In the literature
 According to the [[Shangbo Jishi III]], pp.98-99 of the book (PDF pp.102-103): the editors read 乖 ("wrong, discordant") or 孤 ("alone, orphan"), as in the received text; Mawangdui has 苽. 丁四新 (2011-04) only discusses the punctuation.
 
