@@ -11,6 +11,8 @@ There are things that did not begin with you, nor with your parents. Old things 
 
 Such is our Inherited Night. We all have it, and it is not only one. There are traits inherited from our family, and traits common to all of us, the great family that we are: the blood spilled on the soil we cross, the injustices, the silencings, the wars, the violence that built our culture and still builds it today.
 
+There is what came from the father's side and what came from the mother's side, or from whoever played each role: different inheritances, which complete each other, and which ask for different kinds of care.
+
 Perhaps these words bring discomfort. It is uncomfortable to remember the pain and suffering that have existed and exist in the world. And it is in this very discomfort that the power of this Night grows.
 
 The Great River is frightening, even more when crossed on foot, alone. It takes surrender and trust, and also understanding how the river works, to find a ford: the place where the water is lowest and the crossing is possible. This takes time: these are the three days before the day 甲, to study the river and find the ford: to recognise this Night and understand what it feeds on.
