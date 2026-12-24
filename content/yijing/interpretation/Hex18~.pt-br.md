@@ -21,6 +21,8 @@ Atravessar é abrir o pote. No texto recebido, esse hexagrama se chama 蠱: um p
 
 Depois da travessia, o trabalho não é de destruição, é de sustento: não só do olhar, agora também do novo. Nas linhas, ele volta como 幹, a madeira que segura a parede nova até ela ficar de pé. E as linhas separam o que veio do lado do pai e o que veio do lado da mãe, ou de quem fez cada papel: heranças diferentes, que se completam, e que pedem cuidados diferentes. São os três dias depois de 甲.
 
+A [[Hex18L6|última linha]] apresenta o que está do outro lado dessa travessia: não servir mais a reis nem a senhores. É ali que o medo se transforma em confiança: já não se serve ao que ameaça; honra-se o que se faz, sem se pôr acima de ninguém. E a linha se transforma em [[Hex46|升, subir]], que diz: 勿恤, não se aflija.
+
 A única das quatro palavras que falta é 貞, porque o pote precisa ser limpo antes de se cozinhar nele. Os antepassados, de quem herdamos a Noite, estão ao seu lado na entrega (元亨), e confiam em você para atravessar o Grande Rio.
 
 ---
