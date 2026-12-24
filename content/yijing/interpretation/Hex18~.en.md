@@ -23,7 +23,7 @@ After the crossing, the work is not one of destruction, it is one of sustaining:
 
 The [[Hex18L6|last line]] shows what lies on the other side of this crossing: no longer serving kings or lords. There fear turns into trust: one no longer serves what threatens; one honours what one does, without setting oneself above anyone. And the line turns into [[Hex46|升, rising]], which says: 勿恤, do not be troubled.
 
-The only one of the four words missing is 貞, because the pot must be cleaned before one cooks in it. The ancestors, from whom we inherited the Night, are at your side in the surrender (元亨), and trust you to cross the Great River.
+The only one of the four words missing is 貞, because the pot must be cleaned before one cooks in it. In the last line it is already clean: what comes after is cooking, nourishing the new in the fire of every day. The ancestors, from whom we inherited the Night, are at your side in the surrender (元亨), and trust you to cross the Great River.
 
 ---
 For more on the interpretation, see the context: [[Hex18+]].

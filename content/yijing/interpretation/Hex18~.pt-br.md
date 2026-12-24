@@ -23,7 +23,7 @@ Depois da travessia, o trabalho não é de destruição, é de sustento: não s�
 
 A [[Hex18L6|última linha]] apresenta o que está do outro lado dessa travessia: não servir mais a reis nem a senhores. É ali que o medo se transforma em confiança: já não se serve ao que ameaça; honra-se o que se faz, sem se pôr acima de ninguém. E a linha se transforma em [[Hex46|升, subir]], que diz: 勿恤, não se aflija.
 
-A única das quatro palavras que falta é 貞, porque o pote precisa ser limpo antes de se cozinhar nele. Os antepassados, de quem herdamos a Noite, estão ao seu lado na entrega (元亨), e confiam em você para atravessar o Grande Rio.
+A única das quatro palavras que falta é 貞, porque o pote precisa ser limpo antes de se cozinhar nele. Na última linha, ele já está limpo: o que vem depois é cozinhar, nutrir o novo no fogo do dia a dia. Os antepassados, de quem herdamos a Noite, estão ao seu lado na entrega (元亨), e confiam em você para atravessar o Grande Rio.
 
 ---
 Para mais informações sobre a interpretação, consulte o contexto: [[Hex18+]].
