@@ -11,8 +11,6 @@ Há coisas que não começaram em você, nem nos seus pais. Coisas antigas que s
 
 Tal é a nossa Noite Herdada. Todos a temos, e ela não é uma só. Há traços herdados da nossa família, e traços comuns a todos nós, a grande família que somos: o sangue derramado no solo que atravessamos, as injustiças, os silenciamentos, as guerras, a violência que constituiu e ainda constitui a nossa cultura.
 
-Há o que veio do lado do pai e o que veio do lado da mãe, ou de quem fez cada papel: heranças diferentes, que se completam, e que pedem cuidados diferentes.
-
 Talvez essas palavras tragam desconforto. É desconfortável lembrar a dor e o sofrimento que existiram e existem no mundo. E é nesse mesmo desconforto que o poder dessa Noite se expande.
 
 O Grande Rio dá medo, ainda mais atravessado a pé, sem companhia. É preciso entrega e confiança, e também entender como o rio funciona, para encontrar uma vau: o lugar onde a água é mais baixa e a travessia é possível. Isso leva tempo: são os três dias antes do dia 甲, para estudar o rio e achar a vau: reconhecer essa Noite e entender do que ela se alimenta.
@@ -21,7 +19,7 @@ Ela se alimenta do poder que damos a ela. Quanto mais queremos eliminá-la e neg
 
 Atravessar é abrir o pote. No texto recebido, esse hexagrama se chama 蠱: um pote cheio de vermes, que talvez um dia tenha tido comida e riquezas. Os vermes não são bem-vistos na nossa cultura, mas eles fazem parte do ciclo da natureza e devolvem os nutrientes para gerar nova vida, como na compostagem. Há um lugar para eles, mas esse lugar não é o armário nem o porão.
 
-Depois da travessia, o trabalho não é de destruição, é de sustento: não só do olhar, agora também do novo. Nas linhas, ele volta como 幹, a madeira que segura a parede nova até ela ficar de pé. São os três dias depois de 甲.
+Depois da travessia, o trabalho não é de destruição, é de sustento: não só do olhar, agora também do novo. Nas linhas, ele volta como 幹, a madeira que segura a parede nova até ela ficar de pé. E as linhas separam o que veio do lado do pai e o que veio do lado da mãe, ou de quem fez cada papel: heranças diferentes, que se completam, e que pedem cuidados diferentes. São os três dias depois de 甲.
 
 A única das quatro palavras que falta é 貞, porque o pote precisa ser limpo antes de se cozinhar nele. Os antepassados, de quem herdamos a Noite, estão ao seu lado na entrega (元亨), e confiam em você para atravessar o Grande Rio.
 

@@ -11,8 +11,6 @@ There are things that did not begin with you, nor with your parents. Old things 
 
 Such is our Inherited Night. We all have it, and it is not only one. There are traits inherited from our family, and traits common to all of us, the great family that we are: the blood spilled on the soil we cross, the injustices, the silencings, the wars, the violence that built our culture and still builds it today.
 
-There is what came from the father's side and what came from the mother's side, or from whoever played each role: different inheritances, which complete each other, and which ask for different kinds of care.
-
 Perhaps these words bring discomfort. It is uncomfortable to remember the pain and suffering that have existed and exist in the world. And it is in this very discomfort that the power of this Night grows.
 
 The Great River is frightening, even more when crossed on foot, alone. It takes surrender and trust, and also understanding how the river works, to find a ford: the place where the water is lowest and the crossing is possible. This takes time: these are the three days before the day 甲, to study the river and find the ford: to recognise this Night and understand what it feeds on.
@@ -21,7 +19,7 @@ It feeds on the power we give it. The more we want to eliminate it and deny it, 
 
 To cross is to open the pot. In the received text this hexagram is called 蠱: a pot full of worms, which perhaps once held food and riches. Worms aren't celebrated in our culture, but they are part of the cycle of nature and give back the nutrients to make new life, as in composting. There is a place for them, but that place is not the closet or the basement.
 
-After the crossing, the work is not one of destruction, it is one of sustaining: not only the gaze, now also the new. In the lines, it comes back as 幹, the supporting wood that holds a new wall until it stands. These are the three days after 甲.
+After the crossing, the work is not one of destruction, it is one of sustaining: not only the gaze, now also the new. In the lines, it comes back as 幹, the supporting wood that holds a new wall until it stands. And the lines set apart what came from the father's side and what came from the mother's side, or from whoever played each role: different inheritances, which complete each other, and which ask for different kinds of care. These are the three days after 甲.
 
 The only one of the four words missing is 貞, because the pot must be cleaned before one cooks in it. The ancestors, from whom we inherited the Night, are at your side in the surrender (元亨), and trust you to cross the Great River.
 
