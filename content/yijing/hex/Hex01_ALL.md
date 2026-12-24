@@ -5,7 +5,7 @@ title:
 
 zhouyi: # judgement
   sources:
-    re: 用九，見羣龍 无首，吉。
+    re: 用九，見羣龍无首，吉。
     mw: 迵九見羣龍无首吉
     sh: …
     xp: …九見羣龍无首吉
