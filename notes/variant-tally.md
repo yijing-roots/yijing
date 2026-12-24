@@ -20,5 +20,6 @@ Marks: **helps** (the variant makes the scene or the sense clearer), **silent** 
 | 2026-12-19 | Hex07 | 師 | 帀 (sh, fu, tsi, wj) | silent | the usual Chu spelling; on the bronzes 帀 writes 師 and never means "surround" (batch 7). Our sg keeps 帀 by the drawing, as a reading choice |
 | 2026-12-19 | Hex07L1 | 律 | 聿 (sh) | silent | the sound part only |
 | 2026-12-24 | Hex56L1 | 災 | 火 (mw) | helps | "takes fire": the inn burns (L3), the nest burns (L6) |
+| 2026-12-24 | Hex18L6 | 事 + no 凶 | 德 + 兇 (mw; also the 衷 commentary) | unclear | "raising one's own virtue: trap" warns against pride, but goes against the received "holding one's doing high"; Fuyang has 事 and no 兇. Cauê: the 兇 was added by those who served kings (his reading) |
 
-Count so far (2026-12-24): helps 5, silent 5, unclear 4, against 0.
+Count so far (2026-12-24): helps 5, silent 5, unclear 5, against 0.
