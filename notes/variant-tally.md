@@ -21,3 +21,4 @@ Marks: **helps** (the variant makes the scene or the sense clearer), **silent** 
 | 2026-12-19 | Hex07L1 | 律 | 聿 (sh) | silent | the sound part only |
 
 Count so far (2026-12-19): helps 4, silent 5, unclear 4, against 0.
+| 2026-12-24 | Hex56L1 | 災 | 火 (mw) | helps | "takes fire": the inn burns (L3), the nest burns (L6) |
