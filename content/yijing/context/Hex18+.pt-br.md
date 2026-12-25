@@ -27,3 +27,12 @@ title: Hex18 - contexto
 
 ## História e costumes
 * Os Shang davam a cada ancestral as oferendas no dia do seu nome, numa semana de dez dias ([[Allan 1991]], pp.50-51); 外事以剛日，內事以柔日 ([[Liji]], 曲禮上). Leituras de 先甲三日 (子夏易傳, 馬融, 鄭玄, 王引之) em [[Wang Huaping 2020]] (pp.136-137) e em [[History and customs]].
+
+## As nossas vozes
+*(Interpretação nossa, 2026-12-21.)* O nome: **A Noite Herdada**, lido pelo desenho do nome de Tsinghua, [[⿰古夜-tsi]]: 古, "antigo", ao lado de 夜, "noite" (os editores de Tsinghua acham que as duas partes estão ali pelo som; nós lemos as duas, porque o Yi escreve pouco e diz muito, e as duas têm tudo a ver com o hexagrama). Antes, pensamos em "O Pote Esquecido". Nas versões, o hexagrama é um vaso cheio de vermes (蠱: 皿 e 蟲), a Noite (夜, no [[Guicang]]: uma pessoa com luas debaixo dos braços, como se fosse a própria Noite), ou o antigo (古) dentro da Noite, em Tsinghua. A Noite é aquilo que é esquecido, que foi deixado: o quarto fechado. A comida boa vira vermes no canto onde ninguém volta. Nas linhas, cinco vezes 父之蠱 / 母之蠱, "o 蠱 do pai, da mãe": é herança, e não há culpa; mas cabe a nós abrir o quarto e limpar. Há um lugar para os vermes, onde eles renovam o que já não é; esse lugar não é dentro de casa.
+
+先甲三日，後甲三日: 甲 é o primeiro dia da semana de dez dias, e o desenho, segundo o [[Shuowen Jiezi]], é o broto que ainda carrega a casca. Os sete dias em volta de 甲 desenham uma passagem: os três últimos da semana velha (辛 壬 癸), o começo, os três primeiros da nova (乙 丙 丁). Ver o que apodreceu e deixar o velho terminar com consciência; o broto rompendo a casca; deixar o novo assentar, sem largar a mudança no primeiro dia. Ecoa os três movimentos do [[Hex23]] (perceber, deixar ir, crescer), agora com o que herdamos. O [[Hex57L5]] tem a mesma fórmula com 庚, o sétimo dia, e diz 无初有終: o Hex18 se ancora no começo, o Hex57 na virada do meio.
+
+Depois, ao escrever o texto: a Noite se alimenta do poder que damos a ela, e quanto mais a negamos, mais ela volta; o vau, o lugar onde dá pé, está em sustentar o olhar sobre ela. 涉 desenha a água e os pés: no Zhouyi o grande rio é sempre atravessado a pé, procurando o vau. 幹 (escrito 榦 antigamente) são as estacas de madeira que seguram a parede de taipa enquanto ela firma: depois da travessia, o trabalho é de sustento. E das quatro palavras [[元亨利貞]], só 貞 falta no julgamento: o pote precisa ser limpo antes de se cozinhar nele.
+
+A conversa desta leitura: [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-21%20Hex18.md).
