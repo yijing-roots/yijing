@@ -3,6 +3,8 @@
 //! (`fonts`), from the characters collected here, so that the html is ready first.
 
 pub mod fonts;
+pub mod files;
+mod writer;
 pub mod check;
 
 use std::collections::HashSet;
@@ -58,6 +60,8 @@ fn is_markdown(path: &Path) -> bool
 /** reads the front matter of every page (a page with a broken front matter is reported and left out) */
 pub fn build_db() -> anyhow::Result<DB>
 {
+  plus::clear_text_cache();
+  files::clear();
   let mut db = DB::new();
   // the characters our Chinese font lacks are drawn with their images (see DB::glyph_image)
   let font = config::content().join("assets/LXGWWenKaiMonoTC-Regular.ttf");
@@ -71,6 +75,7 @@ pub fn build_db() -> anyhow::Result<DB>
     if !is_markdown(entry.path()) { continue; }
     info!("reading {}", shown(entry.path()));
     let raw = fs::read_to_string(entry.path())?;
+    files::insert(entry.path(), &raw);
     let parsed = matter.parse(&raw);
     let Some(data) = parsed.data else {
       warn!("{}: no front matter: the page is left out, and links to it show as plain text", shown(entry.path()));
@@ -86,6 +91,7 @@ pub fn build_db() -> anyhow::Result<DB>
     db.add_page(&mut path, meta, is_empty);
   }
 
+  files::set_full();
   db.on_populated_pages();
   for (path, problem) in db.check_redirects() { error!("content/{}.md: {}", path, problem); }
   Ok(db)
@@ -102,6 +108,8 @@ pub struct Built
   pub pages: Vec<(PathBuf, PathBuf)>,
   /** every file of dist/ that this build wrote or copied, or that the font thread writes (the rest is stale) */
   pub files: HashSet<PathBuf>,
+  /** the `src="…"` urls of each html file written (check::missing_images) */
+  pub srcs: std::collections::HashMap<PathBuf, Vec<String>>,
 }
 
 /** one page in one language: its html body and its css class, or None when it cannot be built */
@@ -110,7 +118,7 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
   // the translation of the page, if there is one
   let mut path = entry.to_path_buf();
   path.set_extension(format!("{}.md", lang.as_str()));
-  if !fs::exists(&path)? { path = entry.to_path_buf(); }
+  if !files::exists(&path) { path = entry.to_path_buf(); }
   let raw = read_page(blocks, entry, &path, lang)?;
   let parsed = matter.parse(&raw);
   ctx.file = shown(&path);
@@ -137,7 +145,7 @@ fn page_body(ctx: &mut Ctx, db: &DB, blocks: &charblocks::Data, hexes: &[nav::He
   // (the texts are in the stub NN.md: a NN.pt-br.md with its own words and title takes them from there)
   let laozi_json = || -> anyhow::Result<serde_json::Value> {
     if json().get("text").is_some() || path == entry { return Ok(json()); }
-    Ok(matter.parse(&fs::read_to_string(entry)?).data.map(|d| d.into()).unwrap_or_default())
+    Ok(matter.parse(&files::read(entry)?).data.map(|d| d.into()).unwrap_or_default())
   };
   if is_laozi_chapter(entry) && laozi_json()?.get("text").is_some()
   {
@@ -198,7 +206,7 @@ fn char_name(entry: &Path) -> Option<String>
  * context page or a chapter of the Daodejing (see `charblocks`) */
 fn read_page(blocks: &charblocks::Data, entry: &Path, path: &Path, lang: Language) -> anyhow::Result<String>
 {
-  let raw = fs::read_to_string(path)?;
+  let raw = files::read(path)?;
   Ok(match char_name(entry) {
     Some(c) => blocks.expand(&raw, &c, lang, &shown(path)),
     None => {
@@ -231,24 +239,47 @@ pub fn expand_pages(dir: &Path) -> anyhow::Result<usize>
   Ok(n)
 }
 
-/** writes a page, with the base path (`--base`) put in front of its root-absolute urls */
-fn write(dest: &Path, contents: &str) -> anyhow::Result<()>
+/** a page as it is written: with the base path (`--base`) put in front of its root-absolute urls */
+fn rebased(contents: &str) -> String { crate::utils::rebase_html(contents, config::base()) }
+
+/** the files of dist/ being written (in the background, `writer`), and what is gathered from the pages as they are
+ * written, so that they need not be read again: the characters outside ASCII (to subset the fonts; a bit per code
+ * point, much faster than a HashSet for the millions of characters of the site) and the `src="…"` of each page
+ * (for check::missing_images) */
+struct Written
 {
-  if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
-  fs::write(dest, crate::utils::rebase_html(contents, config::base()))?;
-  Ok(())
+  writer: writer::Writer,
+  bits: Vec<u64>,
+  srcs: std::collections::HashMap<PathBuf, Vec<String>>,
+}
+
+impl Written
+{
+  fn new() -> Self { Written { writer: writer::Writer::start(), bits: vec![0; 0x110000 / 64], srcs: Default::default() } }
+  /** writes a page of the site (its html ready, with the base path) */
+  fn page(&mut self, dest: &Path, html: String)
+  {
+    for c in html.chars().filter(|c| !c.is_ascii()) { let c = c as usize; self.bits[c / 64] |= 1 << (c % 64); }
+    self.srcs.insert(dest.to_path_buf(), check::srcs(&html));
+    self.writer.write(dest, html);
+  }
+  fn chars(bits: &[u64]) -> impl Iterator<Item = char> + '_
+  {
+    bits.iter().enumerate().filter(|(_, w)| **w != 0)
+      .flat_map(|(i, w)| (0..64).filter(move |b| w & (1 << b) != 0).filter_map(move |b| char::from_u32((i * 64 + b) as u32)))
+  }
 }
 
 /** writes the redirect page of an old name (`redirect: NEW`) in this language, when NEW is a page that has it
  * (a missing NEW was reported by build_db); returns the file written. The html has the base path already. */
-fn write_redirect(db: &DB, page: &BasePage, lang: Language) -> anyhow::Result<Option<PathBuf>>
+fn write_redirect(db: &DB, page: &BasePage, lang: Language, out: &mut Written) -> anyhow::Result<Option<PathBuf>>
 {
   let Some(Ok(target)) = db.redirect_target(page) else { return Ok(None) };
   let Some(title) = target.title.get(lang) else { return Ok(None) };
   let dest = config::dist().join(relative_adress_of_page(page, lang));
-  if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
   info!("redirect {} to {}", dest.display(), target.path.join("/"));
-  fs::write(&dest, crate::view::redirect::html(&crate::utils::absolute_adress_of_page(target, lang), title, lang, config::base()))?;
+  let html = crate::view::redirect::html(&crate::utils::absolute_adress_of_page(target, lang), title, lang, config::base());
+  out.page(&dest, html);
   Ok(Some(dest))
 }
 
@@ -261,7 +292,9 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
 
   let matter = Matter::<YAML>::new();
   let mut ctx = Ctx::new(Language::PtBr);
-  let mut built = Built { chars: HashSet::new(), ttfs: Vec::new(), pages: Vec::new(), files: HashSet::new() };
+  // the files written in the background, and what is gathered from the pages
+  let mut out = Written::new();
+  let mut built = Built { chars: HashSet::new(), ttfs: Vec::new(), pages: Vec::new(), files: HashSet::new(), srcs: Default::default() };
   let mut hexes = nav::load_hexagrams(&config::content().join("yijing/hex"))?;
   nav::resolve_names(&mut hexes, db);
   // what the markers of the character pages are filled with
@@ -284,7 +317,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
         if page.redirect.is_some()
         {
           // an old name: a page that sends to the new one, in every language the new page has
-          if let Some(dest) = write_redirect(db, page, lang)? { built.pages.push((dest, path.to_path_buf())); }
+          if let Some(dest) = write_redirect(db, page, lang, &mut out)? { built.pages.push((dest, path.to_path_buf())); }
           continue;
         }
         if let Some(target) = plus::interpretation_of(db, page)
@@ -293,9 +326,9 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
           if let Some(title) = target.title.get(lang)
           {
             let dest = dist.join(relative_adress_of_page(page, lang));
-            if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
-            fs::write(&dest, crate::view::redirect::interpretation(&crate::utils::absolute_adress_of_page(target, lang),
-              plus::interpretation_anchor(lang), title, lang, config::base()))?;
+            let html = crate::view::redirect::interpretation(&crate::utils::absolute_adress_of_page(target, lang),
+              plus::interpretation_anchor(lang), title, lang, config::base());
+            out.page(&dest, html);
             built.pages.push((dest, path.to_path_buf()));
           }
           continue;
@@ -317,7 +350,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
         let drawing = page.drawing(lang).or_else(|| page.path.iter().any(|f| f == "hex").then(|| title.split_once(" - ").map(|(h, _)| h)).flatten());
         let html = layout(title, drawing, cls, body, &ctx, &alts);
         let dest = dist.join(relative_adress_of_page(page, lang));
-        write(&dest, &html.into_string())?;
+        out.page(&dest, rebased(&html.into_string()));
         built.pages.push((dest, path.to_path_buf()));
       } else if li == 0 && entry.file_type().is_file() {
         // the other files are copied once; the fonts are subset later
@@ -328,9 +361,8 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
           continue;
         }
         let dest = dist.join(path.strip_prefix(config::content())?);
-        if let Some(dir) = dest.parent() { fs::create_dir_all(dir)?; }
         info!("copy {} to {:?}", shown(path), dest);
-        fs::copy(path, &dest)?;
+        out.writer.copy(path, &dest);
         built.files.insert(dest);
       }
     }
@@ -342,7 +374,7 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
     let mut write_page = |sub: &str, title: &str, cls: &str, body: maud::Markup, ctx: &Ctx| -> anyhow::Result<()> {
       let html = layout(title, None, cls, body, ctx, &alts_for(sub));
       let dest = dist.join(lang.as_str()).join(sub);
-      write(&dest, &html.into_string())?;
+      out.page(&dest, rebased(&html.into_string()));
       built.pages.push((dest, PathBuf::from(format!("(generated) {}/{}", lang.as_str(), sub))));
       Ok(())
     };
@@ -364,20 +396,21 @@ pub fn build_site(db: &DB) -> anyhow::Result<Built>
   }
 
   // the site root: go to the reader's language
-  // (the urls in their scripts are made with the base here; `write` adds it to the href/src)
-  write(&dist.join("index.html"), &ROOT_INDEX.replace("{base}", config::base()))?;
-  write(&dist.join("cast/index.html"), &cast::CAST_ROOT.replace("{base}", config::base()))?;
+  // (the urls in their scripts are made with the base here; `rebased` adds it to the href/src)
+  out.writer.write(&dist.join("index.html"), rebased(&ROOT_INDEX.replace("{base}", config::base())));
+  out.writer.write(&dist.join("cast/index.html"), rebased(&cast::CAST_ROOT.replace("{base}", config::base())));
   built.files.extend([dist.join("index.html"), dist.join("cast/index.html")]);
   built.files.extend(built.pages.iter().map(|(dest, _)| dest.clone()));
+  let Written { writer, bits, srcs } = out;
+  // every file written before the checks look at dist/
+  writer.finish()?;
   println!("Done!");
   built.chars = std::mem::take(&mut ctx.all_chars);
   // the characters collected above are only the Chinese ones: the CJK punctuation (。，：「」〈〉…), the
   // fullwidth forms and the rest would otherwise be drawn by another font (found 2026-12-12), so every
   // character of the written pages is kept too (the subset keeps only those the font has)
-  for (dest, _) in &built.pages
-  {
-    if let Ok(html) = fs::read_to_string(dest) { built.chars.extend(html.chars().filter(|c| !c.is_ascii())); }
-  }
+  built.chars.extend(Written::chars(&bits));
+  built.srcs = srcs;
   Ok(built)
 }
 

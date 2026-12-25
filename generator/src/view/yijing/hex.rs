@@ -61,8 +61,8 @@ fn source_note(ctx: &Ctx, source: HexSource, note: &str, work: Work) -> Markup
 {
   let anchor = source.page_in(work).and_then(|page| {
     let dir = crate::config::content().join("sources");
-    let text = std::fs::read_to_string(dir.join(format!("{}.{}.md", page, ctx.t.lang.as_str())))
-      .or_else(|_| std::fs::read_to_string(dir.join(format!("{}.md", page)))).ok()?;
+    let text = crate::build::files::read(&dir.join(format!("{}.{}.md", page, ctx.t.lang.as_str())))
+      .or_else(|_| crate::build::files::read(&dir.join(format!("{}.md", page)))).ok()?;
     let heading = text.lines().filter(|l| l.starts_with('#')).map(|l| l.trim_start_matches('#').trim()).find(|h| h.contains(note))?;
     Some(format!("/{}/sources/{}.html#{}", ctx.t.lang.as_str(), page.replace(' ', "%20"), heading.replace(' ', "%20")))
   });

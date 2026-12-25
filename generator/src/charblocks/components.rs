@@ -111,6 +111,9 @@ pub struct Components
   pages: Vec<Page>,
   /** the single-character pages and every part of their character in today's shape */
   today: Vec<(String, HashSet<char>)>,
+  /** for each page of `pages`, the IDS written on it outside [[links]] (its Zhouyi block filled), each once, in the
+   * order first seen; None for the component pages. Made at the first `quoted` (the same for every X) */
+  ids: std::sync::OnceLock<Vec<Option<Vec<String>>>>,
 }
 
 impl Components
@@ -132,7 +135,7 @@ impl Components
     let mut pages = Vec::new();
     for (key, p, usage) in files
     {
-      let raw = std::fs::read_to_string(&p)?;
+      let raw = crate::build::files::read(&p)?;
       let f = key.rsplit('/').next().unwrap_or("");
       let name = f[..f.len() - ".pt-br.md".len()].to_owned();
       pages.push(Page { comp: comp_text(&raw, &name), name, usage, raw });
@@ -140,7 +143,7 @@ impl Components
     let ids = read_ids(&research.join("ids/ids.txt"))?;
     let today = pages.iter().filter(|p| !p.usage && p.name.chars().count() == 1)
       .map(|p| { let c = p.name.chars().next().unwrap(); (p.name.clone(), parts(&ids, c)) }).collect();
-    Ok(Components { pages, today })
+    Ok(Components { pages, today, ids: Default::default() })
   }
 
   /** (our characters, our usage pages, other characters with x in today's shape only) */
@@ -164,19 +167,21 @@ impl Components
    * than the component pages */
   fn quoted(&self, x: &str, z: &Zhouyi) -> Vec<(String, &str)>
   {
-    let mut out = Vec::new();
-    for p in &self.pages
-    {
-      if p.name == x || is_comp_page(&p.raw) { continue; }
+    let ids = self.ids.get_or_init(|| self.pages.iter().map(|p| {
+      if is_comp_page(&p.raw) { return None; }
       let text = if p.usage { p.raw.clone() } else {
         p.raw.split('\n').map(|l| if l == "@ZHOUYI@" { zhouyi::block(z, &p.name, Language::PtBr) } else { l.to_owned() })
           .collect::<Vec<_>>().join("\n")
       };
       let mut seen = HashSet::new();
-      for s in ids_in(&no_links(&text))
-      {
-        if s.contains(x) && seen.insert(s.clone()) { out.push((s, p.name.as_str())); }
-      }
+      Some(ids_in(&no_links(&text)).into_iter().filter(|s| seen.insert(s.clone())).collect())
+    }).collect());
+    let mut out = Vec::new();
+    for (p, ids) in self.pages.iter().zip(ids)
+    {
+      let Some(ids) = ids else { continue };
+      if p.name == x { continue; }
+      for s in ids { if s.contains(x) { out.push((s.clone(), p.name.as_str())); } }
     }
     out
   }
@@ -325,6 +330,7 @@ mod tests
         page("⿳⺊冖⿱八心-tsi", true, "---\ntitle: y\n---\n"),
       ],
       today: vec![("占".into(), ['卜', '口'].into_iter().collect()), ("卜".into(), HashSet::new())],
+      ids: Default::default(),
     };
     let z = Zhouyi::default();
     assert_eq!(block(&d, &z, "⺊", Language::PtBr), "* Nos nossos caracteres, ⺊ aparece em: 占; nos manuscritos: [[⿳⺊冖⿱八心-tsi]].");

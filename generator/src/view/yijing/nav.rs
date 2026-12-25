@@ -35,7 +35,7 @@ pub struct HexInfo
 /** reads a line page and tells whether its label (初九, 六二…) says yang (九) or yin (六), and its title */
 fn read_line(path: &Path) -> Option<(Option<bool>, String, crate::model::BasePage)>
 {
-  let raw = std::fs::read_to_string(path).ok()?;
+  let raw = crate::build::files::read(path).ok()?;
   let data = Matter::<YAML>::new().parse(&raw).data?;
   let json: serde_json::Value = data.into();
   let label: String = json.pointer("/zhouyi/sources/re").and_then(|v| v.as_str()).unwrap_or("")
@@ -53,8 +53,8 @@ pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
   for n in 1..=64u8
   {
     let path = dir.join(format!("Hex{:02}.md", n));
-    if !path.exists() { continue; }
-    let raw = std::fs::read_to_string(&path)?;
+    if !crate::build::files::exists(&path) { continue; }
+    let raw = crate::build::files::read(&path)?;
     let parsed = matter.parse(&raw);
     let Some(data) = parsed.data else { continue };
     let json: serde_json::Value = data.into();
@@ -67,8 +67,8 @@ pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
       .filter_map(|(l, ts)| Some((*l, ts.first()?.phrases().first()?.translation.replace('`', "").trim().to_owned())))
       .filter(|(_, t)| !t.is_empty()).collect()).unwrap_or_default();
     let mut lines = [false; 6];
-    for k in 0..6 { lines[k] = dir.join(format!("Hex{:02}L{}.md", n, k + 1)).exists(); }
-    let all = dir.join(format!("Hex{:02}_ALL.md", n)).exists();
+    for k in 0..6 { lines[k] = crate::build::files::exists(&dir.join(format!("Hex{:02}L{}.md", n, k + 1))); }
+    let all = crate::build::files::exists(&dir.join(format!("Hex{:02}_ALL.md", n)));
     let mut yang = [None; 6];
     let mut line_titles: [Option<crate::model::BasePage>; 6] = Default::default();
     let mut labels: [String; 6] = Default::default();
