@@ -5,6 +5,8 @@ title:
 
 zhouyi: # judgement
   sources:
+    sg: |
+      初六：用[[⿰升攵-sh]]馬壯，吉。
     re: |
       初六：用拯馬壯，吉。
     mw: 初六撜馬吉[[悔-mw]]亡
@@ -16,16 +18,18 @@ zhouyi: # judgement
   translations:
     pt-br:
       - phrases:
-          - o: 用拯
-            t: "Estende-se a mão e ergue-se `[Xangai: a concha que levanta e oferece, e a mão que age]`"
+          - o: |
+              用[[⿰升攵-sh]]
+            t: "Estende-se a mão e ergue-se"
           - o: 馬壯
             t: "com a força de um cavalo"
           - o: 吉
             t: "bênçãos"
     en:
       - phrases:
-          - o: 用拯
-            t: "A hand reaches out and lifts `[Shanghai: the ladle that raises and offers, and the hand that acts]`"
+          - o: |
+              用[[⿰升攵-sh]]
+            t: "A hand reaches out and lifts"
           - o: 馬壯
             t: "with the strength of a horse"
           - o: 吉

@@ -5,6 +5,8 @@ title:
 
 zhouyi: # judgement
   sources:
+    sg: |
+      六三：[[⿰睿爰-sh]]其[[⿱宀躳-mw]]，无悔。
     re: |
       六三：渙其躬，无悔。
     mw: 六三渙亓[[⿱宀躳-mw]]无咎乚
@@ -16,16 +18,18 @@ zhouyi: # judgement
   translations:
     pt-br:
       - phrases:
-          - o: 渙其躬
-            t: "A mão que eleva alcança o próprio eu `[Mawangdui: o corpo debaixo do teto]`"
+          - o: |
+              [[⿰睿爰-sh]]其[[⿱宀躳-mw]]
+            t: "A mão que eleva alcança o próprio eu, sob o seu teto"
           - o: 无悔
-            t: "não há arrependimento `[Mawangdui e Xangai: não há erro]`"
+            t: "não há arrependimento"
     en:
       - phrases:
-          - o: 渙其躬
-            t: "The lifting hand reaches one's own self `[Mawangdui: the body under the roof]`"
+          - o: |
+              [[⿰睿爰-sh]]其[[⿱宀躳-mw]]
+            t: "The lifting hand reaches one's own self, under its roof"
           - o: 无悔
-            t: "no regret `[Mawangdui and Shanghai: no error]`"
+            t: "no regret"
 tuanzhuan: # commentary
   sources:
     re: |
