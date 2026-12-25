@@ -43,6 +43,8 @@ name:
 
 zhouyi: # judgement
   sources:
+    sg: |
+      [[⿰古夜-tsi]]：元亨，利涉大川。先甲三日，後甲三日。
     re: |
       蠱：元亨，利涉大川。先甲三日，後甲三日。
     fu: …日後甲三日…
@@ -51,7 +53,8 @@ zhouyi: # judgement
   translations:
     pt-br:
       - phrases:
-          - o: 蠱：元亨
+          - o: |
+              [[⿰古夜-tsi]]：元亨
             t: "A Noite Herdada: [[亨|entrega]] [[元|primordial]]"
           - o: 利涉大川
             t: "[[利|colhe-se]] ao atravessar a pé o Grande Rio"
@@ -61,7 +64,8 @@ zhouyi: # judgement
             t: "depois do dia 甲, três dias"
     en:
       - phrases:
-          - o: 蠱：元亨
+          - o: |
+              [[⿰古夜-tsi]]：元亨
             t: "The Inherited Night: [[元|primordial]] [[亨|surrender]]"
           - o: 利涉大川
             t: "[[利|one harvests]] by crossing the Great River on foot"
