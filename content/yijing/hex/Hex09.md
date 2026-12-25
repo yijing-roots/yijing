@@ -10,6 +10,8 @@ seq:
   gc: 9
 name:
   sources:
+    sg: |
+      少[[蓺-mw]]
     re: 小畜
     tsi: |
       [[⿱少䈞-tsi]]＝
@@ -21,9 +23,24 @@ name:
   source_notes:
     hh: "上經 9"
   source_tips:
+    sg:
+      pt-br: "O nosso texto sugerido segue a seda de Mawangdui: 少, pouco, e 蓺, uma pessoa ajoelhada pondo uma muda na terra. A tira de Tsinghua escreve o nome sobre 亯, o templo de oferendas: daí a pequena entrega. Ver [[Hex09+]]."
+      en: "Our suggested text follows the Mawangdui silk: 少, a little, and 蓺, a kneeling person setting a seedling in the earth. The Tsinghua slip writes the name over 亯, the offering temple: hence the small offering. See [[Hex09+]]."
     hh:
       pt-br: "Glosa da tira: 小畜者，小□也, \"小畜 é pequeno □\" (um caractere ilegível)."
       en: "The slip's gloss: 小畜者，小□也, \"小畜 is small □\" (one character illegible)."
+
+  translations:
+    pt-br:
+      - phrases:
+          - o: |
+              少[[蓺-mw]]
+            t: A Muda Velada (pequena entrega)
+    en:
+      - phrases:
+          - o: |
+              少[[蓺-mw]]
+            t: The Veiled Seedling (a small offering)
 
 zhouyi: # judgement
   sources:
