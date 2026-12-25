@@ -13,6 +13,19 @@ zhouyi: # judgement
     dh: 六三渙其躬无悔
   source_notes:
     dh: P.2619
+  translations:
+    pt-br:
+      - phrases:
+          - o: 渙其躬
+            t: "A mão que eleva alcança o próprio eu `[Mawangdui: o corpo debaixo do teto]`"
+          - o: 无悔
+            t: "não há arrependimento `[Mawangdui e Xangai: não há erro]`"
+    en:
+      - phrases:
+          - o: 渙其躬
+            t: "The lifting hand reaches one's own self `[Mawangdui: the body under the roof]`"
+          - o: 无悔
+            t: "no regret `[Mawangdui and Shanghai: no error]`"
 tuanzhuan: # commentary
   sources:
     re: |

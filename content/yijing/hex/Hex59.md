@@ -27,6 +27,18 @@ name:
       pt-br: "Glosa da tira: 奐者，推也; o caractere 推 não é claro para Li Ling, que o liga a 焞, \"abundante\" (奐 também diz abundância)."
       en: "The slip's gloss: 奐者，推也; the character 推 is not clear to Li Ling, who links it to 焞, \"abundant\" (奐 also means abundance)."
 
+  translations:
+    pt-br:
+      - phrases:
+          - o: |
+              [[⿱⿰睿爰廾-sh]]
+            t: A Mão que Eleva à Visão Clara
+    en:
+      - phrases:
+          - o: |
+              [[⿱⿰睿爰廾-sh]]
+            t: The Hand that Lifts into Clear Sight
+
 zhouyi: # judgement
   sources:
     re: |
@@ -38,6 +50,27 @@ zhouyi: # judgement
     dh: ䷺渙亨王假有廟利泏大川利貞
   source_notes:
     dh: P.2619
+  translations:
+    pt-br:
+      - phrases:
+          - o: 渙：亨
+            t: "A Mão que Eleva à Visão Clara: [[亨|entrega]]"
+          - o: 王假有廟
+            t: "o rei chega ao templo, onde estão os antepassados"
+          - o: 利涉大川
+            t: "[[利|colhe-se]] ao atravessar o Grande Rio"
+          - o: 利貞
+            t: "[[利|colhe-se]] ao [[貞|cozinhar]]"
+    en:
+      - phrases:
+          - o: 渙：亨
+            t: "The Hand that Lifts into Clear Sight: [[亨|surrender]]"
+          - o: 王假有廟
+            t: "the king arrives at the temple, where the ancestors are"
+          - o: 利涉大川
+            t: "[[利|one harvests]] by crossing the Great River"
+          - o: 利貞
+            t: "[[利|one harvests]] by [[貞|cooking]]"
 tuanzhuan: # commentary
   sources:
     re: |

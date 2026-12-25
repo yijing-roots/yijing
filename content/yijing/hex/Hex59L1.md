@@ -13,6 +13,23 @@ zhouyi: # judgement
     dh: 初六拯馬壯□
   source_notes:
     dh: P.2619
+  translations:
+    pt-br:
+      - phrases:
+          - o: 用拯
+            t: "Estende-se a mão e ergue-se `[Xangai: a concha que levanta e oferece, e a mão que age]`"
+          - o: 馬壯
+            t: "com a força de um cavalo"
+          - o: 吉
+            t: "bênçãos"
+    en:
+      - phrases:
+          - o: 用拯
+            t: "A hand reaches out and lifts `[Shanghai: the ladle that raises and offers, and the hand that acts]`"
+          - o: 馬壯
+            t: "with the strength of a horse"
+          - o: 吉
+            t: "blessings"
 variants:
   - s: jd
     e: "子夏"
