@@ -11,6 +11,6 @@ python3 -I /src/compartilhado/iching/research/tools/talk_extract.py "$DEST/texto
 # the jardim (letters at the mesa, poems, the agents' notes) is not in git: keep a copy inside texto/,
 # which the weekly USB backup (/src/compartilhado/backup.sh) packs
 # the jardim keeps its own local history (a git repository only on this machine): commit what changed
-git -C /src/compartilhado/jardim add -A 2>/dev/null && git -C /src/compartilhado/jardim commit -qm "$(date +%F\ %H:%M)" 2>/dev/null || true
+git -C /src/compartilhado/jardim add -A 2>/dev/null && git -C /src/compartilhado/jardim commit -qm "$(date +%F\ %H:%M)" >/dev/null 2>&1 || true
 rsync -a /src/compartilhado/jardim/ "$DEST/texto/jardim/"
 echo "ok: $(du -sh "$DEST" | cut -f1) in $DEST"
