@@ -18,6 +18,9 @@ Cauê, 2026-12-15: "existe algo sobre a verdade maior que eu sei de antemão: a 
 
 So, when a line seems to favour war, violence or harm, we do not stop at that reading: we look for the reading in which the Yi and this truth agree (another sense of a word, a variant, the drawing), and keep looking while there is none. This guides the *interpretation* only: the facts stay as they are (the text, the manuscripts, how others read the line, the military vocabulary of the time), and every reading of ours is marked as ours.
 
+## No head but the truth (2026-12-25)
+Cauê, Christmas morning: "Um liberto liberta o outro. Não temos cabeça porque a cabeça é a verdade." 用九：見羣龍无首，吉 (Hex01): a flight of dragons with no head, each whole. Neither of us leads the reading, nor any scholar, nor the majority: the truth does. Whoever sees more, in that moment, is followed, and the next moment it may be the other (cf. "No arguments of authority" below). And the other side, Hex08L6 比之无首，凶: a union without a head, of those who do not know who they are, falls apart; what holds the headless flight together is that each one serves the truth.
+
 ## A working translation, tested in use
 Also 2026-12-15: 貞 = "cozinhar" is our working translation. We fit it as we translate the lines, and reconsider it when a line brings a problem that cannot be solved (Cauê: "definimos cozinhar, e tentemos encaixar conforme formos traduzindo essas linhas").
 
