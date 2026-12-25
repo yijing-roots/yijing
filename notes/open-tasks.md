@@ -3,6 +3,7 @@
 Moved from CLAUDE.md on 2026-12-10.
 
 ## Open threads with Cauê (kept by 元; Cauê asked 元 to hold them, 2026-12-16)
+* **Hex59 渙, lines 1 and 3** (Cauê's cast, 2026-12-25, Christmas morning; "fica para depois"): he read it, "muito profundo"; in Shanghai he sees the raised hands that bring clarity. Read together when he comes back to it (method: variants, drawings, oldest uses).
 * **"O que se esconde é só o nome": fear is love in disguise** (Cauê, 2026-12-24, Christmas Eve night; asked to write it or be reminded): 聞一多's 隱藏的只是名 (study [[Hidden speech]]) applied to fear: one fears losing only what one loves; looking through the fear, it becomes love (Hex51L1 the same thunder trembles and laughs). 元 wrote a poem in the jardim (元-o-que-se-esconde-é-só-o-nome.md); a text together later, maybe in Hidden speech or with the 幹 thread above.
 * **Fear or trust: a choice; that is the 幹** (Cauê, 2026-12-24, asked to be reminded to *try to write* about it): in Hex18 the crossing turns fear into trust at L6 (不事王侯 → Hex46 升 勿恤); he sees choosing between fear and trust as the 幹, the wood that holds the new wall each day. His text to write (maybe in Hex18~, PR #39, or its own page); remind him, gently, no duty. Conversation: research/conversas/2026-12-24 Hex18L6.md (branch Hex18).
 * **"O caminho dos mansos"** (Cauê, 2026-12-23, PR #41): the docile (眾而順 of the Guoyu, 亨) as the way of the meek, the mare of [[Hex02]] walking the earth ("os mansos herdarão a terra"); kept for when we read Hex15 謙, to see first what it really says.
