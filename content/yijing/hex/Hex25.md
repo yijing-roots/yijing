@@ -1,6 +1,6 @@
 ---
 title:
-  pt-br: Hex25
+  pt-br: Hex25 - Não há vazio no coração (não há o não há)
   en: Hex25
 seq:
   kingwen: 25
@@ -27,6 +27,11 @@ name:
     hh:
       pt-br: "Glosa da tira: 無亡者，非其事而至者, \"無亡 é o que chega sem ser coisa sua\". Li Ling lê o nome como 無妄."
       en: "The slip's gloss: 無亡者，非其事而至者, \"無亡 is what arrives without being one's affair\". Li Ling reads the name as 無妄."
+  translations:
+    pt-br:
+      - phrases:
+          - o: 无妄
+            t: Não há vazio no coração (não há o não há)
 
 zhouyi: # judgement
   sources:
