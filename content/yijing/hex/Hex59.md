@@ -10,6 +10,8 @@ seq:
   gc: 37
 name:
   sources:
+    sg: |
+      [[⿱⿰睿爰廾-sh]]
     re: 渙
     tsi: |
       [[⿳⺊冖⿱八心-tsi]]
@@ -23,12 +25,30 @@ name:
   source_notes:
     hh: "下經 29"
   source_tips:
+    sg:
+      pt-br: "O nome que lemos, o de Xangai: um olhar que vê fundo (睿), duas mãos que puxam juntas uma corda (爰) e, embaixo, duas mãos que se erguem (廾). O porquê, na interpretação e no contexto: [[Hex59~]], [[Hex59+]]."
+      en: "The name we read, the Shanghai one: a gaze that sees deep (睿), two hands pulling a rope together (爰) and, below, two hands lifting (廾). Why, in the interpretation and the context: [[Hex59~]], [[Hex59+]]."
     hh:
       pt-br: "Glosa da tira: 奐者，推也; o caractere 推 não é claro para Li Ling, que o liga a 焞, \"abundante\" (奐 também diz abundância)."
       en: "The slip's gloss: 奐者，推也; the character 推 is not clear to Li Ling, who links it to 焞, \"abundant\" (奐 also means abundance)."
 
+  translations:
+    pt-br:
+      - phrases:
+          - o: |
+              [[⿱⿰睿爰廾-sh]]
+            t: A Mão que Eleva à Visão Clara
+    en:
+      - phrases:
+          - o: |
+              [[⿱⿰睿爰廾-sh]]
+            t: The Hand that Lifts into Clear Sight
+
 zhouyi: # judgement
   sources:
+    sg: |
+      [[⿱⿰睿爰廾-sh]]：亨。
+      王假于廟，利涉大川，利貞。
     re: |
       渙：亨。
       王假有廟，利涉大川，利貞。
@@ -38,6 +58,29 @@ zhouyi: # judgement
     dh: ䷺渙亨王假有廟利泏大川利貞
   source_notes:
     dh: P.2619
+  translations:
+    pt-br:
+      - phrases:
+          - o: |
+              [[⿱⿰睿爰廾-sh]]：亨
+            t: "A Mão que Eleva à Visão Clara: [[亨|entrega]]"
+          - o: 王假于廟
+            t: "o rei chega ao templo, onde estão os antepassados"
+          - o: 利涉大川
+            t: "[[利|colhe-se]] ao atravessar o Grande Rio"
+          - o: 利貞
+            t: "[[利|colhe-se]] ao [[貞|cozinhar]]"
+    en:
+      - phrases:
+          - o: |
+              [[⿱⿰睿爰廾-sh]]：亨
+            t: "The Hand that Lifts into Clear Sight: [[亨|surrender]]"
+          - o: 王假于廟
+            t: "the king arrives at the temple, where the ancestors are"
+          - o: 利涉大川
+            t: "[[利|one harvests]] by crossing the Great River"
+          - o: 利貞
+            t: "[[利|one harvests]] by [[貞|cooking]]"
 tuanzhuan: # commentary
   sources:
     re: |

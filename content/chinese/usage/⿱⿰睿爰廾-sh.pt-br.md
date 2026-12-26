@@ -43,10 +43,12 @@ Segundo o [[Shangbo Jishi III]], p.141-142 do livro (p.145-146 do PDF), sobre o 
 * 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.158): 有 e 于 têm som parecido.
 * 李零 (2006-04): em ⿰睿爰, 睿 e 爰 dão os dois o som; o nome é ⿰睿爰 com 廾, que é na verdade 奐 (com 爰 acrescentado); lido 渙.
 * 丁四新 (2011-04): o texto recebido tirou o 于 e pôs 有.
+* **As duas mãos (廾) estão só no nome.** Nas linhas do [[Hex59]] a mesma palavra aparece sete vezes (L2 a L6), e todas as sete estão escritas [[⿰睿爰-sh]], sem o 廾. Contagem nossa, nas nossas páginas; não achamos, até agora, outro hexagrama de Xangai em que o nome e as linhas escrevam a mesma palavra de formas diferentes (a conferir). Os editores registram as duas formas, mas ninguém, que saibamos, comenta por que só o nome tem as mãos.
 
 ## Interpretações
 * (李零) 奐 com 爰 acrescentado, lido 渙.
 * (Editores) Lido como 渙, pelo som de 爰; caractere ainda não identificado.
 * ([[CUHK Lexis]]) 爰 já era usado por 換 nos ossos: ler 爰 por 渙 (de som parecido com 換) segue o mesmo caminho.
+* *(Interpretação nossa)* O nome mostra a coisa inteira, com as mãos que erguem; as linhas mostram o caminho, escrevendo só o som. Pela leitura de 李零, as mãos do nome seriam as do 奐, a palavra inteira.
 * *(Interpretação nossa, a verificar)* O 廾 embaixo pode vir de 奐, a parte que dá o som de 渙: nos bronzes, 奐 também tem 廾 embaixo.
 * *(Interpretação nossa, a verificar)* 爰 desenha duas mãos passando algo de uma para a outra (puxar, segurar), e 廾 embaixo são mais duas mãos. É um caractere de muitas mãos: o que se passa adiante, o que se espalha de mão em mão, como a dispersão de 渙.

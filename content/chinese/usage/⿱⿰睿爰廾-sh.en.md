@@ -43,8 +43,11 @@ According to the [[Shangbo Jishi III]], pp.141-142 of the book (PDF pp.145-146),
 * 陳惠玲 ([[Shangbo Duben III]], 2005-10, p.158): 有 and 于 have a similar sound.
 * 李零 (2006-04): in ⿰睿爰, 睿 and 爰 both give the sound; the name is ⿰睿爰 with 廾, which is in fact 奐 (with 爰 added); read 渙.
 * 丁四新 (2011-04): the received text removed the 于 and put 有.
+* **The two hands (廾) are only in the name.** In the lines of [[Hex59]] the same word appears seven times (L2 to L6), and all seven are written [[⿰睿爰-sh]], without the 廾. Our own count, in our pages; so far we have found no other Shanghai hexagram where the name and the lines write the same word in different forms (to be checked). The editors record both forms, but no one, as far as we know, comments on why only the name has the hands.
+
 
 ## Interpretations
+* *(Our interpretation)* The name shows the whole thing, with the hands that lift; the lines show the way, writing only the sound. Following 李零, the hands of the name would be those of 奐, the whole word.
 * (李零) 奐 with 爰 added, read 渙.
 * (Editors) Read as 渙, by the sound of 爰; character not yet identified.
 * ([[CUHK Lexis]]) 爰 was already used for 換 in the bones: reading 爰 for 渙 (similar in sound to 換) follows the same path.
