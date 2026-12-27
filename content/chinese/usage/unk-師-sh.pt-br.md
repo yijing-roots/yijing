@@ -24,5 +24,6 @@ O nome do [[Hex07]] é 師 no texto recebido. No Manuscrito de Xangai, o caracte
 
 ## Interpretações
 * **帀, "o exército, a multidão"** (os editores). *(Interpretação nossa)* A favor: os três traços da esquerda e o primeiro da direita são como nas linhas, e os outros manuscritos dão a mesma palavra; a cauda seria reta. É o mais provável.
+* O 帀 do manuscrito de seda de Chu tem em cima as mesmas partes (um traço curto, um longo, dois braços), e mais a haste. O nome pode ser essa forma, com a haste esquecida *(interpretação nossa)*.
 * *(Interpretação nossa)* **Uma palavra feita com 大**, a pessoa de frente, e algo sobre a cabeça: 天 ("céu") ou outra. Contra: o traço de cima do 天, neste manuscrito, é quase deitado e atravessa toda a largura ([[Hex14L6]], [[Hex44L5]]).
 * O nome e as linhas nos outros hexagramas: [[Names and lines]].

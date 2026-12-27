@@ -32,6 +32,9 @@ The Shanghai Zhouyi (Chu bamboo strips, c. 300 BCE; [[Shangbo III]]) was written
     * 丌 has it in 5 of 12 in B ([[Hex25]], [[Hex31L1]], [[Hex31L2]], the first of [[Hex31L3]] and [[Hex40L4]]), and in none of 41 in A.
     * The stroke does not follow the meaning: 欽丌 with the same next word ([[unk-拇-sh]]) has the stroke in [[Hex31L1]] and not in [[Hex31L5]]; in [[Hex31L3]] the first 丌 has it and the second does not.
     * So do one 天, one 可, one 言 and two 而 of hand B; none of hand A.
+    * The same stroke is inside other characters: in the 言 of 訟 ([[Hex06L4]], [[Hex06L5]]; not in the name nor in [[Hex06L2]], by hand A), in 僮 (3 of 3 in B; 0 of 2 in A), in [[⿺辶复-sh]] and 复 ([[Hex25]], [[Hex26L2]], [[Hex40]]; 0 of 3 in A), in [[⿰力可-sh]] ([[Hex26L6]]) and in [[𠈇-sh]] ([[Hex40]]). In all, 27 sure times out of 38 in hand B, and none out of 96 in hand A.
+    * The characters that always have the stroke, in both hands: 元 and 帀 (and the 示 of 祀, 祭 and 宗, only in hand A).
+    * Twice, in 不𥝢 ("not favourable"), hand B also puts a stroke on the stem: [[不-bars-sh]].
     * In the transcription, the form with the stroke appears as it is on the strip: [[⿱一不-sh]], [[⿱一而-sh]], [[⿱一天-sh]], [[⿱一可-sh]] and 亓. 言 stays 言, which in the font of the site already has the stroke; on the strips only that of [[Hex52L5]] has it.
     * On the Mawangdui silk the stroke does not come and go: 不, 而 and 可 never have it; 亓 and 言 always do. 元 has its two top strokes in every place that can be read, in both hands of Shanghai and on the silk.
 * Shaughnessy points to the same differences in 丌, 六, 不 and 九, and to one more, in 利 (written 𥝢).

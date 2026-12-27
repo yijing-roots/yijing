@@ -24,5 +24,6 @@ The name of [[Hex07]] is 師 in the received text. In the Shanghai manuscript, t
 
 ## Interpretations
 * **帀, "the army, the multitude"** (the editors). *(our interpretation)* For it: the three strokes on the left and the first on the right are as in the lines, and the other manuscripts give the same word; the tail would be straight. It is the most likely.
+* The 帀 of the Chu silk manuscript has the same parts above (a short stroke, a long one, two arms), and the stem besides. The name may be that form, with the stem left out *(our interpretation)*.
 * *(our interpretation)* **A word made with 大**, the person seen from the front, and something over the head: 天 ("heaven") or another. Against it: the top stroke of 天, in this manuscript, is almost flat and crosses the whole width ([[Hex14L6]], [[Hex44L5]]).
 * The name and the lines in the other hexagrams: [[Names and lines]].
