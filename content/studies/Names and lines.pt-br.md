@@ -25,14 +25,14 @@ Nestes cinco a caligrafia é a mesma no nome e nas linhas ([[Shanghai hands]]): 
 * **[[Hex32]]**: aqui é a linha que ganha uma parte: o fio (糸), só nas linhas 3 e 5 ([[⿰糸𠄨-sh]]).
 * **[[Hex17]]**: a linha 4 perde a mão (又), que está no nome e na linha 3 ([[陸-sh]]).
 
-* **[[Hex07]]**: um sexto caso, com dúvida. O nome tem dois traços retos onde as linhas têm a haste e a cauda; não sabemos se é o mesmo 帀 (veja as fotos em 帀).
+* **[[Hex07]]**: um sexto caso, com dúvida. O nome tem dois traços retos onde as linhas têm a haste e a cauda; não sabemos se é o mesmo 帀 ([[unk-師-sh]]).
 
 ### Os 25 nomes
 | Hexagrama | Nome | Volta em | Comparação | |
 |---|---|---|---|---|
 | [[Hex05]] | [[⿹勹子-sh]] | L1-L4 | igual |  |
 | [[Hex06]] | 訟 | L2, L4, L5 | não dá para saber | o desenho muda, mas a mão também |
-| [[Hex07]] | 帀 | L1-L5 | **diferente** | dois traços retos à direita, sem a haste e a cauda curva das linhas; talvez outra palavra (veja 帀) |
+| [[Hex07]] | [[unk-師-sh]] | L1-L5 | **diferente** | dois traços retos à direita, sem a haste e a cauda curva das linhas; talvez outra palavra |
 | [[Hex08]] | 比 | L1-L3, L5, L6 | igual |  |
 | [[Hex15]] | [[⿸厂⿱兼土-sh]] | L1, L2, L4, L6 | igual |  |
 | [[Hex16]] | [[⿸余彡-sh]] | L1, L3, L4, L6 | igual |  |

@@ -32,6 +32,8 @@ O Zhouyi de Xangai (tiras de bambu de Chu, c. 300 AEC; [[Shangbo III]]) foi escr
     * 丌 o tem em 5 de 12 em B ([[Hex25]], [[Hex31L1]], [[Hex31L2]], o primeiro do [[Hex31L3]] e [[Hex40L4]]), e em nenhuma de 41 em A.
     * O traço não segue o sentido: 欽丌 e a mesma palavra seguinte ([[unk-拇-sh]]) têm o traço no [[Hex31L1]] e não o têm no [[Hex31L5]]; no [[Hex31L3]], o primeiro 丌 tem, e o segundo não.
     * Também um 天, um 可, um 言 e dois 而 da mão B; nenhum da mão A.
+    * Na transcrição, a forma com o traço aparece como está na tira: [[⿱一不-sh]], [[⿱一而-sh]], [[⿱一天-sh]], [[⿱一可-sh]] e 亓. O 言 fica como 言, que na fonte do site já tem o traço; na tira, só o do [[Hex52L5]] o tem.
+    * Na seda de Mawangdui o traço não vai e vem: 不, 而 e 可 nunca o têm; 亓 e 言, sempre. O 元 tem os dois traços de cima em todos os lugares que se leem, nas duas mãos de Xangai e na seda.
 * Shaughnessy aponta as mesmas diferenças em 丌, 六, 不 e 九, e mais uma, em 利 (escrito 𥝢).
 
 ### Onde a mão muda

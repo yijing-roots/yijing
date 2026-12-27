@@ -1,0 +1,28 @@
+---
+title: caractere incerto por 師 (manuscrito de Xangai)
+---
+O nome do [[Hex07]] é 師 no texto recebido. No Manuscrito de Xangai, o caractere do nome não é desenhado como o 帀 (= 師) das linhas do mesmo hexagrama:
+
+![Manuscrito](/chinese/pict/unk-師-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.23 do PDF, tira 7, no [[Hex07]], o nome]
+:::
+
+![Manuscrito](/chinese/pict/帀-sh-Hex07L1-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.23 do PDF, tira 7, no [[Hex07L1]], 帀]
+:::
+
+## Fatos
+* Os editores do [[Shangbo III]] imprimem 帀 aqui, como nas linhas.
+* **O que se vê:** um traço inclinado em cima, à esquerda, e embaixo dois pares de traços que se abrem, como o 大 ("grande") deste manuscrito. Não se veem a haste nem a cauda que 帀 tem nas linhas. A imagem usada no texto (⿱丿大) é composta por nós e só descreve esse desenho: não é uma identificação.
+* O nome e as linhas 1 a 4 estão na mesma tira e são da mesma mão ([[Shanghai hands]]).
+* A cópia à mão de 季旭昇 ([[Shangbo Duben III]]) dá ao nome a haste e a cauda.
+* Os outros manuscritos têm no nome 帀 ou 師.
+
+## Interpretações
+* **帀, "o exército, a multidão"** (os editores). *(Interpretação nossa)* A favor: os três traços da esquerda e o primeiro da direita são como nas linhas, e os outros manuscritos dão a mesma palavra; a cauda seria reta. É o mais provável.
+* *(Interpretação nossa)* **Uma palavra feita com 大**, a pessoa de frente, e algo sobre a cabeça: 天 ("céu") ou outra. Contra: o traço de cima do 天, neste manuscrito, é quase deitado e atravessa toda a largura ([[Hex14L6]], [[Hex44L5]]).
+* O nome e as linhas nos outros hexagramas: [[Names and lines]].

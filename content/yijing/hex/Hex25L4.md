@@ -9,7 +9,7 @@ zhouyi: # judgement
       九四：可貞，无咎。
     fu: ・九四可貞无咎…
     mw: 九四可貞无咎乚
-    sh: 九四可貞亡咎
+    sh: 九四[[⿱一可-sh]]貞亡咎
     dh: 九四可貞无咎
   source_notes:
     dh: P.2530

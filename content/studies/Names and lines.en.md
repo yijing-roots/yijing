@@ -25,14 +25,14 @@ In these five the handwriting is the same in the name and in the lines ([[Shangh
 * **[[Hex32]]**: here it is the line that gains a part: the thread (糸), only in lines 3 and 5 ([[⿰糸𠄨-sh]]).
 * **[[Hex17]]**: line 4 loses the hand (又), which is in the name and in line 3 ([[陸-sh]]).
 
-* **[[Hex07]]**: a sixth case, in doubt. The name has two straight strokes where the lines have the stem and the tail; we do not know whether it is the same 帀 (see the photos in 帀).
+* **[[Hex07]]**: a sixth case, in doubt. The name has two straight strokes where the lines have the stem and the tail; we do not know whether it is the same 帀 ([[unk-師-sh]]).
 
 ### The 25 names
 | Hexagram | Name | Returns in | Comparison | |
 |---|---|---|---|---|
 | [[Hex05]] | [[⿹勹子-sh]] | L1-L4 | same |  |
 | [[Hex06]] | 訟 | L2, L4, L5 | cannot be told | the drawing changes, but so does the hand |
-| [[Hex07]] | 帀 | L1-L5 | **different** | two straight strokes on the right, without the stem and curved tail of the lines; perhaps another word (see 帀) |
+| [[Hex07]] | [[unk-師-sh]] | L1-L5 | **different** | two straight strokes on the right, without the stem and curved tail of the lines; perhaps another word |
 | [[Hex08]] | 比 | L1-L3, L5, L6 | same |  |
 | [[Hex15]] | [[⿸厂⿱兼土-sh]] | L1, L2, L4, L6 | same |  |
 | [[Hex16]] | [[⿸余彡-sh]] | L1, L3, L4, L6 | same |  |

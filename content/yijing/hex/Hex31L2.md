@@ -8,7 +8,7 @@ zhouyi: # judgement
     re: |
       六二，咸其腓，凶，居吉。
     mw: 六二欽亓[[⿱肥足-mw]]凶居吉乚
-    sh: 六二欽丌[[⿱癶月-sh]]凶凥吉
+    sh: 六二欽亓[[⿱癶月-sh]]凶凥吉
 variants:
   - s: jd
     e: "荀"
