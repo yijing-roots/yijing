@@ -3,7 +3,7 @@ title: Hex01L5 - contexto
 ---
 ## As palavras no seu tempo
 * **飛 … 在天**
-    * 鳶飛戾天，魚躍于淵 ([[Shijing]], 大雅 旱麓): "o milhafre voa até o céu, o peixe salta no fundo das águas" (ver [[Hex01L4+]]).
+    * 鳶飛戾天，魚躍于淵 ([[Shijing]], 大雅 旱麓): "o milhafre voa até o céu, o peixe salta no poço do rio" (ver [[Hex01L4+]]).
     * 三后在天，王配于京 ([[Shijing]], 大雅 下武): "os três reis (mortos) estão no céu; o rei os acompanha na capital". 在天 é o lugar dos ancestrais.
 * **大人**: ver [[Hex01L2+]].
 
