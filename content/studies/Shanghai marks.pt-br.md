@@ -20,7 +20,7 @@ O vermelho se apagou em muitas tiras; o preto ficou. Nas fotos, várias marcas v
 ![Manuscrito](/sources/shanghai/Hex39-head-sh-original.png)
 
 ::: figcaption
-[[Shangbo III]] \[p.51 do PDF, tira 35, depois do nome, no [[Hex39]]]: o editor vê aqui a moldura vermelha com o bloco preto dentro; na foto só o bloco preto se vê
+[[Shangbo III]] \[p.51 do PDF, tira 35, depois do nome, no [[Hex39]]]: o editor vê aqui a moldura vermelha com o bloco preto dentro; na foto o bloco preto se vê, e do vermelho só um resto muito pálido em volta
 :::
 
 ![Manuscrito](/sources/shanghai/Hex59-head-sh-original.png)
@@ -37,9 +37,28 @@ O vermelho se apagou em muitas tiras; o preto ficou. Nas fotos, várias marcas v
 
 ### Onde ficam
 * Só em dois lugares: logo depois do nome do hexagrama, na primeira tira (a "marca de cabeça", 首符), e logo depois do último caractere da última linha (a "marca de cauda", 尾符). O resto da última tira fica em branco ([[Shangbo III]], p.251-252 do livro, p.255-256 do PDF; [[Shangbo Jishi III]] p.1).
-* Na maioria dos hexagramas as duas marcas são iguais. Diferem em três: [[Hex26]], [[Hex27]] e [[Hex31]].
+* Na maioria dos hexagramas as duas marcas são iguais. Diferem em três: [[Hex26]], [[Hex27]] e [[Hex31]]; na foto, também no [[Hex52]] (abaixo).
+* As marcas mudam com a caligrafia: a moldura vazia, as duas marcas diferentes num mesmo hexagrama e os lugares sem marca estão todos em tiras da segunda mão, ou onde a mão muda ([[Shanghai hands]]).
 * O [[Hex25]] tem o nome e o julgamento, mas nenhuma marca depois do nome (o editor, p.257 do livro: 首符無, "sem marca de cabeça"; [[Ding Sixin 2011]] p.60). No fim do [[Hex07]] e do [[Hex04]] a foto não mostra marca: [[Ding Sixin 2011]] (p.26) diz que o 師 não tem marca de cauda; o editor anota "(色褪)", "a cor desbotou", na linha do 師 (p.253 do livro).
 * No fim do [[Hex52]] a foto mostra a moldura preta vazia; o editor imprime a mesma moldura e anota "中紅褪", "o vermelho do meio desbotou" (p.253 e 257 do livro); [[Ding Sixin 2011]] (p.154): "moldura preta" (黑匚).
+
+### Marcas em dúvida
+Olhamos de novo, ampliadas e com o vermelho realçado, as marcas que mal se veem. Nenhum valor mudou; a tabela segue os editores nestes lugares:
+
+* [[Hex05L6]] (tira 3) e o nome do [[Hex08]] (tira 9): na foto não distinguimos vermelho nenhum. O editor dá o bloco vermelho.
+* O nome do [[Hex27]] (tira 24): o editor dá a moldura vermelha com o bloco preto dentro. Na foto, o preto tem a mesma forma da marca do fim do mesmo hexagrama, que ele dá como bloco preto: um bloco com um traço que sobe à esquerda. Há um tom avermelhado embaixo e ao lado, mas a borda da tira já é avermelhada. 李尚信 vê ali uma sétima forma, um bloco vermelho com um bloco preto dentro ([[Unearthing the Changes]] p.294, nota 16).
+
+![Hex27, nome](/sources/shanghai/Hex27-head-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.40 do PDF, tira 24, depois do nome, no [[Hex27]]]
+:::
+
+![Hex27, fim](/sources/shanghai/Hex27-tail-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.41 do PDF, tira 25, depois da última linha, no [[Hex27]]]
+:::
 
 ### Cada hexagrama
 Os 34 hexagramas de que algo sobreviveu, na ordem recebida (lido das nossas transcrições). "—": a tira com esse lugar se perdeu; "sem marca": o texto está lá, sem marca.
@@ -115,8 +134,8 @@ Os 34 hexagramas de que algo sobreviveu, na ordem recebida (lido das nossas tran
 * **陳仁仁** (2005 e 2007; [[Shangbo Jishi III]] p.2): a ordem das marcas pode expressar uma ideia de 陰陽, mas essa ideia vem de fora dos hexagramas, e por isso não serve para reconstruir a sua ordem (cada um ordenaria as marcas segundo a sua ideia). Em 2007: as marcas mostram duas ideias, a do nome do hexagrama (a marca de cabeça vem logo depois do nome) e a do 陰陽 (as formas).
 * **李零** (2006; [[Shangbo Jishi III]] pp.3-4): a ordem parece feita de grupos alternados de quatro ou cinco, oito ou dez hexagramas, e no todo é a ordem recebida.
 * **何澤恆** (citado em [[Unearthing the Changes]] p.47): num conjunto de 45 tiras (o "grupo A" de Shaughnessy, separado pela caligrafia) há só quatro marcas. Ele as reordena: bloco vermelho, bloco preto, moldura vermelha, moldura preta; os blocos ficariam só na primeira parte do livro, as molduras só na segunda. A ordem dos hexagramas seria, no essencial, a recebida.
-* **Shaughnessy** ([[Unearthing the Changes]] pp.43-47): o manuscrito é fragmentado demais para essas distinções finas; em treze hexagramas só uma das marcas sobreviveu, e os três com marcas diferentes mostram que não se pode supor que a perdida fosse igual. A explicação que acha mais razoável é a de 何澤恆, a mais simples. A marca do [[Hex59]] talvez seja só uma moldura preta deformada.
+* **Shaughnessy** ([[Unearthing the Changes]] pp.43-47): o manuscrito é fragmentado demais para essas distinções finas; em treze hexagramas só uma das marcas sobreviveu, e os três com marcas diferentes mostram que não se pode supor que a perdida fosse igual. A explicação que acha mais razoável é a de 何澤恆, a mais simples. A marca do [[Hex59]] talvez seja só uma moldura preta deformada. Diz que a moldura vazia e o vermelho com a moldura preta só aparecem em tiras do segundo copista (p.294, nota 16); na nossa tabela isso vale para a moldura vazia, mas o vermelho com a moldura preta está nas tiras 54, 55 e 57, que a lista dele dá ao primeiro.
 * **陳惠玲** ([[Shangbo Duben III]] p.1): as marcas devem ter relação com a ordem dos hexagramas, mas não há conclusão.
-* *(interpretação nossa)* O fato mais firme é o das duplas: onde as duas sobreviveram, têm a mesma marca. As duplas da ordem recebida, então, já estavam juntas no manuscrito, e as marcas parecem seguir blocos da ordem recebida (com exceção do grupo 39-48). Se o fim do [[Hex52]] sempre foi a moldura vazia, e não um vermelho que desbotou, ela não marca só a divisão em duas partes.
+* *(interpretação nossa)* O fato mais firme é o das duplas: onde as duas sobreviveram, têm a mesma marca. As duplas da ordem recebida, então, já estavam juntas no manuscrito, e as marcas parecem seguir blocos da ordem recebida (com exceção do grupo 39-48). Se o fim do [[Hex52]] sempre foi a moldura vazia, e não um vermelho que desbotou, ela não marca só a divisão em duas partes. E como as três molduras vazias são da segunda mão ([[Shanghai hands]]), talvez sejam só o seu jeito de pôr a marca, e não uma divisão do livro.
 
 Outros estudos sobre as marcas, que não lemos: 陳仁仁 (2005, cap. 3), 張桂光 (2004), 夏含夷 (2006), listados no [[Shangbo Jishi III]] (pp.2-3).
