@@ -1,4 +1,7 @@
 Hex54, o nome
+	No site (27/12/2026): O Escuro Antes da Manhã (ainda não é vinho)
+		昧, o escuro antes de clarear: a estela de Xiping (também na linha 1, 歸昧以娣), e os bronzes, onde 妹 se lê 昧 ou 未
+		a testar: as linhas funcionam com este nome no lugar do casamento? talvez não, e então o casamento fica nas linhas
 	Ainda não é vinho: 未酉, só na tira de Haihun (leitura nossa)
 		未 é "ainda não"; 酉 é o desenho do jarro de vinho
 		Li Ling lê 未遒, "ainda não chegou ao fim"
