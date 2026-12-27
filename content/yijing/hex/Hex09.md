@@ -1,7 +1,7 @@
 ---
 title:
-  pt-br: Hex09
-  en: Hex09
+  pt-br: A Muda Velada (pequena entrega)
+  en: The Veiled Seedling (a small offering)
 seq:
   kingwen: 9
   utf: ䷈
