@@ -141,6 +141,9 @@ Symbol pages (started 2026-12-09, the user asked): one page per thing that the o
 #### content/sources
 Stub articles (currently) to provide citation for the sources used - create as needed.
 
+### drafts folder
+Loose ideas for the readings, not on the site (Cauê, 2026-12-27): one file per hexagram (`drafts/Hex48.md`), one statement per line, options and details indented with tabs. What Cauê says yes to goes to the page; the rest waits here.
+
 ### srcmat (ignored in git) and research (in git)
 Contains the source material that is being used for this work. It is ignored from git for copyright reasons but should be available locally:
 
