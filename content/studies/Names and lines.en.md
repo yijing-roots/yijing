@@ -63,6 +63,26 @@ In these five the handwriting is the same in the name and in the lines ([[Shangh
 ### On the silk
 In Mawangdui, 渙 appears eight times in [[Hex59]], two of them damaged, and always has the same form: the name is not told apart from the lines.
 
+In other hexagrams the silk also changes (we looked at every name that remains):
+
+![Manuscript](/chinese/pict/夬-mw-Hex43-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[PDF p.20, in [[Hex43]]]
+:::
+
+![Manuscript](/chinese/pict/缺-mw-Hex43L3-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[PDF p.21, in [[Hex43L3]]]
+:::
+
+* **[[Hex43]]**: the name is 夬; in [[Hex43L3]] and [[Hex43L5]] the same word gains a clay jar (缶) at its side, 缺, "broken, lacking".
+* **[[Hex23]]**: in the name and in lines 3, 4 and 6 the knife is under the top strokes; in lines 1 and 2 it is beside them.
+* **[[Hex39]]**: the name and lines 5 and 6 have one more bar in the middle than lines 1 and 2.
+* **[[Hex58]]**: the name and line 6 end in one long stroke; lines 1, 3 and 4 in two.
+* Small strokes that come and go on the silk: [[Silk strokes]].
+
 ## Interpretations
 * *(Our interpretation)* The difference in [[Hex59]] is not a habit of the manuscript: in most hexagrams, the name is written as in the lines. That makes it more remarkable, but it does not say why the hands are there.
 * *(Our interpretation)* In [[Hex32]] the extra part follows the meaning: the thread appears in the two lines that speak of keeping virtue (德).

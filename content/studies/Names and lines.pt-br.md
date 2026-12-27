@@ -63,6 +63,26 @@ Nestes cinco a caligrafia é a mesma no nome e nas linhas ([[Shanghai hands]]): 
 ### Na seda
 Em Mawangdui, 渙 aparece oito vezes no [[Hex59]], duas delas danificadas, e tem sempre a mesma forma: o nome não se distingue das linhas.
 
+Noutros hexagramas a seda também muda (olhamos todos os nomes que restam):
+
+![Manuscrito](/chinese/pict/夬-mw-Hex43-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.20 do PDF, no [[Hex43]]]
+:::
+
+![Manuscrito](/chinese/pict/缺-mw-Hex43L3-original-wbg.png)
+
+::: figcaption
+[[Zhang Zhenglang]] \[p.21 do PDF, no [[Hex43L3]]]
+:::
+
+* **[[Hex43]]**: o nome é 夬; no [[Hex43L3]] e no [[Hex43L5]] a mesma palavra ganha um pote de barro (缶) ao lado, 缺, "quebrado, faltando".
+* **[[Hex23]]**: no nome e nas linhas 3, 4 e 6, a faca está embaixo dos traços de cima; nas linhas 1 e 2, ao lado deles.
+* **[[Hex39]]**: o nome e as linhas 5 e 6 têm uma barra a mais no meio do que as linhas 1 e 2.
+* **[[Hex58]]**: o nome e a linha 6 terminam em um traço comprido; as linhas 1, 3 e 4, em dois.
+* Pequenos traços que vão e vêm na seda: [[Silk strokes]].
+
 ## Interpretações
 * *(Interpretação nossa)* A diferença do [[Hex59]] não é um costume do manuscrito: na maioria dos hexagramas, o nome é escrito como nas linhas. Isso a torna mais notável, mas não diz por que as mãos estão ali.
 * *(Interpretação nossa)* No [[Hex32]] a parte a mais segue o sentido: o fio aparece nas duas linhas que falam de manter a virtude (德).
