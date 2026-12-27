@@ -3,6 +3,12 @@ title: caractere não decidido por 褫 (manuscrito de Dunhuang)
 ---
 No [[Hex06L6]] (終朝三褫之), onde o texto recebido tem 褫 ("tirar, despir"), o manuscrito de Dunhuang P.2616 escreve outro caractere: à direita está 希; a parte da esquerda não conseguimos decidir. As fotos estão na [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b8302122c) (Bibliothèque nationale de France); veja [[Dunhuang]].
 
+![Manuscrito](/chinese/pict/unk-褫-dh-original.png)
+
+::: figcaption
+P.2616, [[Hex06L6]], entre 三 e 之. Fonte: gallica.bnf.fr / BnF
+:::
+
 ## Fatos
 * **Composição:** ⿰？希
     * 希 (à direita, claro): 㐅 (os fios cruzados) sobre 布 (o pano). Não é 虒, o tigre com chifre do 褫.
