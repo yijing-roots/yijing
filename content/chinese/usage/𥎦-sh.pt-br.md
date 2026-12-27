@@ -36,9 +36,17 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Já nos ossos oraculares, 侯 é o título dos senhores (侯伯, 諸侯).
     * O [[Shuowen Jiezi]] dá o rito: no banquete da primavera, cada grau atirava num alvo diferente (o rei, em ursos, tigres e leopardos; os senhores, em ursos, javalis e tigres; os grandes oficiais, em alces; os oficiais, em cervos e javalis), e a oração dizia: "não sejas como o senhor que não vem à corte do rei; por isso atiramos em ti".
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𥎦 está fora do Big5 e não se pode buscar como tal (o banco imprime 侯 para todas as formas, com ou sem 人). Buscamos [[侯]], a palavra do texto recebido: 658 registros; vimos os primeiros 300 (cerca de 120 dos Zhou do Oeste).
+    * Quase sempre o senhor de um território: 匽（燕）侯 (集成 2269, 2628, início), 康侯 (集成 2153, 4059, início), 井（邢）侯 (集成 2706, início), 噩（鄂）侯 (集成 2833, fim); e as categorias dos senhores, 者（諸）侯：侯、田（甸）、男 (令方彝, 集成 6016, início; 小盂鼎, 集成 2839), 殷邊侯田 (大盂鼎, 集成 2837).
+    * 侯 como verbo, "ser senhor em": o rei ordena a 夨, senhor de 虞, (遷)侯于宜, "mudar-se e ser senhor em 宜", e lhe dá terras e gente (宜侯夨簋, 集成 4320, início; o banco lê 遷); 侯于井（邢）, "ser senhor em 邢" (麥方尊, 集成 6015, início); "suceder aos antepassados como senhor em" (集成 2816, meio ou fim).
+    * Buscamos também 建 (41 registros, vimos 30): 召公建匽（燕）, "o duque de 召 estabeleceu 燕" (集成 2556, início); 建 junto de 侯 só numa arma do fim dos Reinos Combatentes, 天子建邦中山侯 (集成 11758). Nenhum 建侯 nos Zhou do Oeste.
+    * Nos 300 vistos, nenhum "alvo"; 上侯 é um lugar (集成 2723, 5410).
+
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.46-47 do livro (p.50-51 do PDF): os editores leem 侯 (o [[Shuowen Jiezi]] dá 𥎦 como 古文 de 侯; o [[Jiyun]] escreve 侯 com essa forma); 建侯 = "estabelecer senhores feudais". 廖名春 (2000-03) acha que 行師 é uma frase à parte.
 
 ## Interpretações
 * ([[Shuowen Jiezi]], editores) 侯: o alvo de pano (厂) e a flecha (矢); o senhor é quem acerta o alvo.
 * *(Interpretação nossa, a verificar)* O desenho guarda a origem da palavra: antes de ser um título, 侯 era o alvo do tiro ritual. "Estabelecer senhores" seria, literalmente, armar o alvo.
+* *(interpretação nossa)* Nos bronzes de Zhou do Oeste que vimos, 侯 já é sempre o senhor, e o rei de fato "faz senhores" em lugares novos (宜侯夨簋, 麥方尊): isso apoia "estabelecer senhores" no [[Hex16]]; o "armar o alvo" acima fica só no desenho.

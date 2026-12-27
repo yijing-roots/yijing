@@ -263,6 +263,12 @@ impl<'a> MarkdownMapper<'a>
 
     let items: Vec<(MarkdownExt, Range<usize>)> = MarkdownExtIter::new(text).collect();
     let longest = self.transformer.db.longest_word();
+    // the pinyin of the run of Chinese characters being written (one entry per character or word; None: no
+    // pinyin known), and where the run starts in `text`: at its end, `run_pinyin` writes it after the run
+    let mut pinyin_run: Vec<Option<String>> = Vec::new();
+    let mut run_start = 0;
+    // is the item at `k` a Chinese character written right after the one before it?
+    let follows = |k: usize| k < items.len() && k > 0 && matches!(items[k].0, MarkdownExt::ChineseChar(_)) && items[k].1.start == items[k - 1].1.end;
     let mut i = 0;
     while i < items.len()
     {
@@ -284,9 +290,13 @@ impl<'a> MarkdownMapper<'a>
         if let Some((n, page)) = self.transformer.db.word_at(&run).filter(|(_, p)| p.title.get(self.transformer.lang).is_some())
         {
           advance!(items[i].1.start..items[i + n - 1].1.end);
+          let pinyin = self.transformer.db.follow(page).pinyin.clone();
           let html = self.word_html(page, &run[..n]);
           self.deque.push_back(Event::InlineHtml(CowStr::Boxed(html.into_boxed_str())));
+          if pinyin_run.is_empty() { run_start = items[i].1.start; }
+          pinyin_run.push(pinyin);
           i += n;
+          if !follows(i) { self.run_pinyin(text, &pinyin_run, run_start, items[i - 1].1.end); pinyin_run.clear(); }
           continue;
         }
       }
@@ -301,6 +311,11 @@ impl<'a> MarkdownMapper<'a>
         MarkdownExt::ChineseChar(chr) =>
         {
           self.chinese_chars.insert(chr);
+          if pinyin_run.is_empty() { run_start = range.start; }
+          pinyin_run.push(match self.transformer.db.query_page(&chr.to_string()) {
+            Some(PageOrRef::Page(page)) => self.transformer.db.follow(page).pinyin.clone(),
+            _ => None,
+          });
 
           let mut tmp = [0u8; 4];
           let char_string = chr.encode_utf8(&mut tmp);
@@ -357,6 +372,7 @@ impl<'a> MarkdownMapper<'a>
               self.deque.push_back(Event::InlineHtml(CowStr::Boxed(html.into_boxed_str())))
             }
           }
+          if !follows(i) { self.run_pinyin(text, &pinyin_run, run_start, range.end); pinyin_run.clear(); }
         }
 
         MarkdownExt::NormalChar(chr) =>
@@ -408,6 +424,29 @@ impl<'a> MarkdownMapper<'a>
 
     let last_range = text.len()..text.len()+1;
     advance!(last_range);
+  }
+
+  /**
+   * after a run of Chinese characters in prose, how to say it: `<span class="py">jiǎ</span>`, shown "甲 (jiǎ)" by
+   * the css only where a reader of Portuguese or English needs it (the translations, the interpretation, the
+   * articles in prose) and hidden everywhere else (the Chinese texts, the character pages). Not written:
+   * - when a character of the run has no pinyin (no page, or a page without `pinyin`): half a reading would mislead;
+   * - for a quotation: a run of more than four characters, or one that touches Chinese punctuation (閫以內者，寡人制之);
+   * - inside the text of a link (the link is the word).
+   * A run already in parentheses, "(有言不信)", gets the class `py-in`: the css writes "(有言不信, yǒu yán bù xìn)",
+   * not parentheses inside parentheses. Several readings of one character are kept, joined by "/" (hēng/xiǎng).
+   */
+  fn run_pinyin(&mut self, text: &str, run: &[Option<String>], start: usize, end: usize)
+  {
+    const QUOTE_MARKS: &str = "，。、；：！？「」『』《》〈〉…—";
+    if run.is_empty() || text[start..end].chars().count() > 4 || matches!(self.pothole_close, Some(_)) { return; }
+    let Some(readings) = run.iter().map(|p| p.as_deref().map(|p| p.split('/').map(str::trim).collect::<Vec<_>>().join("/"))).collect::<Option<Vec<_>>>() else { return };
+    let before = text[..start].chars().next_back();
+    let after = text[end..].chars().next();
+    if before.is_some_and(|c| QUOTE_MARKS.contains(c)) || after.is_some_and(|c| QUOTE_MARKS.contains(c)) { return; }
+    let inside = matches!(before, Some('(' | '（')) && matches!(after, Some(')' | '）'));
+    let html = format!("<span class=\"py{}\" lang=\"zh-Latn-pinyin\">{}</span>", if inside { " py-in" } else { "" }, attr(&readings.join(" ")));
+    self.deque.push_back(Event::InlineHtml(CowStr::Boxed(html.into_boxed_str())));
   }
 
   /** a word with a page (content/chinese/幽人.md), as one link with its title as the tooltip and the class
@@ -889,11 +928,26 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     assert_eq!(word_html("幽\n人"), format!("<p>{}\n{}</p>", you, ren));
     assert_eq!(word_html("人幽人幽"), format!("<p>{}{}{}</p>", ren, w, you));
     // inside emphasis, and in a wikilink to the word
-    assert_eq!(word_html("**幽人**"), format!("<p><strong>{}</strong></p>", w));
+    let py = "<span class=\"py\" lang=\"zh-Latn-pinyin\">yōu rén</span>";
+    assert_eq!(word_html("**幽人**"), format!("<p><strong>{}{}</strong></p>", w, py));
     assert!(word_html("[[幽人]]").contains("href=\"/en/chinese/%E5%B9%BD%E4%BA%BA.html\""));
     // a page with a Chinese name outside content/chinese is not a word
     assert!(!word_html("月幾望").contains("zh-word"));
     assert_no_error();
+  }
+
+  /** the pinyin after a short run of characters that all have it; not for a quotation (Chinese punctuation, more
+   * than four characters) nor when a character has none; "(…)" around the run gives the class py-in */
+  #[test]
+  fn run_pinyin()
+  {
+    let py = |s: &str| word_html(s).matches("class=\"py").count();
+    assert_eq!(py("o 幽人 aqui"), 1);
+    assert!(word_html("(幽人)").contains("class=\"py py-in\""));
+    assert_eq!(py("幽人吉"), 0);            // 吉 has no page here
+    assert_eq!(py("幽人，幽人"), 0);         // a quotation
+    assert_eq!(py("幽人幽人幽人"), 0);       // more than four
+    assert_eq!(py("幽人 e 幽人"), 2);
   }
 
   /** the html of a markdown text, with the interpretation pages Hex07~, Hex07L1~, Hex08~ in the db */

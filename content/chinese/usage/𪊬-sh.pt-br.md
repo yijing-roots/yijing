@@ -33,6 +33,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * 表 é 衣 (a roupa) com 毛 (o pelo): a roupa de fora. O [[Shuowen Jiezi]]: "上衣也。从衣从毛。古者衣裘，以毛爲表。𧞧，古文表从麃" ("a roupa de cima; de 衣 e 毛; antigamente se vestiam peles com o pelo para fora; 𧞧 é a forma antiga, com 麃"). É a forma antiga que os editores citam.
     * Daí "o lado de fora" (表裏, "fora e dentro") e "a aparência".
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𪊬 está fora do Big5 e não se pode buscar como tal. A busca de 表, a leitura dos editores, não acha nada nos bronzes ("找不到"); 褫, a palavra do texto recebido, também não, e 虒 só dá um lugar dos Reinos Combatentes (veja [[搋]]). Nada nos bronzes ajuda a escolher entre 表 e 褫.
+
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.33-35 do livro (p.37-39 do PDF):
 

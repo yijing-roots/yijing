@@ -36,6 +36,9 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
     * On the bronzes, 臧 becomes 臣 with the sound of 爿; in the Warring States, it is written with the sound of 戕 and with 口 or 言, as on this strip.
     * On this line, the [[CUHK Lexis]] follows 季旭昇: 否 is "failure" and 臧 is "success": if the army goes out without discipline, whether failing or succeeding, it is 凶.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𪺞 is outside Big5 and cannot be searched as such. The search for 臧, the word of the received text, was made for [[藏]]: 38 records, we saw them all, only 2 from the Western Zhou: 卜有臧, "the divination was favourable" (集成 2839, early), and one unclear case (新收 NA0724, middle). In the Spring and Autumn, 臧 is "good", written with 戕 (sometimes with 口 beside it), as in 集成 4442-4445: speech or the mouth beside the sound of 爿, close to the 𪺞 of this strip. No 臧 "to keep" and none read 壯 in the records seen.
+
 ### In the literature
 According to [[Shangbo Jishi III]], p.36 of the book (PDF p.40):
 

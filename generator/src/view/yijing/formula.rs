@@ -83,15 +83,22 @@ fn chars(html: &str) -> Vec<(usize, char, bool)>
   out
 }
 
-/** the text of an html fragment, without the tags and the pinyin (`<rp>…</rp>`) */
+/** the text of an html fragment, without the tags and the pinyin (`<rp>…</rp>`, and the `<span class="py…">…</span>`
+ * written after a run of characters, see input/markdown/mapper.rs `run_pinyin`) */
 fn visible_text(html: &str) -> String
 {
   let mut out = String::new();
   let mut rest = html;
-  while let Some(k) = rest.find("<rp>")
+  loop
   {
+    let (k, close) = match (rest.find("<rp>"), rest.find("<span class=\"py")) {
+      (Some(a), Some(b)) if b < a => (b, "</span>"),
+      (Some(a), _) => (a, "</rp>"),
+      (None, Some(b)) => (b, "</span>"),
+      (None, None) => break,
+    };
     out.push_str(&rest[..k]);
-    rest = rest[k..].find("</rp>").map(|e| &rest[k + e + 5..]).unwrap_or("");
+    rest = rest[k..].find(close).map(|e| &rest[k + e + close.len()..]).unwrap_or("");
   }
   out.push_str(rest);
   let mut text = String::new();

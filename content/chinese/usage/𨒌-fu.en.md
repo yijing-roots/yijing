@@ -29,6 +29,9 @@ Images from [[Zi Tools]] and the [[Xiaoxuetang]].
     * Bronze (middle Western Zhou): ![bronze](/chinese/pict/hist/𨒌-171_4_0-wbg.png) — [[Zi Tools]] 171_4_0; ![bronze](/chinese/pict/hist/𨒌-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 追簋, 集成4221.
 * The [[CUHK Lexis]] was offline (2026-12-10): its references are still missing.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𨒌 is outside Big5, which the database uses, and cannot be searched. For [[征]], today's form, see its page: the full-text search gives 113 records, the database also counts the 正 and 政 that it reads 征, and it is the military campaign and the journey (遹征四方, 集成 10175, middle Western Zhou; 王征南淮夷, 集成 4459-4461, late). The 辶 form of the [[Xiaoxuetang]] (above, 集成 4221) shows that the bronzes wrote it too.
+
 ### In the literature
 * [[Unearthing the Changes]] writes 𨒌, like the transcription.
 

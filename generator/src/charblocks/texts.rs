@@ -129,7 +129,8 @@ impl Texts
           let has = |s: &str| sections.map_or(false, |h| h.contains_key(&Yaml::String(s.to_owned())));
           if !has(sec) { sec = "國風"; }
           per = bc["sections"][sec].as_str().unwrap_or("b").to_owned();
-        } else if b == "尚書" {
+        } else {
+          // any book may split by file (尚書, 金文)
           if let Some(ch) = bc["chapters"].as_hash()
           {
             for (p, lst) in ch { if list(lst).contains(st) { per = p.as_str().unwrap_or("").to_owned(); } }

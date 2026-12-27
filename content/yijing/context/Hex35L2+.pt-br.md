@@ -15,4 +15,4 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 ## Comentários antigos
 * [[Jingdian Shiwen]]: 愁〈狀由反鄭子小反云變色貌〉介〈音戒大也馬同〉 — **鄭玄** lê 愁 com outra pronúncia: "o jeito de quem muda de cor"; 介 é 大, "grande" (assim também **馬融**; **虞翻**, via [[Zhouyi Jijie]], 卷7, igual).
 * **虞翻** (via [[Zhouyi Jijie]], 卷7): 介，大也。謂五已正中，乾為王，坤為母。故「受茲介福於其王母」。 — 乾 é o rei, 坤 a mãe: daí o 王母.
-* **王弼** ([[Zhouyi Zhengyi]]): 進而無應，其德不昭，故曰「晉如愁如」。……「母」者，處內而成德者也。「鳴鶴在陰」，則「其子和」，之立誠於闇，闇亦應之 — avança sem par, a sua virtude não brilha: triste; mas reta no escuro, como "a garça que canta na sombra, e o filhote responde" (do 中孚, [[Hex61L2]]): 母者，處內而成德者也, "a mãe é quem, dentro, completa a virtude".
+* **王弼** ([[Zhouyi Zhengyi]]): 進而無應，其德不昭，故曰「晉如愁如」。……「母」者，處內而成德者也。「鳴鶴在陰」，則「其子和」，之立誠於闇，闇亦應之 — avança sem par, a sua virtude não brilha: triste; mas reta no escuro, como "o grou que canta na sombra, e o filhote responde" (do 中孚, [[Hex61L2]]; o grou é uma ave alta de pernas longas, parecida com a garça): 母者，處內而成德者也, "a mãe é quem, dentro, completa a virtude".

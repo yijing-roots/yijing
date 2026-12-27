@@ -29,6 +29,9 @@ Imagens do [[Xiaoxuetang]] e do [[Zi Tools]].
     * Tiras de Qin (睡虎地, túmulo de c. 217 AEC): ![tiras de Qin](/chinese/pict/hist/卒-255_7_0-wbg.png) — [[Zi Tools]] 255_7_0.
     * [[Shuowen Jiezi]]: “卒，隸人給事者衣為卒。卒，衣有題識者。” (c. 100 EC; as outras explicações do desenho estão em [[卒]]).
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𰠄 está fora do Big5 e não se pode buscar como tal. Para 卒, veja [[卒]]: 20 registros, sempre "terminar, todos" nos Zhou do Oeste; lido 萃 uma só vez, numa arma de 燕 do fim dos Reinos Combatentes (新收 NA1286).
+
 ### Na literatura
 * [[Tsinghua IV]], nota 25: 卒, por 萃. Ainda não lemos outros estudos sobre esta forma.
 

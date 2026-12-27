@@ -39,6 +39,14 @@ Images from [[Zi Tools]] and the [[Xiaoxuetang]]. Neither has old forms of 𠧩;
     * Han strips (張家山, tomb of c. 186 BCE): ![Han strips](/chinese/pict/hist/每-9_3_0-wbg.png) — [[Zi Tools]] 9_3_0.
 * According to the [[CUHK Lexis]] (page [[悔-mw]]), on the oracle bones 每 is already used for 悔 in the divination formulas. The [[CUHK Lexis]] was not consulted for 𠧩 (the site was offline on 2026-12-09).
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): the full-text search does not find 𠧩 on the bronzes ("找不到"; the character is outside the database's Big5 encoding, and perhaps cannot be searched). We searched 每, the sound part: 60 records, we saw them all (about 20 Western Zhou), and none is read 悔. In the Western Zhou, 每 is a person's or clan's name, or stands for another word of similar sound:
+    * 每（敏） "diligent": 順我不每（敏）, "instructs me, who am not diligent" (何尊, 集成 6014, early).
+    * 每（誨） "to instruct, to tell" (曶鼎, 集成 2838, middle; the database's reading).
+    * 每（賄） "goods, tribute": the 淮夷 must bring their cloth and goods (兮甲盤, 集成 10174, late).
+    * 悔 itself has only 2 records on the bronzes: see [[悔]].
+
 ## Interpretations
 * Each manuscript chooses a different element to go with the sound 每: Mawangdui and Shanghai put the heart (心), what one feels; Fuyang puts the divination crack (卜). For the Fuyang copyist, 悔 was above all a word of the oracle, an answer of divination, and not only a feeling (our interpretation).
 * This fits the 洪範 and the [[Yupian]], in which 貞 and 悔 (𠧩) are technical terms of divination (the two halves of the hexagram). It is worth remembering this when translating 悔 in the lines (our interpretation).
+* On the bronzes we found neither 𠧩 nor 每 for 悔: the writing with 卜 has no support in the Western Zhou, and seems to be a choice of the copyists of the manuscripts' time (our interpretation).

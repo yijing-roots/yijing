@@ -147,7 +147,7 @@ fn parts(ids: &HashMap<char, String>, form: &str) -> Vec<String>
 /** the texts of a chapter page of the Daodejing (`text.sources` of its front matter), none when there is no page */
 fn chapter_sources(path: &Path) -> anyhow::Result<Vec<(String, String)>>
 {
-  let Ok(raw) = std::fs::read_to_string(path) else { return Ok(Vec::new()) };
+  let Ok(raw) = crate::build::files::read(path) else { return Ok(Vec::new()) };
   let fm = raw.split("---").nth(1).unwrap_or("");
   let docs = yaml_rust2::YamlLoader::load_from_str(fm).map_err(|e| anyhow::anyhow!("{}: {}", path.display(), e))?;
   let mut out = Vec::new();

@@ -78,10 +78,11 @@ def load():
                 if sec not in cfg['sections']: sec = '國風'      # 唐, 王, 鄭 and the poems without a header line
                 per = cfg['sections'].get(sec, 'b'); unc = sec in cfg.get('uncertain_sections', [])
                 label = f"{sec} {st.replace('_(', ' (').replace('_', '')}"   # 柏舟 (邶風) / 柏舟 (鄘風): two poems, one name
+            for p, lst in (cfg.get('chapters') or {}).items():   # any book may split by file (尚書, 金文)
+                if st in lst: per = p
+            if b == '詩經': pass
             elif b == '尚書':
                 unc = st in cfg.get('uncertain_chapters', [])
-                for p, lst in (cfg.get('chapters') or {}).items():
-                    if st in lst: per = p
                 if st in cfg.get('tsinghua', []): per, label = 'c', st + ' (tiras de 清華, c. 305 AEC)'
                 elif per == 'c': unc = True
             elif b == '國語':

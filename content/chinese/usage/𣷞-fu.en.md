@@ -29,6 +29,11 @@ Images from [[Zi Tools]] and [[Xiaoxuetang]].
     * Bronze (early Western Zhou): ![bronze](/chinese/pict/hist/枼-738_1_0-wbg.png) — [[Zi Tools]] 738_1_0; (middle Spring and Autumn): ![bronze](/chinese/pict/hist/枼-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 𦅫鎛, 集成271.
 * The [[CUHK Lexis]] was offline (2026-12-10): its references are still missing.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𣷞 is outside Big5 and cannot be searched as such.
+    * We searched 枼, the part that gives the sound: 21 records, and we saw them all; none is Western Zhou. From the middle Spring and Autumn on, nearly always 枼（世）, "the generation", in 萬枼, "ten thousand generations", in the blessings of the bells (集成 271, 182, 261).
+    * We searched [[曳]], the word of the received text: 11 records, and we saw them all; none is Western Zhou. In the Spring and Autumn, 曳 is read 匜 by the database, the water basin for washing the face (會曳, 集成 10196, 10212; 新收 NA0398); in the Warring States, a vessel (曳（釴）, 集成 4145). No "to pull".
+
 ### In the literature
 * [[Unearthing the Changes]] writes 𣷞, like the transcription.
 

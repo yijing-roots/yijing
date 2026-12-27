@@ -30,6 +30,9 @@ Images from [[Zi Tools]] and [[Xiaoxuetang]].
 * [[Shuowen Jiezi]]: “癃，罷病也。从疒，隆聲。𤵸，籀文癃省。” — the [[Shuowen Jiezi]] itself gives 𤵸 as the 籀文 form, shortened, of 癃 (quoted from [[Xiaoxuetang]]).
 * The [[CUHK Lexis]] was offline (2026-12-10): its references are still missing.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𤵸 is outside Big5, which the database uses, and cannot be searched; 癃, the editors' reading, is not on the bronzes either ("找不到").
+
 ### In the literature
 * [[Fuyang]], note ③ (PDF p.96): 𤵸 is an alternative form (或字) of 癃; the [[Shuowen Jiezi]]: 癃，罷病也 ("an illness that leaves one without strength"); the 素問 (宣明五氣篇): 膀胱不利爲癃 ("when the bladder does not work, it is 癃").
 

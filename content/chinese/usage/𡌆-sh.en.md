@@ -31,6 +31,9 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
 * According to the [[CUHK Lexis]]:
     * In the bones and the bronzes, 余 draws a simple straw hut; it is the original form of 舍 ("house, lodging"). Already in the bones it was borrowed for "I" ("余一人", "I, the one man", says the king). It was also used for 舍 ("to give") and for 餘 ("to be left over").
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𡌆 is outside Big5 and cannot be searched as such. We searched 塗, the word of the received text: the full-text search does not find it on the bronzes ("找不到").
+
 ### In the literature
 According to the [[Shangbo Jishi III]], pp.101-102 of the book (PDF pp.105-106): the editors: 𡌆 = 塗; 何琳儀 (2007-11) transcribes 𡌆 (余 beside 土). No other reading.
 

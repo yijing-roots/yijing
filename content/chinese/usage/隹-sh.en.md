@@ -29,7 +29,7 @@ Images from [[Zi Tools]] and [[Xiaoxuetang]]. The [[CUHK Lexis]] was offline (20
     * Bronze (Shang, before 1046 BCE): ![bronze](/chinese/pict/hist/隹-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 戍B180鼎 商代晚期 集成2694.
     * Chu bamboo strips (上博, c. 300 BCE): ![Chu strips](/chinese/pict/hist/隹-365_10_0-wbg.png) — [[Zi Tools]] 365_10_0.
     * Chu script (楚帛書, c. 300 BCE): ![Chu script](/chinese/pict/hist/隹-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛甲4.9.
-* In the old texts 隹 is much used for the word 唯 / 惟 ("only; that"), without the 口 (quoted from memory, to be checked).
+* In the old texts 隹 is much used for the word 唯 / 惟 ("only; that"), without the 口. On the bronzes, checked: in the 100 records of 隹 we saw in the [[Sinica Lexicon]], the database reads all of them as 唯 (see [[隹]]); for the other texts, quoted from memory, to be checked.
 
 ### In the literature
 * [[Li Xueqin 2006]] (p.288, read on the page image): in [[Hex48L2]], where the received text has 甕敝漏, Shanghai has 隹 and the silk 唯: 「應該都是殘字致誤，只有今本與井卦本義貼切」 — "both must be mistakes coming from a damaged character; only the received text fits the meaning of the hexagram 井". Among the places where the two copies are worse than the received text.
@@ -40,3 +40,4 @@ Images from [[Zi Tools]] and [[Xiaoxuetang]]. The [[CUHK Lexis]] was offline (20
 ## Interpretations
 * The editors read 唯, like Mawangdui; for [[Ding Sixin 2011]], 甕.
 * (our interpretation) The bird can also be read as a bird: in the well of [[Hex48L2]] there is already the fish (鮒, or the animal of [[⿰豕丰-sh]]); the bird would be one more creature by the water.
+* *(our interpretation)* In the bronzes seen, 隹 is always 唯 and never the bird (see [[隹]]): a tension with the reading of the bird, and a support for the editors' reading 唯.

@@ -37,4 +37,4 @@ Where the received text has 恆 ("constant"), the Mawangdui manuscript writes �
 
 ## Interpretations
 * ([[Jicheng III]]) 恆, as in the received text.
-* *(Our interpretation)* As in Shanghai, the silk keeps the oldest form of the word, the moon that renews itself between heaven and earth, before the heart was added; the 恆 of the received text is the later form.
+* *(Our interpretation)* As in Shanghai, the silk keeps the oldest form of the word, the moon that renews itself between heaven and earth, before the heart was added; the 恆 of the received text is the later form. (On the bronzes, 亙 already writes "always" in the early Western Zhou; 恆, with the heart, also appears from then on, but only in names, according to the database: see [[亙]].)

@@ -2,6 +2,7 @@
 title: Hex55 - context
 ---
 ## The words in their time
+* **王假**: on the Western Zhou bronzes, the king who "comes" (王各, 各 read 格) to the hall or the temple opens an investiture ceremony; in [[Hex45]] and [[Hex59]], Mawangdui writes 王叚于廟, with the 于 of the bronzes: see [[The king at the temple]].
 * **日中**
     * 自朝至于日中昃，不遑暇食 ([[Shangshu]], 無逸): see [[Hex30L3+]].
 * **假之**

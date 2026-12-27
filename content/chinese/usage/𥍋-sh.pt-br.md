@@ -21,6 +21,8 @@ No [[Hex17L6]] (乃從維之), onde o texto recebido tem 維 ("amarrar, corda"),
     * 巂: um pássaro de crista (o cuco, 子巂): a crista e a cabeça em cima, o corpo embaixo (o Unicode o decompõe como 崔 sobre 冏).
 * 巂 (o pássaro de crista) dá o som, como em 纗 e 攜. 𥍋 está no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𥍋 está fora do Big5, que o banco usa, e não se pode buscar. 巂, a parte do som: 4 registros (veja [[巂]]), um emblema dos Shang e, no meio dos Zhou do Oeste, um nome ou cargo numa cerimônia de laçar os potros, 王呼巂…召達, "o rei chamou 巂 … para convocar 達" (新收 NA0692-0694; incerto). [[維]], a palavra do texto recebido: 7 registros, um só dos Zhou do Oeste, 經維四方, "ordenar e manter juntas as quatro direções" (虢季子白盤, 集成 10173, fim). Nenhum 巂 por 維.
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 

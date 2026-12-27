@@ -30,6 +30,11 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * 頁 (a cabeça): veja as formas antigas em [[⿱𦣻九-sh]] (nos ossos e bronzes, uma pessoa ajoelhada com a cabeça grande).
 * 疑: veja as formas antigas em [[⿰𠤕子-mw]] (nos ossos, uma pessoa de pé, com um bastão, olhando para os lados sem saber para onde ir).
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𩓎 está fora do Big5 e não se pode buscar como tal. Buscamos [[疑]], a palavra do texto recebido: 142 registros, e vimos todos; cerca de 33 são dos Zhou do Oeste (32 do início, 1 do fim).
+    * Quase todos são o emblema de clã 〔亞（疑）〕, um desenho raro dentro do quadro 亞 que o banco lê 疑, do fim dos Shang e do início dos Zhou do Oeste, muitas vezes com 己其侯 (集成 3504, 9439); e um nome escrito 牛, que o banco lê 疑: 齊史牛（疑）, "o escriba 疑 de 齊" (集成 6490-6491, início), 白（伯）牛（疑）父 (集成 3887, fim). Um não claro: 己其長（疑） (集成 5431, início).
+    * O próprio 疑 só aparece escrito uma vez, num artesão do fim dos Reinos Combatentes (集成 2658). Nenhum "duvidar".
+
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.50 do livro (p.54 do PDF): os editores leem 疑 ("duvidar"; 頁 com 矣 dando o som) e 毋 = 勿. 廖名春 (2000-03): Mawangdui tem 疑 sem 止; 𩓎 é uma forma variante de 疑, com 頁, a cabeça da pessoa, no lugar de 子.
 

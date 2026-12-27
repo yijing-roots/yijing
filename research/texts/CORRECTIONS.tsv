@@ -2335,3 +2335,36 @@ file	line	was	now	reason
 毛詩正義/序.txt	7	魯僖，四百年zh:閒;zh-hant:閒;zh-hans:间，六詩備矣。	魯僖，四百年閒，六詩備矣。	wsget conv fix: -{zh:閒;zh-hant:閒;zh-hans:间}- left raw by an earlier download (before wsget read the markup)
 毛詩正義/序.txt	7	齊、魏兩河之zh:閒;zh-hant:閒;zh-hans:间，兹風不墜。	齊、魏兩河之閒，兹風不墜。	wsget conv fix: -{zh:閒;zh-hant:閒;zh-hans:间}- left raw by an earlier download (before wsget read the markup)
 周易正義/01乾.txt	5	　第一卦⏎⏎zh:乾;zh-hans:乾;zh-hant:乾 alt=䷀⏎⏎乾下乾上	　第一卦⏎⏎乾⏎⏎乾下乾上	wsget conv fix: the heading -{A|zh:乾;…}- and the hexagram image's alt text, left raw by an earlier download
+金文/兮甲盤.txt	1	余吾），兮甲从王，折首执讯	余吾），兮甲從王，折首执讯	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	甲從王，折首执讯，休亡敃（	甲從王，折首執讯，休亡敃（	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	從王，折首執讯，休亡敃（愍	從王，折首執訊，休亡敃（愍	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	敃（愍），王赐兮甲马四匹、	敃（愍），王賜兮甲马四匹、	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	），王賜兮甲马四匹、軥车，	），王賜兮甲馬四匹、軥车，	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	甲馬四匹、軥车，王令甲政（	甲馬四匹、軥車，王令甲政（	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	治）成周四方责（积），至于	治）成周四方責（积），至于	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	不出其帛、其责（积）、其进	不出其帛、其責（积）、其进	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	成周四方責（积），至于南淮	成周四方責（積），至于南淮	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	其帛、其責（积）、其进人，	其帛、其責（積）、其进人，	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	南淮夷，淮夷旧我帛畮（贿）	南淮夷，淮夷舊我帛畮（贿）	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	夷舊我帛畮（贿）人，毋敢不	夷舊我帛畮（賄）人，毋敢不	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	責（積）、其进人，其贾，毋	責（積）、其進人，其贾，毋	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	、其進人，其贾，毋敢不即次	、其進人，其賈，毋敢不即次	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	侯、百姓，厥贾，毋不即市，	侯、百姓，厥賈，毋不即市，	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	（有）入蛮宄贾，则亦刑。兮	（有）入蛮宄賈，则亦刑。兮	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	，敢不用命，则即刑扑伐，其	，敢不用命，則即刑扑伐，其	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	）入蛮宄賈，则亦刑。兮伯吉	）入蛮宄賈，則亦刑。兮伯吉	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	用命，則即刑扑伐，其隹我诸	用命，則即刑撲伐，其隹我诸	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	撲伐，其隹我诸侯、百姓，厥	撲伐，其隹我諸侯、百姓，厥	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	敢或（有）入蛮宄賈，則亦刑	敢或（有）入蠻宄賈，則亦刑	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	。兮伯吉父作盘，其眉寿万年	。兮伯吉父作盤，其眉寿万年	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	父作盤，其眉寿万年无疆，子	父作盤，其眉壽万年无疆，子	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	作盤，其眉壽万年无疆，子子	作盤，其眉壽萬年无疆，子子	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	，其眉壽萬年无疆，子子孙孙	，其眉壽萬年無疆，子子孙孙	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	年無疆，子子孙孙永宝用。⏎	年無疆，子子孫孙永宝用。⏎	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	無疆，子子孙孙永宝用。⏎	無疆，子子孙孫永宝用。⏎	simplified form on the Wikisource page
+金文/兮甲盤.txt	1	，子子孫孫永宝用。⏎	，子子孫孫永寶用。⏎	simplified form on the Wikisource page
+金文/宗周鐘.txt	1	）文武，堇（觐）疆土。南或	）文武，堇（覲）疆土。南或	simplified form on the Wikisource page
+金文/宗周鐘.txt	1	。南或（域）报（服）孳（子	。南或（域）報（服）孳（子	simplified form on the Wikisource page
+金文/宗周鐘.txt	1	氒（厥）都，报（服）孳（子	氒（厥）都，報（服）孳（子	simplified form on the Wikisource page
+金文/五祀衛鼎.txt	1	邦、司工陲（随）（附）矩、	邦、司工陲（隨）（附）矩、	simplified form on the Wikisource page
+金文/五祀衛鼎.txt	1	矩、內史友寺刍，帥履裘衛厲	矩、內史友寺芻，帥履裘衛厲	simplified form on the Wikisource page
