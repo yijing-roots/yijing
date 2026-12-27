@@ -1,7 +1,7 @@
 ---
 title:
   pt-br: Hex09 - A Muda Velada (pequena entrega)
-  en: Hex09 - The Veiled Seedling (a small surrender)
+  en: Hex09 - The Veiled Seedling (small surrender)
 seq:
   kingwen: 9
   utf: ䷈
@@ -40,7 +40,7 @@ name:
       - phrases:
           - o: |
               少[[蓺-mw]]
-            t: The Veiled Seedling (a small surrender)
+            t: The Veiled Seedling (small surrender)
 
 zhouyi: # judgement
   sources:
