@@ -15,6 +15,12 @@ No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸), onde o texto recebido tem 尸 ("
 [[Shangbo III]] \[p.24 do PDF, tira 8, 3º pedaço (no alto), no [[Hex07L5]], após 𪴿]
 :::
 
+![死](/chinese/pict/死-sh-Hex16L5-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.31 do PDF, tira 15, no [[Hex16L5]]: 死, "morrer"]
+:::
+
 ## Fatos
 * Os editores do [[Shangbo III]] imprimem esta forma:
 
@@ -26,6 +32,7 @@ No [[Hex07L3]] e no [[Hex07L5]] (師或輿尸), onde o texto recebido tem 尸 ("
     * 𫵖 (⿸尸示):
         * 尸: o corpo de uma pessoa sentada ou deitada, visto de lado.
         * 示: o altar (ou a mesa das oferendas).
+* **A parte da esquerda é a mesma do 死 ("morrer") deste manuscrito**, no [[Hex16L5]]: pontas em cima, um contorno fechado no meio e duas pernas embaixo. É assim que as tiras de Chu escrevem o osso (歹), com mais traços do que nos ossos oraculares, onde é uma haste com um galho sobre uma base aberta. O 死 das tiras de Tsinghua ([[Tsinghua IV]], p.171 do PDF) também tem as pontas e a base com pernas.
 * O Manuscrito de Mawangdui escreve só 𫵖 (veja [[𫵖-mw]]), o mesmo componente da direita.
 * [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA51 ([[]]).
 * O nome ⿰歹𫵖 só descreve a forma impressa; não o encontramos no Unicode.
@@ -50,6 +57,8 @@ Segundo o [[Shangbo Jishi III]], p.36 do livro (p.40 do PDF):
 * Os organizadores remetem às notas de 𫵖 em dois textos do vol. 6 de Xangai (平王問鄭壽, tira 1; 天子建州, 甲 tira 3).
 
 ## Interpretações
+* *(Interpretação nossa)* **死 com o altar.** 死 é o osso ao lado de uma pessoa. Aqui também há o osso e, ao lado, uma pessoa (尸), agora com o altar embaixo: o morto a quem se faz o culto. Nos bronzes, 死 é muitas vezes lido 尸 (veja [[死]]): as duas palavras já andavam juntas.
+* *(Interpretação nossa)* A forma de Chu, para o olho, lembra uma figura inteira: cabelos ou chifres, um olho ou uma cabeça, duas pernas. É só o que ela parece: não temos prova de que alguém a visse assim.
 * *(Interpretação nossa, a verificar)* 尸 sobre 示 desenha alguém sentado junto ao altar. Nos ritos de Zhou, o 尸 era também a pessoa que, sentada no lugar do morto, recebia as oferendas. 輿尸 seria então "carregar o representante do morto", e não só "carregar cadáveres".
 * (Editores) 尸 / 屍, "cadáver".
 * *(Interpretação nossa, a verificar)* 歹 é um osso descarnado, o sinal da morte; 尸 é o corpo deitado; 示 é o altar. O desenho junta o morto e o rito: o corpo que volta da guerra para ser chorado e oferecido aos ancestrais. Também pode lembrar o costume de pôr uma pessoa viva (o 尸) no lugar do morto nos sacrifícios.
