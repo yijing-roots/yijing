@@ -6,4 +6,4 @@ A small seedling planted, and a heavy sky that does not rain yet.
 
 The seedling grows when we give it room to grow.
 
-The rain comes in its own time.
+We offer up our hurry, and the rain comes in its own time.
