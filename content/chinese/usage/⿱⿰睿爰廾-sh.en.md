@@ -20,7 +20,8 @@ In the name of [[Hex59]] (渙), the Shanghai manuscript writes a character with 
         * In the Chu form, the top part of 睿 is like 𣦵 / 歺 (the bone) with a stroke, over 目.
     * 爰: two hands (爪 above, 又 below) pulling a stick or a rope together: "to pull, to help"; it gives the sound (yuán, close to 渙 huàn).
     * 廾 (below): two hands holding or lifting something.
-* The Mawangdui manuscript and the received text have 渙. [[Unearthing the Changes]] writes here a character of its own, from the Unicode private-use area, with the same form: U+EA49 ([[]]).
+* The two hands (廾) are only in the name: in the seven times the word returns in the lines ([[⿰睿爰-sh]]), looked at one by one on the photo, they are not there.
+* The Mawangdui manuscript and the received text have 渙. On the silk the word appears eight times (two of them damaged), and the one of the judgement, which is the name, has the same form as those of the lines. [[Unearthing the Changes]] writes here a character of its own, from the Unicode private-use area, with the same form: U+EA49 ([[]]).
 * 爰 and 渙 have close sounds (both with the rhyme -uan).
 * The name ⿱⿰睿爰廾 only describes the printed form (the left part is like 睿); we did not find it in Unicode.
 

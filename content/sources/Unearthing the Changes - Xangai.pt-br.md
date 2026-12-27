@@ -540,8 +540,8 @@ Para cada linha: o texto de Shaughnessy, o nosso, e as diferenças (Shaughnessy 
     * Diferenças:  → ＝
 * [[Hex38L2]]
     * Shaughnessy: 九二遇宔于亡咎
-    * Nosso: 九二遇宔于衖亡咎
-    * Diferenças:  → 衖
+    * Nosso: 九二遇宔于[[衖-sh]]亡咎
+    * Sem diferenças.
 * [[Hex38L3]]
     * Shaughnessy: 六晶見車遏其牛其人天[[⿸虍⿱目夂-sh]]劓亡初又冬
     * Nosso: 六晶見車遏丌牛佊丌人天[[⿸虍⿱目夂-sh]]劓亡初又冬

@@ -13,7 +13,7 @@ name:
     re: 蒙
     tsi: |
       [[⿰忄⿱宀尨-tsi]]
-    mw: 蒙
+    mw: 〔蒙〕
     fu: 蒙
     ma: 蒙
     sh: |

@@ -20,7 +20,8 @@ No nome do [[Hex59]] (渙), o Manuscrito de Xangai escreve um caractere com 爰 
         * Na forma de Chu, a parte de cima de 睿 é como 𣦵 / 歺 (o osso) com um traço, sobre 目.
     * 爰: duas mãos (爪 em cima, 又 embaixo) que puxam juntas um bastão ou uma corda: "puxar, ajudar"; dá o som (yuán, perto de 渙 huàn).
     * 廾 (embaixo): duas mãos que seguram ou levantam algo.
-* O Manuscrito de Mawangdui e o texto recebido têm 渙. [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA49 ([[]]).
+* As duas mãos (廾) estão só no nome: nas sete vezes em que a palavra volta nas linhas ([[⿰睿爰-sh]]), olhadas uma por uma na foto, elas não estão.
+* O Manuscrito de Mawangdui e o texto recebido têm 渙. Na seda, a palavra aparece oito vezes (duas delas danificadas), e a do julgamento, que é o nome, tem a mesma forma das linhas. [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA49 ([[]]).
 * 爰 e 渙 têm sons próximos (ambos com a rima -uan).
 * O nome ⿱⿰睿爰廾 só descreve a forma impressa (a parte da esquerda é parecida com 睿); não o encontramos no Unicode.
 
