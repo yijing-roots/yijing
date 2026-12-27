@@ -22,7 +22,7 @@ O nome do [[Hex41]] (損) no [[Tsinghua Biegua]] (o 《別卦》 das tiras de Ts
 
 * **Composição:** ⿰鼎攵: 鼎 (o caldeirão de três pés) ao lado de 攵 (攴, a mão com uma vara).
     * Em Unicode é 𰕗 (U+30557); nenhuma das fontes que usamos o desenha.
-* Na nota 7 dos editores ([[Tsinghua IV]], pp.142-146 do PDF): é 从攴、鼎聲; 鼎 é o 員 (que nos caracteres antigos se escreve com o caldeirão). O [[Laozi]] A de Mawangdui usa 員 por 損. Nos caracteres antigos, 攴 e 手 se trocam: este caractere pode ser visto como variante de 損. 王家臺, Mawangdui e o texto recebido têm 損.
+* Na nota 7 dos editores ([[Tsinghua IV]], pp.142-146 do PDF): é 从攴、鼎聲; 鼎 é o 員 (que nos caracteres antigos se escreve com o caldeirão). O [[Laozi]] A de Mawangdui usa 員 com 攵 por 損. Nos caracteres antigos, 攴 e 手 se trocam: este caractere pode ser visto como variante de 損. 王家臺, Mawangdui e o texto recebido têm 損.
 * Os outros textos: veja o [[Hex41]], onde os nomes estão lado a lado.
 
 ### Formas antigas

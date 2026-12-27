@@ -22,7 +22,7 @@ The name of [[Hex41]] (損) in the [[Tsinghua Biegua]] (the 《別卦》 of the 
 
 * **Composition:** ⿰鼎攵: 鼎 (the three-legged cauldron) beside 攵 (攴, the hand with a stick).
     * In Unicode it is 𰕗 (U+30557); none of the fonts we use draws it.
-* In the editors' note 7 ([[Tsinghua IV]], PDF pp.142-146): it is 从攴、鼎聲; 鼎 is the 員 (which in the old characters is written with the cauldron). The Mawangdui [[Laozi]] A uses 員 for 損. In the old characters, 攴 and 手 are interchanged: this character can be seen as a variant of 損. 王家臺, Mawangdui and the received text have 損.
+* In the editors' note 7 ([[Tsinghua IV]], PDF pp.142-146): it is 从攴、鼎聲; 鼎 is the 員 (which in the old characters is written with the cauldron). The Mawangdui [[Laozi]] A uses 員 with 攵 for 損. In the old characters, 攴 and 手 are interchanged: this character can be seen as a variant of 損. 王家臺, Mawangdui and the received text have 損.
 * The other texts: see [[Hex41]], where the names are side by side.
 
 ### Old forms
