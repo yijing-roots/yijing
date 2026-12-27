@@ -1,7 +1,7 @@
 ---
 title:
-  pt-br: A Muda Velada (pequena entrega)
-  en: The Veiled Seedling (a small offering)
+  pt-br: Hex09 - A Muda Velada (pequena entrega)
+  en: Hex09 - The Veiled Seedling (a small surrender)
 seq:
   kingwen: 9
   utf: ䷈
@@ -25,7 +25,7 @@ name:
   source_tips:
     sg:
       pt-br: "O nosso texto sugerido segue a seda de Mawangdui: 少, pouco, e 蓺, uma pessoa ajoelhada pondo uma muda na terra. A tira de Tsinghua escreve o nome sobre 亯, o templo de oferendas: daí a pequena entrega. Ver [[Hex09+]]."
-      en: "Our suggested text follows the Mawangdui silk: 少, a little, and 蓺, a kneeling person setting a seedling in the earth. The Tsinghua slip writes the name over 亯, the offering temple: hence the small offering. See [[Hex09+]]."
+      en: "Our suggested text follows the Mawangdui silk: 少, a little, and 蓺, a kneeling person setting a seedling in the earth. The Tsinghua slip writes the name over 亯, the offering temple: hence the small surrender (the Portuguese name says entrega, which is both to offer and to surrender). See [[Hex09+]]."
     hh:
       pt-br: "Glosa da tira: 小畜者，小□也, \"小畜 é pequeno □\" (um caractere ilegível)."
       en: "The slip's gloss: 小畜者，小□也, \"小畜 is small □\" (one character illegible)."
@@ -40,7 +40,7 @@ name:
       - phrases:
           - o: |
               少[[蓺-mw]]
-            t: The Veiled Seedling (a small offering)
+            t: The Veiled Seedling (a small surrender)
 
 zhouyi: # judgement
   sources:

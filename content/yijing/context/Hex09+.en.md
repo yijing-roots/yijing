@@ -1,5 +1,5 @@
 ---
-title: Hex09 - context
+title: Hex09 - The Veiled Seedling - context
 ---
 ## The words in their time
 * **雲 … 雨** (see 雨)
