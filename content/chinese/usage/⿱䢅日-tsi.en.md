@@ -1,7 +1,7 @@
 ---
 title: "⿱䢅日 for 震 (Tsinghua Shifa)"
 ---
-One of the two forms of the name of the trigram 震 ([[Hex51]]) in the [[Tsinghua Shifa]] (the 《筮法》 of the Tsinghua strips, c. 300 BCE): in section 24 ("卦位圖、人身圖", the trigrams around a square and on the body), on strips 45 and 48. The other form, in section 21, is [[⿱來土-tsi]].
+One of the two forms of the name of the trigram 震 ([[Hex51]]) in the [[Tsinghua Shifa]] (the 《筮法》 of the Tsinghua strips, c. 300 BCE): in section 24 ("卦位圖、人身圖", the trigrams around a square and on the body), on strips 45 and 48; it is also on strips 49 (twice) and 52. The other form, in section 21, is [[⿱來土-tsi]].
 
 ![Manuscript](/chinese/pict/⿱䢅日-tsi-original.png)
 

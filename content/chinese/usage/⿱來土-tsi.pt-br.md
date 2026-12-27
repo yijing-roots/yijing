@@ -1,7 +1,7 @@
 ---
 title: ⿱來土 por 震 (manuscrito de Tsinghua)
 ---
-Uma das duas formas do nome do trigrama 震 ([[Hex51]]) no [[Tsinghua Shifa]] (o 《筮法》 das tiras de Tsinghua, c. 300 AEC): na seção 21 ("四季吉凶", as quatro estações), quatro vezes, nas tiras 37 e 38. A outra forma, na seção 24, é [[⿱䢅日-tsi]].
+Uma das duas formas do nome do trigrama 震 ([[Hex51]]) no [[Tsinghua Shifa]] (o 《筮法》 das tiras de Tsinghua, c. 300 AEC): na seção 21 ("四季吉凶", as quatro estações), três vezes, nas tiras 37 (duas) e 38; a quarta, no outono, falta na tira, e os editores a restauram entre colchetes. A outra forma, na seção 24, é [[⿱䢅日-tsi]].
 
 ![Manuscrito](/chinese/pict/⿱來土-tsi-original.png)
 
