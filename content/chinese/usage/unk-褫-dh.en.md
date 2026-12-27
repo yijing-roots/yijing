@@ -3,6 +3,12 @@ title: undecided character for 褫 (Dunhuang manuscript)
 ---
 In [[Hex06L6]] (終朝三褫之), where the received text has 褫 ("to take off, to strip"), the Dunhuang manuscript P.2616 writes another character: at the right is 希; the left part we could not decide. The photos are on [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b8302122c) (Bibliothèque nationale de France); see [[Dunhuang]].
 
+![Manuscript](/chinese/pict/unk-褫-dh-original.png)
+
+::: figcaption
+P.2616, [[Hex06L6]], between 三 and 之. Source: gallica.bnf.fr / BnF
+:::
+
 ## Facts
 * **Composition:** ⿰？希
     * 希 (at the right, clear): 㐅 (the crossed threads) over 布 (the cloth). It is not 虒, the horned tiger of 褫.
