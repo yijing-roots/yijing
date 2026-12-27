@@ -16,7 +16,7 @@ In [[Hex62L6]] (是謂災眚), where the received text has 災 ("misfortune, cal
 
 * In the note ([[Shangbo III]], PDF p.216): it is the old form of 災; the [[Shuowen Jiezi]] (火部) says that the old form (古文) of 烖 (= 災) "has 才".
 * 才 gives the sound (cái / zāi).
-* [[Unearthing the Changes]] writes this character and the next with characters of its own, from the Unicode private use area: U+EA81 ([[]], the same form) and U+EA6F ([[]], see [[⿱青示-sh]]).
+* [[Unearthing the Changes]] writes this character and the next with characters of its own, from the Unicode private use area: U+EA81 ([[]], the same form) and U+EA6F ([[]], see [[⿱眚示-sh]]).
 * **Composition:** ⿱才火
     * 才: a sprout breaking through the ground (or a stake): gives the sound.
     * 火: fire, the flames.

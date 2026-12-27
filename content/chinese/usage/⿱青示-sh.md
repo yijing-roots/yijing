@@ -1,6 +1,6 @@
 ---
 title:
-  en: ⿱青示 for 眚 (shanghai manuscript)
-pinyin: shěng
-inline_img: "/chinese/pict/⿱青示-sh-wbg.svg"
+  en: "⿱青示 for 眚 (shanghai manuscript)"
+  pt-br: "⿱青示 por 眚 (manuscrito de Xangai)"
+redirect: "⿱眚示-sh"
 ---
