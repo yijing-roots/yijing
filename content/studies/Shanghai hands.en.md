@@ -29,9 +29,17 @@ The Shanghai Zhouyi (Chu bamboo strips, c. 300 BCE; [[Shangbo III]]) was written
 * We sorted the strips by three numbers, which appear on almost all of them: 六, with straight legs in A (59 times) and curved ones in B (19 of 19); 九, usually with two parallel strokes at the head in A, and a single one in B; 五, with a small closed loop in A, and a large open X in B.
 * Then we checked with a sign we had not used: a short extra stroke on top.
     * 不 has it in 7 of its 8 places in hand B (the eighth, in [[Hex06L4]], is too worn) and in none of the 32 in hand A.
-    * 丌 has it in 4 of 12 in B, and in none of 41 in A.
+    * 丌 has it in 5 of 12 in B ([[Hex25]], [[Hex31L1]], [[Hex31L2]], the first of [[Hex31L3]] and [[Hex40L4]]), and in none of 41 in A.
+    * The stroke does not follow the meaning: 欽丌 with the same next word ([[unk-拇-sh]]) has the stroke in [[Hex31L1]] and not in [[Hex31L5]]; in [[Hex31L3]] the first 丌 has it and the second does not.
     * So do one 天, one 可, one 言 and two 而 of hand B; none of hand A.
 * Shaughnessy points to the same differences in 丌, 六, 不 and 九, and to one more, in 利 (written 𥝢).
+
+### Where the hand changes
+The hand never changes inside a strip: none has both kinds of 六. It changes from one strip to the next, and the sentence goes on:
+
+* From strip 4 to 5, in the middle of [[Hex06L2]]; from 5 to 6, in the middle of [[Hex06L6]].
+* From strip 7 to 8, in the middle of the line label: 六 is by hand A, and 五畋又… ([[Hex07L5]]) by hand B.
+* From strip 48 to 49, in the middle of [[Hex52L3]].
 
 ### What stays uncertain
 * Strip 19 ([[Hex24]], seven characters) has signs of both. Shaughnessy puts it in hand A.

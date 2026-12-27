@@ -29,9 +29,17 @@ O Zhouyi de Xangai (tiras de bambu de Chu, c. 300 AEC; [[Shangbo III]]) foi escr
 * Separamos as tiras por três números, que aparecem em quase todas: 六, com as pernas retas em A (59 vezes) e curvas em B (19 de 19); 九, em geral com dois traços paralelos na cabeça em A, e um só em B; 五, com uma pequena volta fechada em A, e um X grande e aberto em B.
 * Depois conferimos com um sinal que não tínhamos usado: um traço curto a mais, em cima.
     * 不 o tem em 7 das 8 vezes na mão B (a oitava, no [[Hex06L4]], está gasta demais) e em nenhuma das 32 na mão A.
-    * 丌 o tem em 4 de 12 em B, e em nenhuma de 41 em A.
+    * 丌 o tem em 5 de 12 em B ([[Hex25]], [[Hex31L1]], [[Hex31L2]], o primeiro do [[Hex31L3]] e [[Hex40L4]]), e em nenhuma de 41 em A.
+    * O traço não segue o sentido: 欽丌 e a mesma palavra seguinte ([[unk-拇-sh]]) têm o traço no [[Hex31L1]] e não o têm no [[Hex31L5]]; no [[Hex31L3]], o primeiro 丌 tem, e o segundo não.
     * Também um 天, um 可, um 言 e dois 而 da mão B; nenhum da mão A.
 * Shaughnessy aponta as mesmas diferenças em 丌, 六, 不 e 九, e mais uma, em 利 (escrito 𥝢).
+
+### Onde a mão muda
+A mão nunca muda dentro de uma tira: nenhuma tem os dois tipos de 六. Muda de uma tira para a seguinte, e a frase continua:
+
+* Da tira 4 para a 5, no meio do [[Hex06L2]]; da 5 para a 6, no meio do [[Hex06L6]].
+* Da tira 7 para a 8, no meio do nome da linha: 六 é da mão A, e 五畋又… ([[Hex07L5]]) da mão B.
+* Da tira 48 para a 49, no meio do [[Hex52L3]].
 
 ### O que fica incerto
 * A tira 19 ([[Hex24]], sete caracteres) tem sinais dos dois lados. Shaughnessy a põe na mão A.
