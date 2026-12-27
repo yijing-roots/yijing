@@ -21,5 +21,20 @@ Em dois lugares, a segunda mão do Manuscrito de Xangai ([[Shanghai hands]]) esc
 * **Os dois lugares dizem 不𥝢 ("não favorável")**: 不𥝢為寇 no [[Hex04L6]] e 不𥝢又卣往 no [[Hex25]]. São os únicos 不𥝢 desta mão. Os outros 不 dela não têm o traço na haste.
 * A primeira mão escreve 不𥝢 oito vezes, sempre sem nenhum dos dois traços.
 
+### Noutros textos do mesmo livro
+![不](/chinese/pict/不-hengxian-10-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.119 do PDF, 亙先, tira 10]
+:::
+
+![不](/chinese/pict/不-zhonggong-23-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.100 do PDF, 中弓, tira 23]
+:::
+
+* No 亙先, os 15 不 têm os dois traços, o de cima e um traço ou nó na haste, em frases de todo tipo. No 中弓, a haste também engrossa num nó, e não há traço em cima.
+
 ## Interpretações
-* *(Interpretação nossa)* O traço de cima é hábito desta mão. O da haste acompanha "não favorável" nas duas vezes, mas duas vezes é pouco: pode ser acaso. Fica como curiosidade.
+* *(Interpretação nossa)* O traço de cima é hábito desta mão. O da haste acompanha "não favorável" nas duas vezes, mas é mais provável que seja acaso: outros textos o usam em qualquer "não".

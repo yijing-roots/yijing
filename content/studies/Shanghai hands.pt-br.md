@@ -35,6 +35,7 @@ O Zhouyi de Xangai (tiras de bambu de Chu, c. 300 AEC; [[Shangbo III]]) foi escr
     * O mesmo traço está dentro de outros caracteres: no 言 de 訟 ([[Hex06L4]], [[Hex06L5]]; não no nome nem no [[Hex06L2]], da mão A), em 僮 (3 de 3 em B; 0 de 2 em A), em [[⿺辶复-sh]] e 复 ([[Hex25]], [[Hex26L2]], [[Hex40]]; 0 de 3 em A), em [[⿰力可-sh]] ([[Hex26L6]]) e em [[𠈇-sh]] ([[Hex40]]). Ao todo, 27 vezes certas em 38 na mão B, e nenhuma em 96 na mão A.
     * Os caracteres que têm o traço sempre, nas duas mãos: 元 e 帀 (e o 示 de 祀, 祭 e 宗, só na mão A).
     * Duas vezes, em 不𥝢 ("não favorável"), a mão B põe ainda um traço na haste: [[不-bars-sh]].
+    * Outro texto do mesmo livro, o 亙先, tem o traço de cima sempre, nas mesmas palavras (不, 天, 而, 可, 言, 亓). Dois outros, 中弓 e 彭祖, não o têm nelas. É um modo de escrever que alguns escribas tinham. Não dá para dizer que a mão do 亙先 seja a mão B: a haste do 不 e o 又 são desenhados de outro modo.
     * Na transcrição, a forma com o traço aparece como está na tira: [[⿱一不-sh]], [[⿱一而-sh]], [[⿱一天-sh]], [[⿱一可-sh]] e 亓. O 言 fica como 言, que na fonte do site já tem o traço; na tira, só o do [[Hex52L5]] o tem.
     * Na seda de Mawangdui o traço não vai e vem: 不, 而 e 可 nunca o têm; 亓 e 言, sempre. O 元 tem os dois traços de cima em todos os lugares que se leem, nas duas mãos de Xangai e na seda.
 * Shaughnessy aponta as mesmas diferenças em 丌, 六, 不 e 九, e mais uma, em 利 (escrito 𥝢).
