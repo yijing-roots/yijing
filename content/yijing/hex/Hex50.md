@@ -12,7 +12,7 @@ name:
   sources:
     re: 鼎
     tsi: 鼑
-    mw: 鼎
+    mw: 〔鼎〕
     fu: 鼎
     wj: 鼒
     ma: 鼎

@@ -39,6 +39,25 @@ O Zhouyi de Xangai (tiras de bambu de Chu, c. 300 AEC; [[Shangbo III]]) foi escr
     * Na seda de Mawangdui o traço não vai e vem: 不, 而 e 可 nunca o têm; 亓 e 言, sempre. O 元 tem os dois traços de cima em todos os lugares que se leem, nas duas mãos de Xangai e na seda.
 * Shaughnessy aponta as mesmas diferenças em 丌, 六, 不 e 九, e mais uma, em 利 (escrito 𥝢).
 
+### O traço de cima, em imagens
+| | Mão B, com o traço | Mão A, sem ele |
+|---|---|---|
+| 不 "não" | ![不, Hex27L5](/sources/shanghai/hands/不-Hex27L5-top-sh-original.png) [[Hex27L5]] | ![不, Hex48](/sources/shanghai/hands/不-Hex48-top-sh-original.png) [[Hex48]] |
+| 丌 "o seu" | ![丌, Hex31L1](/sources/shanghai/hands/丌-Hex31L1-top-sh-original.png) [[Hex31L1]] | ![丌, Hex52](/sources/shanghai/hands/丌-Hex52-top-sh-original.png) [[Hex52]] |
+| 而 "e" | ![而, Hex25L2](/sources/shanghai/hands/而-Hex25L2-top-sh-original.png) [[Hex25L2]] | ![而, Hex53L3](/sources/shanghai/hands/而-Hex53L3-top-sh-original.png) [[Hex53L3]] |
+| 天 "céu" | ![天, Hex26L6](/sources/shanghai/hands/天-Hex26L6-top-sh-original.png) [[Hex26L6]] | ![天, Hex44L5](/sources/shanghai/hands/天-Hex44L5-top-sh-original.png) [[Hex44L5]] |
+| 可 "pode" | ![可, Hex25L4](/sources/shanghai/hands/可-Hex25L4-top-sh-original.png) [[Hex25L4]] | ![可, Hex48L3](/sources/shanghai/hands/可-Hex48L3-top-sh-original.png) [[Hex48L3]] |
+| 言 "palavra" | ![言, Hex52L5](/sources/shanghai/hands/言-Hex52L5-top-sh-original.png) [[Hex52L5]] | ![言, Hex49L3](/sources/shanghai/hands/言-Hex49L3-top-sh-original.png) [[Hex49L3]] |
+| 訟 "disputa" | ![訟, Hex06L5](/sources/shanghai/hands/訟-Hex06L5-top-sh-original.png) [[Hex06L5]] | ![訟, Hex06L2](/sources/shanghai/hands/訟-Hex06L2-top-sh-original.png) [[Hex06L2]] |
+| 僮 "menino, servo" | ![僮, Hex26L4](/sources/shanghai/hands/僮-Hex26L4-top-sh-original.png) [[Hex26L4]] | ![僮, Hex56L2](/sources/shanghai/hands/僮-Hex56L2-top-sh-original.png) [[Hex56L2]] |
+| [[⿺辶复-sh]] "voltar" | ![⿺辶复, Hex40](/sources/shanghai/hands/⿺辶复-Hex40-top-sh-original.png) [[Hex40]] | ![⿺辶复, Hex53L3](/sources/shanghai/hands/⿺辶复-Hex53L3-top-sh-original.png) [[Hex53L3]] |
+| [[⿰力可-sh]] "o quê, carregar" | ![⿰力可, Hex26L6](/sources/shanghai/hands/⿰力可-Hex26L6-top-sh-original.png) [[Hex26L6]] | — |
+| [[𠈇-sh]] "cedo" | ![𠈇, Hex40](/sources/shanghai/hands/𠈇-Hex40-top-sh-original.png) [[Hex40]] | — |
+
+::: figcaption
+[[Shangbo III]]: recortes das fotos ampliadas (a tira N está na p.16+N do PDF)
+:::
+
 ### Onde a mão muda
 A mão nunca muda dentro de uma tira: nenhuma tem os dois tipos de 六. Muda de uma tira para a seguinte, e a frase continua:
 

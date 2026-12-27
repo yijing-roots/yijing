@@ -12,7 +12,7 @@ name:
     re: 賁
     tsi: |
       [[⿱丰緐-tsi]]
-    mw: 蘩
+    mw: 〔蘩〕
     fu: 賁
     ma: "岑[[𩃟-ma]]"
     sh: …

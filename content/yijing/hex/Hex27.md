@@ -13,7 +13,7 @@ name:
     re: 頤
     tsi: |
       [[⿰⿱𠚕巳頁-tsi]]
-    mw: 頤
+    mw: 〔頤〕
     fu: 頤
     wj: 亦
     ma: 頤

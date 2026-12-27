@@ -13,7 +13,7 @@ name:
     re: 泰
     tsi: |
       [[unk-泰-tsi]]
-    mw: 泰
+    mw: □
     wj: 柰
     ma: 泰
     sh: …

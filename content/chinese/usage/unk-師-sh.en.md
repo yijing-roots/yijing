@@ -21,8 +21,10 @@ The name of [[Hex07]] is 師 in the received text. In the Shanghai manuscript, t
 * The name and lines 1 to 4 are on the same strip and by the same hand ([[Shanghai hands]]).
 * The hand copy by 季旭昇 ([[Shangbo Duben III]]) gives the name the stem and the tail.
 * The other manuscripts have 帀 or 師 in the name.
+* The 21 帀 of the Tsinghua slips that we saw all have the top stroke, and all have the stem ([[帀#In the Tsinghua slips|photos]]). The top stroke of the name is therefore common in 帀; what is missing here is the stem.
 
 ## Interpretations
+* *(our interpretation)* Many of these 帀 have two parallel strokes at the right, like the name. Without the stem they would look much like it: this strengthens the reading 帀.
 * **帀, "the army, the multitude"** (the editors). *(our interpretation)* For it: the three strokes on the left and the first on the right are as in the lines, and the other manuscripts give the same word; the tail would be straight. It is the most likely.
 * The 帀 of the Chu silk manuscript has the same parts above (a short stroke, a long one, two arms), and the stem besides. The name may be that form, with the stem left out *(our interpretation)*.
 * *(our interpretation)* **A word made with 大**, the person seen from the front, and something over the head: 天 ("heaven") or another. Against it: the top stroke of 天, in this manuscript, is almost flat and crosses the whole width ([[Hex14L6]], [[Hex44L5]]).

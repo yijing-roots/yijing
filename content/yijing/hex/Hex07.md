@@ -12,7 +12,7 @@ name:
   sources:
     re: 師
     tsi: 帀
-    mw: 師
+    mw: 〔師〕
     fu: 帀
     wj: 帀
     ma: 師

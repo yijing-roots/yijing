@@ -12,7 +12,7 @@ name:
     re: 噬嗑
     tsi: |
       [[⿱⿰𠚕欠又-tsi]]
-    mw: 筮嗑
+    mw: 〔筮〕□
     fu: 筮閘
     wj: 筮
     sh: …

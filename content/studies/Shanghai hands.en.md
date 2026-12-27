@@ -39,6 +39,25 @@ The Shanghai Zhouyi (Chu bamboo strips, c. 300 BCE; [[Shangbo III]]) was written
     * On the Mawangdui silk the stroke does not come and go: 不, 而 and 可 never have it; 亓 and 言 always do. 元 has its two top strokes in every place that can be read, in both hands of Shanghai and on the silk.
 * Shaughnessy points to the same differences in 丌, 六, 不 and 九, and to one more, in 利 (written 𥝢).
 
+### The top stroke, in pictures
+| | Hand B, with the stroke | Hand A, without it |
+|---|---|---|
+| 不 "not" | ![不, Hex27L5](/sources/shanghai/hands/不-Hex27L5-top-sh-original.png) [[Hex27L5]] | ![不, Hex48](/sources/shanghai/hands/不-Hex48-top-sh-original.png) [[Hex48]] |
+| 丌 "its" | ![丌, Hex31L1](/sources/shanghai/hands/丌-Hex31L1-top-sh-original.png) [[Hex31L1]] | ![丌, Hex52](/sources/shanghai/hands/丌-Hex52-top-sh-original.png) [[Hex52]] |
+| 而 "and" | ![而, Hex25L2](/sources/shanghai/hands/而-Hex25L2-top-sh-original.png) [[Hex25L2]] | ![而, Hex53L3](/sources/shanghai/hands/而-Hex53L3-top-sh-original.png) [[Hex53L3]] |
+| 天 "heaven" | ![天, Hex26L6](/sources/shanghai/hands/天-Hex26L6-top-sh-original.png) [[Hex26L6]] | ![天, Hex44L5](/sources/shanghai/hands/天-Hex44L5-top-sh-original.png) [[Hex44L5]] |
+| 可 "may" | ![可, Hex25L4](/sources/shanghai/hands/可-Hex25L4-top-sh-original.png) [[Hex25L4]] | ![可, Hex48L3](/sources/shanghai/hands/可-Hex48L3-top-sh-original.png) [[Hex48L3]] |
+| 言 "speech" | ![言, Hex52L5](/sources/shanghai/hands/言-Hex52L5-top-sh-original.png) [[Hex52L5]] | ![言, Hex49L3](/sources/shanghai/hands/言-Hex49L3-top-sh-original.png) [[Hex49L3]] |
+| 訟 "dispute" | ![訟, Hex06L5](/sources/shanghai/hands/訟-Hex06L5-top-sh-original.png) [[Hex06L5]] | ![訟, Hex06L2](/sources/shanghai/hands/訟-Hex06L2-top-sh-original.png) [[Hex06L2]] |
+| 僮 "boy, servant" | ![僮, Hex26L4](/sources/shanghai/hands/僮-Hex26L4-top-sh-original.png) [[Hex26L4]] | ![僮, Hex56L2](/sources/shanghai/hands/僮-Hex56L2-top-sh-original.png) [[Hex56L2]] |
+| [[⿺辶复-sh]] "to return" | ![⿺辶复, Hex40](/sources/shanghai/hands/⿺辶复-Hex40-top-sh-original.png) [[Hex40]] | ![⿺辶复, Hex53L3](/sources/shanghai/hands/⿺辶复-Hex53L3-top-sh-original.png) [[Hex53L3]] |
+| [[⿰力可-sh]] "what, to carry" | ![⿰力可, Hex26L6](/sources/shanghai/hands/⿰力可-Hex26L6-top-sh-original.png) [[Hex26L6]] | — |
+| [[𠈇-sh]] "early" | ![𠈇, Hex40](/sources/shanghai/hands/𠈇-Hex40-top-sh-original.png) [[Hex40]] | — |
+
+::: figcaption
+[[Shangbo III]]: crops from the enlarged photos (strip N is on p.16+N of the PDF)
+:::
+
 ### Where the hand changes
 The hand never changes inside a strip: none has both kinds of 六. It changes from one strip to the next, and the sentence goes on:
 
