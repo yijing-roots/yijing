@@ -42,3 +42,4 @@ According to the [[Shangbo Jishi III]], pp.97-98 of the book (PDF pp.101-102), o
 * (Editors) It is 虘/摣, "to take", or it is used for its sound for 且.
 * *(Our interpretation, to be checked)* If the lower part is the 且 of 虘 written in the Chu way (see the 上博 虘 above), the character would simply be 虘, and the 且 of Mawangdui would be the same word without the 虍.
 * *(Our interpretation, to be checked)* Read as "to take", [[Hex40L3]] would be: "carrying on the back, he takes and rides the cart": the person who grabs what is not theirs and shows off, and so attracts robbers. The tiger (虍) in the drawing reinforces the idea of grabbing with the claws.
+    * Against this: on the Tsinghua slips a character of the same family (虍, 且 and the hand) stands in three clear sentences, and in all of them it is only "and besides" ([[且]]). The weight goes to "carries on the back and also rides" (our comparison).
