@@ -5,7 +5,7 @@ Os manuscritos de Dunhuang: rolos de papel encontrados em 1900 numa gruta selada
 
 ## Como transcrevemos
 * A fonte `dh` traz só o texto do Zhouyi (o julgamento e as linhas), sem o 彖, o 象 e as notas de 王弼, lido por nós nas fotos. Cada linha vem de um só manuscrito; a lista abaixo diz qual.
-* As formas de caligrafia comuns da época foram escritas na forma padrão (乗 → 乘, 淂 → 得, 𦤺 → 致, 剥 → 剝, 来 → 來, 兊 → 兌, 户 → 戶, as formas Tang do 寇, do 吝, do 射, do 爾, do 寧…). Mantivemos o que é outro caractere ou outra grafia registrada nos dicionários: 無, 巳, 祇, 栂, 剋, 珪, 恒, 灾, 梯, 辯, 犇, 几, 羣, 隣, 腞, 他, 哥, 蜜, 泏, 楊, 趑趄, 暮…
+* As formas de caligrafia comuns da época foram escritas na forma padrão (乗 → 乘, 淂 → 得, 𦤺 → 致, 剥 → 剝, 来 → 來, 兊 → 兌, 户 → 戶, 湏 → 須, as formas Tang do 寇, do 吝, do 射, do 爾, do 寧…). Mantivemos o que é outro caractere ou outra grafia registrada nos dicionários: 無, 巳, 祇, 栂, 剋, 珪, 恒, 灾, 梯, 辯, 犇, 几, 羣, 隣, 腞, 他, 哥, 蜜, 泏, 楊, 趑趄, 暮…
 * □ marca um caractere perdido, … mais de um (ou um número desconhecido). Sem pontuação. A marca de repetição (dois traços pequenos depois do caractere) é escrita ＝, como em Mawangdui. Os pontos pretos que alguns copistas puseram depois de certas linhas não foram transcritos.
 * O desenho do hexagrama (䷅…) é escrito no começo do julgamento só quando o manuscrito o desenha.
 * Imagens: Pelliot chinois, Bibliothèque nationale de France (fonte: gallica.bnf.fr / BnF), em domínio público para uso não comercial.
@@ -13,7 +13,7 @@ Os manuscritos de Dunhuang: rolos de papel encontrados em 1900 numa gruta selada
 ## Pelliot chinois 2616 (P.2616)
 * Rolo de papel ([Gallica](https://gallica.bnf.fr/ark:/12148/btv1b8302122c)): o 周易 com o comentário de 王弼, depois exercícios de escrita e outro texto. Sem data no rolo; Tang.
 * Cobre do fim do [[Hex05]] ([[Hex05L6]]) ao fim do [[Hex10]]. Letra cursiva, apagada e manchada em vários lugares: o [[Hex09L2]] e partes de [[Hex07L5]], [[Hex08L1]], [[Hex08L3]], [[Hex08L5]], [[Hex09]], [[Hex09L3]], [[Hex09L5]] não se leem.
-* Diferenças notáveis do texto recebido: 王三錫命也 ([[Hex07L2]]; o [[Wang Huaping 2020]] registra), 出无咎也 ([[Hex09L4]]), 坦＝ ([[Hex10L2]]).
+* Diferenças notáveis do texto recebido: 王三錫命也 ([[Hex07L2]]; o [[Wang Huaping 2020]] registra), 出无咎也 ([[Hex09L4]]), 坦＝ ([[Hex10L2]]), e um caractere com 希 no lugar de 褫 ([[Hex06L6]], [[unk-褫-dh]]).
 
 ## Pelliot chinois 2530 (P.2530)
 * Rolo de papel ([Gallica](https://gallica.bnf.fr/ark:/12148/btv1b83020451)): o 周易 de 王弼, rolo 3, sem o começo. Termina com o título 周易卷第三 e a data 顯慶五年五月十四日 (14º dia do 5º mês de 660 EC): o mais antigo dos nossos manuscritos de Dunhuang com data.
@@ -26,14 +26,14 @@ Os manuscritos de Dunhuang: rolos de papel encontrados em 1900 numa gruta selada
 * Cobre do [[Hex37L4]] ao [[Hex38L3]], com perdas no pé das colunas ([[Hex37L4]] a [[Hex37L6]]) e num buraco ([[Hex38L3]]).
 
 ## Pelliot chinois 2532 (P.2532)
-* Na Biblioteca Nacional da França; fotos do [IDP](https://idp.bl.uk/collection/E08626EE16FB244FB7D8F9367D288FC9/) e, em alta definição (2019), na [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b52512025d). A leitura foi conferida nas fotos de alta definição (2026-12-10): nenhuma correção.
+* Na Biblioteca Nacional da França; fotos do [IDP](https://idp.bl.uk/collection/E08626EE16FB244FB7D8F9367D288FC9/) e, em alta definição (2019), na [Gallica](https://gallica.bnf.fr/ark:/12148/btv1b52512025d). A leitura foi conferida nas fotos de alta definição (2026-12-10): nenhuma correção. Em 2026-12-26, olhando caractere por caractere, corrigimos uma: 彼 por 攸 no [[Hex41L6]] ([[彼-dh]]).
 * Cópia Tang do 周易注 de 王弼: o texto, o 彖 e o 象, com as notas de 王弼 em letra pequena; termina com o título 周易第四. Cobre do 彖 do [[Hex40]] até o fim do [[Hex42]]: as linhas do Hex40 e todo o Hex41 e o Hex42.
 * Nossa fonte `dh`: só o texto do Zhouyi, lido por nós nas fotos (2026-12-09). Cada hexagrama começa com o seu desenho, com os trigramas escritos ao lado em letra pequena (兌下艮上, 震下巽上).
 * Como escrevemos: as formas de caligrafia comuns da época foram escritas na forma padrão (乗 → 乘, 淂 → 得, 𦤺 → 致, as formas do 寇 e do 吝 no Hex40L3, que o [[Wang Huaping 2020]] chama de formas vulgares, 俗體). Mantivemos o que é outro caractere: 無 (sempre, onde o texto recebido tem 无), 栂 por 拇 (Hex40L4, com 木 em vez de 扌, como Mawangdui), 巳 em 巳事 (Hex41L1), 剋 por 克 (Hex41L5; no Hex42L2 é 克), 珪 por 圭 (Hex42L3), 恒 por 恆 (Hex42L6), e a falta de 為 em 利用依遷國 (Hex42L4). O [[Wang Huaping 2020]] registra 栂, 剋, 珪 e a falta de 為.
 
 ## Pelliot chinois 3640 (P.3640)
 * Uma folha de 27 × 32,2 cm ([Gallica](https://gallica.bnf.fr/ark:/12148/btv1b8300754s)), datada pela BnF de 801-1000: o fim do rolo 4 (só o 象 do [[Hex42L6]] e o título 周易下經卷第四), o título 周易卷第五 e o [[Hex43]] até o [[Hex43L4]].
-* Diferenças notáveis: 楊 por 揚 ([[Hex43]]), 暮 por 莫 ([[Hex43L2]]), 有凶也 ([[Hex43L3]]), 趑趄 por 次且 ([[Hex43L4]]).
+* Diferenças notáveis: 楊 por 揚 ([[Hex43]]), 暮 por 莫 ([[Hex43L2]]), 有凶也 ([[Hex43L3]]), 趑趄 por 次且 e 無 por 无 ([[Hex43L4]]).
 
 ## Pelliot chinois 2619 e 3872 B (P.2619, P.3872 B)
 * Rolo de papel ([Gallica](https://gallica.bnf.fr/ark:/12148/btv1b8307410r)), que a BnF guarda com o pedaço 3872 B: o 周易 de 王弼, depois outro texto (um 書儀, modelos de cartas). Letra regular e clara.
