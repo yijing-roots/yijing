@@ -32,6 +32,12 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * O [[Shuowen Jiezi]] explica 六 pelo Yijing: "《易》之數，陰變於六，正於八" ("o número do Yi: o yin muda no seis e se firma no oito"); o [[CUHK Lexis]] diz que isso não é o sentido original.
     * Nos bronzes, "西六𠂤" são os "seis exércitos do oeste" de Zhou.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𦬩 está fora do Big5 e não se pode buscar como tal. Buscamos [[陸]], a palavra do texto recebido: 17 registros, e vimos todos.
+    * Nos Shang e no início dos Zhou do Oeste, o emblema de clã 陸冊 (集成 5050-5052, 5081, 8874); nomes de mulher, 陸婦 (集成 3621, início) e 陸姞 (集成 3619, Zhou do Oeste).
+    * Mais tarde, um antepassado dos senhores de 邾 (集成 102, meio das Primaveras e Outonos) e o lugar 平陸, em armas dos Reinos Combatentes (集成 10925, 10926, 11056).
+    * Nenhum "terra firme", nenhuma planta ou cogumelo.
+
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.110 do livro (p.114 do PDF): os editores: o mesmo que 𡴆, "o cogumelo da terra" (菌𡴆), que como o 莧 (o amaranto) é uma planta macia; Mawangdui tem uma forma com 勒. 丁四新 (2011-04): 中行 é uma frase à parte.
 

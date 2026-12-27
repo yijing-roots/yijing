@@ -28,9 +28,15 @@ Images from [[Zi Tools]] and [[Xiaoxuetang]].
 * 遷, Chu script (with 辶): ![Chu script](/chinese/pict/hist/遷-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 望1.13 (望山 strips); ![Chu script](/chinese/pict/hist/遷-xxt-ch1-wbg.png) — [[Xiaoxuetang]], 郭.五.32 (郭店, 五行).
 * The [[CUHK Lexis]] was offline (2026-12-10): its references are still missing.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𠨧 is outside Big5 and cannot be searched as such. We searched [[遷]], today's form: 2 records, and we saw both; both early Western Zhou, and both "moving people elsewhere, by the king's order":
+    * on the 大盂鼎 (集成 2837), people given to the lord 盂, "moved from their land" (遷自厥土);
+    * on the 宜侯夨簋 (集成 4320), the king orders 夨 "to move to be lord at 宜" (the database reads as 遷 a character it shows in parentheses).
+
 ### In the literature
 * [[Fuyang]], note ⑥ (PDF p.96): 𠨧 (and 䙴) is today written 遷. The [[Shuowen Jiezi]]: 䙴，升高也 ("to rise"). In the divinations, 遷 has three meanings: to be promoted (處官者遷), to move house (家必遷) and to be banished (有罪而遷徙, as here).
 
 ## Interpretations
 * ([[Fuyang]]) 遷徙: the guilty one is banished to another place.
 * *(Our interpretation)* The hands lifting someone who is kneeling: being taken from one's place, upwards or far away.
+* *(our interpretation)* On the early Western Zhou bronzes, 遷 is already moving people elsewhere by an order from above: this fits Fuyang's 遷徙, the guilty one "moved elsewhere", better than "to rise".

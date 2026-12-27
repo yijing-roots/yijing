@@ -35,6 +35,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Para 李孝定, do ponto de vista de quem defende a cidade, os pés que andam em volta do muro são a guarda: 韋 é também a forma original de 衛 ("guardar"); do ponto de vista de quem ataca, é 圍.
     * Depois, 韋 foi emprestado para "couro curtido", e o "cercar" passou a ser escrito 圍.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𭞈 está fora do Big5 e não se pode buscar como tal. A busca de 威, a palavra do texto recebido, dá 71 registros (os exemplos estão na página [[委]]): nos Zhou do Oeste, 威義（儀）, "o porte digno", e, escrito 畏, a majestade que faz temer (集成 2837, 2841). 委, o caractere de Mawangdui, tem só 1 registro, dos Reinos Combatentes (veja [[委]]).
+
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.44 do livro (p.48 do PDF):
 

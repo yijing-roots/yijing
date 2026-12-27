@@ -27,6 +27,9 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]] (nenhum dos dois tem 𣪠; mostramo
 * 毄, escrita de Qin (tiras de 睡虎地, c. 217 AEC): ![escrita de Qin](/chinese/pict/hist/毄-87_0_1-wbg.png) — [[Zi Tools]] 87_0_1; ![escrita de Qin](/chinese/pict/hist/毄-xxt-qi0-wbg.png) — [[Xiaoxuetang]], 睡.法132.
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𣪠 está fora do Big5 e não se pode buscar como tal. A busca de 毄, a forma que a transcrição imprime, não acha nada nos bronzes ("找不到"); a de 繫, a leitura do editor, também não. Os bronzes não dizem nada sobre esta palavra.
+
 ### Na literatura
 * [[Fuyang]], nota ④ (p.96 do PDF): 毄囚: 毄 é usado por 繫 ("amarrar"); 繫囚 é o preso que está detido.
 * O [[Shuowen Jiezi]]: 毄，相擊中也，如車相擊 ("bater um no outro, como carroças que se chocam").

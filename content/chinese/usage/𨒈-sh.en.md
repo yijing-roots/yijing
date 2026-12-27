@@ -35,6 +35,9 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
     * In the oracle bones, 遲 is 彳 (the road) with the sound of 屖; in the bronzes, 辵 with 屖 (遟). 彳 and 辵 mean "to walk". The original meaning is "to walk slowly"; hence "slow, late, to delay, to stop".
     * (Our observation) 屖 is 尸 with 辛; the Chu forms seem to keep only the 尸 and a few strokes of 辛.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𨒈 is outside Big5, which the database uses, and cannot be searched. We searched [[遲]], the word of the received text: 3 records, and we saw them all; 2 are Western Zhou, both written 屖 (or 彳屖) and read 遲 by the database, in unclear phrases: 屖（遲）文考乙公 (集成 10175, middle) and 王彳屖（遲）赤金十鈑, perhaps "the king gave ten ingots of copper" (新收 NA0076, early). The third, on a Warring States bell, writes 遲 for the name of the note 夷則 (遲（夷）則, 集成 287). No "slow".
+
 ### In the literature
 According to the [[Shangbo Jishi III]], p.48-49 of the book (PDF p.52-53): the editors read 遲 ("to delay"); 廖名春 (2000-03): 𨒈 is a variant of 遲. Fuyang has 夷.
 
@@ -42,3 +45,4 @@ According to the [[Shangbo Jishi III]], p.48-49 of the book (PDF p.52-53): the e
 * (Editors, [[Shuowen Jiezi]]) 遲, "to walk slowly".
 * ([[CUHK Lexis]]) 遲 is "to walk" (彳, 辵) with the sound of 屖; the 尸 of 𨒈 comes from 屖 (see the old forms above).
 * *(Our interpretation, to be checked)* 尸 is a body sitting or lying; with 辶, the walk of someone who drags along, almost standing still.
+* *(our interpretation)* A Warring States bell writes 遲 for 夷 (see Old uses); Fuyang writes 夷 for 遲 in [[Hex16L3]]: the two words sounded close, and Fuyang's 夷 may be the sound alone.

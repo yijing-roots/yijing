@@ -20,6 +20,8 @@ On the Wangjiatai slips, each entry begins with the hexagram figure and the name
 * The journey of 夏后啟 to heaven riding a dragon is in 明夷, on the slips and in the quotations ([[Hex36+]]).
 * The same text of 比 is on two slips (216 and 563), from the two copies ([[Hex08+]]).
 
+The names of the 64 hexagrams in the Guicang and in the Zhouyi, side by side, and the order of 李過's list: [[Guicang and Zhouyi]].
+
 ## Our data
 The table `research/guicang/guicang.tsv` (in the project's repository) has, for each hexagram, the names, the Wangjiatai text (slip, page of [[Unearthing the Changes]]), the quotations with their source, and the doubts, among them the differences between Shaughnessy's transcription and that of [[Wikisource]]. The quotations were not checked in the original books (the [[Taiping Yulan]] etc.): they come from the notes of Shaughnessy and of 馬國翰 / 嚴可均.
 

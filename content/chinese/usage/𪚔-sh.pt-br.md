@@ -24,6 +24,8 @@ No julgamento do [[Hex48]] (汔至亦未繘井), onde o texto recebido tem 繘 (
 * O Manuscrito de Mawangdui tem 汲.
 * 𪚔 existe no Unicode, mas nenhuma das fontes que usamos o desenha.
 
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𪚔 está fora do conjunto de caracteres do banco, e não se pode buscar. 繘 não está nos resultados que temos. 汲, "tirar água" (a palavra de Mawangdui aqui), está num jarro do início das Primaveras e Outonos: o senhor de 紀 o fez 吏（使）小臣以汲, "para que o servo tire água com ele" (集成 9632). [[龍]], nos Zhou do Oeste, é sobretudo 龍（寵）, "o favor" (集成 103, fim), e nomes; nenhum 龍 junto de 大 ou 犬.
+
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 

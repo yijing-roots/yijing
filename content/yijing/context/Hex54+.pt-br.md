@@ -5,6 +5,11 @@ title: Hex54 - contexto
 * **妹**
     * 大邦有子，俔天之妹。文定厥祥，親迎于渭 ([[Shijing]], 大雅 大明): o casamento do rei 文: "o grande país tinha uma filha, como a irmã mais nova do céu; os presentes fixaram o bom agouro, e ele foi buscá-la no rio 渭".
 
+* **歸**: nos bronzes de Zhou do Oeste, 歸 é "voltar" (da campanha, de junto do rei) ou 饋, "levar comida de presente"; o casamento só aparece nos textos das Primaveras e Outonos (ver a página 歸). O [[Shuowen Jiezi]] glosa 歸，女嫁也, "歸 é a mulher que se casa": a vassoura (帚) vem de 婦, a esposa, e o 𠂤 dá o som (o 𠂤 está em todo 歸, não só no de Tsinghua).
+* **妹 ao lado de 未 / 昧** (três testemunhas): nos bronzes de Zhou do Oeste, 妹 é lido 昧 ("cedo, o escuro do amanhecer") ou 未 ("ainda não"), nunca "a irmã mais nova"; nos 80 vasos de dote de Zhou do Oeste, a noiva nunca é chamada 妹 (é chamada pela ordem de nascimento e pelo clã, 孟姜), e alguns senhores fazem o dote de mulheres do seu clã que casam com o rei (ver a página 妹). A estela de Xiping escreve o nome …昧. A tira de Haihun chama o hexagrama 未酉, com a glosa 行未□也, "ir, ainda não □" (Li Ling: 未遒, "ainda não chegou ao fim"); 酉 é o desenho do jarro de vinho.
+* **娣 sem a mulher em Mawangdui**: onde o texto recebido tem 娣, "a irmã mais nova que acompanhava a noiva", a seda escreve 弟 ([[Hex54L1]]) e 苐 ([[Hex54L3]], [[Hex54L5]]), "o mais novo". O 女 fica na [[Hex54L6]] (女承筐).
+* **O tempo dentro do texto**: [[Hex54L4]], 歸妹愆期，遲歸有時, "o 歸妹 passa da data; o 歸 tardio tem o seu tempo".
+
 ## Ecos
 * [[Zuozhuan]], 僖公 15 (645 AEC): o 歸妹之睽 de 史蘇, para o casamento de 伯姬 com 秦; a fala começa com 士刲羊，亦無衁也；女承筐，亦無貺也, quase a [[Hex54L6]] (ver [[Hex38+]]).
 
@@ -25,3 +30,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 * **王弼** ([[Zhouyi Zhengyi]]): 妹者，少女之稱也。兌為少陰，震為長陽，少陰而乘長陽，說以動，嫁妹之象也。 — as mesmas palavras; o 兌 (a moça) monta sobre o 震 (o rapaz mais velho), "alegre, se move": a imagem da moça que casa.
 * **孔穎達** ([[Zhouyi Zhengyi]]): 古者諸侯一取九女，嫡夫人及左右媵皆以侄娣從 — "antigamente, um senhor feudal tomava nove mulheres de uma vez: a esposa principal e as acompanhantes (媵) de cada lado, cada uma com sobrinhas e irmãs mais novas (姪娣)".
 * **虞翻** (via [[Zhouyi Jijie]], 卷11): 歸，嫁也。兌為妹。泰三之四，坎月離日，俱歸妹象。陰陽之義配日月，則天地交而萬物通。 — o 坎 (lua) e o 離 (sol) se unem como o yin e o yang: céu e terra se encontram.
+
+A conversa de 2026-12-19 sobre o nome, palavra por palavra: [research/conversas/2026-12-19 Hex54.md](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-19%20Hex54.md).

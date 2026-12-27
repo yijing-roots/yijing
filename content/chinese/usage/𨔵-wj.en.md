@@ -27,6 +27,9 @@ Images from [[Zi Tools]] and [[Xiaoxuetang]] (neither has old forms of 𨔵; of 
 * [[Shuowen Jiezi]]: “彖，豕走也。从彑从豕省。” and “遯，逃也。从辵，从豚。” (quoted from [[Xiaoxuetang]])
 * The [[CUHK Lexis]] was down (2026-12-10): its references are still missing.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𨔵 is outside Big5, which the database uses, and cannot be searched; 遯, the word of the received text, does not appear on the bronzes.
+
 ## Interpretations
 * (Shaughnessy) "Piglet", the young pig, as in 遯.
 * *(Our interpretation)* The drawing is the pig running along the road: the piglet that flees, "to withdraw".

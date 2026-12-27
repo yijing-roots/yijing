@@ -19,6 +19,10 @@ function tipTarget(node)
   return node && node.closest ? node.closest('[data-tooltip], .has-tip') : null;
 }
 
+/* in the blank-page mode, the drawing title of a character whose title is a decided sense (see below) */
+function isBlank() { return document.documentElement.classList.contains('blank'); }
+function tipText(el) { return (isBlank() && el.dataset.drawing) || el.dataset.tooltip; }
+
 function fillTip(el)
 {
   const body = el.classList.contains('has-tip') ? el.querySelector('.tip-body') : null;
@@ -27,7 +31,7 @@ function fillTip(el)
     tip.innerHTML = body.innerHTML;
     tip.classList.add('rich');
   } else {
-    tip.textContent = el.dataset.tooltip;
+    tip.textContent = tipText(el);
     tip.classList.remove('rich');
   }
 }
@@ -149,7 +153,7 @@ function handleTooltip(ev)
       {
         captionText.innerHTML = body.innerHTML;
       } else if (tooltip && tooltip.dataset.tooltip) {
-        captionText.textContent = tooltip.dataset.tooltip;
+        captionText.textContent = tipText(tooltip);
       } else {
         captionText.textContent = ev.target.textContent;
       }
@@ -227,3 +231,36 @@ document.querySelectorAll('details[data-fold]').forEach(d => {
     try { if (d.open) localStorage.setItem(key, 'open'); else localStorage.removeItem(key); } catch (e) {}
   });
 });
+
+/* ---- the blank-page mode ----
+ * A setting (the page Configurações / Settings) that hides our translations and our interpretations of the lines,
+ * and shows the characters whose title is a sense we have decided by their drawing alone, so that the reader makes
+ * their own reading (Cauê, 2026-12-19; generator view/blank.rs). The class `blank` on <html> is set before paint by
+ * a script in the head; the css hides `.ours` and swaps `.t-ours` / `.t-drawing`; here, the titles (`title`, the
+ * page's <title>) take their `data-drawing`. Turning it on asks first; turning it off does not.
+ */
+function applyBlankTitles()
+{
+  document.querySelectorAll('[data-drawing]').forEach(el => {
+    if (el.tagName === 'TITLE') document.title = el.dataset.drawing;
+    else if (el.hasAttribute('title')) el.setAttribute('title', el.dataset.drawing);
+  });
+}
+function setBlank(on)
+{
+  try { if (on) localStorage.setItem('blank', 'on'); else localStorage.removeItem('blank'); } catch (e) {}
+  if (on) { document.documentElement.classList.add('blank'); applyBlankTitles(); }
+  else location.reload();
+}
+if (isBlank()) applyBlankTitles();
+document.querySelectorAll('[data-blank-off]').forEach(a => a.addEventListener('click', ev => { ev.preventDefault(); setBlank(false); }));
+const blankSwitch = document.getElementById('blank-mode');
+if (blankSwitch)
+{
+  blankSwitch.checked = isBlank();
+  blankSwitch.addEventListener('change', () => {
+    if (!blankSwitch.checked) { setBlank(false); return; }
+    if (window.confirm(blankSwitch.dataset.confirm)) setBlank(true);
+    else blankSwitch.checked = false;
+  });
+}

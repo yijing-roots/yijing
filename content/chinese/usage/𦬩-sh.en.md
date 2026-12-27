@@ -32,6 +32,12 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
     * The [[Shuowen Jiezi]] explains 六 through the Yijing: "《易》之數，陰變於六，正於八" ("the number of the Yi: yin changes at six and settles at eight"); the [[CUHK Lexis]] says this is not the original meaning.
     * On the bronzes, "西六𠂤" are the "six armies of the west" of Zhou.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𦬩 is outside Big5 and cannot be searched as such. We searched [[陸]], the word of the received text: 17 records, and we saw them all.
+    * In the Shang and early Western Zhou, the clan emblem 陸冊 (集成 5050-5052, 5081, 8874); women's names, 陸婦 (集成 3621, early) and 陸姞 (集成 3619, Western Zhou).
+    * Later, an ancestor of the lords of 邾 (集成 102, middle Spring and Autumn) and the place 平陸, on Warring States weapons (集成 10925, 10926, 11056).
+    * No "dry land", no plant or mushroom.
+
 ### In the literature
 According to [[Shangbo Jishi III]], p.110 of the book (PDF p.114): the editors: the same as 𡴆, "the earth mushroom" (菌𡴆), which like the 莧 (amaranth) is a soft plant; Mawangdui has a form with 勒. 丁四新 (2011-04): 中行 is a separate phrase.
 

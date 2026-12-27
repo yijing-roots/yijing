@@ -35,6 +35,9 @@ Images from [[Xiaoxuetang]] and [[Zi Tools]].
     * Qin strips (睡虎地, tomb of c. 217 BCE): ![Qin strips](/chinese/pict/hist/復-46_6_2-wbg.png) — [[Zi Tools]] 46_6_2.
     * [[Shuowen Jiezi]]: “復，往來也。从彳，复聲。”
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𰻇 is outside Big5 and cannot be searched as such. For 復 and 复 on the bronzes (to return, to give back, to take back), see [[復]].
+
 ### In the literature
 * [[Tsinghua IV]], note 22: A variant of 復 ("to return"). We have not yet read other studies on this form.
 

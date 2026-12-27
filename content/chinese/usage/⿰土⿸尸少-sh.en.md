@@ -56,6 +56,7 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
 * According to the [[CUHK Lexis]]:
     * In the oracle bones and the first bronzes, 沙 is the water with some dots (small 小): the grains of sand at the water's edge. From the end of Western Zhou, the dots become 少. One bronze (害簋) writes 厂 (the rock) with 小 in the place of the water.
     * In the bronzes, "彤沙" is the red tassel of the halberds; there was a character of its own for it, **尾 (the tail, of a yak) with 少 below**: the tassels were made of yak tail (following 郭沫若). **This character of 尾 and 少 also appears in the Chu strips, sometimes with 辵, read 沙, as in "長沙"**: this is the 包山 case cited by the editors. So the "尸" of the printed form may be this 尾.
+* In the [[Sinica Lexicon]] (only the database's transcription; we did not see the forms on the bronzes): the database writes the 沙 of 彤沙 split into 尾 + 小, 彤尾小（沙）, on a vessel of the late Western Zhou (集成 4311), and into 尾 + 小 + 土, 長尾小土（沙）, on two Warring States weapons (集成 10914-10915): the same parts as the Shanghai form (土, 尾, and 小 in the place of 少).
 
 ### In the literature
 * [[Lin Zhipeng 2007]] (林志鵬, 〈上海博物館藏楚竹書《周易》字詞札記〉, 簡帛網, 2007-10-30) (read on 2026-12-08 through a summary; check in the article before quoting word for word):

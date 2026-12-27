@@ -29,7 +29,7 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. O [[CUHK Lexis]] estava fora do ar
     * Bronze (Shang, antes de 1046 AEC): ![bronze](/chinese/pict/hist/隹-xxt-jw0-wbg.png) — [[Xiaoxuetang]], 戍B180鼎 商代晚期 集成2694.
     * Tiras de bambu de Chu (上博, c. 300 AEC): ![tiras de Chu](/chinese/pict/hist/隹-365_10_0-wbg.png) — [[Zi Tools]] 365_10_0.
     * Escrita de Chu (楚帛書, c. 300 AEC): ![escrita de Chu](/chinese/pict/hist/隹-xxt-ch0-wbg.png) — [[Xiaoxuetang]], 帛甲4.9.
-* Nos textos antigos 隹 é muito usado pela palavra 唯 / 惟 ("só; que"), sem o 口 (citado de memória, a conferir).
+* Nos textos antigos 隹 é muito usado pela palavra 唯 / 惟 ("só; que"), sem o 口. Nos bronzes, conferido: nos 100 registros de 隹 que vimos no [[Sinica Lexicon]], o banco lê todos como 唯 (veja [[隹]]); para os outros textos, citado de memória, a conferir.
 
 ### Na literatura
 * [[Li Xueqin 2006]] (p.288, lido na imagem da página): no [[Hex48L2]], onde o texto recebido tem 甕敝漏, Xangai tem 隹 e a seda 唯: 「應該都是殘字致誤，只有今本與井卦本義貼切」 — "os dois devem ser erros vindos de um caractere danificado; só o texto recebido combina com o sentido do hexagrama 井". Entre os lugares em que as duas cópias são piores que o texto recebido.
@@ -40,3 +40,4 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. O [[CUHK Lexis]] estava fora do ar
 ## Interpretações
 * Os editores leem 唯, como Mawangdui; para [[Ding Sixin 2011]], 甕.
 * (interpretação nossa) Também se pode ler o pássaro como pássaro: no poço do [[Hex48L2]] já há o peixe (鮒, ou o animal de [[⿰豕丰-sh]]); o pássaro seria mais um bicho junto da água.
+* *(interpretação nossa)* Nos bronzes vistos, 隹 é sempre 唯 e nunca o pássaro (veja [[隹]]): uma tensão com a leitura do pássaro, e um apoio à leitura 唯 dos editores.

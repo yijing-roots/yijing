@@ -40,7 +40,7 @@ Images from [[Zi Tools]]. The [[CUHK Lexis]] was offline (2026-12-10): reference
 * 命:
     * Bronze (early Western Zhou), 令 with 口: ![bronze](/chinese/pict/hist/命-109_2_0-wbg.png) — [[Zi Tools]] 109_2_0.
     * Chu bamboo strips (包山, c. 316 BCE): ![Chu strips](/chinese/pict/hist/命-107_10_0-wbg.png) — [[Zi Tools]] 107_10_0.
-* 命 is a 令 with an added 口, which appears on the Zhou bronzes; on the bronzes the two are used for the same word ("order, mandate") (林義光, in the [[Xiaoxuetang]]: "諸彝器令、命通用，蓋本同字", "on the bronzes 令 and 命 are used for each other; they must have been a single character"); that there is only 令 on the oracle bones is from memory.
+* 命 is a 令 with an added 口, which appears on the Zhou bronzes; on the bronzes the two are used for the same word ("order, mandate") (林義光, in the [[Xiaoxuetang]]: "諸彝器令、命通用，蓋本同字", "on the bronzes 令 and 命 are used for each other; they must have been a single character"; confirmed on the Western Zhou bronzes, where 令 is often read 命: see [[令]]); that there is only 令 on the oracle bones is from memory.
 
 ## Interpretations
 * (our interpretation) Without the 口, the drawing shows only the kneeling person under the 亼: the one who receives the order, without the mouth that gives it. It may be just the older form of the same word, which the Chu scribes still used alongside 命.

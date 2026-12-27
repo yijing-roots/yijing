@@ -4,6 +4,15 @@ title: Hex25 - contexto
 ## As palavras no seu tempo
 * **眚**: ver [[Hex24L6+]] (眚災, a falha sem intenção).
 
+## O nome como 毋望, no Shiji
+* O [[Shiji]] (卷78, a biografia de 春申君) usa 毋望 como "inesperado": 朱英 diz a 春申君: 世有毋望之福，又有毋望之禍。今君處毋望之世，事毋望之主，安可以無毋望之人乎？ — "no mundo há a sorte inesperada e há a desgraça inesperada; hoje o senhor vive num tempo inesperado, serve a um senhor inesperado: como não ter um homem inesperado?"
+* A mesma biografia começa, pouco antes, com o rei sem filho: 楚考烈王無子，春申君患之，求婦人宜子者進之，甚眾，卒無子 — "o rei 考烈 de Chu não tinha filho; 春申君 se afligia, buscou e apresentou muitas mulheres boas para ter filhos, e no fim ele não teve filho". É a mesma história em que aparece o 毋望. (Lembra o 孟, "o primogênito", do nome em Mawangdui e Tsinghua: um fato a guardar, não uma prova.)
+
+## O nome e os bronzes
+* Nos bronzes de Zhou do Oeste, 望/朢 escreve também "esquecer", quase sempre negado: 毋敢朢, "não ousem esquecer" (集成 4269). Assim, o 毋望 do [[Shiji]] e o 亡忘 de Xangai podem escrever a mesma palavra, "não esquecer".
+* No 毛公鼎 e em dez vasos do fim de Zhou do Oeste: 毋敢妄寧, "não ouses descuidar" (妄 lido 荒); nos sinos das Primaveras e Outonos, a mesma fórmula escreve 忘 no lugar de 妄. 妄 e 忘 escreviam a mesma palavra.
+* Os pares exatos 毋望, 亡忘 e 無望 não aparecem nos bronzes (ver as páginas 毋 e 忘).
+
 ## Nos comentários de Mawangdui
 
 Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Mawangdui Yizhuan]]) falam deste hexagrama:

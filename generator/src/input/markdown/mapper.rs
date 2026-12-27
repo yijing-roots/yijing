@@ -10,6 +10,13 @@ fn attr(s: &str) -> String
   s.replace('&', "&amp;").replace('"', "&quot;").replace('<', "&lt;").replace('>', "&gt;")
 }
 
+/** the drawing title of a page whose title is a decided sense, as an attribute ` data-drawing="…"` (empty
+ * otherwise): the script shows it instead of the title in the blank-page mode (view::blank) */
+fn drawing_attr(page: &crate::model::BasePage, lang: crate::model::Language) -> String
+{
+  page.drawing(lang).map(|d| format!(" data-drawing=\"{}\"", attr(d))).unwrap_or_default()
+}
+
 /** what an ideographic description character says about the placement of the parts */
 fn ids_description(c: char, lang: crate::model::Language) -> Option<&'static str>
 {
@@ -256,6 +263,12 @@ impl<'a> MarkdownMapper<'a>
 
     let items: Vec<(MarkdownExt, Range<usize>)> = MarkdownExtIter::new(text).collect();
     let longest = self.transformer.db.longest_word();
+    // the pinyin of the run of Chinese characters being written (one entry per character or word; None: no
+    // pinyin known), and where the run starts in `text`: at its end, `run_pinyin` writes it after the run
+    let mut pinyin_run: Vec<Option<String>> = Vec::new();
+    let mut run_start = 0;
+    // is the item at `k` a Chinese character written right after the one before it?
+    let follows = |k: usize| k < items.len() && k > 0 && matches!(items[k].0, MarkdownExt::ChineseChar(_)) && items[k].1.start == items[k - 1].1.end;
     let mut i = 0;
     while i < items.len()
     {
@@ -277,9 +290,13 @@ impl<'a> MarkdownMapper<'a>
         if let Some((n, page)) = self.transformer.db.word_at(&run).filter(|(_, p)| p.title.get(self.transformer.lang).is_some())
         {
           advance!(items[i].1.start..items[i + n - 1].1.end);
+          let pinyin = self.transformer.db.follow(page).pinyin.clone();
           let html = self.word_html(page, &run[..n]);
           self.deque.push_back(Event::InlineHtml(CowStr::Boxed(html.into_boxed_str())));
+          if pinyin_run.is_empty() { run_start = items[i].1.start; }
+          pinyin_run.push(pinyin);
           i += n;
+          if !follows(i) { self.run_pinyin(text, &pinyin_run, run_start, items[i - 1].1.end); pinyin_run.clear(); }
           continue;
         }
       }
@@ -294,6 +311,11 @@ impl<'a> MarkdownMapper<'a>
         MarkdownExt::ChineseChar(chr) =>
         {
           self.chinese_chars.insert(chr);
+          if pinyin_run.is_empty() { run_start = range.start; }
+          pinyin_run.push(match self.transformer.db.query_page(&chr.to_string()) {
+            Some(PageOrRef::Page(page)) => self.transformer.db.follow(page).pinyin.clone(),
+            _ => None,
+          });
 
           let mut tmp = [0u8; 4];
           let char_string = chr.encode_utf8(&mut tmp);
@@ -324,11 +346,11 @@ impl<'a> MarkdownMapper<'a>
               } else { match (page.is_empty, page.title.get(self.transformer.lang)) {
                   (false, Some(v)) => {
                     let location = absolute_adress_of_page(page, self.transformer.lang);
-                    (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
+                    (html! { a.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} data-drawing=[page.drawing(self.transformer.lang)] { (PreEscaped(name)) { (after) } } }).into_string()
                   }
                   (true, Some(v)) => {
                     let location = absolute_adress_of_page(page, self.transformer.lang);
-                    (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} { (PreEscaped(name)) { (after) } } }).into_string()
+                    (html! { span.zh-elt.(cls) href={(location)} lang="zh-Hant" data-tooltip={(v)} data-drawing=[page.drawing(self.transformer.lang)] { (PreEscaped(name)) { (after) } } }).into_string()
                   }
                   _ => name
                 } };
@@ -350,6 +372,7 @@ impl<'a> MarkdownMapper<'a>
               self.deque.push_back(Event::InlineHtml(CowStr::Boxed(html.into_boxed_str())))
             }
           }
+          if !follows(i) { self.run_pinyin(text, &pinyin_run, run_start, range.end); pinyin_run.clear(); }
         }
 
         MarkdownExt::NormalChar(chr) =>
@@ -403,6 +426,29 @@ impl<'a> MarkdownMapper<'a>
     advance!(last_range);
   }
 
+  /**
+   * after a run of Chinese characters in prose, how to say it: `<span class="py">jiǎ</span>`, shown "甲 (jiǎ)" by
+   * the css only where a reader of Portuguese or English needs it (the translations, the interpretation, the
+   * articles in prose) and hidden everywhere else (the Chinese texts, the character pages). Not written:
+   * - when a character of the run has no pinyin (no page, or a page without `pinyin`): half a reading would mislead;
+   * - for a quotation: a run of more than four characters, or one that touches Chinese punctuation (閫以內者，寡人制之);
+   * - inside the text of a link (the link is the word).
+   * A run already in parentheses, "(有言不信)", gets the class `py-in`: the css writes "(有言不信, yǒu yán bù xìn)",
+   * not parentheses inside parentheses. Several readings of one character are kept, joined by "/" (hēng/xiǎng).
+   */
+  fn run_pinyin(&mut self, text: &str, run: &[Option<String>], start: usize, end: usize)
+  {
+    const QUOTE_MARKS: &str = "，。、；：！？「」『』《》〈〉…—";
+    if run.is_empty() || text[start..end].chars().count() > 4 || matches!(self.pothole_close, Some(_)) { return; }
+    let Some(readings) = run.iter().map(|p| p.as_deref().map(|p| p.split('/').map(str::trim).collect::<Vec<_>>().join("/"))).collect::<Option<Vec<_>>>() else { return };
+    let before = text[..start].chars().next_back();
+    let after = text[end..].chars().next();
+    if before.is_some_and(|c| QUOTE_MARKS.contains(c)) || after.is_some_and(|c| QUOTE_MARKS.contains(c)) { return; }
+    let inside = matches!(before, Some('(' | '（')) && matches!(after, Some(')' | '）'));
+    let html = format!("<span class=\"py{}\" lang=\"zh-Latn-pinyin\">{}</span>", if inside { " py-in" } else { "" }, attr(&readings.join(" ")));
+    self.deque.push_back(Event::InlineHtml(CowStr::Boxed(html.into_boxed_str())));
+  }
+
   /** a word with a page (content/chinese/幽人.md), as one link with its title as the tooltip and the class
    * `zhw-N-M…` (the code points), so the hover marks every occurrence of the word; each character inside stays a
    * `zh-elt utfN` (not a link), so the hover of the character elsewhere marks it here too, and the structuring
@@ -427,12 +473,13 @@ impl<'a> MarkdownMapper<'a>
     }
     let cls: Vec<String> = word.iter().map(|c| (*c as u32).to_string()).collect();
     let title = attr(page.title.get(self.transformer.lang).unwrap_or(""));
+    let drawing = drawing_attr(page, self.transformer.lang);
     if page.is_empty
     {
-      format!("<span class=\"zh-word zhw-{}\" lang=\"zh-Hant\" data-tooltip=\"{}\">{}</span>", cls.join("-"), title, inner)
+      format!("<span class=\"zh-word zhw-{}\" lang=\"zh-Hant\" data-tooltip=\"{}\"{}>{}</span>", cls.join("-"), title, drawing, inner)
     } else {
-      format!("<a class=\"zh-word zhw-{}\" href=\"{}\" lang=\"zh-Hant\" data-tooltip=\"{}\">{}</a>", cls.join("-"),
-        attr(&absolute_adress_of_page(page, self.transformer.lang)), title, inner)
+      format!("<a class=\"zh-word zhw-{}\" href=\"{}\" lang=\"zh-Hant\" data-tooltip=\"{}\"{}>{}</a>", cls.join("-"),
+        attr(&absolute_adress_of_page(page, self.transformer.lang)), title, drawing, inner)
     }
   }
 
@@ -492,11 +539,11 @@ impl<'a> MarkdownMapper<'a>
             if page.is_empty
             {
               self.pothole_close = Some(if four.is_some() { "</span>" } else { "" });
-              if four.is_some() { self.deque.push_back(Event::InlineHtml(format!("<span{} data-tooltip=\"{}\">", cls, attr(&title)).into())); }
+              if four.is_some() { self.deque.push_back(Event::InlineHtml(format!("<span{} data-tooltip=\"{}\"{}>", cls, attr(&title), drawing_attr(page, self.transformer.lang)).into())); }
             } else {
               let href = absolute_adress_of_page(page, self.transformer.lang) + frag;
               self.pothole_close = Some("</a>");
-              self.deque.push_back(Event::InlineHtml(format!("<a{} href=\"{}\" data-tooltip=\"{}\">", cls, attr(&href), attr(&title)).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<a{} href=\"{}\" data-tooltip=\"{}\"{}>", cls, attr(&href), attr(&title), drawing_attr(page, self.transformer.lang)).into()));
             }
             return true;
           }
@@ -505,14 +552,16 @@ impl<'a> MarkdownMapper<'a>
           {
             if let Some(img) = &page.inline_img
             {
-              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img{}\" data-tooltip=\"{}\">{}</span>", shown_char_cls(page), attr(&title), DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt zh-img{}\" data-tooltip=\"{}\"{}>{}</span>", shown_char_cls(page), attr(&title), drawing_attr(page, self.transformer.lang), DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
             } else if let Some(text) = &page.inline_text {
-              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt{}\" data-tooltip=\"{}\">", shown_char_cls(page), attr(&title)).into()));
+              self.deque.push_back(Event::InlineHtml(format!("<span class=\"zh-elt{}\" data-tooltip=\"{}\"{}>", shown_char_cls(page), attr(&title), drawing_attr(page, self.transformer.lang)).into()));
               self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
               self.deque.push_back(Event::InlineHtml("</span>".into()));
             } else if should_include_title {
               // through text_with_glyphs: a character of the title that the font lacks is drawn with its image
-              self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(&title, self.chinese_chars).into()));
+              let drawing = page.drawing(self.transformer.lang).map(|d| self.transformer.db.text_with_glyphs(d, self.chinese_chars));
+              let ours = self.transformer.db.text_with_glyphs(&title, self.chinese_chars);
+              self.deque.push_back(Event::InlineHtml(crate::view::blank::titles(&ours, drawing.as_deref()).into()));
             }
 
             self.consume_until_tag(TagEnd::Link, false);
@@ -532,12 +581,21 @@ impl<'a> MarkdownMapper<'a>
           if let Some(img) = &page.inline_img
           {
             // a character drawn as an image: same tooltip and colour as the other characters
-            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt zh-img{}\" data-tooltip=\"{}\" href=\"{}\">{}", shown_char_cls(page), attr(&title), dest_url, DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt zh-img{}\" data-tooltip=\"{}\"{} href=\"{}\">{}", shown_char_cls(page), attr(&title), drawing_attr(page, self.transformer.lang), dest_url, DB::glyph_html(img, DB::copy_text(page).as_deref())).into()));
             self.consume_until_tag(TagEnd::Link, true);
           } else if let Some(text) = &page.inline_text {
-            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt{}\" data-tooltip=\"{}\" href=\"{}\">", shown_char_cls(page), attr(&title), dest_url).into()));
+            self.deque.push_back(Event::InlineHtml(format!("<a class=\"zh-elt{}\" data-tooltip=\"{}\"{} href=\"{}\">", shown_char_cls(page), attr(&title), drawing_attr(page, self.transformer.lang), dest_url).into()));
             self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(text, self.chinese_chars).into()));
             self.consume_until_tag(TagEnd::Link, true);
+          } else if let (true, Some(d)) = (should_include_title, page.drawing(self.transformer.lang)) {
+            // a title that is a decided sense: the link carries the drawing title too (view::blank)
+            let d = if frag.is_empty() { d.to_owned() } else { format!("{} §{}", d, &frag[1..]) };
+            self.deque.push_back(Event::InlineHtml(format!("<a href=\"{}\" title=\"{}\" data-drawing=\"{}\">", attr(&dest_url), attr(&title), attr(&d)).into()));
+            let ours = self.transformer.db.text_with_glyphs(&title, self.chinese_chars);
+            let drawing = self.transformer.db.text_with_glyphs(&d, self.chinese_chars);
+            self.deque.push_back(Event::InlineHtml(crate::view::blank::titles(&ours, Some(&drawing)).into()));
+            self.consume_until_tag(TagEnd::Link, false);
+            self.deque.push_back(Event::InlineHtml("</a>".into()));
           } else if should_include_title {
             self.deque.push_back(ev);
             self.deque.push_back(Event::InlineHtml(self.transformer.db.text_with_glyphs(&title, self.chinese_chars).into()));
@@ -870,11 +928,26 @@ use pulldown_cmark::{Event, Options, Parser, Tag, TagEnd};
     assert_eq!(word_html("幽\n人"), format!("<p>{}\n{}</p>", you, ren));
     assert_eq!(word_html("人幽人幽"), format!("<p>{}{}{}</p>", ren, w, you));
     // inside emphasis, and in a wikilink to the word
-    assert_eq!(word_html("**幽人**"), format!("<p><strong>{}</strong></p>", w));
+    let py = "<span class=\"py\" lang=\"zh-Latn-pinyin\">yōu rén</span>";
+    assert_eq!(word_html("**幽人**"), format!("<p><strong>{}{}</strong></p>", w, py));
     assert!(word_html("[[幽人]]").contains("href=\"/en/chinese/%E5%B9%BD%E4%BA%BA.html\""));
     // a page with a Chinese name outside content/chinese is not a word
     assert!(!word_html("月幾望").contains("zh-word"));
     assert_no_error();
+  }
+
+  /** the pinyin after a short run of characters that all have it; not for a quotation (Chinese punctuation, more
+   * than four characters) nor when a character has none; "(…)" around the run gives the class py-in */
+  #[test]
+  fn run_pinyin()
+  {
+    let py = |s: &str| word_html(s).matches("class=\"py").count();
+    assert_eq!(py("o 幽人 aqui"), 1);
+    assert!(word_html("(幽人)").contains("class=\"py py-in\""));
+    assert_eq!(py("幽人吉"), 0);            // 吉 has no page here
+    assert_eq!(py("幽人，幽人"), 0);         // a quotation
+    assert_eq!(py("幽人幽人幽人"), 0);       // more than four
+    assert_eq!(py("幽人 e 幽人"), 2);
   }
 
   /** the html of a markdown text, with the interpretation pages Hex07~, Hex07L1~, Hex08~ in the db */

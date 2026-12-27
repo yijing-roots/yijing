@@ -136,6 +136,32 @@ Every occurrence of 貞 in the received text (judgements and lines, with 用九/
 * [[Hex47]]: 困：亨，**貞**，大人吉，无咎，有言不信。
 * [[Hex56L2]]: 六二：旅即次，懷其資，得童僕**貞**。
 
+## Testing the translations
+**Decision (2026-12-15):** "to cook" is our working translation of 貞. We will fit it in as we translate the lines; if a line brings a problem that cannot be solved, we reconsider there.
+
+*(Our interpretation, a work in progress; the conversation that started it is in the repository, in research/conversas.)* Each row is a group above, with an example sentence; each column, a candidate translation of 貞, read the way the sentence reads. 凶 = "trap", 厲 = "danger", 吝 = "embarrassment". ✓ the sentence makes sense; ~ it forces a little; ✗ it breaks.
+
+| group | example | to consult | firmness | to put into practice | to cook |
+|---|---|---|---|---|---|
+| 利貞 | 乾：元亨，利貞 | ✓ | ✓ | ✓ | ✓ |
+| 利 + X + 貞 | 利艱貞 ([[Hex36]]); 利于不息之貞 ([[Hex46L6]]) | ✓ "to consult about the difficulty" | ✓ | ✓ | ✓ "to cook in difficulty"; "the fire that does not cease" |
+| 利 + person + 之貞 | 利武人之貞 ([[Hex57L1]]); 利牝馬之貞 ([[Hex02]]) | ✓ "the warrior's consultation" | ✓ | ~ | ~ "the cooking of the warrior, of the mare" |
+| 永貞 | 利永貞 ([[Hex52L1]]); 勿用永貞 ([[Hex62L4]]) | ✓ "long-term consultation" | ✓ | ~ | ✓ "to cook for a long time" |
+| 可貞 / 不可貞 | 苦節，不可貞 ([[Hex60]]); 不可疾貞 ([[Hex36L3]]) | ~ | ~ | ✓ | ✓ "the bitter is not cooked"; "one cannot cook in haste" |
+| 貞吉 | 需于酒食，貞吉 ([[Hex05L5]]) | ✓ | ✓ | ✓ | ✓ |
+| 貞凶 / 貞厲 / 貞吝 | 苦節，貞凶 ([[Hex60L6]]); 蔑貞凶 ([[Hex23L1]]) | ✓ "the consultation: trap" | ✗ "firmness is a trap?" | ✓ | ✓ |
+| 小貞 / 大貞 | 屯其膏，小貞吉，大貞凶 ([[Hex03L5]]) | ✓ (the small consultation and the great one) | ~ | ✓ | ✓ "the fat: cooking a little, auspicious; a lot, trap" |
+| others | 貞疾，恆不死 ([[Hex16L5]]) | ✓ "to consult about the illness" | ✗ | ✗ | ✓ "cooking in haste; the moon still waxes, it is not exhausted" (疾 "in haste", as in 不可疾貞, [[Hex36L3]]; 恆 the moon that waxes; 死 "to be exhausted", as in [[Hex30L4]] 焚如，死如，棄如) |
+| others | 女子貞不字 ([[Hex03L2]]) | ~ (the Yi does not usually speak like this) | ~ (with 字 = "to be betrothed") | ~ | ✓ "the young woman cooks, without children; ten years, then children" (the 采蘋 of the [[Shijing]]: the girl who cooks the offering before the wedding) |
+| others | 得童僕貞 ([[Hex56L2]]) | ~ | ~ | ~ | ~ |
+
+* **Firmness** (the traditional reading, 正 / 固) breaks at 貞凶: firmness cannot be a trap.
+* **To consult** (the [[Shuowen Jiezi]]: 貞，卜問也; the oracle bones) works almost everywhere, and it is the only one that reads 貞疾 well ("to consult about the illness").
+* **To cook** (the drawing with the cauldron 鼎) works in almost everything, and reads the sentences with food (below) and 不可貞 better than the others.
+* The two may be one: in the consultation, the shell goes to the fire, cracks, and the crack is the answer. The fire that transforms is the same that reveals.
+
+**Fact:** 貞 is in the same sentence as a word of food or cooking in [[Hex03L5]] (膏, the fat), [[Hex05L5]] (酒食, wine and food), [[Hex06L3]] (食舊德, "to eat of the old virtue"), [[Hex11L3]] (于食有福, "in eating there is fortune"), [[Hex21L4]] and [[Hex21L5]] (噬, to bite the dried meat), [[Hex27]], [[Hex27L3]] and [[Hex27L5]] (頤, the mouth, nourishing), [[Hex37L2]] (在中饋, "in the middle of the food served") and [[Hex50L5]] (the cauldron, 利貞); and in [[Hex18L2]], 蠱 is the drawing of worms in a vessel (皿).
+
 ## Outside the Zhouyi: the Chu divination records (4th century BCE)
 Checked in the text printed by the editors ([[Baoshan]], [[Wangshan]], [[Xincai]]); we have not seen the photos of the slips.
 

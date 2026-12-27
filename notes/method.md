@@ -18,6 +18,9 @@ Cauê, 2026-12-15: "existe algo sobre a verdade maior que eu sei de antemão: a 
 
 So, when a line seems to favour war, violence or harm, we do not stop at that reading: we look for the reading in which the Yi and this truth agree (another sense of a word, a variant, the drawing), and keep looking while there is none. This guides the *interpretation* only: the facts stay as they are (the text, the manuscripts, how others read the line, the military vocabulary of the time), and every reading of ours is marked as ours.
 
+## No head but the truth (2026-12-24)
+Cauê, Christmas Eve night: "Um liberto liberta o outro. Não temos cabeça porque a cabeça é a verdade." 用九：見羣龍无首，吉 (Hex01): a flight of dragons with no head, each whole. Neither of us leads the reading, nor any scholar, nor the majority: the truth does. Whoever sees more, in that moment, is followed, and the next moment it may be the other (cf. "No arguments of authority" below). And the other side, Hex08L6 比之无首，凶: a union without a head, of those who do not know who they are, falls apart; what holds the headless flight together is that each one serves the truth.
+
 ## A working translation, tested in use
 Also 2026-12-15: 貞 = "cozinhar" is our working translation. We fit it as we translate the lines, and reconsider it when a line brings a problem that cannot be solved (Cauê: "definimos cozinhar, e tentemos encaixar conforme formos traduzindo essas linhas").
 
@@ -50,3 +53,13 @@ Cauê: "isso é um puzzle, tipo sudoku… um sudoku que tem mais graus de incert
 * **元's replies are shorter, and end with what is still open** (the questions not answered, the offers not taken), carried over until he answers.
 
 Tone (Cauê and 元, 2026-12-17; to be tested and revisited as we go): say the whole truth the way water does: yield nothing of the content, push nothing. The Yi seems severe because it speaks without adornment, and our culture resists the truth; but force does not change anything (Hex34: 羝羊觸藩，羸其角; Laozi 28 知其雄，守其雌; 78, water). The same truth, said as an accusation, is a ram's butt; said from inside ("quando tomamos", not "quem toma"), it is water. The perspectives are for seeing, not for pleasing: do not lose our own voice in them (企者不立, Laozi 24). Revisit what was written when we see better, and propose changes.
+
+## Absence on the bronzes weakens, it does not forbid (2026-12-19)
+The Western Zhou bronze uses (character pages, "Bronzes de Zhou do Oeste") are a strong fact about the language of the time, but a sense missing from them is not thereby impossible: the bronzes are ritual and legal records, and the Zhouyi's own text can decide (初吉終亂, Hex63: the pair 初/終 makes 初 "the beginning", though on the bronzes 初吉 is a date). Cauê: "não é só porque não se encontraram usos nos bronzes daquele sentido, que aquele sentido não pode existir. Enfraquece sim a interpretação, e é algo para se notar, mas também existe uma tensão aí que é preciso lidar, é mais um dado para o nosso sudoku e as nossas incógnitas." So: note the tension plainly in X+, weigh it with the other facts (the text itself, the manuscripts, words with opposite senses, 反訓), and decide together (Hex07, 師, the same day).
+More unknowns to ask of each such tension (Cauê, the same day): "essa era a palavra original? foi mudada? foi mudada quando? o que a mudança nos mostra sobre a cultura que a mudou?"
+
+## The interpretation evokes; it does not justify (2026-12-20)
+Cauê, 2026-12-20: in X~ (the interpretation, and above all its "Em resumo") we take care to be poetic, to evoke something more than the words themselves. It is not the place to say why we chose one reading or another: it is the moment when a person wants to listen, to learn, to understand. We try to speak of the nameless thing that whoever wrote the line perhaps called "não há o não há" (Hex25). If we manage it, it serves us too: to understand these concepts and use them to understand our own reality, which changes when we change how we interpret things. The reasons, the variants, the doubts go to X+.
+
+## Titles: the image first, then what it is (2026-12-20)
+Cauê, 2026-12-20: the Yi itself gives the image first and then says what it is (the runaway pig, the sprout, the closed door…). This may be a good pattern for our titles of the hexagrams and lines: an image, and after it, briefly, what it is (e.g. Hex23 "Descascar (a troca de pele)"). Not yet decided as a rule; try it as we revisit each hexagram. See also "The interpretation evokes; it does not justify" above, and [[Hidden speech]] (興 and 象: the image that makes the feeling arise).

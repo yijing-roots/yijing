@@ -29,6 +29,9 @@ Images from [[Zi Tools]] and from [[Xiaoxuetang]] (neither of the two has old fo
     * Chu script (包山): ![Chu script](/chinese/pict/hist/弟-534_10_0-wbg.png) — [[Zi Tools]] 534_10_0; ![Chu script](/chinese/pict/hist/弟-xxt-ch1-wbg.png) — [[Xiaoxuetang]], 包2.80.
 * The [[CUHK Lexis]] was offline (2026-12-10): its references are still missing.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𦯔 is outside Big5 and cannot be searched as such. We searched [[稊]], the word of the received text, in an earlier batch: it is not on the bronzes ("找不到").
+
 ### In the literature
 * [[Unearthing the Changes]] writes 𦯔, like the transcription.
 

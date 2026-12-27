@@ -23,5 +23,8 @@ Imagens do [[Zi Tools]] e do [[Xiaoxuetang]]. Nenhum dos dois tem 𩃟 (o [[Guic
 * [[Shuowen Jiezi]]: “岑，山小而高。从山，今聲。” (citado do [[Xiaoxuetang]])
 * O [[CUHK Lexis]] estava fora do ar (2026-12-10): as referências dele ainda faltam.
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𩃟 está fora do Big5, e o banco não o pode buscar; 霽 ("a chuva para") e 岑 não estão nos bronzes ("找不到"). Para 賁, veja [[賁]].
+
 ## Interpretações
 * *(Interpretação nossa, a verificar)* Se 𩃟 é 霽, 岑𩃟 seria "o céu abre sobre o pico", o que combina melhor pelo som com 既濟 ("já atravessado") do que com 賁 ("enfeitado").

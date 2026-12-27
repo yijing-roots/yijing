@@ -31,6 +31,9 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
 * Segundo o [[CUHK Lexis]]:
     * Nos ossos e nos bronzes, 余 desenha uma cabana simples de palha; é a forma original de 舍 ("casa, pousada"). Já nos ossos foi emprestado para "eu" ("余一人", "eu, o único", diz o rei). Também era usado por 舍 ("dar") e por 餘 ("sobrar").
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𡌆 está fora do Big5 e não se pode buscar como tal. Buscamos 塗, a palavra do texto recebido: a busca do texto inteiro não o acha nos bronzes ("找不到").
+
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.101-102 do livro (p.105-106 do PDF): os editores: 𡌆 = 塗; 何琳儀 (2007-11) transcreve 𡌆 (余 ao lado de 土). Nenhuma outra leitura.
 

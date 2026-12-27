@@ -2,6 +2,7 @@
 title: Hex55 - contexto
 ---
 ## As palavras no seu tempo
+* **王假**: nos bronzes de Zhou do Oeste, o rei que "chega" (王各, 各 lido 格) ao salão ou ao templo abre uma cerimônia de nomeação; no [[Hex45]] e no [[Hex59]], Mawangdui escreve 王叚于廟, com o 于 dos bronzes: ver [[The king at the temple]].
 * **日中**
     * 自朝至于日中昃，不遑暇食 ([[Shangshu]], 無逸): ver [[Hex30L3+]].
 * **假之**

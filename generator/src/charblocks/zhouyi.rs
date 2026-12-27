@@ -69,7 +69,7 @@ impl Zhouyi
     let mut z = Zhouyi::default();
     for n in names
     {
-      let raw = std::fs::read_to_string(hex_dir.join(&n))?;
+      let raw = crate::build::files::read(&hex_dir.join(&n))?;
       let fm = raw.split("---").nth(1).unwrap_or("");
       let docs = YamlLoader::load_from_str(fm).map_err(|e| anyhow::anyhow!("{}: {}", n, e))?;
       let Some(y) = docs.first() else { continue };

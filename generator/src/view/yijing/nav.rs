@@ -4,14 +4,19 @@ use std::path::Path;
 use maud::{Markup, html};
 use gray_matter::{Matter, engine::YAML};
 
-use crate::{ctx::Ctx, model::{Language, yijing::hex::HexPage}};
+use crate::{ctx::Ctx, db::{DB, PageOrRef}, model::{Language, yijing::hex::HexPage}};
 
 pub struct HexInfo
 {
   pub num: u8,
   pub utf: String,
-  /** the name in the received text */
+  /** the name shown (the suggested name `sg` when there is one, else the received text's), as plain text:
+   * a wikilink in it ([[⿰古夜-tsi]]) becomes its page's text (inline_text, or the name without -tsi/-mw/-sh),
+   * for tooltips, aria labels and the cast data; filled by `resolve_names` */
   pub name: String,
+  /** the same name as html: a wikilink to a page drawn as an image becomes that image (with its text hidden over it);
+   * no link, since it is shown inside the links of the navigation and of the index */
+  pub name_html: String,
   pub base: crate::model::BasePage,
   /** which of the lines L1-L6 have a page */
   pub lines: [bool; 6],
@@ -30,7 +35,7 @@ pub struct HexInfo
 /** reads a line page and tells whether its label (初九, 六二…) says yang (九) or yin (六), and its title */
 fn read_line(path: &Path) -> Option<(Option<bool>, String, crate::model::BasePage)>
 {
-  let raw = std::fs::read_to_string(path).ok()?;
+  let raw = crate::build::files::read(path).ok()?;
   let data = Matter::<YAML>::new().parse(&raw).data?;
   let json: serde_json::Value = data.into();
   let label: String = json.pointer("/zhouyi/sources/re").and_then(|v| v.as_str()).unwrap_or("")
@@ -48,21 +53,22 @@ pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
   for n in 1..=64u8
   {
     let path = dir.join(format!("Hex{:02}.md", n));
-    if !path.exists() { continue; }
-    let raw = std::fs::read_to_string(&path)?;
+    if !crate::build::files::exists(&path) { continue; }
+    let raw = crate::build::files::read(&path)?;
     let parsed = matter.parse(&raw);
     let Some(data) = parsed.data else { continue };
     let json: serde_json::Value = data.into();
     // a broken front matter is reported when the page itself is built
     let Ok(page) = serde_path_to_error::deserialize::<_, HexPage>(json) else { continue };
     let (utf, num) = page.seq.as_ref().map(|s| (s.utf.clone(), s.kingwen)).unwrap_or_default();
+    // the raw value (it may hold wikilinks): resolve_names makes the text and the html
     let name = page.name.as_ref().map(|n| n.sources.get_main().trim().to_owned()).unwrap_or_default();
     let name_t = page.name.as_ref().map(|n| n.translations.iter()
       .filter_map(|(l, ts)| Some((*l, ts.first()?.phrases().first()?.translation.replace('`', "").trim().to_owned())))
       .filter(|(_, t)| !t.is_empty()).collect()).unwrap_or_default();
     let mut lines = [false; 6];
-    for k in 0..6 { lines[k] = dir.join(format!("Hex{:02}L{}.md", n, k + 1)).exists(); }
-    let all = dir.join(format!("Hex{:02}_ALL.md", n)).exists();
+    for k in 0..6 { lines[k] = crate::build::files::exists(&dir.join(format!("Hex{:02}L{}.md", n, k + 1))); }
+    let all = crate::build::files::exists(&dir.join(format!("Hex{:02}_ALL.md", n)));
     let mut yang = [None; 6];
     let mut line_titles: [Option<crate::model::BasePage>; 6] = Default::default();
     let mut labels: [String; 6] = Default::default();
@@ -70,9 +76,57 @@ pub fn load_hexagrams(dir: &Path) -> anyhow::Result<Vec<HexInfo>>
     {
       if let Some((y, label, base)) = read_line(&dir.join(format!("Hex{:02}L{}.md", n, k + 1))) { yang[k] = y; labels[k] = label; line_titles[k] = Some(base); }
     }
-    out.push(HexInfo { num: if num == 0 { n } else { num }, utf, name, base: page.base, lines, all, yang, line_titles, labels, name_t });
+    out.push(HexInfo { num: if num == 0 { n } else { num }, utf, name_html: String::new(), name, base: page.base, lines, all, yang, line_titles, labels, name_t });
   }
   Ok(out)
+}
+
+/**
+ * the name of each hexagram as text and as html: a value like `[[⿰古夜-tsi]]` (Hex18, 2026-12-21) was shown raw
+ * in the navigation, the index, the tooltips of the lines and the cast data
+ */
+pub fn resolve_names(hexes: &mut [HexInfo], db: &DB)
+{
+  for h in hexes.iter_mut()
+  {
+    let (text, html) = name_parts(&h.name, db);
+    h.name = text;
+    h.name_html = html;
+  }
+}
+
+/** a name with wikilinks → (plain text, html) */
+fn name_parts(raw: &str, db: &DB) -> (String, String)
+{
+  let mut chars = std::collections::HashSet::new();
+  let (mut text, mut html) = (String::new(), String::new());
+  let mut rest = raw.trim();
+  while let Some(i) = rest.find("[[")
+  {
+    let (before, after) = rest.split_at(i);
+    text.push_str(before);
+    html.push_str(&db.text_with_glyphs(before, &mut chars));
+    let Some(j) = after.find("]]") else { rest = after; break };
+    let inner = &after[2..j];
+    rest = &after[j + 2..];
+    let (target, label) = match inner.split_once('|') { Some((t, l)) => (t.trim(), Some(l.trim())), None => (inner.trim(), None) };
+    let target = target.split('#').next().unwrap_or(target);
+    let page = match db.query_page(target) { Some(PageOrRef::Page(p)) => Some(p), _ => None };
+    // the text: the link's own text, else the page's inline_text, else its name without the manuscript suffix
+    let t = label.map(str::to_owned)
+      .or_else(|| page.and_then(|p| p.inline_text.clone()))
+      .or_else(|| page.and_then(DB::copy_text))
+      .unwrap_or_else(|| target.to_owned());
+    match page.and_then(|p| p.inline_img.as_deref()).filter(|_| label.is_none())
+    {
+      Some(img) => html.push_str(&format!("<span class=\"zh-glyph\">{}</span>", DB::glyph_html(img, Some(&t)))),
+      None => html.push_str(&db.text_with_glyphs(&t, &mut chars)),
+    }
+    text.push_str(&t);
+  }
+  text.push_str(rest);
+  html.push_str(&db.text_with_glyphs(rest, &mut chars));
+  (text, html)
 }
 
 /** "Hex04" → (4, None); "Hex04L3" → (4, Some(3)); "Hex01_ALL" → (1, Some(7)) */
@@ -105,6 +159,12 @@ pub fn hex_nav(ctx: &mut Ctx, hexes: &[HexInfo], stem: &str) -> Markup
   let cur = &hexes[pos];
   let prev = if pos > 0 { hexes.get(pos - 1) } else { None };
   let next = hexes.get(pos + 1);
+  // "Hexagrama 9 - A Muda Velada (pequena entrega)" when we have a name for it; the blank-page mode shows only the number
+  let label = |h: &HexInfo| {
+    let plain = format!("{} {}", ctx.t.hexagram, h.num);
+    match h.base.title.get(lang).and_then(|t| t.split_once(" - ")) { Some((_, m)) => (format!("{} - {}", plain, m), Some(plain)), None => (plain, None) }
+  };
+  let (cur_label, prev_label, next_label) = (label(cur), prev.map(&label).unwrap_or_default(), next.map(&label).unwrap_or_default());
   for c in cur.name.chars().chain(all_label(num).chars()) { ctx.all_chars.insert(c); }
 
   // the lines that exist, in order (7 = 用九/用六)
@@ -122,11 +182,11 @@ pub fn hex_nav(ctx: &mut Ctx, hexes: &[HexInfo], stem: &str) -> Markup
   {
     nav.hexnav aria-label=(ctx.t.hexagram) {
       span.hexnav-hex {
-        @if let Some(p) = prev { a.step href=(hex_url(lang, p.num)) title=(format!("{} {}", ctx.t.hexagram, p.num)) { "‹" } } @else { span.step.off { "‹" } }
-        a.hexnav-cur.cur[line.is_none()] href=(hex_url(lang, num)) title=(format!("{} {}", ctx.t.hexagram, num)) {
-          span.hexglyph { (cur.utf) } " " span.num { (num) } " " span.zh lang="zh-Hant" { (cur.name) }
+        @if let Some(p) = prev { a.step href=(hex_url(lang, p.num)) title=(prev_label.0) data-drawing=[prev_label.1.as_deref()] { "‹" } } @else { span.step.off { "‹" } }
+        a.hexnav-cur.cur[line.is_none()] href=(hex_url(lang, num)) title=(cur_label.0) data-drawing=[cur_label.1.as_deref()] {
+          span.hexglyph { (cur.utf) } " " span.num { (num) } " " span.zh lang="zh-Hant" { (maud::PreEscaped(&cur.name_html)) }
         }
-        @if let Some(p) = next { a.step href=(hex_url(lang, p.num)) title=(format!("{} {}", ctx.t.hexagram, p.num)) { "›" } } @else { span.step.off { "›" } }
+        @if let Some(p) = next { a.step href=(hex_url(lang, p.num)) title=(next_label.0) data-drawing=[next_label.1.as_deref()] { "›" } } @else { span.step.off { "›" } }
       }
       @if !lines.is_empty()
       {
@@ -287,14 +347,15 @@ pub fn hex_index(ctx: &mut Ctx, hexes: &[HexInfo]) -> Markup
       {
         @let title = h.base.title.get(lang).unwrap_or("");
         @let meaning = title.split_once(" - ").map(|(_, m)| m).unwrap_or("");
-        li { a href=(hex_url(lang, h.num)) title=(title) {
+        // in the blank-page mode, without our translation of the name (view::blank)
+        li { a href=(hex_url(lang, h.num)) title=(title) data-drawing=[title.split_once(" - ").map(|(n, _)| n)] {
           span.hexglyph { (h.utf) }
           span.num { (h.num) }
-          span.zh lang="zh-Hant" { (h.name) }
+          span.zh lang="zh-Hant" { (maud::PreEscaped(&h.name_html)) }
           @if !meaning.is_empty() {
             @let (main, sub) = split_subtitle(meaning);
-            span.meaning { (main) }
-            @if let Some(sub) = sub { span.meaning-sub { (sub) } }
+            span.meaning.ours { (main) }
+            @if let Some(sub) = sub { span.meaning-sub.ours { (sub) } }
           }
         } }
       }

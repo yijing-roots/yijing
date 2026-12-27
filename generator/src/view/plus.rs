@@ -44,10 +44,27 @@ fn find<'a>(db: &'a DB, name: &str, folder: &[String]) -> Option<&'a BasePage>
 /** whether the page has text (not only a front matter) in this language: `X.<lang>.md`, else the body of `X.md` */
 pub fn has_text(page: &BasePage, lang: Language) -> bool
 {
+  // asked for every page in every language (the note "not translated", the links to X+ / X~): the answer is kept
+  // for the build (read once per file; `clear_text_cache` at the start of each build, see build::build_db)
+  let key = (page.path.join("/"), lang);
+  if let Some(&v) = TEXT_CACHE.lock().unwrap().get(&key) { return v; }
+  let v = read_has_text(page, lang);
+  TEXT_CACHE.lock().unwrap().insert(key, v);
+  v
+}
+
+static TEXT_CACHE: std::sync::LazyLock<std::sync::Mutex<std::collections::HashMap<(String, Language), bool>>> =
+  std::sync::LazyLock::new(Default::default);
+
+/** forgets what `has_text` knew: the files may have changed since the last build */
+pub fn clear_text_cache() { TEXT_CACHE.lock().unwrap().clear(); }
+
+fn read_has_text(page: &BasePage, lang: Language) -> bool
+{
   let base = config::content().join(page.path.join("/"));
   let file = |ext: &str| { let mut f = base.clone().into_os_string(); f.push(ext); std::path::PathBuf::from(f) };
-  let path = [file(&format!(".{}.md", lang.as_str())), file(".md")].into_iter().find(|p| p.exists());
-  let Some(raw) = path.and_then(|p| std::fs::read_to_string(p).ok()) else { return false };
+  let path = [file(&format!(".{}.md", lang.as_str())), file(".md")].into_iter().find(|p| crate::build::files::exists(p));
+  let Some(raw) = path.and_then(|p| crate::build::files::read(&p).ok()) else { return false };
   !gray_matter::Matter::<gray_matter::engine::YAML>::new().parse(&raw).content.trim().is_empty()
 }
 
@@ -103,7 +120,7 @@ fn text_file(page: &BasePage, lang: Language) -> Option<std::path::PathBuf>
 {
   let base = config::content().join(page.path.join("/"));
   let file = |ext: &str| { let mut f = base.clone().into_os_string(); f.push(ext); std::path::PathBuf::from(f) };
-  [file(&format!(".{}.md", lang.as_str())), file(".md")].into_iter().find(|p| p.exists())
+  [file(&format!(".{}.md", lang.as_str())), file(".md")].into_iter().find(|p| crate::build::files::exists(p))
 }
 
 /** the anchor of the interpretation in a hexagram or line page, in a language (the heading's text, as the ids of
@@ -133,7 +150,7 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
   if interp.title.get(ctx.t.lang).is_some() && has_text(interp, ctx.t.lang)
   {
     let Some(path) = text_file(interp, ctx.t.lang) else { return Interpretation::default() };
-    let Ok(raw) = std::fs::read_to_string(&path) else { return Interpretation::default() };
+    let Ok(raw) = crate::build::files::read(&path) else { return Interpretation::default() };
     let parsed = gray_matter::Matter::<gray_matter::engine::YAML>::new().parse(&raw);
     let offset = raw.len() - parsed.content.len();
     let mut transformer = crate::input::markdown::Transformer::new(db, ctx.t.lang, &raw, crate::build::shown(&path), offset);
@@ -144,7 +161,7 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
     {
       @if let Some(s) = summary
       {
-        section.interpretation
+        section.interpretation.ours
         {
           h2 id=(anchor) { (ctx.t.interpretation_title) }
           p.interp-intro { (ctx.t.interpretation_intro) }
@@ -155,7 +172,7 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
     let voices = (!rest.trim().is_empty()).then(|| html!
     {
       // without a summary the fold is the interpretation: it carries the anchor, and the line "sempre uma aproximação"
-      details.fold.interp-rest data-fold="interpretation" id=[(!has_summary).then_some(anchor)] {
+      details.fold.interp-rest.ours data-fold="interpretation" id=[(!has_summary).then_some(anchor)] {
         summary { (ctx.t.interpretation_more) }
         div.fold-body {
           @if !has_summary { p.interp-intro { (ctx.t.interpretation_intro) } }
@@ -170,7 +187,7 @@ pub fn interpretation(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Interpretation
   {
     @if let Some(l) = other
     {
-      section.interpretation
+      section.interpretation.ours
       {
         h2 id=(anchor) { (ctx.t.interpretation_title) }
         p.untranslated { (ctx.t.interpretation_untranslated) " " a href=(format!("{}#{}", absolute_adress_of_page(page, l).replace(' ', "%20"), interpretation_anchor(l))) hreflang=(l.as_str()) { (ctx.t.untranslated_link) } }
@@ -224,7 +241,8 @@ pub fn back(ctx: &mut Ctx, db: &DB, page: &BasePage) -> Markup
   {
     @if let Some((p, title)) = target
     {
-      p.plus-back { a href=(absolute_adress_of_page(p, ctx.t.lang).replace(' ', "%20")) { "← " (maud::PreEscaped(db.text_with_glyphs(title, &mut ctx.all_chars))) } }
+      @let drawing = p.drawing(ctx.t.lang).map(|d| db.text_with_glyphs(d, &mut ctx.all_chars));
+      p.plus-back { a href=(absolute_adress_of_page(p, ctx.t.lang).replace(' ', "%20")) { "← " (maud::PreEscaped(crate::view::blank::titles(&db.text_with_glyphs(title, &mut ctx.all_chars), drawing.as_deref()))) } }
     }
   }
 }

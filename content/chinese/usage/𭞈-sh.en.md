@@ -35,6 +35,9 @@ Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
     * For 李孝定, from the point of view of those defending the city, the feet walking around the wall are the guard: 韋 is also the original form of 衛 ("to guard"); from the point of view of those attacking, it is 圍.
     * Later, 韋 was borrowed for "tanned leather", and "to surround" came to be written 圍.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𭞈 is outside Big5 and cannot be searched as such. The search for 威, the word of the received text, gives 71 records (the examples are on the page [[委]]): in the Western Zhou, 威義（儀）, "dignified bearing", and, written 畏, the majesty that makes one fear (集成 2837, 2841). 委, the character of Mawangdui, has only 1 record, from the Warring States (see [[委]]).
+
 ### In the literature
 According to the [[Shangbo Jishi III]], p.44 of the book (PDF p.48):
 

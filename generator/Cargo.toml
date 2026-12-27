@@ -24,3 +24,8 @@ serde_json = "1.0.148"
 serde_path_to_error = "0.1.20"
 fontcull = "2.0.0"
 fontcull-skrifa = "0.39.2" # to read which characters the fonts cover
+
+# `cargo run` builds the site about 10 times faster with the code optimized a little (2026-12-25: a check from
+# ~200 s to ~20 s); the first compile takes about a minute longer, the later ones are as fast as before
+[profile.dev]
+opt-level = 1

@@ -49,6 +49,13 @@ Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].
     * Nos bronzes, é ainda o nome de um vaso para cereais (lido duì), e por isso às vezes leva 金 ou 皿.
     * O [[Shuowen Jiezi]] dá a 敦 o sentido de "irar-se, repreender" (怒也。詆也).
 
+### Usos antigos
+* **Bronzes de Zhou do Oeste** (via o [[Sinica Lexicon]]): 𦎫 está fora do Big5 e não se pode buscar como tal. A busca de 敦 dá 39 registros, e vimos todos; 22 registros (14 peças) são dos Zhou do Oeste, quase sempre escritos com uma forma que o banco não consegue mostrar e lê como 敦 (em 集成 2834 ele a parte em 京 e 羊, perto do 亯 sobre 羊 de Xangai):
+    * "Atacar", em 6 peças (4 inscrições, todas do fim dos Zhou do Oeste): 敦伐鄂, "atacou 鄂" (集成 2833-2834, o 禹鼎 citado acima); 女彶戎大敦搏, "tu perseguiste os 戎 e os combateste duramente" (集成 4328-4329, o 不其簋 citado acima); também 敦伐 em 集成 260 e 新收 NA0873.
+    * 敦祀大神, "sacrificar 敦 aos grandes espíritos" (集成 4170-4177, meio; a mesma inscrição em 8 peças, escrita com outra forma): talvez "com zelo, com fartura"; o banco não dá o sentido.
+    * O vaso 敦 (para os cereais) só aparece a partir das Primaveras e Outonos (集成 4635-4645, NA1627) e nos Reinos Combatentes (集成 4646-4649).
+    * Nenhum 敦 "espesso, generoso" nos registros vistos.
+
 ### Na literatura
 Segundo o [[Shangbo Jishi III]], p.63-64 do livro (p.67-68 do PDF), sobre o [[Hex24L5]]: os editores leem 敦; 丁四新 (2011-04) nota que o texto de Han (Fuyang) também tem 敦. Os organizadores dizem que no alto da tira 19 sobram traços do 五 de 六五.
 
@@ -59,3 +66,4 @@ Segundo o [[Shangbo Jishi III]], p.63-64 do livro (p.67-68 do PDF), sobre o [[He
 * ([[CUHK Lexis]], segundo 馬如森, 馬敍倫 e 楊樹達) O desenho é um carneiro oferecido no templo, ou cozido para o sacrifício.
 * *(Interpretação nossa, a verificar)* Nos ossos e nos bronzes, o sentido mais comum de 𦎫 é "atacar" (敦伐). Lido assim, 敦艮 ([[Hex52L6]]) seria "parar com força, firmemente", e 敦復 ([[Hex24L5]]) "voltar com determinação". Isso fica perto do "firme" dos editores, mas por outro caminho.
 * *(Interpretação nossa, a verificar)* O carneiro no vaso do templo: a carne bem cozida da oferenda. Daí "espesso, farto, generoso" — a generosidade de quem oferece o melhor. 敦艮 ([[Hex52L6]]) seria uma parada farta, plena; 敦復 ([[Hex24L5]]), uma volta generosa.
+* *(interpretação nossa)* Nos bronzes dos Zhou do Oeste, 敦 é "atacar" em quatro inscrições e 敦祀 numa; "espesso, generoso" não aparece: isso pesa a favor da primeira leitura nossa acima, sem excluir a segunda.

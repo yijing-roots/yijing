@@ -23,5 +23,8 @@ Images from [[Zi Tools]] and [[Xiaoxuetang]]. Neither has 𩃟 (the [[Guicang]] 
 * [[Shuowen Jiezi]]: “岑，山小而高。从山，今聲。” (quoted from [[Xiaoxuetang]])
 * The [[CUHK Lexis]] was offline (2026-12-10): its references are still missing.
 
+### Old uses
+* **Western Zhou bronzes** (via the [[Sinica Lexicon]]): 𩃟 is outside Big5, and the database cannot search it; 霽 ("the rain stops") and 岑 are not on the bronzes ("找不到"). For 賁, see [[賁]].
+
 ## Interpretations
 * *(Our interpretation, to be checked)* If 𩃟 is 霽, 岑𩃟 would be "the sky clears over the peak", which fits 既濟 ("already across") better by sound than 賁 ("adorned").

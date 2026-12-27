@@ -6,6 +6,10 @@ Moved from CLAUDE.md on 2026-12-10.
 
 **A buyer in China, later** (Cauê, 2026-12-18 evening): if we find someone in China who buys, scans and donates the books (to a library), then the books that cannot be paid by card or are not shipped to Brazil are bought through them; they stop being "free by the rule". Out-of-print and used-only books stay free. Until that person exists, the rule above stands.
 
+**The Academia Sinica bronze database** (殷周金文暨青銅器資料庫, https://bronze.asdc.sinica.edu.tw; sign-up form at w9.ihp.sinica.edu.tw/bronze/posts/1164; Cauê applied 2026-12-19, free): its terms forbid putting its content online elsewhere and commercial use, and require citing it (they also ask for an electronic copy of works that use it). So we read and cite it; we never copy its images or records into the site.
+
+**Free bronze word database** (先秦甲骨金文簡牘詞彙資料庫, Academia Sinica, https://inscription.asdc.sinica.edu.tw/c_index.php; no account): searches a word through the oracle bones, the bronzes (the 殷周金文集成 texts and bronzes published to ~2005) and the bamboo strips, with the source and the sentence. Same rule: read and cite (inscription number and a short phrase), never copy its content into the site. Also free for personal use: Robert Eno's translations of 130+ Western Zhou inscriptions (scholarworks.iu.edu). **Bought 2026-12-19:** Cook & Goldin, *A Source Book of Ancient Chinese Bronze Inscriptions* (revised edition, amazon.com, US$35; amazon.com does not ship it to Brazil, so it goes through Shipito, then to Brazil). Books to buy for the bronzes (2026-12-19 survey, /src/compartilhado/share/livros de bronzes - onde comprar.md): Cook & Goldin, *A Source Book of Ancient Chinese Bronze Inscriptions* (2020, print only, amazon.com US$35); Shaughnessy, *Sources of Western Zhou History* (Google Play e-book).
+
 ## srcmat
 Page numbers below are **PDF page numbers** (the books' printed numbers differ). `research/index.yaml` lists, for every hexagram, its page in each PDF; `research/tools/` holds the helper scripts (see `research/tools/README.md`).
 
