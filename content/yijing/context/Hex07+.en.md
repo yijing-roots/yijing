@@ -10,6 +10,7 @@ title: Hex07 - context
 
 ## Readings
 * **The name in the manuscripts.** The received text, Mawangdui and the [[Guicang]] of 馬國翰 write 師; Shanghai, Fuyang, the [[Tsinghua Biegua]] and the [[Guicang]] of Wangjiatai write **帀**, only the part that gives the sound. The differences seem to be only of spelling; but in Shanghai the name is not drawn like the 帀 of the lines, and another word is not excluded ([[unk-師-sh]]).
+* **師 is also "master", even in heaven.** On the Chu slips, 雨帀 is 雨師, the Master of Rain, under the trigram of Thunder (see [[師]]).
 * **What 師 says in the sources** (see the page 師): for the [[Shuowen Jiezi]], the gathered crowd (二千五百人爲師; 𠂤 surrounded on all sides, "the idea of a crowd"); the [[Tuanzhuan]] opens with 師，眾也, "師 is the crowd"; on the bones and bronzes, the encamped troop and the one who leads it (the 師氏, who also taught); later, the master. The [[Jingdian Shiwen]] and 馬融 repeat: 衆也, 二千五百人爲師.
 * **The judgement: 貞，丈人，吉无咎** (Shanghai: 貞丈人吉亡咎). The [[Jingdian Shiwen]] explains 丈人 as 嚴莊之稱, "the name given to one who is serious and dignified", and 鄭玄 as 能以法度長於人之稱, "one who, by rule and measure, stands above others": the elder, the respected one.
 * **The lines, one by one** (the short translations are ours):

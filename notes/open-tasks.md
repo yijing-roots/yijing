@@ -52,6 +52,9 @@ Moved from CLAUDE.md on 2026-12-10.
 * **Readings:** King Wen, our story to write together (PR #28; the sources in King Wen+); Hex55L2 "what is gained" (PR #26, no live yet); Hex28 open reading (PR #25); Hex55L6 (the 凶); the Hex55 name (after the variants); 貞 title (PR #1).
 * **The perspectives** (notes/method.md): talk through, once, the ones that will object whatever we write (another faith or none; the Chinese tradition; those who think differently).
 
+## Tsinghua as a source for the character pages (Cauê, 2026-12-26)
+Like the bronze batches: for each character page, how the Tsinghua slips write it and use it. We have the character tables (字形表) of volumes IV (PDF pp.161-208) and VII (PDF pp.125-185), with a photo of every occurrence, and the editors' transcriptions. Model: [[帀]] ("Nas tiras de Tsinghua") and the Master of Rain on [[師]]. First the words of the Yi in the Shifa (a divination text).
+
 ## Open tasks (summary, 2026-12-09)
 A short list of what is not done yet, with pointers to the details elsewhere in CLAUDE.md and notes/. Keep it current.
 * Fuyang (`fu`): the editor's study (book pp.87-148, appendices to p.205) read 2026-12-09 from the page images (the OCR in `srcmat/ocr/fuyang/iNNN.txt` is useless: random characters); summary on [[Fuyang]] (`## O estudo do editor`); its strip-by-strip collation (pp.101-142) was not compared strip by strip with our `fu`, only for the doubts (see Pending review) (the 釋文's notes were read, 2026-12-09: they explain the divination texts; summary in `research/fuyang/notes.txt`); the hexagram names were checked against the strips (Hex07 → 帀, Hex39 → EB33); pages 𠧩-fu and 卣-fu written (2026-12-09); pages 倗-fu, 嗔-fu, 㬎-fu written (2026-12-09); the unplaced strips 222 on not used; doubts under "Pending review" (notes/review.md) (need a better scan, see "Books to look for" (notes/sources.md)).

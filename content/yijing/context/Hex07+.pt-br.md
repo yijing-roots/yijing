@@ -10,6 +10,7 @@ title: Hex07 - contexto
 
 ## Leituras
 * **O nome nos manuscritos.** O texto recebido, Mawangdui e o [[Guicang]] de 馬國翰 escrevem 師; Xangai, Fuyang, o [[Tsinghua Biegua]] e o [[Guicang]] de Wangjiatai escrevem **帀**, só a parte que dá o som. As diferenças parecem só de grafia; mas em Xangai o nome não é desenhado como o 帀 das linhas, e outra palavra não está excluída ([[unk-師-sh]]).
+* **師 também é "mestre", até no céu.** Nas tiras de Chu, 雨帀 é 雨師, o Mestre da Chuva, sob o trigrama do Trovão (veja [[師]]).
 * **O que 師 diz nas fontes** (ver a página 師): para o [[Shuowen Jiezi]], a multidão reunida (二千五百人爲師; 𠂤 cercado por todos os lados, "a ideia de multidão"); o [[Tuanzhuan]] abre com 師，眾也, "師 é a multidão"; nos ossos e bronzes, a tropa acampada e quem a conduz (o 師氏, que também educava); depois, o mestre. O [[Jingdian Shiwen]] e 馬融 repetem: 衆也, 二千五百人爲師.
 * **O julgamento: 貞，丈人，吉无咎** (Xangai: 貞丈人吉亡咎). O [[Jingdian Shiwen]] explica 丈人 como 嚴莊之稱, "o nome que se dá a quem é sério e digno", e 鄭玄 como 能以法度長於人之稱, "quem, pela regra e pela medida, está acima dos outros": o mais velho, o respeitado.
 * **As linhas, uma a uma** (as traduções curtas são nossas):
