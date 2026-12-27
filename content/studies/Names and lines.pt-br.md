@@ -21,7 +21,7 @@ Nestes cinco a caligrafia é a mesma no nome e nas linhas ([[Shanghai hands]]): 
 
 * **[[Hex59]]**: o nome tem duas mãos (廾) que nenhuma das sete ocorrências das linhas tem. É o único nome com uma parte inteira a mais do que em todas as linhas ([[⿱⿰睿爰廾-sh]]).
 * **[[Hex25]]**: a parte embaixo de 亡 tem um traço de base no nome e na linha 1 (e, ao que parece, na 5); na linha 6 é um coração fechado ([[忘-sh]]).
-* **[[Hex18]]**: as partes são as mesmas, o bicho e o vaso; a cabeça do bicho é aberta no nome e fechada nas linhas 1 a 3 ([[蛊]]).
+* **[[Hex18]]**: as partes são as mesmas, o bicho e o vaso; a cabeça do bicho é aberta no nome e fechada nas linhas 1 a 3 (veja 蛊).
 * **[[Hex32]]**: aqui é a linha que ganha uma parte: o fio (糸), só nas linhas 3 e 5 ([[⿰糸𠄨-sh]]).
 * **[[Hex17]]**: a linha 4 perde a mão (又), que está no nome e na linha 3 ([[陸-sh]]).
 

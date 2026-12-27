@@ -21,7 +21,7 @@ In these five the handwriting is the same in the name and in the lines ([[Shangh
 
 * **[[Hex59]]**: the name has two hands (廾) that none of the seven occurrences in the lines has. It is the only name with a whole part more than in all the lines ([[⿱⿰睿爰廾-sh]]).
 * **[[Hex25]]**: the part under 亡 has a base stroke in the name and in line 1 (and, it seems, in 5); in line 6 it is a closed heart ([[忘-sh]]).
-* **[[Hex18]]**: the parts are the same, the worm and the vessel; the head of the worm is open in the name and closed in lines 1 to 3 ([[蛊]]).
+* **[[Hex18]]**: the parts are the same, the worm and the vessel; the head of the worm is open in the name and closed in lines 1 to 3 (see 蛊).
 * **[[Hex32]]**: here it is the line that gains a part: the thread (糸), only in lines 3 and 5 ([[⿰糸𠄨-sh]]).
 * **[[Hex17]]**: line 4 loses the hand (又), which is in the name and in line 3 ([[陸-sh]]).
 
