@@ -23,6 +23,7 @@ The name of [[Hex32]] (恆) is written in the Shanghai manuscript without the he
 * The Mawangdui manuscript also writes it without the heart: [[亙-mw]], the moon between two strokes (corrected on 2026-12-11, following the photos; before, we said it had 恆, as the editors print).
 * It appears in: [[Hex32]] (name and judgement), [[Hex32L1]] and [[Hex32L6]].
 * Also in [[Hex05L1]] (利用恆), written 利用𠄨 ([[Shangbo III]], PDF p.18, strip 2), and in [[Hex16L5]] (恆不死), written 𠄨不死 ([[Shangbo III]], PDF p.31, strip 15); the same character with which the editors write the name of [[Hex32]] (恆).
+* The name and the lines, compared in the 25 hexagrams whose name survives: [[Names and lines]].
 
 ### Old forms
 Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].

@@ -24,6 +24,7 @@ No nome do [[Hex59]] (渙), o Manuscrito de Xangai escreve um caractere com 爰 
 * O Manuscrito de Mawangdui e o texto recebido têm 渙. Na seda, a palavra aparece oito vezes (duas delas danificadas), e a do julgamento, que é o nome, tem a mesma forma das linhas. [[Unearthing the Changes]] escreve aqui um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EA49 ([[]]).
 * 爰 e 渙 têm sons próximos (ambos com a rima -uan).
 * O nome ⿱⿰睿爰廾 só descreve a forma impressa (a parte da esquerda é parecida com 睿); não o encontramos no Unicode.
+* O nome e as linhas, comparados nos 25 hexagramas de que resta o nome: [[Names and lines]].
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

@@ -24,6 +24,7 @@ In the name of [[Hex59]] (渙), the Shanghai manuscript writes a character with 
 * The Mawangdui manuscript and the received text have 渙. On the silk the word appears eight times (two of them damaged), and the one of the judgement, which is the name, has the same form as those of the lines. [[Unearthing the Changes]] writes here a character of its own, from the Unicode private-use area, with the same form: U+EA49 ([[]]).
 * 爰 and 渙 have close sounds (both with the rhyme -uan).
 * The name ⿱⿰睿爰廾 only describes the printed form (the left part is like 睿); we did not find it in Unicode.
+* The name and the lines, compared in the 25 hexagrams whose name survives: [[Names and lines]].
 
 ### Old forms
 Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].

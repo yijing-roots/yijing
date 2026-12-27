@@ -21,6 +21,7 @@ No [[Hex32L3]] (不恆其德) e no [[Hex32L5]] (恆其德), o Manuscrito de Xang
     * 𠄨 (⿳一外一): a lua (月, na tira) entre dois traços, o céu e a terra: "constante" (veja [[𠄨-sh]]).
 * No mesmo hexagrama, o nome e o 恆 das linhas 1 e 6 são escritos só [[𠄨-sh]], sem 糸.
 * Aparece em: [[Hex32L3]] e [[Hex32L5]].
+* O nome e as linhas, comparados nos 25 hexagramas de que resta o nome: [[Names and lines]].
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

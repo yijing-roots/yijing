@@ -23,6 +23,7 @@ O nome do [[Hex32]] (恆) é escrito no Manuscrito de Xangai sem o coração (�
 * O Manuscrito de Mawangdui também escreve sem o coração: [[亙-mw]], a lua entre dois traços (corrigido em 2026-12-11, seguindo as fotos; antes dizíamos que tinha 恆, como os editores imprimem).
 * Aparece em: [[Hex32]] (nome e julgamento), [[Hex32L1]] e [[Hex32L6]].
 * Também no [[Hex05L1]] (利用恆), escrito 利用𠄨 ([[Shangbo III]], p.18 do PDF, tira 2), e no [[Hex16L5]] (恆不死), escrito 𠄨不死 ([[Shangbo III]], p.31 do PDF, tira 15); o mesmo caractere com que os editores escrevem o nome do [[Hex32]] (恆).
+* O nome e as linhas, comparados nos 25 hexagramas de que resta o nome: [[Names and lines]].
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

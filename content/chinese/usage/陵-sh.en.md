@@ -44,6 +44,7 @@ In [[Hex52L2]] (不拯其隨), the 隨 of the received text is also written this
     * According to the editors, the form on the strip has 坴 (⿱圥土, heaped earth) with 又 (the hand), and without the 又 it becomes 陸 ([[陸-sh]]); or it is an abbreviated 隓 (⿰阝𢀡: the hands that bring down the earth of the mound).
 * [[Unearthing the Changes]] draws this character as [[unk-char-sui-2]], with the same form.
 * The printed form, 陵, coincides with the common character 陵 ("hill, tomb"), but here it only describes the drawing; the reading is 隨.
+* The name and the lines, compared in the 25 hexagrams whose name survives: [[Names and lines]].
 
 ### Old forms
 Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].
