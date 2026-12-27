@@ -10,6 +10,7 @@ seq:
   gc: 52
 name:
   sources:
+    sg: 歸昧
     re: 歸妹
     tsi: |
       [[⿱⿺辶⿰𠂤帚妹-tsi]]＝
