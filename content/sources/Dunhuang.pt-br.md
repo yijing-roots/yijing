@@ -51,6 +51,26 @@ Os manuscritos de Dunhuang: rolos de papel encontrados em 1900 numa gruta selada
 * Escreve também 無 em 無敢折獄 (o 象).
 
 
+## Caractere por caractere
+Em dezembro de 2026 olhamos, um por um, os 1842 caracteres do texto do Zhouyi que se leem nestes rolos. As correções dos copistas têm a sua página: [[Dunhuang corrections]].
+
+**Formas de escrita.** São os mesmos caracteres, escritos de outro jeito; na transcrição está a forma padrão. Anotamos só o que chamou a atenção, e não comparamos com um dicionário de variantes de Dunhuang.
+* 咎 escrito como 各: a mais frequente (21 vezes, quase todas no P.2530 e no P.2532).
+* 元 com um ponto em cima ([[Hex41]], [[Hex41L5]], [[Hex42L1]], [[Hex42L5]]).
+* 貞 cursivo, como 尸 sobre 之 ([[Hex09L6]], [[Hex10L2]], [[Hex10L5]]).
+* 筮 como 坐 ([[Hex08]]); 夬 como 史 ([[Hex43]]); 无 como 旡 ([[Hex59L3]]); 亡 como 亾 ([[Hex43L4]]).
+* 使 com 彳 em vez de 亻 ([[Hex41L4]]); 吝 com 厶 embaixo ([[Hex40L3]]); 初 com 礻 ([[Hex63]]).
+* 経 por 經 ([[Hex27L2]], [[Hex27L5]]); 朶 por 朵 ([[Hex27L1]]); 葘 por 菑 ([[Hex25L2]]); 湏 por 須 ([[Hex22L2]]).
+* A mesma mão varia: o 嗟 tem 工 no [[Hex30L3]] e algo como 七 no [[Hex30L5]]; os dois 隣 do [[Hex63L5]] são desenhados de modo diferente.
+
+**Seis que ficam em dúvida.** Mantivemos a leitura; a foto não decide.
+* 眚, no [[Hex06L2]]: parece 生; o olho (目) de baixo não se vê, a tinta está fraca.
+* 失, no [[Hex08L5]]: parece 朱 com um ponto a mais; pode ser só o 失 desta mão.
+* 攣, no [[Hex09L5]]: o pé pode ser 手 ou 子 (孿).
+* 祇, no [[Hex29L5]]: o lado esquerdo parece ter dois pontos, 衤 (衹); no [[Hex24L1]] é 礻.
+* 虞, no [[Hex61L1]]: embaixo parece haver 生 ou 圭, não 吳; uma rachadura passa ali.
+* 伐, no [[Hex63L3]]: parece 代 com um ponto.
+
 ## Manuscritos a procurar
 Outros manuscritos de Dunhuang com o Zhouyi que o [[Wang Huaping 2020]] cita (encontrados lendo as páginas e buscando no OCR do livro, que é ruim: a lista pode estar incompleta). Os números são os da coleção Pelliot (伯, Paris) e Stein (斯, Londres); as imagens devem estar no IDP (idp.bl.uk) ou na Gallica. O 校釋 diz que tirou os dados de Dunhuang de 張涌泉《敦煌經部文獻合集》 (中華書局, 2008).
 
