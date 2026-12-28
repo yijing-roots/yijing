@@ -123,7 +123,7 @@ Transcription conventions for `mw` and `sh` (agreed while transcribing; see `con
 * A stroke that the manuscript adds to a common character, or leaves out, is shown too (Cauê, 2026-12-26): the form in Unicode when there is one (亓 for 丌 with a stroke on top), else a usage page with a composed image ([[⿱一不-sh]]); the page says that it is the same word.
 * Keep the silk's marks: the hook-shaped 句讀 mark on the silk (Jicheng prints it as 乚) is written 乚; the ditto mark 重文號 is written ＝ (e.g. 童＝蒙＝ = 童蒙童蒙). A small round dot between the lines (Hex41L1; Jicheng: there it is a 句讀 mark like 乚) is written ・.
 * A wholly lost line is written `mw: …` / `sh: …` (so we know it was checked).
-* `〔X〕` (with 〔 〕) marks a character restored by us from the same manuscript's own surviving text, where the strip or silk with it is lost (丁四新 uses the same brackets); never from the received text. So far only in the name of Hex04: `name.sources.sh` 〔[[尨-sh]]〕, from the 尨 of lines 4-6 (the user asked, 2026-12-10), and `name.sources.mw` 〔蒙〕, from the 蒙 of the lines (2026-12-26).
+* `〔X〕` (with 〔 〕) marks a character restored by us from the same manuscript's own surviving text, where the strip or silk with it is lost (丁四新 uses the same brackets); never from the received text. So far the name of Hex04: `name.sources.sh` 〔[[尨-sh]]〕, from the 尨 of lines 4-6 (the user asked, 2026-12-10), and `name.sources.mw` 〔蒙〕, from the 蒙 of the lines (2026-12-26); and Hex54 `name.sources.xp` 〔歸〕昧, from the 歸昧 of line 1 (Cauê asked, 2026-12-27).
 * The Shanghai strips have coloured marks after the hexagram name and after the last line; we write them as `[[sh-solid-red]]` etc. (see `content/sources/shanghai`).
 * When the photo and Jicheng (for Mawangdui) or the 上博（三） editors (for Shanghai) disagree, follow the photo: we follow the facts, not the authorities (the user, 2026-12-07). Check the photo carefully first (zoom, compare with the same character elsewhere on the manuscript and with forms from other manuscripts); change only when the photo is clear, otherwise keep the editors' form and note the doubt. Keep the usage page, link it from the value, and give the editors' reading there, so the other reading stays visible.
 * A value that starts with `[[` must be written as a `|` block, otherwise YAML reads it as a list and the generator stops (`invalid type: null, expected struct BasePage`).
@@ -141,6 +141,9 @@ Symbol pages (started 2026-12-09, the user asked): one page per thing that the o
 
 #### content/sources
 Stub articles (currently) to provide citation for the sources used - create as needed.
+
+### drafts folder
+Loose ideas for the readings, not on the site (Cauê, 2026-12-27): one file per hexagram (`drafts/Hex48.md`), one statement per line, options and details indented with tabs. What Cauê says yes to goes to the page; the rest waits here.
 
 ### srcmat (ignored in git) and research (in git)
 Contains the source material that is being used for this work. It is ignored from git for copyright reasons but should be available locally:

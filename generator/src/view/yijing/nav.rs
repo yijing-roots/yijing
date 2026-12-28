@@ -159,6 +159,12 @@ pub fn hex_nav(ctx: &mut Ctx, hexes: &[HexInfo], stem: &str) -> Markup
   let cur = &hexes[pos];
   let prev = if pos > 0 { hexes.get(pos - 1) } else { None };
   let next = hexes.get(pos + 1);
+  // "Hexagrama 9 - A Muda Velada (pequena entrega)" when we have a name for it; the blank-page mode shows only the number
+  let label = |h: &HexInfo| {
+    let plain = format!("{} {}", ctx.t.hexagram, h.num);
+    match h.base.title.get(lang).and_then(|t| t.split_once(" - ")) { Some((_, m)) => (format!("{} - {}", plain, m), Some(plain)), None => (plain, None) }
+  };
+  let (cur_label, prev_label, next_label) = (label(cur), prev.map(&label).unwrap_or_default(), next.map(&label).unwrap_or_default());
   for c in cur.name.chars().chain(all_label(num).chars()) { ctx.all_chars.insert(c); }
 
   // the lines that exist, in order (7 = 用九/用六)
@@ -176,11 +182,11 @@ pub fn hex_nav(ctx: &mut Ctx, hexes: &[HexInfo], stem: &str) -> Markup
   {
     nav.hexnav aria-label=(ctx.t.hexagram) {
       span.hexnav-hex {
-        @if let Some(p) = prev { a.step href=(hex_url(lang, p.num)) title=(format!("{} {}", ctx.t.hexagram, p.num)) { "‹" } } @else { span.step.off { "‹" } }
-        a.hexnav-cur.cur[line.is_none()] href=(hex_url(lang, num)) title=(format!("{} {}", ctx.t.hexagram, num)) {
+        @if let Some(p) = prev { a.step href=(hex_url(lang, p.num)) title=(prev_label.0) data-drawing=[prev_label.1.as_deref()] { "‹" } } @else { span.step.off { "‹" } }
+        a.hexnav-cur.cur[line.is_none()] href=(hex_url(lang, num)) title=(cur_label.0) data-drawing=[cur_label.1.as_deref()] {
           span.hexglyph { (cur.utf) } " " span.num { (num) } " " span.zh lang="zh-Hant" { (maud::PreEscaped(&cur.name_html)) }
         }
-        @if let Some(p) = next { a.step href=(hex_url(lang, p.num)) title=(format!("{} {}", ctx.t.hexagram, p.num)) { "›" } } @else { span.step.off { "›" } }
+        @if let Some(p) = next { a.step href=(hex_url(lang, p.num)) title=(next_label.0) data-drawing=[next_label.1.as_deref()] { "›" } } @else { span.step.off { "›" } }
       }
       @if !lines.is_empty()
       {
