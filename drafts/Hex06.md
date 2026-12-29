@@ -9,6 +9,9 @@ Hex06, o julgamento
 	O que não cabe em "foi tudo bem"
 		不利涉大川, "não se colhe ao atravessar o Grande Rio", e 終凶, "levar até o fim: armadilha"
 		as duas frases estão no texto recebido, em Mawangdui e em Xangai
+De onde veio esta leitura
+	Esta leitura nasceu num dia de conversa. Achei que tinha corrido tudo bem, e o Yi respondeu com 訟. Fiquei procurando o que tinha travado. Eu tinha falado demais.
+		quando a leitura for para o site: no meio do contexto (Hex06+)
 O nome, 訟
 	言, a fala, e 公, o público, o senhor: a fala diante de alguém
 	nos bronzes de Zhou do Oeste já é o pleito, diante de quem julga
