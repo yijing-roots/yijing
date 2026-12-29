@@ -33,7 +33,8 @@ Cada cópia, lida inteira
 	Xangai, 又孚懥⿱啇心中吉
 		懥: o coração e o pé que não consegue andar
 		⿱啇心: no desenho, 帝 (o deus do alto), uma boca e o coração
-			"a palavra do céu pelo coração": o desenho deixa; ainda não achamos um uso que apoie
+			"a palavra do céu pelo coração": o desenho deixa; nenhum uso que registramos apoia, e há um oposto: nos bronzes, 啻 (a parte de cima) escreve também 敵, "inimigo"
+				talvez só um eco; algo menos espalhafatoso pode servir melhor a este hexagrama
 	Quando as cópias dizem a mesma coisa, dá para escolher a imagem mais bonita; aqui a seda diz outra, e ficam lado a lado
 Hex06L2, Hex06L4
 	不克訟, "não vence a disputa": aqui a palavra pesa para o lado do litígio
