@@ -1,6 +1,16 @@
 ---
-title: Hex44 - context
+title: Hex44 - What Knocks at the Door - context
 ---
+## The name
+* **The copies give different names:** the received text, 姤 (also written 遘, "to meet"); Shanghai, 敂, "to knock, to strike"; Mawangdui, 狗, "the dog"; Haihun, 笱, the fish trap; Tsinghua, [[⿰叀系-tsi]].
+* **敂, to knock:** the [[Shuowen Jiezi]] says 擊也, "to strike", and that it is read like 扣. 錢坫 (18th-19th c.) says that the 扣 of the classics, "to knock", should be 敂 (see the page 敂). In [[Hex17L6]], Shanghai puts the same word beside "to tie" (係而敂之).
+* **Knocking at the door**, in the old texts, with 叩 and 扣:
+    * 凡四方之賓客叩關，則為之告 ([[Zhouli]], 地官): "whenever the guests of the four quarters knock at the border gate, their coming is announced".
+    * 昏暮叩人之門戶，求水火，無弗與者，至足矣 ([[Mengzi]], 盡心上): "at nightfall one knocks at someone's door asking for water and fire, and no one refuses: there is plenty".
+    * 扣門求水，莫弗與者，所饒足也 ([[Huainanzi]], 齊俗訓): "one knocks at the door and asks for water, and no one refuses, because it is abundant".
+* **Our name** *(our interpretation)*: "What Knocks at the Door" follows Shanghai's 敂; the door and the glass of water come from these other texts, not from the hexagram. "To meet" comes from 姤 / 遘, and "without taking" from the 勿用取女 of the judgement: the name joins the copies.
+* **What resists:** the editors read 敂 by its sound, as 姤. And three of the names speak of holding fast: 笱, the trap; the Tsinghua one, read 繫, "tied"; and the 敂 of [[Hex17L6]].
+
 ## Echoes
 * [[Zuozhuan]], 昭公 29 (513 BCE): 蔡墨 names the lines of 乾 by the hexagram they lead to: 在《乾》之《姤》，曰：『潛龍勿用』. The name 姤 appears here for the first time (see [[Hex01L1+]] and [[Early quotations]]).
 

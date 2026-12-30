@@ -1,6 +1,16 @@
 ---
-title: Hex44 - contexto
+title: Hex44 - O Que Bate à Porta - contexto
 ---
+## O nome
+* **As cópias dão nomes diferentes:** o texto recebido, 姤 (também escrito 遘, "encontrar"); Xangai, 敂, "bater"; Mawangdui, 狗, "o cão"; Haihun, 笱, a nassa para peixes; Tsinghua, [[⿰叀系-tsi]].
+* **敂, bater:** o [[Shuowen Jiezi]] diz 擊也, "bater", e que se lê como 扣. 錢坫 (séc. XVIII-XIX) diz que o 扣 dos clássicos, "bater", deveria ser 敂 (ver a página 敂). No [[Hex17L6]], Xangai põe a mesma palavra ao lado de "amarrar" (係而敂之).
+* **Bater à porta**, nos textos antigos, com 叩 e 扣:
+    * 凡四方之賓客叩關，則為之告 ([[Zhouli]], 地官): "sempre que os hóspedes dos quatro cantos batem ao portão da fronteira, avisa-se da sua chegada".
+    * 昏暮叩人之門戶，求水火，無弗與者，至足矣 ([[Mengzi]], 盡心上): "ao anoitecer, bate-se à porta de alguém pedindo água e fogo, e ninguém nega: há de sobra".
+    * 扣門求水，莫弗與者，所饒足也 ([[Huainanzi]], 齊俗訓): "bate-se à porta e pede-se água, e ninguém nega, porque é farta".
+* **O nosso nome** *(interpretação nossa)*: "O Que Bate à Porta" segue o 敂 de Xangai; a porta e o copo d'água vêm desses outros textos, não do hexagrama. "Encontrar" vem do 姤 / 遘, e "sem tomar", do 勿用取女 do julgamento: o nome junta as cópias.
+* **O que resiste:** os editores leem 敂 pelo som, como 姤. E três dos nomes falam de prender: 笱, a nassa; o de Tsinghua, lido 繫, "amarrado"; e o 敂 do [[Hex17L6]].
+
 ## Ecos
 * [[Zuozhuan]], 昭公 29 (513 AEC): 蔡墨 nomeia as linhas de 乾 pelo hexagrama a que levam: 在《乾》之《姤》，曰：『潛龍勿用』. O nome 姤 aparece aqui pela primeira vez (ver [[Hex01L1+]] e [[Early quotations]]).
 
