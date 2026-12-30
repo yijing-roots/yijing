@@ -9,6 +9,7 @@ title: Hex44 - What Knocks at the Door - context
     * 昏暮叩人之門戶，求水火，無弗與者，至足矣 ([[Mengzi]], 盡心上): "at nightfall one knocks at someone's door asking for water and fire, and no one refuses: there is plenty".
     * 扣門求水，莫弗與者，所饒足也 ([[Huainanzi]], 齊俗訓): "one knocks at the door and asks for water, and no one refuses, because it is abundant".
 * **Our name** *(our interpretation)*: "What Knocks at the Door" follows Shanghai's 敂; the door and the glass of water come from these other texts, not from the hexagram. "To meet" comes from 姤 / 遘, and "without taking" from the 勿用取女 of the judgement: the name joins the copies.
+* **Taking and being taken** *(our interpretation)*: the text only says the side of the one who takes, "do not take the woman" (取女). "Or being taken" is the other side of the same word: it serves the one who knocks and the one who opens. It has an echo in [[Hex04L3]], with the same phrase, 勿用取女, and right after it 見金夫，不有躬: she sees the man of metal, and no longer has herself.
 * **What resists:** the editors read 敂 by its sound, as 姤. And three of the names speak of holding fast: 笱, the trap; the Tsinghua one, read 繫, "tied"; and the 敂 of [[Hex17L6]].
 
 ## Echoes

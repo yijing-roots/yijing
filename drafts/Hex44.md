@@ -1,5 +1,7 @@
 Hex44, o nome
-	No site (30/12/2026): O Que Bate à Porta (encontrar sem tomar)
+	No site (30/12/2026): O Que Bate à Porta (encontrar sem tomar nem ser tomado)
+		os dois lados da mesma palavra: quem consulta pode ser quem bate ou quem abre
+		dá para dar uma coisa sem dar a casa junto
 		"não é bem quem, é o que": a mesma pessoa pode bater diferente amanhã
 		com a porta fechada, a gente ouve a batida e ainda não vê o que é: o véu já está aí
 	Outros nomes que ficaram na mesa

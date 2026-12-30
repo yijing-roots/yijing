@@ -9,6 +9,7 @@ title: Hex44 - O Que Bate à Porta - contexto
     * 昏暮叩人之門戶，求水火，無弗與者，至足矣 ([[Mengzi]], 盡心上): "ao anoitecer, bate-se à porta de alguém pedindo água e fogo, e ninguém nega: há de sobra".
     * 扣門求水，莫弗與者，所饒足也 ([[Huainanzi]], 齊俗訓): "bate-se à porta e pede-se água, e ninguém nega, porque é farta".
 * **O nosso nome** *(interpretação nossa)*: "O Que Bate à Porta" segue o 敂 de Xangai; a porta e o copo d'água vêm desses outros textos, não do hexagrama. "Encontrar" vem do 姤 / 遘, e "sem tomar", do 勿用取女 do julgamento: o nome junta as cópias.
+* **Tomar e ser tomado** *(interpretação nossa)*: o texto só diz o lado de quem toma, "não tome a mulher" (取女). "Nem ser tomado" é o outro lado da mesma palavra: serve a quem bate e a quem abre. Tem um eco no [[Hex04L3]], com a mesma frase, 勿用取女, e logo depois 見金夫，不有躬: ela vê o homem de metal, e já não tem a si mesma.
 * **O que resiste:** os editores leem 敂 pelo som, como 姤. E três dos nomes falam de prender: 笱, a nassa; o de Tsinghua, lido 繫, "amarrado"; e o 敂 do [[Hex17L6]].
 
 ## Ecos

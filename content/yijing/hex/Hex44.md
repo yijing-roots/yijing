@@ -1,7 +1,7 @@
 ---
 title:
-  pt-br: Hex44 - O Que Bate à Porta (encontrar sem tomar)
-  en: Hex44 - What Knocks at the Door (to meet without taking)
+  pt-br: Hex44 - O Que Bate à Porta (encontrar sem tomar nem ser tomado)
+  en: Hex44 - What Knocks at the Door (to meet without taking or being taken)
 seq:
   kingwen: 44
   utf: ䷫
@@ -22,8 +22,8 @@ name:
     hh: "下經 14"
   source_tips:
     sg:
-      pt-br: "O nosso texto sugerido segue o nome de Xangai, 敂, bater. A porta não está no nome: vem de outros textos antigos, onde se bate (叩) ao portão ou à porta de alguém. O encontrar vem do texto recebido (姤, lido 遘), e o sem tomar, do julgamento (勿用取女). Outras cópias têm outros nomes: amarrado (Tsinghua), a nassa de peixes (Haihun). Leitura nossa. Ver [[Hex44+]]."
-      en: "Our suggested text follows the Shanghai name, 敂, to knock, to strike. The door is not in the name: it comes from other old texts, where one knocks (叩) at a gate or at someone's door. The meeting comes from the received text (姤, read 遘), and the not taking from the judgement (勿用取女). Other copies have other names: tied (Tsinghua), the fish trap (Haihun). Our reading. See [[Hex44+]]."
+      pt-br: "O nosso texto sugerido segue o nome de Xangai, 敂, bater. A porta não está no nome: vem de outros textos antigos, onde se bate (叩) ao portão ou à porta de alguém. O encontrar vem do texto recebido (姤, lido 遘), e o sem tomar, do julgamento (勿用取女); o nem ser tomado é o outro lado da moeda, leitura nossa. Outras cópias têm outros nomes: amarrado (Tsinghua), a nassa de peixes (Haihun). Leitura nossa. Ver [[Hex44+]]."
+      en: "Our suggested text follows the Shanghai name, 敂, to knock, to strike. The door is not in the name: it comes from other old texts, where one knocks (叩) at a gate or at someone's door. The meeting comes from the received text (姤, read 遘), and the not taking from the judgement (勿用取女); the not being taken is the other side of the coin, our reading. Other copies have other names: tied (Tsinghua), the fish trap (Haihun). Our reading. See [[Hex44+]]."
     hh:
       pt-br: "Glosa da tira: 笱者，笱也: a glosa repete o nome (笱, a nassa de bambu para peixes). Li Ling lê 姤."
       en: "The slip's gloss: 笱者，笱也: the gloss repeats the name (笱, the bamboo fish trap). Li Ling reads 姤."
@@ -32,11 +32,11 @@ name:
     pt-br:
       - phrases:
           - o: 敂
-            t: O Que Bate à Porta (encontrar sem tomar)
+            t: O Que Bate à Porta (encontrar sem tomar nem ser tomado)
     en:
       - phrases:
           - o: 敂
-            t: What Knocks at the Door (to meet without taking)
+            t: What Knocks at the Door (to meet without taking or being taken)
 
 zhouyi: # judgement
   sources:
