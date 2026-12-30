@@ -34,3 +34,5 @@ The silk commentaries from tomb 3 at Mawangdui (closed in 168 BCE; see [[Mawangd
 
 ## Readings
 * **The fish and the encounter** *(our interpretation)*: for 聞一多 ([[Wen Yiduo]], 說魚), in the Yi and in the poems the fish is the hidden word for the mate. 姤 speaks of a woman in the judgement (女壯，勿用取女) and of fish in the kitchen in the lines (包有魚, L2; 包无魚, L4): read this way, the mate is there or is not there. We do not know whether he himself read this hexagram this way. See [[Hidden speech]].
+
+The talk of 2026-12-30, where the name came from (line 3 is still open; in Portuguese): [in the repository](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-30%20Hex44.md).

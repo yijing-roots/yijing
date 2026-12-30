@@ -34,3 +34,5 @@ Os comentários em seda do túmulo 3 de Mawangdui (fechado em 168 AEC; ver [[Maw
 
 ## Leituras
 * **O peixe e o encontro** *(interpretação nossa)*: para 聞一多 ([[Wen Yiduo]], 說魚), no Yi e nos poemas o peixe é a palavra escondida para o par. O 姤 fala de uma mulher no julgamento (女壯，勿用取女) e de peixe na cozinha nas linhas (包有魚, L2; 包无魚, L4): lido assim, o par está ou não está ali. Não sabemos se ele mesmo leu assim este hexagrama. Ver [[Hidden speech]].
+
+A conversa de 2026-12-30, de onde saiu o nome (a linha 3 ainda está aberta): [no repositório](https://github.com/yijing-roots/yijing/blob/main/research/conversas/2026-12-30%20Hex44.md).
