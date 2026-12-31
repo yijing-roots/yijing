@@ -54,7 +54,7 @@ zhouyi: # judgement
           - o: 女藏
             t: "A mulher guarda `[a sua força]`."
           - o: 勿用取女
-            t: "Não use isto para tomar uma mulher `[nem para ser tomado]`."
+            t: "Não use isto para tomar uma mulher `[ou ser tomado]`."
     en:
       - phrases:
           - o: 敂
@@ -62,7 +62,7 @@ zhouyi: # judgement
           - o: 女藏
             t: "The woman keeps `[her strength]`."
           - o: 勿用取女
-            t: "Do not use this to take a woman `[nor to be taken]`."
+            t: "Do not use this to take a woman `[or be taken]`."
   source_tips:
     sg:
       pt-br: "O texto que lemos, a lápis: 敂 e 藏 (guardar, esconder) são de Xangai; o recebido e Mawangdui têm 壯 (forte). Como chegamos aqui, e as dúvidas: [[Hex44+]]."

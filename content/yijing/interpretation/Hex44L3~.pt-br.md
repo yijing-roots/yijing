@@ -7,7 +7,9 @@ Vem enfeitada até os pés, com passo cuidadoso.
 Há perigo. Não há grande mal.
 
 ## A imagem
-*Em andamento: por enquanto, só duas coisas. Voltamos para completar.*
+*Em andamento: por enquanto, só os tópicos. Voltamos para completar.*
+
+Uma cena assim ajuda a pensar sobre o que deixamos entrar sem perceber o que traz.
 
 A mulher é a imagem. O que bate pode ser qualquer pedido.
 

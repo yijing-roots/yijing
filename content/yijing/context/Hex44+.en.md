@@ -17,7 +17,7 @@ title: Hex44 - What Knocks at the Door - context
 * **Our translation** *(our interpretation)* hears both: "keeps" is what Shanghai writes; "her strength", in brackets, comes from the 壯 of the other copies.
 * **What resists:** Shanghai also writes 藏 in place of 壯 in [[Hex43L3]] (the face) and [[Hex59L1]] (the horse), where "to hide" does not fit well; and the [[Tsinghua Biegua]] writes the name of [[Hex34]], 大壯, with 臧. It may be only a way of writing "strong".
 * **勿用取女** is the same in [[Hex04L3]]. In [[Hex31]] it is the opposite: 取女吉, taking a wife is auspicious. The Yi is not against the meeting; here, not in this way *(our interpretation)*. "Do not use this" reads 用 as "to use (this answer)"; it can also be read simply as "do not take".
-* **To take a woman** (取女) is the old way of saying "to marry"; one copy writes 娶, "to take a wife". The text does not say who is asking: the same words, "to take a woman", serve the one who takes and the one who would be taken. Hence the "nor to be taken", in brackets *(our interpretation)*.
+* **To take a woman** (取女) is the old way of saying "to marry"; one copy writes 娶, "to take a wife". The text does not say who is asking: the same words, "to take a woman", serve the one who takes and the one who would be taken. Hence the "or be taken", in brackets *(our interpretation)*.
     * **In favour:** the [[Tuanzhuan]] explains 勿用取女，不可與長也, "one cannot last together with her": it speaks of the two. And in [[Hex04L3]], after the same phrase, comes 不有躬, "she is not her own mistress".
     * **What resists:** in the phrase, the one taken is the woman (女 comes after 取); and, on the side of the girl who marries, the Yi usually says 歸, "to return home" (女歸吉, [[Hex53]]; and the name of [[Hex54]]).
 

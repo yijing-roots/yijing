@@ -7,7 +7,9 @@ It comes adorned down to its feet, with a careful step.
 There is danger. There is no great harm.
 
 ## The image
-*In progress: only two things for now. We will come back to complete it.*
+*In progress: only the topics for now. We will come back to complete it.*
+
+A scene like this helps us think about what we let in without noticing what it brings.
 
 The woman is the image. What knocks can be any request.
 
