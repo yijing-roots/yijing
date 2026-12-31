@@ -220,3 +220,6 @@ scratchpad dumps). showsh.py / setsh2.py / setmw.py still use the old key names:
 * `backup_conversas.sh [DEST]`: copies the Claude Code transcripts and memory of this project to /home/machina/backup-conversas (hourly, from 元's session), and runs `talk_extract.py`.
 * `talk_extract.py [DEST]`: our conversation only (Cauê's words and 元's replies, no tool outputs, agent reports or automated prompts), one markdown file per day.
 * The weekly copy to the encrypted USB drive is a script outside the repository, run by Cauê with sudo.
+
+## senses.py
+The senses in pencil: `where C` lists every place that already translates C (names, lines, readings, drafts); `set C PT EN --from "HexNNLk"` makes a sense the title of the character page (the drawing goes to `drawing_title`) and writes it in `research/senses.yaml` with its origin; `unset C` puts the drawing back; `check` compares the register with the titles and with the translations the senses come from.

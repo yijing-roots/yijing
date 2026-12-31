@@ -1,0 +1,50 @@
+# The senses given to character pages, in pencil (written by research/tools/senses.py).
+# from: where the sense comes from (a page with our translation, or a talk).
+其:
+  pt-br: seu, sua
+  en: its, his, her
+  from: Hex55L2
+若:
+  pt-br: assim
+  en: thus
+  from: Hex55L2
+剖:
+  pt-br: a partilha
+  en: sharing
+  from: Hex55L2
+敂:
+  pt-br: bater
+  en: to knock, to strike
+  from: Hex44
+昧:
+  pt-br: o escuro antes da manhã
+  en: the dark before morning
+  from: Hex54
+蓺:
+  pt-br: a muda, plantar
+  en: the seedling, to plant
+  from: Hex09
+不:
+  pt-br: não
+  en: not
+  from: the opening of its own page; talk of 2026-12-30
+大:
+  pt-br: grande
+  en: big, great
+  from: the opening of its own page; talk of 2026-12-30
+用:
+  pt-br: usar
+  en: to use
+  from: the opening of its own page; talk of 2026-12-30
+勿:
+  pt-br: não faças
+  en: do not
+  from: the opening of its own page; talk of 2026-12-30
+行:
+  pt-br: o passo
+  en: the step, the walk
+  from: talk of 2026-12-30 on Hex44L3+ (其行, the same form in Hex50L3+)
+于:
+  pt-br: em, a
+  en: in, at, to
+  from: the opening of its own page; talk of 2026-12-30
