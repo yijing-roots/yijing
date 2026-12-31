@@ -1885,6 +1885,10 @@ article.hex .name-tr .translation { display: block; margin: 0; padding: 0; borde
 article.hex .name-tr .tr-row { display: block; margin: 0; padding: 0; }
 article.hex .name-tr .tr-row:hover { background: none; }
 article.hex .name-tr .tr-t { padding: 0; letter-spacing: 0.06em; color: var(--color); }
+/* a long name breaks into lines of about the same length, not one word alone on the last */
+article.hex .name-tr .tr-t { text-wrap: balance; }
+/* the brackets that end a name, on a line of their own, lower: the name first, then what explains it */
+article.hex .name-tr .aside { display: block; margin-top: 0.25rem; font-size: var(--text-small); color: var(--muted); }
 /* a name translated as one phrase: the small Chinese beside it would only repeat the big character above */
 article.hex .name-tr .tr-row:only-child .tr-zh { display: none; }
 /* a name translated phrase by phrase (two words glossed apart): each phrase with its Chinese, quiet, inline */
@@ -1892,7 +1896,11 @@ article.hex .name-tr .tr-zh { display: inline; margin-right: 0.75em; }
 article.hex .name-tr .tr-by { text-align: center; }
 
 /* name → text: a breath, smaller than the one after the figure (the name and the judgement belong together) */
-article.hex h2.vh + section.sources { margin-top: calc(var(--section-gap) * 0.75); }
+/* (when our suggested text, sg, is shown, the text is wrapped in div.ours, and div.blank-only takes its place in
+ * the blank-page mode: the same breath there, or the text sticks to the name, as in Hex44) */
+article.hex h2.vh + section.sources,
+article.hex h2.vh + .ours > section.sources:first-child,
+article.hex h2.vh + .ours + .blank-only > section.sources:first-child { margin-top: calc(var(--section-gap) * 0.75); }
 
 /* "As nossas vozes" opened, when X~ has no summary: the line "A nossa leitura: sempre uma aproximação." heads
  * the fold (the fold is then the whole interpretation), on the left like the voices under it */

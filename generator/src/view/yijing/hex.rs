@@ -284,6 +284,30 @@ fn translation(ctx: &mut Ctx, db: &DB, docs: &mut Document, entry: &crate::model
   }
 }
 
+/** The brackets that end a translated name, "O Que Bate à Porta (encontrar…)", go in a span of their own: css .name-tr
+ * .aside puts them on a line apart, smaller (Vão and Cauê, 2026-12-31). Only here: titles and links keep one line. */
+fn name_aside(name: Markup) -> Markup
+{
+  const OPEN: &str = "<div class=\"tr-t\">";
+  let s = name.into_string();
+  let mut parts = s.split(OPEN);
+  let mut out = parts.next().unwrap_or_default().to_owned();
+  for part in parts
+  {
+    out.push_str(OPEN);
+    let end = part.find("</div>").unwrap_or(part.len());
+    let (text, rest) = part.split_at(end);
+    match text.rfind(" (").filter(|_| text.ends_with(')'))
+    {
+      Some(i) if i > 0 =>
+        out.push_str(&format!("{} <span class=\"aside\">{}</span>", &text[..i], &text[i + 1..])),
+      _ => out.push_str(text),
+    }
+    out.push_str(rest);
+  }
+  maud::PreEscaped(out)
+}
+
 /**
  * A hexagram or line page. Open: the figure, the name, the received text, our translations and the summary of our
  * interpretation (the page X~, under its own heading: a reading, kept apart from the facts). Folded, each behind a
@@ -326,7 +350,7 @@ pub fn body(ctx: &mut Ctx, db: &DB, page: &HexPage, base: &crate::model::BasePag
       // the name is a live character like the others (its page, its tooltip, every other 困 marked on hover);
       // our translation of it right under it, as its caption (css .name-tr)
       @if let Some(n) = &name_zh { h1.chinese { (n) } }
-      @if let Some(tr) = name_tr { div.name-tr.ours { (tr) } }
+      @if let Some(tr) = name_tr { div.name-tr.ours { (name_aside(tr)) } }
       h2.vh { ("Zhou Yi") }
     }
     @if let Some(t) = text { (t) }
@@ -435,4 +459,20 @@ fn group_variants(vs: &[crate::model::yijing::variants::Variant]) -> Vec<(String
   for g in out.iter_mut() { g.2.sort_by_key(|(_, x)| rank(x.s)); }
   out.sort_by_key(|g| rank(g.2[0].1.s));
   out
+}
+
+#[cfg(test)]
+mod tests
+{
+  use super::*;
+
+  fn aside(s: &str) -> String { name_aside(maud::PreEscaped(format!("<div class=\"tr-t\">{s}</div>x"))).into_string() }
+
+  #[test]
+  fn the_final_brackets_of_a_name_are_set_apart()
+  {
+    assert_eq!(aside("A Muda (pequena)"), "<div class=\"tr-t\">A Muda <span class=\"aside\">(pequena)</span></div>x");
+    assert_eq!(aside("Encobrimento"), "<div class=\"tr-t\">Encobrimento</div>x");
+    assert_eq!(aside("A (b) c"), "<div class=\"tr-t\">A (b) c</div>x");
+  }
 }
