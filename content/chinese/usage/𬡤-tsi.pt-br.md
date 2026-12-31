@@ -1,7 +1,7 @@
 ---
 title: 𬡤 por 坎 (manuscrito de Tsinghua)
 ---
-O nome do trigrama 坎 ([[Hex29]]) no [[Tsinghua Shifa]] (o 《筮法》 das tiras de Tsinghua, c. 300 AEC), lido 勞 pelos editores. Os editores dizem que o 筮法 escreve 坎 sempre assim; por exemplo quatro vezes nas tiras 37 e 38 (seção 21, as quatro estações).
+O nome do trigrama 坎 ([[Hex29]]) no [[Tsinghua Shifa]] (o 《筮法》 das tiras de Tsinghua, c. 300 AEC), lido 勞 pelos editores. Os editores dizem que o 筮法 escreve 坎 sempre assim; por exemplo três vezes nas tiras 37 (duas) e 38 (seção 21, as quatro estações); a quarta, no inverno, falta na tira, e os editores a restauram entre colchetes.
 
 ![Manuscrito](/chinese/pict/𬡤-tsi-original.png)
 

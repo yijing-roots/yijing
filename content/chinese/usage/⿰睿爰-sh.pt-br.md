@@ -22,6 +22,7 @@ Nas linhas do [[Hex59]], onde o texto recebido tem 渙 ("dispersar, dissolver"),
 * Aparece em [[Hex59L2]], [[Hex59L3]], [[Hex59L4]] (duas vezes), [[Hex59L5]] (duas vezes) e [[Hex59L6]].
 * [[Unearthing the Changes]] usa um caractere próprio, da área de uso privado do Unicode, com a mesma forma: U+EB13 ([[]]), por exemplo no [[Hex59L2]].
 * O nome ⿰睿爰 só descreve a forma impressa; não o encontramos no Unicode.
+* O nome e as linhas, comparados nos 25 hexagramas de que resta o nome: [[Names and lines]].
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

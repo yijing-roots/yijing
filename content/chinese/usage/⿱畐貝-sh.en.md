@@ -16,6 +16,10 @@ In [[Hex15L5]] (不富以其鄰), where the received text has 富 ("rich, wealth
 
 * The editors' note (PDF p.158): the character is probably a variant of 富; "the text of the strips has 貝 and 畐"; they quote the 說文繫傳: "畐，滿也" ("畐 is full"), and say it is a character of combined meaning (會意): goods (貝) that fill up. They quote the [[Guangyun]]: "富，豐於財也" ("富 is to have goods in abundance").
 * In the photo, the piece is worn: there seems to be a part on top (with horizontal strokes, like 畐) and two legs below (like those of 貝), one over the other and not side by side. Enlarged (2026-12-08), the photo shows a single column: the horizontal strokes of 畐 on top and the two legs of the Chu 貝 below, with nothing at the side. The hand copy of the [[Shangbo Duben III]] also stacks the two (see below). That is why this page has been called ⿱畐貝 since 2026-12-08 (before, ⿰貝畐, the editors' print).
+* The same character is in another text of the same book, the 彭祖 (slip 8), and there the photo is clear: the jar (畐) above, the shell (貝) below, although the editors print it side by side there too (our comparison; see [[富]]):
+
+  ![彭祖, slip 8](/chinese/pict/⿰貝畐-sh3-pengzu-08-original.png) — [[Shangbo III]], 彭祖, slip 8
+
 * **Composition:** ⿱畐貝 (in the photo); ⿰貝畐 in the editors' print.
     * 貝: the shell, which served as money.
     * 畐: a jar with a full belly (the upper part of 富 and of 福).

@@ -3,7 +3,7 @@ title: Hex01L4 - context
 ---
 ## The words in their time
 * **躍 … 淵**
-    * 鳶飛戾天，魚躍于淵 ([[Shijing]], 大雅 旱麓): "the kite flies up to heaven, the fish leaps in the depths of the waters". The leap in the abyss and the flight in the sky, together as in this line and in [[Hex01L5]]. The [[Liji]] (中庸) quotes the verse: 言其上下察也, "it speaks of what is seen above and below".
+    * 鳶飛戾天，魚躍于淵 ([[Shijing]], 大雅 旱麓): "the kite flies up to heaven, the fish leaps in the river pool". The leap in the pool and the flight in the sky, together as in this line and in [[Hex01L5]]. The [[Liji]] (中庸) quotes the verse: 言其上下察也, "it speaks of what is seen above and below".
     * 魚潛在淵，或在于渚 ([[Shijing]], 小雅 鶴鳴): "the fish hidden in the depths of the waters, or else by the islet": 或 and 在淵, as here (see [[Hex01L1+]]).
     * 躍躍毚兔，遇犬獲之 ([[Shijing]], 小雅 巧言): "the clever hare leaps and leaps: it meets the dog and is caught".
 

@@ -1,7 +1,7 @@
 ---
 title: "⿱來土 for 震 (Tsinghua Shifa)"
 ---
-One of the two forms of the name of the trigram 震 ([[Hex51]]) in the [[Tsinghua Shifa]] (the 《筮法》 of the Tsinghua strips, c. 300 BCE): in section 21 ("四季吉凶", the four seasons), four times, on strips 37 and 38. The other form, in section 24, is [[⿱䢅日-tsi]].
+One of the two forms of the name of the trigram 震 ([[Hex51]]) in the [[Tsinghua Shifa]] (the 《筮法》 of the Tsinghua strips, c. 300 BCE): in section 21 ("四季吉凶", the four seasons), three times, on strips 37 (twice) and 38; the fourth, in autumn, is missing on the strip, and the editors restore it in brackets. The other form, in section 24, is [[⿱䢅日-tsi]].
 
 ![Manuscript](/chinese/pict/⿱來土-tsi-original.png)
 

@@ -1,7 +1,7 @@
 ---
 title: 巺 por 巽 (manuscrito de Tsinghua)
 ---
-O nome do trigrama 巽 ([[Hex57]]) no [[Tsinghua Shifa]] (o 《筮法》 das tiras de Tsinghua, c. 300 AEC): na seção 21 ("四季吉凶", as quatro estações), quatro vezes, nas tiras 37 e 38, sempre logo depois de [[⿱來土-tsi]] (震). As quatro têm a mesma forma.
+O nome do trigrama 巽 ([[Hex57]]) no [[Tsinghua Shifa]] (o 《筮法》 das tiras de Tsinghua, c. 300 AEC): na seção 21 ("四季吉凶", as quatro estações), três vezes, nas tiras 37 (duas) e 38, sempre logo depois de [[⿱來土-tsi]] (震); a quarta, no outono, falta na tira, e os editores a restauram entre colchetes. Aparece também nas tiras 40 (duas vezes), 50 (duas vezes) e 53. As oito têm a mesma forma.
 
 ![Manuscrito](/chinese/pict/巺-tsi-original.png)
 
@@ -17,7 +17,7 @@ O nome do trigrama 巽 ([[Hex57]]) no [[Tsinghua Shifa]] (o 《筮法》 das tir
 * **Composição:** ⿱⿰㔾㔾丌
     * 㔾 (卩): uma pessoa ajoelhada, de perfil. Duas, lado a lado.
     * 丌: uma base, uma mesa baixa ou um suporte (dois traços horizontais sobre duas pernas).
-    * Na foto: as duas pessoas ajoelhadas em cima, claras, e embaixo dois traços horizontais e duas pernas abertas, sem os dois traços verticais de 共 (as "duas mãos" da forma comum 巽 = ⿱巳巳共). Por isso escrevemos 巺 (a forma ⿳⿰巳巳一八, que o [[Shuowen Jiezi]] dá como a principal), e não 巽. As quatro ocorrências (tira 37, em cima e embaixo; tira 38, duas vezes) têm o mesmo desenho.
+    * Na foto: as duas pessoas ajoelhadas em cima, claras, e embaixo dois traços horizontais e duas pernas abertas, sem os dois traços verticais de 共 (as "duas mãos" da forma comum 巽 = ⿱巳巳共). Por isso escrevemos 巺 (a forma ⿳⿰巳巳一八, que o [[Shuowen Jiezi]] dá como a principal), e não 巽. As três ocorrências da seção 21 (tira 37, em cima e embaixo; tira 38, embaixo) têm o mesmo desenho.
 * Os editores não comentam a forma; o [[Wang Huaping 2020]] não registra variante do 筮法 para 巽 (não há linha no nosso levantamento).
 
 ### Formas antigas

@@ -3,7 +3,7 @@ title: Hex01L4 - contexto
 ---
 ## As palavras no seu tempo
 * **躍 … 淵**
-    * 鳶飛戾天，魚躍于淵 ([[Shijing]], 大雅 旱麓): "o milhafre voa até o céu, o peixe salta no fundo das águas". O salto no abismo e o voo no céu, juntos como nesta linha e em [[Hex01L5]]. O [[Liji]] (中庸) cita o verso: 言其上下察也, "fala do que se vê em cima e embaixo".
+    * 鳶飛戾天，魚躍于淵 ([[Shijing]], 大雅 旱麓): "o milhafre voa até o céu, o peixe salta no poço do rio". O salto no poço e o voo no céu, juntos como nesta linha e em [[Hex01L5]]. O [[Liji]] (中庸) cita o verso: 言其上下察也, "fala do que se vê em cima e embaixo".
     * 魚潛在淵，或在于渚 ([[Shijing]], 小雅 鶴鳴): "o peixe escondido no fundo das águas, ou então na ilhota": 或 e 在淵, como aqui (ver [[Hex01L1+]]).
     * 躍躍毚兔，遇犬獲之 ([[Shijing]], 小雅 巧言): "a lebre esperta salta e salta: encontra o cão e é pega".
 

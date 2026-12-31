@@ -20,6 +20,7 @@ No [[Hex17L4]] (隨有獲), onde o texto recebido tem 隨 ("seguir"), o Manuscri
     * É a forma de [[陵-sh]] sem o 又 (a mão).
 * [[Unearthing the Changes]] usa aqui o mesmo [[unk-char-sui-2]] do nome.
 * A forma impressa coincide com o caractere comum 陸 ("terra firme"), mas aqui só descreve o desenho.
+* O nome e as linhas, comparados nos 25 hexagramas de que resta o nome: [[Names and lines]].
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

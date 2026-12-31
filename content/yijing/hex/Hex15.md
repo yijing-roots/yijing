@@ -12,7 +12,7 @@ name:
   sources:
     re: 謙
     tsi: 謙
-    mw: 嗛
+    mw: 〔嗛〕
     wj: 陵
     ma: 兼
     sh: |

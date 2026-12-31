@@ -42,3 +42,4 @@ Segundo o [[Shangbo Jishi III]], p.97-98 do livro (p.101-102 do PDF), sobre o [[
 * (Editores) É 虘/摣, "pegar", ou é usado pelo som por 且.
 * *(Interpretação nossa, a verificar)* Se a parte de baixo é o 且 do 虘 escrito à maneira de Chu (veja o 虘 de 上博 acima), o caractere seria simplesmente 虘, e o 且 de Mawangdui seria a mesma palavra sem o 虍.
 * *(Interpretação nossa, a verificar)* Lido como "pegar", o [[Hex40L3]] ficaria: "carregando às costas, pega e monta no carro": a pessoa que agarra o que não é seu e se exibe, e por isso atrai os ladrões. O tigre (虍) no desenho reforça a ideia de agarrar com as garras.
+    * Contra isso: nas tiras de Tsinghua, um caractere da mesma família (虍, 且 e a mão) está em três frases claras, e em todas é só "e ainda" ([[且]]). O peso vai para "carrega às costas e ainda monta" (comparação nossa).

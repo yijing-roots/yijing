@@ -110,7 +110,7 @@ Onde Mawangdui tem 復 e o texto recebido não tem 孚 nem 復:
 * [[Hex50L4]]: re 鼎折足，覆公餗 — mw □折足**復**公莡; xp 覆. Os comentários de Mawangdui [[Ersanzi wen]] e [[Yao]] também têm 復 ([[Wang Huaping 2020]] p.353).
 
 Onde Xangai tem [[⿺辶复-sh]] ou 复 e o texto recebido não tem 復:
-* [[Hex25]]: re 其匪正有眚 — sh 丌非**[[⿺辶复-sh]]**又[[⿱青示-sh]]; Fuyang 其非[[𨒌-fu]]有眚; Mawangdui 非正. Onde o texto recebido tem 正 ("correto"), Xangai e Fuyang têm um caractere com 辶 (Fuyang, [[𨒌-fu]]; não verifiquei se é o mesmo).
+* [[Hex25]]: re 其匪正有眚 — sh 丌非**[[⿺辶复-sh]]**又[[⿱眚示-sh]]; Fuyang 其非[[𨒌-fu]]有眚; Mawangdui 非正. Onde o texto recebido tem 正 ("correto"), Xangai e Fuyang têm um caractere com 辶 (Fuyang, [[𨒌-fu]]; não verifiquei se é o mesmo).
 * [[Hex26L2]]: re 輿說輹 (o eixo, a peça da roda) — sh 車敓**复**; mw [[緮-mw]].
 
 Nas notas de adivinhação de Fuyang (texto que não está no Zhouyi recebido), 復 aparece em [[Hex20L3]] (…先進而後退復□…), [[Hex24L2]] (出妻皆復, "as esposas mandadas embora, todas voltam") e [[Hex27L3]] (十年之後乃復, "depois de dez anos, então volta").

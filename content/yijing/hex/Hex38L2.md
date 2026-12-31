@@ -9,7 +9,7 @@ zhouyi: # judgement
       九二：遇主于巷，无咎。
     fu: …厲不得
     mw: 九二无咎乚九二愚主于巷无咎乚
-    sh: 九二遇宔于衖亡咎
+    sh: 九二遇宔于[[衖-sh]]亡咎
     dh: 九二遇主于巷无咎
   source_notes:
     dh: P.3683

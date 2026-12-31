@@ -20,6 +20,7 @@ In [[Hex17L4]] (隨有獲), where the received text has 隨 ("to follow"), the S
     * It is the form of [[陵-sh]] without the 又 (the hand).
 * [[Unearthing the Changes]] uses here the same [[unk-char-sui-2]] as in the name.
 * The printed form coincides with the common character 陸 ("dry land"), but here it only describes the drawing.
+* The name and the lines, compared in the 25 hexagrams whose name survives: [[Names and lines]].
 
 ### Old forms
 Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].

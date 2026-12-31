@@ -44,6 +44,7 @@ No [[Hex52L2]] (不拯其隨), o 隨 do texto recebido também é escrito assim:
     * Segundo os editores, a forma da tira tem 坴 (⿱圥土, a terra amontoada) com 又 (a mão), e sem o 又 vira 陸 ([[陸-sh]]); ou é 隓 abreviado (⿰阝𢀡: as mãos que derrubam a terra do monte).
 * [[Unearthing the Changes]] desenha este caractere como [[unk-char-sui-2]], com a mesma forma.
 * A forma impressa, 陵, coincide com o caractere comum 陵 ("colina, túmulo"), mas aqui ela só descreve o desenho; a leitura é 隨.
+* O nome e as linhas, comparados nos 25 hexagramas de que resta o nome: [[Names and lines]].
 
 ### Formas antigas
 Imagens do [[Zi Tools]]; referências e explicação do [[CUHK Lexis]].

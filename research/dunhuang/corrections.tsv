@@ -1,0 +1,81 @@
+# Corrections seen on the Dunhuang scrolls (our reading of the BnF photos, 2026-12-26). x y = centre in pixels of research/images/dunhuang/PHOTO.jpg.
+# layer: zhouyi, tuan, xiang, note (Wang Bi), figure, margin. how: yellow-under (new strokes over the patch), yellow-over (the patch covers), black-over, written-over, added, not-corrected.
+# P.2532 was read whole for this; of the other scrolls only the clearest cases are listed.
+piece	photo	x	y	place	layer	how	now	first	note
+P.2532	P2532-hd/f003	9186	2654	Hex40	tuan	yellow-over	(deleted)	義	解之時[義]大矣哉; the received text has no 義
+P.2532	P2532-hd/f003	9150	1170	Hex40	note	yellow-under+added	故	?	first added in the margin at the right and covered, then written small between 散 and 百; received 故
+P.2532	P2532-hd/f003	8570	2900	Hex40L1	note	added	也		於是乎解也; received 也
+P.2532	P2532-hd/f003	8060	1850	Hex40L1	note	yellow-over	(deleted?)	或有過咎非其理也	a light yellow over exactly these eight characters, not over the next four (義猶理也); Jingdian Shiwen: 一本無此八字
+P.2532	P2532-hd/f003	7650	1290	Hex40L2	note	written-over	難	?	received 物 (以斯解物)
+P.2532	P2532-hd/f003	7720	1530	Hex40L2	note	added	獲		in the margin; received 獲 (能獲隱伏)
+P.2532	P2532-hd/f003	7534	2850	Hex40L2	note	yellow-over	(deleted)	?	理中之道[?]不失; no character in the received text
+P.2532	P2532-hd/f003	6840	2605	Hex40L3	note	yellow-over	(deleted?)	矣	自己所致[矣]; light yellow; the received text has no 矣
+P.2532	P2532-hd/f003	6490	2300	Hex40L4	zhouyi	yellow-over	(deleted)	red mark	above the right part of 栂; the character itself is not touched
+P.2532	P2532-hd/f003	6280	2530	Hex40L4	note	written-over	栂	?	yellow at the top, strokes gone over
+P.2532	P2532-hd/f003	4110	860	Hex41	figure	yellow-under	䷨	?	the right ends of the six lines
+P.2532	P2532-hd/f003	3790	830	Hex41	zhouyi	yellow-under+written-over	攸	彼	
+P.2532	P2532-hd/f003	3910	1900	Hex41	margin	yellow	(nothing)	?	beside 二簋可, nothing to be read under it
+P.2532	P2532-hd/f003	3808	2994	Hex41	tuan	yellow-under+written-over	損	?	彖曰損
+P.2532	P2532-hd/f003	3110	1570	Hex41	tuan	yellow-under+written-over	攸	彼	
+P.2532	P2532-hd/f003	2345	1030	Hex41	note	yellow-over	(deleted?)	者, 之	無距[者]矣[之]也; received 物無距也
+P.2532	P2532-hd/f003	2380	2165	Hex41	note	yellow-over	(deleted)	red mark	between 用 and 豐
+P.2532	P2532-hd/f003	2420	2790	Hex41	tuan	yellow-under+written-over	簋	簋?	the foot rewritten higher
+P.2532	P2532-hd/f003	2250	1320	Hex41	note	yellow-under+written-over	簋	簋?	the foot rewritten higher
+P.2532	P2532-hd/f003	2130	1690	Hex41	note	yellow-under+written-over	簋	簋?	the foot rewritten higher
+P.2532	P2532-hd/f002	9150	1200	Hex41	margin	yellow	(nothing)	ink dot	
+P.2532	P2532-hd/f002	7650	2420	Hex41L2	note	yellow-over	(deleted)	red mark	between 益 and 柔
+P.2532	P2532-hd/f002	7150	1070	Hex41L2	xiang	yellow-under	二	?	both ends of the long stroke
+P.2532	P2532-hd/f002	7130	2180	Hex41L2	xiang	added	也		中以為志也; received 也
+P.2532	P2532-hd/f002	7150	2490	Hex41L3	zhouyi	yellow-under	三 (of 六三)	?	both ends of the long stroke
+P.2532	P2532-hd/f002	7150	2640	Hex41L3	zhouyi	yellow-under	三 (of 三人)	?	both ends of the long stroke
+P.2532	P2532-hd/f002	6910	1210	Hex41L3	zhouyi	yellow-under	一 (損一人)	?	both ends
+P.2532	P2532-hd/f002	6910	1550	Hex41L3	zhouyi	yellow-under	一 (一人行)	?	right end
+P.2532	P2532-hd/f002	6200	840	Hex41L3	xiang	yellow-under	一	?	right end
+P.2532	P2532-hd/f002	6490	1000	Hex41L3	note	added	乃		乃得化醇; received 乃
+P.2532	P2532-hd/f002	6640	1770	Hex41L3	note	added	其		內無其主; received 其
+P.2532	P2532-hd/f002	5810	1020	Hex41L4	note	added	也		有喜也; the received text has no 也 here
+P.2532	P2532-hd/f002	5690	1430	Hex41L4	note	added	有喜		the second 有喜; received 有喜
+P.2532	P2532-hd/f002	5530	1300	Hex41L4	xiang	added	也		亦可喜也; received 也
+P.2532	P2532-hd/f002	5520	2400	Hex41L5	zhouyi	yellow-under+written-over	朋	?	a slanting stroke of the first shape shows at the top left
+P.2532	P2532-hd/f002	5245	2860	Hex41L5	note	yellow-under+written-over	朋	?	
+P.2532	P2532-hd/f002	4760	900	Hex41L5	note	yellow-under+written-over	朋	?	
+P.2532	P2532-hd/f002	5050	1210	Hex41L5	note	added	用		人用其力; received 用
+P.2532	P2532-hd/f002	5050	2965	Hex41L5	note	added	不	?	over yellow and red; 不能違, received 弗能違
+P.2532	P2532-hd/f002	4785	2000	Hex41L5	note	added	者		助者也; received 助也
+P.2532	P2532-hd/f002	4250	1700	Hex41L6	note	added	而		而不憂; received 而
+P.2532	P2532-hd/f002	4385	1380	Hex41L6	zhouyi	not-corrected	彼	彼	received 攸
+P.2532	P2532-hd/f002	3870	1650	Hex41L6	margin	yellow	(nothing)	?	
+P.2532	P2532-hd/f002	3440	1690	Hex42	zhouyi	yellow-under+written-over	攸	彼	
+P.2532	P2532-hd/f002	2730	1020	Hex42	tuan	yellow-under+written-over	攸	彼	
+P.2532	P2532-hd/f002	2500	910	Hex42	note	yellow-under+written-over	攸	彼?	
+P.2532	P2532-hd/f002	2700	2060	Hex42	tuan	added	也		有慶也; the received text has no 也
+P.2532	P2532-hd/f002	1890	780	Hex42	tuan	yellow	施	?	a large patch at the left of 施, nothing to be read under it
+P.2532	P2532-hd/f001	7400	2080	Hex42L1	zhouyi	yellow-under+written-over	為	?	
+P.2532	P2532-hd/f001	7130	1700	Hex42L1	note	added	也		大功也; the received text has no 也
+P.2532	P2532-hd/f001	6500	1710	Hex42L2	zhouyi	yellow-under+written-over	朋	?	
+P.2532	P2532-hd/f001	5350	1865	Hex42L3	zhouyi	yellow-over+added	公	公?	first in the margin (covered), then small between 告 and 用; received 公
+P.2532	P2532-hd/f001	5270	2650	Hex42L3	note	added	也		益之也; the received text has no 也
+P.2532	P2532-hd/f001	5220	1440	Hex42L3	note	added	不		物所不與; received 不
+P.2532	P2532-hd/f001	4930	1160	Hex42L3	note	written-over	能	?	pale yellow
+P.2532	P2532-hd/f001	4920	2525	Hex42L3	note	yellow-over	(deleted)	?	不至亢[?]不失; no character in the received text
+P.2532	P2532-hd/f001	4650	2620	Hex42L3	note	added	足以告公		between the columns; received 足以告公
+P.2532	P2532-hd/f001	4240	1950	Hex42L4	zhouyi	yellow-over	(deleted)	red mark	beside 公從
+P.2532	P2532-hd/f001	3890	1600	Hex42L4	note	added	也		用中行者也; received 也
+P.2532	P2532-hd/f001	3180	2100	Hex42L5	note	yellow	(nothing)	?	between the columns, traces that cannot be read
+P.2532	P2532-hd/f001	2890	2450	Hex42L5	note	yellow	(nothing)	?	
+P.2532	P2532-hd/f001	2310	1690	Hex42L6	note	yellow-over	(deleted)	和	求益無[和]已; received 求益無已
+P.2530	P2530/f001	2805	1270	Hex21L5	note	added	以柔乘剛		
+P.2530	P2530/f002	1050	1040	Hex22L5	note	added	施		
+P.2530	P2530/f003	2010	420	Hex23L1	note	black-over	(deleted)	也?	
+P.2530	P2530/f006	2040	1615	Hex25L1	note	black-over	(deleted)	?	
+P.2530	P2530/f009	1910	1720	Hex27L6	note	added	物		
+P.2530	P2530/f011	2030	440	Hex29	xiang	added	以		水洊至[以]習坎; the received text has no 以
+P.2530	P2530/f013	490	1070	Hex30L6	note	added	極離道		
+P.2616	P2616/f007	1960	360	Hex10	figure	written-over	broken third line	whole third line	a short upright stroke across it
+P.2619	P2619-P3872B/f002	1290	1150	Hex59L6	zhouyi	added	九		上九; received 九
+P.2619	P2619-P3872B/f003	2725	1860	Hex60L2	note	black-over	(deleted)	?	
+P.2619	P2619-P3872B/f004	2110	1960	Hex61L6	zhouyi	black-over	(deleted)	何?	翰音登于天[■]貞凶; the xiang of the line has 登于天何可長也
+P.2619	P2619-P3872B/f004	1160	1760	Hex62	tuan	added+black-over	遺 before 之	遺? after 之	飛鳥遺之音; the order corrected
+P.2619	P2619-P3872B/f005	690	1190	Hex63	note	black-over	(deleted)	?	
+P.3640	P3640/f001	1840	1440	Hex43	xiang	written-over	及	?	red strokes beside it
+P.3683	P3683/f001	460	780	Hex38L3	note	added	輿曳		

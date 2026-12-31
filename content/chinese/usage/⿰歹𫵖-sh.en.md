@@ -15,6 +15,12 @@ In [[Hex07L3]] and in [[Hex07L5]] (師或輿尸), where the received text has �
 [[Shangbo III]] \[PDF p.24, strip 8, 3rd piece (at the top), in [[Hex07L5]], after 𪴿]
 :::
 
+![死](/chinese/pict/死-sh-Hex16L5-original.png)
+
+::: figcaption
+[[Shangbo III]] \[PDF p.31, strip 15, in [[Hex16L5]]: 死, "to die"]
+:::
+
 ## Facts
 * The editors of [[Shangbo III]] print this form:
 
@@ -26,6 +32,7 @@ In [[Hex07L3]] and in [[Hex07L5]] (師或輿尸), where the received text has �
     * 𫵖 (⿸尸示):
         * 尸: the body of a person sitting or lying, seen from the side.
         * 示: the altar (or the offering table).
+* **The left part is the same as in the 死 ("to die") of this manuscript**, in [[Hex16L5]]: points at the top, a closed outline in the middle and two legs below. This is how the Chu slips write the bone (歹), with more strokes than on the oracle bones, where it is a stem with a branch over an open base. The 死 of the Tsinghua slips ([[Tsinghua IV]], PDF p.171) also has the points and the base with legs.
 * The Mawangdui manuscript writes only 𫵖 (see [[𫵖-mw]]), the same right-hand component.
 * [[Unearthing the Changes]] writes here a character of its own, from the Unicode private use area, with the same form: U+EA51 ([[]]).
 * The name ⿰歹𫵖 only describes the printed form; we did not find it in Unicode.
@@ -50,6 +57,8 @@ According to the [[Shangbo Jishi III]], p.36 of the book (PDF p.40):
 * The compilers refer to the notes on 𫵖 in two texts of vol. 6 of Shanghai (平王問鄭壽, strip 1; 天子建州, 甲 strip 3).
 
 ## Interpretations
+* *(our interpretation)* **死 with the altar.** 死 is the bone beside a person. Here too there is the bone and, beside it, a person (尸), now with the altar below: the dead one who is worshipped. On the bronzes 死 is often read 尸 (see [[死]]): the two words already went together.
+* *(our interpretation)* To the eye, the Chu form recalls a whole figure: hair or horns, an eye or a head, two legs. This is only what it looks like: we have no proof that anyone saw it so.
 * *(Our interpretation, to be checked)* 尸 over 示 draws someone seated by the altar. In the Zhou rites, the 尸 was also the person who, seated in the place of the dead, received the offerings. 輿尸 would then be "to carry the stand-in for the dead", and not only "to carry corpses".
 * (Editors) 尸 / 屍, "corpse".
 * *(Our interpretation, to be checked)* 歹 is a stripped bone, the sign of death; 尸 is the lying body; 示 is the altar. The drawing joins the dead and the rite: the body that comes back from war to be mourned and offered to the ancestors. It may also recall the custom of putting a living person (the 尸) in the place of the dead in the sacrifices.

@@ -12,11 +12,12 @@ name:
   sources:
     re: 師
     tsi: 帀
-    mw: 師
+    mw: 〔師〕
     fu: 帀
     wj: 帀
     ma: 師
-    sh: 帀
+    sh: |
+      [[unk-師-sh]]
     hh: "師"
   source_notes:
     hh: "上經 7"
@@ -30,7 +31,8 @@ zhouyi: # judgement
     re: |
       師：貞，丈人，吉无咎。
     mw: …人吉无咎乚
-    sh: 帀[[sh-solid-red]]貞丈人吉亡咎
+    sh: |
+      [[unk-師-sh]][[sh-solid-red]]貞丈人吉亡咎
     dh: ䷆師貞丈人吉无咎
   source_notes:
     dh: P.2616

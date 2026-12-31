@@ -3,7 +3,7 @@ title: Hex01L5 - context
 ---
 ## The words in their time
 * **飛 … 在天**
-    * 鳶飛戾天，魚躍于淵 ([[Shijing]], 大雅 旱麓): "the kite flies up to heaven, the fish leaps in the depths of the waters" (see [[Hex01L4+]]).
+    * 鳶飛戾天，魚躍于淵 ([[Shijing]], 大雅 旱麓): "the kite flies up to heaven, the fish leaps in the river pool" (see [[Hex01L4+]]).
     * 三后在天，王配于京 ([[Shijing]], 大雅 下武): "the three (dead) kings are in heaven; the king keeps them company in the capital". 在天 is the place of the ancestors.
 * **大人**: see [[Hex01L2+]].
 

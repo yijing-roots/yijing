@@ -21,6 +21,7 @@ In [[Hex32L3]] (不恆其德) and in [[Hex32L5]] (恆其德), the Shanghai manus
     * 𠄨 (⿳一外一): the moon (月, on the strip) between two strokes, heaven and earth: "constant" (see [[𠄨-sh]]).
 * In the same hexagram, the name and the 恆 of lines 1 and 6 are written only [[𠄨-sh]], without 糸.
 * It appears in: [[Hex32L3]] and [[Hex32L5]].
+* The name and the lines, compared in the 25 hexagrams whose name survives: [[Names and lines]].
 
 ### Old forms
 Images from [[Zi Tools]]; references and explanation from the [[CUHK Lexis]].

@@ -14,8 +14,8 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * Differences: — → 〔; — → 〕
 * [[Hex04L3]]
     * Shaughnessy: 六晶勿用取女見金夫不又躳亡卣𥝢
-    * Ours: 六晶勿用取女見金夫不又躳亡卣[[𥝢-sh]]
-    * No differences.
+    * Ours: 六晶勿用取女見金夫[[⿱一不-sh]]又躳亡卣[[𥝢-sh]]
+    * Differences: 不 → [[⿱一不-sh]]
 * [[Hex04L4]]
     * Shaughnessy: 六四困尨吝
     * Ours: 六四困[[尨-sh]]吝
@@ -26,8 +26,8 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * No differences.
 * [[Hex04L6]]
     * Shaughnessy: 上九𣪠尨不𥝢為[[⿱宀⿺元戈-sh]]𥝢御[[⿱宀⿺元戈-sh]]
-    * Ours: 上九[[毄-sh]][[尨-sh]]不[[𥝢-sh]]為[[⿱宀⿺元戈-sh]][[𥝢-sh]][[迎-sh]][[⿱宀⿺元戈-sh]]
-    * Differences: 𣪠 → [[毄-sh]]; 御 → [[迎-sh]]
+    * Ours: 上九[[毄-sh]][[尨-sh]][[不-bars-sh]][[𥝢-sh]]為[[⿱宀⿺元戈-sh]][[𥝢-sh]][[迎-sh]][[⿱宀⿺元戈-sh]]
+    * Differences: 𣪠 → [[毄-sh]]; 不 → [[不-bars-sh]]; 御 → [[迎-sh]]
 
 ## [[Hex05]]
 
@@ -72,8 +72,8 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * Differences: / → —; 御 → [[迎-sh]]
 * [[Hex06L2]]
     * Shaughnessy: 九二不克訟䢜肤其邑人晶四戶亡
-    * Ours: 九二不克訟䢜肤丌邑人晶[[四-sh]]戶亡[[⿱青示-sh]]
-    * Differences: 其 → 丌;  → [[⿱青示-sh]]
+    * Ours: 九二不克訟䢜肤丌邑人晶[[四-sh]]戶亡[[⿱眚示-sh]]
+    * Differences: 其 → 丌;  → [[⿱眚示-sh]]
 * [[Hex06L3]]
     * Shaughnessy: 六晶飤舊㥁貞礪冬吉或從王事亡成
     * Ours: 六晶飤舊悳貞[[𥖣-sh]]冬吉或從王事亡成
@@ -95,11 +95,12 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
 
 * [[Hex07]] (name)
     * Shaughnessy: 帀 (printed as an image)
-    * Ours: 帀
+    * Ours: [[unk-師-sh]]
+    * Differences: 帀 (printed as an image) → [[unk-師-sh]]
 * [[Hex07]] (text)
     * Shaughnessy: 帀[[sh-solid-red]]貞丈人吉亡咎
-    * Ours: 帀[[sh-solid-red]]貞丈人吉亡咎
-    * No differences.
+    * Ours: [[unk-師-sh]][[sh-solid-red]]貞丈人吉亡咎
+    * Differences: 帀 → [[unk-師-sh]]
 * [[Hex07L1]]
     * Shaughnessy: 初六帀出以聿不𪺞凶
     * Ours: 初六帀出以聿不[[𪺞-sh]]凶
@@ -318,36 +319,36 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
 
 * [[Hex25]] (name)
     * Shaughnessy: 亡忘
-    * Ours: 亡忘
+    * Ours: 亡[[忘-sh]]
     * No differences.
 * [[Hex25]] (text)
     * Shaughnessy: 亡忘[[sh-solid-black]]元鄉𥝢貞其非[[⿺辶复-sh]]又不𥝢又卣[[𨓏-sh]]
-    * Ours: 亡忘元卿[[𥝢-sh]]貞丌非[[⿺辶复-sh]]又[[⿱青示-sh]]不[[𥝢-sh]]又卣[[𨓏-sh]]
-    * Differences: [[sh-solid-black]] → —; 鄉 → 卿; 其 → 丌;  → [[⿱青示-sh]]
+    * Ours: 亡忘元卿[[𥝢-sh]]貞亓非[[⿺辶复-sh]]又[[⿱眚示-sh]][[不-bars-sh]][[𥝢-sh]]又卣[[𨓏-sh]]
+    * Differences: [[sh-solid-black]] → —; 鄉 → 卿; 其 → 亓; 不 → [[⿱眚示-sh]][[不-bars-sh]]
 * [[Hex25L1]]
     * Shaughnessy: 初九亡忘吉
-    * Ours: 初九亡忘吉
+    * Ours: 初九亡[[忘-sh]]吉
     * No differences.
 * [[Hex25L2]]
     * Shaughnessy: 六二不[[⿰井爭-sh]]而穫不畜之…
-    * Ours: 六二不[[⿰井爭-sh]]而[[⿰禾隻-sh]]不畜之…
-    * Differences: 穫 → [[⿰禾隻-sh]]
+    * Ours: 六二[[⿱一不-sh]][[⿰井爭-sh]][[⿱一而-sh]][[⿰禾隻-sh]][[⿱一不-sh]]畜之…
+    * Differences: 不 → [[⿱一不-sh]]; 而穫不 → [[⿱一而-sh]][[⿰禾隻-sh]][[⿱一不-sh]]
 * [[Hex25L3]]
     * Shaughnessy: …人之𠭁邑人之[[⿱才火-sh]]
     * Ours: …人之[[⿱目又-sh]]邑人之[[⿱才火-sh]]
     * Differences: 𠭁 → [[⿱目又-sh]]
 * [[Hex25L4]]
     * Shaughnessy: 九四可貞亡咎
-    * Ours: 九四可貞亡咎
-    * No differences.
+    * Ours: 九四[[⿱一可-sh]]貞亡咎
+    * Differences: 可 → [[⿱一可-sh]]
 * [[Hex25L5]]
     * Shaughnessy: 九五亡忘又疾勿藥有菜
     * Ours: 九五亡忘又疾勿藥又[[菜-sh]]
     * Differences: 有 → 又
 * [[Hex25L6]]
     * Shaughnessy: 上九亡忘行有亡卣𥝢[[sh-solid-black]]
-    * Ours: 上九亡忘行又[[⿱青示-sh]]亡卣[[𥝢-sh]][[sh-solid-black]]
-    * Differences: 有 → 又[[⿱青示-sh]]
+    * Ours: 上九亡忘行又[[⿱眚示-sh]]亡卣[[𥝢-sh]][[sh-solid-black]]
+    * Differences: 有 → 又[[⿱眚示-sh]]
 
 ## [[Hex26]]
 
@@ -357,8 +358,8 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * Differences: [[unk-char-zhu]] → [[⿱竺土-sh]]
 * [[Hex26]] (text)
     * Shaughnessy: 大[[sh-solid-black]]𥝢貞不[[⿱⺈豕-sh]]而飤吉𥝢涉大川
-    * Ours: 大[[⿱竺土-sh]][[sh-solid-black]][[𥝢-sh]]貞不[[⿱⺈豕-sh]]而飤吉[[𥝢-sh]]涉大川
-    * No differences.
+    * Ours: 大[[⿱竺土-sh]][[sh-solid-black]][[𥝢-sh]]貞[[⿱一不-sh]][[⿱⺈豕-sh]][[⿱一而-sh]]飤吉[[𥝢-sh]]涉大川
+    * Differences: 不 → [[⿱一不-sh]]; 而 → [[⿱一而-sh]]
 * [[Hex26L1]]
     * Shaughnessy: 初九又[[⿰石⿱萬土-sh]]𥝢已
     * Ours: 初九又[[⿰石⿱萬土-sh]][[𥝢-sh]]巳
@@ -381,8 +382,8 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * Differences: 牙 → [[𤘈-sh]]
 * [[Hex26L6]]
     * Shaughnessy: 上九[[⿰力可-sh]]天之[[unk-衢-sh]]鄉[[sh-hollow-black]]
-    * Ours: 上九[[⿰力可-sh]]天之[[unk-衢-sh]]卿[[sh-hollow-black]]
-    * Differences: 鄉 → 卿
+    * Ours: 上九[[⿰力可-sh]][[⿱一天-sh]]之[[unk-衢-sh]]卿[[sh-hollow-black]]
+    * Differences: 天 → [[⿱一天-sh]]; 鄉 → 卿
 
 ## [[Hex27]]
 
@@ -412,8 +413,8 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * Differences: 融其 → [[⿰𦎫⿱虫虫-sh]]＝丌;  → ＝
 * [[Hex27L5]]
     * Shaughnessy: 六五[[⿱弜⿱隹心-sh]]經處貞吉不可涉大川
-    * Ours: 六五[[⿱弜⿱隹心-sh]]經凥貞吉不可涉大川
-    * Differences: 處 → 凥
+    * Ours: 六五[[⿱弜⿱隹心-sh]]經凥貞吉[[⿱一不-sh]]可涉大川
+    * Differences: 處 → 凥; 不 → [[⿱一不-sh]]
 * [[Hex27L6]]
     * Shaughnessy: 上九䌛頤礪吉𥝢涉大川[[sh-solid-black]]
     * Ours: 上九繇頤[[𥖣-sh]]吉[[𥝢-sh]]涉大川[[sh-solid-black]]
@@ -431,16 +432,16 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * Differences: 鄉 → 卿
 * [[Hex31L1]]
     * Shaughnessy: 初六欽其拇
-    * Ours: 初六欽丌[[unk-拇-sh]]
-    * Differences: 其拇 → 丌[[unk-拇-sh]]
+    * Ours: 初六欽亓[[unk-拇-sh]]
+    * Differences: 其拇 → 亓[[unk-拇-sh]]
 * [[Hex31L2]]
     * Shaughnessy: 六二欽其[[⿱癶月-sh]]凶處吉
-    * Ours: 六二欽丌[[⿱癶月-sh]]凶凥吉
-    * Differences: 其 → 丌; 處 → 凥
+    * Ours: 六二欽亓[[⿱癶月-sh]]凶凥吉
+    * Differences: 其 → 亓; 處 → 凥
 * [[Hex31L3]]
     * Shaughnessy: 九晶欽其[[⿱癶月-sh]]執其隓吝
-    * Ours: 九晶欽丌[[⿱癶月-sh]][[𡠦-sh]]丌[[陵-sh]]吝
-    * Differences: 其 → 丌; 執其隓 → [[𡠦-sh]]丌[[陵-sh]]
+    * Ours: 九晶欽亓[[⿱癶月-sh]][[𡠦-sh]]丌[[陵-sh]]吝
+    * Differences: 其 → 亓; 執其隓 → [[𡠦-sh]]丌[[陵-sh]]
 * [[Hex31L4]]
     * Shaughnessy: 九四貞吉亡𢘓憧……志
     * Ours: 九四貞吉亡[[𢘓-sh]]僮…志
@@ -540,8 +541,8 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * Differences:  → ＝
 * [[Hex38L2]]
     * Shaughnessy: 九二遇宔于亡咎
-    * Ours: 九二遇宔于衖亡咎
-    * Differences:  → 衖
+    * Ours: 九二遇宔于[[衖-sh]]亡咎
+    * No differences.
 * [[Hex38L3]]
     * Shaughnessy: 六晶見車遏其牛其人天[[⿸虍⿱目夂-sh]]劓亡初又冬
     * Ours: 六晶見車遏丌牛佊丌人天[[⿸虍⿱目夂-sh]]劓亡初又冬
@@ -618,8 +619,8 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * No differences.
 * [[Hex40L4]]
     * Shaughnessy: 九四繲其拇
-    * Ours: 九四繲丌[[unk-拇-sh]]…
-    * Differences: 其拇 → 丌[[unk-拇-sh]]…
+    * Ours: 九四繲亓[[unk-拇-sh]]…
+    * Differences: 其拇 → 亓[[unk-拇-sh]]…
 
 ## [[Hex43]]
 
@@ -926,8 +927,8 @@ For each line: Shaughnessy's text, ours, and the differences (Shaughnessy → ou
     * Differences: — → …
 * [[Hex62L6]]
     * Shaughnessy: 上六弗遇之飛鳥羅之凶是胃亦[[⿱才火-sh]][[sh-outer-black]]
-    * Ours: 上六弗遇[[⿱化止-sh]]之飛鳥羅之凶是胃亦[[⿱才火-sh]][[⿱青示-sh]][[sh-outer-black]]
-    * Differences:  → [[⿱化止-sh]];  → [[⿱青示-sh]]
+    * Ours: 上六弗遇[[⿱化止-sh]]之飛鳥羅之凶是胃亦[[⿱才火-sh]][[⿱眚示-sh]][[sh-outer-black]]
+    * Differences:  → [[⿱化止-sh]];  → [[⿱眚示-sh]]
 
 ## [[Hex63]]
 

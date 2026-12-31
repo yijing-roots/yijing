@@ -1,7 +1,7 @@
 ---
 title: ⿱䢅日 por 震 (manuscrito de Tsinghua)
 ---
-Uma das duas formas do nome do trigrama 震 ([[Hex51]]) no [[Tsinghua Shifa]] (o 《筮法》 das tiras de Tsinghua, c. 300 AEC): na seção 24 ("卦位圖、人身圖", os trigramas em volta de um quadrado e no corpo), nas tiras 45 e 48. A outra forma, na seção 21, é [[⿱來土-tsi]].
+Uma das duas formas do nome do trigrama 震 ([[Hex51]]) no [[Tsinghua Shifa]] (o 《筮法》 das tiras de Tsinghua, c. 300 AEC): na seção 24 ("卦位圖、人身圖", os trigramas em volta de um quadrado e no corpo), nas tiras 45 e 48; aparece também nas tiras 49 (duas vezes) e 52. A outra forma, na seção 21, é [[⿱來土-tsi]].
 
 ![Manuscrito](/chinese/pict/⿱䢅日-tsi-original.png)
 

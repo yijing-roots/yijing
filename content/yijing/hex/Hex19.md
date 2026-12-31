@@ -13,7 +13,7 @@ name:
     re: 臨
     tsi: |
       [[⿰言⿱林坐-tsi]]
-    mw: 林
+    mw: 〔林〕
     fu: 林
     wj: 臨
     ma: 林禍

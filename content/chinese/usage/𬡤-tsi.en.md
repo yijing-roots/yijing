@@ -1,7 +1,7 @@
 ---
 title: "𬡤 for 坎 (Tsinghua Shifa)"
 ---
-The name of the trigram 坎 ([[Hex29]]) in the [[Tsinghua Shifa]] (the 《筮法》 of the Tsinghua strips, c. 300 BCE), read 勞 by the editors. The editors say that the 筮法 always writes 坎 this way; for example four times on strips 37 and 38 (section 21, the four seasons).
+The name of the trigram 坎 ([[Hex29]]) in the [[Tsinghua Shifa]] (the 《筮法》 of the Tsinghua strips, c. 300 BCE), read 勞 by the editors. The editors say that the 筮法 always writes 坎 this way; for example three times on strips 37 (twice) and 38 (section 21, the four seasons); the fourth, in winter, is missing on the strip, and the editors restore it in brackets.
 
 ![Manuscript](/chinese/pict/𬡤-tsi-original.png)
 

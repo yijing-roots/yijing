@@ -20,7 +20,7 @@ The red has faded on many slips; the black has stayed. On the photos, several re
 ![Manuscript](/sources/shanghai/Hex39-head-sh-original.png)
 
 ::: figcaption
-[[Shangbo III]] \[p.51 of the PDF, slip 35, after the name, in [[Hex39]]]: the editor sees here the red frame with the black block inside; on the photo only the black block can be seen
+[[Shangbo III]] \[p.51 of the PDF, slip 35, after the name, in [[Hex39]]]: the editor sees here the red frame with the black block inside; on the photo the black block can be seen, and of the red only a very pale trace around it
 :::
 
 ![Manuscript](/sources/shanghai/Hex59-head-sh-original.png)
@@ -37,9 +37,28 @@ The red has faded on many slips; the black has stayed. On the photos, several re
 
 ### Where they are
 * Only in two places: right after the name of the hexagram, on the first slip (the "head mark", 首符), and right after the last character of the last line (the "tail mark", 尾符). The rest of the last slip is left blank ([[Shangbo III]], pp.251-252 of the book, pp.255-256 of the PDF; [[Shangbo Jishi III]] p.1).
-* In most hexagrams the two marks are the same. They differ in three: [[Hex26]], [[Hex27]] and [[Hex31]].
+* In most hexagrams the two marks are the same. They differ in three: [[Hex26]], [[Hex27]] and [[Hex31]]; on the photo, in [[Hex52]] too (below).
+* The marks change with the handwriting: the empty frame, the two different marks in one hexagram and the places without a mark are all on strips of the second hand, or where the hand changes ([[Shanghai hands]]).
 * [[Hex25]] has the name and the judgement, but no mark after the name (the editor, p.257 of the book: 首符無, "no head mark"; [[Ding Sixin 2011]] p.60). At the end of [[Hex07]] and [[Hex04]] the photo shows no mark: [[Ding Sixin 2011]] (p.26) says that 師 has no tail mark; the editor notes "(色褪)", "the colour has faded", in the row of 師 (p.253 of the book).
 * At the end of [[Hex52]] the photo shows the empty black frame; the editor prints the same frame and notes "中紅褪", "the red in the middle has faded" (pp.253 and 257 of the book); [[Ding Sixin 2011]] (p.154): "black frame" (黑匚).
+
+### Doubtful marks
+We looked again, enlarged and with the red brought out, at the marks that can hardly be seen. No value changed; in these places the table follows the editors:
+
+* [[Hex05L6]] (strip 3) and the name of [[Hex08]] (strip 9): on the photo we cannot make out any red. The editor gives the red block.
+* The name of [[Hex27]] (strip 24): the editor gives the red frame with the black block inside. On the photo, the black has the same shape as the mark at the end of the same hexagram, which he gives as a black block: a block with a stroke rising at the left. There is a reddish tone below and beside it, but the edge of the strip is already reddish. 李尚信 sees there a seventh form, a red block with a black block inside ([[Unearthing the Changes]] p.294, note 16).
+
+![Hex27, name](/sources/shanghai/Hex27-head-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.40 of the PDF, strip 24, after the name, in [[Hex27]]]
+:::
+
+![Hex27, end](/sources/shanghai/Hex27-tail-sh-original.png)
+
+::: figcaption
+[[Shangbo III]] \[p.41 of the PDF, strip 25, after the last line, in [[Hex27]]]
+:::
 
 ### Each hexagram
 The 34 hexagrams of which something survived, in the received order (read from our transcriptions). "—": the slip with this place was lost; "no mark": the text is there, without a mark.
@@ -115,8 +134,8 @@ The 34 hexagrams of which something survived, in the received order (read from o
 * **陳仁仁** (2005 and 2007; [[Shangbo Jishi III]] p.2): the order of the marks may express an idea of 陰陽, but that idea comes from outside the hexagrams, and so it cannot be used to reconstruct their order (each would order the marks according to their own idea). In 2007: the marks show two ideas, that of the name of the hexagram (the head mark comes right after the name) and that of 陰陽 (the forms).
 * **李零** (2006; [[Shangbo Jishi III]] pp.3-4): the order seems made of alternating groups of four or five, eight or ten hexagrams, and as a whole it is the received order.
 * **何澤恆** (quoted in [[Unearthing the Changes]] p.47): in a set of 45 slips (Shaughnessy's "group A", separated by the handwriting) there are only four marks. He reorders them: red block, black block, red frame, black frame; the blocks would be only in the first part of the book, the frames only in the second. The order of the hexagrams would be, in essence, the received one.
-* **Shaughnessy** ([[Unearthing the Changes]] pp.43-47): the manuscript is too fragmentary for these fine distinctions; in thirteen hexagrams only one of the marks survived, and the three with different marks show that one cannot assume the lost one was the same. The explanation he finds most reasonable is 何澤恆's, the simplest. The mark of [[Hex59]] may be just a deformed black frame.
+* **Shaughnessy** ([[Unearthing the Changes]] pp.43-47): the manuscript is too fragmentary for these fine distinctions; in thirteen hexagrams only one of the marks survived, and the three with different marks show that one cannot assume the lost one was the same. The explanation he finds most reasonable is 何澤恆's, the simplest. The mark of [[Hex59]] may be just a deformed black frame. He says that the empty frame and the red with the black frame appear only on strips of the second copyist (p.294, note 16); in our table this holds for the empty frame, but the red with the black frame is on strips 54, 55 and 57, which his list gives to the first.
 * **陳惠玲** ([[Shangbo Duben III]] p.1): the marks must be related to the order of the hexagrams, but there is no conclusion.
-* *(our interpretation)* The firmest fact is that of the pairs: where both survived, they have the same mark. The pairs of the received order, then, were already together in the manuscript, and the marks seem to follow blocks of the received order (except for the group 39-48). If the end of [[Hex52]] was always the empty frame, and not a red that faded, it does not mark only the division into two parts.
+* *(our interpretation)* The firmest fact is that of the pairs: where both survived, they have the same mark. The pairs of the received order, then, were already together in the manuscript, and the marks seem to follow blocks of the received order (except for the group 39-48). If the end of [[Hex52]] was always the empty frame, and not a red that faded, it does not mark only the division into two parts. And since the three empty frames are of the second hand ([[Shanghai hands]]), perhaps they are only its way of putting the mark, and not a division of the book.
 
 Other studies on the marks, which we have not read: 陳仁仁 (2005, ch. 3), 張桂光 (2004), 夏含夷 (2006), listed in the [[Shangbo Jishi III]] (pp.2-3).

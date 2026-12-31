@@ -1,7 +1,7 @@
 ---
 title: "巺 for 巽 (Tsinghua Shifa)"
 ---
-The name of the trigram 巽 ([[Hex57]]) in the [[Tsinghua Shifa]] (the 《筮法》 of the Tsinghua strips, c. 300 BCE): in section 21 ("四季吉凶", the four seasons), four times, on strips 37 and 38, always right after [[⿱來土-tsi]] (震). All four have the same form.
+The name of the trigram 巽 ([[Hex57]]) in the [[Tsinghua Shifa]] (the 《筮法》 of the Tsinghua strips, c. 300 BCE): in section 21 ("四季吉凶", the four seasons), three times, on strips 37 (twice) and 38, always right after [[⿱來土-tsi]] (震); the fourth, in autumn, is missing on the strip, and the editors restore it in brackets. It is also on strips 40 (twice), 50 (twice) and 53. All eight have the same form.
 
 ![Manuscript](/chinese/pict/巺-tsi-original.png)
 
@@ -17,7 +17,7 @@ The name of the trigram 巽 ([[Hex57]]) in the [[Tsinghua Shifa]] (the 《筮法
 * **Composition:** ⿱⿰㔾㔾丌
     * 㔾 (卩): a kneeling person, in profile. Two, side by side.
     * 丌: a base, a low table or a stand (two horizontal strokes over two legs).
-    * In the photo: the two kneeling people on top, clear, and below two horizontal strokes and two open legs, without the two vertical strokes of 共 (the "two hands" of the common form 巽 = ⿱巳巳共). So we write 巺 (the form ⿳⿰巳巳一八, which the [[Shuowen Jiezi]] gives as the main one), and not 巽. The four occurrences (strip 37, top and bottom; strip 38, twice) have the same drawing.
+    * In the photo: the two kneeling people on top, clear, and below two horizontal strokes and two open legs, without the two vertical strokes of 共 (the "two hands" of the common form 巽 = ⿱巳巳共). So we write 巺 (the form ⿳⿰巳巳一八, which the [[Shuowen Jiezi]] gives as the main one), and not 巽. The three occurrences of section 21 (strip 37, top and bottom; strip 38, bottom) have the same drawing.
 * The editors do not comment on the form; the [[Wang Huaping 2020]] records no variant of the 筮法 for 巽 (there is no line in our survey).
 
 ### Old forms
