@@ -2017,7 +2017,7 @@ footer.site .sep { color: var(--muted); }
  * The generator writes, after a short run of Chinese characters, its pinyin (span.py, input/markdown/mapper.rs
  * `run_pinyin`), and it is shown only where a reader of Portuguese or English meets a Chinese word in the middle
  * of their own language: our translations (.tr-t), the interpretation (in the hexagram or line page), the
- * articles in prose (article.prose: studies, history, tradition, the context pages). Hidden in the Chinese texts
+ * articles in prose (article.prose: studies, history, tradition; not the context pages, where it was noise). Hidden in the Chinese texts
  * (the sources, the Chinese column of the translations, quotations), on the character pages and in the titles:
  * there a reader of Chinese is reading, and the pinyin would be noise.
  * The form, "甲 (jiǎ)", after the word and in parentheses, as we used to write it by hand (Cauê's suggestion),
