@@ -22,8 +22,8 @@ name:
     hh: "下經 14"
   source_tips:
     sg:
-      pt-br: "O nosso texto sugerido segue o nome de Xangai, 敂, bater. A porta não está no nome: vem de outros textos antigos, onde se bate (叩) ao portão ou à porta de alguém. O encontrar vem do texto recebido (姤, lido 遘), e o sem tomar, do julgamento (勿用取女); o nem ser tomado é o outro lado da moeda, leitura nossa. Outras cópias têm outros nomes: amarrado (Tsinghua), a nassa de peixes (Haihun). Leitura nossa. Ver [[Hex44+]]."
-      en: "Our suggested text follows the Shanghai name, 敂, to knock, to strike. The door is not in the name: it comes from other old texts, where one knocks (叩) at a gate or at someone's door. The meeting comes from the received text (姤, read 遘), and the not taking from the judgement (勿用取女); the not being taken is the other side of the coin, our reading. Other copies have other names: tied (Tsinghua), the fish trap (Haihun). Our reading. See [[Hex44+]]."
+      pt-br: "O nosso texto sugerido segue o nome de Xangai, 敂, bater. A porta não está escrita no hexagrama: vem de outros textos antigos, como o [[Zhouli]], onde os hóspedes batem (敂) ao portão da fronteira. O encontrar vem do texto recebido (姤, lido 遘), e o sem tomar, do julgamento (勿用取女); o nem ser tomado é o outro lado da moeda, leitura nossa. Outras cópias têm outros nomes: amarrado (Tsinghua), a nassa de peixes (Haihun). Leitura nossa. Ver [[Hex44+]]."
+      en: "Our suggested text follows the Shanghai name, 敂, to knock, to strike. The door is not written in the hexagram: it comes from other old texts, such as the [[Zhouli]], where guests knock (敂) at the border gate. The meeting comes from the received text (姤, read 遘), and the not taking from the judgement (勿用取女); the not being taken is the other side of the coin, our reading. Other copies have other names: tied (Tsinghua), the fish trap (Haihun). Our reading. See [[Hex44+]]."
     hh:
       pt-br: "Glosa da tira: 笱者，笱也: a glosa repete o nome (笱, a nassa de bambu para peixes). Li Ling lê 姤."
       en: "The slip's gloss: 笱者，笱也: the gloss repeats the name (笱, the bamboo fish trap). Li Ling reads 姤."
@@ -54,7 +54,7 @@ zhouyi: # judgement
           - o: 女藏
             t: "A mulher guarda `[a sua força]`."
           - o: 勿用取女
-            t: "Não use isto para tomar uma mulher `[em casamento]`."
+            t: "Não use isto para tomar uma mulher `[nem para ser tomado]`."
     en:
       - phrases:
           - o: 敂
@@ -62,7 +62,7 @@ zhouyi: # judgement
           - o: 女藏
             t: "The woman keeps `[her strength]`."
           - o: 勿用取女
-            t: "Do not use this to take a woman `[in marriage]`."
+            t: "Do not use this to take a woman `[nor to be taken]`."
   source_tips:
     sg:
       pt-br: "O texto que lemos, a lápis: 敂 e 藏 (guardar, esconder) são de Xangai; o recebido e Mawangdui têm 壯 (forte). Como chegamos aqui, e as dúvidas: [[Hex44+]]."

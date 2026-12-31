@@ -15,7 +15,7 @@ Hex44, o nome
 	a testar: o nome aguenta as seis linhas?
 O gesto que volta: 包, envolver (L2, L4, L5)
 	nem expulsar, nem agarrar
-Hex44L3, e a mesma frase no Hex43L4
+Hex44L3, e a mesma frase no Hex43L4 (publicada em 2026-12-31, a lápis; falta completar a interpretação inteira e ler o Hex43L4)
 	nenhum manuscrito de bambu ou seda que temos escreve 臀, "nádegas": Xangai 誫 (fala + 辰), Mawangdui 脤 (carne + 辰)
 	O corpo gasto, sem conseguir sentar nem andar direito
 		o Xinxu (雜事五) cita a frase: o macaco preto no meio dos espinhos, e os cavalos atrelados tempo demais; não é a pessoa, é o lugar

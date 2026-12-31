@@ -7,6 +7,8 @@ It comes adorned down to its feet, with a careful step.
 There is danger. There is no great harm.
 
 ## The image
+*In progress: only two things for now. We will come back to complete it.*
+
 The woman is the image. What knocks can be any request.
 
 It is a relation of the two. The one who knocks makes themselves fragile; the one who opens also gains something, and chooses to accept the veil. They may think: "I am only helping". Sometimes they are. The danger is not noticing what else came in with it.

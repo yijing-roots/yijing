@@ -4,8 +4,8 @@ title: Hex44 - O Que Bate à Porta - contexto
 ## O nome
 * **As cópias dão nomes diferentes:** o texto recebido, 姤 (também escrito 遘, "encontrar"); Xangai, 敂, "bater"; Mawangdui, 狗, "o cão"; Haihun, 笱, a nassa para peixes; Tsinghua, [[⿰叀系-tsi]].
 * **敂, bater:** o [[Shuowen Jiezi]] diz 擊也, "bater", e que se lê como 扣. 錢坫 (séc. XVIII-XIX) diz que o 扣 dos clássicos, "bater", deveria ser 敂 (ver a página 敂). No [[Hex17L6]], Xangai põe a mesma palavra ao lado de "amarrar" (係而敂之).
-* **Bater à porta**, nos textos antigos, com 叩 e 扣:
-    * 凡四方之賓客叩關，則為之告 ([[Zhouli]], 地官): "sempre que os hóspedes dos quatro cantos batem ao portão da fronteira, avisa-se da sua chegada".
+* **Bater à porta**, nos textos antigos, com 敂, 叩 e 扣:
+    * 凡四方之賓客敂關，則為之告 ([[Zhouli]], 地官): "sempre que os hóspedes dos quatro cantos batem ao portão da fronteira, avisa-se da sua chegada". É o próprio 敂, em edições antigas; outras escrevem 叩 (ver a página 敂).
     * 昏暮叩人之門戶，求水火，無弗與者，至足矣 ([[Mengzi]], 盡心上): "ao anoitecer, bate-se à porta de alguém pedindo água e fogo, e ninguém nega: há de sobra".
     * 扣門求水，莫弗與者，所饒足也 ([[Huainanzi]], 齊俗訓): "bate-se à porta e pede-se água, e ninguém nega, porque é farta".
 * **O nosso nome** *(interpretação nossa)*: "O Que Bate à Porta" segue o 敂 de Xangai; a porta e o copo d'água vêm desses outros textos, não do hexagrama. "Encontrar" vem do 姤 / 遘, e "sem tomar", do 勿用取女 do julgamento: o nome junta as cópias.
@@ -17,7 +17,7 @@ title: Hex44 - O Que Bate à Porta - contexto
 * **A nossa tradução** *(interpretação nossa)* ouve as duas: "guarda" é o que Xangai escreve; "a sua força", entre colchetes, vem do 壯 das outras cópias.
 * **O que resiste:** Xangai também escreve 藏 no lugar de 壯 no [[Hex43L3]] (o rosto) e no [[Hex59L1]] (o cavalo), onde "esconder" não cabe bem; e o [[Tsinghua Biegua]] escreve o nome do [[Hex34]], 大壯, com 臧. Pode ser só um jeito de escrever "forte".
 * **勿用取女** está igual no [[Hex04L3]]. No [[Hex31]] é o contrário: 取女吉, tomar mulher é auspicioso. O Yi não é contra o encontro; aqui, não dessa forma *(interpretação nossa)*. "Não use isto" lê 用 como "usar (esta resposta)"; também se pode ler só "não tome".
-* **Tomar mulher** (取女) é o jeito antigo de dizer "casar"; uma cópia escreve 娶, "tomar esposa". O "nem ser tomado" não está no texto: fica no nome.
+* **Tomar mulher** (取女) é o jeito antigo de dizer "casar"; uma cópia escreve 娶, "tomar esposa". O texto não diz quem pergunta: as mesmas palavras, "tomar mulher", servem a quem toma e a quem seria tomado. Por isso o "nem para ser tomado", entre colchetes *(interpretação nossa)*.
 
 ## Ecos
 * [[Zuozhuan]], 昭公 29 (513 AEC): 蔡墨 nomeia as linhas de 乾 pelo hexagrama a que levam: 在《乾》之《姤》，曰：『潛龍勿用』. O nome 姤 aparece aqui pela primeira vez (ver [[Hex01L1+]] e [[Early quotations]]).

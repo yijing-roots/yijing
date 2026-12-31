@@ -4,8 +4,8 @@ title: Hex44 - What Knocks at the Door - context
 ## The name
 * **The copies give different names:** the received text, 姤 (also written 遘, "to meet"); Shanghai, 敂, "to knock, to strike"; Mawangdui, 狗, "the dog"; Haihun, 笱, the fish trap; Tsinghua, [[⿰叀系-tsi]].
 * **敂, to knock:** the [[Shuowen Jiezi]] says 擊也, "to strike", and that it is read like 扣. 錢坫 (18th-19th c.) says that the 扣 of the classics, "to knock", should be 敂 (see the page 敂). In [[Hex17L6]], Shanghai puts the same word beside "to tie" (係而敂之).
-* **Knocking at the door**, in the old texts, with 叩 and 扣:
-    * 凡四方之賓客叩關，則為之告 ([[Zhouli]], 地官): "whenever the guests of the four quarters knock at the border gate, their coming is announced".
+* **Knocking at the door**, in the old texts, with 敂, 叩 and 扣:
+    * 凡四方之賓客敂關，則為之告 ([[Zhouli]], 地官): "whenever the guests of the four quarters knock at the border gate, their coming is announced". It is 敂 itself, in old editions; others write 叩 (see the page 敂).
     * 昏暮叩人之門戶，求水火，無弗與者，至足矣 ([[Mengzi]], 盡心上): "at nightfall one knocks at someone's door asking for water and fire, and no one refuses: there is plenty".
     * 扣門求水，莫弗與者，所饒足也 ([[Huainanzi]], 齊俗訓): "one knocks at the door and asks for water, and no one refuses, because it is abundant".
 * **Our name** *(our interpretation)*: "What Knocks at the Door" follows Shanghai's 敂; the door and the glass of water come from these other texts, not from the hexagram. "To meet" comes from 姤 / 遘, and "without taking" from the 勿用取女 of the judgement: the name joins the copies.
@@ -17,7 +17,7 @@ title: Hex44 - What Knocks at the Door - context
 * **Our translation** *(our interpretation)* hears both: "keeps" is what Shanghai writes; "her strength", in brackets, comes from the 壯 of the other copies.
 * **What resists:** Shanghai also writes 藏 in place of 壯 in [[Hex43L3]] (the face) and [[Hex59L1]] (the horse), where "to hide" does not fit well; and the [[Tsinghua Biegua]] writes the name of [[Hex34]], 大壯, with 臧. It may be only a way of writing "strong".
 * **勿用取女** is the same in [[Hex04L3]]. In [[Hex31]] it is the opposite: 取女吉, taking a wife is auspicious. The Yi is not against the meeting; here, not in this way *(our interpretation)*. "Do not use this" reads 用 as "to use (this answer)"; it can also be read simply as "do not take".
-* **To take a woman** (取女) is the old way of saying "to marry"; one copy writes 娶, "to take a wife". The "nor being taken" is not in the text: it stays in the name.
+* **To take a woman** (取女) is the old way of saying "to marry"; one copy writes 娶, "to take a wife". The text does not say who is asking: the same words, "to take a woman", serve the one who takes and the one who would be taken. Hence the "nor to be taken", in brackets *(our interpretation)*.
 
 ## Echoes
 * [[Zuozhuan]], 昭公 29 (513 BCE): 蔡墨 names the lines of 乾 by the hexagram they lead to: 在《乾》之《姤》，曰：『潛龍勿用』. The name 姤 appears here for the first time (see [[Hex01L1+]] and [[Early quotations]]).
