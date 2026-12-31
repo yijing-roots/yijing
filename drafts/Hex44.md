@@ -24,6 +24,21 @@ Hex44L3, e a mesma frase no Hex43L4
 	Os lábios: o Shuowen monta 脣 com carne e 辰; e no Hex43L4, 聞言不信
 		mas lábios não andam
 	誫 no Liezi (黃帝篇): 不誫不止, "nem se mexe, nem para"
+	O andar: 次且 (recebido), 緀疋 (Xangai), 郪胥 (Mawangdui, Hex43L4)
+		行 aqui é o passo, o andar (por enquanto): vem depois de 其, "seu"; o ir é 往; a mesma forma no Hex50L3, 其行塞, "o seu andar fica bloqueado"
+		um convidado chega num cavalo branco, 有萋有且 (Shijing, 有客); Mao: 萋且，敬慎貌, "o jeito cuidadoso e respeitoso"; e o Shuowen escreve 緀 onde o Shijing de hoje tem 萋
+			então: o passo cuidadoso, composto, enfeitado de quem chega
+			contra: no poema as duas palavras vêm separadas; o Shuowen e o Xinxu leem 趑趄 como "não avançar"
+		次 é também o enfeite de cabelo da noiva: 女次 (Yili, 士昬禮); 副、編、次 (Zhouli, 追師)
+		疋, nos bronzes, é "ajudar"; não achamos 緀疋 junto em outro lugar
+	亡肤: sem carne (肉) e sem homem (夫), pelo desenho: "sem caçador"; pelo lugar, "sem pele"
+	无大咎: "não há grande mal"; a decidir junto com o Hex18L3, o único outro 无大咎
+	A cena: o que bate, e não quem
+		um laço que se cria ao se fazer frágil; o tom sexual aparece, mas não é o essencial
+		quem abre também ganha alguma coisa, e escolhe aceitar o véu: é uma relação dos dois
+		Uma fala trêmula, à porta, sem caçador.
+		Vem enfeitada, com passo cuidadoso.
+		Há perigo. Não há grande mal.
 Hex44L5
 	A folhagem envolve o melão, com o brilho guardado, e algo cai do céu
 		隕, cair, é neutro: pedras, geada, lágrimas
