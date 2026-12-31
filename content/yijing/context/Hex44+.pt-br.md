@@ -18,6 +18,8 @@ title: Hex44 - O Que Bate à Porta - contexto
 * **O que resiste:** Xangai também escreve 藏 no lugar de 壯 no [[Hex43L3]] (o rosto) e no [[Hex59L1]] (o cavalo), onde "esconder" não cabe bem; e o [[Tsinghua Biegua]] escreve o nome do [[Hex34]], 大壯, com 臧. Pode ser só um jeito de escrever "forte".
 * **勿用取女** está igual no [[Hex04L3]]. No [[Hex31]] é o contrário: 取女吉, tomar mulher é auspicioso. O Yi não é contra o encontro; aqui, não dessa forma *(interpretação nossa)*. "Não use isto" lê 用 como "usar (esta resposta)"; também se pode ler só "não tome".
 * **Tomar mulher** (取女) é o jeito antigo de dizer "casar"; uma cópia escreve 娶, "tomar esposa". O texto não diz quem pergunta: as mesmas palavras, "tomar mulher", servem a quem toma e a quem seria tomado. Por isso o "nem para ser tomado", entre colchetes *(interpretação nossa)*.
+    * **A favor:** o [[Tuanzhuan]] explica 勿用取女，不可與長也, "não dá para durar junto com ela": fala dos dois. E no [[Hex04L3]], depois da mesma frase, vem 不有躬, "não é dona de si".
+    * **O que resiste:** na frase, quem é tomada é a mulher (女 vem depois de 取); e, do lado da moça que casa, o Yi costuma dizer 歸, "voltar para casa" (女歸吉, [[Hex53]]; e o nome do [[Hex54]]).
 
 ## Ecos
 * [[Zuozhuan]], 昭公 29 (513 AEC): 蔡墨 nomeia as linhas de 乾 pelo hexagrama a que levam: 在《乾》之《姤》，曰：『潛龍勿用』. O nome 姤 aparece aqui pela primeira vez (ver [[Hex01L1+]] e [[Early quotations]]).
