@@ -40,10 +40,33 @@ name:
 
 zhouyi: # judgement
   sources:
+    sg: |
+      敂：女藏，勿用取女。
     re: |
       姤：女壯，勿用取女。
     mw: □女壯勿用取女乚
     sh: 敂[[sh-outer-red]]女藏勿用取女
+  translations:
+    pt-br:
+      - phrases:
+          - o: 敂
+            t: "Algo bate `[à porta]`."
+          - o: 女藏
+            t: "A mulher guarda `[a sua força]`."
+          - o: 勿用取女
+            t: "Não use isto para tomar uma mulher `[em casamento]`."
+    en:
+      - phrases:
+          - o: 敂
+            t: "Something knocks `[at the door]`."
+          - o: 女藏
+            t: "The woman keeps `[her strength]`."
+          - o: 勿用取女
+            t: "Do not use this to take a woman `[in marriage]`."
+  source_tips:
+    sg:
+      pt-br: "O texto que lemos, a lápis: 敂 e 藏 (guardar, esconder) são de Xangai; o recebido e Mawangdui têm 壯 (forte). Como chegamos aqui, e as dúvidas: [[Hex44+]]."
+      en: "The text we read, in pencil: 敂 and 藏 (to keep, to hide) are from Shanghai; the received text and Mawangdui have 壯 (strong). How we got here, and the doubts: [[Hex44+]]."
 variants:
   - s: jd
     r: "取"

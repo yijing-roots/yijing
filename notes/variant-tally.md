@@ -21,5 +21,8 @@ Marks: **helps** (the variant makes the scene or the sense clearer), **silent** 
 | 2026-12-19 | Hex07L1 | 律 | 聿 (sh) | silent | the sound part only |
 | 2026-12-24 | Hex56L1 | 災 | 火 (mw) | helps | "takes fire": the inn burns (L3), the nest burns (L6) |
 | 2026-12-24 | Hex18L6 | 事 + no 凶 | 德 + 兇 (mw; also the 衷 commentary) | unclear | "raising one's own virtue: trap" warns against pride, but goes against the received "holding one's doing high"; Fuyang has 事 and no 兇. Cauê: the 兇 was added by those who served kings (his reading) |
+| 2026-12-31 | Hex44L3 | 次且 | 緀疋 (sh) | helps | the adorned step; led to the guest of the Shijing (有萋有且); but Hex50L3 其行塞 favours "not advancing" |
+| 2026-12-31 | Hex44L3 | 臀 | 誫 (sh), 脤 (mw) | unclear | trembling speech, from the drawing; Hex47L1 辰 (mw) may mean only "buttocks" |
+| 2026-12-31 | Hex44 | 壯 | 藏 (sh) | unclear | "keeps, hides", the veil; but Shanghai writes 藏 for 壯 also of a face and a horse |
 
-Count so far (2026-12-24): helps 5, silent 5, unclear 5, against 0.
+Count so far (2026-12-31): helps 6, silent 5, unclear 7, against 0.

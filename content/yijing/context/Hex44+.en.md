@@ -12,6 +12,13 @@ title: Hex44 - What Knocks at the Door - context
 * **Taking and being taken** *(our interpretation)*: the text only says the side of the one who takes, "do not take the woman" (取女). "Or being taken" is the other side of the same word: it serves the one who knocks and the one who opens. It has an echo in [[Hex04L3]], with the same phrase, 勿用取女, and right after it 見金夫，不有躬: she sees the man of metal, and no longer has herself.
 * **What resists:** the editors read 敂 by its sound, as 姤. And three of the names speak of holding fast: 笱, the trap; the Tsinghua one, read 繫, "tied"; and the 敂 of [[Hex17L6]].
 
+## The judgement
+* **The copies:** the received text and Mawangdui say 女壯, "the woman is strong". Shanghai says 女藏, "the woman keeps, hides".
+* **Our translation** *(our interpretation)* hears both: "keeps" is what Shanghai writes; "her strength", in brackets, comes from the 壯 of the other copies.
+* **What resists:** Shanghai also writes 藏 in place of 壯 in [[Hex43L3]] (the face) and [[Hex59L1]] (the horse), where "to hide" does not fit well; and the [[Tsinghua Biegua]] writes the name of [[Hex34]], 大壯, with 臧. It may be only a way of writing "strong".
+* **勿用取女** is the same in [[Hex04L3]]. In [[Hex31]] it is the opposite: 取女吉, taking a wife is auspicious. The Yi is not against the meeting; here, not in this way *(our interpretation)*. "Do not use this" reads 用 as "to use (this answer)"; it can also be read simply as "do not take".
+* **To take a woman** (取女) is the old way of saying "to marry"; one copy writes 娶, "to take a wife". The "nor being taken" is not in the text: it stays in the name.
+
 ## Echoes
 * [[Zuozhuan]], 昭公 29 (513 BCE): 蔡墨 names the lines of 乾 by the hexagram they lead to: 在《乾》之《姤》，曰：『潛龍勿用』. The name 姤 appears here for the first time (see [[Hex01L1+]] and [[Early quotations]]).
 

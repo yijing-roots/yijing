@@ -12,6 +12,13 @@ title: Hex44 - O Que Bate à Porta - contexto
 * **Tomar e ser tomado** *(interpretação nossa)*: o texto só diz o lado de quem toma, "não tome a mulher" (取女). "Nem ser tomado" é o outro lado da mesma palavra: serve a quem bate e a quem abre. Tem um eco no [[Hex04L3]], com a mesma frase, 勿用取女, e logo depois 見金夫，不有躬: ela vê o homem de metal, e já não tem a si mesma.
 * **O que resiste:** os editores leem 敂 pelo som, como 姤. E três dos nomes falam de prender: 笱, a nassa; o de Tsinghua, lido 繫, "amarrado"; e o 敂 do [[Hex17L6]].
 
+## O julgamento
+* **As cópias:** o texto recebido e Mawangdui dizem 女壯, "a mulher é forte". Xangai diz 女藏, "a mulher guarda, esconde".
+* **A nossa tradução** *(interpretação nossa)* ouve as duas: "guarda" é o que Xangai escreve; "a sua força", entre colchetes, vem do 壯 das outras cópias.
+* **O que resiste:** Xangai também escreve 藏 no lugar de 壯 no [[Hex43L3]] (o rosto) e no [[Hex59L1]] (o cavalo), onde "esconder" não cabe bem; e o [[Tsinghua Biegua]] escreve o nome do [[Hex34]], 大壯, com 臧. Pode ser só um jeito de escrever "forte".
+* **勿用取女** está igual no [[Hex04L3]]. No [[Hex31]] é o contrário: 取女吉, tomar mulher é auspicioso. O Yi não é contra o encontro; aqui, não dessa forma *(interpretação nossa)*. "Não use isto" lê 用 como "usar (esta resposta)"; também se pode ler só "não tome".
+* **Tomar mulher** (取女) é o jeito antigo de dizer "casar"; uma cópia escreve 娶, "tomar esposa". O "nem ser tomado" não está no texto: fica no nome.
+
 ## Ecos
 * [[Zuozhuan]], 昭公 29 (513 AEC): 蔡墨 nomeia as linhas de 乾 pelo hexagrama a que levam: 在《乾》之《姤》，曰：『潛龍勿用』. O nome 姤 aparece aqui pela primeira vez (ver [[Hex01L1+]] e [[Early quotations]]).
 
