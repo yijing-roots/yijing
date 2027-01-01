@@ -11,6 +11,31 @@ zhouyi: # judgement
     mw: 六二屯如壇如乘馬煩如非寇閩厚□子貞不字十年乃字乚
     sh: …
     fu: …貞不字…十年迺字…
+  translations:
+    pt-br:
+      - phrases:
+          - o: 屯如邅如
+            t: "Brotando, `[pelo]` caminho da abundância,"
+          - o: 乘馬班如
+            t: "subo no cavalo `[para ver]` o incômodo:"
+          - o: 匪寇婚媾
+            t: "não são saqueadores, `[é]` uma aliança de casamento."
+          - o: 女子貞不字
+            t: "A moça cozinha, sem filhos;"
+          - o: 十年乃字
+            t: "dez anos, e então os filhos."
+    en:
+      - phrases:
+          - o: 屯如邅如
+            t: "Sprouting, `[along]` the road of abundance,"
+          - o: 乘馬班如
+            t: "I mount the horse `[to see]` the trouble:"
+          - o: 匪寇婚媾
+            t: "they are not raiders, `[it is]` a marriage alliance."
+          - o: 女子貞不字
+            t: "The young woman cooks, without children;"
+          - o: 十年乃字
+            t: "ten years, and then the children."
 variants:
   - s: sw
     e: "馬部"
