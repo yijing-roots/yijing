@@ -53,6 +53,7 @@ Para comparar, o 月 do mesmo manuscrito. No [[Hex61L4]]:
 :::
 
 ## Fatos
+* O desenho que usamos no texto é a foto do [[Hex21L5]], limpa por nós: ![Desenho limpo](/chinese/pict/肉-mw-wbg.png)
 * O desenho é o mesmo do 月 ("lua, mês") das outras linhas da seda ([[Hex19]], [[Hex61L4]]): uma moldura aberta embaixo, com dois traços dentro. [[Jicheng III]] imprime 肉 ("carne").
 * A seda não distingue os dois caracteres. Mostramos o desenho; "carne" é a nossa leitura, como a dos editores: o texto recebido e [[Fuyang]] têm 肉 nas duas linhas (腊肉, 乾肉, "carne seca").
 * **Composição:** um só desenho, sem partes.

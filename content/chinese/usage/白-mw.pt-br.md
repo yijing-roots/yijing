@@ -53,6 +53,7 @@ Para comparar, o 日 do mesmo manuscrito. No [[Hex55L2]]:
 :::
 
 ## Fatos
+* O desenho que usamos no texto é a foto do [[Hex22L4]], limpa por nós: ![Desenho limpo](/chinese/pict/白-mw-wbg.png)
 * A seda escreve aqui uma caixa com um traço dentro, sem nada no alto: o mesmo desenho do 日 ("sol, dia") das outras linhas. [[Jicheng III]] imprime 白 ("branco").
 * A seda não distingue os dois caracteres. Mostramos o desenho; "branco" é a nossa leitura, como a dos editores: o texto recebido, [[Fuyang]] e Dunhuang têm 白 nas duas linhas (白馬, "cavalo branco"; 白茅, "capim branco").
 * No [[Hex22L5]], onde os editores imprimem 白, só resta o pé da moldura: escrevemos □.

@@ -53,6 +53,7 @@ To compare, the 日 of the same manuscript. In [[Hex55L2]]:
 :::
 
 ## Facts
+* The drawing we use in the text is the photo of [[Hex22L4]], cleaned by us: ![Cleaned drawing](/chinese/pict/白-mw-wbg.png)
 * The silk writes here a box with one stroke inside and nothing on top: the same drawing as the 日 ("sun, day") of the other lines. [[Jicheng III]] prints 白 ("white").
 * The silk does not distinguish the two characters. We show the drawing; "white" is our reading, like the editors': the received text, [[Fuyang]] and Dunhuang have 白 in both lines (白馬, "white horse"; 白茅, "white grass").
 * In [[Hex22L5]], where the editors print 白, only the foot of the frame is left: we write □.
